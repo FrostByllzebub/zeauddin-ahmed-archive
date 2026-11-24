@@ -1,5 +1,12 @@
 export const archiveMetadata = [
   {
+    "slug": "2026-11-22-bazar-niyontron-korchhe-kara",
+    "title": "বাজার নিয়ন্ত্রণ করছে কারা?",
+    "publication": "সংবাদ",
+    "publishedAt": "2026-11-22",
+    "publishedDateLabel": "২২ নভেম্বর ২০২৬"
+  },
+  {
     "slug": "2026-11-15-unnoyoner-rol-model-ekhon-sthobirotar-fande",
     "title": "উন্নয়নের রোল মডেল এখন স্থবিরতার ফাঁদে",
     "publication": "সংবাদ",
