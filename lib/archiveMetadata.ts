@@ -1,5 +1,12 @@
 export const archiveMetadata = [
   {
+    "slug": "2026-11-29-aguner-dhongsho-chai-na-alo-chai",
+    "title": "আগুনের ধ্বংস চাই না, আলো চাই",
+    "publication": "সংবাদ",
+    "publishedAt": "2026-11-29",
+    "publishedDateLabel": "২৯ নভেম্বর ২০২৬"
+  },
+  {
     "slug": "2026-11-22-bazar-niyontron-korchhe-kara",
     "title": "বাজার নিয়ন্ত্রণ করছে কারা?",
     "publication": "সংবাদ",

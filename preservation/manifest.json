@@ -1,16 +1,53 @@
 {
   "schemaVersion": 1,
-  "catalogArticles": 494,
+  "catalogArticles": 495,
   "articlesWithoutOriginalUrl": 331,
-  "checkedSourceUrls": 163,
+  "checkedSourceUrls": 164,
   "summary": {
-    "captured": 119,
+    "captured": 120,
     "article_not_visible": 44,
     "blocked": 0,
     "capture_failed": 0
   },
   "captureDescription": "Source-faithful screenshots and visual PDFs of publisher pages. Article-region capture excludes unrelated infinite feeds where necessary. Not publisher-issued PDFs. Original URLs are retained even when unavailable.",
   "records": [
+    {
+      "slug": "2026-11-29-aguner-dhongsho-chai-na-alo-chai",
+      "title": "আগুনের ধ্বংস চাই না, আলো চাই",
+      "url": "https://sangbad.net/news/24275/",
+      "date": "2026-11-29",
+      "checkedAt": "2026-11-30T07:26:01.309075+00:00",
+      "resolvedUrl": "https://sangbad.net/news/24275/",
+      "status": "captured",
+      "headings": [
+        "আগুনের ধ্বংস চাই না, আলো চাই"
+      ],
+      "screenshot": "preservation/originals/2026-11-29-aguner-dhongsho-chai-na-alo-chai/source.jpg",
+      "pdf": "preservation/originals/2026-11-29-aguner-dhongsho-chai-na-alo-chai/source.pdf",
+      "visibleText": "preservation/originals/2026-11-29-aguner-dhongsho-chai-na-alo-chai/visible-text.txt",
+      "imageDimensions": {
+        "width": 1265,
+        "height": 4020
+      },
+      "captureMethod": "Unchanged full-page browser screenshot embedded in a visual PDF; original publisher page, no article reconstruction.",
+      "assets": [
+        {
+          "path": "preservation/originals/2026-11-29-aguner-dhongsho-chai-na-alo-chai/source.jpg",
+          "bytes": 916772,
+          "sha256": "0b8976041aaa46b22879acd8a769c81f17fba89d671dfcf92291f9fb2752c049"
+        },
+        {
+          "path": "preservation/originals/2026-11-29-aguner-dhongsho-chai-na-alo-chai/source.pdf",
+          "bytes": 1147928,
+          "sha256": "6246f97aadb8c6606496de583e465e870427d141becfdc4f70d49d9bcdcae6bd"
+        },
+        {
+          "path": "preservation/originals/2026-11-29-aguner-dhongsho-chai-na-alo-chai/visible-text.txt",
+          "bytes": 16761,
+          "sha256": "06dd8d94ad770d6bf8245fe0853f0d4e1c8dfba1861d6de4ce0e665266756892"
+        }
+      ]
+    },
     {
       "slug": "2026-11-22-bazar-niyontron-korchhe-kara",
       "title": "বাজার নিয়ন্ত্রণ করছে কারা?",
