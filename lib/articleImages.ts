@@ -215,6 +215,10 @@ export const articleImages: Record<string, { width: number; height: number }> = 
     "width": 1280,
     "height": 720
   },
+  "/articles/2026-11-25-rohingyader-protyaborton-onishchit.jpg": {
+    "width": 622,
+    "height": 373
+  },
   "/articles/2026-11-29-aguner-dhongsho-chai-na-alo-chai.jpg": {
     "width": 1280,
     "height": 720

@@ -7,6 +7,13 @@ export const archiveMetadata = [
     "publishedDateLabel": "২৯ নভেম্বর ২০২৬"
   },
   {
+    "slug": "2026-11-25-rohingyader-protyaborton-onishchit",
+    "title": "রোহিঙ্গাদের প্রত্যাবর্তন অনিশ্চিত",
+    "publication": "চরচা",
+    "publishedAt": "2026-11-25",
+    "publishedDateLabel": "২৫ নভেম্বর ২০২৬"
+  },
+  {
     "slug": "2026-11-22-bazar-niyontron-korchhe-kara",
     "title": "বাজার নিয়ন্ত্রণ করছে কারা?",
     "publication": "সংবাদ",
