@@ -975,14 +975,14 @@ export const archiveMetadata = [
   {
     "slug": "2023-10-02-juktorashtrer-visa-nitir-proyog-porjalochona",
     "title": "যুক্তরাষ্ট্রের ভিসা নীতির প্রয়োগ পর্যালোচনা",
-    "publication": "ভিউজ বাংলাদেশ",
+    "publication": "Views Bangladesh",
     "publishedAt": "2023-10-02",
     "publishedDateLabel": "২ অক্টোবর ২০২৩"
   },
   {
     "slug": "2023-09-23-karensir-udbhob-ebong-note-mudrone-bangladesh",
     "title": "কারেন্সির উদ্ভব এবং নোট মুদ্রণে বাংলাদেশ",
-    "publication": "ভিউজ বাংলাদেশ",
+    "publication": "Views Bangladesh",
     "publishedAt": "2023-09-23",
     "publishedDateLabel": "২৩ সেপ্টেম্বর ২০২৩"
   },
