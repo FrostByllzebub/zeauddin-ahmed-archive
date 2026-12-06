@@ -158,3 +158,5 @@ The homepage provides a labelled Bengali GET search into the archive and the thr
 The shared `SiteBrand` component displays the জিয়ার দৃষ্টিতে identity and society/time/people tagline on every page; the header and favicon share the letter-free fountain-pen SVG.
 
 The memories page uses the Site's D1/R2 service with a protected owner editorial queue, private email/optional phone, separate permissions, contributor management receipts, and a reviewed/published state machine. See `backend/README.md` for the authoritative setup, privacy boundaries and editor workflow. No production example stories are seeded.
+
+Unpublished manuscripts use `publicationStatus: "unpublished"`. Their catalog date records manuscript receipt, is labelled accordingly on the article page, and is excluded from publication-date metadata. `archiveNote` states provenance and any verified nonpublication reason. Original publisher screenshots/PDF captures remain unchanged; copy corrections are recorded separately in `reports/intake/`.

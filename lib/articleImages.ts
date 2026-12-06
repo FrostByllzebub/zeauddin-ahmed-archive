@@ -7,6 +7,18 @@ export const articleImages: Record<string, { width: number; height: number }> = 
     "width": 1672,
     "height": 941
   },
+  "/articles/2021-03-01-al-jazeera-keno-proshner-shommukhin.svg": {
+    "width": 1200,
+    "height": 675
+  },
+  "/articles/2023-09-23-karensir-udbhob-ebong-note-mudrone-bangladesh.webp": {
+    "width": 800,
+    "height": 450
+  },
+  "/articles/2023-10-02-juktorashtrer-visa-nitir-proyog-porjalochona.webp": {
+    "width": 828,
+    "height": 551
+  },
   "/articles/2025-01-05-shetpotre-notun-ki-ache.webp": {
     "width": 1672,
     "height": 941

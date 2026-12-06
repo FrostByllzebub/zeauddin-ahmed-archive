@@ -44,6 +44,11 @@ for (const { route, title } of routes) {
   if (route.startsWith('/articles/')) {
     assert(!html.includes(publicationDateNotice), `Repetitive article notice returned: ${route}`);
     const article = articles.find(a => route === `/articles/${a.slug}`)!;
+    if (article.publicationStatus === 'unpublished') {
+      assert(article.archiveNote && html.includes(article.archiveNote), `Manuscript provenance missing: ${route}`);
+      assert(html.includes('পাণ্ডুলিপি প্রাপ্তির তারিখ'), `Receipt date label missing: ${route}`);
+      assert(!html.includes('"datePublished"') && !html.includes('article:published_time'), `Unpublished manuscript falsely dated as published: ${route}`);
+    }
     assert(html.includes(`<time dateTime="${article.publishedAt}">${article.publishedDateLabel}</time>`) || html.includes(`<time datetime="${article.publishedAt}">${article.publishedDateLabel}</time>`), `Single online date missing: ${route}`);
     const hero = html.match(/<figure class="article-hero">([\s\S]*?)<\/figure>/)?.[1] ?? '';
     assert(/\bwidth="\d+"/.test(hero) && /\bheight="\d+"/.test(hero), `Hero dimensions missing: ${route}`);

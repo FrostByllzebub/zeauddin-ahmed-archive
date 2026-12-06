@@ -973,6 +973,20 @@ export const archiveMetadata = [
     "publishedDateLabel": "৭ অক্টোবর ২০২৩"
   },
   {
+    "slug": "2023-10-02-juktorashtrer-visa-nitir-proyog-porjalochona",
+    "title": "যুক্তরাষ্ট্রের ভিসা নীতির প্রয়োগ পর্যালোচনা",
+    "publication": "ভিউজ বাংলাদেশ",
+    "publishedAt": "2023-10-02",
+    "publishedDateLabel": "২ অক্টোবর ২০২৩"
+  },
+  {
+    "slug": "2023-09-23-karensir-udbhob-ebong-note-mudrone-bangladesh",
+    "title": "কারেন্সির উদ্ভব এবং নোট মুদ্রণে বাংলাদেশ",
+    "publication": "ভিউজ বাংলাদেশ",
+    "publishedAt": "2023-09-23",
+    "publishedDateLabel": "২৩ সেপ্টেম্বর ২০২৩"
+  },
+  {
     "slug": "2023-09-23-dengu-rodhe-mansiktar-pryjon",
     "title": "ডেঙ্গু রোধে মানসিকতার পরিবর্তন দরকার",
     "publication": "সংবাদ",
@@ -2140,6 +2154,13 @@ export const archiveMetadata = [
     "publication": "সংবাদ",
     "publishedAt": "2021-03-14",
     "publishedDateLabel": "১৪ মার্চ ২০২১"
+  },
+  {
+    "slug": "2021-03-01-al-jazeera-keno-proshner-shommukhin",
+    "title": "আল জাজিরা কেন প্রশ্নের সম্মুখীন",
+    "publication": "অপ্রকাশিত পাণ্ডুলিপি",
+    "publishedAt": "2021-03-01",
+    "publishedDateLabel": "১ মার্চ ২০২১"
   },
   {
     "slug": "2021-02-28-shohid-minar-prtibader-manch",
