@@ -38,5 +38,81 @@
     }
   ],
   "captureMethod": "Unchanged browser screenshot embedded in a visual PDF; no text reconstruction.",
-  "visualReview": "Screenshot contact-sheet layout reviewed; source text and title identity checked; PDF contains the unchanged screenshot pixels."
+  "visualReview": "Screenshot contact-sheet layout reviewed; source text and title identity checked; PDF contains the unchanged screenshot pixels.",
+  "editions": [
+    {
+      "publication": "সাম্প্রতিক দেশকাল",
+      "title": "রুখো লুটেরা, বাঁচাও স্বদেশ",
+      "url": "https://www.shampratikdeshkal.com/opinion/69916",
+      "date": "2022-02-03",
+      "checkedAt": "2026-12-06T14:03:10.514270+00:00",
+      "status": "captured",
+      "screenshot": "preservation/originals/2022-02-03-lutera-rukho-swodesh-bachao/editions/deshkal-2022-02-03/source.png",
+      "pdf": "preservation/originals/2022-02-03-lutera-rukho-swodesh-bachao/editions/deshkal-2022-02-03/source.pdf",
+      "visibleText": "preservation/originals/2022-02-03-lutera-rukho-swodesh-bachao/editions/deshkal-2022-02-03/visible-text.txt",
+      "publisherImage": "preservation/originals/2022-02-03-lutera-rukho-swodesh-bachao/editions/deshkal-2022-02-03/publisher-image.jpg",
+      "imageSourceUrl": "https://www.shampratikdeshkal.com/uploads/2022/02/online/photos/zia-610272a7f07d2-61751bd2a7f2d-(3)-61fb96e975815.jpg",
+      "capturedAt": "2026-11-01T19:03:15.065Z",
+      "captureMethod": "Unchanged browser screenshot embedded in a visual PDF, not a publisher-issued PDF. Previously preserved November 1 publisher screenshot retained because fresh floating advertisements obstructed text; original publisher image saved separately on December 6.",
+      "assets": [
+        {
+          "path": "preservation/originals/2022-02-03-lutera-rukho-swodesh-bachao/editions/deshkal-2022-02-03/publisher-image.jpg",
+          "bytes": 33204,
+          "sha256": "5fde26989fa7e3420330a7069d5e89646b7a60a8afbc43daba7ebbcb7283de8c"
+        },
+        {
+          "path": "preservation/originals/2022-02-03-lutera-rukho-swodesh-bachao/editions/deshkal-2022-02-03/source.pdf",
+          "bytes": 3969595,
+          "sha256": "a74ff2f4b18ca7ac0312e4a35fe6c8cd49da14356bc8c94f906029972630ab3c"
+        },
+        {
+          "path": "preservation/originals/2022-02-03-lutera-rukho-swodesh-bachao/editions/deshkal-2022-02-03/source.png",
+          "bytes": 3371273,
+          "sha256": "61f6b1dc7ba74525440c4307bd08761b8736f95c0f074d660e53eda212242b52"
+        },
+        {
+          "path": "preservation/originals/2022-02-03-lutera-rukho-swodesh-bachao/editions/deshkal-2022-02-03/visible-text.txt",
+          "bytes": 23381,
+          "sha256": "62d4c98fbf2d887b48c6529687362e16b36c80ba050116bf73b6166a0229649d"
+        }
+      ]
+    },
+    {
+      "publication": "newsbangla24",
+      "title": "‘বেগমপাড়া’ বন্ধ হবে কীভাবে",
+      "url": "https://www.newsbangla24.com/column/178402/How-will-Begampara-be-closed",
+      "date": "2022-02-06",
+      "checkedAt": "2026-12-06T14:03:11.135428+00:00",
+      "status": "captured",
+      "screenshot": "preservation/originals/2022-02-03-lutera-rukho-swodesh-bachao/editions/newsbangla-2022-02-06/source.png",
+      "pdf": "preservation/originals/2022-02-03-lutera-rukho-swodesh-bachao/editions/newsbangla-2022-02-06/source.pdf",
+      "visibleText": "preservation/originals/2022-02-03-lutera-rukho-swodesh-bachao/editions/newsbangla-2022-02-06/visible-text.txt",
+      "publisherImage": "preservation/originals/2022-02-03-lutera-rukho-swodesh-bachao/editions/newsbangla-2022-02-06/publisher-image.webp",
+      "imageSourceUrl": "https://www.newsbangla24.com/assets/news_images/2022/02/06/Stop_Black_Money_BD.webp",
+      "capturedAt": "2026-12-06T14:03:11.135558+00:00",
+      "captureMethod": "Unchanged browser screenshot embedded in a visual PDF, not a publisher-issued PDF. First article column only; unrelated infinite-feed articles excluded.",
+      "assets": [
+        {
+          "path": "preservation/originals/2022-02-03-lutera-rukho-swodesh-bachao/editions/newsbangla-2022-02-06/publisher-image.webp",
+          "bytes": 45704,
+          "sha256": "bb6ae718f9303a073c2a96db905133e91abf224f62c50273c49c3d320019b1d1"
+        },
+        {
+          "path": "preservation/originals/2022-02-03-lutera-rukho-swodesh-bachao/editions/newsbangla-2022-02-06/source.pdf",
+          "bytes": 777209,
+          "sha256": "f5525b6b717a06c2269c852ad5af25a7376819e7149a327647ab03d6f114ba48"
+        },
+        {
+          "path": "preservation/originals/2022-02-03-lutera-rukho-swodesh-bachao/editions/newsbangla-2022-02-06/source.png",
+          "bytes": 620267,
+          "sha256": "26dffcfce275e8c375147e7ecb9de86bd0190746aa90063e83db17f61f23fecb"
+        },
+        {
+          "path": "preservation/originals/2022-02-03-lutera-rukho-swodesh-bachao/editions/newsbangla-2022-02-06/visible-text.txt",
+          "bytes": 20538,
+          "sha256": "5f1ecbc7d9f9832fbe4b76456b307d46505e3d0242297c8979ff022070ea6efc"
+        }
+      ]
+    }
+  ]
 }

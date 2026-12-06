@@ -14,7 +14,7 @@ for(const record of manifest.records){
  assert(['captured','article_not_visible','blocked'].includes(record.status),'Unresolved capture failure');
  if(record.status!=='captured')continue;
  captured++;
- assert(record.screenshot&&record.pdf&&record.assets.length===3,'Capture pair or evidence missing');
+ assert(record.screenshot&&record.pdf&&record.assets.length>=3,'Capture pair or evidence missing');
  for(const asset of record.assets){
   const target=path.resolve(asset.path),root=path.resolve('preservation/originals')+path.sep;
   assert(target.startsWith(root),'Invalid preservation path');
@@ -22,6 +22,20 @@ for(const record of manifest.records){
   assert.equal(createHash('sha256').update(bytes).digest('hex'),asset.sha256,`Changed source capture: ${asset.path}`);
  }
  assert(fs.readFileSync(record.pdf).subarray(0,5).equals(Buffer.from('%PDF-')),'Invalid PDF');
+}
+for (const record of manifest.records) {
+ for (const edition of record.editions ?? []) {
+  assert.equal(edition.status, 'captured');
+  assert(edition.screenshot && edition.pdf && edition.visibleText && edition.publisherImage, 'Edition capture incomplete');
+  for (const asset of edition.assets) {
+   const target=path.resolve(asset.path),root=path.resolve('preservation/originals')+path.sep;
+   assert(target.startsWith(root),'Invalid edition preservation path');
+   const bytes=fs.readFileSync(target);
+   assert.equal(bytes.length,asset.bytes);
+   assert.equal(createHash('sha256').update(bytes).digest('hex'),asset.sha256,`Changed edition asset: ${asset.path}`);
+  }
+  assert(fs.readFileSync(edition.pdf).subarray(0,5).equals(Buffer.from('%PDF-')),'Invalid edition PDF');
+ }
 }
 assert.equal(captured,manifest.summary.captured);
 const live=JSON.parse(fs.readFileSync('public/source-preservation-status.json','utf8'));
