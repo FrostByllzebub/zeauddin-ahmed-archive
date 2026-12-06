@@ -1,16 +1,53 @@
 {
   "schemaVersion": 1,
-  "catalogArticles": 496,
+  "catalogArticles": 497,
   "articlesWithoutOriginalUrl": 331,
-  "checkedSourceUrls": 165,
+  "checkedSourceUrls": 166,
   "summary": {
-    "captured": 121,
+    "captured": 122,
     "article_not_visible": 44,
     "blocked": 0,
     "capture_failed": 0
   },
   "captureDescription": "Source-faithful screenshots and visual PDFs of publisher pages. Article-region capture excludes unrelated infinite feeds where necessary. Not publisher-issued PDFs. Original URLs are retained even when unavailable.",
   "records": [
+    {
+      "slug": "2026-12-06-islamabade-dariye-itihasher-kon-path-dilen-speaker",
+      "title": "ইসলামাবাদে দাঁড়িয়ে ইতিহাসের কোন পাঠ দিলেন স্পিকার?",
+      "url": "https://sangbad.net/news/24734/",
+      "date": "2026-12-06",
+      "checkedAt": "2026-12-06T13:02:13.767402+00:00",
+      "resolvedUrl": "https://sangbad.net/news/24734/",
+      "status": "captured",
+      "headings": [
+        "ইসলামাবাদে দাঁড়িয়ে ইতিহাসের কোন পাঠ দিলেন স্পিকার?"
+      ],
+      "screenshot": "preservation/originals/2026-12-06-islamabade-dariye-itihasher-kon-path-dilen-speaker/source.jpg",
+      "pdf": "preservation/originals/2026-12-06-islamabade-dariye-itihasher-kon-path-dilen-speaker/source.pdf",
+      "visibleText": "preservation/originals/2026-12-06-islamabade-dariye-itihasher-kon-path-dilen-speaker/visible-text.txt",
+      "imageDimensions": {
+        "width": 1265,
+        "height": 4164
+      },
+      "captureMethod": "Unchanged full-page browser screenshot embedded in a visual PDF; original publisher page, no article reconstruction.",
+      "assets": [
+        {
+          "path": "preservation/originals/2026-12-06-islamabade-dariye-itihasher-kon-path-dilen-speaker/source.jpg",
+          "bytes": 918389,
+          "sha256": "555bd8f21b0f6a5b8f3cfe47593920af85bf77f9c711c86ebbe5ee93f7e914ee"
+        },
+        {
+          "path": "preservation/originals/2026-12-06-islamabade-dariye-itihasher-kon-path-dilen-speaker/source.pdf",
+          "bytes": 1150133,
+          "sha256": "8355d8faf0938fcbed2f21589df9c3a58e327b2a85c9e61c262dadd8d4572388"
+        },
+        {
+          "path": "preservation/originals/2026-12-06-islamabade-dariye-itihasher-kon-path-dilen-speaker/visible-text.txt",
+          "bytes": 18390,
+          "sha256": "f85dbfb0c7bbb0ef717f0538e3820c39d72fa8b11cf17ce71a259326dcc33c94"
+        }
+      ]
+    },
     {
       "slug": "2026-11-25-rohingyader-protyaborton-onishchit",
       "title": "রোহিঙ্গাদের প্রত্যাবর্তন অনিশ্চিত",

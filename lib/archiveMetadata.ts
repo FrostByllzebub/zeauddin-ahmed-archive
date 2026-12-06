@@ -1,5 +1,12 @@
 export const archiveMetadata = [
   {
+    "slug": "2026-12-06-islamabade-dariye-itihasher-kon-path-dilen-speaker",
+    "title": "ইসলামাবাদে দাঁড়িয়ে ইতিহাসের কোন পাঠ দিলেন স্পিকার?",
+    "publication": "সংবাদ",
+    "publishedAt": "2026-12-06",
+    "publishedDateLabel": "৬ ডিসেম্বর ২০২৬"
+  },
+  {
     "slug": "2026-11-29-aguner-dhongsho-chai-na-alo-chai",
     "title": "আগুনের ধ্বংস চাই না, আলো চাই",
     "publication": "সংবাদ",
