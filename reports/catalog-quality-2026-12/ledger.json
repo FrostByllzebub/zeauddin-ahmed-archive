@@ -20994,16 +20994,147 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "0babb4e988b3ca7cb6dc41fd77d1f450201f729f06cfb10a247919f754c3e9ea"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "8a38df46c83fd61e490f74bbb4e6555e4715bc38adcb5883f27041db32785aa4"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "9ffdec4714e82e4cb79e42a3ee6feb00815da06341ff9f64f96a2133af688777"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "1fb95ec5d3909c13e5b64c0043147e14639376baa643907573cefc7c564cb547"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "9ebd129b3c13f59827540531c42e05932f783f36b0e4d4a21d1fd8e3415b13c3"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "d3f8fda7db72077a8c6ec9d6daec8ee3c52ecd36ed5ca42d66adab56133950db"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "afb63f1603dbec469c0de350b39affc73dc316ea8d9d459dfc6b18100ab3eada"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "69db2badf5c8c3d09b9e591c43603b68b3fc85c477a87753afed0d64cc064dc5"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "659bade1de59f56bfe3e2e4f56234ebe803af9f7b7aa6f04e3018788cc1fc077"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "6b9f0b10340767bb549b2a915554238843d3eba81e7eebd8f5242679f38a3f53"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "aff2fae8ec189cf44089cbff7e6329dc1393c7f4338c4c49aef752aca4091be1"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "নিয়ে গড়ে উঠা আন্দোলনে",
+          "after": "নিয়ে গড়ে ওঠা আন্দোলনে",
+          "occurrences": 1,
+          "reason": "Correct infinitive vowel."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "হাসপাতালে নেয়া পর মারা যায়",
+          "after": "হাসপাতালে নেয়ার পর মারা যায়",
+          "occurrences": 1,
+          "reason": "Restore possessive consonant."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "স্পষ্ট হয়ে না উঠে",
+          "after": "স্পষ্ট হয়ে না ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "অন্যদিক ইরান ধর্মীয়",
+          "after": "অন্যদিকে ইরান ধর্মীয়",
+          "occurrences": 1,
+          "reason": "Restore adverb final vowel."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "প্রকাশ করে জড় হচ্ছে",
+          "after": "প্রকাশ করে জড়ো হচ্ছে",
+          "occurrences": 1,
+          "reason": "Restore final vowel in gathering word."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "কেউ তার নামও শুনেনি",
+          "after": "কেউ তার নামও শোনেনি",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "জনগণ সরকারে সাথে ঐক্যবদ্ধ",
+          "after": "জনগণ সরকারের সাথে ঐক্যবদ্ধ",
+          "occurrences": 1,
+          "reason": "Restore possessive consonant."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "সামনে বেশী দিন স্থায়ী",
+          "after": "সামনে বেশি দিন স্থায়ী",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "কিন্তু বেশী দূর এগুতে",
+          "after": "কিন্তু বেশি দূর এগুতে",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "আন্দোলনও বেশীদিন স্থায়ী",
+          "after": "আন্দোলনও বেশিদিন স্থায়ী",
+          "occurrences": 1,
+          "reason": "Correct বেশি compound vowel."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T15:09:45.069Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "943d3c6b652a097299dda4b4527bee1e03db67bfb092adcc850c6d8a5f5ecb20",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all eleven paragraphs completely in four bounded chunks. Ten narrow vowel missing consonant and noun/adverb inflection corrections. Preserve all political historical religious social legal numerical and personal assertions predictions named persons foreign transliterations older forms and all Quran/hadith or political quotations verse references and original apostrophe forms. No religious or factual adjudication. Empty original URL and exact title author query returned no results; no fresh publisher identity or online date verification inferred."
+        ]
       }
     },
     {
@@ -21016,16 +21147,102 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "মালয়েশীয়ার বনজঙ্গলে",
+          "after": "মালয়েশিয়ার বনজঙ্গলে",
+          "occurrences": 1,
+          "reason": "Correct country-name vowel."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "মুসলমানদের বেশী, তারা",
+          "after": "মুসলমানদের বেশি, তারা",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "ভিসা ছাড়া বেশী দেশ",
+          "after": "ভিসা ছাড়া বেশি দেশ",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "অভিযোগ উঠে গুম হওয়ার",
+          "after": "অভিযোগ ওঠে গুম হওয়ার",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "তিউনেশিয়া, মালয়েশীয়া, ব্রুনাই",
+          "after": "তিউনেশিয়া, মালয়েশিয়া, ব্রুনাই",
+          "occurrences": 1,
+          "reason": "Correct country-name vowel."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "মালয়েশীয়ায়",
+          "after": "মালয়েশিয়ায়",
+          "occurrences": 2,
+          "reason": "Correct country-name vowel in both locatives."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "ফটো তুলতে রাজী হননি",
+          "after": "ফটো তুলতে রাজি হননি",
+          "occurrences": 1,
+          "reason": "Correct রাজি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "জর্ডান, মালয়েশীয়ার অবস্থাও",
+          "after": "জর্ডান, মালয়েশিয়ার অবস্থাও",
+          "occurrences": 1,
+          "reason": "Correct country-name vowel."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "মুসলমানদের বেশী বিক্ষুব্ধ",
+          "after": "মুসলমানদের বেশি বিক্ষুব্ধ",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "কেউ কেউ এত বেশী",
+          "after": "কেউ কেউ এত বেশি",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "আক্রোশি",
+          "after": "আক্রোশী",
+          "occurrences": 2,
+          "reason": "Correct final vowel in Sanskrit-derived adjective; retain the original word rather than substituting a synonym."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 4 বিয়ারের কোটা হাতে নিয়ে: owner asked whether container কৌটা intended; retain original until confirmed."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T15:11:23.470305+00:00",
+        "paragraphsRead": 7,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read title caption headings all seven paragraphs completely in two bounded chunks. Thirteen spelling correction occurrences only. Preserve all personal names allegations security political historical visa-count medical biographical social and religious assertions facts numbers claims quoted wording older forms ডিঙ্গি রিমাণ্ড নবীজীর and foreign-name variants, no factual checking edits. Official accessible dictionary attests ডিঙ্গি. Final আক্রোশী is Sanskrit-derived long-vowel adjective attested in older Bengali texts, same word retained rather than synonym replacement. Container-versus-quota word pending owner, so not counted complete. Deshkal source URL unavailable; no fresh source identity or date inference."
       }
     },
     {
