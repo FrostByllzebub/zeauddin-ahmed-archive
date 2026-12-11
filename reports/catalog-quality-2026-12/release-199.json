@@ -1,0 +1,110 @@
+{
+  "version": 199,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-04-16-srilankar-moto-hobe-na-bangladesh": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "অনেক বেশী শক্তিশালী",
+        "after": "অনেক বেশি শক্তিশালী",
+        "occurrences": 1,
+        "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "জিডিপি’র চেয়ে বেশী",
+        "after": "জিডিপি’র চেয়ে বেশি",
+        "occurrences": 1,
+        "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "ডলারেরও বেশী",
+        "after": "ডলারেরও বেশি",
+        "occurrences": 1,
+        "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "আমদানি বেশী",
+        "after": "আমদানি বেশি",
+        "occurrences": 1,
+        "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "আমদানি ব্যয় বেশী",
+        "after": "আমদানি ব্যয় বেশি",
+        "occurrences": 1,
+        "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "অনেক বেশী গ্রহণযোগ্য",
+        "after": "অনেক বেশি গ্রহণযোগ্য",
+        "occurrences": 1,
+        "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "বিদেশ থেকে বেশী দামে",
+        "after": "বিদেশ থেকে বেশি দামে",
+        "occurrences": 1,
+        "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+      }
+    ]
+  },
+  "correctedOccurrences": 7,
+  "verifiedFullLiveParagraphs": 6,
+  "liveSeoEvidence": "live-checkpoint-199.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 202,
+    "corrected": 158,
+    "reviewedParagraphs": 1720,
+    "remaining": 298,
+    "tracks": {
+      "identity": {
+        "verified": 90,
+        "remaining": 410
+      },
+      "datesAndProvenance": {
+        "verified": 89,
+        "remaining": 411
+      },
+      "sourceAvailability": {
+        "verified": 178,
+        "remaining": 322
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "sourceCommit": "00f9844d923be8fd1411cd2f0e2ec0a3980f60d1",
+  "githubCommit": "d86c7101abc8603319a6ecff85007e6a5c39eb56",
+  "deploymentId": "appgdep_6b1c2bac7de0819198433b6f4495a859",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "9adccf5cce8d475477dae146d5f769dd846c0288460f028e0a96f68df9aa633b",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-11T16:59:32.829516+00:00",
+  "githubValidation": {
+    "runId": 48830680494,
+    "conclusion": "success"
+  },
+  "smoke": "All500 routes/images revision security headers search feed private endpoint denial passed. Seven guarded spelling corrections verified in six whole live paragraphs; originals absent; boundary whitespace trimmed only.",
+  "validationHistory": "Build65 tests passed terminal0. Live audit500 zero technical failures sitemap complete; exact code head CI success. Exact live catalog revision matched; all changed paragraphs verified.",
+  "provenance": "Column238 fully read, nine paragraphs with title caption headings. Seven বেশি spelling corrections only. Historical economic statistics forecasts project names political/historical claims and accepted older variants unchanged. Empty original URL; fresh exact title/author search unrelated. Historical Facebook note retained, not fresh identity/date verification. Two prior explicit provenance issues and pending owner questions remain unresolved.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
