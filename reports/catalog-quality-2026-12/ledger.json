@@ -2992,19 +2992,92 @@
       "url": "https://zeauddinahmed.com/articles/2026-04-25-rajniti-noy-orthoniti-guruttopurno",
       "baselineTextSha256": "9b41a8c41235164196b78e3e4eb1995958a08d8d0fddb80385529a152477f4e9",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "414e4df9fa6cbdc39fc89ad4dbff96d89c1e31f29963d78f79e859aed8c4c82f"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "aad3a776596edd8697eab171cb3434441c52ebac96823dcd6987d15033c9f97c"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "7b2c7e51ad75ab1820963cd96ebbe720478002f16613a3fa81e38aeba6783295"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "9fa5ebf168e914d150df7132777c0e644a9a70d989d4cb5ca8f537d1d0538c9f"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "5a77aea113df0ed8ea8b72c3f5d2ff318410175a3500ce2fc5418e25451a83f0"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "78bc5d58e121ff756b6dae8020e00ed4a673593cff72def4fff0884c688c98e1"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "6361783dcdc00a6d046c9c4477e0d67948dbb4e63471e0ac09d6031bc4de9f18"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "f7229b8e8d0ffcd4ad6e337e4787208dc76813b33aeb0ab061a8eaf814d893e3"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "51cba805703620f9ccafb95c527ac73f6a2a1d668f918d916a07100d955e35aa"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "পরিশোধে জন্য",
+          "after": "পরিশোধের জন্য",
+          "occurrences": 1,
+          "reason": "Restore missing র before জন্য; minimal typographical correction only."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:25:48.514Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "55edf2161774bb9412d856832b65388530ad98a6f3fd6dac79af43fd62a1598e",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, illustration caption and all nine paragraphs, including full re-read of paragraphs 4 and 5 after output truncation. Restored missing র in পরিশোধের জন্য only. Preserved word choices including অকর্মক, quotations, names, numbers and claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T08:31:18.364917+00:00",
+        "method": "Opened publisher page and inspected article headline, byline, online প্রকাশ header and identifiable opening text; HTTP status alone not used.",
+        "url": "https://sangbad.net/news/3164/",
+        "publisherTitle": "রাজনীতি নয়, অর্থনীতিই গুরুত্বপূর্ণ",
+        "publisherDateLabel": "২৫ এপ্রিল ২০২৬, ০৭:৫৫ পিএম",
+        "catalogDate": "2026-04-25",
+        "publication": "সংবাদ",
+        "unknowns": [
+          "Print date not independently verified or inferred."
+        ],
+        "scope": "Online identity and date only; publisher editing not imported into owner manuscript."
       }
     },
     {
@@ -3017,16 +3090,83 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "c14a589420cec551c0b94224e51a965fbf9adc5e08f3a224cb27601b73014d82"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "18fbb384a8402036602ffd9f6d0bbdbf9f445446556e3526530c88c2f4154760"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "92f0e468a1ede1d8ce860115a2de6d00ea0b9d489000ef061e3b5daffc6d1d75"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "a44c065fdd16c9571c99b550df72ced0df7846d59367954556575214119328bd"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "f8f890763c3b43c3a122c6d6b12a8077eda6117664b944de8a6b4c83f89af966"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "ebc2d6bf41fffae30fce379fba66a4d3f995a1d944c06b86c89003cf9dd253f8"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "62ff2f38f7363080c41d1768017068b5adc904681f3a66f0f30a544ba8dfb4a7"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "aa2516d70e7adf7b2b5b956956eaa950e0efe8881b9604925a7788630d3002b8"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "d4b84957e8875edfdd6d3ede4aebf214ae61b7361a833e48ee7ca9c92187bd8c"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "শুধু কী তাই,",
+          "after": "শুধু কি তাই,",
+          "occurrences": 1,
+          "reason": "Yes/no interrogative particle কি in the rhetorical question; preserve surrounding words."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "উপদেষ্টা হওয়ার আর তাদের খুঁজে পাননি",
+          "after": "উপদেষ্টা হওয়ার পর আর তাদের খুঁজে পাননি",
+          "occurrences": 1,
+          "reason": "Owner explicitly confirmed restoring omitted পর on 2026-12-11."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:28:52.138Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "9331714ddd227ab809e1b955a50f7f7c99940a63169f23920c9a88c3d13d2777",
+        "captionSha256": "ede83c23fd1363b03c68805fb0ce42958666581503f83bb6eda8783ceaea686e",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs. Corrected question-particle কি and restored omitted পর with explicit owner confirmation. Preserved dialect quotation, proper names, dates and all claims."
+        ]
       }
     },
     {
@@ -3036,19 +3176,88 @@
       "url": "https://zeauddinahmed.com/articles/2026-04-18-dhormer-name-sohingshota-kothay-amader-shimarekha",
       "baselineTextSha256": "200ad9be4c3950ea46b8196eab52016bc6773a9c93c058680af91a8e2c0da7f9",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "c243c9ea71f00b421ccaa257660d0367662f18bc74aff71ce47638041157f4dd"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "dc517c72f8a8d534445666182683c56ce814367bb31722fdf6b81b5eb3d964c5"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "765387817cbf8561c2e038a1059085fe9f16416a8edfb5222f4cdd1c7ca3ef86"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "1f9ebe00566596bbd1b853b7c44606af5f9279e77836dfc8d7d71764b381e97c"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "16b46dfb176441a886fb462d5045a3b851d51a5d9044cc8221d605117c3d4f73"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "714570542f1db0d0ff7903df6824d45b68c57e001ac3af74b4fef568f39844a3"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "1f1284a8c478400e20910190530dd635a08b5c61d77fe093ec962f87f9139402"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "8a62f867e82c8acbef68e1ed3780749fb2f097af57a5e0c8bb7dbee1f00de6eb"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "আগুনে পুড়ে হত্যা করা হয়েছিল",
+          "after": "আগুনে পুড়িয়ে হত্যা করা হয়েছিল",
+          "occurrences": 1,
+          "reason": "Restore omitted causative letters in পুড়িয়ে before হত্যা করা হয়েছিল; no change to the account or meaning."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:26:54.933Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "dc072a559fec4e14792f4c3ad03e08d010038e261f9f2c705f378e968db87d5d",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eight paragraphs. Restored omitted letters in পুড়িয়ে before হত্যা only. Preserved proper names, older forms, quoted verse and all numerical, religious, historical and political claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T08:31:18.364934+00:00",
+        "method": "Opened publisher page and inspected article headline, byline, online প্রকাশ header and identifiable opening text; HTTP status alone not used.",
+        "url": "https://sangbad.net/news/2635/",
+        "publisherTitle": "ধর্মের নামে সহিংসতা: কোথায় আমাদের সীমারেখা?",
+        "publisherDateLabel": "১৮ এপ্রিল ২০২৬, ০৫:২৯ পিএম",
+        "catalogDate": "2026-04-18",
+        "publication": "সংবাদ",
+        "unknowns": [
+          "Print date not independently verified or inferred."
+        ],
+        "scope": "Online identity and date only; publisher editing not imported into owner manuscript."
       }
     },
     {
@@ -3058,12 +3267,53 @@
       "url": "https://zeauddinahmed.com/articles/2026-04-09-hame-shishu-mrittur-jonno-dayi-ontorborti-shorkarer-dayittogyanhinota",
       "baselineTextSha256": "18427d5d4b9143aaf58758e7829923c83149f8f339f97043bcddfbe86a09e1ab",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-no-change",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "034bb1aa2bd663e939b2ef4ddf7a8bbab6327399c8836b78572dcd6b59b8a9b4"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "e22a8a0aa5f12aad65668894e1ea2f663d6813adb736e93abf23ab2ce9f2153b"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "4dad753ad15605ab3489e1eae86ee07ac8701b58416838d862a9023596a4f31f"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "158e79285943ba3af7b1057d8f645fdcc067bfe30a00e3705637e365d48d9727"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "f3b43c5caca3d6bb6c7cba2f2e9d7a971926595037eb3af572d1b8dd43a371a6"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "9ee54a257a2b91bb8ebc1862306085bc08a0153df8f016a981fa63bea6e74a30"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "081fb125ab434779d34b9c5ce50499f662583d5e0b1fe2fc4a7fc16d9f885ebf"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "d63b6c6c1a4ee56939f01ad9a7daef35ab3d6b61b2c65fe239ccac2c0b591b50"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "90cab1681e221cfa8519c9101f1979e0fce71124990e10aecdcc168d9f2ac056"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "dc17f212949fac685182f87d02aa6f692a2c8d0c3bf5e6526e5f4154e16a6fcb"
+        }
+      ],
       "changes": [],
       "unresolved": [],
       "seoEvidence": {
@@ -3071,6 +3321,44 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:27:31.111Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "a7338e3c72116ed9bfe9d2c9546e3133b931f2dcc08d4cae01a4e0c05dceef2b",
+        "captionSha256": "ede83c23fd1363b03c68805fb0ce42958666581503f83bb6eda8783ceaea686e",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all ten paragraphs. Dictionary confirms ধনুষ্টংকার and যোগান as accepted variants. Preserved names, medical terms, quotations, numbers and all health/political claims; this is not a medical fact review. No definite spelling/punctuation correction."
+        ]
+      },
+      "editorialReferences": [
+        {
+          "url": "https://accessibledictionary.gov.bd/bengali-to-bengali/?alp=%E0%A6%A7",
+          "supports": "ধনুষ্টঙ্কার and ধনুষ্টংকার both attested."
+        },
+        {
+          "url": "https://accessibledictionary.gov.bd/inc/inc_bn_bn.php?alp=%E0%A6%9C&page=36",
+          "supports": "জোগান and যোগান both attested."
+        }
+      ],
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T08:31:18.364938+00:00",
+        "method": "Opened publisher page and inspected article headline, byline, online প্রকাশ header and identifiable opening text; HTTP status alone not used.",
+        "url": "https://www.chaarcha.com/thoughts/chgktm3eamzd",
+        "publisherTitle": "হামে শিশু মৃত্যুর জন্য দায়ী অন্তর্বর্তী সরকারের দায়িত্বজ্ঞানহীনতা",
+        "publisherDateLabel": "০৯ এপ্রিল ২০২৬, ১৩:৪৩",
+        "catalogDate": "2026-04-09",
+        "publication": "চরচা",
+        "unknowns": [
+          "Print date not independently verified or inferred."
+        ],
+        "scope": "Online identity and date only; publisher editing not imported into owner manuscript."
       }
     },
     {
@@ -3083,9 +3371,50 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "519b8355754b6faca7527026901fa8f958f6d8d74bd5541ccbe337cf99a6ef2e"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "7a091d3447683b5d99575279ba319fb26840e749522a2de0c3268b7ad6cec1f8"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "847d5ae7158039e708cf52fa7ef44d99e1f7625e39f54bc64bf49aa858eb544e"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "d22827d586e0e2d1582cb677e9cbd6ae6352b08b02f9e0664574480a869e7438"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "a25dd08f01bef53f39f4e28f26b62158f74042cb2d562da2bf9746fb824da312"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "ce410ef9cbda2a2e0e3d474d3d42e770ea5b09fc63490be42e771bbe18ddf25a"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "23c39f92eb759a1cf36c3f80095102e47aab89bd1aece1f6306878bc2041aa97"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "a6d4bc2ea15b133b65d611c24fd4d28150eb668bc762878f3e357e44bb946ae1"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "6e698908edc6d5664be7c540a43e04580fe3a2e070b0eb47f7ee609759d039e9"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "efdbcdcb15f9a129f7acfc721387b4631ea67d78837578f56eea8f5a1da0b08b"
+        }
+      ],
       "changes": [],
       "unresolved": [],
       "seoEvidence": {
@@ -3093,6 +3422,21 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:27:31.532Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "1fdbdf2640d37898accfd7dd9742ab151e3fb01f81a8aee7ad8412cdca2eaf06",
+        "captionSha256": "ede83c23fd1363b03c68805fb0ce42958666581503f83bb6eda8783ceaea686e",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all ten paragraphs, including continuation paragraphs 8 and 10. No definite spelling/punctuation correction. Preserved paragraph boundaries, names, quantities, claims, accepted older forms and wording."
+        ]
       }
     },
     {
@@ -3102,19 +3446,105 @@
       "url": "https://zeauddinahmed.com/articles/2026-04-04-jalani-shongkoter-cheye-boro-shongkot-asthahinota",
       "baselineTextSha256": "abc4c2a70f3fecebf84df16fb0927676594c2d2aecb2e1d734b028d0e6231263",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "2dcbbb7b476ea41fcdc493c7b5e07ed610cf85480ae971bfbd5bd2a1e3f98c9a"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "dca600e861ea92fdfee3f3172ac760459ad9f3f7e1c8bff5f6431409f66ca5a5"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "1079fe3782cc2b529b27ea24dd78f672647c7fdc2e8f7c051b53b215f013c409"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "b04e16e7cd530d621fbd3e7a6d1e83a5b6d8f1eefb6777893fcf683ad75b6eb4"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "9360b6ad2cf75f947b1be5c0ae47b6b5ff3a5a3ec70d194ecf81ed2e22e654b1"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "f4c7351884bc10881931e19874237cc3c3956bc31343b9144da420e85c5a4935"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "35c81d3d69056bb7039eaa3a9dd980e43d70fe8726e898baed5a2d9df23198be"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "bf465567d3aba2b75d179ab6945ed89120da38fae229fbaf2d1856232fd223e6"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "আলোচনা একই প্রক্রিয়া",
+          "after": "আলোচনার একই প্রক্রিয়া",
+          "occurrences": 1,
+          "reason": "Restore missing র in the noun form before একই প্রক্রিয়া; preserve meaning."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "নেতিবাচক প্রবৃদ্ধি মধ্যেও",
+          "after": "নেতিবাচক প্রবৃদ্ধির মধ্যেও",
+          "occurrences": 1,
+          "reason": "Restore missing র before মধ্যেও; numbers and meaning unchanged."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "editorialReferences": [
+        {
+          "url": "https://cafoimed.gov.bd/wp-content/uploads/2024/03/অপারেশনাল-ইউনিট-অনুযায়ী.pdf#page=58",
+          "supports": "Government institutional chart lists Coscor / কসকর, code 17052708. Preserve কসকরের."
+        },
+        {
+          "url": "https://wrap.warwick.ac.uk/id/eprint/108768/1/WRAP_Theses_Masudul_1991.pdf#page=61",
+          "supports": "Historical study identifies Consumer Supplies Corporation (COSCOR). Does not validate unrelated claims."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:28:51.771Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "f90397cfbff04a0ebad08808735da529c77cc8d990d3304e4c5b8a09a907b584",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eight paragraphs. Restored two omitted র letters only. Verified কসকর as an attested institution and preserved কসকরের. Preserved surname variants, numbers, wording and all claims; no factual substitution."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T08:31:18.364941+00:00",
+        "method": "Opened publisher page and inspected article headline, byline, online প্রকাশ header and identifiable opening text; HTTP status alone not used.",
+        "url": "https://sangbad.net/news/1574/",
+        "publisherTitle": "জ্বালানি সংকটের চেয়ে বড় সংকট আস্থাহীনতা",
+        "publisherDateLabel": "৪ এপ্রিল ২০২৬, ০৭:২১ পিএম",
+        "catalogDate": "2026-04-04",
+        "publication": "সংবাদ",
+        "unknowns": [
+          "Print date not independently verified or inferred."
+        ],
+        "scope": "Online identity and date only; publisher editing not imported into owner manuscript."
       }
     },
     {
@@ -3124,19 +3554,104 @@
       "url": "https://zeauddinahmed.com/articles/2026-03-15-modhyoprachchye-shoktir-rajniti",
       "baselineTextSha256": "0d4c561999fd29df78c864e89ecad494349e5c3b8385595a69cb2e3f13c56def",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "5ee55082af1dbfb445200431fa379ed0b305cc476ae4ca5e4ee3e222d3d764fd"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "29250b60d6d2c63b0184f55926f2d13c36f75421d8d7d83a6cb458757ee31b38"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "a239b4d096d4698c07ba7763dd9c561704b6597f39436e8f12ccee16933fe363"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "46ddc6cbfaeb78cffafb8d9f3106a6babd3629e4e4a4c0ea615f2c9b4d7dc880"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "ff8916fa88653e1c9869ed0a16705cb1be624fd37a18c97226f37ea988a82c3b"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "37ae1a5d58f2d3c778cdf3f452f20ed9b035a86538ea77af86868d575db81b9b"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "4b0f5d165d46e1d96e85dbbea1a62b37cb0023513d2574f062366efed1d21bc4"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বশির আল আসাদ",
+          "after": "বাশার আল আসাদ",
+          "occurrences": 1,
+          "reason": "Correct established Bengali spelling of the Syrian public figure Bashar al-Assad in the clearly identified context; no claim changed."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বশির আল আসাদ",
+          "after": "বাশার আল আসাদ",
+          "occurrences": 1,
+          "reason": "Correct established Bengali spelling of the Syrian public figure Bashar al-Assad in the clearly identified context; no claim changed."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "রক্ষার পাওয়ার",
+          "after": "রক্ষা পাওয়ার",
+          "occurrences": 1,
+          "reason": "Remove stray র before পাওয়ার; minimal typographical correction."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "editorialReferences": [
+        {
+          "url": "https://bangla.bdnews24.com/world/bd4f4419e28e",
+          "supports": "Bengali given-name spelling বাশার for Bashar al-Assad. No political/history claim imported."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:29:45.460Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "6a8429d991b32a64b504e61d641019f55903fa8cb0e1267a5dc91bdd7b8ed8af",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all seven paragraphs. Corrected two occurrences of the identifiable public-figure name বাশার and removed stray র before পাওয়ার. Preserved quotations, numbers, other names and all substantive claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T08:31:18.364943+00:00",
+        "method": "Opened publisher page and inspected article headline, byline, online প্রকাশ header and identifiable opening text; HTTP status alone not used.",
+        "url": "https://sangbad.net/news/448/",
+        "publisherTitle": "মধ্যপ্রাচ্যে শক্তির রাজনীতি: প্রযুক্তি, ক্ষমতা ও মুসলিম বিশ্বের সংকট",
+        "publisherDateLabel": "১৫ মার্চ ২০২৬, ০৪:৪৭ পিএম",
+        "catalogDate": "2026-03-15",
+        "publication": "সংবাদ",
+        "unknowns": [
+          "Print date not independently verified or inferred."
+        ],
+        "scope": "Online identity and date only; publisher editing not imported into owner manuscript."
       }
     },
     {
@@ -8146,7 +8661,13 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
-      }
+      },
+      "editorialReferences": [
+        {
+          "url": "https://cafoimed.gov.bd/wp-content/uploads/2024/03/অপারেশনাল-ইউনিট-অনুযায়ী.pdf#page=58",
+          "supports": "Resolves earlier word-existence question only: কসকর is a real institutional name (Coscor), code 17052708; preserve কসকরের. Full article proofreading is still pending."
+        }
+      ]
     },
     {
       "number": 275,

@@ -88,5 +88,78 @@
       "occurrences": 1,
       "reason": "Remove stray vowel sign before থেকে; preserve year and wording."
     }
+  ],
+  "2026-04-25-rajniti-noy-orthoniti-guruttopurno": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "পরিশোধে জন্য",
+      "after": "পরিশোধের জন্য",
+      "occurrences": 1,
+      "reason": "Restore missing র before জন্য; minimal typographical correction only."
+    }
+  ],
+  "2026-04-21-bharot-birodhitar-rajniti": [
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "শুধু কী তাই,",
+      "after": "শুধু কি তাই,",
+      "occurrences": 1,
+      "reason": "Yes/no interrogative particle কি in the rhetorical question; preserve surrounding words."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "উপদেষ্টা হওয়ার আর তাদের খুঁজে পাননি",
+      "after": "উপদেষ্টা হওয়ার পর আর তাদের খুঁজে পাননি",
+      "occurrences": 1,
+      "reason": "Owner explicitly confirmed restoring omitted পর on 2026-12-11."
+    }
+  ],
+  "2026-04-18-dhormer-name-sohingshota-kothay-amader-shimarekha": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "আগুনে পুড়ে হত্যা করা হয়েছিল",
+      "after": "আগুনে পুড়িয়ে হত্যা করা হয়েছিল",
+      "occurrences": 1,
+      "reason": "Restore omitted causative letters in পুড়িয়ে before হত্যা করা হয়েছিল; no change to the account or meaning."
+    }
+  ],
+  "2026-04-04-jalani-shongkoter-cheye-boro-shongkot-asthahinota": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "আলোচনা একই প্রক্রিয়া",
+      "after": "আলোচনার একই প্রক্রিয়া",
+      "occurrences": 1,
+      "reason": "Restore missing র in the noun form before একই প্রক্রিয়া; preserve meaning."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "নেতিবাচক প্রবৃদ্ধি মধ্যেও",
+      "after": "নেতিবাচক প্রবৃদ্ধির মধ্যেও",
+      "occurrences": 1,
+      "reason": "Restore missing র before মধ্যেও; numbers and meaning unchanged."
+    }
+  ],
+  "2026-03-15-modhyoprachchye-shoktir-rajniti": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "বশির আল আসাদ",
+      "after": "বাশার আল আসাদ",
+      "occurrences": 1,
+      "reason": "Correct established Bengali spelling of the Syrian public figure Bashar al-Assad in the clearly identified context; no claim changed."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বশির আল আসাদ",
+      "after": "বাশার আল আসাদ",
+      "occurrences": 1,
+      "reason": "Correct established Bengali spelling of the Syrian public figure Bashar al-Assad in the clearly identified context; no claim changed."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "রক্ষার পাওয়ার",
+      "after": "রক্ষা পাওয়ার",
+      "occurrences": 1,
+      "reason": "Remove stray র before পাওয়ার; minimal typographical correction."
+    }
   ]
 }

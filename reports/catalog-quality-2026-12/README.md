@@ -68,3 +68,9 @@ Owner confirmed changing “হারামও হাল হয়” to “হা�
 The working ledger reports identity, dates/provenance, source availability and technical SEO separately. Completion now requires every track, including source availability, as well as a fresh complete paragraph-level read of every canonical article. A preserved publisher capture can support historical identity/date evidence without proving current network availability. Temporary tool errors and timeouts are not labeled as publisher deletion or access blocking.
 
 `reconsidered-corrections.json` preserves withdrawn editorial decisions. The apostrophe removal in the 12 July 2026 article is withdrawn: the mark can indicate an omitted letter, so restoration retains the original punctuation instead of treating an accepted older convention as an error. New copy edits remain exact-source guarded in `corrections.json`.
+
+## Resolved lexical question: কসকর
+
+Government classification chart page 58 lists institutional code 17052708 as Coscor / কসকর. A historical study identifies Consumer Supplies Corporation (COSCOR). Preserve কসকরের in both `2026-04-04-jalani-shongkoter-cheye-boro-shongkot-asthahinota` and `2021-10-17-hay-hay-kompanir-fand`; it is not an unrecognized word to substitute with টিসিবির. The latter entry still needs its full fresh paragraph-level review. References are retained with the relevant ledger rows; this lexical evidence does not certify factual claims about the institution.
+
+The owner confirmed restoring the omitted পর in `2026-04-21-bharot-birodhitar-rajniti`. Its exact before/after wording is recorded in `corrections.json`.
