@@ -1,0 +1,134 @@
+{
+  "version": 170,
+  "sourceCommit": "87c659c77595da00743c78b286efd767945b2d98",
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2023-02-18-bir-muktijoddhader-smorone": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "মুক্তিযোদ্ধা কূটনৈতিক মহিউদ্দিন",
+        "after": "মুক্তিযোদ্ধা কূটনীতিক মহিউদ্দিন",
+        "occurrences": 1,
+        "reason": "Use person noun কূটনীতিক; preserve owner-confirmed family name."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "পেশীশক্তি",
+        "after": "পেশিশক্তি",
+        "occurrences": 1,
+        "reason": "Correct short vowel in পেশি."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "হাফেজ উদ্দিন",
+        "after": "হাফিজ উদ্দিন",
+        "occurrences": 3,
+        "reason": "Use attested public figure name spelling; retain surname."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "মুক্তিযুদ্ধকে সংঘটিত করেছিলেন",
+        "after": "মুক্তিযুদ্ধকে সংগঠিত করেছিলেন",
+        "occurrences": 1,
+        "reason": "Correct confusable spelling for organizing the liberation effort."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "আলাপের বর্ণনা দিয়েছে",
+        "after": "আলাপের বর্ণনা দিয়েছেন",
+        "occurrences": 1,
+        "reason": "Restore honorific verb ending matching তিনি."
+      }
+    ],
+    "2023-02-11-guzob-thekano-jacche-na-keno": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "লেখা অপাঙ্তেয় হয়ে",
+        "after": "লেখা অপাঙ্ক্তেয় হয়ে",
+        "occurrences": 1,
+        "reason": "Correct consonant cluster in অপাঙ্ক্তেয়."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "কোন সাংসদে এভাবে",
+        "after": "কোন সাংসদের এভাবে",
+        "occurrences": 1,
+        "reason": "Restore missing possessive ending before nominal clause."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "জেহাদি হয়ে উঠে",
+        "after": "জেহাদি হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      }
+    ],
+    "2023-02-10-biporjoyer-mukhomukhi-pakistaner-orthoniti": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "এতদসত্ত্বেও",
+        "after": "এতৎসত্ত্বেও",
+        "occurrences": 1,
+        "reason": "Correct sandhi consonant spelling."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "দুর্নীতির অভিযোগ উঠে,",
+        "after": "দুর্নীতির অভিযোগ ওঠে,",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel; retain narrative tense."
+      }
+    ]
+  },
+  "correctedOccurrences": 12,
+  "liveSeoEvidence": "live-checkpoint-170.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 151,
+    "corrected": 107,
+    "reviewedParagraphs": 1319,
+    "remaining": 349,
+    "tracks": {
+      "identity": {
+        "verified": 81,
+        "remaining": 419
+      },
+      "datesAndProvenance": {
+        "verified": 80,
+        "remaining": 420
+      },
+      "sourceAvailability": {
+        "verified": 137,
+        "remaining": 363
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "All field-specific forward/reverse occurrence guards passed. Full build and all 65 tests passed. Primary dates publications slugs and quotations unchanged. Initial live substring-absence assertion falsely flagged দিয়েছে inside corrected দিয়েছেন. Replaced that observation with full expected-paragraph comparison across all edited fields; all passed without source change or redeployment. No content failure found.",
+  "provenance": "Read columns 175-177 completely (11,10,8 paragraphs). Columns 176 and 177 completed. Column 175 retains final তথ্যের সাক্ষাৎ wording pending owner, not counted complete. Corrected attested public figure first name হাফিজ while preserving surname and all family or private names; government dictionary confirms আভাষণ so essay title preserved. Exact source searches found no matching publisher for 175 and 176; Deshkal 177 URL unavailable and direct HTTP 403. Identity/date tracks remain pending. All quoted religious text attributed allegations historical claims prices policy details memoir titles transliteration variants and existing owner spellings preserved. Two earlier explicit date/edition issues remain owner-dependent.",
+  "warnings": [
+    "GitHub reports actions/checkout@v4 and actions/setup-node@v4 use deprecated Node.js 20 metadata; runner forces Node.js 24 and validation succeeded. Action major-version upgrade deferred to infrastructure work."
+  ],
+  "githubCommit": "1cce7ca7e6fe375e3514002bbebfc13445dfc0d8",
+  "deploymentId": "appgdep_6b1bfbcae694819190d754691725de19",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "d7cc8636a3660df47461f4ed8c0993ba4f9a155ef89109acb79c480cf6b98c06",
+  "smoke": "All 500 article routes/images, catalog/search revisions, security headers, search, feed and anonymous private endpoint denial passed. Ten correction rules / twelve occurrences verified by matching complete expected live paragraphs and rejecting original paragraphs.",
+  "verifiedAt": "2026-12-11T13:36:07.588553+00:00",
+  "githubValidation": {
+    "runId": 48793257489,
+    "conclusion": "success"
+  }
+}
