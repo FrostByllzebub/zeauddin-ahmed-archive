@@ -7344,10 +7344,24 @@
           "field": "authorNote",
           "issue": "Existing source note discusses a different headline, মানুষ মূল্যস্ফীতি থেকে রক্ষা পাবে কীভাবে. It cannot support this article identity/date.",
           "owner": "archive editorial maintainer",
-          "status": "unresolved",
-          "action": "Keep frozen source history; investigate original intake and correct current provenance separately. Do not use this note to certify this article."
+          "status": "resolved",
+          "action": "Keep frozen source history; investigate original intake and correct current provenance separately. Do not use this note to certify this article.",
+          "resolution": {
+            "resolvedAt": "2026-12-11T11:34:57.982295+00:00",
+            "record": "provenance-reconciliations.json",
+            "method": "Exact-source guarded current-note/category overlay; original intake preserved. Covered by source-field drift, immutable-input and primary-date preservation tests.",
+            "scope": "Resolves the recorded note/category discrepancy only; any independent identity/date/source unknowns remain as documented in the ledger."
+          }
         }
-      ]
+      ],
+      "provenanceReconciliationEvidence": {
+        "record": "provenance-reconciliations.json",
+        "fields": [
+          "authorNote"
+        ],
+        "historicalIntakePreserved": true,
+        "primaryDateUnchanged": true
+      }
     },
     {
       "number": 83,
@@ -8003,16 +8017,28 @@
         {
           "field": "authorNote",
           "issue": "Existing note discusses 14 June Facebook card titled নোট, unrelated to this May reform article.",
-          "status": "unresolved",
+          "status": "resolved",
           "owner": "archive editorial maintainer",
-          "action": "Preserve frozen intake; investigate history and correct current provenance separately."
+          "action": "Preserve frozen intake; investigate history and correct current provenance separately.",
+          "resolution": {
+            "resolvedAt": "2026-12-11T11:34:57.982331+00:00",
+            "record": "provenance-reconciliations.json",
+            "method": "Exact-source guarded current-note/category overlay; original intake preserved. Covered by source-field drift, immutable-input and primary-date preservation tests.",
+            "scope": "Resolves the recorded note/category discrepancy only; any independent identity/date/source unknowns remain as documented in the ledger."
+          }
         },
         {
           "field": "section",
           "issue": "Archive section অর্থনীতি differs from publisher category দেশ ও রাজনীতি.",
-          "status": "unresolved",
+          "status": "resolved",
           "owner": "archive editorial maintainer",
-          "action": "Check whether archive taxonomy is intentional before changing category."
+          "action": "Check whether archive taxonomy is intentional before changing category.",
+          "resolution": {
+            "resolvedAt": "2026-12-11T11:34:57.982337+00:00",
+            "record": "provenance-reconciliations.json",
+            "method": "Exact-source guarded current-note/category overlay; original intake preserved. Covered by source-field drift, immutable-input and primary-date preservation tests.",
+            "scope": "Resolves the recorded note/category discrepancy only; any independent identity/date/source unknowns remain as documented in the ledger."
+          }
         }
       ],
       "proofreadingEvidence": {
@@ -8029,6 +8055,15 @@
         "notes": [
           "Read title, caption and all eight paragraphs. Corrected duplicated start phrase and two verb vowels. Preserved quotations, names and factual claims; publisher cuts not imported."
         ]
+      },
+      "provenanceReconciliationEvidence": {
+        "record": "provenance-reconciliations.json",
+        "fields": [
+          "section",
+          "authorNote"
+        ],
+        "historicalIntakePreserved": true,
+        "primaryDateUnchanged": true
       }
     },
     {
@@ -8214,9 +8249,15 @@
         {
           "field": "authorNote",
           "issue": "Historical note names a different secondary headline and retains 27 April date while current catalog online date is 26 April. Fresh publisher headline is ‘নাকচের সংস্কৃতি’ থেকে বাংলাদেশ কবে বেরিয়ে আসবে dated 28 April.",
-          "status": "unresolved",
+          "status": "resolved",
           "owner": "archive editorial maintainer",
-          "action": "Review date reconciliation history and use guarded current-note correction; preserve immutable intake."
+          "action": "Review date reconciliation history and use guarded current-note correction; preserve immutable intake.",
+          "resolution": {
+            "resolvedAt": "2026-12-11T11:34:57.982343+00:00",
+            "record": "provenance-reconciliations.json",
+            "method": "Exact-source guarded current-note/category overlay; original intake preserved. Covered by source-field drift, immutable-input and primary-date preservation tests.",
+            "scope": "Resolves the recorded note/category discrepancy only; any independent identity/date/source unknowns remain as documented in the ledger."
+          }
         }
       ],
       "proofreadingEvidence": {
@@ -8233,6 +8274,14 @@
         "notes": [
           "Read title, caption and all eleven paragraphs in previous continuation, with durable scratch evidence; checked candidate contexts and secondary publisher page now. Corrected apostrophe, missing locative vowel and mistyped অভিহিত only. Preserved all factual inconsistencies, names and claims."
         ]
+      },
+      "provenanceReconciliationEvidence": {
+        "record": "provenance-reconciliations.json",
+        "fields": [
+          "authorNote"
+        ],
+        "historicalIntakePreserved": true,
+        "primaryDateUnchanged": true
       }
     },
     {
@@ -9151,9 +9200,15 @@
         {
           "field": "authorNote",
           "issue": "Existing secondary publication headline differs from freshly retrieved live publisher headline.",
-          "status": "unresolved",
+          "status": "resolved",
           "owner": "archive editorial maintainer",
-          "action": "Preserve frozen intake and record current publisher headline through guarded provenance overlay."
+          "action": "Preserve frozen intake and record current publisher headline through guarded provenance overlay.",
+          "resolution": {
+            "resolvedAt": "2026-12-11T11:34:57.982353+00:00",
+            "record": "provenance-reconciliations.json",
+            "method": "Exact-source guarded current-note/category overlay; original intake preserved. Covered by source-field drift, immutable-input and primary-date preservation tests.",
+            "scope": "Resolves the recorded note/category discrepancy only; any independent identity/date/source unknowns remain as documented in the ledger."
+          }
         }
       ],
       "proofreadingEvidence": {
@@ -9170,6 +9225,14 @@
         "notes": [
           "Read title, caption and all nine paragraphs. Corrected progressive verb and corrupted খোঁয়াড়ে using matching publisher sentence. Preserved quotations, names, figures and political claims."
         ]
+      },
+      "provenanceReconciliationEvidence": {
+        "record": "provenance-reconciliations.json",
+        "fields": [
+          "authorNote"
+        ],
+        "historicalIntakePreserved": true,
+        "primaryDateUnchanged": true
       }
     },
     {
@@ -10417,9 +10480,15 @@
         {
           "field": "authorNote",
           "issue": "Existing note gives a different secondary headline and labels UTC date 11 October without local-date distinction; live timestamp is 12 October in Bangladesh.",
-          "status": "unresolved",
+          "status": "resolved",
           "owner": "archive editorial maintainer",
-          "action": "Preserve frozen intake; record current publisher headline and timezone-aware date through guarded current provenance overlay."
+          "action": "Preserve frozen intake; record current publisher headline and timezone-aware date through guarded current provenance overlay.",
+          "resolution": {
+            "resolvedAt": "2026-12-11T11:34:57.982360+00:00",
+            "record": "provenance-reconciliations.json",
+            "method": "Exact-source guarded current-note/category overlay; original intake preserved. Covered by source-field drift, immutable-input and primary-date preservation tests.",
+            "scope": "Resolves the recorded note/category discrepancy only; any independent identity/date/source unknowns remain as documented in the ledger."
+          }
         }
       ],
       "proofreadingEvidence": {
@@ -10436,6 +10505,14 @@
         "notes": [
           "Read title, caption and all twelve paragraphs; reread paragraph 7 after output truncation. Corrected two malformed possessive endings only. Existing owner-author spelling correction retained. Preserved paragraph boundaries, names, accepted variants, numerical and economic claims."
         ]
+      },
+      "provenanceReconciliationEvidence": {
+        "record": "provenance-reconciliations.json",
+        "fields": [
+          "authorNote"
+        ],
+        "historicalIntakePreserved": true,
+        "primaryDateUnchanged": true
       }
     },
     {
@@ -10765,9 +10842,15 @@
         {
           "field": "authorNote",
           "issue": "Existing authorNote says no safe original URL found, while originalUrl now links a matching secondary edition. Preserve history; reconcile current provenance separately.",
-          "status": "unresolved",
+          "status": "resolved",
           "owner": "archive editorial maintainer",
-          "action": "Preserve intake history and reconcile current source note with verified secondary edition via guarded overlay."
+          "action": "Preserve intake history and reconcile current source note with verified secondary edition via guarded overlay.",
+          "resolution": {
+            "resolvedAt": "2026-12-11T11:34:57.982365+00:00",
+            "record": "provenance-reconciliations.json",
+            "method": "Exact-source guarded current-note/category overlay; original intake preserved. Covered by source-field drift, immutable-input and primary-date preservation tests.",
+            "scope": "Resolves the recorded note/category discrepancy only; any independent identity/date/source unknowns remain as documented in the ledger."
+          }
         }
       ],
       "proofreadingEvidence": {
@@ -10784,6 +10867,14 @@
         "notes": [
           "Read title, caption and all ten paragraphs during preceding continuation with durable evidence. Verified spelling distinction in accessible dictionary. Corrected roof/gathering/untouchable spellings and two verb/case endings only. Preserved names, cyclone reference, literary references, figures and all claims."
         ]
+      },
+      "provenanceReconciliationEvidence": {
+        "record": "provenance-reconciliations.json",
+        "fields": [
+          "authorNote"
+        ],
+        "historicalIntakePreserved": true,
+        "primaryDateUnchanged": true
       }
     },
     {
@@ -11135,9 +11226,15 @@
         {
           "field": "authorNote",
           "issue": "Historical note calls the secondary edition 27 July; freshly retrieved timestamp 2024-07-27T21:18:13.348Z is 28 July Bangladesh.",
-          "status": "unresolved",
+          "status": "resolved",
           "owner": "archive editorial maintainer",
-          "action": "Preserve frozen intake; reconcile current secondary-date note using guarded provenance overlay. Do not replace primary Sangbad date with secondary date."
+          "action": "Preserve frozen intake; reconcile current secondary-date note using guarded provenance overlay. Do not replace primary Sangbad date with secondary date.",
+          "resolution": {
+            "resolvedAt": "2026-12-11T11:34:57.982370+00:00",
+            "record": "provenance-reconciliations.json",
+            "method": "Exact-source guarded current-note/category overlay; original intake preserved. Covered by source-field drift, immutable-input and primary-date preservation tests.",
+            "scope": "Resolves the recorded note/category discrepancy only; any independent identity/date/source unknowns remain as documented in the ledger."
+          }
         }
       ],
       "proofreadingEvidence": {
@@ -11154,6 +11251,14 @@
         "notes": [
           "Read title, caption and all eight paragraphs. Corrected missing possessive ending and conjunctive verb vowel only. Preserved names, quotations, political/legal assertions and figures. Secondary publisher date timezone discrepancy tracked separately from primary date."
         ]
+      },
+      "provenanceReconciliationEvidence": {
+        "record": "provenance-reconciliations.json",
+        "fields": [
+          "authorNote"
+        ],
+        "historicalIntakePreserved": true,
+        "primaryDateUnchanged": true
       }
     },
     {
@@ -11575,8 +11680,14 @@
           "field": "authorNote",
           "issue": "Historical note names a different secondary headline from the freshly retrieved Views Bangladesh headline.",
           "owner": "archive editorial maintainer",
-          "status": "unresolved",
-          "action": "Preserve historical intake and reconcile current publisher headline through guarded provenance overlay. Primary date remains unchanged."
+          "status": "resolved",
+          "action": "Preserve historical intake and reconcile current publisher headline through guarded provenance overlay. Primary date remains unchanged.",
+          "resolution": {
+            "resolvedAt": "2026-12-11T11:34:57.982375+00:00",
+            "record": "provenance-reconciliations.json",
+            "method": "Exact-source guarded current-note/category overlay; original intake preserved. Covered by source-field drift, immutable-input and primary-date preservation tests.",
+            "scope": "Resolves the recorded note/category discrepancy only; any independent identity/date/source unknowns remain as documented in the ledger."
+          }
         }
       ],
       "proofreadingEvidence": {
@@ -11593,6 +11704,14 @@
         "notes": [
           "Read title, caption and all thirteen paragraphs. Corrected one sentence-ending question mark only. Preserved names, allegations, figures and historical assertions. Matching secondary publisher edition checked; primary date remains unchanged and current headline discrepancy tracked."
         ]
+      },
+      "provenanceReconciliationEvidence": {
+        "record": "provenance-reconciliations.json",
+        "fields": [
+          "authorNote"
+        ],
+        "historicalIntakePreserved": true,
+        "primaryDateUnchanged": true
       }
     },
     {
@@ -11887,11 +12006,25 @@
         {
           "field": "authorNote",
           "issue": "Historical secondary title is shortened and 19 May date reflects UTC; current publisher headline is টাকার অবমূল্যায়ন কি জরুরি ছিল, timestamp 2024-05-19T23:08:27.965Z is 20 May Bangladesh.",
-          "status": "unresolved",
+          "status": "resolved",
           "owner": "archive editorial maintainer",
-          "action": "Preserve frozen intake; reconcile current secondary headline and timezone-aware date using guarded overlay. Primary Sangbad 18 May retained."
+          "action": "Preserve frozen intake; reconcile current secondary headline and timezone-aware date using guarded overlay. Primary Sangbad 18 May retained.",
+          "resolution": {
+            "resolvedAt": "2026-12-11T11:34:57.982379+00:00",
+            "record": "provenance-reconciliations.json",
+            "method": "Exact-source guarded current-note/category overlay; original intake preserved. Covered by source-field drift, immutable-input and primary-date preservation tests.",
+            "scope": "Resolves the recorded note/category discrepancy only; any independent identity/date/source unknowns remain as documented in the ledger."
+          }
         }
-      ]
+      ],
+      "provenanceReconciliationEvidence": {
+        "record": "provenance-reconciliations.json",
+        "fields": [
+          "authorNote"
+        ],
+        "historicalIntakePreserved": true,
+        "primaryDateUnchanged": true
+      }
     },
     {
       "number": 126,
@@ -12081,10 +12214,24 @@
           "field": "authorNote",
           "issue": "Historical note names a different secondary headline from current publisher headline বাংলাদেশের নাক কেটে ভারতের যাত্রাভঙ্গ করা সম্ভব না.",
           "owner": "archive editorial maintainer",
-          "status": "unresolved",
-          "action": "Preserve frozen intake and reconcile current secondary headline through guarded overlay. Primary date unchanged."
+          "status": "resolved",
+          "action": "Preserve frozen intake and reconcile current secondary headline through guarded overlay. Primary date unchanged.",
+          "resolution": {
+            "resolvedAt": "2026-12-11T11:34:57.982383+00:00",
+            "record": "provenance-reconciliations.json",
+            "method": "Exact-source guarded current-note/category overlay; original intake preserved. Covered by source-field drift, immutable-input and primary-date preservation tests.",
+            "scope": "Resolves the recorded note/category discrepancy only; any independent identity/date/source unknowns remain as documented in the ledger."
+          }
         }
-      ]
+      ],
+      "provenanceReconciliationEvidence": {
+        "record": "provenance-reconciliations.json",
+        "fields": [
+          "authorNote"
+        ],
+        "historicalIntakePreserved": true,
+        "primaryDateUnchanged": true
+      }
     },
     {
       "number": 128,
@@ -12295,11 +12442,25 @@
         {
           "field": "authorNote",
           "issue": "Historical note records source as unresolved; matching secondary publisher edition is now recovered.",
-          "status": "unresolved",
+          "status": "resolved",
           "owner": "archive editorial maintainer",
-          "action": "Preserve historical intake and reconcile current note with newly recovered secondary source through guarded overlay. Do not replace primary attribution."
+          "action": "Preserve historical intake and reconcile current note with newly recovered secondary source through guarded overlay. Do not replace primary attribution.",
+          "resolution": {
+            "resolvedAt": "2026-12-11T11:34:57.982388+00:00",
+            "record": "provenance-reconciliations.json",
+            "method": "Exact-source guarded current-note/category overlay; original intake preserved. Covered by source-field drift, immutable-input and primary-date preservation tests.",
+            "scope": "Resolves the recorded note/category discrepancy only; any independent identity/date/source unknowns remain as documented in the ledger."
+          }
         }
-      ]
+      ],
+      "provenanceReconciliationEvidence": {
+        "record": "provenance-reconciliations.json",
+        "fields": [
+          "authorNote"
+        ],
+        "historicalIntakePreserved": true,
+        "primaryDateUnchanged": true
+      }
     },
     {
       "number": 130,
@@ -12426,11 +12587,25 @@
         {
           "field": "authorNote",
           "issue": "Historical note labels secondary date 26 February, but retrieved timestamp is 27 February in Bangladesh.",
-          "status": "unresolved",
+          "status": "resolved",
           "owner": "archive editorial maintainer",
-          "action": "Preserve frozen intake and reconcile current secondary date with timezone-aware evidence. Do not replace primary date."
+          "action": "Preserve frozen intake and reconcile current secondary date with timezone-aware evidence. Do not replace primary date.",
+          "resolution": {
+            "resolvedAt": "2026-12-11T11:34:57.982391+00:00",
+            "record": "provenance-reconciliations.json",
+            "method": "Exact-source guarded current-note/category overlay; original intake preserved. Covered by source-field drift, immutable-input and primary-date preservation tests.",
+            "scope": "Resolves the recorded note/category discrepancy only; any independent identity/date/source unknowns remain as documented in the ledger."
+          }
         }
-      ]
+      ],
+      "provenanceReconciliationEvidence": {
+        "record": "provenance-reconciliations.json",
+        "fields": [
+          "authorNote"
+        ],
+        "historicalIntakePreserved": true,
+        "primaryDateUnchanged": true
+      }
     },
     {
       "number": 131,

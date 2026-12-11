@@ -1,0 +1,345 @@
+{
+  "format": 1,
+  "owner": "archive editorial maintainer",
+  "scope": "Guarded current provenance notes and one verified publisher category; preserve frozen intake, article text, identity, primary dates and source URLs.",
+  "entries": {
+    "2025-06-26-genghis-ar-halagu-khan-er-abirbhav": {
+      "before": {
+        "authorNote": "Exact-title Facebook-profile search for ‘মানুষ মূল্যস্ফীতি থেকে রক্ষা পাবে কীভাবে’ returned no public Zeauddin Ahmed Bitu post. A broader search for ‘মূল্যস্ফীতি’ triggered Facebook’s temporary rate-limit notice, so no broader Facebook result was treated as evidence. Exact-title web searches did not identify a safely attributable newspaper page; unrelated results were excluded. The record remains unresolved from Facebook and no original URL was invented.",
+        "publishedAt": "2025-06-26",
+        "publication": "সাম্প্রতিক দেশকাল",
+        "section": "মতামত",
+        "originalUrl": "https://www.shampratikdeshkal.com/others/168658"
+      },
+      "after": {
+        "authorNote": "The previous intake note discussed a different article and is not evidence for this record. The catalog retains সাম্প্রতিক দেশকাল and 2025-06-26 with the recorded source URL https://www.shampratikdeshkal.com/others/168658. A direct audit request on 2026-12-11 returned HTTP 403; exact-title searching did not recover a safely attributable alternative. Historical publisher content and date remain independently unverified. The original intake note is preserved in the provenance reconciliation history."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-11T09:49:49.325011+00:00",
+          "url": "https://www.shampratikdeshkal.com/others/168658",
+          "httpStatus": 403,
+          "outcome": "Fresh direct request returned Forbidden; exact-title search did not recover a safely attributable alternative.",
+          "unknowns": [
+            "Whether article is accessible from a normal browser.",
+            "Historical publisher content/date not independently confirmed."
+          ],
+          "owner": "archive editorial maintainer",
+          "scope": "Current audit-environment access result, not deletion or permanent unavailability."
+        },
+        "reviewedAt": "2026-12-11T11:33:56.199912+00:00"
+      }
+    },
+    "2025-05-09-ontorborti-shorkar-shongskare-drishtanto-sthapon-na-korle-ar-hobe-na": {
+      "before": {
+        "authorNote": "Facebook public post dated 14 June 2025 displayed the card title ‘নোট’; the linked Views Bangladesh article gives the canonical title, section, author, and timestamp.",
+        "publishedAt": "2025-05-09",
+        "publication": "Views Bangladesh",
+        "section": "অর্থনীতি",
+        "originalUrl": "https://viewsbangladesh.com/bn/if-interim-government-doesnt-set-an-example-in-reform-it-wont-happen-again/"
+      },
+      "after": {
+        "section": "দেশ ও রাজনীতি",
+        "authorNote": "The publisher identifies this Views Bangladesh article as অন্তর্বর্তী সরকার সংস্কারে দৃষ্টান্ত স্থাপন না করলে, আর হবে না!, by জিয়াউদ্দীন আহমেদ, at https://viewsbangladesh.com/bn/if-interim-government-doesnt-set-an-example-in-reform-it-wont-happen-again/. Its timestamp 2025-05-09T05:16:43.124Z is 2025-05-09 in Bangladesh (UTC+06), supporting the catalog online date. Publisher category দেশ ও রাজনীতি replaces the unrelated অর্থনীতি label. The earlier Facebook note about a 14 June card titled নোট concerned another article and is retained only in reconciliation history, not used as evidence here. Printed edition date is unknown."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "reviewedAt": "2026-12-11T10:01:40.651847+00:00",
+          "url": "https://viewsbangladesh.com/bn/if-interim-government-doesnt-set-an-example-in-reform-it-wont-happen-again/",
+          "method": "Fresh full publisher page read, matching title, author and distinctive body. Publisher editorial cuts not imported.",
+          "publisher": "Views Bangladesh",
+          "publisherTitle": "অন্তর্বর্তী সরকার সংস্কারে দৃষ্টান্ত স্থাপন না করলে, আর হবে না!",
+          "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+          "publisherTimestamp": "2025-05-09T05:16:43.124Z",
+          "catalogDate": "2025-05-09",
+          "unknowns": [
+            "Printed edition date not established."
+          ],
+          "owner": "archive editorial maintainer"
+        },
+        "reviewedAt": "2026-12-11T11:33:56.199928+00:00"
+      }
+    },
+    "2025-04-27-otiter-chayay-notun-bangladesh": {
+      "before": {
+        "authorNote": "Views Bangladesh author API exposes a secondary republication dated ২৮ April ২০২৫ with headline ‘অস্বীকারের সংস্কৃতি কাটিয়ে বাংলাদেশ কবে উঠবে’ at https://bn.viewsbangladesh.com/when-will-bangladesh-overcome-the-culture-of-denial. It credits জিয়াউদ্দীন আহমেদ and its full body matches this record after headline, punctuation, spacing, and paragraph-boundary differences. The catalog retains the ২৭ April ২০২৫/সংবাদ attribution and leaves originalUrl blank because the primary Facebook/Sangbad URL is not independently exposed.",
+        "publishedAt": "2025-04-26",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Matching secondary Views Bangladesh edition: ‘নাকচের সংস্কৃতি’ থেকে বাংলাদেশ কবে বেরিয়ে আসবে, by জিয়াউদ্দীন আহমেদ, at https://bn.viewsbangladesh.com/when-will-bangladesh-overcome-the-culture-of-denial/. Publisher timestamp 2025-04-28T06:24:51.143Z corresponds to 2025-04-28 in Bangladesh (UTC+06). This is a secondary edition with editorial wording, omissions or paragraph-boundary differences; it does not replace the archived manuscript. The catalog retains the primary সংবাদ date 2025-04-26; its primary publisher URL and exact timestamp have not been independently recovered. Printed edition date is unknown. The earlier source note remains preserved in reconciliation history. The retained 2025-04-26 online date follows reports/publication-date-review.json: the original label was ২৭ এপ্রিল ২০২৫ (অনলাইনে ২৬ এপ্রিল), converted to the single online date under the owner-approved date presentation policy."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "reviewedAt": "2026-12-11T10:06:39.089840+00:00",
+          "url": "https://bn.viewsbangladesh.com/when-will-bangladesh-overcome-the-culture-of-denial/",
+          "method": "Fresh full secondary publisher page read; matching distinctive body with editorial cuts. Original Sangbad edition not recovered.",
+          "publisher": "Views Bangladesh",
+          "publisherTitle": "‘নাকচের সংস্কৃতি’ থেকে বাংলাদেশ কবে বেরিয়ে আসবে",
+          "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+          "publisherTimestamp": "2025-04-28T06:24:51.143Z",
+          "catalogDate": "2025-04-26",
+          "unknowns": [
+            "Primary Sangbad online date/source not independently verified.",
+            "Printed edition date not established."
+          ],
+          "owner": "archive editorial maintainer"
+        },
+        "reviewedAt": "2026-12-11T11:33:56.199947+00:00"
+      }
+    },
+    "2025-02-02-ontorborti-shorkar-nagorikder-prottasha-ki-puron-hobe": {
+      "before": {
+        "authorNote": "Views Bangladesh author API exposes a secondary republication dated ০৪ February ২০২৫ with headline ‘অন্তর্বর্তী সরকারের ব্যর্থতা বিকল্প শাসন-ভাবনাকে হুমকিতে ফেলছে’ at https://bn.viewsbangladesh.com/interim-governments-failure-threatens-alternative-governance-ideas. It credits জিয়াউদ্দীন আহমেদ and its full body matches this record after headline, punctuation, spacing, and paragraph-boundary differences. The catalog retains the ০২ February ২০২৫/সংবাদ attribution and leaves originalUrl blank because the primary Facebook/Sangbad URL is not independently exposed.",
+        "publishedAt": "2025-02-02",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Matching secondary Views Bangladesh edition: অন্তর্বর্তী সরকার হোঁচট খেলে রাষ্ট্র পরিচালনায় জনগণের বিকল্প ভাবনারও মৃত্যু ঘটবে, by জিয়াউদ্দীন আহমেদ, at https://bn.viewsbangladesh.com/interim-governments-failure-threatens-alternative-governance-ideas/. Publisher timestamp 2025-02-04T07:14:03.785Z corresponds to 2025-02-04 in Bangladesh (UTC+06). This is a secondary edition with editorial wording, omissions or paragraph-boundary differences; it does not replace the archived manuscript. The catalog retains the primary সংবাদ date 2025-02-02; its primary publisher URL and exact timestamp have not been independently recovered. Printed edition date is unknown. The earlier source note remains preserved in reconciliation history."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "reviewedAt": "2026-12-11T10:20:32.539421+00:00",
+          "url": "https://bn.viewsbangladesh.com/interim-governments-failure-threatens-alternative-governance-ideas/",
+          "method": "Fresh secondary publisher full-page read; matching distinctive body, author and timestamp. Publisher headline/wording differences recorded separately.",
+          "publisher": "Views Bangladesh",
+          "publisherTitle": "অন্তর্বর্তী সরকার হোঁচট খেলে রাষ্ট্র পরিচালনায় জনগণের বিকল্প ভাবনারও মৃত্যু ঘটবে",
+          "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+          "publisherTimestamp": "2025-02-04T07:14:03.785Z",
+          "catalogDate": "2025-02-02",
+          "unknowns": [
+            "Primary Sangbad edition URL/date not independently verified.",
+            "Printed edition date not established."
+          ],
+          "owner": "archive editorial maintainer"
+        },
+        "reviewedAt": "2026-12-11T11:33:56.199957+00:00"
+      }
+    },
+    "2024-10-12-manush-mulyosfiti-theke-rokkha-pabe-kivabe": {
+      "before": {
+        "authorNote": "Views Bangladesh author API exposes a secondary republication dated ১১ October ২০২৪ with headline ‘মুদ্রা ছাপানোর কারণে মূল্যস্ফীতি হয় কেন’ at https://bn.viewsbangladesh.com/due-to-why-printing-money-cause-inflation. It credits জিয়াউদ্দীন আহমেদ and its full body matches this record after headline, punctuation, spacing, and paragraph-boundary differences. The catalog retains the ১২ October ২০২৪/সংবাদ attribution and leaves originalUrl blank because the primary Facebook/Sangbad URL is not independently exposed.",
+        "publishedAt": "2024-10-12",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Matching secondary Views Bangladesh edition: যে কারণে ছাপানো টাকায় মূল্যস্ফীতি হয়, by জিয়াউদ্দীন আহমেদ, at https://bn.viewsbangladesh.com/due-to-why-printing-money-cause-inflation/. Publisher timestamp 2024-10-11T20:06:22.466Z corresponds to 2024-10-12 in Bangladesh (UTC+06). This is a secondary edition with editorial wording, omissions or paragraph-boundary differences; it does not replace the archived manuscript. The catalog retains the primary সংবাদ date 2024-10-12; its primary publisher URL and exact timestamp have not been independently recovered. Printed edition date is unknown. The earlier source note remains preserved in reconciliation history."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "reviewedAt": "2026-12-11T10:46:24.634014+00:00",
+          "url": "https://bn.viewsbangladesh.com/due-to-why-printing-money-cause-inflation/",
+          "method": "Full matching secondary publisher page read with title, author, timestamp and distinctive narrative. Original archive text and attribution retained.",
+          "publisher": "Views Bangladesh",
+          "publisherTitle": "যে কারণে ছাপানো টাকায় মূল্যস্ফীতি হয়",
+          "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+          "publisherTimestamp": "2024-10-11T20:06:22.466Z",
+          "publisherBangladeshDate": "2024-10-12",
+          "dateNote": "Timestamp is 12 October in UTC+06 Bangladesh, although its UTC date is 11 October. Do not infer a different local publication day from UTC alone.",
+          "catalogDate": "2024-10-12",
+          "unknowns": [
+            "Primary Sangbad URL and exact publication timestamp not independently verified.",
+            "Printed edition date not established."
+          ],
+          "owner": "archive editorial maintainer"
+        },
+        "reviewedAt": "2026-12-11T11:33:56.199963+00:00"
+      }
+    },
+    "2024-08-31-smoronkaler-bhayaboh-bonna": {
+      "before": {
+        "authorNote": "Exact-title Facebook-profile search for ‘স্মরণকালের ভয়াবহ বন্যা’ returned no public Zeauddin Ahmed Bitu post. The broader search ‘বন্যা’ surfaced unrelated posts, including a different user’s Feni flood discussion and Bitu posts from ২২ August ২০২৫ and ২৩ December ২০১৮; none matched the ৩১ August ২০২৪ column. Web searches found related flood reporting but no matching article page or safe original URL. This record remains unresolved.",
+        "publishedAt": "2024-08-31",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": "https://bn.viewsbangladesh.com/bodies-set-adrift-due-to-lack-of-dry-burial-grounds/"
+      },
+      "after": {
+        "authorNote": "Matching secondary Views Bangladesh edition: কবরের শুকনো জায়গা না থাকায় লাশ পানিতে ভাসিয়ে দেয়া হয়েছে, by জিয়াউদ্দীন আহমেদ, at https://bn.viewsbangladesh.com/bodies-set-adrift-due-to-lack-of-dry-burial-grounds/. Publisher timestamp 2024-09-01T06:45:31.106Z corresponds to 2024-09-01 in Bangladesh (UTC+06). This is a secondary edition with editorial wording, omissions or paragraph-boundary differences; it does not replace the archived manuscript. The catalog retains the primary সংবাদ date 2024-08-31; its primary publisher URL and exact timestamp have not been independently recovered. Printed edition date is unknown. The earlier source note remains preserved in reconciliation history. The existing originalUrl points to this secondary edition. Its matching extraction was an older crawl; current direct HTTP availability was not certified."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "url": "https://bn.viewsbangladesh.com/bodies-set-adrift-due-to-lack-of-dry-burial-grounds/",
+          "publisherTitle": "কবরের শুকনো জায়গা না থাকায় লাশ পানিতে ভাসিয়ে দেয়া হয়েছে",
+          "publisherKicker": "স্মরণকালের ভয়াবহ বন্যা",
+          "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+          "publisherTimestamp": "2024-09-01T06:45:31.106Z",
+          "method": "Full matching secondary publisher extraction read through web tool; older crawl disclosed.",
+          "unknowns": [
+            "Primary Sangbad URL/date not independently verified.",
+            "Printed edition date not established.",
+            "Current direct HTTP availability not checked."
+          ],
+          "noteIssue": "Existing authorNote says no safe original URL found, while originalUrl now links a matching secondary edition. Preserve history; reconcile current provenance separately.",
+          "reviewedAt": "2026-12-11T10:56:54.364403+00:00",
+          "publisher": "Views Bangladesh",
+          "catalogDate": "2024-08-31",
+          "owner": "archive editorial maintainer"
+        },
+        "reviewedAt": "2026-12-11T11:33:56.199969+00:00"
+      }
+    },
+    "2024-07-27-kota-niye-supreme-court-er-ray": {
+      "before": {
+        "authorNote": "Views Bangladesh author API exposes a secondary republication dated ২৭ July ২০২৪ with headline ‘কোটা আন্দোলনে জীবনহানি ও ধ্বংসযজ্ঞের পরিবেশ থেকে মুক্তি চাই’ at https://bn.viewsbangladesh.com/quota-movement-seeking-relief-from-loss-of-lives-and-destruction. Its author is জিয়াউদ্দীন আহমেদ and its full body matches this record after copy-editing, spacing, and paragraph-boundary differences. The catalog retains the Facebook/Sangbad attribution and leaves originalUrl blank because the primary Facebook/Sangbad URL is still not independently exposed.",
+        "publishedAt": "2024-07-27",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Matching secondary Views Bangladesh edition: কোটা আন্দোলনে জীবনহানি ও ধ্বংসযজ্ঞের পরিবেশ থেকে মুক্তি চাই, by জিয়াউদ্দীন আহমেদ, at https://bn.viewsbangladesh.com/quota-movement-seeking-relief-from-loss-of-lives-and-destruction/. Publisher timestamp 2024-07-27T21:18:13.348Z corresponds to 2024-07-28 in Bangladesh (UTC+06). This is a secondary edition with editorial wording, omissions or paragraph-boundary differences; it does not replace the archived manuscript. The catalog retains the primary সংবাদ date 2024-07-27; its primary publisher URL and exact timestamp have not been independently recovered. Printed edition date is unknown. The earlier source note remains preserved in reconciliation history."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "url": "https://bn.viewsbangladesh.com/quota-movement-seeking-relief-from-loss-of-lives-and-destruction/",
+          "title": "কোটা আন্দোলনে জীবনহানি ও ধ্বংসযজ্ঞের পরিবেশ থেকে মুক্তি চাই",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "timestamp": "2024-07-27T21:18:13.348Z",
+          "bangladeshLocalDate": "2024-07-28",
+          "scope": "Secondary body and author match verified. Primary Sangbad date 27 July retained from catalog, not independently verified; printed date unknown. Secondary timestamp resolves to 28 July Bangladesh. Primary publisher URL still unknown.",
+          "checkedAt": "2026-12-11T11:07:07.357049+00:00"
+        },
+        "reviewedAt": "2026-12-11T11:33:56.199975+00:00"
+      }
+    },
+    "2024-06-08-nojirbihin-benzir": {
+      "before": {
+        "authorNote": "Views Bangladesh author API exposes a secondary republication dated ১০ June ২০২৪ with headline ‘ক্ষমতায় থাকলে শক্তিশালীদের দুর্নীতির কথা কেউ জানে না’ at https://bn.viewsbangladesh.com/no-one-knows-about-corruption-of-powerful-while-they-are-in-power. It credits জিয়াউদ্দীন আহমেদ and its full body matches this record after headline, punctuation, spacing, and paragraph-boundary differences. The catalog retains the ০৮ June ২০২৪/সংবাদ attribution and leaves originalUrl blank because the primary Facebook/Sangbad URL is not independently exposed.",
+        "publishedAt": "2024-06-08",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Matching secondary Views Bangladesh edition: ক্ষমতায় থাকাকালে প্রভাবশালীদের দুর্নীতির কথা কেউ জানে না!, by জিয়াউদ্দীন আহমেদ, at https://bn.viewsbangladesh.com/no-one-knows-about-corruption-of-powerful-while-they-are-in-power/. Publisher timestamp 2024-06-10T08:11:42.286Z corresponds to 2024-06-10 in Bangladesh (UTC+06). This is a secondary edition with editorial wording, omissions or paragraph-boundary differences; it does not replace the archived manuscript. The catalog retains the primary সংবাদ date 2024-06-08; its primary publisher URL and exact timestamp have not been independently recovered. Printed edition date is unknown. The earlier source note remains preserved in reconciliation history."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "url": "https://bn.viewsbangladesh.com/no-one-knows-about-corruption-of-powerful-while-they-are-in-power/",
+          "title": "ক্ষমতায় থাকাকালে প্রভাবশালীদের দুর্নীতির কথা কেউ জানে না!",
+          "kicker": "নজিরবিহীন বেনজীর",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "timestamp": "2024-06-10T08:11:42.286Z",
+          "scope": "Secondary matching article, shortened ending. Existing source note names a different secondary headline; preserve historical intake and track current-headline reconciliation. Primary Sangbad 8 June retained, not independently verified.",
+          "checkedAt": "2026-12-11T11:14:13.226416+00:00"
+        },
+        "reviewedAt": "2026-12-11T11:33:56.199980+00:00"
+      }
+    },
+    "2024-05-18-takar-obomullayon-ki-joruri-chhilo": {
+      "before": {
+        "authorNote": "Views Bangladesh author API exposes a secondary republication dated ১৯ May ২০২৪ with headline ‘অবমূল্যায়ন কি জরুরি ছিল’ at https://bn.viewsbangladesh.com/was-devaluation-necessary. It credits জিয়াউদ্দীন আহমেদ and its full body matches this record after headline, punctuation, spacing, and paragraph-boundary differences. The catalog retains the ১৮ May ২০২৪/সংবাদ attribution and leaves originalUrl blank because the primary Facebook/Sangbad URL is not independently exposed.",
+        "publishedAt": "2024-05-18",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Matching secondary Views Bangladesh edition: টাকার অবমূল্যায়ন কি জরুরি ছিল, by জিয়াউদ্দীন আহমেদ, at https://bn.viewsbangladesh.com/was-devaluation-necessary/. Publisher timestamp 2024-05-19T23:08:27.965Z corresponds to 2024-05-20 in Bangladesh (UTC+06). This is a secondary edition with editorial wording, omissions or paragraph-boundary differences; it does not replace the archived manuscript. The catalog retains the primary সংবাদ date 2024-05-18; its primary publisher URL and exact timestamp have not been independently recovered. Printed edition date is unknown. The earlier source note remains preserved in reconciliation history."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "url": "https://bn.viewsbangladesh.com/was-devaluation-necessary/",
+          "title": "টাকার অবমূল্যায়ন কি জরুরি ছিল",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "timestamp": "2024-05-19T23:08:27.965Z",
+          "bangladeshLocalDate": "2024-05-20",
+          "scope": "Matching secondary body verified; same ambiguous কারও বা সম্পর্ক appears. Primary Sangbad 18 May remains unchanged. Historical note shorter title and 19 May UTC date need guarded reconciliation.",
+          "checkedAt": "2026-12-11T11:20:27.484636+00:00"
+        },
+        "reviewedAt": "2026-12-11T11:33:56.199985+00:00"
+      }
+    },
+    "2024-04-15-india-out-campaign": {
+      "before": {
+        "authorNote": "Views Bangladesh author API exposes a secondary republication dated ১৭ April ২০২৪ with headline ‘ভারত বয়কট করে বাংলাদেশের লাভ হবে না’ at https://bn.viewsbangladesh.com/boycotting-india-will-not-benefit-bangladesh. It credits জিয়াউদ্দীন আহমেদ and its full body matches this record after headline, punctuation, spacing, and paragraph-boundary differences. The catalog retains the ১৫ April ২০২৪/সংবাদ attribution and leaves originalUrl blank because the primary Facebook/Sangbad URL is not independently exposed.",
+        "publishedAt": "2024-04-15",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Matching secondary Views Bangladesh edition: বাংলাদেশের নাক কেটে ভারতের যাত্রাভঙ্গ করা সম্ভব না, by জিয়াউদ্দীন আহমেদ, at https://bn.viewsbangladesh.com/boycotting-india-will-not-benefit-bangladesh/. Publisher timestamp 2024-04-17T03:27:37.961Z corresponds to 2024-04-17 in Bangladesh (UTC+06). This is a secondary edition with editorial wording, omissions or paragraph-boundary differences; it does not replace the archived manuscript. The catalog retains the primary সংবাদ date 2024-04-15; its primary publisher URL and exact timestamp have not been independently recovered. Printed edition date is unknown. The earlier source note remains preserved in reconciliation history."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "url": "https://bn.viewsbangladesh.com/boycotting-india-will-not-benefit-bangladesh/",
+          "title": "বাংলাদেশের নাক কেটে ভারতের যাত্রাভঙ্গ করা সম্ভব না",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "timestamp": "2024-04-17T03:27:37.961Z",
+          "bangladeshLocalDate": "2024-04-17",
+          "scope": "Matching secondary publisher body checked. Historical note gives different secondary headline, reconcile separately. Primary Sangbad 15 April unchanged. Same ভারতে সব phrase occurs at publisher; owner clarification still needed.",
+          "checkedAt": "2026-12-11T11:26:46.170197+00:00"
+        },
+        "reviewedAt": "2026-12-11T11:33:56.199990+00:00"
+      }
+    },
+    "2024-03-02-free-palestine": {
+      "before": {
+        "authorNote": "Exact-title Facebook-profile search for ‘ফ্রি ফিলিস্তিন’ returned no public Zeauddin Ahmed Bitu post. The broader search ‘ফিলিস্তিন’ surfaced other Bitu posts dated ১০ August ২০১৪, ২৯ July ২০১৭, ২০ May ২০১৮, ৩০ May ২০২১, and July ২০২৬, plus unrelated content; none matched the ২ March ২০২৪ column. No matching article body, publication metadata, or original URL was exposed; this record remains unresolved.",
+        "publishedAt": "2024-03-02",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Matching secondary Views Bangladesh edition: অ্যারন বুশনেলের আত্মহনন ও আমাদের বিবেকের দায়, by জিয়াউদ্দীন আহমেদ, at https://bn.viewsbangladesh.com/aaron-bushnells-suicide-a-call-to-conscience-and-collective-responsibility/. Publisher timestamp 2024-03-01T20:13:38.935Z corresponds to 2024-03-02 in Bangladesh (UTC+06). This is a secondary edition with editorial wording, omissions or paragraph-boundary differences; it does not replace the archived manuscript. The catalog retains the primary সংবাদ date 2024-03-02; its primary publisher URL and exact timestamp have not been independently recovered. Printed edition date is unknown. The earlier source note remains preserved in reconciliation history."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-11T11:27:10.419528+00:00",
+          "url": "https://bn.viewsbangladesh.com/aaron-bushnells-suicide-a-call-to-conscience-and-collective-responsibility/",
+          "title": "অ্যারন বুশনেলের আত্মহনন ও আমাদের বিবেকের দায়",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "timestamp": "2024-03-01T20:13:38.935Z",
+          "bangladeshLocalDate": "2024-03-02",
+          "scope": "Matching secondary publisher edition with copy-editing and paragraph-boundary differences. Same ambiguous লায়লা হাসান name occurs at publisher; leave pending owner confirmation. Primary Sangbad 2 March retained, not independently verified. Printed date unknown."
+        },
+        "reviewedAt": "2026-12-11T11:33:56.199996+00:00"
+      }
+    },
+    "2024-02-24-pakistane-nirdharito-foler-nirbachon": {
+      "before": {
+        "authorNote": "Views Bangladesh author API exposes a secondary republication dated ২৬ February ২০২৪ with headline ‘পাকিস্তানে নিরূপিত ফলাফলের নির্বাচন’ at https://bn.viewsbangladesh.com/pakistans-election-with-predetermined-results. It credits জিয়াউদ্দীন আহমেদ and its full body matches this record after headline, punctuation, spacing, and paragraph-boundary differences. The catalog retains the ২৪ February ২০২৪/সংবাদ attribution and leaves originalUrl blank because the primary Facebook/Sangbad URL is not independently exposed.",
+        "publishedAt": "2024-02-24",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Matching secondary Views Bangladesh edition: পাকিস্তানে নিরূপিত ফলাফলের নির্বাচন, by জিয়াউদ্দীন আহমেদ, at https://bn.viewsbangladesh.com/pakistans-election-with-predetermined-results/. Publisher timestamp 2024-02-26T19:40:28.098Z corresponds to 2024-02-27 in Bangladesh (UTC+06). This is a secondary edition with editorial wording, omissions or paragraph-boundary differences; it does not replace the archived manuscript. The catalog retains the primary সংবাদ date 2024-02-24; its primary publisher URL and exact timestamp have not been independently recovered. Printed edition date is unknown. The earlier source note remains preserved in reconciliation history."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-11T11:27:53.341491+00:00",
+          "url": "https://bn.viewsbangladesh.com/pakistans-election-with-predetermined-results/",
+          "title": "পাকিস্তানে নিরূপিত ফলাফলের নির্বাচন",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "timestamp": "2024-02-26T19:40:28.098Z",
+          "bangladeshLocalDate": "2024-02-27",
+          "scope": "Matching secondary body with copy-editing and paragraph differences. Primary Sangbad 24 February retained, not independently verified; printed date unknown."
+        },
+        "reviewedAt": "2026-12-11T11:33:56.200002+00:00"
+      }
+    }
+  }
+}

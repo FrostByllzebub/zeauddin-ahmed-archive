@@ -1,8 +1,24 @@
 import type {ArchiveArticle} from './articles';
+import reconciliations from '../reports/catalog-quality-2026-12/provenance-reconciliations.json' with {type:'json'};
 
-// Keep the frozen source note intact. Apply only the owner's later explicit
-// online-date confirmation, without changing the date or article text.
+type Reconciliation={
+ before:Pick<ArchiveArticle,'authorNote'|'publishedAt'|'publication'|'section'|'originalUrl'>;
+ after:{authorNote:string;section?:string};
+};
+const entries=reconciliations.entries as Record<string,Reconciliation>;
+const protectedFields=['authorNote','publishedAt','publication','section','originalUrl'] as const;
+
+// Current provenance is separate from frozen intake. Exact guards preserve
+// identity, primary dates and source URLs while correcting recorded notes.
 export function applyCatalogProvenance(article:ArchiveArticle):ArchiveArticle{
+ const reconciliation=entries[article.slug];
+ if(reconciliation){
+  for(const field of protectedFields){
+   if(article[field]!==reconciliation.before[field])throw Error('Catalog provenance source drift: '+article.slug+'/'+field);
+  }
+  if(Object.keys(reconciliation.after).some(field=>field!=='authorNote'&&field!=='section'))throw Error('Protected provenance output field: '+article.slug);
+  return {...article,...reconciliation.after};
+ }
  if(article.slug!=='2026-02-21-bnp-pass-jamat-o-pass')return article;
  const before='User-provided complete column text identifies the দৈনিক সংবাদ publication. The attachment heading says ২১ ফেব্রুয়ারি ২০২৫, while the supplied Sangbad URL and the article context indicate ২১ ফেব্রুয়ারি ২০২৬; the catalog records ২০২৬ pending owner confirmation.';
  if(article.authorNote!==before||article.publishedAt!=='2026-02-21')throw Error('Owner-confirmed provenance source drift: '+article.slug);

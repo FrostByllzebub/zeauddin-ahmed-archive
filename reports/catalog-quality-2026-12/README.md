@@ -84,3 +84,11 @@ The six reviewed February/March 2026 Sangbad URLs now return the generic categor
 ## Provenance issue gate
 
 An explicit unresolved entry in a row's provenanceIssues also prevents audit completion, even if the row's status labels are later marked verified. Resolve the issue with evidence and retain its history. A source note about another headline is not evidence for the attached article.
+
+## Current provenance and frozen intake
+
+`provenance-reconciliations.json` records exact before/after notes, guarded identity/date/source fields and the supporting ledger evidence. `lib/catalog-provenance.ts` applies these current notes after the frozen source records; it does not alter article prose, primary publication dates or source URLs. The one category correction replaces an unrelated অর্থনীতি label with the publisher-confirmed দেশ ও রাজনীতি. Tests reject source drift and verify that every other field and the input remain unchanged.
+
+Publisher UTC timestamps and Bangladesh (UTC+06) dates are recorded separately. A secondary republication never replaces a primary edition date merely because its page is available. The 26 April 2025 primary online date follows the existing `publication-date-review.json` conversion from the original label explicitly naming 26 April online; its 28 April secondary edition is separate. Earlier notes remain in both frozen source history and this reconciliation record.
+
+Resolving a misleading source note does not certify an unknown primary source or date. In particular, the 26 June 2025 Deshkal source still returned HTTP 403 and its identity/date remain pending. These unknowns continue to count against the relevant completion tracks.
