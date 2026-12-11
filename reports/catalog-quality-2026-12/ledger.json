@@ -10043,19 +10043,117 @@
       "url": "https://zeauddinahmed.com/articles/2024-10-26-biday-agnikonna",
       "baselineTextSha256": "8888f37afd5413c0ee7fe557fc6719cf009c5e4a5e64dcea1fbac9ad4a6be5a4",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "3ea0ceaeb208ab852aadaea42503e2cb76024d564e53d9ffc04a7a0150651525"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "c6846947f82de0996be944b72fd4348d1ba172513d14faaa7f07f00b5bb8a92b"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "ba64a354e9688d27e43c2b79c125cf413391ebfe58e131cb4ce00664d116bb62"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "f5255fc35ee4ac9128a05494d652ea076244a1ca0997096e422e5094d050cea4"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "6944bdda012af9fc2529ba58c4d3150fca3d5c11f654b78a10c4dbd728bd3843"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "5b71baf12914e60de83528108507ff9f8931eb469a7276d88d410d3be79a6fcc"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "8f8ce2491e854c704089f48658563c25569da3fc95256e8264db054ec1158363"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "5341211069fe5a514e3533431d2cb1c231434c8f997a0f25fcdd165bb18d0dc1"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "fe1b76a5d499546f14d48c175c7dc4663c6ed55297b51338f56daa043b76a2b2"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "১৯৬৭ সনে জেলে গেটে",
+          "after": "১৯৬৭ সনে জেলের গেটে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive র before গেটে."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "দলের নেতৃত্বের আসার পর",
+          "after": "দলের নেতৃত্বে আসার পর",
+          "occurrences": 1,
+          "reason": "Remove stray possessive র from locative phrase."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "পাবলিক বাস চেপেই",
+          "after": "পাবলিক বাসে চেপেই",
+          "occurrences": 1,
+          "reason": "Restore missing locative vowel."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "provenanceEvidence": {
+        "url": "https://sangbad.net.bd/opinion/post-editorial/2024/127987/",
+        "publisherTitle": "বিদায় অগ্নিকন্যা",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherDateLabel": "শনিবার, ২৬ অক্টোবর ২০২৪",
+        "method": "Full matching cached publisher extraction read with byline/date and distinctive body; older crawl disclosed. Publisher spelling errors not imported.",
+        "unknowns": [
+          "Printed edition date not independently established."
+        ],
+        "reviewedAt": "2026-12-11T10:44:38.370199+00:00",
+        "publisher": "সংবাদ",
+        "catalogDate": "2024-10-26",
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "status": 200,
+        "matchingTitle": false,
+        "pageTitle": [
+          "মতামত | সংবাদ"
+        ],
+        "checkedAt": "2026-12-11T10:44:38.370199+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/2024/127987/",
+        "outcome": "Current direct HTTP returns generic opinion category; historical matching article available via cached publisher extraction. Replacement URL not recovered."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:44:38.785Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "16c9c0b8ce45c22d514594293ca4b695a82c263d3798ac72d10ce092d4001676",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs during preceding continuation with durable evidence. Corrected three possessive/locative endings only. Preserved family names, direct quotations, dates, agricultural terminology and all factual assertions."
+        ]
       }
     },
     {
@@ -10067,17 +10165,138 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "237ca5fab38b45b15d7a86ac84cb221ac24b42b913ce7ccd29af00c2e7f5e53e"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "6991ce63c6a2a5d00776fef88ab13a622bfb3a002e7d01aecbd8fc1c0d08ba2a"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "1820f29cca24ef7c6af27f44b58b184d508bb50a17838c977d20309816ad4968"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "e37f85860fa7e81b7b89211e7b3e483148ee5956a766b2adcd3a036f2f3c2298"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "f6a4e51bba03c694fe28971b666d0a6408d7cae3af1ee9d54ffea0f29ff11d8f"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "a6716065f2d3b3f88456ac72c2cdfca9477b743fae1f31515dbfdaeab2ea345c"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "05a6eb9c8bdc198e4bace2dc480d3ed7053e38626f5e17d5091c988a0c027adb"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "তাদের বিরুদ্ধে ওঠছে",
+          "after": "তাদের বিরুদ্ধে উঠছে",
+          "occurrences": 1,
+          "reason": "Correct progressive verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বিশ্ববিদ্যালয়ে বিএনপি’র অঙ্গসংগঠন",
+          "after": "বিশ্ববিদ্যালয়ে বিএনপির অঙ্গসংগঠন",
+          "occurrences": 1,
+          "reason": "Remove unnecessary apostrophe before possessive suffix."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বিএনপি’র ছাত্রদলের সন্ত্রাসী",
+          "after": "বিএনপির ছাত্রদলের সন্ত্রাসী",
+          "occurrences": 1,
+          "reason": "Remove unnecessary apostrophe before possessive suffix."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "ছাত্রলীগের চেয়ে বিএনপি’র ছাত্রদল",
+          "after": "ছাত্রলীগের চেয়ে বিএনপির ছাত্রদল",
+          "occurrences": 1,
+          "reason": "Remove unnecessary possessive apostrophe."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "শিবিরের প্রতি বিএনপি’র ছাত্রদলের",
+          "after": "শিবিরের প্রতি বিএনপির ছাত্রদলের",
+          "occurrences": 1,
+          "reason": "Remove unnecessary possessive apostrophe."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "অংশ নেওয়ায় বিএনপি’র ছাত্র সংগঠন",
+          "after": "অংশ নেওয়ায় বিএনপির ছাত্র সংগঠন",
+          "occurrences": 1,
+          "reason": "Remove unnecessary possessive apostrophe."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "তাদের বিএনপি’কে সমর্থন",
+          "after": "তাদের বিএনপিকে সমর্থন",
+          "occurrences": 1,
+          "reason": "Remove unnecessary apostrophe before case suffix."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "লাভ হয় বিএনপি’র",
+          "after": "লাভ হয় বিএনপির",
+          "occurrences": 1,
+          "reason": "Remove unnecessary possessive apostrophe."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "এতদসত্ত্বেও জামায়াতে নির্ভার",
+          "after": "এতদসত্ত্বেও জামায়াত নির্ভার",
+          "occurrences": 1,
+          "reason": "Remove stray vowel from subject."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "জনগণ যে সকল ক্ষমতা উৎস",
+          "after": "জনগণ যে সকল ক্ষমতার উৎস",
+          "occurrences": 1,
+          "reason": "Restore missing possessive ending before উৎস."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:45:26.116045+00:00",
+        "url": null,
+        "outcome": "Catalog originalUrl empty; fresh exact-title/author search did not return a matching publisher article. Unrelated topical pages not used as evidence.",
+        "scope": "Search attempt only; title/date provenance remain pending."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:45:26.635Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "c8cf364a7dc752f8792faf05050414adf16ff3d168540941c1768318fe823151",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all seven paragraphs. Corrected progressive verb, unnecessary suffix apostrophes and two malformed suffixes only. Preserved all names, quoted wording, accepted variants and political/historical claims; no factual-name inference."
+        ]
       }
     },
     {
@@ -10087,12 +10306,61 @@
       "url": "https://zeauddinahmed.com/articles/2024-10-12-manush-mulyosfiti-theke-rokkha-pabe-kivabe",
       "baselineTextSha256": "b5dca77235a7bd7f793a298ab62bbb28db19a920b0c36f975e53607c3f4eaa72",
       "paragraphCount": 12,
-      "identity": "author-spelling-corrected-other-checks-pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "f6a4f66102af640e965d32d048800544f3ff684c134f46ce2a7fb1b11de4ab6b"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "1acbf1fc77f4157d9dfb8fa6dc9c1b534f2cae3353035a29a718867d4f67ea0c"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "dc911239929de0563e1da50c3b20e0cfc0f93dc8664bf17ebb971fbb8bdf24df"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "cc85eed82a6be4cdf85926a2a4c5b89bfb0b7f73f910427ebfe4d87e3001643e"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "a311b23e2e6db71a7c997d553600c4b115aded82ad1a753f0df3efa8ad43f632"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "02ad27ddd467d8d449c894746d4032cf3bd4191ac1bcfff64c0c0a55c381e694"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "8f0126c513d6dda11e0181e166a7ea66bebb5d54b2f72beee0364f6a00da6892"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "364c56c46ae7480275811c1d4abab32e38d25be186617e48348e283d12268a81"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "635a4949ef55479d3dea82c5b80f940e0f0d5587d2c316424f45534b64c4d349"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "9ff4cffd56717454109d99fa79e6ffaa305fef18702da191ec5e494dce592c0a"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "87dadc5166f286885e7896caabba4d1351a826e61ddfd26d2df984ecb024f86f"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "4d60b1e99ade9c30c0614457cc6b79a77d7b725e6ceff6a016df71fe11a72bcf"
+        }
+      ],
       "changes": [
         {
           "field": "author",
@@ -10100,6 +10368,20 @@
           "after": "জিয়াউদ্দীন আহমেদ",
           "occurrences": 1,
           "reason": "Owner-confirmed author spelling; metadata only."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "রোডেশিয়ায় যাওয়া কথা ভাবনায় এসেছে",
+          "after": "রোডেশিয়ায় যাওয়ার কথা ভাবনায় এসেছে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive র before কথা; retain named location."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "নিত্যপ্রয়োজনীয় কিছুর পণ্যের",
+          "after": "নিত্যপ্রয়োজনীয় কিছু পণ্যের",
+          "occurrences": 1,
+          "reason": "Remove stray possessive র from determiner কিছু."
         }
       ],
       "unresolved": [],
@@ -10108,6 +10390,52 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T10:46:24.634014+00:00",
+        "url": "https://bn.viewsbangladesh.com/due-to-why-printing-money-cause-inflation/",
+        "method": "Full matching secondary publisher page read with title, author, timestamp and distinctive narrative. Original archive text and attribution retained.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "যে কারণে ছাপানো টাকায় মূল্যস্ফীতি হয়",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2024-10-11T20:06:22.466Z",
+        "publisherBangladeshDate": "2024-10-12",
+        "dateNote": "Timestamp is 12 October in UTC+06 Bangladesh, although its UTC date is 11 October. Do not infer a different local publication day from UTC alone.",
+        "catalogDate": "2024-10-12",
+        "unknowns": [
+          "Primary Sangbad URL and exact publication timestamp not independently verified.",
+          "Printed edition date not established."
+        ],
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:46:24.634014+00:00",
+        "url": "https://bn.viewsbangladesh.com/due-to-why-printing-money-cause-inflation/",
+        "outcome": "Full matching secondary publisher page available; primary Sangbad link not recovered."
+      },
+      "provenanceIssues": [
+        {
+          "field": "authorNote",
+          "issue": "Existing note gives a different secondary headline and labels UTC date 11 October without local-date distinction; live timestamp is 12 October in Bangladesh.",
+          "status": "unresolved",
+          "owner": "archive editorial maintainer",
+          "action": "Preserve frozen intake; record current publisher headline and timezone-aware date through guarded current provenance overlay."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:46:25.120Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "cc13e6598576858146fe49fd6dc8294f219f1205795031294c8872e558f90ba8",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all twelve paragraphs; reread paragraph 7 after output truncation. Corrected two malformed possessive endings only. Existing owner-author spelling correction retained. Preserved paragraph boundaries, names, accepted variants, numerical and economic claims."
+        ]
       }
     },
     {

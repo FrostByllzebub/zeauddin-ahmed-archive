@@ -6,6 +6,20 @@
       "after": "জিয়াউদ্দীন আহমেদ",
       "occurrences": 1,
       "reason": "Owner-confirmed author spelling; metadata only."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "রোডেশিয়ায় যাওয়া কথা ভাবনায় এসেছে",
+      "after": "রোডেশিয়ায় যাওয়ার কথা ভাবনায় এসেছে",
+      "occurrences": 1,
+      "reason": "Restore missing possessive র before কথা; retain named location."
+    },
+    {
+      "field": "body.0.paragraphs.11",
+      "before": "নিত্যপ্রয়োজনীয় কিছুর পণ্যের",
+      "after": "নিত্যপ্রয়োজনীয় কিছু পণ্যের",
+      "occurrences": 1,
+      "reason": "Remove stray possessive র from determiner কিছু."
     }
   ],
   "2023-07-22-rajnitir-mathe-chokka-chaifur-theke-hiro-alom": [
@@ -1106,6 +1120,101 @@
       "after": "প্রতিশোধমূলক হামলা চালানোর কথা বলেছেন",
       "occurrences": 1,
       "reason": "Restore missing possessive র before কথা; preserve attributed statement."
+    }
+  ],
+  "2024-10-26-biday-agnikonna": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "১৯৬৭ সনে জেলে গেটে",
+      "after": "১৯৬৭ সনে জেলের গেটে",
+      "occurrences": 1,
+      "reason": "Restore missing possessive র before গেটে."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "দলের নেতৃত্বের আসার পর",
+      "after": "দলের নেতৃত্বে আসার পর",
+      "occurrences": 1,
+      "reason": "Remove stray possessive র from locative phrase."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "পাবলিক বাস চেপেই",
+      "after": "পাবলিক বাসে চেপেই",
+      "occurrences": 1,
+      "reason": "Restore missing locative vowel."
+    }
+  ],
+  "2024-10-19-kon-pothe-jamayater-rajniti": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "তাদের বিরুদ্ধে ওঠছে",
+      "after": "তাদের বিরুদ্ধে উঠছে",
+      "occurrences": 1,
+      "reason": "Correct progressive verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বিশ্ববিদ্যালয়ে বিএনপি’র অঙ্গসংগঠন",
+      "after": "বিশ্ববিদ্যালয়ে বিএনপির অঙ্গসংগঠন",
+      "occurrences": 1,
+      "reason": "Remove unnecessary apostrophe before possessive suffix."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বিএনপি’র ছাত্রদলের সন্ত্রাসী",
+      "after": "বিএনপির ছাত্রদলের সন্ত্রাসী",
+      "occurrences": 1,
+      "reason": "Remove unnecessary apostrophe before possessive suffix."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "ছাত্রলীগের চেয়ে বিএনপি’র ছাত্রদল",
+      "after": "ছাত্রলীগের চেয়ে বিএনপির ছাত্রদল",
+      "occurrences": 1,
+      "reason": "Remove unnecessary possessive apostrophe."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "শিবিরের প্রতি বিএনপি’র ছাত্রদলের",
+      "after": "শিবিরের প্রতি বিএনপির ছাত্রদলের",
+      "occurrences": 1,
+      "reason": "Remove unnecessary possessive apostrophe."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "অংশ নেওয়ায় বিএনপি’র ছাত্র সংগঠন",
+      "after": "অংশ নেওয়ায় বিএনপির ছাত্র সংগঠন",
+      "occurrences": 1,
+      "reason": "Remove unnecessary possessive apostrophe."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "তাদের বিএনপি’কে সমর্থন",
+      "after": "তাদের বিএনপিকে সমর্থন",
+      "occurrences": 1,
+      "reason": "Remove unnecessary apostrophe before case suffix."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "লাভ হয় বিএনপি’র",
+      "after": "লাভ হয় বিএনপির",
+      "occurrences": 1,
+      "reason": "Remove unnecessary possessive apostrophe."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "এতদসত্ত্বেও জামায়াতে নির্ভার",
+      "after": "এতদসত্ত্বেও জামায়াত নির্ভার",
+      "occurrences": 1,
+      "reason": "Remove stray vowel from subject."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "জনগণ যে সকল ক্ষমতা উৎস",
+      "after": "জনগণ যে সকল ক্ষমতার উৎস",
+      "occurrences": 1,
+      "reason": "Restore missing possessive ending before উৎস."
     }
   ]
 }
