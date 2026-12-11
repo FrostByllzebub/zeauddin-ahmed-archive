@@ -1,0 +1,111 @@
+{
+  "version": 159,
+  "sourceCommit": "5f54302c906085b93fdbefbce9d085cbb5607038",
+  "githubCommit": "b9a9bb7f0427a911cbc53394f3add65dda80352b",
+  "deploymentId": "appgdep_6b1be55bcbec8191b50699af8f2726df",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T12:02:14.742910+00:00",
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48777963564,
+    "conclusion": "success"
+  },
+  "catalogRevision": "69a03149cc8d1fc976532bdc7a9261f363466108ccfe26495c853a74e0c58f9b",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2024-01-06-mnda-arthnitih-smpdshali-votprarthi": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "ব্যবসা ইত্যাদি খাত প্রাপ্ত বেনিফিট",
+        "after": "ব্যবসা ইত্যাদি খাতে প্রাপ্ত বেনিফিট",
+        "occurrences": 1,
+        "reason": "Restore missing locative ending before প্রাপ্ত."
+      }
+    ],
+    "2023-12-16-transgender-o-shomajer-drishtibhongi": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "ইমেইলে হোচিমিনের সেশন স্পিকার হিসেবে আমন্ত্রণ",
+        "after": "ইমেইলে হোচিমিনকে সেশন স্পিকার হিসেবে আমন্ত্রণ",
+        "occurrences": 1,
+        "reason": "Correct object case ending for the invited guest."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "ছেলের শরীর নিয়ে জন্মে নিলেও",
+        "after": "ছেলের শরীর নিয়ে জন্ম নিলেও",
+        "occurrences": 1,
+        "reason": "Remove stray vowel from noun জন্ম before নিলেও."
+      }
+    ],
+    "2023-12-09-bharotbidbesh-keno-bangladesher-jatiyo-issue": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "অসংখ্য নারীর ধর্ষিতার দায়ে",
+        "after": "অসংখ্য নারীর ধর্ষণের দায়ে",
+        "occurrences": 1,
+        "reason": "Correct action-noun form in the existing allegation; preserve the allegation without factual rewriting."
+      }
+    ],
+    "2023-10-28-filistine-hamas-ki-chay": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "আর কোন জায়গায়ই থাকল না",
+        "after": "আর কোন জায়গাই থাকল না",
+        "occurrences": 1,
+        "reason": "Remove stray locative ending from subject জায়গাই."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "হাসান শুধু মুসলমান হলে",
+        "after": "হামাস শুধু মুসলমান হলে",
+        "occurrences": 1,
+        "reason": "Correct mistyped organization name in the paragraph consistently discussing হামাস."
+      }
+    ]
+  },
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, feed and anonymous private endpoint denial passed. All six corrections verified live; December 16 original-source row remains hidden.",
+  "liveSeoEvidence": "live-checkpoint-159.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 126,
+    "corrected": 82,
+    "reviewedParagraphs": 1093,
+    "remaining": 374,
+    "tracks": {
+      "identity": {
+        "verified": 68,
+        "remaining": 432
+      },
+      "datesAndProvenance": {
+        "verified": 69,
+        "remaining": 431
+      },
+      "sourceAvailability": {
+        "verified": 99,
+        "remaining": 401
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 0,
+    "complete": false
+  },
+  "provenanceReconciliations": {
+    "record": "provenance-reconciliations.json",
+    "updatedArticles": [
+      "2023-12-16-transgender-o-shomajer-drishtibhongi"
+    ],
+    "primaryDatesUnchanged": true,
+    "sourceHistoryPreserved": true
+  },
+  "provenance": "Owner-confirmed December 16 online and December 17 print dates preserved, with original URL retained privately and source row hidden. December 9 Bengali and English editions remain one entry. Columns 135, 137 and 138 await editorial confirmations and are not counted complete."
+}
