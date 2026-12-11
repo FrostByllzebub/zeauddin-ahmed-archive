@@ -1,0 +1,188 @@
+{
+  "version": 196,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-05-21-durniti-o-dosharoper-rajniti": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "অনেক বেশী—এমন অভিযোগ",
+        "after": "অনেক বেশি—এমন অভিযোগ",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel or locative case suffix in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "আরও বেশী দুর্নীতি",
+        "after": "আরও বেশি দুর্নীতি",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel or locative case suffix in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "বাংলাদেশের চেয়ে আরও বেশী",
+        "after": "বাংলাদেশের চেয়ে আরও বেশি",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel or locative case suffix in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "সবচেয়ে বেশী দুর্নীতিগ্রস্ত",
+        "after": "সবচেয়ে বেশি দুর্নীতিগ্রস্ত",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel or locative case suffix in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "সব সরকারের আমলই দেখা গেছে",
+        "after": "সব সরকারের আমলেই দেখা গেছে",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel or locative case suffix in narrow context."
+      }
+    ],
+    "2022-05-19-bangladesher-arthik-shastho-eto-durbal-noy": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "পদত্যাগ দাবী করছে",
+        "after": "পদত্যাগ দাবি করছে",
+        "occurrences": 1,
+        "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "হস্তান্তরে রাজী হয়েছেন",
+        "after": "হস্তান্তরে রাজি হয়েছেন",
+        "occurrences": 1,
+        "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "দ্বিগুণ বেশী ভোট",
+        "after": "দ্বিগুণ বেশি ভোট",
+        "occurrences": 1,
+        "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "সমৃদ্ধি আনায়নে জরুরি",
+        "after": "সমৃদ্ধি আনয়নে জরুরি",
+        "occurrences": 1,
+        "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "ঋণ দিতেও রাজী হচ্ছে না",
+        "after": "ঋণ দিতেও রাজি হচ্ছে না",
+        "occurrences": 1,
+        "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বাংলাদেশ দিতে রাজী হয়নি",
+        "after": "বাংলাদেশ দিতে রাজি হয়নি",
+        "occurrences": 1,
+        "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "ডলারেরও বেশী",
+        "after": "ডলারেরও বেশি",
+        "occurrences": 1,
+        "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "সূচক অনেক বেশী শক্তিশালী",
+        "after": "সূচক অনেক বেশি শক্তিশালী",
+        "occurrences": 1,
+        "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "বেশী সুদ ও স্বল্পমেয়াদের",
+        "after": "বেশি সুদ ও স্বল্পমেয়াদের",
+        "occurrences": 1,
+        "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "বাংলাদেশের বেশীরভাগ বৈদেশিক",
+        "after": "বাংলাদেশের বেশিরভাগ বৈদেশিক",
+        "occurrences": 1,
+        "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "এই ঋণের বেশীরভাগ",
+        "after": "এই ঋণের বেশিরভাগ",
+        "occurrences": 1,
+        "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "পণ্য কিন্তু বেশী ঢুকছে না",
+        "after": "পণ্য কিন্তু বেশি ঢুকছে না",
+        "occurrences": 1,
+        "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "আরও বেশী সতর্ক",
+        "after": "আরও বেশি সতর্ক",
+        "occurrences": 1,
+        "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+      }
+    ]
+  },
+  "correctedOccurrences": 18,
+  "verifiedFullLiveParagraphs": 9,
+  "liveSeoEvidence": "live-checkpoint-196.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 196,
+    "corrected": 152,
+    "reviewedParagraphs": 1674,
+    "remaining": 304,
+    "tracks": {
+      "identity": {
+        "verified": 90,
+        "remaining": 410
+      },
+      "datesAndProvenance": {
+        "verified": 89,
+        "remaining": 411
+      },
+      "sourceAvailability": {
+        "verified": 172,
+        "remaining": 328
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "sourceCommit": "9b2b001ca433dae5093267f51aba68d667f4e544",
+  "githubCommit": "a01324ccb8ea176659037b044e11c8ef9e3c8d80",
+  "deploymentId": "appgdep_6b1c2657425c8191b0e0ac78c4b82760",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "da4945b796a16dddfd255d942dbb33b013e6795fac672d0ee2712eceb979afa4",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-11T16:36:51.596191+00:00",
+  "githubValidation": {
+    "runId": 48826457139,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images revisions security headers search feed and anonymous private endpoint denial passed. Eighteen guarded replacement rules/occurrences verified using nine complete expected live paragraphs; originals absent. Paragraph boundary whitespace trimmed identically to DOM extraction, no internal normalization.",
+  "provenance": "Read column231 seven paragraphs and232 eight paragraphs fully with titles captions headings. First five short-vowel/locative case corrections only; wrong attached provenance note described পাকিস্তানের আনপ্রেডিক্টেবল রাজনীতি dated30April2022, cannot establish this21May2022 record. Protected overlay now documents mismatch and pending direct reconciliation, preserves immutable history and catalog primary metadata, no invented source/date verification. Second thirteen narrow vowel/আনয়ন spelling corrections. Preserve every financial economic political historical legal numerical assertion exchange rates debt ratios forecast named person geographic detail older forms and quotations, no factual adjudication. Both original URLs empty and fresh exact-title author queries unrelated. Two prior explicit date issues and owner wording questions remain open.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
