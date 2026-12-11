@@ -3245,5 +3245,109 @@
       "occurrences": 1,
       "reason": "Restore missing object case ending."
     }
+  ],
+  "2023-01-12-rashtra-kathamo-meramote-bnpir-27-dofa": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "উপর দিতে দৌড় দিতে",
+      "after": "উপর দিয়ে দৌড় দিতে",
+      "occurrences": 1,
+      "reason": "Correct preposition spelling."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "মালয়েশীয়ার",
+      "after": "মালয়েশিয়ার",
+      "occurrences": 1,
+      "reason": "Correct short vowel in country name."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "ন্যায্য মজুরী নিশ্চিত করার মতো",
+      "after": "ন্যায্য মজুরি নিশ্চিত করার মতো",
+      "occurrences": 1,
+      "reason": "Correct short vowel in মজুরি using unique context."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "আদালত পরে এই বাতিল করে দেয়",
+      "after": "আদালত পরে এই আইন বাতিল করে দেয়",
+      "occurrences": 1,
+      "reason": "Restore publisher-corroborated omitted noun আইন."
+    }
+  ],
+  "2023-01-07-jonmot-gothone-samajik-jogajog-maddhom": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "সংবাদ হয়ে উঠে না",
+      "after": "সংবাদ হয়ে ওঠে না",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "খুব বেশী তাৎপর্যপূর্ণ",
+      "after": "খুব বেশি তাৎপর্যপূর্ণ",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "সংশ্লিষ্টতা উদঘাটিত হলেই",
+      "after": "সংশ্লিষ্টতা উদ্ঘাটিত হলেই",
+      "occurrences": 1,
+      "reason": "Restore conjunct in উদ্ঘাটিত."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "‘কাওয়্যা’",
+      "after": "‘কাউয়া’",
+      "occurrences": 1,
+      "reason": "Use owner-confirmed spelling of this recurring quoted political epithet."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "হেলান উদ্দিন জনি",
+      "after": "হেলাল উদ্দিন জনি",
+      "occurrences": 1,
+      "reason": "Correct public figure first-name consonant; reporting matches role and event."
+    }
+  ],
+  "2023-01-05-rangpure-nirbachon-awami-liger-jonno-sotorko-sonket": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "রিক্সা",
+      "after": "রিকশা",
+      "occurrences": 4,
+      "reason": "Correct consonant in borrowed vehicle noun and compounds."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "বিজয়ী প্রার্থী মোস্তাফিজুর রহমানও",
+      "after": "বিজয়ী প্রার্থী মোস্তাফিজার রহমানও",
+      "occurrences": 1,
+      "reason": "Correct same winning candidate first-name vowel, matching opening and publisher."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "বিরোধী দলে সত্য-মিথ্যা প্রচারের",
+      "after": "বিরোধী দলের সত্য-মিথ্যা প্রচারের",
+      "occurrences": 1,
+      "reason": "Restore missing possessive consonant."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "‘কাউয়্যা’",
+      "after": "‘কাউয়া’",
+      "occurrences": 1,
+      "reason": "Use owner-confirmed spelling of recurring quoted political epithet."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "খুশীর আরেকটি খবর",
+      "after": "খুশির আরেকটি খবর",
+      "occurrences": 1,
+      "reason": "Correct short vowel in খুশি."
+    }
   ]
 }

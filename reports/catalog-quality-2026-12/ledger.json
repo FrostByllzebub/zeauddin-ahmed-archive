@@ -18296,19 +18296,86 @@
       "url": "https://zeauddinahmed.com/articles/2023-01-12-rashtra-kathamo-meramote-bnpir-27-dofa",
       "baselineTextSha256": "07d83db0dbb28c38df4f67a297e359dc53e0600c308545c8178b631dbaab528d",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
+      "sourceAvailability": "verified",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "উপর দিতে দৌড় দিতে",
+          "after": "উপর দিয়ে দৌড় দিতে",
+          "occurrences": 1,
+          "reason": "Correct preposition spelling."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "মালয়েশীয়ার",
+          "after": "মালয়েশিয়ার",
+          "occurrences": 1,
+          "reason": "Correct short vowel in country name."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "ন্যায্য মজুরী নিশ্চিত করার মতো",
+          "after": "ন্যায্য মজুরি নিশ্চিত করার মতো",
+          "occurrences": 1,
+          "reason": "Correct short vowel in মজুরি using unique context."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "আদালত পরে এই বাতিল করে দেয়",
+          "after": "আদালত পরে এই আইন বাতিল করে দেয়",
+          "occurrences": 1,
+          "reason": "Restore publisher-corroborated omitted noun আইন."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 3 ২০০৮০-২০১২: publisher repeats five-digit year; owner asked whether ২০০৮-২০১২ intended. Preserve until confirmed."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T13:54:05.473237+00:00",
+        "paragraphsRead": 9,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all nine paragraphs title caption headings and complete matching publisher main article through bio. Corrected preposition country vowel মজুরি vowel and source-corroborated omitted আইন noun. Preserved all constitutional political legal assertions quotations names ordinal forms and numeric claims. Five-digit year pending owner."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T13:54:05.473237+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/100601",
+        "title": "রাষ্ট্রকাঠামো মেরামতে বিএনপির ২৭ দফা",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১২ জানুয়ারি ২০২৩, ১২:৪৫",
+        "section": "মুক্তবচন",
+        "scope": "Read complete publisher main article through author bio corresponding to all nine local paragraphs. Publisher omits some manuscript clauses; retain edition differences. Both source and manuscript repeat ২০০৮০ year, pending owner. Online date agrees; printed date unknown.",
+        "directHttpStatus": 403
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T13:54:05.473237+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/100601",
+        "title": "রাষ্ট্রকাঠামো মেরামতে বিএনপির ২৭ দফা",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১২ জানুয়ারি ২০২৩, ১২:৪৫",
+        "section": "মুক্তবচন",
+        "scope": "Read complete publisher main article through author bio corresponding to all nine local paragraphs. Publisher omits some manuscript clauses; retain edition differences. Both source and manuscript repeat ২০০৮০ year, pending owner. Online date agrees; printed date unknown.",
+        "directHttpStatus": 403
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:54:05.473237+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/100601",
+        "title": "রাষ্ট্রকাঠামো মেরামতে বিএনপির ২৭ দফা",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১২ জানুয়ারি ২০২৩, ১২:৪৫",
+        "section": "মুক্তবচন",
+        "scope": "Read complete publisher main article through author bio corresponding to all nine local paragraphs. Publisher omits some manuscript clauses; retain edition differences. Both source and manuscript repeat ২০০৮০ year, pending owner. Online date agrees; printed date unknown.",
+        "directHttpStatus": 403
       }
     },
     {
@@ -18320,17 +18387,121 @@
       "paragraphCount": 9,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "cd3afe6914e291b4c6d04a08c5b8aa74a43e76a3a59a0511735448ab5023898c"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "f9024b36047b10fbe3b5f6a339a1ae5869b36ae54d53f5289e29941cd18d7124"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e50e3b2809e12114cd5254dbffa33a65b225f99407302768197a1ad91e729d03"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "23e7d6eb31be3b110e8da8ef8272fe957d395161dbd2cf39cd52e03541f7b1a6"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "a06402113131b161931426f070a7ceb450f3dd517489b96cc8dfb596f712fb1f"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "bcee6ddaa8fc03acc897055c25fad6b6b1c31c11a30341f4eb984309b3ad38de"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "c3511dcd5e71573bd72fa9e050db8ed51a02cf38a9c637d2c55d511339b0488d"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "fe976cb5c98748ccbb0ebe159f14716f6937374939913532cea644d16d2baf86"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "8f851c8f5eaf542af1d68287d0146bb0bb766644ca3218cdda52204ef4071864"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "সংবাদ হয়ে উঠে না",
+          "after": "সংবাদ হয়ে ওঠে না",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "খুব বেশী তাৎপর্যপূর্ণ",
+          "after": "খুব বেশি তাৎপর্যপূর্ণ",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "সংশ্লিষ্টতা উদঘাটিত হলেই",
+          "after": "সংশ্লিষ্টতা উদ্ঘাটিত হলেই",
+          "occurrences": 1,
+          "reason": "Restore conjunct in উদ্ঘাটিত."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "‘কাওয়্যা’",
+          "after": "‘কাউয়া’",
+          "occurrences": 1,
+          "reason": "Use owner-confirmed spelling of this recurring quoted political epithet."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "হেলান উদ্দিন জনি",
+          "after": "হেলাল উদ্দিন জনি",
+          "occurrences": 1,
+          "reason": "Correct public figure first-name consonant; reporting matches role and event."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:55:08.312844+00:00",
+        "url": null,
+        "outcome": "Fresh exact-title author searches yielded unrelated documents and different columns, no original January 7 publisher match.",
+        "scope": "Primary identity/date remain independently pending; no invented URL."
+      },
+      "lexicalReferences": [
+        {
+          "url": "https://sunnews24x7.com/index.php/news/article/sodesh/30324",
+          "note": "Reporting names Habiganj municipal Chhatra League joint convener হেলাল উদ্দিন জনি in same resignation context."
+        },
+        {
+          "url": "https://www.ebookbou.edu.bd/Books/Text/OS/SSC/ssc_2651_2026.pdf",
+          "note": "Previously verified official textbook sandhi উদ্ঘাটন supports derived উদ্ঘাটিত spelling."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T13:55:08.714Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "c6b7c7b269d1399a4496aa896434a75f79f821f2cd88b50413eaf40442e4dd88",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all nine paragraphs title caption headings. Corrected ওঠে বেশি উদ্ঘাটিত owner-confirmed quoted কাউয়া and attested public name হেলাল consonant. Preserved all dates including supplied ২০১৩ historical assertion rather than fact-correcting, all numbers names colloquial forms quotations allegations and political judgments. No matching original publisher found."
+        ]
       }
     },
     {
@@ -18340,19 +18511,91 @@
       "url": "https://zeauddinahmed.com/articles/2023-01-05-rangpure-nirbachon-awami-liger-jonno-sotorko-sonket",
       "baselineTextSha256": "755acb10bd81c5f44eca9b678bab5fea24d48971fa20a3113994a6440dae9b3a",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
+      "sourceAvailability": "verified",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "রিক্সা",
+          "after": "রিকশা",
+          "occurrences": 4,
+          "reason": "Correct consonant in borrowed vehicle noun and compounds."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বিজয়ী প্রার্থী মোস্তাফিজুর রহমানও",
+          "after": "বিজয়ী প্রার্থী মোস্তাফিজার রহমানও",
+          "occurrences": 1,
+          "reason": "Correct same winning candidate first-name vowel, matching opening and publisher."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "বিরোধী দলে সত্য-মিথ্যা প্রচারের",
+          "after": "বিরোধী দলের সত্য-মিথ্যা প্রচারের",
+          "occurrences": 1,
+          "reason": "Restore missing possessive consonant."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "‘কাউয়্যা’",
+          "after": "‘কাউয়া’",
+          "occurrences": 1,
+          "reason": "Use owner-confirmed spelling of recurring quoted political epithet."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "খুশীর আরেকটি খবর",
+          "after": "খুশির আরেকটি খবর",
+          "occurrences": 1,
+          "reason": "Correct short vowel in খুশি."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 3 আমাকে শুনে versus publisher শুনিয়ে: owner asked; retain original until intended direction confirmed.",
+        "Paragraph 7 অবচ্ছিন্ন থাকুক versus possible অবিচ্ছিন্ন: publisher rewrites সবসময় থাকুক; owner asked, retain original."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T13:56:45.346397+00:00",
+        "paragraphsRead": 8,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all eight local paragraphs title caption headings and full corresponding publisher main article through bio including separately retrieved ending. Corrected vehicle consonants candidate name vowel missing possessive consonant owner-confirmed কাউয়া and খুশি vowel. Preserved electoral arithmetic numbers dates political allegations quotations memories older স্ট্যাণ্ড জিতেননি and name variants. Hearing-direction and continuity words pending owner."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T13:56:45.346397+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/9552/1672887293",
+        "title": "রংপুরের নির্বাচন আ. লীগের জন্য সতর্কসংকেত",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "৫ জানুয়ারি, ২০২৩ ০৮:৫৪",
+        "scope": "Read complete publisher main article through author bio matching eight manuscript paragraphs with ordinary copy editing paragraph splits and shortened title. Preserve manuscript election numbers and older forms. Publisher corroborates candidate first name মোস্তাফিজার, quoted কাউয়া and possessive দলের. Two publisher editorial rewrites do not establish original intended wording; owner clarification pending. Online date agrees, printed date unknown.",
+        "directHttpStatus": 403
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T13:56:45.346397+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/9552/1672887293",
+        "title": "রংপুরের নির্বাচন আ. লীগের জন্য সতর্কসংকেত",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "৫ জানুয়ারি, ২০২৩ ০৮:৫৪",
+        "scope": "Read complete publisher main article through author bio matching eight manuscript paragraphs with ordinary copy editing paragraph splits and shortened title. Preserve manuscript election numbers and older forms. Publisher corroborates candidate first name মোস্তাফিজার, quoted কাউয়া and possessive দলের. Two publisher editorial rewrites do not establish original intended wording; owner clarification pending. Online date agrees, printed date unknown.",
+        "directHttpStatus": 403
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:56:45.346397+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/9552/1672887293",
+        "title": "রংপুরের নির্বাচন আ. লীগের জন্য সতর্কসংকেত",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "৫ জানুয়ারি, ২০২৩ ০৮:৫৪",
+        "scope": "Read complete publisher main article through author bio matching eight manuscript paragraphs with ordinary copy editing paragraph splits and shortened title. Preserve manuscript election numbers and older forms. Publisher corroborates candidate first name মোস্তাফিজার, quoted কাউয়া and possessive দলের. Two publisher editorial rewrites do not establish original intended wording; owner clarification pending. Online date agrees, printed date unknown.",
+        "directHttpStatus": 403
       }
     },
     {

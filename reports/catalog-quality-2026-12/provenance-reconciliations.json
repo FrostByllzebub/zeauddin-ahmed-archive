@@ -628,6 +628,56 @@
           "directHttpStatus": 403
         }
       }
+    },
+    "2023-01-12-rashtra-kathamo-meramote-bnpir-27-dofa": {
+      "before": {
+        "authorNote": "Exact-title Facebook-profile search for ‘রাষ্ট্র-কাঠামো মেরামতে বিএনপি’র ২৭ দফা’ returned no result. The broader search ‘২৭ দফা’ surfaced unrelated posts by other accounts and no attributable Zeauddin Ahmed Bitu column. No matching article body, publication metadata, or original URL was exposed; this record remains unresolved.",
+        "publishedAt": "2023-01-12",
+        "publication": "সাম্প্রতিক দেশকাল",
+        "section": "মতামত",
+        "originalUrl": "https://www.shampratikdeshkal.com/opinion/100601"
+      },
+      "after": {
+        "section": "মুক্তবচন",
+        "authorNote": "The retained Shampratik Deshkal publisher page identifies জিয়াউদ্দীন আহমেদ and online publication 12 January 2023 at 12:45 in মুক্তবচন. The fresh audit read the complete matching main article through its author bio. Publisher omissions and editing remain edition differences; manuscript assertions are retained. Both versions repeat the five-digit ২০০৮০ year, which awaits owner clarification. Earlier unsuccessful Facebook-search notes remain in frozen intake history; printed date unknown."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-11T13:54:05.473237+00:00",
+          "url": "https://www.shampratikdeshkal.com/opinion/100601",
+          "title": "রাষ্ট্রকাঠামো মেরামতে বিএনপির ২৭ দফা",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "displayDate": "১২ জানুয়ারি ২০২৩, ১২:৪৫",
+          "section": "মুক্তবচন",
+          "scope": "Read complete publisher main article through author bio corresponding to all nine local paragraphs. Publisher omits some manuscript clauses; retain edition differences. Both source and manuscript repeat ২০০৮০ year, pending owner. Online date agrees; printed date unknown.",
+          "directHttpStatus": 403
+        }
+      }
+    },
+    "2023-01-05-rangpure-nirbachon-awami-liger-jonno-sotorko-sonket": {
+      "before": {
+        "authorNote": "Dainik Bangla publisher page verified at https://www.dainikbangla.com.bd/opinion/9552/1672887293. The page uses the headline variant ‘রংপুরের নির্বাচন আ. লীগের জন্য সতর্কসংকেত’, credits জিয়াউদ্দীন আহমেদ, is dated ৫ January ২০২৩, and its complete article text matches the archive body after spelling, punctuation, spacing, and paragraph-boundary differences. The longer Facebook/catalog headline is retained.",
+        "publishedAt": "2023-01-05",
+        "publication": "দৈনিক বাংলা",
+        "section": "মতামত",
+        "originalUrl": "https://www.dainikbangla.com.bd/opinion/9552/1672887293"
+      },
+      "after": {
+        "authorNote": "The retained Dainik Bangla publisher URL identifies জিয়াউদ্দীন আহমেদ and online publication 5 January 2023 at 08:54, under রংপুরের নির্বাচন আ. লীগের জন্য সতর্কসংকেত. The fresh audit reread its complete main article through the author bio and compared all eight local paragraphs. Retain the longer catalog title and manuscript edition differences. Publisher rewrites আমাকে শুনে as শুনিয়ে and অবচ্ছিন্ন as সবসময়; those local phrases remain pending owner clarification rather than silently adopting edited wording. Printed edition date remains unknown."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-11T13:56:45.346397+00:00",
+          "url": "https://www.dainikbangla.com.bd/opinion/9552/1672887293",
+          "title": "রংপুরের নির্বাচন আ. লীগের জন্য সতর্কসংকেত",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "displayDate": "৫ জানুয়ারি, ২০২৩ ০৮:৫৪",
+          "scope": "Read complete publisher main article through author bio matching eight manuscript paragraphs with ordinary copy editing paragraph splits and shortened title. Preserve manuscript election numbers and older forms. Publisher corroborates candidate first name মোস্তাফিজার, quoted কাউয়া and possessive দলের. Two publisher editorial rewrites do not establish original intended wording; owner clarification pending. Online date agrees, printed date unknown.",
+          "directHttpStatus": 403
+        }
+      }
     }
   }
 }
