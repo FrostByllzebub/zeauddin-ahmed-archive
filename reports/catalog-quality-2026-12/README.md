@@ -84,4 +84,3 @@ The six reviewed February/March 2026 Sangbad URLs now return the generic categor
 ## Provenance issue gate
 
 An explicit unresolved entry in a row's provenanceIssues also prevents audit completion, even if the row's status labels are later marked verified. Resolve the issue with evidence and retain its history. A source note about another headline is not evidence for the attached article.
-

@@ -1,0 +1,124 @@
+{
+  "version": 142,
+  "sourceCommit": "a3d71fd05475c3a838858d4de859a26c660e06bf",
+  "githubCommit": "9ad51db5a4d8fdfb8d76ea51a70ca2d1a89025dc",
+  "deploymentId": "appgdep_6b1bc87f43b481918586b62e74e487cd",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T09:57:58.689583+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48758548850,
+    "conclusion": "success"
+  },
+  "catalogRevision": "97762d289c5118cc31199aa47127ede2bb5e8349e2831a7024ef59691b36cca0",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2025-06-26-genghis-ar-halagu-khan-er-abirbhav": [
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "বর্তমান সরকারে পক্ষে",
+        "after": "বর্তমান সরকারের পক্ষে",
+        "occurrences": 1,
+        "reason": "Restore missing possessive র before পক্ষে; preserve meaning."
+      }
+    ],
+    "2025-06-22-ekti-sofor-ekadhik-shonket": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "বিএনপি থেকে দাবি ওঠল",
+        "after": "বিএনপি থেকে দাবি উঠল",
+        "occurrences": 1,
+        "reason": "Correct past-tense verb vowel উঠল."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "দেখা করল কী করল না",
+        "after": "দেখা করল কি করল না",
+        "occurrences": 1,
+        "reason": "Correct yes/no alternative particle কি; preserve question."
+      }
+    ],
+    "2025-06-14-obosheshe-note-bazaare-esheche": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "এই বৈশিষ্ট্যের আরও স্পষ্টভাবে",
+        "after": "এই বৈশিষ্ট্য আরও স্পষ্টভাবে",
+        "occurrences": 1,
+        "reason": "Remove stray possessive র from subject before আরও স্পষ্টভাবে."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "ওভিআই বা স্পার্কে খাতে",
+        "after": "ওভিআই বা স্পার্কের খাতে",
+        "occurrences": 1,
+        "reason": "Restore missing possessive র before খাতে; technical and cost claims unchanged."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "দক্ষিণ আফ্রিকা, আমেরিকা প্রভৃতি দেশে",
+        "after": "দক্ষিণ আফ্রিকা প্রভৃতি দেশে",
+        "occurrences": 1,
+        "reason": "Remove second accidental occurrence of আমেরিকা in same country list; first occurrence retained."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "শুধু কী তাই!",
+        "after": "শুধু কি তাই!",
+        "occurrences": 1,
+        "reason": "Correct yes/no rhetorical particle কি; preserve exclamation."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "দশ কোটি টাকার বেশি খরচ হওয়ার কথা হয়",
+        "after": "দশ কোটি টাকার বেশি খরচ হওয়ার কথা নয়",
+        "occurrences": 1,
+        "reason": "Owner explicitly confirmed কথা নয় on 2026-12-11; no independent change to the cost claim."
+      }
+    ],
+    "2025-06-01-chottogram-bondor-er-terminal-bitorko": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "এই চারটি টার্মিনালের মধ্য বড়",
+        "after": "এই চারটি টার্মিনালের মধ্যে বড়",
+        "occurrences": 1,
+        "reason": "Restore missing locative vowel sign before বড়; preserve comparison and claim."
+      }
+    ]
+  },
+  "liveSeoEvidence": "live-checkpoint-142.json",
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, feed and anonymous private endpoint denial passed. Nine exact corrections verified in production HTML.",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 85,
+    "corrected": 45,
+    "reviewedParagraphs": 701,
+    "remaining": 415,
+    "tracks": {
+      "identity": {
+        "verified": 33,
+        "remaining": 467
+      },
+      "datesAndProvenance": {
+        "verified": 34,
+        "remaining": 466
+      },
+      "sourceAvailability": {
+        "verified": 47,
+        "remaining": 453
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 1,
+    "complete": false
+  },
+  "provenance": "One unrelated source note remains explicitly unresolved and prevents audit completion."
+}
