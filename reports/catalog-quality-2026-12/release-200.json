@@ -1,0 +1,119 @@
+{
+  "version": 200,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-04-09-tip-sojjay-bangali-nari": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "নারীরা বেশী সৌন্দর্যচর্চা",
+        "after": "নারীরা বেশি সৌন্দর্যচর্চা",
+        "occurrences": 1,
+        "reason": "Correct short vowel, noun suffix or case ending in narrow context; preserve meaning."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "ভিন্ন ভিন্ন রীতি-পদ্ধতির চালু আছে",
+        "after": "ভিন্ন ভিন্ন রীতি-পদ্ধতি চালু আছে",
+        "occurrences": 1,
+        "reason": "Correct short vowel, noun suffix or case ending in narrow context; preserve meaning."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "সাজতে বেশী পছন্দ",
+        "after": "সাজতে বেশি পছন্দ",
+        "occurrences": 1,
+        "reason": "Correct short vowel, noun suffix or case ending in narrow context; preserve meaning."
+      }
+    ],
+    "2022-04-04-puraskar-batil-shobhoniya-noy": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "সাহিত্যজগতে খুব বেশী পরিচিত",
+        "after": "সাহিত্যজগতে খুব বেশি পরিচিত",
+        "occurrences": 1,
+        "reason": "Correct short vowel, noun suffix or case ending in narrow context; preserve meaning."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "নিজ এলাকায় তার পরিচিত আছে",
+        "after": "নিজ এলাকায় তার পরিচিতি আছে",
+        "occurrences": 1,
+        "reason": "Correct short vowel, noun suffix or case ending in narrow context; preserve meaning."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "মন্ত্রীদের বেশীরভাগ সাহিত্যজগৎ",
+        "after": "মন্ত্রীদের বেশিরভাগ সাহিত্যজগৎ",
+        "occurrences": 1,
+        "reason": "Correct short vowel, noun suffix or case ending in narrow context; preserve meaning."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "এই প্রক্রিয়ার সংশ্লিষ্ট ক্ষেত্রে অবদানের",
+        "after": "এই প্রক্রিয়ায় সংশ্লিষ্ট ক্ষেত্রে অবদানের",
+        "occurrences": 1,
+        "reason": "Correct short vowel, noun suffix or case ending in narrow context; preserve meaning."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "যাবজ্জীবন দণ্ডপ্রাপ্ত আসামী",
+        "after": "যাবজ্জীবন দণ্ডপ্রাপ্ত আসামি",
+        "occurrences": 1,
+        "reason": "Correct short vowel, noun suffix or case ending in narrow context; preserve meaning."
+      }
+    ]
+  },
+  "correctedOccurrences": 8,
+  "verifiedFullLiveParagraphs": 6,
+  "liveSeoEvidence": "live-checkpoint-200.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 204,
+    "corrected": 160,
+    "reviewedParagraphs": 1738,
+    "remaining": 296,
+    "tracks": {
+      "identity": {
+        "verified": 90,
+        "remaining": 410
+      },
+      "datesAndProvenance": {
+        "verified": 89,
+        "remaining": 411
+      },
+      "sourceAvailability": {
+        "verified": 180,
+        "remaining": 320
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "sourceCommit": "daf88431256f1d1bd04dfcc0c6b17a479bc33ab8",
+  "githubCommit": "eefbebdbb9d3eb5d9c5f3016891da6eaf049dddd",
+  "deploymentId": "appgdep_6b1c2cd9ec308191834c27b7afb8eb31",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "99566c6c4004f212f945993d09dd684bd9eb28325b2aa1d419f9e29059d75ed7",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-11T17:04:40.475802+00:00",
+  "githubValidation": {
+    "runId": 48831673979,
+    "conclusion": "success"
+  },
+  "smoke": "All500 routes/images revision security headers search feed private endpoint denial passed. Eight guarded spelling/case-ending corrections verified in six whole live paragraphs; originals absent, boundary whitespace trimmed only.",
+  "validationHistory": "Build65 tests passed terminal0. Live audit500 zero technical failures sitemap complete. GitHub exact code head CI success. Exact catalog revision matched and all six changed live paragraphs verified.",
+  "provenance": "Columns239/240 fully read, ten/eight paragraphs with titles captions headings. Three/five narrow spelling noun/case-ending corrections respectively. Names quotations all religious political legal historical assertions numbers and opinions unchanged. Preserve attested ফেরেস্তা alternative (https://en.wiktionary.org/wiki/ফেরেস্তা), accepted older forms and শর্ষিনা name (https://sarsinadarbarsharif.org/about).239 source URL absent/search no match;240 Deshkal74740 inaccessible, historical note retained not fresh identity/date proof. Two earlier provenance conflicts and owner questions remain unresolved.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
