@@ -1,0 +1,146 @@
+{
+  "version": 180,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-11-05-bhawal-bir-shohid-ahsanullah-master": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "বিএনপি-জামাত জোট সরকার",
+        "after": "বিএনপি-জামায়াত জোট সরকার",
+        "occurrences": 1,
+        "reason": "Correct named political party spelling."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "সন্ন্যাসীর হাতে খুন নিহত হন",
+        "after": "সন্ন্যাসীর হাতে নিহত হন",
+        "occurrences": 1,
+        "reason": "Remove redundant accidental adjacent killing/death wording; preserve claim."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "অর্থনীতিবিদ, কূটনৈতিক, রাজনৈতিক ব্যক্তিত্ব",
+        "after": "অর্থনীতিবিদ, কূটনীতিক, রাজনৈতিক ব্যক্তিত্ব",
+        "occurrences": 1,
+        "reason": "Correct person noun."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "বীর আহসানুল্লাহ মাস্টার ছিলেন",
+        "after": "বীর আহসানউল্লাহ মাস্টার ছিলেন",
+        "occurrences": 1,
+        "reason": "Correct one internal spelling of same named subject, matching title and other paragraphs."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "এতদসত্ত্বেও শ্রমিকেরা",
+        "after": "এতৎসত্ত্বেও শ্রমিকেরা",
+        "occurrences": 1,
+        "reason": "Correct Sanskrit sandhi."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "আহসানউল্লাহ মাস্টারকে স্মরণে",
+        "after": "আহসানউল্লাহ মাস্টারের স্মরণে",
+        "occurrences": 1,
+        "reason": "Correct possessive case ending."
+      }
+    ],
+    "2022-11-03-evm-niye-joto-proshno": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "ইলেক্ট্রনিক ভোটিং মেশিন বা ইভিএম",
+        "after": "ইলেকট্রনিক ভোটিং মেশিন বা ইভিএম",
+        "occurrences": 1,
+        "reason": "Use owner-confirmed electronic-voting-machine Bengali spelling."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "প্রাথমিক খরচ বেশী হলেও",
+        "after": "প্রাথমিক খরচ বেশি হলেও",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "আরও বেশী আতঙ্কিত করেছে",
+        "after": "আরও বেশি আতঙ্কিত করেছে",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "থাকায় নির্বাচন সময় আরম্ভ",
+        "after": "থাকায় নির্বাচনের সময় আরম্ভ",
+        "occurrences": 1,
+        "reason": "Restore possessive case ending."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "কারচুপি করে জিতার জন্য",
+        "after": "কারচুপি করে জেতার জন্য",
+        "occurrences": 1,
+        "reason": "Correct infinitive vowel."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "মূল্যবোধ উজ্জীবিত হতে",
+        "after": "মূল্যবোধে উজ্জীবিত হতে",
+        "occurrences": 1,
+        "reason": "Restore missing locative vowel."
+      }
+    ]
+  },
+  "correctedOccurrences": 12,
+  "liveSeoEvidence": "live-checkpoint-180.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 169,
+    "corrected": 125,
+    "reviewedParagraphs": 1461,
+    "remaining": 331,
+    "tracks": {
+      "identity": {
+        "verified": 87,
+        "remaining": 413
+      },
+      "datesAndProvenance": {
+        "verified": 86,
+        "remaining": 414
+      },
+      "sourceAvailability": {
+        "verified": 148,
+        "remaining": 352
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "All exact field occurrence and corrected-context absence guards passed before mutation. Read local articles completely in bounded chunks. Six narrow corrections per article. Provenance correction guarded by exact prior metadata and protected primary date publication URL.",
+  "provenance": "Read columns 199 and 200 completely, nine and eight paragraphs respectively, titles captions headings. Preserve all named persons family memories historical political legal numerical military and EVM technical security/procurement claims and device quotation. Preserve accepted older forms and name spacing; আঙ্গুল retained as attested older dictionary alternative. No original publisher URL recovered for 199. Deshkal URL 94069 unavailable for 200. Its prior provenance note mistakenly described the unrelated Bhawal/Ahsanullah article; guarded reconciliation documents misattachment and unavailable verification, without inventing identity/date evidence or changing primary metadata or frozen intake. EVM electronic spelling follows owner instruction. Two prior explicit provenance issues and all owner wording questions remain unresolved.",
+  "warnings": [
+    "GitHub action v4 Node 20 metadata warning persists; forced Node 24 validation succeeded. Infrastructure action upgrade remains separate."
+  ],
+  "sourceCommit": "0b503290e89807cf80cf60cc2141ae26af83ea3f",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "githubCommit": "eb24934c398babd65437a457b16da6c6c5950215",
+  "deploymentId": "appgdep_6b1c0d3bd8a08191ac59108b9eae6224",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "1714a3500cbb9e96e01cf68a078b7981f38e5df98eaed3da2ada915d3cc1d929",
+  "verifiedAt": "2026-12-11T14:49:35.874025+00:00",
+  "githubValidation": {
+    "runId": 48806144985,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 article routes and images, revisions, security headers, search, feed and anonymous private endpoint denial passed. All twelve correction rules / occurrences verified using twelve complete expected live paragraphs; original paragraphs absent."
+}
