@@ -45,6 +45,9 @@ for (const { route, title } of routes) {
   if (route.startsWith('/articles/')) {
     assert(!html.includes(publicationDateNotice), `Repetitive article notice returned: ${route}`);
     const article = articles.find(a => route === `/articles/${a.slug}`)!;
+    for (const edition of article.sourceEditions ?? []) {
+      assert(html.includes(`href="${edition.url}"`) && html.includes(edition.language === 'bn' ? 'বাংলা সংস্করণ' : 'English edition'), `Language edition link missing: ${route}`);
+    }
     for (const edition of getRepublications(article.slug)) {
       assert(html.includes('পুনঃপ্রকাশ সম্পর্কিত তথ্য') && html.includes(edition.title) && html.includes(edition.publishedDateLabel) && html.includes(edition.originalUrl), `Republication notice missing: ${route}`);
     }

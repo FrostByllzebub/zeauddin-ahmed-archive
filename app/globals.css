@@ -65,3 +65,5 @@
 @media(max-width:600px){.policy-document{padding:32px 0 40px}.policy-heading>p{font-size:16px}.policy-contents{padding:20px}.policy-contents ol{grid-template-columns:1fr}.policy-section h2{font-size:25px}.policy-section p,.policy-section .notice{font-size:16px;line-height:1.9}.policy-form-wrap{padding:18px}.policy-action{padding-left:16px}}
 
 .policy-request-form .memory-honeypot{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+
+.source-editions { display: grid; gap: 0.5rem; }

@@ -959,6 +959,13 @@ export const archiveMetadata = [
     "publishedDateLabel": "১৬ ডিসেম্বর ২০২৩"
   },
   {
+    "slug": "2023-12-09-bharotbidbesh-keno-bangladesher-jatiyo-issue",
+    "title": "ভারতবিদ্বেষ কেন বাংলাদেশের জাতীয় ইস্যু",
+    "publication": "Views Bangladesh",
+    "publishedAt": "2023-12-09",
+    "publishedDateLabel": "৯ ডিসেম্বর ২০২৩"
+  },
+  {
     "slug": "2023-10-28-filistine-hamas-ki-chay",
     "title": "ফিলিস্তিনে হামাস কী চায়",
     "publication": "সংবাদ",

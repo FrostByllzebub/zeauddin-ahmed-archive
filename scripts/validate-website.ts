@@ -33,6 +33,14 @@ export function validateCatalog() {
       assert(!sourceUrls.has(source), `Duplicate original source URL: ${article.slug}`);
       sourceUrls.add(source);
     }
+    if (article.sourceEditions?.length) {
+      assert(article.sourceEditions.some(edition => edition.url === article.originalUrl), `Primary edition missing: ${article.slug}`);
+      assert.equal(new Set(article.sourceEditions.map(edition => edition.language)).size, article.sourceEditions.length, `Duplicate language edition: ${article.slug}`);
+      for (const edition of article.sourceEditions) {
+        assert(edition.title && ['bn', 'en'].includes(edition.language), `Invalid source edition: ${article.slug}`);
+        assert.equal(new URL(edition.url).protocol, 'https:', `Invalid edition URL: ${article.slug}`);
+      }
+    }
     assert(article.rightsStatus === 'full_text_permitted', `Full-text publication not approved: ${article.slug}`);
     assert(article.body.some(section => section.paragraphs.some(paragraph => paragraph.trim())), `Empty article: ${article.slug}`);
     assert(/^\d{4}-\d{2}-\d{2}$/.test(article.publishedAt)

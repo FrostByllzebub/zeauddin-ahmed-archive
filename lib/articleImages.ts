@@ -19,6 +19,10 @@ export const articleImages: Record<string, { width: number; height: number }> = 
     "width": 828,
     "height": 551
   },
+  "/articles/2023-12-09-bharotbidbesh-keno-bangladesher-jatiyo-issue.webp": {
+    "width": 828,
+    "height": 466
+  },
   "/articles/2025-01-05-shetpotre-notun-ki-ache.webp": {
     "width": 1672,
     "height": 941
