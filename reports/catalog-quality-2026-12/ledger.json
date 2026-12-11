@@ -19626,16 +19626,53 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "সংগৃহীত তথ্য সাক্ষী বা প্রমাণ",
+          "after": "সংগৃহীত তথ্য সাক্ষ্য বা প্রমাণ",
+          "occurrences": 1,
+          "reason": "Correct testimony noun spelling."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "৩০০ জনেরও বেশী রাজনীতিক",
+          "after": "৩০০ জনেরও বেশি রাজনীতিক",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বাংলাদেশ থেকে অনেক বেশী",
+          "after": "বাংলাদেশ থেকে অনেক বেশি",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "একজন কর্মকর্তা সাক্ষী দিয়েছিলেন",
+          "after": "একজন কর্মকর্তা সাক্ষ্য দিয়েছিলেন",
+          "occurrences": 1,
+          "reason": "Correct testimony noun spelling."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 6 ঘুষ-দুর্নীতির মাধ্যমে ... শাস্তি: owner asked whether দায়ে intended; preserve claim until confirmed."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T14:30:46.946681+00:00",
+        "paragraphsRead": 9,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read title caption headings and all nine paragraphs completely in two bounded reads. Four narrow testimony-noun and vowel corrections. Preserve names foreign spelling variants old forms all historical political legal financial numerical and biographical assertions quoted statements and dates. Means-versus-reason wording pending owner; not counted complete. Current original publisher URL redirects from sangbad.net.bd to sangbad.net and exposes generic opinion page without matching article body, title date or author; older stored verification is historical only, not a fresh identity/date verification."
       }
     },
     {
@@ -19648,16 +19685,103 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "95cb1bb329f23193bf7680135a5fb7a85c73fce2425eb0b455037e08543a20f7"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "72b1223b0c30d3dea99c2bc642e4e9b5d177230ec15a62eb7890ff7394a6485a"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "1eea19c666ae979c5e0746f198c62e48b8ec2169fe11338fd357de23f3c23809"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "e6e26d42697e86472912b8ecc05ab3a0a68dfbb0863b392f7669ba15741cca73"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "bd2ea41469e918d0154baff123ffd54c40f5a81d9b1eb1a14127bd0db2582001"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "6c771d424c36e47e96e2caeda637fac0b474cee813cc89dcd05a62c586dd10b6"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "b8c4fdae35b0c1ed895b4a6254597b5e1ad24cf2c99c2be100a5f35cb3cd50e6"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "ব্যানার টানানোর জায়গা",
+          "after": "ব্যানার টাঙানোর জায়গা",
+          "occurrences": 1,
+          "reason": "Correct consonant in hanging banner verb."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "প্রতিযোগিতায় টিকার জন্য",
+          "after": "প্রতিযোগিতায় টেকার জন্য",
+          "occurrences": 1,
+          "reason": "Correct infinitive vowel in enduring competition."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "উদ্বোধনী খেলা হবে উদ্বোধনী খেলা হবে",
+          "after": "উদ্বোধনী খেলা হবে",
+          "occurrences": 1,
+          "reason": "Remove exact accidental adjacent duplicated phrase."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "ইতালি এবং জার্মান চারবার",
+          "after": "ইতালি এবং জার্মানি চারবার",
+          "occurrences": 1,
+          "reason": "Restore final vowel in country noun; following sentence already uses Germany noun."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "মালয়েশীয়ার",
+          "after": "মালয়েশিয়ার",
+          "occurrences": 2,
+          "reason": "Correct country-name short vowel."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "পরিচিতি গড়ে উঠা সত্ত্বেও",
+          "after": "পরিচিতি গড়ে ওঠা সত্ত্বেও",
+          "occurrences": 1,
+          "reason": "Correct infinitive vowel."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T14:31:45.205Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "05d29e71e2c565b1b7cccd0a0452f09c56d6b05a2c39bd96647f841c12cd9473",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all seven paragraphs completely in two bounded chunks. Seven correction occurrences: banner-hanging consonant, টেকার infinitive vowel, exact accidental repeated opening-match phrase, country Germany final vowel, two Malaysia spellings and ওঠা infinitive. Preserve all family memory personal names historical sporting geographical numerical political claims quotations dialect older spellings and foreign-name variants. টাকশাল and ম্যারাডোনা retained. Exact title-author search returned unrelated posts only, no original URL or date identity verification inferred."
+        ]
       }
     },
     {

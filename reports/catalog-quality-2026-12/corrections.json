@@ -3827,5 +3827,79 @@
       "occurrences": 1,
       "reason": "Correct short vowel in রাজি."
     }
+  ],
+  "2022-11-26-durnitir-sathe-orth-pacharer-shomporko": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "সংগৃহীত তথ্য সাক্ষী বা প্রমাণ",
+      "after": "সংগৃহীত তথ্য সাক্ষ্য বা প্রমাণ",
+      "occurrences": 1,
+      "reason": "Correct testimony noun spelling."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "৩০০ জনেরও বেশী রাজনীতিক",
+      "after": "৩০০ জনেরও বেশি রাজনীতিক",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বাংলাদেশ থেকে অনেক বেশী",
+      "after": "বাংলাদেশ থেকে অনেক বেশি",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "একজন কর্মকর্তা সাক্ষী দিয়েছিলেন",
+      "after": "একজন কর্মকর্তা সাক্ষ্য দিয়েছিলেন",
+      "occurrences": 1,
+      "reason": "Correct testimony noun spelling."
+    }
+  ],
+  "2022-11-19-argentina-brazil-somorthokder-protijogita": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "ব্যানার টানানোর জায়গা",
+      "after": "ব্যানার টাঙানোর জায়গা",
+      "occurrences": 1,
+      "reason": "Correct consonant in hanging banner verb."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "প্রতিযোগিতায় টিকার জন্য",
+      "after": "প্রতিযোগিতায় টেকার জন্য",
+      "occurrences": 1,
+      "reason": "Correct infinitive vowel in enduring competition."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "উদ্বোধনী খেলা হবে উদ্বোধনী খেলা হবে",
+      "after": "উদ্বোধনী খেলা হবে",
+      "occurrences": 1,
+      "reason": "Remove exact accidental adjacent duplicated phrase."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "ইতালি এবং জার্মান চারবার",
+      "after": "ইতালি এবং জার্মানি চারবার",
+      "occurrences": 1,
+      "reason": "Restore final vowel in country noun; following sentence already uses Germany noun."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "মালয়েশীয়ার",
+      "after": "মালয়েশিয়ার",
+      "occurrences": 2,
+      "reason": "Correct country-name short vowel."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "পরিচিতি গড়ে উঠা সত্ত্বেও",
+      "after": "পরিচিতি গড়ে ওঠা সত্ত্বেও",
+      "occurrences": 1,
+      "reason": "Correct infinitive vowel."
+    }
   ]
 }
