@@ -8544,19 +8544,113 @@
       "url": "https://zeauddinahmed.com/articles/2025-03-29-notun-note-paowar-dinkhon",
       "baselineTextSha256": "0e760757de7a48dfd3fe015dabcd15b9ee6b90f96b6ded31b08987416735fe4f",
       "paragraphCount": 11,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "d2ddb68fb4ad83c91a37350653d66959c88c2aed977f9394f8a1025707557733"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "39ee01e66d9cadd50ceff0a2d27865fd10dc61b05297249c70eb9723a43c37c6"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "82b4fc3fc8bde5ac789d44b37a1a61f3248c1f7fceef99339f6fe022fd0de377"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "a25807b29145c74fe497a854e6c86439fc9803aee27c779974d042e01583bcc1"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "457e2956736590905058b5225c9924aec68c28e95f6ac8384c76f32aa412aaa5"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "e0b1486354d42f290498831589941c4b789bf4a49c265d2f29308ea588d9375b"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "03d0606f827ecc473cd16d9c955175d64a5297666ff076047ba5ee7e1b315190"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "9d51195a8ff3dcd513cdb0226f4bf0d9eab37efc786119f1455b402830ee1f6e"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "d941e2ad0c87bf4d433b28f6a58c45c82d9417ae22ae15764feba747ff2e7ceb"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "94878fca98415e7a73d1ff96988cab459ef0a35e44ba29e868425897d2cb61cb"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "680151c79f7aa5eba82287526ee2e6a3d4477c832963ef63abab561926a4b2a3"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "সেলামি দেওয়া-নেয়ায় রীতিতে",
+          "after": "সেলামি দেওয়া-নেয়ার রীতিতে",
+          "occurrences": 1,
+          "reason": "Correct possessive ending before রীতিতে."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "ধ্বংস বা পুড়ে ফেলা হবে",
+          "after": "ধ্বংস বা পুড়িয়ে ফেলা হবে",
+          "occurrences": 1,
+          "reason": "Correct causative verb spelling in passive construction."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "provenanceEvidence": {
+        "url": "https://viewsbangladesh.com/bn/the-date-of-receiving-new-notes/",
+        "publisherTitle": "নতুন নোট পাওয়ার দিনক্ষণ",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-03-29T05:21:46.728Z",
+        "method": "Fresh full publisher page read with matching distinctive body. Editorial differences not imported.",
+        "unknowns": [
+          "Printed edition date not established."
+        ],
+        "reviewedAt": "2026-12-11T10:12:59.207811+00:00",
+        "publisher": "Views Bangladesh",
+        "catalogDate": "2025-03-29",
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:12:59.207811+00:00",
+        "url": "https://viewsbangladesh.com/bn/the-date-of-receiving-new-notes/",
+        "outcome": "Full matching publisher article available."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:12:59.566Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "c8c823ee35fd0f3ae1e53c443c33b6b70862e78b9208fbf8f4fe395e3935938e",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eleven paragraphs during preceding continuation; durable full-read evidence and publisher details retained. Corrected possessive ending and causative verb only. Preserved technical terms, quoted speech, numerical mismatch and all claims."
+        ]
       }
     },
     {
@@ -8566,19 +8660,109 @@
       "url": "https://zeauddinahmed.com/articles/2025-03-13-bank-niye-obimrishshokari-boktobyo",
       "baselineTextSha256": "cafcac82c00b7fa678634f41571a898596bd10fedfad20bfb0215da367893fec",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "a124f96f908a520953b82df5c330edcfa35034c31541dcda8586114065dfac8a"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "e025b14408c625baef91bdba7ddfde1936324270880c8dabc11456a0b839a6e3"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "a827e4ee30b793479bd6277689550b54e0ab0796c96bb07b5b8dcde05623edaf"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "891278b86a9255cc9eaa22c7952f243aefcf69226918d72c55c537c1ed8b0130"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "4c79a4fc580a7e9b798a3fe77debb1c0a577443c54b17232b4344427b5d1edbe"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "e4c1a0287c1da53c2cceae22bb92a39750d33bb6a22e09f906373c852f49e237"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "6684c523639306765d4958bd71712f216344ae48c4109f299c4595804b95205c"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "e245b2712ac072e5c2d45324a26393ad01c87914bf7759dd2f51237ecfc85de8"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "d7c4c5e7ed85cea5cfa7a1b91007fba49d0fdfb758b6a808f6ea851749530961"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "7a9a02f7a76652083c2ee5c3b61e4164b0dbe862b893236843886190b3a37a02"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "মূল্যস্ফীতি কমানো এমনকি বড় কাজ",
+          "after": "মূল্যস্ফীতি কমানো এমন কী বড় কাজ",
+          "occurrences": 1,
+          "reason": "Separate demonstrative এমন and interrogative কী in rhetorical phrase; not conjunction এমনকি."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বিগত কয়েক বছরে ধরে",
+          "after": "বিগত কয়েক বছর ধরে",
+          "occurrences": 1,
+          "reason": "Remove stray locative vowel before duration postposition ধরে."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T10:13:38.004370+00:00",
+        "url": "https://viewsbangladesh.com/bn/irresponsible-statements-about-banks/",
+        "method": "Fresh publisher page read with matching title, author, timestamp and distinctive narrative. Publisher wording cuts not imported.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "ব্যাংক নিয়ে অবিমৃষ্যকারী বক্তব্য",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-03-13T05:52:18.263Z",
+        "catalogDate": "2025-03-13",
+        "unknowns": [
+          "Printed edition date not established."
+        ],
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:13:38.004370+00:00",
+        "url": "https://viewsbangladesh.com/bn/irresponsible-statements-about-banks/",
+        "outcome": "Matching full publisher article available."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:13:38.353Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "dfa9cc475cef78d9f0a3177210d098a1f07ff3622dc22f2394f8ca440f203a9c",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all ten paragraphs. Corrected demonstrative/interrogative spacing and stray locative vowel only. Preserved অবিমৃষ্যকারী, accepted variants, technical terms, quotations, names and all economic claims."
+        ]
       }
     },
     {
@@ -8588,12 +8772,45 @@
       "url": "https://zeauddinahmed.com/articles/2025-03-09-rajnoitik-kormokander-halchal",
       "baselineTextSha256": "fed54e6287109821e453997c7ea1850f3c39f2a38ebf118d473c750c18cb993d",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-no-change",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "c1b363e942581bccdcb0e98918cf5394490f05f007c11cf749d5bc2bf10deb85"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "800f2563812af3ee6d158cc528328512cbfe1f5c4b08464e63986d77dfe34f52"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "b16ea2617a5709adb397466605f82667bd73f79c4c7c7e2344e19f31f00d004c"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "91998622928afe7a633b4d7f2e1cef59e8164727fe349835ea0250c3f5565330"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "db0553d3acd5799f13abcaa1f54b31dfd9416c167e2fc411471e517d3ca4695e"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "6a1f838277fd13ff06a3b045548022e4155785176cc61485a530c3fcda3c7773"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "28df948b7f88ef40a1eb8f55226d5c6a20cec731a47e7da7c1f949da260d6779"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "7ec11870691624dc72446b2b49e5d64f7b46e2214e633552df11781e61b81b02"
+        }
+      ],
       "changes": [],
       "unresolved": [],
       "seoEvidence": {
@@ -8601,6 +8818,42 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T10:14:10.150191+00:00",
+        "url": "https://bn.viewsbangladesh.com/the-state-of-political-activities/",
+        "method": "Fresh secondary publisher page read with matching title, byline and distinctive full narrative. Editorial wording differences preserved separately.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "রাজনৈতিক কর্মকাণ্ডের হালচাল",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-03-10T04:57:56.294Z",
+        "catalogDate": "2025-03-09",
+        "unknowns": [
+          "Primary Sangbad URL and 9 March date not independently verified in this check.",
+          "Printed edition date not established."
+        ],
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:14:10.150191+00:00",
+        "url": "https://bn.viewsbangladesh.com/the-state-of-political-activities/",
+        "outcome": "Secondary publisher full article available; primary Sangbad link not recovered.",
+        "scope": "Secondary edition only."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:14:10.475Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "242ebd62473740c530598f9ab6fd6eb638f2c18d27254935e7ea90cc81d500cb",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eight paragraphs. No unambiguous spelling or punctuation correction needed. Preserved personal names, quotes, transliterations and accepted variants. Secondary publisher verified without replacing primary attribution or date."
+        ]
       }
     },
     {

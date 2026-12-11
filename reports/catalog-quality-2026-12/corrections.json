@@ -871,5 +871,37 @@
       "occurrences": 1,
       "reason": "Correct habitual present verb vowel before quoted question."
     }
+  ],
+  "2025-03-29-notun-note-paowar-dinkhon": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "সেলামি দেওয়া-নেয়ায় রীতিতে",
+      "after": "সেলামি দেওয়া-নেয়ার রীতিতে",
+      "occurrences": 1,
+      "reason": "Correct possessive ending before রীতিতে."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "ধ্বংস বা পুড়ে ফেলা হবে",
+      "after": "ধ্বংস বা পুড়িয়ে ফেলা হবে",
+      "occurrences": 1,
+      "reason": "Correct causative verb spelling in passive construction."
+    }
+  ],
+  "2025-03-13-bank-niye-obimrishshokari-boktobyo": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "মূল্যস্ফীতি কমানো এমনকি বড় কাজ",
+      "after": "মূল্যস্ফীতি কমানো এমন কী বড় কাজ",
+      "occurrences": 1,
+      "reason": "Separate demonstrative এমন and interrogative কী in rhetorical phrase; not conjunction এমনকি."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "বিগত কয়েক বছরে ধরে",
+      "after": "বিগত কয়েক বছর ধরে",
+      "occurrences": 1,
+      "reason": "Remove stray locative vowel before duration postposition ধরে."
+    }
   ]
 }
