@@ -22098,17 +22098,96 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "দুর্নীতি কমবেশী সব দেশেই",
+          "after": "দুর্নীতি কমবেশি সব দেশেই",
+          "occurrences": 1,
+          "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "দেশে দেশে গড়ে উঠা",
+          "after": "দেশে দেশে গড়ে ওঠা",
+          "occurrences": 1,
+          "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "কিন্তু বেশীরভাগ ক্ষেত্রে",
+          "after": "কিন্তু বেশিরভাগ ক্ষেত্রে",
+          "occurrences": 1,
+          "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "তথ্য আবার সাক্ষী বা প্রমাণক",
+          "after": "তথ্য আবার সাক্ষ্য বা প্রমাণক",
+          "occurrences": 1,
+          "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "পার্থের বাংলাদেশী কয়েকজন",
+          "after": "পার্থের বাংলাদেশি কয়েকজন",
+          "occurrences": 1,
+          "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "মালয়েশীয়া",
+          "after": "মালয়েশিয়া",
+          "occurrences": 2,
+          "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বাংলাদেশ থেকে অনেক বেশী",
+          "after": "বাংলাদেশ থেকে অনেক বেশি",
+          "occurrences": 1,
+          "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "অবৈধ অর্থ পেয়ে খুশী",
+          "after": "অবৈধ অর্থ পেয়ে খুশি",
+          "occurrences": 1,
+          "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "আওয়ামী লীগে নেতাদের দুর্নীতির",
+          "after": "আওয়ামী লীগের নেতাদের দুর্নীতির",
+          "occurrences": 1,
+          "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "বাইরে লোক খুব বেশী নেই",
+          "after": "বাইরে লোক খুব বেশি নেই",
+          "occurrences": 1,
+          "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 2 ভারতে নিয়ে versus ভারতে গিয়ে: owner asked; preserve original pending confirmation."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T15:47:20.991916+00:00",
+        "paragraphsRead": 8,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all eight paragraphs title caption headings fully in three bounded outputs. Eleven narrow spelling/case/evidence-noun corrections. Keep all political legal historical financial claims numbers personal names and accepted older forms including England/Thailand foreign variants. Original URL empty; historical Sangbad lead 73589 currently inaccessible to web fetch. Historical Facebook note not fresh date or identity evidence. Owner question remains; not counted complete."
       }
     },
     {
@@ -22120,17 +22199,143 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "49e83ddbf4aa28406193cb9cf92b2fe0e8ed5a45a80bc495e71e6c8072e43b2a"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "0a1fe7348d21afcdba1764ca5aabf6e3c4e98d4afac9c040962545fb3f269fbf"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "1df3b14bfb2c9e2734034870b8fd65be99e9ce408bc92cf5fbb2f70a4b21be51"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "4699b9a3e4347679baa952a359a1776e855c499562531440ca2aa032df4a35d7"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "5249b16f53c56ae28aaffcb055efca81991b2ff8166c3ab73bbdd37936e889ec"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "0c34dbc06a6bbe1b0efc3b4c59985b5229f78939608b0ba95c8680493750edfc"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "ce05fb714f8741066228e5c8da5f25302e529359f745880c3c59733ffd3e596d"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "বিজিপি’র পাহারা",
+          "after": "বিজিবি’র পাহারা",
+          "occurrences": 1,
+          "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "খুব বেশী নয়",
+          "after": "খুব বেশি নয়",
+          "occurrences": 1,
+          "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "দরের চেয়ে বেশী",
+          "after": "দরের চেয়ে বেশি",
+          "occurrences": 1,
+          "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "দাম এখনো বেশী",
+          "after": "দাম এখনো বেশি",
+          "occurrences": 1,
+          "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "অনেক আগে বেশী দামে",
+          "after": "অনেক আগে বেশি দামে",
+          "occurrences": 1,
+          "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "টাকারও বেশী",
+          "after": "টাকারও বেশি",
+          "occurrences": 1,
+          "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "আন্তর্জাতিক বাজারে চাহিদা বেশী",
+          "after": "আন্তর্জাতিক বাজারে চাহিদা বেশি",
+          "occurrences": 1,
+          "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "কম মজুরীর শ্রমের",
+          "after": "কম মজুরির শ্রমের",
+          "occurrences": 1,
+          "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "অফিস করার দাবী কেউ",
+          "after": "অফিস করার দাবি কেউ",
+          "occurrences": 1,
+          "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "রিক্সাচালক বাঁচবে না",
+          "after": "রিকশাচালক বাঁচবে না",
+          "occurrences": 1,
+          "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "ফুল-চাষী ও ফুল-বিক্রেতাকে",
+          "after": "ফুল-চাষি ও ফুল-বিক্রেতাকে",
+          "occurrences": 1,
+          "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "url": "https://sangbad.net.bd/opinion/post-editorial/73014/",
+        "notes": "Fresh publisher URL redirects from sangbad.net.bd to sangbad.net/opinion/post-editorial/73014/ and renders generic opinion listing, not matching article. Prior matching publisher note historical, not fresh identity/date verification. Official https://bgb.gov.bd/ confirms border-force acronym বিজিবি, used solely for spelling correction, not article provenance."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T15:48:05.845Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "74712c5474c0c28f92b57c871c42f0f473f7b47f5cf5651daa55c47fd6b78037",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all seven paragraphs fully in three bounded outputs. Eleven narrow vowel spelling corrections including border-force acronym বিজিপি to বিজিবি with official spelling source; no agency identity substitution in Bangladesh border context. Preserve apostrophes older variants names quotations and all fuel prices exchange rates dates quantities costs tax medical climate economic political factual claims and forecasts. Current source redirects to generic listing, historical publisher note not counted fresh identity/date."
+        ]
       }
     },
     {
