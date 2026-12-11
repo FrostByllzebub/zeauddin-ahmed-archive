@@ -577,6 +577,32 @@
           "directHttpStatus": 403
         }
       }
+    },
+    "2023-01-26-bishwo-monday-bangladesh": {
+      "before": {
+        "authorNote": "Facebook-profile search for ‘বিশ্ব মন্দায় বাংলাদেশ’ returned differently titled Bitu columns dated ১২ April ২০২০, ৫ July ২০২০, ২৪ January ২০২১, and ১৩ June ২০২১, rather than the target ২৬ January ২০২৩ title. The broader search ‘বিশ্ব মন্দা’ likewise surfaced only differently titled ২০২০–২০২১ posts. No matching article body, publication metadata, or original URL was exposed; this record remains unresolved.",
+        "publishedAt": "2023-01-26",
+        "publication": "সাম্প্রতিক দেশকাল",
+        "section": "মতামত",
+        "originalUrl": "https://www.shampratikdeshkal.com/opinion/101806"
+      },
+      "after": {
+        "section": "মুক্তবচন",
+        "authorNote": "The retained Shampratik Deshkal publisher page identifies জিয়াউদ্দীন আহমেদ and online publication 26 January 2023 at 11:35 in মুক্তবচন. The fresh audit read the matching main article through its author bio. Publisher editing and omissions of manuscript details and statistics are retained as edition differences; manuscript content is not replaced or fact-corrected. The publisher headline has spaced বিশ্ব মন্দায়, while the catalog retains বিশ্বমন্দায়. Direct HTTP request returns 403, but publisher text is exposed through the web tool. Earlier unsuccessful Facebook-search notes remain in frozen intake history; printed edition date remains unknown."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-11T13:38:53.794226+00:00",
+          "url": "https://www.shampratikdeshkal.com/opinion/101806",
+          "title": "বিশ্ব মন্দায় বাংলাদেশ",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "displayDate": "২৬ জানুয়ারি ২০২৩, ১১:৩৫",
+          "section": "মুক্তবচন",
+          "directHttpStatus": 403,
+          "scope": "Web tool exposes publisher metadata and complete main text through author bio. Read all eight corresponding manuscript paragraphs. Publisher has normal editing and omits manuscript lockdown detail, India-ship statement, some lists and statistics; retain manuscript edition differences. Published title spacing differs from catalog compound. Online date agrees; printed date unknown. Direct request 403; source evidence is web-exposed publisher text."
+        }
+      }
     }
   }
 }

@@ -17670,17 +17670,93 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "c95dd17d4e31e85c8b5e153c32f272b3bbd404f74d098e5adcd7d29c213a13bc"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "3700450f657abef572b1e85c819e003748075e9899cde70ceebc2ad218991466"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "c0a9e8d1540a83f78c0ae1068b0ea7eba0d006adcf4f996db093345dbc412936"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "bb17ed58f8ffd5ba911397b51bfa9adf5f411105730b761a04ed79034bd2e023"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "931ce2abbed6c2f8a53355714b31cb6375b7c269d48b8f930a3abf17b7834128"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "98151803566fad85136435ee661e430cbf41e421463df9039c6e7df4f574ef6a"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "ae5b13367eb97b9b140e43ad9c85b4a763c1f5fec7b0c84ca99667a09f841b6d"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "a7b9a6449d81d92f08b0c8e20a718162842b9435ee52467c2c15fd7e19ca2195"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "ক্ষমতার মোহ না থাকার প্রধানমন্ত্রীর",
+          "after": "ক্ষমতার মোহ না থাকায় প্রধানমন্ত্রীর",
+          "occurrences": 1,
+          "reason": "Correct missing causal ending."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "মালয়েশীয়ার",
+          "after": "মালয়েশিয়ার",
+          "occurrences": 2,
+          "reason": "Correct short vowel in country name."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "দিন ক্ষমতায় দিলেন,",
+          "after": "দিন ক্ষমতায় ছিলেন,",
+          "occurrences": 1,
+          "reason": "Correct mistyped consonant in ছিলেন."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:37:06.989038+00:00",
+        "url": null,
+        "outcome": "Fresh exact-title/author and Sangbad-domain searches returned no results.",
+        "scope": "Primary identity/date independently pending; no invented source URL."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T13:37:07.562Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0d72302c7962ab1a546b9a0400d36f9969258343069723676dd0a92d0f74b937",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight paragraphs title caption headings in bounded outputs. Corrected causal ending country-name vowels and ছিলেন consonant. Preserved dates tenure lengths names older নিউজিল্যাণ্ড মোকাবেলা spellings political judgments historical assertions and attributed quotes. No matching source recovered; primary identity and date pending."
+        ]
       }
     },
     {
@@ -17692,17 +17768,67 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "মুসলমানের ইমাম-আকিদার",
+          "after": "মুসলমানের ইমান-আকিদার",
+          "occurrences": 1,
+          "reason": "Correct consonant in faith-and-creed compound; preserve religious transliteration."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "সবচেয়ে বেশী ক্ষোভ",
+          "after": "সবচেয়ে বেশি ক্ষোভ",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "করা হয়েছে বেশী।",
+          "after": "করা হয়েছে বেশি।",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বিপদ হয় সবচেয়ে বেশী",
+          "after": "বিপদ হয় সবচেয়ে বেশি",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "তারাই বেশী বেশী বিবর্তনবাদ",
+          "after": "তারাই বেশি বেশি বিবর্তনবাদ",
+          "occurrences": 1,
+          "reason": "Correct two short vowels in repeated বেশি."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 5 সমঝোতা একেবারেই সম্ভব হয়: owner asked whether নয় intended; preserve until confirmed."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T13:37:56.022027+00:00",
+        "paragraphsRead": 7,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all seven paragraphs title caption headings. Corrected faith-and-creed consonant and five বেশি vowels, with repeated phrase one guarded replacement. Preserved song lyric religious quotations scientific claims dates figures proper-name transliterations older spellings and satire. Possible negative word pending owner."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:37:56.022027+00:00",
+        "url": null,
+        "outcome": "Exact-title/author searches returned other authors and different articles, no matching publisher.",
+        "scope": "Primary identity and date independently pending; no invented source."
       }
     },
     {
@@ -17712,19 +17838,112 @@
       "url": "https://zeauddinahmed.com/articles/2023-01-26-bishwo-monday-bangladesh",
       "baselineTextSha256": "193ea7a839aec1c8fc07107a98a982041ef489cfa9061e68446d21a0c0f5f88b",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "6e84769ee35f27ca256e62daf1841202f8e4f66fecc1c2bb3bb34bbd8e661fc4"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "80001e0c621c35ed956c867c2f295eeb700619aa588330bafcbbacbe742e23e2"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "ba05e5cac2e46802fc44f88543e4e507a607c57744d0c513898578e269f6c4a1"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "6d78fed747b13b508f2ccac0faae1460ef4a5937bf7c22a6ad88f6cb7d9c28af"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "6a7cd40440bd598c7deeb683459348e2410e4e4503864e0c2eaed9155da28e77"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "05cd916e527216252081bdfb041626d78e28b4c625b280f813f8d7158d8f2c54"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "2dced164950efac3269587a2afe012a9b33c849c1c79c896d57ae095c657a30d"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "fad3dc44c024aa421a466588cb4c51d39cd122fa85d28870a54b04c8d9a897eb"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "এতদসত্ত্বেও",
+          "after": "এতৎসত্ত্বেও",
+          "occurrences": 1,
+          "reason": "Correct sandhi consonant spelling."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "অর্থনীতিকে পঙ্গু করো তোলা",
+          "after": "অর্থনীতিকে পঙ্গু করে তোলা",
+          "occurrences": 1,
+          "reason": "Correct vowel in participle; publisher corroborates করে."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T13:38:53.794226+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/101806",
+        "title": "বিশ্ব মন্দায় বাংলাদেশ",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২৬ জানুয়ারি ২০২৩, ১১:৩৫",
+        "section": "মুক্তবচন",
+        "directHttpStatus": 403,
+        "scope": "Web tool exposes publisher metadata and complete main text through author bio. Read all eight corresponding manuscript paragraphs. Publisher has normal editing and omits manuscript lockdown detail, India-ship statement, some lists and statistics; retain manuscript edition differences. Published title spacing differs from catalog compound. Online date agrees; printed date unknown. Direct request 403; source evidence is web-exposed publisher text."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T13:38:53.794226+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/101806",
+        "title": "বিশ্ব মন্দায় বাংলাদেশ",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২৬ জানুয়ারি ২০২৩, ১১:৩৫",
+        "section": "মুক্তবচন",
+        "directHttpStatus": 403,
+        "scope": "Web tool exposes publisher metadata and complete main text through author bio. Read all eight corresponding manuscript paragraphs. Publisher has normal editing and omits manuscript lockdown detail, India-ship statement, some lists and statistics; retain manuscript edition differences. Published title spacing differs from catalog compound. Online date agrees; printed date unknown. Direct request 403; source evidence is web-exposed publisher text."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:38:53.794226+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/101806",
+        "title": "বিশ্ব মন্দায় বাংলাদেশ",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২৬ জানুয়ারি ২০২৩, ১১:৩৫",
+        "section": "মুক্তবচন",
+        "directHttpStatus": 403,
+        "scope": "Web tool exposes publisher metadata and complete main text through author bio. Read all eight corresponding manuscript paragraphs. Publisher has normal editing and omits manuscript lockdown detail, India-ship statement, some lists and statistics; retain manuscript edition differences. Published title spacing differs from catalog compound. Online date agrees; printed date unknown. Direct request 403; source evidence is web-exposed publisher text."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T13:38:54.305Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "f0b58482cdb76107d5a159685d919267689beca46b07c49fde00f5bfae76e6f8",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight paragraphs title caption headings and complete publisher main text through bio. Corrected এতৎসত্ত্বেও sandhi and করে vowel. Preserved quotes political and economic claims dates figures lists manuscript edition details older যোগান সঙ্কট spellings. Verified source identity online date and actual মুক্তবচন section; direct HTTP 403 and unknown printed date documented."
+        ]
       }
     },
     {

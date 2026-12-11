@@ -3079,5 +3079,81 @@
       "occurrences": 1,
       "reason": "Correct finite verb vowel; retain narrative tense."
     }
+  ],
+  "2023-02-04-khomotar-mohomukto-ek-rajnitik": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "ক্ষমতার মোহ না থাকার প্রধানমন্ত্রীর",
+      "after": "ক্ষমতার মোহ না থাকায় প্রধানমন্ত্রীর",
+      "occurrences": 1,
+      "reason": "Correct missing causal ending."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "মালয়েশীয়ার",
+      "after": "মালয়েশিয়ার",
+      "occurrences": 2,
+      "reason": "Correct short vowel in country name."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "দিন ক্ষমতায় দিলেন,",
+      "after": "দিন ক্ষমতায় ছিলেন,",
+      "occurrences": 1,
+      "reason": "Correct mistyped consonant in ছিলেন."
+    }
+  ],
+  "2023-01-28-pathyo-boite-darwin-er-totto": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "মুসলমানের ইমাম-আকিদার",
+      "after": "মুসলমানের ইমান-আকিদার",
+      "occurrences": 1,
+      "reason": "Correct consonant in faith-and-creed compound; preserve religious transliteration."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "সবচেয়ে বেশী ক্ষোভ",
+      "after": "সবচেয়ে বেশি ক্ষোভ",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "করা হয়েছে বেশী।",
+      "after": "করা হয়েছে বেশি।",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বিপদ হয় সবচেয়ে বেশী",
+      "after": "বিপদ হয় সবচেয়ে বেশি",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "তারাই বেশী বেশী বিবর্তনবাদ",
+      "after": "তারাই বেশি বেশি বিবর্তনবাদ",
+      "occurrences": 1,
+      "reason": "Correct two short vowels in repeated বেশি."
+    }
+  ],
+  "2023-01-26-bishwo-monday-bangladesh": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "এতদসত্ত্বেও",
+      "after": "এতৎসত্ত্বেও",
+      "occurrences": 1,
+      "reason": "Correct sandhi consonant spelling."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "অর্থনীতিকে পঙ্গু করো তোলা",
+      "after": "অর্থনীতিকে পঙ্গু করে তোলা",
+      "occurrences": 1,
+      "reason": "Correct vowel in participle; publisher corroborates করে."
+    }
   ]
 }
