@@ -1,0 +1,127 @@
+{
+  "version": 132,
+  "sourceCommit": "c2903e848486cc54d0c4bd22697ca1423d123140",
+  "githubCommit": "3b0f518b8325a59718e4363a6243d1abbf8a0193",
+  "deploymentId": "appgdep_6b1bb54e201c8191bba79eac51951dc2",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T08:35:46.093242+00:00",
+  "tests": {
+    "passed": 61,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48745851024,
+    "conclusion": "success"
+  },
+  "catalogRevision": "0f1ec30c811de55de459e7e8c45d3a3585bd7fc7a0b2e4f45341e930b2be4055",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2026-04-25-rajniti-noy-orthoniti-guruttopurno": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "পরিশোধে জন্য",
+        "after": "পরিশোধের জন্য",
+        "occurrences": 1,
+        "reason": "Restore missing র before জন্য; minimal typographical correction only."
+      }
+    ],
+    "2026-04-21-bharot-birodhitar-rajniti": [
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "শুধু কী তাই,",
+        "after": "শুধু কি তাই,",
+        "occurrences": 1,
+        "reason": "Yes/no interrogative particle কি in the rhetorical question; preserve surrounding words."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "উপদেষ্টা হওয়ার আর তাদের খুঁজে পাননি",
+        "after": "উপদেষ্টা হওয়ার পর আর তাদের খুঁজে পাননি",
+        "occurrences": 1,
+        "reason": "Owner explicitly confirmed restoring omitted পর on 2026-12-11."
+      }
+    ],
+    "2026-04-18-dhormer-name-sohingshota-kothay-amader-shimarekha": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "আগুনে পুড়ে হত্যা করা হয়েছিল",
+        "after": "আগুনে পুড়িয়ে হত্যা করা হয়েছিল",
+        "occurrences": 1,
+        "reason": "Restore omitted causative letters in পুড়িয়ে before হত্যা করা হয়েছিল; no change to the account or meaning."
+      }
+    ],
+    "2026-04-04-jalani-shongkoter-cheye-boro-shongkot-asthahinota": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "আলোচনা একই প্রক্রিয়া",
+        "after": "আলোচনার একই প্রক্রিয়া",
+        "occurrences": 1,
+        "reason": "Restore missing র in the noun form before একই প্রক্রিয়া; preserve meaning."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "নেতিবাচক প্রবৃদ্ধি মধ্যেও",
+        "after": "নেতিবাচক প্রবৃদ্ধির মধ্যেও",
+        "occurrences": 1,
+        "reason": "Restore missing র before মধ্যেও; numbers and meaning unchanged."
+      }
+    ],
+    "2026-03-15-modhyoprachchye-shoktir-rajniti": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "বশির আল আসাদ",
+        "after": "বাশার আল আসাদ",
+        "occurrences": 1,
+        "reason": "Correct established Bengali spelling of the Syrian public figure Bashar al-Assad in the clearly identified context; no claim changed."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বশির আল আসাদ",
+        "after": "বাশার আল আসাদ",
+        "occurrences": 1,
+        "reason": "Correct established Bengali spelling of the Syrian public figure Bashar al-Assad in the clearly identified context; no claim changed."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "রক্ষার পাওয়ার",
+        "after": "রক্ষা পাওয়ার",
+        "occurrences": 1,
+        "reason": "Remove stray র before পাওয়ার; minimal typographical correction."
+      }
+    ]
+  },
+  "liveSeoEvidence": "live-checkpoint-132.json",
+  "smoke": "500 article routes/images, catalog/search revision agreement, document headers, feed and anonymous private-endpoint denial passed. All nine edits checked in production HTML across all five affected articles.",
+  "lexicalDecision": "Preserve কসকরের: government classification chart confirms কসকর / Coscor. Relevant ledger entries retain references; older hay-hay article still awaits full fresh review.",
+  "proofreading": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 48,
+    "corrected": 12,
+    "reviewedParagraphs": 360,
+    "remaining": 452,
+    "tracks": {
+      "identity": {
+        "verified": 21,
+        "remaining": 479
+      },
+      "datesAndProvenance": {
+        "verified": 21,
+        "remaining": 479
+      },
+      "sourceAvailability": {
+        "verified": 16,
+        "remaining": 484
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "complete": false
+  },
+  "partialNextReview": "Article 49 is in progress; not counted complete.",
+  "goalComplete": false
+}

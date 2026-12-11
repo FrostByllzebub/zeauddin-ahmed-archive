@@ -3664,9 +3664,42 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "in-progress",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "b2e5b24723b49fb98ef04d72ec30262653b648d42d336a2700f86237405f77f2"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "e3cfca59227aefe9c57584cacf23591ae84233a82abc21886c9ed1c50fe66c3b"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "6484e01f5c79470046aef69b2a46c6cbd6197bd8f25a84308007d4be17fcde98"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "c9618ab45f415248588bd069b9f7627492654aa326cc474744188c39a79789ad"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "a0d5e97bd7d623a13aa49839bda3f53fb3f07d2bc74e451046fb9e1f78448300"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "99e3e6c35013c97e32559f6220a11dc7ac4403d0239c49ecc303e97704ddef6e"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "304a52072f6e29f394ec8bf63fd8fc457deef697ea8953225f2f8db39626b661"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "bc26baf10ebf9095b4d3a9a578dd373605f64f70b69019cc5511eec0f044a3cc"
+        }
+      ],
       "changes": [],
       "unresolved": [],
       "seoEvidence": {
@@ -3674,6 +3707,13 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:34:57.298788+00:00",
+        "titleAndCaptionReviewed": true,
+        "notes": [
+          "Partially read while release validation ran. Paragraphs 5 and 6 (zero-based indexes 4,5) were truncated and must be read before closing. Check অবিমৃশ্যকারী against a dictionary and review চালুর করার; neither changed or certified yet."
+        ]
       }
     },
     {
