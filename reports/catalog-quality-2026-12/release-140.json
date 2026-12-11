@@ -1,0 +1,39 @@
+{
+  "version": 140,
+  "sourceCommit": "6a06c8608cc0fbf8a44c88d5c71e8e58a4ef1781",
+  "githubCommit": "51d52d0789c10dfba7ca8812eed10d65dbdf52b1",
+  "deploymentId": "appgdep_6b1bc4ab60888191a996e002be688d3f",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T09:40:15.083861+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48755939442,
+    "conclusion": "success"
+  },
+  "catalogRevision": "d242f629ef72fc8bb1c6ef6bdcbc44e82235ddfb57d047a87c722f5537ddfcdf",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2025-08-09-bishshobyapi-markinider-protishodhmulok-shulko-arope-bangladesher-obosthan-kemon-holo": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "দেশগুলোর যুক্তরাষ্ট্রের রপ্তানি হ্রাসের",
+        "after": "দেশগুলোর যুক্তরাষ্ট্রে রপ্তানি হ্রাসের",
+        "occurrences": 1,
+        "reason": "Owner explicitly confirmed যুক্তরাষ্ট্রে রপ্তানি on 2026-12-11; remove stray possessive র without independently revising trade claim."
+      }
+    ]
+  },
+  "liveSeoEvidence": "live-checkpoint-140.json",
+  "smoke": "All 500 routes/images, catalog/search revisions, headers, feed and anonymous private endpoint denial passed. Owner-confirmed destination phrase verified present and original absent in production HTML.",
+  "progress": {
+    "freshlyProofread": 78,
+    "reviewedParagraphs": 640,
+    "remaining": 422,
+    "complete": false
+  },
+  "provenance": "Views Bangladesh online identity, author and publication date 2025-08-09 verified. Owner confirmed correcting export destination; publisher typo preserved in source history."
+}
