@@ -1,0 +1,78 @@
+{
+  "version": 151,
+  "sourceCommit": "dccc871fe84ca54a9d95f098ce711b54f7bf8537",
+  "githubCommit": "13d47ea0b1c236dde17d7782b5e6428d744ed8e7",
+  "deploymentId": "appgdep_6b1bd672bc2c8191b4df717b84b7c64e",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T10:56:22.159450+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48768024771,
+    "conclusion": "success"
+  },
+  "catalogRevision": "4ac6563b33ae8227e15903044687e4163b28f9a47e99457f0d3720074a59f902",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2024-09-21-jatiyo-shongit-niye-bitorko": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "এলডিপি’র প্রেসিডেন্ট",
+        "after": "এলডিপির প্রেসিডেন্ট",
+        "occurrences": 1,
+        "reason": "Remove unnecessary possessive apostrophe."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "মামলা হলে আদালতের বলেছে",
+        "after": "মামলা হলে আদালত বলেছে",
+        "occurrences": 1,
+        "reason": "Remove stray possessive ending from subject."
+      }
+    ],
+    "2024-09-14-abar-tora-manush-ho": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "বৈষম্যবিরোধী ছাত্র আন্দোলন সফলতার পর",
+        "after": "বৈষম্যবিরোধী ছাত্র আন্দোলনের সফলতার পর",
+        "occurrences": 1,
+        "reason": "Restore missing possessive ending before সফলতার."
+      }
+    ]
+  },
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, feed and anonymous private endpoint denial passed. Three exact corrections verified live.",
+  "liveSeoEvidence": "live-checkpoint-151.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 109,
+    "corrected": 67,
+    "reviewedParagraphs": 927,
+    "remaining": 391,
+    "tracks": {
+      "identity": {
+        "verified": 53,
+        "remaining": 447
+      },
+      "datesAndProvenance": {
+        "verified": 54,
+        "remaining": 446
+      },
+      "sourceAvailability": {
+        "verified": 73,
+        "remaining": 427
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 6,
+    "complete": false
+  },
+  "provenance": "Column 111 source URL serves generic opinion category, not evidence for identity/date. Exact-title searches for columns 112/113 found no safe matching publisher sources. Fully read columns 97/107/112/113 await owner wording decisions; six internal provenance issues remain open."
+}
