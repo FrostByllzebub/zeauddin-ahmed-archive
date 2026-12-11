@@ -1,0 +1,120 @@
+{
+  "version": 158,
+  "sourceCommit": "85d716748eb503a0d6fb335d370ddf8da9794702",
+  "githubCommit": "b316a3d8a5ca00f1dc7b04ca988b2876cde8ecba",
+  "deploymentId": "appgdep_6b1be2ca60288191ab7a825574e181f8",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T11:49:23.197000+00:00",
+  "tests": {
+    "passed": 64,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48776312045,
+    "conclusion": "success"
+  },
+  "catalogRevision": "a62b480133f659f61fc33a8f00e08c585af8216493710197df2e88af32dd7826",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2024-02-17-israyeler-gnhtya-dkshn-afrikar-mamla": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "ফিলিস্তিনিদের স্বাধীন রাষ্ট্রে ব্যতিরেকে",
+        "after": "ফিলিস্তিনিদের স্বাধীন রাষ্ট্র ব্যতিরেকে",
+        "occurrences": 1,
+        "reason": "Remove stray locative ending before ব্যতিরেকে."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "সম্ভব হবে যদি যদি ইসরায়েল চায়",
+        "after": "সম্ভব হবে যদি ইসরায়েল চায়",
+        "occurrences": 1,
+        "reason": "Remove accidental adjacent word repetition."
+      }
+    ],
+    "2024-02-10-mulyosphiti-kombe-kibhabe": [
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "২৮ শতাংশ আসে রেমিট্যান্সে থেকে",
+        "after": "২৮ শতাংশ আসে রেমিট্যান্স থেকে",
+        "occurrences": 1,
+        "reason": "Remove stray locative ending before থেকে."
+      }
+    ],
+    "2024-02-03-transgender-niye-joto-hattgol": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "ছেলের শরীর নিয়ে জন্মে নিলেও",
+        "after": "ছেলের শরীর নিয়ে জন্ম নিলেও",
+        "occurrences": 1,
+        "reason": "Remove stray vowel from noun জন্ম before নিলেও."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "ঘুম থেকে ওঠে দেখলেন",
+        "after": "ঘুম থেকে উঠে দেখলেন",
+        "occurrences": 1,
+        "reason": "Correct conjunctive verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "অস্ত্রোপচারের সাহায্য নিজেদের",
+        "after": "অস্ত্রোপচারের সাহায্যে নিজেদের",
+        "occurrences": 1,
+        "reason": "Restore missing locative ending."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "নবী করিম (স:)",
+        "after": "নবী করিম (স.)",
+        "occurrences": 1,
+        "reason": "Use full stop for abbreviation, supported by publisher spelling."
+      }
+    ]
+  },
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, feed and anonymous private endpoint denial passed. Seven exact corrections verified live.",
+  "liveSeoEvidence": "live-checkpoint-158.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 124,
+    "corrected": 81,
+    "reviewedParagraphs": 1074,
+    "remaining": 376,
+    "tracks": {
+      "identity": {
+        "verified": 67,
+        "remaining": 433
+      },
+      "datesAndProvenance": {
+        "verified": 68,
+        "remaining": 432
+      },
+      "sourceAvailability": {
+        "verified": 94,
+        "remaining": 406
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 0,
+    "complete": false
+  },
+  "provenanceReconciliations": {
+    "record": "provenance-reconciliations.json",
+    "updatedArticles": [
+      "2024-02-17-israyeler-gnhtya-dkshn-afrikar-mamla",
+      "2024-02-10-mulyosphiti-kombe-kibhabe",
+      "2024-02-03-transgender-niye-joto-hattgol",
+      "2024-01-27-sorkar-notun-challenge-purono"
+    ],
+    "primaryDatesUnchanged": true,
+    "sourceHistoryPreserved": true
+  },
+  "validationHistory": "Initial build passed. New clipping-index evidence contradicted the old source-note date, so corrected the guarded note and reran the full build successfully before packaging.",
+  "provenance": "Columns 131/132 have matching secondary publisher evidence, primary attributions retained. Column 133 publisher display date and intake edition dates distinguished explicitly. Column 134 clipping lead is dated 21 January, not 27 January, but body identity remains unproven and primary catalog date unchanged. Column 132 awaits owner confirmation of missing হলে; it is not counted as a completed fresh review."
+}
