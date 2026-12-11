@@ -1,0 +1,94 @@
+{
+  "version": 155,
+  "sourceCommit": "88ec771b1bf47a85024991cb656f84f0f2ad51c8",
+  "githubCommit": "a64a8c9cfe6453d4ad1bd2e52db2a6a2e812a670",
+  "deploymentId": "appgdep_6b1bdd50b5648191a381e3c952e74926",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T11:26:03.530575+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48772670800,
+    "conclusion": "success"
+  },
+  "catalogRevision": "9c8f369a1c555f564cc057040c7f568f4ddfac32a3a7c265c8956ad28987487d",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2024-05-25-laloner-gan-o-dhormiyo-onubhuti": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "ধর্মীয় অনুভূতিতে আঘাত লাগার অভিযোগ ওঠলে",
+        "after": "ধর্মীয় অনুভূতিতে আঘাত লাগার অভিযোগ উঠলে",
+        "occurrences": 1,
+        "reason": "Correct conditional verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "লালনের যে গানের খৎনার কথা লিখে",
+        "after": "লালনের যে গানে খৎনার কথা লিখে",
+        "occurrences": 1,
+        "reason": "Correct case ending on গানে before খৎনার কথা."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "চরণ দুটি ওঠে আসায়",
+        "after": "চরণ দুটি উঠে আসায়",
+        "occurrences": 1,
+        "reason": "Correct conjunctive verb vowel."
+      }
+    ],
+    "2024-05-18-takar-obomullayon-ki-joruri-chhilo": [
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "ত্বরিত ব্যবস্থা নেওয়ার ক্ষেত্র বাংলাদেশ ব্যাংককে",
+        "after": "ত্বরিত ব্যবস্থা নেওয়ার ক্ষেত্রে বাংলাদেশ ব্যাংককে",
+        "occurrences": 1,
+        "reason": "Restore missing locative ending before following subject."
+      }
+    ],
+    "2024-05-11-khelar-cheye-dhula-beshi": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "মাটিতে সেজদা দিতে দেখে যায়",
+        "after": "মাটিতে সেজদা দিতে দেখা যায়",
+        "occurrences": 1,
+        "reason": "Correct passive দেখা যায় vowel."
+      }
+    ]
+  },
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, feed and anonymous private endpoint denial passed. Five exact corrections verified live.",
+  "liveSeoEvidence": "live-checkpoint-155.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 119,
+    "corrected": 77,
+    "reviewedParagraphs": 1024,
+    "remaining": 381,
+    "tracks": {
+      "identity": {
+        "verified": 60,
+        "remaining": 440
+      },
+      "datesAndProvenance": {
+        "verified": 61,
+        "remaining": 439
+      },
+      "sourceAvailability": {
+        "verified": 86,
+        "remaining": 414
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 10,
+    "complete": false
+  },
+  "provenance": "Columns 124 and 126 have no safe recovered primary source. Column 125 matching secondary publisher confirms body but carries ambiguous wording; owner question pending. Its current headline and timezone-aware secondary date differ from historical note, tracked separately. Ten provenance issues remain open."
+}
