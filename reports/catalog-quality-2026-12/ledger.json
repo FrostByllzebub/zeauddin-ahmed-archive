@@ -11042,19 +11042,118 @@
       "url": "https://zeauddinahmed.com/articles/2024-07-27-kota-niye-supreme-court-er-ray",
       "baselineTextSha256": "ccc8f82d3e8002de274ba0602a1fe2cba94dae58bf546923b1488e0d344966cf",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "4334bf12bcd7bdc3e020acdd814d2959e208f3e2bd389065ec7ac48af5db4a6b"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "08d4ef66b2aec2033defc9a548fdf3f6217e9e4fc9375da8f4939e74d9768da8"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "d38227aa5133db31bcb27e38b26f12ea4e5fbd95fc9f480c85a99c94b2aab875"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "e66eef8cef7987e362947707dc283d40a659e0cfd8e3a8a2dbaf10553623507d"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "7eacdd98948cd66e70603fa5bfd43a48ca4ed7f53f5cc5834d71aec1ad8b49cc"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "385dbe8441fd12d839bf6bb65b2c82b76f8b3433856e43af8987729185c634fd"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "e66981ec6d6d9b81f956fa854819bea90a8588736c386192a29435d1c55165a4"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "a2c78e09c4e5fa079e3e9d9c09235448c1604aa3751696844fa8588e2636fe18"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বর্তমান নীতি অনুযায়ী নাতি-নাতনি জন্য",
+          "after": "বর্তমান নীতি অনুযায়ী নাতি-নাতনির জন্য",
+          "occurrences": 1,
+          "reason": "Restore missing possessive ending before জন্য."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "বাসে ওঠেই সব যাত্রী",
+          "after": "বাসে উঠেই সব যাত্রী",
+          "occurrences": 1,
+          "reason": "Correct conjunctive verb vowel before following main clause."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "url": "https://bn.viewsbangladesh.com/quota-movement-seeking-relief-from-loss-of-lives-and-destruction/",
+        "title": "কোটা আন্দোলনে জীবনহানি ও ধ্বংসযজ্ঞের পরিবেশ থেকে মুক্তি চাই",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-07-27T21:18:13.348Z",
+        "bangladeshLocalDate": "2024-07-28",
+        "scope": "Secondary body and author match verified. Primary Sangbad date 27 July retained from catalog, not independently verified; printed date unknown. Secondary timestamp resolves to 28 July Bangladesh. Primary publisher URL still unknown.",
+        "checkedAt": "2026-12-11T11:07:07.357049+00:00"
+      },
+      "sourceAvailabilityEvidence": {
+        "url": "https://bn.viewsbangladesh.com/quota-movement-seeking-relief-from-loss-of-lives-and-destruction/",
+        "title": "কোটা আন্দোলনে জীবনহানি ও ধ্বংসযজ্ঞের পরিবেশ থেকে মুক্তি চাই",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-07-27T21:18:13.348Z",
+        "bangladeshLocalDate": "2024-07-28",
+        "scope": "Secondary body and author match verified. Primary Sangbad date 27 July retained from catalog, not independently verified; printed date unknown. Secondary timestamp resolves to 28 July Bangladesh. Primary publisher URL still unknown.",
+        "checkedAt": "2026-12-11T11:07:07.357049+00:00"
+      },
+      "datesAndProvenanceEvidence": {
+        "url": "https://bn.viewsbangladesh.com/quota-movement-seeking-relief-from-loss-of-lives-and-destruction/",
+        "title": "কোটা আন্দোলনে জীবনহানি ও ধ্বংসযজ্ঞের পরিবেশ থেকে মুক্তি চাই",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-07-27T21:18:13.348Z",
+        "bangladeshLocalDate": "2024-07-28",
+        "scope": "Secondary body and author match verified. Primary Sangbad date 27 July retained from catalog, not independently verified; printed date unknown. Secondary timestamp resolves to 28 July Bangladesh. Primary publisher URL still unknown.",
+        "checkedAt": "2026-12-11T11:07:07.357049+00:00"
+      },
+      "provenanceIssues": [
+        {
+          "field": "authorNote",
+          "issue": "Historical note calls the secondary edition 27 July; freshly retrieved timestamp 2024-07-27T21:18:13.348Z is 28 July Bangladesh.",
+          "status": "unresolved",
+          "owner": "archive editorial maintainer",
+          "action": "Preserve frozen intake; reconcile current secondary-date note using guarded provenance overlay. Do not replace primary Sangbad date with secondary date."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T11:07:07.797Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "263b1fea42d12afe1604011c6406740113d66faf33249ac699f5156605e5ea7f",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eight paragraphs. Corrected missing possessive ending and conjunctive verb vowel only. Preserved names, quotations, political/legal assertions and figures. Secondary publisher date timezone discrepancy tracked separately from primary date."
+        ]
       }
     },
     {
@@ -11066,17 +11165,60 @@
       "paragraphCount": 9,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "ছুরি নিয়ে চারিদিক ছড়িয়ে পড়ে",
+          "after": "ছুরি নিয়ে চারিদিকে ছড়িয়ে পড়ে",
+          "occurrences": 1,
+          "reason": "Restore locative ending before ছড়িয়ে পড়ে."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "আরও মাদ্রাসা গড়ে ওঠছে",
+          "after": "আরও মাদ্রাসা গড়ে উঠছে",
+          "occurrences": 1,
+          "reason": "Correct present progressive verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "দেশের আনাচে-কানাচে মাদ্রাসা গড়ে ওঠছে",
+          "after": "দেশের আনাচে-কানাচে মাদ্রাসা গড়ে উঠছে",
+          "occurrences": 1,
+          "reason": "Correct present progressive verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "বিজ্ঞান শিক্ষায় আগ্রহী আগ্রহী হয়ে উঠছেন",
+          "after": "বিজ্ঞান শিক্ষায় আগ্রহী হয়ে উঠছেন",
+          "occurrences": 1,
+          "reason": "Remove accidentally duplicated adjacent word."
+        }
+      ],
+      "unresolved": [
+        "Final paragraph টিকে থাকতে বলে: asked whether টিকে থাকতে হলে was intended. Preserve until confirmed."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T11:07:48.663377+00:00",
+        "paragraphsRead": 9,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all nine paragraphs; corrected locative ending, two verb vowels and one accidental repetition. Retained names, quotations, religious/political assertions, figures and accepted older variants. One wording decision pending."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T11:07:48.663395+00:00",
+        "url": null,
+        "outcome": "Catalog originalUrl empty; fresh exact-title and author search returned unrelated material, no safe publisher match.",
+        "scope": "Source search attempt only; identity/date pending."
       }
     },
     {
@@ -11086,19 +11228,145 @@
       "url": "https://zeauddinahmed.com/articles/2024-06-20-okutobhoy-kutnaitik-mahiuddin-ahmad",
       "baselineTextSha256": "321602aa13120118db50abe06f71efddc73a20ed1eca888e9be34ea0531acb9b",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "278fb52a69d591610f98f754a67d6316de7e29bdf9fd48344e71991c60933023"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "94bc1ccc864ff555011ac3271dc1efc4e4d4144ef0a240e72c3d7b617d711f47"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "01402b8bf07f8102b88ff9d421f92e1fdc056bea7a4f7c7c721a626cfea36c41"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "a8d936338dd6778d33b77ede58ee219d3ed1e51ff1a43649eeac3970affabd9f"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "138c247a9b582a46a99ecfacb646604bfda0e41246403a2ace0f162bac1c9230"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "6150eaa094e66c8e6394f904dbd780196a75a8434269d94434cdabbd11353e04"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "939d57eacc5ae8a14443d3ae01c6fe90a08f9e61083c4e6f7964bb52cdb9ebb9"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "6f8d928ff0416173c64c2dc96f86f839d17889eedc2d96e3533e0cc7a5c3cef1"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "22acb8172b9988af81ecf31dda757ae8628f6b8786d4439ca84e023fb259d56e"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "c04699488a38d46580879194a01559062716b91616ff388893a78d7f29742e03"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "স্কয়ারে জড় হয়েছিলেন",
+          "after": "স্কয়ারে জড়ো হয়েছিলেন",
+          "occurrences": 1,
+          "reason": "Restore gathering verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "মঞ্চে ওঠে ঘোষণা দিয়ে",
+          "after": "মঞ্চে উঠে ঘোষণা দিয়ে",
+          "occurrences": 1,
+          "reason": "Correct conjunctive verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "প্রথম কূটনৈতিক যিনি",
+          "after": "প্রথম কূটনীতিক যিনি",
+          "occurrences": 1,
+          "reason": "Use person noun কূটনীতিক rather than adjective কূটনৈতিক."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "আমি এসে গেছি। ’",
+          "after": "আমি এসে গেছি।’",
+          "occurrences": 1,
+          "reason": "Remove stray space before closing quotation mark."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "অনেক বাঙালি কূটনৈতিক বাংলাদেশ",
+          "after": "অনেক বাঙালি কূটনীতিক বাংলাদেশ",
+          "occurrences": 1,
+          "reason": "Use person noun কূটনীতিক rather than adjective কূটনৈতিক."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "পৃথিবীর ছেড়ে চলে যান",
+          "after": "পৃথিবী ছেড়ে চলে যান",
+          "occurrences": 1,
+          "reason": "Remove stray possessive ending before ছেড়ে."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T11:08:25.335790+00:00",
+        "url": "https://bn.viewsbangladesh.com/fearless-diplomat-mohiuddin-ahmad/",
+        "publisherTitle": "অকুতোভয় কূটনীতিক মহিউদ্দিন আহমদ",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-06-19T20:41:44.670Z",
+        "bangladeshLocalDate": "2024-06-20",
+        "scope": "Publisher body matches archive with editing and paragraph boundaries. Timestamp supports 20 June Bangladesh online date. Owner-confirmed brother spelling মহিউদ্দিন আহমেদ retained in archive. Printed date unknown."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T11:08:25.335790+00:00",
+        "url": "https://bn.viewsbangladesh.com/fearless-diplomat-mohiuddin-ahmad/",
+        "publisherTitle": "অকুতোভয় কূটনীতিক মহিউদ্দিন আহমদ",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-06-19T20:41:44.670Z",
+        "bangladeshLocalDate": "2024-06-20",
+        "scope": "Publisher body matches archive with editing and paragraph boundaries. Timestamp supports 20 June Bangladesh online date. Owner-confirmed brother spelling মহিউদ্দিন আহমেদ retained in archive. Printed date unknown."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T11:08:25.335790+00:00",
+        "url": "https://bn.viewsbangladesh.com/fearless-diplomat-mohiuddin-ahmad/",
+        "publisherTitle": "অকুতোভয় কূটনীতিক মহিউদ্দিন আহমদ",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-06-19T20:41:44.670Z",
+        "bangladeshLocalDate": "2024-06-20",
+        "scope": "Publisher body matches archive with editing and paragraph boundaries. Timestamp supports 20 June Bangladesh online date. Owner-confirmed brother spelling মহিউদ্দিন আহমেদ retained in archive. Printed date unknown."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T11:08:25.830Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "5b5427eeb24dcbc006fdb36409db7e1c3a6a845e9bfc251211c4de51b6d11ee8",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all ten paragraphs. Corrected two verb vowels, two person-noun spellings, a stray possessive ending and quotation spacing only. Preserved all owner-confirmed family names, quotations, historical claims and allegations without factual rewriting."
+        ]
       }
     },
     {

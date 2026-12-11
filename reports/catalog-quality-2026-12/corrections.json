@@ -1312,5 +1312,95 @@
       "occurrences": 1,
       "reason": "Correct conjunctive verb vowel in গড়ে তুলে before সফল হয়েছে."
     }
+  ],
+  "2024-07-27-kota-niye-supreme-court-er-ray": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "বর্তমান নীতি অনুযায়ী নাতি-নাতনি জন্য",
+      "after": "বর্তমান নীতি অনুযায়ী নাতি-নাতনির জন্য",
+      "occurrences": 1,
+      "reason": "Restore missing possessive ending before জন্য."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "বাসে ওঠেই সব যাত্রী",
+      "after": "বাসে উঠেই সব যাত্রী",
+      "occurrences": 1,
+      "reason": "Correct conjunctive verb vowel before following main clause."
+    }
+  ],
+  "2024-06-22-korbanir-chamrar-hokdar": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "ছুরি নিয়ে চারিদিক ছড়িয়ে পড়ে",
+      "after": "ছুরি নিয়ে চারিদিকে ছড়িয়ে পড়ে",
+      "occurrences": 1,
+      "reason": "Restore locative ending before ছড়িয়ে পড়ে."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "আরও মাদ্রাসা গড়ে ওঠছে",
+      "after": "আরও মাদ্রাসা গড়ে উঠছে",
+      "occurrences": 1,
+      "reason": "Correct present progressive verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "দেশের আনাচে-কানাচে মাদ্রাসা গড়ে ওঠছে",
+      "after": "দেশের আনাচে-কানাচে মাদ্রাসা গড়ে উঠছে",
+      "occurrences": 1,
+      "reason": "Correct present progressive verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "বিজ্ঞান শিক্ষায় আগ্রহী আগ্রহী হয়ে উঠছেন",
+      "after": "বিজ্ঞান শিক্ষায় আগ্রহী হয়ে উঠছেন",
+      "occurrences": 1,
+      "reason": "Remove accidentally duplicated adjacent word."
+    }
+  ],
+  "2024-06-20-okutobhoy-kutnaitik-mahiuddin-ahmad": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "স্কয়ারে জড় হয়েছিলেন",
+      "after": "স্কয়ারে জড়ো হয়েছিলেন",
+      "occurrences": 1,
+      "reason": "Restore gathering verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "মঞ্চে ওঠে ঘোষণা দিয়ে",
+      "after": "মঞ্চে উঠে ঘোষণা দিয়ে",
+      "occurrences": 1,
+      "reason": "Correct conjunctive verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "প্রথম কূটনৈতিক যিনি",
+      "after": "প্রথম কূটনীতিক যিনি",
+      "occurrences": 1,
+      "reason": "Use person noun কূটনীতিক rather than adjective কূটনৈতিক."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "আমি এসে গেছি। ’",
+      "after": "আমি এসে গেছি।’",
+      "occurrences": 1,
+      "reason": "Remove stray space before closing quotation mark."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "অনেক বাঙালি কূটনৈতিক বাংলাদেশ",
+      "after": "অনেক বাঙালি কূটনীতিক বাংলাদেশ",
+      "occurrences": 1,
+      "reason": "Use person noun কূটনীতিক rather than adjective কূটনৈতিক."
+    },
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "পৃথিবীর ছেড়ে চলে যান",
+      "after": "পৃথিবী ছেড়ে চলে যান",
+      "occurrences": 1,
+      "reason": "Remove stray possessive ending before ছেড়ে."
+    }
   ]
 }
