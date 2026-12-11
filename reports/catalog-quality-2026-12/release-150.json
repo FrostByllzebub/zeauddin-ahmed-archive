@@ -1,0 +1,164 @@
+{
+  "version": 150,
+  "sourceCommit": "64270dc31f19598a2e3168c35607e406d13d37f8",
+  "githubCommit": "5998255749ea2387a97b1dc3548f3d6431a19db9",
+  "deploymentId": "appgdep_6b1bd5139e108191bed64243035778c4",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T10:50:25.482461+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48767112651,
+    "conclusion": "success"
+  },
+  "catalogRevision": "d7b20ee7373e5cff4cfd41d86e6d5b65f47fe2d52dee7e2a0164f04bc1a1223f",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2024-10-26-biday-agnikonna": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "১৯৬৭ সনে জেলে গেটে",
+        "after": "১৯৬৭ সনে জেলের গেটে",
+        "occurrences": 1,
+        "reason": "Restore missing possessive র before গেটে."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "দলের নেতৃত্বের আসার পর",
+        "after": "দলের নেতৃত্বে আসার পর",
+        "occurrences": 1,
+        "reason": "Remove stray possessive র from locative phrase."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "পাবলিক বাস চেপেই",
+        "after": "পাবলিক বাসে চেপেই",
+        "occurrences": 1,
+        "reason": "Restore missing locative vowel."
+      }
+    ],
+    "2024-10-19-kon-pothe-jamayater-rajniti": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "তাদের বিরুদ্ধে ওঠছে",
+        "after": "তাদের বিরুদ্ধে উঠছে",
+        "occurrences": 1,
+        "reason": "Correct progressive verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বিশ্ববিদ্যালয়ে বিএনপি’র অঙ্গসংগঠন",
+        "after": "বিশ্ববিদ্যালয়ে বিএনপির অঙ্গসংগঠন",
+        "occurrences": 1,
+        "reason": "Remove unnecessary apostrophe before possessive suffix."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বিএনপি’র ছাত্রদলের সন্ত্রাসী",
+        "after": "বিএনপির ছাত্রদলের সন্ত্রাসী",
+        "occurrences": 1,
+        "reason": "Remove unnecessary apostrophe before possessive suffix."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "ছাত্রলীগের চেয়ে বিএনপি’র ছাত্রদল",
+        "after": "ছাত্রলীগের চেয়ে বিএনপির ছাত্রদল",
+        "occurrences": 1,
+        "reason": "Remove unnecessary possessive apostrophe."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "শিবিরের প্রতি বিএনপি’র ছাত্রদলের",
+        "after": "শিবিরের প্রতি বিএনপির ছাত্রদলের",
+        "occurrences": 1,
+        "reason": "Remove unnecessary possessive apostrophe."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "অংশ নেওয়ায় বিএনপি’র ছাত্র সংগঠন",
+        "after": "অংশ নেওয়ায় বিএনপির ছাত্র সংগঠন",
+        "occurrences": 1,
+        "reason": "Remove unnecessary possessive apostrophe."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "তাদের বিএনপি’কে সমর্থন",
+        "after": "তাদের বিএনপিকে সমর্থন",
+        "occurrences": 1,
+        "reason": "Remove unnecessary apostrophe before case suffix."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "লাভ হয় বিএনপি’র",
+        "after": "লাভ হয় বিএনপির",
+        "occurrences": 1,
+        "reason": "Remove unnecessary possessive apostrophe."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "এতদসত্ত্বেও জামায়াতে নির্ভার",
+        "after": "এতদসত্ত্বেও জামায়াত নির্ভার",
+        "occurrences": 1,
+        "reason": "Remove stray vowel from subject."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "জনগণ যে সকল ক্ষমতা উৎস",
+        "after": "জনগণ যে সকল ক্ষমতার উৎস",
+        "occurrences": 1,
+        "reason": "Restore missing possessive ending before উৎস."
+      }
+    ],
+    "2024-10-12-manush-mulyosfiti-theke-rokkha-pabe-kivabe": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "রোডেশিয়ায় যাওয়া কথা ভাবনায় এসেছে",
+        "after": "রোডেশিয়ায় যাওয়ার কথা ভাবনায় এসেছে",
+        "occurrences": 1,
+        "reason": "Restore missing possessive র before কথা; retain named location."
+      },
+      {
+        "field": "body.0.paragraphs.11",
+        "before": "নিত্যপ্রয়োজনীয় কিছুর পণ্যের",
+        "after": "নিত্যপ্রয়োজনীয় কিছু পণ্যের",
+        "occurrences": 1,
+        "reason": "Remove stray possessive র from determiner কিছু."
+      }
+    ]
+  },
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, feed and anonymous private endpoint denial passed. Fifteen new exact correction records verified live. Existing author-name correction retained and not counted as new.",
+  "liveSeoEvidence": "live-checkpoint-150.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 108,
+    "corrected": 66,
+    "reviewedParagraphs": 916,
+    "remaining": 392,
+    "tracks": {
+      "identity": {
+        "verified": 53,
+        "remaining": 447
+      },
+      "datesAndProvenance": {
+        "verified": 54,
+        "remaining": 446
+      },
+      "sourceAvailability": {
+        "verified": 70,
+        "remaining": 430
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 6,
+    "complete": false
+  },
+  "provenance": "Column 108 cached matching Sangbad page supports title/byline/day; direct URL serves generic category. Column 109 publisher source remains unrecovered after exact-title search. Column 110 matching secondary publisher timestamp is 12 October in Bangladesh despite 11 October UTC date. Six internal provenance issues and owner wording questions in columns 97/107 remain open."
+}
