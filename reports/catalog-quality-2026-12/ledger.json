@@ -5208,17 +5208,86 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "7062a8bc351894badaeecf2ca7e9f7db4959e5e145cdaf49634ed3874a0f29e3"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "66f51d339078e5c5009c45526b5624dca113d0571397478fa4a3a3d257f2eb95"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "f9bcb17114d3045bfd50e29cf011cc25136a959941703c8ea118972c744ee6ac"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "c720eaf5d11bbab094e600ccd7f5f3b3baa940d1ca09bd7be7dc7c5584fa210a"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "a7d721e0a4815f39aac978b75b1d1aed672e36bed0dbcd3d425ff929b67116f4"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "757aa490f962669995d1ad3187ef855bbbf90d41fced8a6db43df1f0aae053be"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "8c4ae6c1cd4bf9ac8307f5a055f90d3254221e723adce2705c92c7dd53d8efc7"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "bd7210d3e6dd77c0d59375571126e72d7855722186661a60bb5ccb9813fcfb6d"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "চাতুর্যে ওঠে দাঁড়াতে পারবে না",
+          "after": "চাতুর্যে উঠে দাঁড়াতে পারবে না",
+          "occurrences": 1,
+          "reason": "Correct conjunctive verb vowel উঠে before দাঁড়াতে; preserve wording and meaning."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:08:22.503Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "26b168c0351df048a344cbcdb5d4480a8586dd9bb67afc195e94a0fcf39cfb87",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eight paragraphs in prior continuation. Corrected conjunctive verb vowel only. Preserved interrogative কী ভুল as potentially asking what mistake, accepted variants, names, quotations, figures and claims."
+        ]
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:12:00.738495+00:00",
+        "url": "https://sangbad.net/opinion/post-editorial/2025/166958/",
+        "httpStatus": 200,
+        "pageTitle": "মতামত | সংবাদ",
+        "outcome": "Fresh fetch inspected: generic opinion category; expected article title and opening absent, nine unrelated current h1 headings present.",
+        "unknowns": [
+          "Replacement source URL not verified.",
+          "Current category page cannot verify historical identity or publication date."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Current URL behavior only. Historical captures, dates and original links retained."
       }
     },
     {
@@ -5230,10 +5299,43 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-no-change",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "b6e86983f073a36b2947b25b61f86fb61dd97db08a9dd368c0b979ff79fc598c"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "3bb7b460d83ec8a1a90882b85cc3e2890c79ffdc4931279de02994f539ebfe6b"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "2c2b91f7cb263a079c8812a6fa5cbb9c1abd0b4b62c8fcb55d4d46a1d3827d32"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "30caa0d2e44959cd6de74257779c3a003f1d773adfedbc9dda5f1499fd104b54"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "7c222f0d2e1a9ed299a70094c1c6b8fd8ebf0b2d6c9432015a927cf1143d31d0"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "d2c15fe7ba0e6fd026b2dc39d153b8fd19f8d4d9e25ba0488afca2a07d1f0a2d"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "cd8d3c693b2e188729ad88b4d3ab3948b49555e7aed2f9ad721398f3a460f38c"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "239e5d8b98eba8d9f3765b47ac06490c98c839712b8326de3fe945854765ca48"
+        }
+      ],
       "changes": [],
       "unresolved": [],
       "seoEvidence": {
@@ -5241,6 +5343,34 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:08:46.052Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "c1845ae0ef50047b52c11219c1b11c5543bf96de55b32a3c475414f2dc33361f",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eight paragraphs; re-read paragraph 6 separately after output truncation. No definite spelling/punctuation correction. Preserved quotations, transliteration variants, rhetorical wording, apostrophes, numbers and all claims."
+        ]
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:12:00.738495+00:00",
+        "url": "https://sangbad.net/opinion/post-editorial/2025/166119/",
+        "httpStatus": 200,
+        "pageTitle": "মতামত | সংবাদ",
+        "outcome": "Fresh fetch inspected: generic opinion category; expected article title and opening absent, nine unrelated current h1 headings present.",
+        "unknowns": [
+          "Replacement source URL not verified.",
+          "Current category page cannot verify historical identity or publication date."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Current URL behavior only. Historical captures, dates and original links retained."
       }
     },
     {
@@ -5252,17 +5382,112 @@
       "paragraphCount": 11,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "b1ecc548bdfaf82b186abf07bc4b594f956168760aabe49dcba224b49abf2f3e"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "ef9752b3bbefc1673dc47d11a4afb9c745994c61efea570039fc1e4d9b635a7e"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "15ed635c43b78243167f99d3a175c0f70d342a6fea02e05d2f00e50ec9dc3aa6"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "118270aaafd334332c67a173b773d9ba0e46b4df6e5645af0f8f5a0fbf3381a8"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "e426ae751af5d7bdec2fa578a618a9a420f65e03c117bb396c8023a79adbd709"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "ba93e13f46a117be56118c9314ad4696b46722068863d31660d8e0ce0a42f999"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "690936fb9af04d262a6640d6b9abd15d634d3d22e44224bcfa9875f61d44851c"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "a6d0644be8a03cc564093296c56002f4758147d2c13478a59e2e260f7a1bcd55"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "b470f513ce0a98841485e384c693270f3e011732314d383849863b3ce59f5418"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "6dfe2c4f3d083b169fe7f4ad185ee5fbe0f4ffd160040eadb2e42f60eb750a45"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "7934f378449882d99575e00bc7e61f37dda8f7e731b23f269b82332d1556a0a0"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "২০২৩ সনে ৭ অক্টোবর",
+          "after": "২০২৩ সনের ৭ অক্টোবর",
+          "occurrences": 1,
+          "reason": "Restore missing possessive র before calendar day; date unchanged."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "১,৭০০ জন ফিলিস্তিনকেও",
+          "after": "১,৭০০ জন ফিলিস্তিনিকেও",
+          "occurrences": 1,
+          "reason": "Restore missing ই in demonym referring to people after জন; figures and claim unchanged."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "শান্তি চুক্তি করতে বাধ্য হয়ে, এবং",
+          "after": "শান্তি চুক্তি করতে বাধ্য হয়, এবং",
+          "occurrences": 1,
+          "reason": "Correct stray vowel sign in finite verb হয় before coordinated clause; preserve event and meaning."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:09:11.032Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ee1e0c28aa21d9142cf565e062108e28bcce6c6cc20f57fbae0548e4d724c2e1",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eleven paragraphs. Corrected three missing/stray letters in year case ending, demonym and finite verb. Preserved transliteration variants, quotations, political/historical claims and figures. No factual or stylistic rewriting."
+        ]
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:12:00.738495+00:00",
+        "url": "https://sangbad.net/opinion/post-editorial/2025/165317/",
+        "httpStatus": 200,
+        "pageTitle": "মতামত | সংবাদ",
+        "outcome": "Fresh fetch inspected: generic opinion category; expected article title and opening absent, nine unrelated current h1 headings present.",
+        "unknowns": [
+          "Replacement source URL not verified.",
+          "Current category page cannot verify historical identity or publication date."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Current URL behavior only. Historical captures, dates and original links retained."
       }
     },
     {
@@ -5274,17 +5499,97 @@
       "paragraphCount": 9,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "5ecac429458b98ecc913b4148d8b869aa47726ce262401d9c143e02e521396bb"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "c344fb358bfd99a1fe5b9686b01d29872616f897301ce2624b4bb57b1b33f326"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "ae4eba6770565026f4a31678e66879857ae68cf77ceab139d3fb3c2864f5bc22"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "91b684f74f42bde42840fc28e54f849aeb2e898f3b3a8ba4468d190208a0dae5"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "e18f74cb5021b87b34d4abc97f52fd388babb537b22387b247710addb76fb934"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "f622a4c1229cac599dd662dd4893318933dee4f4aafffa57c884132dc8456e59"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "2b0200281504ad185d60f1efa39372a205c075a2fe3b58e99bd62b87ae88b16a"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "63071c05e07eaa9dd81b0a837aab486f517da58a74c228bcf8ad6c2f1efa5dbd"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "bb34e89460fcf1d4801c38a0f4472e2a020ed415c786699a21dfc8e6b10f9130"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "স্বয়ংক্রিয়ভাবে পাস হলে গণ্য হবে",
+          "after": "স্বয়ংক্রিয়ভাবে পাস বলে গণ্য হবে",
+          "occurrences": 1,
+          "reason": "Correct mistyped হ to ব in বলে গণ্য হবে; the next paragraph repeats automatic passage, no legal claim changed."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "রাখার সুপারিশে করেছে কমিশন",
+          "after": "রাখার সুপারিশ করেছে কমিশন",
+          "occurrences": 1,
+          "reason": "Remove stray vowel sign before করেছে; preserve wording and claim."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:09:46.070Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "83408bc1027e7a79ed7b7331447b7f9812d4b87f5679003bab2d45bb02ee4a98",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs. Corrected one mistyped consonant in বলে গণ্য and one stray vowel sign in সুপারিশ. Preserved quotations, older হাঁ, colloquial speech, dates, numbers and all political/legal claims."
+        ]
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:12:00.738495+00:00",
+        "url": "https://sangbad.net/opinion/post-editorial/2025/164505/",
+        "httpStatus": 200,
+        "pageTitle": "মতামত | সংবাদ",
+        "outcome": "Fresh fetch inspected: generic opinion category; expected article title and opening absent, nine unrelated current h1 headings present.",
+        "unknowns": [
+          "Replacement source URL not verified.",
+          "Current category page cannot verify historical identity or publication date."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Current URL behavior only. Historical captures, dates and original links retained."
       }
     },
     {
@@ -5294,19 +5599,126 @@
       "url": "https://zeauddinahmed.com/articles/2025-10-26-obohelito-shikkhar-durdosha-barche",
       "baselineTextSha256": "6a26c2c878277c5be7d0e2b21b8b64a6a1ed6d1ef20e4016d33fee04caf0322f",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "d05b5cf93f6d40ce76191ee818b3766046ca76fdb0d1118e57eed10da7da4aaf"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "af7a65ab585abebab057999393292889dee04720faf2c5664ea2047219173f53"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "50d7216751690aaf1a8ab0214ba557e481ddd3b6e1028ba694c7980cf84840f3"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "5e12f109d0714e660b10c5ba024f7392cafefd4790e90eb26a97985f8dfff886"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "e186d7ec480da7db9713d8093677c9c3e0446cb5cf8ef776b407fcb61a404fa1"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "eee8e332018f10c84b97cce7ead027a70afb056379909090744e4d07bc4984fb"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "3af398d5c4dad63b00bcb4dd9e2569f6e49c9bf64d32d492920281a8486110a9"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "5c73686de685617789e71ab8be044ef5a57e66b4f42bc40d1859144ce434082b"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "b23f70388b0b260e9e8ab04ac9ac53dd177882f7bcd72e6f0669cbd2d30cd831"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "দাঁড়িয়ে থাকতে দেখে গেল",
+          "after": "দাঁড়িয়ে থাকতে দেখা গেল",
+          "occurrences": 1,
+          "reason": "Correct stray vowel/case-ending letter in the existing verb construction; preserve meaning and wording."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "দুপুরে খিচুড়ির দেওয়ার পরিকল্পনা",
+          "after": "দুপুরে খিচুড়ি দেওয়ার পরিকল্পনা",
+          "occurrences": 1,
+          "reason": "Correct stray vowel/case-ending letter in the existing verb construction; preserve meaning and wording."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "বিলাসবহুল গাড়ির ক্রয় করার",
+          "after": "বিলাসবহুল গাড়ি ক্রয় করার",
+          "occurrences": 1,
+          "reason": "Correct stray vowel/case-ending letter in the existing verb construction; preserve meaning and wording."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "editorialReferences": [
+        {
+          "url": "https://shksc.edu.bd/সভাপতি-কর্নার/",
+          "supports": "Institution itself uses সামসুল হক খান; preserve its name rather than infer শামসুল."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:10:37.807Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "a1137d38a90c0d38d133b617175a8cd4362f97858b8b84dc006b273856b12526",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs, including separate re-read of paragraph 8 after truncation. Corrected three stray vowel/case-ending letters. Preserved school proper name confirmed by institution, quotations, historical/colloquial variants, years, statistics and all claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T09:12:00.738495+00:00",
+        "method": "Freshly read live secondary publisher page, byline, date and complete body. Compared all text sections with the current catalog during paragraph review. Same distinctive full narrative and author; publisher copy has editing/spelling/paragraph-boundary differences.",
+        "url": "https://bn.viewsbangladesh.com/plight-of-neglected-education-increasing/",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "অবহেলিত শিক্ষার দুরবস্থা বাড়ছে",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-10-24T06:07:46.510Z",
+        "catalogDate": "2025-10-26",
+        "catalogPublication": "সংবাদ",
+        "unknowns": [
+          "Primary Sangbad/Facebook publication URL not recovered.",
+          "Catalog primary date 2025-10-26 remains independently unverified; the confirmed secondary date 2025-10-24 is not substituted.",
+          "Printed publication day is not inferred."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Secondary publication identity/date verified; existing primary attribution retained with explicit uncertainty."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:12:00.738495+00:00",
+        "url": "https://bn.viewsbangladesh.com/plight-of-neglected-education-increasing/",
+        "outcome": "Live secondary publisher page displays full article, author and timestamp. Primary URL remains unavailable in catalog.",
+        "unknowns": [
+          "Primary publication source URL not recovered."
+        ],
+        "scope": "Live secondary publication only. No primary-date certification."
       }
     },
     {

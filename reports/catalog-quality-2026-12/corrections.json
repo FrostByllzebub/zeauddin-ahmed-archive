@@ -346,5 +346,76 @@
       "occurrences": 1,
       "reason": "Correct consonant sandhi before সংশ্লিষ্ট; spelling reference explicitly lists this correction."
     }
+  ],
+  "2025-11-22-bank-er-durobostha-thamano-jachche-na-keno": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "চাতুর্যে ওঠে দাঁড়াতে পারবে না",
+      "after": "চাতুর্যে উঠে দাঁড়াতে পারবে না",
+      "occurrences": 1,
+      "reason": "Correct conjunctive verb vowel উঠে before দাঁড়াতে; preserve wording and meaning."
+    }
+  ],
+  "2025-11-09-juddho-biroti-gaja-bashir-jonno-oporiharjo-chilo": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "২০২৩ সনে ৭ অক্টোবর",
+      "after": "২০২৩ সনের ৭ অক্টোবর",
+      "occurrences": 1,
+      "reason": "Restore missing possessive র before calendar day; date unchanged."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "১,৭০০ জন ফিলিস্তিনকেও",
+      "after": "১,৭০০ জন ফিলিস্তিনিকেও",
+      "occurrences": 1,
+      "reason": "Restore missing ই in demonym referring to people after জন; figures and claim unchanged."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "শান্তি চুক্তি করতে বাধ্য হয়ে, এবং",
+      "after": "শান্তি চুক্তি করতে বাধ্য হয়, এবং",
+      "occurrences": 1,
+      "reason": "Correct stray vowel sign in finite verb হয় before coordinated clause; preserve event and meaning."
+    }
+  ],
+  "2025-11-01-ncp-chay-obinashi-july-shonod": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "স্বয়ংক্রিয়ভাবে পাস হলে গণ্য হবে",
+      "after": "স্বয়ংক্রিয়ভাবে পাস বলে গণ্য হবে",
+      "occurrences": 1,
+      "reason": "Correct mistyped হ to ব in বলে গণ্য হবে; the next paragraph repeats automatic passage, no legal claim changed."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "রাখার সুপারিশে করেছে কমিশন",
+      "after": "রাখার সুপারিশ করেছে কমিশন",
+      "occurrences": 1,
+      "reason": "Remove stray vowel sign before করেছে; preserve wording and claim."
+    }
+  ],
+  "2025-10-26-obohelito-shikkhar-durdosha-barche": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "দাঁড়িয়ে থাকতে দেখে গেল",
+      "after": "দাঁড়িয়ে থাকতে দেখা গেল",
+      "occurrences": 1,
+      "reason": "Correct stray vowel/case-ending letter in the existing verb construction; preserve meaning and wording."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "দুপুরে খিচুড়ির দেওয়ার পরিকল্পনা",
+      "after": "দুপুরে খিচুড়ি দেওয়ার পরিকল্পনা",
+      "occurrences": 1,
+      "reason": "Correct stray vowel/case-ending letter in the existing verb construction; preserve meaning and wording."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "বিলাসবহুল গাড়ির ক্রয় করার",
+      "after": "বিলাসবহুল গাড়ি ক্রয় করার",
+      "occurrences": 1,
+      "reason": "Correct stray vowel/case-ending letter in the existing verb construction; preserve meaning and wording."
+    }
   ]
 }
