@@ -2340,5 +2340,102 @@
       "occurrences": 1,
       "reason": "Restore missing locative ending in place name."
     }
+  ],
+  "2023-06-01-banking-khater-khelapi-rin": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "বিদেশ ভ্রমণে করছেন",
+      "after": "বিদেশ ভ্রমণ করছেন",
+      "occurrences": 1,
+      "reason": "Remove stray locative ending from object of করছেন."
+    }
+  ],
+  "2023-05-27-dutabaser-baroti-nirapotta-prtyahar": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "মনঃক্ষুণ্ন হয়েছেন",
+      "after": "মনঃক্ষুণ্ণ হয়েছেন",
+      "occurrences": 1,
+      "reason": "Correct consonant cluster in ক্ষুণ্ণ."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "বিদেশি শক্তি প্রেসার থাকলেও",
+      "after": "বিদেশি শক্তির প্রেসার থাকলেও",
+      "occurrences": 1,
+      "reason": "Restore missing possessive ending."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "এই পোশাক কিনে আমেরিকা",
+      "after": "এই পোশাক কেনে আমেরিকা",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "বিএনপি খুব খুশী",
+      "after": "বিএনপি খুব খুশি",
+      "occurrences": 1,
+      "reason": "Correct vowel in খুশি."
+    }
+  ],
+  "2023-05-20-ansmart-chikitsa-smart-bangladesh": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "সে খুব খুশী",
+      "after": "সে খুব খুশি",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "ভাই কূটনৈতিক মহিউদ্দিন",
+      "after": "ভাই কূটনীতিক মহিউদ্দিন",
+      "occurrences": 1,
+      "reason": "Use person noun for diplomat."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "পিটু ছিল মেজাজী",
+      "after": "পিটু ছিল মেজাজি",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "উক্তি অনুষ্ঠান উপভোগ",
+      "after": "উক্ত অনুষ্ঠান উপভোগ",
+      "occurrences": 1,
+      "reason": "Remove stray vowel from demonstrative adjective."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "পরদিনও সকালেও",
+      "after": "পরদিন সকালেও",
+      "occurrences": 1,
+      "reason": "Remove accidentally repeated additive suffix."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "আমার কূটনৈতিক ভাই",
+      "after": "আমার কূটনীতিক ভাই",
+      "occurrences": 1,
+      "reason": "Use person noun for diplomat."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "ওঠলেন",
+      "after": "উঠলেন",
+      "occurrences": 2,
+      "reason": "Correct past-tense verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "রোগীর হাত-পা বেঁধে কখনো কখনো বেঁধে রাখতে হয়",
+      "after": "রোগীর হাত-পা কখনো কখনো বেঁধে রাখতে হয়",
+      "occurrences": 1,
+      "reason": "Remove accidental repeated conjunctive verb, preserving existing statement."
+    }
   ]
 }

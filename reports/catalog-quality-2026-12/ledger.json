@@ -15296,18 +15296,47 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বিদেশ ভ্রমণে করছেন",
+          "after": "বিদেশ ভ্রমণ করছেন",
+          "occurrences": 1,
+          "reason": "Remove stray locative ending from object of করছেন."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 6 মধ্যস্বত্বার: asked whether মধ্যস্বত্বভোগীর or মধ্যস্বত্বের intended; preserve until confirmed."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
-      }
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T12:36:12.642831+00:00",
+        "paragraphsRead": 8,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all eight paragraphs title caption and headings in two bounded outputs. Corrected one unambiguous stray case ending. Intended noun remains pending. Preserved all financial assertions governance opinions dates names accepted variants and author argument. Source request returned 403; no independent primary identity/date verification."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:34:57.807453+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/113525",
+        "outcome": "HTTPError: HTTP Error 403: Forbidden",
+        "scope": "Web tool also returned access error; no fresh title/author/date/body recovered."
+      },
+      "lexicalEvidence": [
+        {
+          "word": "মধ্যস্বত্ব",
+          "url": "https://www.english-bangla.com/bntoen/index/মধ্যস্বত্ব",
+          "finding": "Dictionary gives land tenure/subinfeudation. Does not determine whether author intended middle-interest noun or middleman in paragraph 6; preserve pending intended-word clarification."
+        }
+      ]
     },
     {
       "number": 156,
@@ -15318,17 +15347,100 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "9d8f6695b7b7102781c8ac7893cde283013f1711da6ef720da86c385bcda3c1f"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "e7900d4c8cf2090ba4c9784eaa93b116f3a4601e5f4fa565fdbd9cfb4d1121d3"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "48fdc46f15fa23509160ee26a8396412daad25e1671ecf9a0182ec775ff07643"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "41d05cef4b3c6be6b1126c1aea3c5560f4f600966c64d04b8a8268b0a1a6685e"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "189abeb15c65ed97f287987336049c4c1fa82bfe61351baa237b1ee6993802da"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "2400ebabc95cddf5a4fd0ae3eafe675dfd957e255d437c2a8d7fae44cf00803b"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "6422b0ca20146a1edb17c55831d3ca6df1ef0ccc9e7ea7902c626c835b0a2050"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "b8711cdb5a1af9fed7f838c63b6839455cd8631c9ab740ccc3a9b33740fa4537"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "মনঃক্ষুণ্ন হয়েছেন",
+          "after": "মনঃক্ষুণ্ণ হয়েছেন",
+          "occurrences": 1,
+          "reason": "Correct consonant cluster in ক্ষুণ্ণ."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বিদেশি শক্তি প্রেসার থাকলেও",
+          "after": "বিদেশি শক্তির প্রেসার থাকলেও",
+          "occurrences": 1,
+          "reason": "Restore missing possessive ending."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "এই পোশাক কিনে আমেরিকা",
+          "after": "এই পোশাক কেনে আমেরিকা",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "বিএনপি খুব খুশী",
+          "after": "বিএনপি খুব খুশি",
+          "occurrences": 1,
+          "reason": "Correct vowel in খুশি."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:36:50.805807+00:00",
+        "url": null,
+        "outcome": "Catalog original URL empty. Fresh exact-title/author and distinctive title-phrase searches returned unrelated reports/categories, not safely attributable author article.",
+        "scope": "Primary identity/date remain independently unverified; no source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T12:36:51.320Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "54e2ba4cbdb825c247ce91e4dc7878f11e62dd5a95d7e67e6626612dd60721a9",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight paragraphs title caption and headings. Corrected consonant cluster one possessive ending finite verb vowel and খুশি vowel only. Preserved all diplomatic legal political factual claims trade amounts currencies names quotes accepted variants and apostrophe convention. No safe primary publisher match found."
+        ]
       }
     },
     {
@@ -15340,17 +15452,88 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "সে খুব খুশী",
+          "after": "সে খুব খুশি",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "ভাই কূটনৈতিক মহিউদ্দিন",
+          "after": "ভাই কূটনীতিক মহিউদ্দিন",
+          "occurrences": 1,
+          "reason": "Use person noun for diplomat."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "পিটু ছিল মেজাজী",
+          "after": "পিটু ছিল মেজাজি",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "উক্তি অনুষ্ঠান উপভোগ",
+          "after": "উক্ত অনুষ্ঠান উপভোগ",
+          "occurrences": 1,
+          "reason": "Remove stray vowel from demonstrative adjective."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "পরদিনও সকালেও",
+          "after": "পরদিন সকালেও",
+          "occurrences": 1,
+          "reason": "Remove accidentally repeated additive suffix."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "আমার কূটনৈতিক ভাই",
+          "after": "আমার কূটনীতিক ভাই",
+          "occurrences": 1,
+          "reason": "Use person noun for diplomat."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "ওঠলেন",
+          "after": "উঠলেন",
+          "occurrences": 2,
+          "reason": "Correct past-tense verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "রোগীর হাত-পা বেঁধে কখনো কখনো বেঁধে রাখতে হয়",
+          "after": "রোগীর হাত-পা কখনো কখনো বেঁধে রাখতে হয়",
+          "occurrences": 1,
+          "reason": "Remove accidental repeated conjunctive verb, preserving existing statement."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 3 ভারত-বাংলাদেশ সম্প্রতি পুরস্কার: asked owner whether named award সম্প্রীতি পুরস্কার intended."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T12:37:56.111176+00:00",
+        "paragraphsRead": 8,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all eight paragraphs title caption and headings in bounded sections. Corrected person nouns vowels repeated suffix and accidentally repeated verb only. Preserved family names all medical historical political assertions attributed allegations author questions quotations and accepted variants including ঢুকা অনবচ্ছিন্ন. Award name awaits confirmation; no factual or medical review claimed."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:37:56.111190+00:00",
+        "url": null,
+        "outcome": "Catalog original URL empty. Fresh exact-title/author and distinctive event/award/group/person searches returned no safely attributable primary article or event record.",
+        "scope": "No original URL invented. Primary identity/date stay independently unverified."
       }
     },
     {
