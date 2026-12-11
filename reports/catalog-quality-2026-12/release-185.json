@@ -1,0 +1,181 @@
+{
+  "version": 185,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-10-01-atmogopon-nikhonj-ar-gum": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "রহস্য আজও ভেদ করা যায়নি৷",
+        "after": "রহস্য আজও ভেদ করা যায়নি।",
+        "occurrences": 1,
+        "reason": "Use Bengali sentence-ending danda."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "এত বেশী ক্ষমতার প্রয়োগ",
+        "after": "এত বেশি ক্ষমতার প্রয়োগ",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "পূর্ব জার্মানী গঠিত",
+        "after": "পূর্ব জার্মানি গঠিত",
+        "occurrences": 1,
+        "reason": "Correct country-name short vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "হদিশ আজও মিলেনি",
+        "after": "হদিশ আজও মেলেনি",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "৭ ডিবি পুলিশকে আটক করছে সেনাবাহিনী",
+        "after": "৭ ডিবি পুলিশকে আটক করেছে সেনাবাহিনী",
+        "occurrences": 1,
+        "reason": "Restore completed-past vowel consonant sequence in explicit earlier incident."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "সমালোচনার ঝড় উঠে",
+        "after": "সমালোচনার ঝড় ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "আইনশৃঙ্খলা বাহিনী তৎপরতা নেই",
+        "after": "আইনশৃঙ্খলা বাহিনীর তৎপরতা নেই",
+        "occurrences": 1,
+        "reason": "Restore possessive consonant."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "আজও সন্ধান মিলেনি",
+        "after": "আজও সন্ধান মেলেনি",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "ক্রমশ কমে আসছে৷",
+        "after": "ক্রমশ কমে আসছে।",
+        "occurrences": 1,
+        "reason": "Use Bengali sentence-ending danda."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "দৃশ্যমান হয়ে উঠে",
+        "after": "দৃশ্যমান হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      }
+    ],
+    "2022-09-24-har-na-mana-lal-shobujer-meyera": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "প্রমিলা ফুটবল খেলায়",
+        "after": "প্রমীলা ফুটবল খেলায়",
+        "occurrences": 1,
+        "reason": "Correct Sanskrit-derived word vowel; official dictionary and spelling guide attest প্রমীলা."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "মূল পর্বে উঠা ১১ জনের",
+        "after": "মূল পর্বে ওঠা ১১ জনের",
+        "occurrences": 1,
+        "reason": "Correct infinitive vowel."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "মুখরিত হয়ে উঠে পুরো",
+        "after": "মুখরিত হয়ে ওঠে পুরো",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "অনেক বেশী করতে পারে",
+        "after": "অনেক বেশি করতে পারে",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "মেরাডোনা",
+        "after": "মারাদোনা",
+        "occurrences": 2,
+        "reason": "Correct footballer name first vowel to attested Bengali spelling; same named player, no identity substitution."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "চাকরি পাওয়ায় আশায়",
+        "after": "চাকরি পাওয়ার আশায়",
+        "occurrences": 1,
+        "reason": "Correct possessive case ending."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "আরও একটু বেশী কিছু",
+        "after": "আরও একটু বেশি কিছু",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      }
+    ]
+  },
+  "correctedOccurrences": 18,
+  "liveSeoEvidence": "live-checkpoint-185.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 176,
+    "corrected": 132,
+    "reviewedParagraphs": 1518,
+    "remaining": 324,
+    "tracks": {
+      "identity": {
+        "verified": 89,
+        "remaining": 411
+      },
+      "datesAndProvenance": {
+        "verified": 88,
+        "remaining": 412
+      },
+      "sourceAvailability": {
+        "verified": 150,
+        "remaining": 350
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "All narrow field occurrence and corrected-context absence guards passed before mutations. Complete local reads recorded as partial review evidence, not counted closed while owner questions remain.",
+  "provenance": "Read columns 209 and 210 completely, nine and eight paragraphs respectively including titles captions headings. Ten narrow corrections in disappearances column; source URL redirects to generic Sangbad opinion listing, historical source note not fresh verification. Reporter surname উৎফল দত্ত versus published উৎপল দাস, ওয়েভ versus possible generic ওয়েব, and organized/occurred distinction pending owner. Eight correction occurrences in football column; whole footballer surname সানজিদা খাতুন versus contemporary সানজিদা আক্তার pending owner, no silent substitution. Preserve all political historical legal medical security sporting score financial demographic religious social and personal assertions names quotations and older attested variants. Fresh completion count intentionally unchanged because both rows remain open. Two prior explicit date/provenance issues and earlier wording questions remain unresolved.",
+  "warnings": [
+    "GitHub action v4 Node 20 metadata warning persists; forced Node 24 validation succeeded. Infrastructure action upgrade remains separate."
+  ],
+  "sourceCommit": "c17cdd930c9a48560c5e6d33de575d44c261ff80",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "githubCommit": "c8f1a74ca6f0727b92a40ebec296cb86879ddfc8",
+  "deploymentId": "appgdep_6b1c14f97ac48191bf4461e93c108bac",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "7fd543556b4fa568a1ebc8397e21b99957a89eccf6e49de86a75b6dcc0c404f6",
+  "verifiedAt": "2026-12-11T15:22:39.454075+00:00",
+  "githubValidation": {
+    "runId": 48812356688,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 article routes and images, revisions, security headers, search, feed and anonymous private endpoint denial passed. All seventeen correction rules / eighteen occurrences verified using ten complete expected live paragraphs; original paragraphs absent."
+}
