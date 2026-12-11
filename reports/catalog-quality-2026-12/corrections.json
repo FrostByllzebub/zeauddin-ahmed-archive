@@ -681,5 +681,76 @@
       "occurrences": 1,
       "reason": "Remove stray possessive র before নিয়ে; retain meaning and claim."
     }
+  ],
+  "2025-06-26-genghis-ar-halagu-khan-er-abirbhav": [
+    {
+      "field": "body.0.paragraphs.10",
+      "before": "বর্তমান সরকারে পক্ষে",
+      "after": "বর্তমান সরকারের পক্ষে",
+      "occurrences": 1,
+      "reason": "Restore missing possessive র before পক্ষে; preserve meaning."
+    }
+  ],
+  "2025-06-22-ekti-sofor-ekadhik-shonket": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "বিএনপি থেকে দাবি ওঠল",
+      "after": "বিএনপি থেকে দাবি উঠল",
+      "occurrences": 1,
+      "reason": "Correct past-tense verb vowel উঠল."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "দেখা করল কী করল না",
+      "after": "দেখা করল কি করল না",
+      "occurrences": 1,
+      "reason": "Correct yes/no alternative particle কি; preserve question."
+    }
+  ],
+  "2025-06-14-obosheshe-note-bazaare-esheche": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "এই বৈশিষ্ট্যের আরও স্পষ্টভাবে",
+      "after": "এই বৈশিষ্ট্য আরও স্পষ্টভাবে",
+      "occurrences": 1,
+      "reason": "Remove stray possessive র from subject before আরও স্পষ্টভাবে."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "ওভিআই বা স্পার্কে খাতে",
+      "after": "ওভিআই বা স্পার্কের খাতে",
+      "occurrences": 1,
+      "reason": "Restore missing possessive র before খাতে; technical and cost claims unchanged."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "দক্ষিণ আফ্রিকা, আমেরিকা প্রভৃতি দেশে",
+      "after": "দক্ষিণ আফ্রিকা প্রভৃতি দেশে",
+      "occurrences": 1,
+      "reason": "Remove second accidental occurrence of আমেরিকা in same country list; first occurrence retained."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "শুধু কী তাই!",
+      "after": "শুধু কি তাই!",
+      "occurrences": 1,
+      "reason": "Correct yes/no rhetorical particle কি; preserve exclamation."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "দশ কোটি টাকার বেশি খরচ হওয়ার কথা হয়",
+      "after": "দশ কোটি টাকার বেশি খরচ হওয়ার কথা নয়",
+      "occurrences": 1,
+      "reason": "Owner explicitly confirmed কথা নয় on 2026-12-11; no independent change to the cost claim."
+    }
+  ],
+  "2025-06-01-chottogram-bondor-er-terminal-bitorko": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "এই চারটি টার্মিনালের মধ্য বড়",
+      "after": "এই চারটি টার্মিনালের মধ্যে বড়",
+      "occurrences": 1,
+      "reason": "Restore missing locative vowel sign before বড়; preserve comparison and claim."
+    }
   ]
 }

@@ -7243,18 +7243,111 @@
       "paragraphCount": 12,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "f3e282bba05066e8424d491cfc0e504b4972463df208bfe67a95200b015d1abe"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "01c546590a3131d21de1b4905a25abb7245881a688b356c36359e210b1f8742e"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "d6d8c06c819c9b8afdb21cdfb7f6a2db0002516e5d0630e2e9e00f7c24411246"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "277147d048e33e4de15f127b4c16622982b1bc90561f1b8fe15d572f49254465"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "8e3f92de0234f8f23023952cb00ba5b4cc953ecda5c1f74e9c47bedf4530d11b"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "4a8d3d6c248f909e69bed9eeb214aea51e4dadc4b8c4b7c90ac12131252ed0f7"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "25d1915fde14e4ab34a310dc7645229ddfed3892ed81bd37415274f711cb99a6"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "2690b1bba5f37d05a665939b539dd4d912a92a34ddc79f4376f3dd07a0619352"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "b99fb303d9d1df32cda96e7476619729c6b4b646be8b5a604c5347abdbb04431"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "b0b1f8930aaf61ae2581a87568d098a0086d4325631101142ed38f2d3a4c9db5"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "309712210239ef4758159c5ec54976e53abad988a2a81454586ae86aa77333eb"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "72a17f38b01ab36608d7d4fc5925bab7aa4c3a8b7008140c053ba132b8abb9c4"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "বর্তমান সরকারে পক্ষে",
+          "after": "বর্তমান সরকারের পক্ষে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive র before পক্ষে; preserve meaning."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
-      }
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:46:39.873Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "3f36762f6fe7a79ffbd7908cd53947746ebf655acba4963bc2c9f791650673ac",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all twelve paragraphs in prior continuation. Restored one missing case-ending letter. Preserved historical spellings, transliterations, quotations, numbers and political/military/technical claims."
+        ]
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:49:49.325011+00:00",
+        "url": "https://www.shampratikdeshkal.com/others/168658",
+        "httpStatus": 403,
+        "outcome": "Fresh direct request returned Forbidden; exact-title search did not recover a safely attributable alternative.",
+        "unknowns": [
+          "Whether article is accessible from a normal browser.",
+          "Historical publisher content/date not independently confirmed."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Current audit-environment access result, not deletion or permanent unavailability."
+      },
+      "provenanceIssues": [
+        {
+          "field": "authorNote",
+          "issue": "Existing source note discusses a different headline, মানুষ মূল্যস্ফীতি থেকে রক্ষা পাবে কীভাবে. It cannot support this article identity/date.",
+          "owner": "archive editorial maintainer",
+          "status": "unresolved",
+          "action": "Keep frozen source history; investigate original intake and correct current provenance separately. Do not use this note to certify this article."
+        }
+      ]
     },
     {
       "number": 83,
@@ -7265,17 +7358,85 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "a0333a1b18be6d2a85ca5f63b6e124014a3f383f3e15ade01eebcd9344acad9f"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "21e80c066f531a385904103f86a3f35a385354dafb6b296a3ea2ba1182576f42"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "d732617212810d858756c0b7c2c8914434c17c431557da426a14afe7a1e09043"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "e28cdf9d0402307c128793a2eb67b9e04b38ecdfe778dfdcc831f3423bf49b2e"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "52d31cb74afbf3f6536a3c3798ebf17151bfa12e75e1f3c6819cd62366515425"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "d45a643fa2a50ab6b1e8362dff499c4b5a290671ac8acb634d0b214b8884d80c"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "bf7e34b43788f6e68eba0bded79fa171038957988b586be32f2166c58195cea5"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বিএনপি থেকে দাবি ওঠল",
+          "after": "বিএনপি থেকে দাবি উঠল",
+          "occurrences": 1,
+          "reason": "Correct past-tense verb vowel উঠল."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "দেখা করল কী করল না",
+          "after": "দেখা করল কি করল না",
+          "occurrences": 1,
+          "reason": "Correct yes/no alternative particle কি; preserve question."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:47:12.855Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "496ef76fb222acdb9a024e44f884124e795a62fe99d2ef27df5faf81b4dc43c1",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all seven paragraphs; re-read paragraphs 5 and 6 after truncation. Corrected verb vowel and question particle. Preserved quotations, names, figures, claims, lexical choices and awkward constructions outside spelling/punctuation scope."
+        ]
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:49:49.325011+00:00",
+        "outcome": "No original publisher URL in current catalog. Exact-title/author web search did not recover a safely attributable publisher page.",
+        "unknowns": [
+          "Original publisher link and independently established online date."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Absence of recovered URL only; no claim of nonpublication. Existing catalog date retained."
       }
     },
     {
@@ -7285,19 +7446,128 @@
       "url": "https://zeauddinahmed.com/articles/2025-06-14-obosheshe-note-bazaare-esheche",
       "baselineTextSha256": "da1713bed20a33db70b876a3634266ba5291575325fe3ab1b1bc768eaa394308",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "376aca77a22c3a934c0b297110dda886587b2262a693fd1c0a23cc818a578804"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "57cb1329ba1ad5e61513c39e17958c2e6dec7a18f7cd1d5ecc64254980a42a57"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "5619c0f117a4e52941a39dcd919eaf611d9fd1fd9a2a1ecc46c1966dfbbc19e3"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "1940312114eb9ecca48420d7ac99ed0e44d67a400950356adbd27bd8896bc2e2"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "24bd614ca78e7666baf75ecd9458572e8681d5ecc5b0dd0996d726753e38135d"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "3ef29425bf53dae8296e93f9a26b10e51bde09aa9b9e1939ebf824f1a6ce5a18"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "24c60e00fe9f819b0e878ce083f4d91163c0a751a4aafc9e9909420bc59d9f3a"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "7e69ca50d7bd77114d8f3055a06eb0ea7ef5eed19c697b974f76ca8c7bf7c819"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "7530b71f94b2a5c13367572551955c406696976f2e5d0c07e78c584dfcd06f09"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "এই বৈশিষ্ট্যের আরও স্পষ্টভাবে",
+          "after": "এই বৈশিষ্ট্য আরও স্পষ্টভাবে",
+          "occurrences": 1,
+          "reason": "Remove stray possessive র from subject before আরও স্পষ্টভাবে."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "ওভিআই বা স্পার্কে খাতে",
+          "after": "ওভিআই বা স্পার্কের খাতে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive র before খাতে; technical and cost claims unchanged."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "দক্ষিণ আফ্রিকা, আমেরিকা প্রভৃতি দেশে",
+          "after": "দক্ষিণ আফ্রিকা প্রভৃতি দেশে",
+          "occurrences": 1,
+          "reason": "Remove second accidental occurrence of আমেরিকা in same country list; first occurrence retained."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "শুধু কী তাই!",
+          "after": "শুধু কি তাই!",
+          "occurrences": 1,
+          "reason": "Correct yes/no rhetorical particle কি; preserve exclamation."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "দশ কোটি টাকার বেশি খরচ হওয়ার কথা হয়",
+          "after": "দশ কোটি টাকার বেশি খরচ হওয়ার কথা নয়",
+          "occurrences": 1,
+          "reason": "Owner explicitly confirmed কথা নয় on 2026-12-11; no independent change to the cost claim."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:52:27.362Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "e3124b12e5a206665c8feca4573c8c2b152bf88e69882978b925202eb4e3493b",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs. Four spelling/duplication corrections and owner-confirmed হয় to নয় cost-sentence correction applied. Preserve other technical wording, quotations, names, older variants, figures and claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T09:49:49.325011+00:00",
+        "url": "https://bn.viewsbangladesh.com/the-notes-finally-reach-the-market/",
+        "method": "Freshly inspected publisher heading, byline, timestamp and distinctive body sections. Existing publisher typos not treated as approvals for ambiguous wording.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "অবশেষে নোট বাজারে এসেছে",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-06-14T05:27:35.350Z",
+        "catalogDate": "2025-06-14",
+        "unknowns": [
+          "Printed edition date not established or inferred."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Online identity/date. Separate parallel Sangbad reference not independently recertified. Owner confirmed cost-sentence negation separately on 2026-12-11."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:49:49.325011+00:00",
+        "url": "https://bn.viewsbangladesh.com/the-notes-finally-reach-the-market/",
+        "outcome": "Expected full publisher article with title/byline and timestamp.",
+        "scope": "Primary Views Bangladesh page only."
       }
     },
     {
@@ -7307,19 +7577,97 @@
       "url": "https://zeauddinahmed.com/articles/2025-06-01-chottogram-bondor-er-terminal-bitorko",
       "baselineTextSha256": "295d86a9615783357cf5dc3f89f299dc072e9a9932d74deee6520faf24c245b8",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "0a893566c15c2588abf9856cdf6738650d8da70c696b34df1153dd5df867bde0"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "a32f3fc5114a6df02911df60bcc4953a5a1e93334d22f5904c958076c32ee247"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "374389aa52414225b77b0a83703f9827713eef7406443afc0888d928ece61074"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "22f62d97bb5cd5af504ea2a1c631c6479687de26e660bca4733fe1582d974ff4"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "d72f76b3da9da8b0cba024e7dce16ecf1ae7b2fe19402f2dc70d81babdf5aa40"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "27232831c54f10f96aa73f8cf4fc4e8d9a1b0f0e832f45e56113541261f2492d"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "5b0337cbe642d174e41c0a3e0da56f49373b05207026a040ec6d768c20b6996e"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "এই চারটি টার্মিনালের মধ্য বড়",
+          "after": "এই চারটি টার্মিনালের মধ্যে বড়",
+          "occurrences": 1,
+          "reason": "Restore missing locative vowel sign before বড়; preserve comparison and claim."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:52:27.724Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "4bce3120b9b6164ee270b91eaa16cc17de1d653690e9cfd52ae021254e034b30",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all seven paragraphs during current continuation. Restored one missing locative vowel sign. Preserved quotations, names, technical terms, figures and all political/economic claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T09:53:15.475243+00:00",
+        "url": "https://viewsbangladesh.com/bn/if-interim-govt-lacks-authority-countrys-dev-will-be-hindered/",
+        "method": "Freshly read live Views Bangladesh page, byline, timestamp and complete body; same distinctive narrative with publisher editing differences. Catalog publication attribution not automatically substituted.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "অন্তর্বর্তী সরকারের কাজ করার এখতিয়ার যদি না থাকে তাহলে দেশের উন্নয়ন বাধাগ্রস্ত হবে",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-05-31T06:39:36.662Z",
+        "catalogDate": "2025-05-31",
+        "catalogPublication": "সংবাদ",
+        "unknowns": [
+          "Separate Sangbad edition URL/date not independently verified.",
+          "Printed edition date not established or inferred."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Verified Views Bangladesh online edition and matching date; retained main catalog title/publication and legacy June-1 slug."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:53:15.475243+00:00",
+        "url": "https://viewsbangladesh.com/bn/if-interim-govt-lacks-authority-countrys-dev-will-be-hindered/",
+        "outcome": "Live matching Views Bangladesh edition with full body, author and timestamp.",
+        "unknowns": [
+          "Separate Sangbad page not recovered in this check."
+        ],
+        "scope": "Verified linked online edition only."
       }
     },
     {

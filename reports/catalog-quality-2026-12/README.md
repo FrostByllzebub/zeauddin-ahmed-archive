@@ -80,3 +80,8 @@ The owner confirmed restoring the omitted পর in `2026-04-21-bharot-birodhita
 Run `node --import ./scripts/register-typescript.mjs scripts/audit-publisher-availability.ts <new-checkpoint>` to gather read-only current URL evidence. It refuses to overwrite an earlier checkpoint. `publisher-availability-133.json` inspected 170 unique recorded publisher URLs across the current canonical catalog; 331 entries have no publisher URL. It found 41 generic Sangbad opinion/category responses, 34 HTTP errors, three network errors, 33 possible title/opening matches and 59 other pages requiring inspection. These are diagnostic hints, not automatic identity/date/capture certification. Publisher editing may differ from the owner manuscript.
 
 The six reviewed February/March 2026 Sangbad URLs now return the generic category page with HTTP 200. Their ledger records document this current behavior and unknown replacement locations; historic URLs and saved captures are preserved. Publication dates and identities are not marked verified merely from these responses. The source-year conflict on the 21 February article was resolved by explicit owner confirmation: the online publication date is 21 February 2026. The frozen source note preserves the original 2025 heading; a separately guarded provenance overlay records the confirmation. Both are protected by tests, including rejection of later unapproved date changes.
+
+## Provenance issue gate
+
+An explicit unresolved entry in a row's provenanceIssues also prevents audit completion, even if the row's status labels are later marked verified. Resolve the issue with evidence and retain its history. A source note about another headline is not evidence for the attached article.
+
