@@ -1,0 +1,236 @@
+{
+  "version": 162,
+  "sourceCommit": "e5f810b48ed65cef7df2be8c53eecb24d1eeb7d0",
+  "githubCommit": "37419eacbaa82b4e5cea40e37feaa8ec7460c77f",
+  "deploymentId": "appgdep_6b1bebc46cb08191ad31afe9bb35c5bc",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T12:27:15.443340+00:00",
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48782138932,
+    "conclusion": "success"
+  },
+  "catalogRevision": "0dd41978aabdc393fa9e963492437d7b533a61185092f3df28d0a76ad363475a",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2023-kushikkha-theke-mukti": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "আল্লাহতালার",
+        "after": "আল্লাহ তাআলার",
+        "occurrences": 1,
+        "reason": "Restore spelling of the divine honorific."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "কোরআন শরীফ",
+        "after": "কোরআন শরিফ",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "কোরআন শরীফ",
+        "after": "কোরআন শরিফ",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "নারীর প্রধানমন্ত্রীত্বের",
+        "after": "নারীর প্রধানমন্ত্রিত্বের",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "মিথ্যা ও বিভ্রান্ত সৃষ্টিকারীদের",
+        "after": "মিথ্যা ও বিভ্রান্তি সৃষ্টিকারীদের",
+        "occurrences": 1,
+        "reason": "Restore noun ending in বিভ্রান্তি সৃষ্টি."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "মাওলানা সাইদির মৃত্যুর",
+        "after": "মাওলানা সাঈদীর মৃত্যুর",
+        "occurrences": 1,
+        "reason": "Match verified public name used elsewhere in article and publisher."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "নবীজী বললেন",
+        "after": "নবীজি বললেন",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "আগুনে পুড়ে মারা হয়",
+        "after": "আগুনে পুড়িয়ে মারা হয়",
+        "occurrences": 1,
+        "reason": "Correct transitive conjunctive verb vowel and ending, supported by publisher."
+      },
+      {
+        "field": "body.0.paragraphs.11",
+        "before": "আল্লাহতালার",
+        "after": "আল্লাহ তাআলার",
+        "occurrences": 1,
+        "reason": "Restore spelling of the divine honorific."
+      }
+    ],
+    "2023-08-04-chapano-takay-mulyosphiti": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "জনকণ্ঠে লিখে",
+        "after": "জনকণ্ঠে লেখে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "টাকশালের দায়িত্বে",
+        "after": "টাঁকশালের দায়িত্বে",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "টাকশাল",
+        "after": "টাঁকশাল",
+        "occurrences": 2,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 2,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 2,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "জমা বেশী হলে",
+        "after": "জমা বেশি হলে",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 2,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "হিসাবি হয়ে উঠে",
+        "after": "হিসাবি হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "কর্মহীন ও দারিদ্র্য মানুষের",
+        "after": "কর্মহীন ও দরিদ্র মানুষের",
+        "occurrences": 1,
+        "reason": "Use adjective দরিদ্র modifying people, preserving existing claim."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "আরও বেশী জরুরি",
+        "after": "আরও বেশি জরুরি",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "সরকারে ঋণ কমলে",
+        "after": "সরকারের ঋণ কমলে",
+        "occurrences": 1,
+        "reason": "Restore missing possessive ending."
+      }
+    ],
+    "2023-07-22-rajnitir-mathe-chokka-chaifur-theke-hiro-alom": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "পুলিশদের ডিঙ্গিয়ে",
+        "after": "পুলিশদের ডিঙিয়ে",
+        "occurrences": 1,
+        "reason": "Correct consonant in ডিঙিয়ে, supported by publisher."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "টেকনোক্রেট মন্ত্রীর",
+        "after": "টেকনোক্র্যাট মন্ত্রীর",
+        "occurrences": 1,
+        "reason": "Correct loanword spelling, supported by publisher."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "নেতার তোষামদ করে",
+        "after": "নেতার তোষামোদ করে",
+        "occurrences": 1,
+        "reason": "Restore vowel in তোষামোদ."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "কমিটিতে পদ ভাগানো",
+        "after": "কমিটিতে পদ বাগানো",
+        "occurrences": 1,
+        "reason": "Correct consonant in বাগানো meaning obtaining a post, supported by publisher."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "কাঠামোর শিরদাঁড় আরও",
+        "after": "কাঠামোর শিরদাঁড়া আরও",
+        "occurrences": 1,
+        "reason": "Restore final vowel in শিরদাঁড়া, supported by publisher."
+      }
+    ]
+  },
+  "correctedOccurrences": 29,
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, search, feed and anonymous private endpoint denial passed. All 25 correction rules / 29 occurrences verified on public custom domain after expected revision confirmation.",
+  "liveSeoEvidence": "live-checkpoint-162.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 134,
+    "corrected": 90,
+    "reviewedParagraphs": 1172,
+    "remaining": 366,
+    "tracks": {
+      "identity": {
+        "verified": 75,
+        "remaining": 425
+      },
+      "datesAndProvenance": {
+        "verified": 75,
+        "remaining": 425
+      },
+      "sourceAvailability": {
+        "verified": 110,
+        "remaining": 390
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 1,
+    "complete": false
+  },
+  "validationHistory": "All new forward and reverse occurrence guards checked before build. Full build and 65 tests passed on first attempt. Exact new corrections verified live. No dates or slugs changed.",
+  "provenance": "Matching Dainik Bangla title/author/main text and online date metadata reviewed for all three articles. August 19 and July 22 dates agree with catalog. August 4 catalog versus August 1 publisher online date remains explicitly unresolved and assigned to archive owner; it is counted against dates/provenance completion. Preserve dictionary-supported অর্ঘ and আছর, manuscript paragraph order and factual claims."
+}
