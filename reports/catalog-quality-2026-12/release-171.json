@@ -1,0 +1,134 @@
+{
+  "version": 171,
+  "sourceCommit": "b41f8d5c7a4cdeb597d83c55e5b245c727da7d81",
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2023-02-04-khomotar-mohomukto-ek-rajnitik": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "ক্ষমতার মোহ না থাকার প্রধানমন্ত্রীর",
+        "after": "ক্ষমতার মোহ না থাকায় প্রধানমন্ত্রীর",
+        "occurrences": 1,
+        "reason": "Correct missing causal ending."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "মালয়েশীয়ার",
+        "after": "মালয়েশিয়ার",
+        "occurrences": 2,
+        "reason": "Correct short vowel in country name."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "দিন ক্ষমতায় দিলেন,",
+        "after": "দিন ক্ষমতায় ছিলেন,",
+        "occurrences": 1,
+        "reason": "Correct mistyped consonant in ছিলেন."
+      }
+    ],
+    "2023-01-28-pathyo-boite-darwin-er-totto": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "মুসলমানের ইমাম-আকিদার",
+        "after": "মুসলমানের ইমান-আকিদার",
+        "occurrences": 1,
+        "reason": "Correct consonant in faith-and-creed compound; preserve religious transliteration."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "সবচেয়ে বেশী ক্ষোভ",
+        "after": "সবচেয়ে বেশি ক্ষোভ",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "করা হয়েছে বেশী।",
+        "after": "করা হয়েছে বেশি।",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বিপদ হয় সবচেয়ে বেশী",
+        "after": "বিপদ হয় সবচেয়ে বেশি",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "তারাই বেশী বেশী বিবর্তনবাদ",
+        "after": "তারাই বেশি বেশি বিবর্তনবাদ",
+        "occurrences": 1,
+        "reason": "Correct two short vowels in repeated বেশি."
+      }
+    ],
+    "2023-01-26-bishwo-monday-bangladesh": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "এতদসত্ত্বেও",
+        "after": "এতৎসত্ত্বেও",
+        "occurrences": 1,
+        "reason": "Correct sandhi consonant spelling."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "অর্থনীতিকে পঙ্গু করো তোলা",
+        "after": "অর্থনীতিকে পঙ্গু করে তোলা",
+        "occurrences": 1,
+        "reason": "Correct vowel in participle; publisher corroborates করে."
+      }
+    ]
+  },
+  "correctedOccurrences": 11,
+  "liveSeoEvidence": "live-checkpoint-171.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 153,
+    "corrected": 109,
+    "reviewedParagraphs": 1335,
+    "remaining": 347,
+    "tracks": {
+      "identity": {
+        "verified": 82,
+        "remaining": 418
+      },
+      "datesAndProvenance": {
+        "verified": 81,
+        "remaining": 419
+      },
+      "sourceAvailability": {
+        "verified": 140,
+        "remaining": 360
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "All field-specific occurrence guards passed before editing. Full build and all 65 tests passed. Dates primary publications slugs quotations and factual assertions unchanged. Live copy-edit verification will compare complete paragraphs to avoid substring-prefix false positives.",
+  "provenance": "Read columns 178-180 completely (8,7,8 paragraphs). Columns 178 and 180 completed. Column 179 remains needs-owner-confirmation for সম্ভব হয় versus সম্ভব নয়; not counted complete. Preserved political theological and scientific assertions song lyric and religious quotations names historical dates figures and accepted older spellings. Exact-title searches found no matching publisher for 178 and 179. Deshkal publisher article for 180 exposed title author full main body through bio and online 26 January 2023 11:35; actual section মুক্তবচন and current guarded note reconciled while historical intake remains frozen. Direct request 403 documented. Printed date unknown. Two earlier explicit date/edition uncertainties remain owner-dependent.",
+  "warnings": [
+    "GitHub reports actions/checkout@v4 and actions/setup-node@v4 use deprecated Node.js 20 metadata; runner forces Node.js 24 and validation succeeded. Action major-version upgrade deferred to infrastructure work."
+  ],
+  "githubCommit": "1f179361bd0f1100260f6f41fcb370b664dcb467",
+  "deploymentId": "appgdep_6b1bfd9791d881918105a73e86c83b95",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "99e5bb4b130b6d22229d9f4716c844aadbc03c8bf67e5c84227728b1b8fea78e",
+  "smoke": "All 500 article routes/images, catalog/search revisions, security headers, search, feed and anonymous private endpoint denial passed. Ten rules / eleven guarded replacement occurrences verified by matching complete expected live paragraphs and rejecting original paragraphs. One replacement corrects both words in বেশি বেশি, so individual spelling/ending fixes total twelve.",
+  "verifiedAt": "2026-12-11T13:43:37.005428+00:00",
+  "githubValidation": {
+    "runId": 48794537245,
+    "conclusion": "success"
+  }
+}
