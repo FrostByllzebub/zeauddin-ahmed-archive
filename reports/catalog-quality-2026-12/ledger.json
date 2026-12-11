@@ -20685,16 +20685,156 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "496b807f368a3892fbc5bcd5f8496f4121e708622555f9be8aa306dd07b33689"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "7a46e32e84e189d70b84edcd31099460f3b252f1cf109cf4e391d103a14464ed"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "a423219c1fa5a2bfc85a7a2d7bf3b6e2b82a1fdbecfee37bdd88b08b6e55f9db"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "ec8b574ae5705a3056df09eced1e027d25621578c51e3569db4d76f2e6e56d82"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "4a4b06884c419fb859d6ae1ff07b10f21cd0564d0e5276a3979e1d20294b0de6"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "a9d04434f2985ba95c1b65ff710762cf77e9aa8bcfdc1ea2a5de2070e81e55ff"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "6d321ce04dfe3e86f98a55088d7dc336908455597937fb2835cd9f1a66d25b7d"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "fff79eac8d0c9eac610a50a72276a2cd935c2898a4a2ae77b94d8132b0ce65aa"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "দ্বিগুণেরও বেশী",
+          "after": "দ্বিগুণেরও বেশি",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "১৩৯ ডলার পৌঁছে যায়",
+          "after": "১৩৯ ডলারে পৌঁছে যায়",
+          "occurrences": 1,
+          "reason": "Restore locative vowel."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "বেশী দরে গ্যাস",
+          "after": "বেশি দরে গ্যাস",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "দ্বিগুণের চেয়েও বেশী",
+          "after": "দ্বিগুণের চেয়েও বেশি",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "খাতটি বেশী অবহেলিত",
+          "after": "খাতটি বেশি অবহেলিত",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "কেন্দ্র থেকে বেশী দরে",
+          "after": "কেন্দ্র থেকে বেশি দরে",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "এত বেশী নির্ভরশীল",
+          "after": "এত বেশি নির্ভরশীল",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "গ্যাসের মজুত বেশী নেই",
+          "after": "গ্যাসের মজুত বেশি নেই",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "গ্যাস উৎপাদ বৃদ্ধি",
+          "after": "গ্যাস উৎপাদন বৃদ্ধি",
+          "occurrences": 1,
+          "reason": "Restore missing final consonant in production noun."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "গ্যাস নিতে অস্বীকৃত জানিয়েছে",
+          "after": "গ্যাস নিতে অস্বীকৃতি জানিয়েছে",
+          "occurrences": 1,
+          "reason": "Correct refusal noun final vowel."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "যত বেশী নিষেধাজ্ঞা",
+          "after": "যত বেশি নিষেধাজ্ঞা",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "তত বেশী অস্থির",
+          "after": "তত বেশি অস্থির",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "গ্যাস ও জ্বালানি তেল দর",
+          "after": "গ্যাস ও জ্বালানি তেলের দর",
+          "occurrences": 1,
+          "reason": "Restore possessive ending."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T15:02:44.037Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "9d97b1643b4400fc855242ea44bcabc6a6024afa328a921f086e14f93eef0cc7",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all eight paragraphs fully in three bounded chunks. Thirteen narrow vowel missing consonant and noun-case corrections. Preserve all period prices units quantities production cuts sanctions energy geopolitical military technical and pipeline-geography assertions historical claims allegations and predictions, names foreign spelling variants dialect quotes and apostrophe convention. Original URL empty and fresh exact title-author search returned unrelated clipping archive; no identity or publication date inference."
+        ]
       }
     },
     {
@@ -20704,19 +20844,144 @@
       "url": "https://zeauddinahmed.com/articles/2022-10-12-eden-college-proshonge-chhatro-rajniti",
       "baselineTextSha256": "0df7ab3e3fc045f05e37e8b0d3e5fd670a06beb9e2f659053c4958b284da79f9",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "9f004f331e19f7adf6c2e07b46f288815a19220cc5d939ee4914912d4bebfe15"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "6244d9da2dc4e2da295b2e209eff2b559d63059de5dc135d4f195c1c85e66acc"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "3f831bcfdaf36fbabca28d39e2feec2dc6bcd15fbc19594fea183dacdcd2394b"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "6d2ce4ce9408a35a41214208c78306d96355d004317b091e63e17876b0549b8a"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "fbc81b0053afcdef1fc0d66857f247d557b92d5b0c24353a7c666d748b6ce57b"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "a1156b30ca9a492725653091ad34c9a6743a0f8839206a54371ac191f41a4d3d"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "58784687a54a6528086ba236623cbb530db3527fbc281b0aa30827aed5fe4abe"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "মিডিয়ায় সাথে কথা বলায়",
+          "after": "মিডিয়ার সাথে কথা বলায়",
+          "occurrences": 1,
+          "reason": "Correct possessive case ending."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "যিনি যত বেশী চাঁদা",
+          "after": "যিনি যত বেশি চাঁদা",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "তিনি তত বেশী সফল",
+          "after": "তিনি তত বেশি সফল",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "আশীর্বাদের সামর্থ্য বেশী বলেই",
+          "after": "আশীর্বাদের সামর্থ্য বেশি বলেই",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "ব্যক্তিস্বার্থ মুখ্য হয়ে উঠে",
+          "after": "ব্যক্তিস্বার্থ মুখ্য হয়ে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "কোন্দল মাথাচাড়া দিয়ে উঠে",
+          "after": "কোন্দল মাথাচাড়া দিয়ে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "তা আরও বেশী অশ্লীল",
+          "after": "তা আরও বেশি অশ্লীল",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "চরিত্র ও বর্ণনায় ঠাঁসা",
+          "after": "চরিত্র ও বর্ণনায় ঠাসা",
+          "occurrences": 1,
+          "reason": "Remove erroneous nasal sign; dictionary https://ovidhan.khichuri.net/ঠাসা/."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T15:04:18.642715+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/3124/16655456831114",
+        "title": "ইডেন কলেজ প্রসঙ্গে ছাত্ররাজনীতি",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১২ অক্টোবর, ২০২২ ০৯:৩৪",
+        "scope": "Read complete publisher main article through author bio using filtered bounded ranges. Matching first six manuscript paragraphs with normal editing; seventh publisher paragraph substantially abridges the longer manuscript. Preserve longer local version and explicitly document edition difference rather than claiming exact whole-body agreement. Author title and online date agree. Publisher contains spelling ঠাঁসা too, dictionary supports ঠাসা correction. All allegations opinions scientific/social assertions names figures and quoted wording left as supplied, no factual verification claimed. Printed date unknown; direct HTTP not measured."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T15:04:18.642715+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/3124/16655456831114",
+        "title": "ইডেন কলেজ প্রসঙ্গে ছাত্ররাজনীতি",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১২ অক্টোবর, ২০২২ ০৯:৩৪",
+        "scope": "Read complete publisher main article through author bio using filtered bounded ranges. Matching first six manuscript paragraphs with normal editing; seventh publisher paragraph substantially abridges the longer manuscript. Preserve longer local version and explicitly document edition difference rather than claiming exact whole-body agreement. Author title and online date agree. Publisher contains spelling ঠাঁসা too, dictionary supports ঠাসা correction. All allegations opinions scientific/social assertions names figures and quoted wording left as supplied, no factual verification claimed. Printed date unknown; direct HTTP not measured."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T15:04:18.642715+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/3124/16655456831114",
+        "title": "ইডেন কলেজ প্রসঙ্গে ছাত্ররাজনীতি",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১২ অক্টোবর, ২০২২ ০৯:৩৪",
+        "scope": "Read complete publisher main article through author bio using filtered bounded ranges. Matching first six manuscript paragraphs with normal editing; seventh publisher paragraph substantially abridges the longer manuscript. Preserve longer local version and explicitly document edition difference rather than claiming exact whole-body agreement. Author title and online date agree. Publisher contains spelling ঠাঁসা too, dictionary supports ঠাসা correction. All allegations opinions scientific/social assertions names figures and quoted wording left as supplied, no factual verification claimed. Printed date unknown; direct HTTP not measured."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T15:04:19.198Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0ef8574127d8c91089c9a48cb2e56fef198083c77b7cdf5726994875613e7d95",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all seven manuscript paragraphs fully, complete publisher main through bio in bounded filtered excerpts. Eight narrow spelling verb and case corrections only. Preserve all allegations political historical social and scientific assertions personal names vernacular রীতিমত হাউজ কই যোগান and older প্রপাগাণ্ডা, broader sentence structure and manuscript longer final paragraph. Dictionary confirms ঠাসা. Publisher abridges last paragraph; guarded provenance reconciliation corrects previous overly broad whole-body-match claim while preserving frozen history and primary metadata. Author title online date 12 October 2022 09:34 verified; printed date unknown. No claim of factual verification."
+        ]
       }
     },
     {
