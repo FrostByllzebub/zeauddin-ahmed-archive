@@ -1,0 +1,101 @@
+{
+  "version": 149,
+  "sourceCommit": "729e017991f84e3527db2b31c46d8265344dfc04",
+  "githubCommit": "f1a562afd97507e1631faf289f9a96b3678fd2d6",
+  "deploymentId": "appgdep_6b1bd39aae088191b822ee187acdf380",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T10:44:10.992307+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48766119949,
+    "conclusion": "success"
+  },
+  "catalogRevision": "417f63a60c38060317f0cc6cf4e1adb0adfbcce1288acde0b3d8343733298fdd",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2024-11-27-bangladesh-bank-officers-welfare-council-nirbachon": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "বিএনপি’র",
+        "after": "বিএনপির",
+        "occurrences": 1,
+        "reason": "Remove unnecessary apostrophe before possessive suffix."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "বিএনপি’র",
+        "after": "বিএনপির",
+        "occurrences": 1,
+        "reason": "Remove unnecessary apostrophe before possessive suffix."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "সম্প্রতি গঠিত হওয়ার এই দল সম্পর্কে",
+        "after": "সম্প্রতি গঠিত হওয়ায় এই দল সম্পর্কে",
+        "occurrences": 1,
+        "reason": "Correct mistyped causal ending."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "শুনে শুদ্ধ অভিযান চালানোর",
+        "after": "শুনে শুদ্ধি অভিযান চালানোর",
+        "occurrences": 1,
+        "reason": "Restore missing vowel sign in শুদ্ধি অভিযান, also used later in paragraph."
+      }
+    ],
+    "2024-11-16-bangladeshe-onushrito-gonotontroer-shorup": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "পাঁচ বছরে মেয়াদে",
+        "after": "পাঁচ বছরের মেয়াদে",
+        "occurrences": 1,
+        "reason": "Restore missing possessive র before মেয়াদে; preserve duration."
+      }
+    ],
+    "2024-11-02-modhyoprachyo-shongkot": [
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "প্রতিশোধমূলক হামলা চালানো কথা বলেছেন",
+        "after": "প্রতিশোধমূলক হামলা চালানোর কথা বলেছেন",
+        "occurrences": 1,
+        "reason": "Restore missing possessive র before কথা; preserve attributed statement."
+      }
+    ]
+  },
+  "liveSeoEvidence": "live-checkpoint-149.json",
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, feed and anonymous private endpoint denial passed. Six exact correction records verified live.",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 105,
+    "corrected": 63,
+    "reviewedParagraphs": 888,
+    "remaining": 395,
+    "tracks": {
+      "identity": {
+        "verified": 51,
+        "remaining": 449
+      },
+      "datesAndProvenance": {
+        "verified": 52,
+        "remaining": 448
+      },
+      "sourceAvailability": {
+        "verified": 67,
+        "remaining": 433
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 5,
+    "complete": false
+  },
+  "provenance": "Publisher evidence checked for columns 105 and 106, secondary edition checked for column 107. Column 107 remains fully read but not closed pending two owner wording decisions; column 97 missing-word question and five internal provenance issues also remain open."
+}
