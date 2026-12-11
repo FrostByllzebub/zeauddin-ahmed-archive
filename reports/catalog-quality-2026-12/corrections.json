@@ -2437,5 +2437,74 @@
       "occurrences": 1,
       "reason": "Remove accidental repeated conjunctive verb, preserving existing statement."
     }
+  ],
+  "2023-05-12-prdhanmontrir-bidesh-sofor-niye-kotakkh": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "ক্ষমা চাওয়া চাইতে হবে",
+      "after": "ক্ষমা চাইতে হবে",
+      "occurrences": 1,
+      "reason": "Remove accidentally duplicated apology-request construction; preserve the question and actors."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "কিছুদিন আগে সংসদ বলেছেন",
+      "after": "কিছুদিন আগে সংসদে বলেছেন",
+      "occurrences": 1,
+      "reason": "Restore missing locative ending."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "বিশ্বব্যাংক ১২০ কোটি ডলার দেওয়ার কথা ছিল",
+      "after": "বিশ্বব্যাংকের ১২০ কোটি ডলার দেওয়ার কথা ছিল",
+      "occurrences": 1,
+      "reason": "Restore missing possessive ending."
+    }
+  ],
+  "2023-05-11-sudaner-grihoyuddho": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "সামরিক ও বেসামরিক কর্তৃত্বের মধ্য দ্বন্দ্ব",
+      "after": "সামরিক ও বেসামরিক কর্তৃত্বের মধ্যে দ্বন্দ্ব",
+      "occurrences": 1,
+      "reason": "Restore missing locative ending in মধ্যে."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "অস্ত্র সরবরাহ করে থেকে",
+      "after": "অস্ত্র সরবরাহ করে থাকে",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    }
+  ],
+  "2023-05-06-bidyanonder-jakat-fand": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "মিসকীনরাই বেশী হকদার",
+      "after": "মিসকীনরাই বেশি হকদার",
+      "occurrences": 1,
+      "reason": "Correct vowel in বেশি; preserve religious transliteration."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "(রাঃ)-কে",
+      "after": "(রা.)-কে",
+      "occurrences": 1,
+      "reason": "Use abbreviation full stop rather than visarga."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "ক্ষুধার্ত ও সুবিধাবঞ্চিতদের মানুষের",
+      "after": "ক্ষুধার্ত ও সুবিধাবঞ্চিত মানুষের",
+      "occurrences": 1,
+      "reason": "Remove stray possessive/plural ending from adjective."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "এতদসত্ত্বেও",
+      "after": "এতৎসত্ত্বেও",
+      "occurrences": 1,
+      "reason": "Correct Sanskrit sandhi consonant spelling."
+    }
   ]
 }

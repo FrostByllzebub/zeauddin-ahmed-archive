@@ -15543,19 +15543,132 @@
       "url": "https://zeauddinahmed.com/articles/2023-05-12-prdhanmontrir-bidesh-sofor-niye-kotakkh",
       "baselineTextSha256": "3dca556617311f739bdd34e6cbd19d6c8aa573da5338e8959af0f9b7acff2d30",
       "paragraphCount": 9,
-      "identity": "pending",
+      "identity": "verified",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "3c0753959533bfc63fb25c48f53b2097fd78e9f06e29678829881d82e5303c21"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "83dc32a3f4e47954446dab576b0625dac17f81ee20ef9ae47d7a31be2fe5e997"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "84069a54be0e7cf9284b5928740b6e94047121b99f39a0a3b28a50e11e0fe91b"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "156eeba67b976f371cb50a2fbe66a8c836b7c5b8e8bf75bfc4a5f87a6034b964"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "48d3da5f856c67ac60e9afc4b96b0a4e87e771902c6a9ab40e0e6c694e551ae4"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "42cf8cf10e3ba86c98761a77e302f47aea3e3c59946c27147a62226850a37ce5"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "949ed28c2234f95487e44f7517cef5513b017d75a75020643001d619ceb383a0"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "041fed61845aabe15baf271dafa13809ea006dee014e746142d9c7041164549d"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "4fa9656f446cbca625dae6e6e9bc5fa26ba413ab16b33596a219343759409bce"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "ক্ষমা চাওয়া চাইতে হবে",
+          "after": "ক্ষমা চাইতে হবে",
+          "occurrences": 1,
+          "reason": "Remove accidentally duplicated apology-request construction; preserve the question and actors."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "কিছুদিন আগে সংসদ বলেছেন",
+          "after": "কিছুদিন আগে সংসদে বলেছেন",
+          "occurrences": 1,
+          "reason": "Restore missing locative ending."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "বিশ্বব্যাংক ১২০ কোটি ডলার দেওয়ার কথা ছিল",
+          "after": "বিশ্বব্যাংকের ১২০ কোটি ডলার দেওয়ার কথা ছিল",
+          "occurrences": 1,
+          "reason": "Restore missing possessive ending."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T12:43:12.519574+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/21525/1684036579",
+        "title": "প্রধানমন্ত্রীর বিদেশ সফর নিয়ে কেন কটাক্ষ?",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১৪ মে, ২০২৩ ০৯:৫৬",
+        "scope": "Full publisher main body through closing and bio read, matching all nine local paragraphs with copy-editing and paragraph differences. Publisher supports সংসদে and বিশ্বব্যাংকের, and repeats defective ক্ষমা চাওয়া চাইতে. Current record date May 12 with earlier Sangbad attribution versus verified Dainik Bangla May 14 remains open; no primary date/publication/slug changes. Printed date unknown."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T12:43:12.519574+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/21525/1684036579",
+        "title": "প্রধানমন্ত্রীর বিদেশ সফর নিয়ে কেন কটাক্ষ?",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১৪ মে, ২০২৩ ০৯:৫৬",
+        "scope": "Full publisher main body through closing and bio read, matching all nine local paragraphs with copy-editing and paragraph differences. Publisher supports সংসদে and বিশ্বব্যাংকের, and repeats defective ক্ষমা চাওয়া চাইতে. Current record date May 12 with earlier Sangbad attribution versus verified Dainik Bangla May 14 remains open; no primary date/publication/slug changes. Printed date unknown."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:43:12.519574+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/21525/1684036579",
+        "title": "প্রধানমন্ত্রীর বিদেশ সফর নিয়ে কেন কটাক্ষ?",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১৪ মে, ২০২৩ ০৯:৫৬",
+        "scope": "Full publisher main body through closing and bio read, matching all nine local paragraphs with copy-editing and paragraph differences. Publisher supports সংসদে and বিশ্বব্যাংকের, and repeats defective ক্ষমা চাওয়া চাইতে. Current record date May 12 with earlier Sangbad attribution versus verified Dainik Bangla May 14 remains open; no primary date/publication/slug changes. Printed date unknown."
+      },
+      "provenanceIssues": [
+        {
+          "status": "unresolved",
+          "owner": "archive owner",
+          "issue": "Catalog May 12, originally Sangbad, versus verified Dainik Bangla May 14 edition. Asked whether separate editions; no primary date changed.",
+          "evidence": {
+            "checkedAt": "2026-12-11T12:43:12.519574+00:00",
+            "url": "https://www.dainikbangla.com.bd/opinion/21525/1684036579",
+            "title": "প্রধানমন্ত্রীর বিদেশ সফর নিয়ে কেন কটাক্ষ?",
+            "author": "জিয়াউদ্দীন আহমেদ",
+            "displayDate": "১৪ মে, ২০২৩ ০৯:৫৬",
+            "scope": "Full publisher main body through closing and bio read, matching all nine local paragraphs with copy-editing and paragraph differences. Publisher supports সংসদে and বিশ্বব্যাংকের, and repeats defective ক্ষমা চাওয়া চাইতে. Current record date May 12 with earlier Sangbad attribution versus verified Dainik Bangla May 14 remains open; no primary date/publication/slug changes. Printed date unknown."
+          }
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T12:43:13.029Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "3bbdc7d67c5419244da9106d09c4c5fb2ee5633a658f30de03eb8cfb4898dc43",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings all nine local paragraphs and complete main publisher article. Corrected accidental duplicate apology construction and two missing case endings. Preserved conjunction wording এবং কিন্তু as author wording rather than choosing a stylistic rewrite, all quotes names political historical financial claims and manuscript paragraph order. Publication date uncertainty tracked separately."
+        ]
       }
     },
     {
@@ -15567,17 +15680,86 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "8e0add119b93d47ca201c1d2e5bf8ec7f61354c83181324773a74203e0f6b4a8"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "5d00b40d033f44de9d9bee48b7d6f1425c7f83b3be2b1c5615cc5f5770cd00c0"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "53a9f95ba4ae81726b19b373c783e86e30ce32eb218642f0b6a329c72a4f9455"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "8aa973000dfe3de7a63f9028ac2de8b82b7d4e60b6f977ae729ff357001a9844"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "5175fdfe865a71cb566ee82b057193879d1f728a50b0f9cc44e6d6d02380aae1"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "763c87e95434b205a4c778979978a01b843dee1afd72466f3bcc5c16834320fe"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "90a6ecbb566340d1216cfb220bc9609ab8953bbd9a140531abb951818638c667"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "e5ed7f8e61ec134c0ec7f0aa07a1fb3f8cec614538fa476292249978a373f0cb"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "সামরিক ও বেসামরিক কর্তৃত্বের মধ্য দ্বন্দ্ব",
+          "after": "সামরিক ও বেসামরিক কর্তৃত্বের মধ্যে দ্বন্দ্ব",
+          "occurrences": 1,
+          "reason": "Restore missing locative ending in মধ্যে."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "অস্ত্র সরবরাহ করে থেকে",
+          "after": "অস্ত্র সরবরাহ করে থাকে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:43:51.559050+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/111507",
+        "outcome": "HTTPError: HTTP Error 403: Forbidden Web tool also returned access error.",
+        "scope": "Historical source note remains preserved. Fresh publisher title/author/date/body not independently recovered; identity/date stay pending."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T12:43:52.082Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "aa1b34da607f63c2730306a29b3657ec8992fee7eb47047b9df60d811cb841ec",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all eight paragraphs in two bounded outputs. Corrected one locative ending and one finite verb vowel only. Preserved all names tribal and country transliterations religious historical political numerical claims accepted older forms and stylistic wording. Current publisher retrieval blocked and historical identity date not freshly verified."
+        ]
       }
     },
     {
@@ -15589,18 +15771,67 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "মিসকীনরাই বেশী হকদার",
+          "after": "মিসকীনরাই বেশি হকদার",
+          "occurrences": 1,
+          "reason": "Correct vowel in বেশি; preserve religious transliteration."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "(রাঃ)-কে",
+          "after": "(রা.)-কে",
+          "occurrences": 1,
+          "reason": "Use abbreviation full stop rather than visarga."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "ক্ষুধার্ত ও সুবিধাবঞ্চিতদের মানুষের",
+          "after": "ক্ষুধার্ত ও সুবিধাবঞ্চিত মানুষের",
+          "occurrences": 1,
+          "reason": "Remove stray possessive/plural ending from adjective."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "এতদসত্ত্বেও",
+          "after": "এতৎসত্ত্বেও",
+          "occurrences": 1,
+          "reason": "Correct Sanskrit sandhi consonant spelling."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 0 আর্থিক বিচারে সামর্থ্য: asked whether সামর্থ্যবান or সামর্থ্য আছে intended; preserve until confirmed."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
-      }
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T12:44:53.419184+00:00",
+        "paragraphsRead": 7,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all seven paragraphs title caption and headings in bounded sections. Corrected vowel abbreviation punctuation adjective ending and sandhi spelling only. Preserved religious argument quotations older religious transliterations personal names including দাস দাশ variants institutional names allegations statistics and accepted variants. Missing intended opening word pending."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:44:53.419202+00:00",
+        "url": null,
+        "outcome": "Catalog original URL empty. Fresh exact-title/author and exact-title searches retrieved related charitable news and unrelated opinion pieces, not safely attributable matching original.",
+        "scope": "No original URL invented. Primary identity/date stay pending."
+      },
+      "lexicalEvidence": [
+        {
+          "url": "https://bengaligrammar.com/কিছু-শব্দের-অশুদ্ধ-শুদ্ধ/",
+          "finding": "Spelling reference distinguishes এতদ্সত্ত্বেও from corrected এতৎসত্ত্বেও; preserve meaning."
+        }
+      ]
     },
     {
       "number": 161,
