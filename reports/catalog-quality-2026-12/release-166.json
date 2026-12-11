@@ -1,0 +1,190 @@
+{
+  "version": 166,
+  "sourceCommit": "e02d8a6d323e6a24cd2398a416173ee71d6ef31e",
+  "githubCommit": "95a50e8272bf1e42f71ebd937b2f03f67ec7d700",
+  "deploymentId": "appgdep_6b1bf3b3517c819199ca2a303464c906",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T13:01:42.915222+00:00",
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48787631250,
+    "conclusion": "success"
+  },
+  "catalogRevision": "c90e711c53501ec342274d8f431a30a8436b24cbf81a9246af4df10767205121",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2023-04-29-sampratik-ognikand-durghotona-na-durbhisondhi": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "কথাই বলা হয়েছে থাকে",
+        "after": "কথাই বলা হয়ে থাকে",
+        "occurrences": 1,
+        "reason": "Correct habitual passive verb form."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "জনগণের সহানুভূতির রাখা",
+        "after": "জনগণের সহানুভূতি রাখা",
+        "occurrences": 1,
+        "reason": "Remove stray possessive ending from object noun."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "এত দাবী কেন",
+        "after": "এত দাবি কেন",
+        "occurrences": 1,
+        "reason": "Correct vowel in দাবি."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "শহীদউল্লাহ হলের",
+        "after": "শহীদুল্লাহ হলের",
+        "occurrences": 1,
+        "reason": "Correct university hall name to official university spelling."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "কারণ উদঘাটন জরুরি",
+        "after": "কারণ উদ্ঘাটন জরুরি",
+        "occurrences": 1,
+        "reason": "Restore conjunct spelling supported by dictionary and official textbook."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "আ ক ম বাহার উদ্দিনের",
+        "after": "আ ক ম বাহাউদ্দিনের",
+        "occurrences": 1,
+        "reason": "Correct public MP name using official election gazette spelling."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "অচ্ছুত অপাঙ্তেয়",
+        "after": "অচ্ছুত অপাঙ্ক্তেয়",
+        "occurrences": 1,
+        "reason": "Restore missing consonant cluster in dictionary spelling."
+      }
+    ],
+    "2023-04-27-joytu-muktijoddha-dr-jaffrullah": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "বেশি গুরুত্বপূর্ণ হয়ে উঠে",
+        "after": "বেশি গুরুত্বপূর্ণ হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "আমার কূটনৈতিক ভাই",
+        "after": "আমার কূটনীতিক ভাই",
+        "occurrences": 1,
+        "reason": "Use diplomat person noun outside quotation."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "বিচারপতি আবু সাইদ চৌধুরীর",
+        "after": "বিচারপতি আবু সাঈদ চৌধুরীর",
+        "occurrences": 1,
+        "reason": "Match independently verified public name spelling."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "মেয়েরা কাঠমিস্ত্রী",
+        "after": "মেয়েরা কাঠমিস্ত্রি",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "ক্ষেপে ওঠেছিলেন",
+        "after": "ক্ষেপে উঠেছিলেন",
+        "occurrences": 1,
+        "reason": "Correct past-tense verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "স্বাতন্ত্র্য ব্যক্তিত্ব দিয়েছিল",
+        "after": "স্বতন্ত্র ব্যক্তিত্ব দিয়েছিল",
+        "occurrences": 1,
+        "reason": "Use adjective modifying ব্যক্তিত্ব."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "কাদের মোল্যা",
+        "after": "কাদের মোল্লা",
+        "occurrences": 2,
+        "reason": "Match verified public name spelling without changing attributed claim."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "ফুঁসে ওঠতেন",
+        "after": "ফুঁসে উঠতেন",
+        "occurrences": 1,
+        "reason": "Correct habitual past verb vowel."
+      }
+    ],
+    "2023-04-15-aini-notiser-kobole-mongol-shobhayatra": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "আশ্চর্য জগদীশ চন্দ্র বসুর",
+        "after": "আচার্য জগদীশ চন্দ্র বসুর",
+        "occurrences": 1,
+        "reason": "Use owner-confirmed honorific and name spelling."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "পুতুল নিয়ে খেলতে নিষেধ করেনি",
+        "after": "পুতুল নিয়ে খেলতে নিষেধ করেননি",
+        "occurrences": 1,
+        "reason": "Restore missing honorific verb consonant, matching sentence subject."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "ধর্মীয় অধিকার ক্ষুণ্ন করেছেন",
+        "after": "ধর্মীয় অধিকার ক্ষুণ্ণ করেছেন",
+        "occurrences": 1,
+        "reason": "Correct consonant cluster in ক্ষুণ্ণ."
+      }
+    ]
+  },
+  "correctedOccurrences": 19,
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, search, feed and anonymous private endpoint denial passed. All 18 new rules / 19 occurrences verified live after revision confirmation.",
+  "liveSeoEvidence": "live-checkpoint-166.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 142,
+    "corrected": 98,
+    "reviewedParagraphs": 1245,
+    "remaining": 358,
+    "tracks": {
+      "identity": {
+        "verified": 78,
+        "remaining": 422
+      },
+      "datesAndProvenance": {
+        "verified": 77,
+        "remaining": 423
+      },
+      "sourceAvailability": {
+        "verified": 123,
+        "remaining": 377
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "All new exact forward/reverse occurrence guards passed. Full build and all 65 tests passed. Dates, primary publication names and slugs unchanged.",
+  "provenance": "Columns 161-163 fully reviewed paragraph by paragraph (10, 12 and 8 paragraphs). Accepted variants, quotations, names and factual claims preserved. Primary URLs remain unknown for 161 and 163 after exact-title/source searches; Deshkal URL for 162 returns 403. Identity and date tracks remain pending; source availability documented with unknowns. Lexical and official-name references retained in ledger. Two earlier explicit date/edition uncertainties remain owner-dependent.",
+  "warnings": [
+    "GitHub reports actions/checkout@v4 and actions/setup-node@v4 use deprecated Node.js 20 metadata; runner forces Node.js 24 and validation succeeded. Action major-version upgrade deferred to infrastructure work."
+  ]
+}
