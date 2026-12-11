@@ -1477,5 +1477,125 @@
       "occurrences": 1,
       "reason": "Correct passive দেখা যায় vowel."
     }
+  ],
+  "2024-04-15-india-out-campaign": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "এনে লাগাতার পুড়তে থাকবে",
+      "after": "এনে লাগাতার পোড়াতে থাকবে",
+      "occurrences": 1,
+      "reason": "Correct transitive burning verb."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "কাশ্মীরি শালটি পুড়ে দিলেন",
+      "after": "কাশ্মীরি শালটি পুড়িয়ে দিলেন",
+      "occurrences": 1,
+      "reason": "Correct transitive conjunctive verb."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "বউকে পুড়তে বলেছিলাম",
+      "after": "বউকে পোড়াতে বলেছিলাম",
+      "occurrences": 1,
+      "reason": "Correct transitive burning verb; refers to the sari in the preceding sentence."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "তারা বাংলাদেশ বেড়াতে এলে",
+      "after": "তারা বাংলাদেশে বেড়াতে এলে",
+      "occurrences": 1,
+      "reason": "Restore locative ending."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "ভারত থেকে বাংলাদেশ আমদানি হয়",
+      "after": "ভারত থেকে বাংলাদেশে আমদানি হয়",
+      "occurrences": 1,
+      "reason": "Restore locative ending indicating destination."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "কৌতুক করা বলা হচ্ছে",
+      "after": "কৌতুক করে বলা হচ্ছে",
+      "occurrences": 1,
+      "reason": "Correct conjunctive verb vowel."
+    }
+  ],
+  "2024-04-06-abontikader-atmohotya": [
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "আতঙ্কজনক হয়ে ওঠছে",
+      "after": "আতঙ্কজনক হয়ে উঠছে",
+      "occurrences": 1,
+      "reason": "Correct progressive verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "বিশ্ববিদ্যালয়ে ভাবমূর্তি এভাবে নষ্ট হতো না",
+      "after": "বিশ্ববিদ্যালয়ের ভাবমূর্তি এভাবে নষ্ট হতো না",
+      "occurrences": 1,
+      "reason": "Correct possessive ending before ভাবমূর্তি."
+    }
+  ],
+  "2024-03-02-free-palestine": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "মিশর যুদ্ধে বন্ধে বৈঠকের পর বৈঠক",
+      "after": "মিশর যুদ্ধ বন্ধে বৈঠকের পর বৈঠক",
+      "occurrences": 1,
+      "reason": "Remove stray case ending from যুদ্ধ before বন্ধে."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বোমা বিস্ফোরণে মার যান",
+      "after": "বোমা বিস্ফোরণে মারা যান",
+      "occurrences": 1,
+      "reason": "Restore missing vowel in মারা যান."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "মানুষ নির্মম বর্বরতা তিনি",
+      "after": "মানুষের নির্মম বর্বরতা তিনি",
+      "occurrences": 1,
+      "reason": "Restore missing possessive ending."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "আপনি কি অনুতপ্ত’?",
+      "after": "আপনি কি অনুতপ্ত?’",
+      "occurrences": 1,
+      "reason": "Place question mark inside the quoted question."
+    }
+  ],
+  "2024-02-24-pakistane-nirdharito-foler-nirbachon": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "পেয়েছেন ৩১ হাজারের ভোট",
+      "after": "পেয়েছেন ৩১ হাজার ভোট",
+      "occurrences": 1,
+      "reason": "Remove stray possessive ending from numeric quantity."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "জনতা রাস্তায় জড় হয়ে",
+      "after": "জনতা রাস্তায় জড়ো হয়ে",
+      "occurrences": 1,
+      "reason": "Restore gathering verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "বিজয়ী ১০১ জন স্বতন্ত্র প্রার্থীদের মধ্যে",
+      "after": "বিজয়ী ১০১ জন স্বতন্ত্র প্রার্থীর মধ্যে",
+      "occurrences": 1,
+      "reason": "Correct genitive form after numeral classifier."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "তাদের মধ্য আছেন",
+      "after": "তাদের মধ্যে আছেন",
+      "occurrences": 1,
+      "reason": "Restore missing locative vowel."
+    }
   ]
 }

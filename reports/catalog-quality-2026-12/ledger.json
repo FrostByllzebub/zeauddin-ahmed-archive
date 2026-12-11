@@ -11984,20 +11984,107 @@
       "url": "https://zeauddinahmed.com/articles/2024-04-15-india-out-campaign",
       "baselineTextSha256": "a56729c6968e34f7d2af1e1edfe91f3cc1edf69daf5f3f0a5ed6a0133fa50efa",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "এনে লাগাতার পুড়তে থাকবে",
+          "after": "এনে লাগাতার পোড়াতে থাকবে",
+          "occurrences": 1,
+          "reason": "Correct transitive burning verb."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "কাশ্মীরি শালটি পুড়ে দিলেন",
+          "after": "কাশ্মীরি শালটি পুড়িয়ে দিলেন",
+          "occurrences": 1,
+          "reason": "Correct transitive conjunctive verb."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বউকে পুড়তে বলেছিলাম",
+          "after": "বউকে পোড়াতে বলেছিলাম",
+          "occurrences": 1,
+          "reason": "Correct transitive burning verb; refers to the sari in the preceding sentence."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "তারা বাংলাদেশ বেড়াতে এলে",
+          "after": "তারা বাংলাদেশে বেড়াতে এলে",
+          "occurrences": 1,
+          "reason": "Restore locative ending."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "ভারত থেকে বাংলাদেশ আমদানি হয়",
+          "after": "ভারত থেকে বাংলাদেশে আমদানি হয়",
+          "occurrences": 1,
+          "reason": "Restore locative ending indicating destination."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "কৌতুক করা বলা হচ্ছে",
+          "after": "কৌতুক করে বলা হচ্ছে",
+          "occurrences": 1,
+          "reason": "Correct conjunctive verb vowel."
+        }
+      ],
+      "unresolved": [
+        "Final paragraph ভারতে সব বর্জন করা বিএনপির পক্ষেও সম্ভব নয়: verify source, possibly ভারতের সব. Do not infer until checked."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
-      }
+      },
+      "identityEvidence": {
+        "url": "https://bn.viewsbangladesh.com/boycotting-india-will-not-benefit-bangladesh/",
+        "title": "বাংলাদেশের নাক কেটে ভারতের যাত্রাভঙ্গ করা সম্ভব না",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-04-17T03:27:37.961Z",
+        "bangladeshLocalDate": "2024-04-17",
+        "scope": "Matching secondary publisher body checked. Historical note gives different secondary headline, reconcile separately. Primary Sangbad 15 April unchanged. Same ভারতে সব phrase occurs at publisher; owner clarification still needed.",
+        "checkedAt": "2026-12-11T11:26:46.170197+00:00"
+      },
+      "datesAndProvenanceEvidence": {
+        "url": "https://bn.viewsbangladesh.com/boycotting-india-will-not-benefit-bangladesh/",
+        "title": "বাংলাদেশের নাক কেটে ভারতের যাত্রাভঙ্গ করা সম্ভব না",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-04-17T03:27:37.961Z",
+        "bangladeshLocalDate": "2024-04-17",
+        "scope": "Matching secondary publisher body checked. Historical note gives different secondary headline, reconcile separately. Primary Sangbad 15 April unchanged. Same ভারতে সব phrase occurs at publisher; owner clarification still needed.",
+        "checkedAt": "2026-12-11T11:26:46.170197+00:00"
+      },
+      "sourceAvailabilityEvidence": {
+        "url": "https://bn.viewsbangladesh.com/boycotting-india-will-not-benefit-bangladesh/",
+        "title": "বাংলাদেশের নাক কেটে ভারতের যাত্রাভঙ্গ করা সম্ভব না",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-04-17T03:27:37.961Z",
+        "bangladeshLocalDate": "2024-04-17",
+        "scope": "Matching secondary publisher body checked. Historical note gives different secondary headline, reconcile separately. Primary Sangbad 15 April unchanged. Same ভারতে সব phrase occurs at publisher; owner clarification still needed.",
+        "checkedAt": "2026-12-11T11:26:46.170197+00:00"
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T11:21:36.392772+00:00",
+        "paragraphsRead": 9,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read every paragraph; applied only clear spelling, inflection and punctuation fixes. Ambiguous wording/name left unchanged pending owner confirmation. Preserved claims and figures."
+      },
+      "provenanceIssues": [
+        {
+          "field": "authorNote",
+          "issue": "Historical note names a different secondary headline from current publisher headline বাংলাদেশের নাক কেটে ভারতের যাত্রাভঙ্গ করা সম্ভব না.",
+          "owner": "archive editorial maintainer",
+          "status": "unresolved",
+          "action": "Preserve frozen intake and reconcile current secondary headline through guarded overlay. Primary date unchanged."
+        }
+      ]
     },
     {
       "number": 128,
@@ -12006,19 +12093,117 @@
       "url": "https://zeauddinahmed.com/articles/2024-04-06-abontikader-atmohotya",
       "baselineTextSha256": "e9ee3ab29f617b730e85e13d038002ecf05d7af6a46e8d2704b944ad7040071c",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "b16b7d25e1f1bb9594de01443922072a9135dfde571e5658b020707f74d1c573"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "cc9cda184eae32f9cdcfa4cbdfdd694c89cbace22bdcbb39fbcebbd1e18aa6c2"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e0213165f310cadaba43d8d9f22ee1a2eba0f18c611d1f8f8a53ea2ed34f09f3"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "dc57db2cd9ea9eb172dbf5fcb28f0ee0256c78cf92f8102f5efb66273e6b5b35"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "18e1450f9a24353039f33e7055d23612787e46e4ebb522ad7e00041838e6e827"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "2efb5d31a72abb6d15c674f749413f667b8061f070b038f6508aa1de3e1724e4"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "bc4399d0e5bbeb729c4333b7ba3be6982c10e2438579e41be90b00cf39a5d214"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "88ffd63df99eb2e5a3152d8e9ede101ef189fe9f0940d51c50d809c329463665"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "21d2058e9344762048911eba4f2ba031172e2007a156bef3748fe7b06972824a"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "b250862ccaa269502289a4647ffdfcbac84f1fb161aef4f3d0d46071ef4c2c51"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "আতঙ্কজনক হয়ে ওঠছে",
+          "after": "আতঙ্কজনক হয়ে উঠছে",
+          "occurrences": 1,
+          "reason": "Correct progressive verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "বিশ্ববিদ্যালয়ে ভাবমূর্তি এভাবে নষ্ট হতো না",
+          "after": "বিশ্ববিদ্যালয়ের ভাবমূর্তি এভাবে নষ্ট হতো না",
+          "occurrences": 1,
+          "reason": "Correct possessive ending before ভাবমূর্তি."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "url": "https://bn.viewsbangladesh.com/avantikas-selfimmolation/",
+        "title": "অবন্তিকাদের আত্মহনন",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-04-06T07:46:52.082Z",
+        "bangladeshLocalDate": "2024-04-06",
+        "scope": "Matching publisher edition with copy-editing, omissions and paragraph-boundary differences. Date supports catalog 6 April. Preserve supplied manuscript assertions rather than substituting edited publisher body; printed date unknown.",
+        "checkedAt": "2026-12-11T11:26:46.170415+00:00"
+      },
+      "datesAndProvenanceEvidence": {
+        "url": "https://bn.viewsbangladesh.com/avantikas-selfimmolation/",
+        "title": "অবন্তিকাদের আত্মহনন",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-04-06T07:46:52.082Z",
+        "bangladeshLocalDate": "2024-04-06",
+        "scope": "Matching publisher edition with copy-editing, omissions and paragraph-boundary differences. Date supports catalog 6 April. Preserve supplied manuscript assertions rather than substituting edited publisher body; printed date unknown.",
+        "checkedAt": "2026-12-11T11:26:46.170415+00:00"
+      },
+      "sourceAvailabilityEvidence": {
+        "url": "https://bn.viewsbangladesh.com/avantikas-selfimmolation/",
+        "title": "অবন্তিকাদের আত্মহনন",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-04-06T07:46:52.082Z",
+        "bangladeshLocalDate": "2024-04-06",
+        "scope": "Matching publisher edition with copy-editing, omissions and paragraph-boundary differences. Date supports catalog 6 April. Preserve supplied manuscript assertions rather than substituting edited publisher body; printed date unknown.",
+        "checkedAt": "2026-12-11T11:26:46.170415+00:00"
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T11:26:46.589Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "1425b30ebf3fe1fedf4afa2abc61272c3dd6e997d352ce42752cdfc558ec31e2",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all ten paragraphs. Corrected one progressive verb vowel and one possessive ending only. Preserved names, quotations, allegations, numerical claims and historical assertions. Publisher timestamp supports catalog 6 April online date; printed date unknown."
+        ]
       }
     },
     {
@@ -12028,20 +12213,93 @@
       "url": "https://zeauddinahmed.com/articles/2024-03-02-free-palestine",
       "baselineTextSha256": "0e9c9614aab3f08accd915a63842edce2906d3476caed94c704ad9e64336bd61",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "মিশর যুদ্ধে বন্ধে বৈঠকের পর বৈঠক",
+          "after": "মিশর যুদ্ধ বন্ধে বৈঠকের পর বৈঠক",
+          "occurrences": 1,
+          "reason": "Remove stray case ending from যুদ্ধ before বন্ধে."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বোমা বিস্ফোরণে মার যান",
+          "after": "বোমা বিস্ফোরণে মারা যান",
+          "occurrences": 1,
+          "reason": "Restore missing vowel in মারা যান."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "মানুষ নির্মম বর্বরতা তিনি",
+          "after": "মানুষের নির্মম বর্বরতা তিনি",
+          "occurrences": 1,
+          "reason": "Restore missing possessive ending."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "আপনি কি অনুতপ্ত’?",
+          "after": "আপনি কি অনুতপ্ত?’",
+          "occurrences": 1,
+          "reason": "Place question mark inside the quoted question."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 7 first names লায়লা খালেদ, later পরিবর্তিত চেহারার লায়লা হাসান. Preserve name until source/owner clarification; do not infer identity rewrite."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
-      }
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T11:25:18.864476+00:00",
+        "paragraphsRead": 10,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read every paragraph; applied only clear spelling, inflection and punctuation fixes. Ambiguous wording/name left unchanged pending owner confirmation. Preserved claims and figures."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T11:27:10.419528+00:00",
+        "url": "https://bn.viewsbangladesh.com/aaron-bushnells-suicide-a-call-to-conscience-and-collective-responsibility/",
+        "title": "অ্যারন বুশনেলের আত্মহনন ও আমাদের বিবেকের দায়",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-03-01T20:13:38.935Z",
+        "bangladeshLocalDate": "2024-03-02",
+        "scope": "Matching secondary publisher edition with copy-editing and paragraph-boundary differences. Same ambiguous লায়লা হাসান name occurs at publisher; leave pending owner confirmation. Primary Sangbad 2 March retained, not independently verified. Printed date unknown."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T11:27:10.419528+00:00",
+        "url": "https://bn.viewsbangladesh.com/aaron-bushnells-suicide-a-call-to-conscience-and-collective-responsibility/",
+        "title": "অ্যারন বুশনেলের আত্মহনন ও আমাদের বিবেকের দায়",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-03-01T20:13:38.935Z",
+        "bangladeshLocalDate": "2024-03-02",
+        "scope": "Matching secondary publisher edition with copy-editing and paragraph-boundary differences. Same ambiguous লায়লা হাসান name occurs at publisher; leave pending owner confirmation. Primary Sangbad 2 March retained, not independently verified. Printed date unknown."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T11:27:10.419528+00:00",
+        "url": "https://bn.viewsbangladesh.com/aaron-bushnells-suicide-a-call-to-conscience-and-collective-responsibility/",
+        "title": "অ্যারন বুশনেলের আত্মহনন ও আমাদের বিবেকের দায়",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-03-01T20:13:38.935Z",
+        "bangladeshLocalDate": "2024-03-02",
+        "scope": "Matching secondary publisher edition with copy-editing and paragraph-boundary differences. Same ambiguous লায়লা হাসান name occurs at publisher; leave pending owner confirmation. Primary Sangbad 2 March retained, not independently verified. Printed date unknown."
+      },
+      "provenanceIssues": [
+        {
+          "field": "authorNote",
+          "issue": "Historical note records source as unresolved; matching secondary publisher edition is now recovered.",
+          "status": "unresolved",
+          "owner": "archive editorial maintainer",
+          "action": "Preserve historical intake and reconcile current note with newly recovered secondary source through guarded overlay. Do not replace primary attribution."
+        }
+      ]
     },
     {
       "number": 130,
@@ -12050,20 +12308,129 @@
       "url": "https://zeauddinahmed.com/articles/2024-02-24-pakistane-nirdharito-foler-nirbachon",
       "baselineTextSha256": "50c6bca121c63fada76eb7ff3d087e22228c2bec9f9cb0789ba73ce655691d86",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "2357d0e2d7a0c7b0d57f0e424b3f922e10c797f6c6b6d5d9f9a1ee6a692ec715"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "9fd423777bdffa3234bcffb85510705779ad0c7b72c6e0a5740aa7866f0e2edf"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "ba868e5b279880b14960b4c25921ee5d58a16a2ebc48c3189f8d2359312fb8be"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "5a92a2ee81465e16d8fc66b3c109881aaedfb08b1d567a9e40481fa7ebbf81cc"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "eeac9ecb45fb953a97007cff40e62d1814e92f7a1b20898fc520f4aeb6e07b31"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "cf7dd08d329b64023edebcfa7c0f358f72ee8f1a7958a42d3f67586819c048f9"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "cbae1cca5c6f930548251184d650c50e97fdf74e053dd0b0e788641a70de43db"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "পেয়েছেন ৩১ হাজারের ভোট",
+          "after": "পেয়েছেন ৩১ হাজার ভোট",
+          "occurrences": 1,
+          "reason": "Remove stray possessive ending from numeric quantity."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "জনতা রাস্তায় জড় হয়ে",
+          "after": "জনতা রাস্তায় জড়ো হয়ে",
+          "occurrences": 1,
+          "reason": "Restore gathering verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বিজয়ী ১০১ জন স্বতন্ত্র প্রার্থীদের মধ্যে",
+          "after": "বিজয়ী ১০১ জন স্বতন্ত্র প্রার্থীর মধ্যে",
+          "occurrences": 1,
+          "reason": "Correct genitive form after numeral classifier."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "তাদের মধ্য আছেন",
+          "after": "তাদের মধ্যে আছেন",
+          "occurrences": 1,
+          "reason": "Restore missing locative vowel."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
-      }
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T11:27:38.783Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "1435fb2156cdcc6139f704aa1519661aa83a45dd1a6be3d5f54386262717c94b",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all seven paragraphs. Corrected four vowel or inflection errors only. Preserved all names, numerical values, quotations and political/historical assertions without factual rewriting."
+        ]
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T11:27:53.341491+00:00",
+        "url": "https://bn.viewsbangladesh.com/pakistans-election-with-predetermined-results/",
+        "title": "পাকিস্তানে নিরূপিত ফলাফলের নির্বাচন",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-02-26T19:40:28.098Z",
+        "bangladeshLocalDate": "2024-02-27",
+        "scope": "Matching secondary body with copy-editing and paragraph differences. Primary Sangbad 24 February retained, not independently verified; printed date unknown."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T11:27:53.341491+00:00",
+        "url": "https://bn.viewsbangladesh.com/pakistans-election-with-predetermined-results/",
+        "title": "পাকিস্তানে নিরূপিত ফলাফলের নির্বাচন",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-02-26T19:40:28.098Z",
+        "bangladeshLocalDate": "2024-02-27",
+        "scope": "Matching secondary body with copy-editing and paragraph differences. Primary Sangbad 24 February retained, not independently verified; printed date unknown."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T11:27:53.341491+00:00",
+        "url": "https://bn.viewsbangladesh.com/pakistans-election-with-predetermined-results/",
+        "title": "পাকিস্তানে নিরূপিত ফলাফলের নির্বাচন",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-02-26T19:40:28.098Z",
+        "bangladeshLocalDate": "2024-02-27",
+        "scope": "Matching secondary body with copy-editing and paragraph differences. Primary Sangbad 24 February retained, not independently verified; printed date unknown."
+      },
+      "provenanceIssues": [
+        {
+          "field": "authorNote",
+          "issue": "Historical note labels secondary date 26 February, but retrieved timestamp is 27 February in Bangladesh.",
+          "status": "unresolved",
+          "owner": "archive editorial maintainer",
+          "action": "Preserve frozen intake and reconcile current secondary date with timezone-aware evidence. Do not replace primary date."
+        }
+      ]
     },
     {
       "number": 131,
