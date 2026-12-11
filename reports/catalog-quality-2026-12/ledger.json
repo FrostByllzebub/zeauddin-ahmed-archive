@@ -8108,19 +8108,131 @@
       "url": "https://zeauddinahmed.com/articles/2025-04-27-otiter-chayay-notun-bangladesh",
       "baselineTextSha256": "c8b3cc127a1d324872319df963d82e8f5755fba2a5f0b3286cf3369b12a345bb",
       "paragraphCount": 11,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "7669855db2da33b93033e05d7315d4e2e673ea9ac94544add755c15b146d291f"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "56cb8ba79879958d5c7b56be3c82f1be54d62d1f18373b220bc9f146dc0fcd71"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "d4650cae554574a8a2db67335ca55c02970c4889251fb5c4ebe6280021452c45"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "24b3e0596b738c4c4cb10d9f92773331ac453da2552dfa1cc30b6d627b3c7e10"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "24931b91eb0c36fd73d08f7c023be8fea6fc6823ab0ced7feaf268ca8651c71c"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "b7ac6776db52c4e71e99c379c71ebbf0bd274cf5f8ecba49d54335a11ea51554"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "02db8b51279a74a577bc85bbdc25863ab1d4ffd15aaa722cd4bb1721f66ad192"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "05d468cf5b5a1eb244cd7c912b7b437efbd10792b9308a3e9b470e3b3e401f7c"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "c74a57b710b5b50bf566bb008fda8d8c5ce61d0f0b2f792e35cb239c6d942a34"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "5f22af67873a4bdf261ffc4862bf2f6fd727b5177cc4598b23cbda31889d0f9a"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "de0f2e4a0a42b35e23cbcbd200acd817aeebf74310d1c7144a6cc3bcdc90df6f"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "টিআইবি'র",
+          "after": "টিআইবির",
+          "occurrences": 1,
+          "reason": "Unnecessary apostrophe before Bengali suffix."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "সমর্থন পাওয়ার লক্ষ্য আওয়ামী লীগ",
+          "after": "সমর্থন পাওয়ার লক্ষ্যে আওয়ামী লীগ",
+          "occurrences": 1,
+          "reason": "Missing locative vowel sign."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "নাটক বলে অবহিত করেছে",
+          "after": "নাটক বলে অভিহিত করেছে",
+          "occurrences": 1,
+          "reason": "Correct spelling for naming/describing, not informing."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T10:06:39.089840+00:00",
+        "url": "https://bn.viewsbangladesh.com/when-will-bangladesh-overcome-the-culture-of-denial/",
+        "method": "Fresh full secondary publisher page read; matching distinctive body with editorial cuts. Original Sangbad edition not recovered.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "‘নাকচের সংস্কৃতি’ থেকে বাংলাদেশ কবে বেরিয়ে আসবে",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-04-28T06:24:51.143Z",
+        "catalogDate": "2025-04-26",
+        "unknowns": [
+          "Primary Sangbad online date/source not independently verified.",
+          "Printed edition date not established."
+        ],
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:06:39.089840+00:00",
+        "url": "https://bn.viewsbangladesh.com/when-will-bangladesh-overcome-the-culture-of-denial/",
+        "outcome": "Matching secondary edition available; primary Sangbad URL remains unavailable.",
+        "scope": "Secondary edition only."
+      },
+      "provenanceIssues": [
+        {
+          "field": "authorNote",
+          "issue": "Historical note names a different secondary headline and retains 27 April date while current catalog online date is 26 April. Fresh publisher headline is ‘নাকচের সংস্কৃতি’ থেকে বাংলাদেশ কবে বেরিয়ে আসবে dated 28 April.",
+          "status": "unresolved",
+          "owner": "archive editorial maintainer",
+          "action": "Review date reconciliation history and use guarded current-note correction; preserve immutable intake."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:06:39.426Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "e9edd0e042f10a2bda4148bb1d64ee57c406788a33a942f18d994ebd9cc91929",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eleven paragraphs in previous continuation, with durable scratch evidence; checked candidate contexts and secondary publisher page now. Corrected apostrophe, missing locative vowel and mistyped অভিহিত only. Preserved all factual inconsistencies, names and claims."
+        ]
       }
     },
     {
@@ -8132,17 +8244,95 @@
       "paragraphCount": 9,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "f5c191faadf5877fd6d9969ce2042a7ee61ecec3cec57289478fbf442244b14a"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "0d13c7b0e81213b86e9b930a65ab5237dcce3d077965b918d65080c039494d1f"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "89ab5ccb480ac45905f9bf7b1996a3d6804bd1d93281d0e26cc4cc1afbe90c2b"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "bb1e026cb0104d10c2095bff8a0f1e23e742cefef671a2d0980d10d7fe852b46"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "09e1f189fc62e64041a8b0a67148ed04c45ea5e46d6e5312d0dedfba06376665"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "e65eb3f5617c2e150113082fe2e9fd8e3c210a459c16162fd23bf13765831200"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "a36b65bb19cffd2b2369678795690075b9dbf846f5b925aa34d43460942732be"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "6062fcafecf98465a52cb37380a9b853f17ad31140b74760ef24502e8c883e8a"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "568e80cec1ad2c6bb3374ac2ca2df9a82b43f8a1da45d1d1191ed69eb94fbb5f"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "তিন জনের জ্ঞান-গরিমা উপর",
+          "after": "তিন জনের জ্ঞান-গরিমার উপর",
+          "occurrences": 1,
+          "reason": "Restore missing possessive র before উপর."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "টিউশন ফি’র",
+          "after": "টিউশন ফির",
+          "occurrences": 3,
+          "reason": "Remove unnecessary apostrophe between Bengali noun and possessive suffix."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:07:11.431Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "eafe3c4667bc24658364967939bab5743fd638507619109aca34d3c875212b1c",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs. Restored missing possessive র and removed three unnecessary possessive apostrophes only. Preserved names, claims, figures, accepted spelling variants and quotations."
+        ]
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:07:25.887249+00:00",
+        "url": "https://sangbad.net/opinion/post-editorial/2025/141863/",
+        "outcome": {
+          "httpStatus": 200,
+          "pageTitle": "মতামত | সংবাদ",
+          "matchingArticleTitle": false,
+          "meaning": "Generic opinion category, not requested article; original article not retrieved."
+        },
+        "scope": "Availability attempt only; neither source deletion nor title/date identity certified. Exact-title author web search found no safe matching replacement."
       }
     },
     {
@@ -8152,19 +8342,109 @@
       "url": "https://zeauddinahmed.com/articles/2025-04-12-bideshi-brand-er-upor-hamla-desher-bhabmurti-nosto-korche",
       "baselineTextSha256": "b2d7f322498244adcb8d1052f3d31d8a6bda61a69ebac8f9f4c90720bafcf858",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "6298c51838b6c4020af9015ec47d39f8f1ee23eea491489ef129928a2db38ee0"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "2c0688a2f7278c6cf1a6f0000b543e851322bd9fce09e694f20d15f2778e1d3a"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "9662a40c19da3866e26b37cc030b673a1b43a9598c2c45e4c2dfb5f6f5117bc3"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "1699dbfefdd4bcb6ea8e244cc1c7c6866126d9f53aff22d0cddf7993f704a671"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "1bf55e08e23267ff8ad034cc36613817d822971a1d0f8d30459b45ea07b141e1"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "f3501867698180f21743d6a68fa0af22656e07ba28e0c6b37405aca1497b7ecc"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "6dd376d9379a165938d568e1aa633462b54c3f9cf85182bcd26bd73fed8bceca"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "8f51e5dbb10e63b095f55b3b552a95b07e56b24ef2e4b507dadfe186429edbeb"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "e85d6942b14688d8e74e04d5afaf28a90313fa0b4b6ce8e797481263c1c36403"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "36e473bf75de2efff321573b9e433686b465b925b5485ada18320ac5b610d7c4"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "নিজেকে বিজ্ঞানী বলে অবহিত করে",
+          "after": "নিজেকে বিজ্ঞানী বলে অভিহিত করে",
+          "occurrences": 1,
+          "reason": "Correct spelling for describing/naming himself, not informing."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "কেএফসি’র খাবার",
+          "after": "কেএফসির খাবার",
+          "occurrences": 1,
+          "reason": "Remove unnecessary apostrophe before Bengali possessive suffix."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:08:02.960Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "3c6cd3f8db803f028d45609db7b65b7a6ea8bac2cb9175b887758ba28a6f116c",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all ten paragraphs. Corrected mistyped অভিহিত and unnecessary possessive apostrophe only. Preserved all names, transliterations, quoted speech, accepted spelling variants and factual claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T10:08:18.078537+00:00",
+        "url": "https://viewsbangladesh.com/bn/attacks-on-foreign-brands-have-ruined-the-countrys-image/",
+        "method": "Fresh full publisher page read; matching distinctive body, author and date. Publisher cuts and headline tense variation preserved separately.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "বিদেশি ব্র্যান্ডের ওপর হামলা দেশের ভাবমূর্তি নষ্ট করেছে",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-04-12T05:27:50.941Z",
+        "catalogDate": "2025-04-12",
+        "unknowns": [
+          "Printed edition date not established."
+        ],
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:08:18.078537+00:00",
+        "url": "https://viewsbangladesh.com/bn/attacks-on-foreign-brands-have-ruined-the-countrys-image/",
+        "outcome": "Live matching full publisher article."
       }
     },
     {
@@ -8177,16 +8457,84 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "ea86c90e1e19c3a2b6fcbfbcd9380604e0639a67c80481b075e7825a187e5173"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "609602a167296ec1d8067cc4f662df039a9cce9b8e106ea89bef55bc13cdda7d"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "0ea3aadd44ecf567aac1957624dd9f433aa91248f21442facf9a6b93316ee1d8"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "412bb75e0a732493b28eca90fce8d175efdf9d1c9a72e68ced5feb3609d3fe1d"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "0f0e63d9764d4f0568f753648ed969f483a677e34b0dfc522518afa3cf0b2667"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "63e4b27041275d2e5a0407f43799f7ed56b8995a5f49f844b2aef579bfd9780d"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "d1f8462b6b78e9278536a33717af5edca81fc0bd14f95a9640154b0d0b76685a"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "71b31bf1b87be571a2cd95c2804698d6a6aca2b9c0489e85c70885709199bb8f"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "b500c36f4b995d389f9566a5c4fa7d24d2a6371722b32005ef8718d0d3fb3e48"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "26390739d265de495e23977dcd9d22eecf035235a1f94878c6966f59afb0077f"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "2cd4b6176dba0f277171000d8e8cc0d49f4754de09748c172a4f27d76c81dda1"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সমাজ থেকে রব উঠে",
+          "after": "সমাজ থেকে রব ওঠে",
+          "occurrences": 1,
+          "reason": "Correct habitual present verb vowel before quoted question."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:08:43.014Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "b3a28c09f67b6f26c2b506be5249b5146ebde6682a9da8088ca0c661b2df957a",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eleven paragraphs. Corrected habitual present ওঠে only. Preserved all attributed religious statements, names, quotations, accepted older spellings, factual assertions and original paragraph boundaries."
+        ]
       }
     },
     {
