@@ -8866,16 +8866,30 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
       "changes": [],
-      "unresolved": [],
+      "unresolved": [
+        {
+          "field": "body.0.paragraphs.2",
+          "text": "সম্ভব হবে বলে হয় না",
+          "question": "Restore apparently missing মনে before হয় না?",
+          "owner": "archive owner",
+          "status": "awaiting-owner-confirmation"
+        }
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T10:18:47.173293+00:00",
+        "paragraphsRead": 10,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all ten paragraphs including first-part label. Awaiting missing-word confirmation. Preserved names, quotations and original paragraph boundaries; technical ভোটার মেশিন phrase not silently rewritten."
       }
     },
     {

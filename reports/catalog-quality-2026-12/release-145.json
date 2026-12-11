@@ -1,0 +1,85 @@
+{
+  "version": 145,
+  "sourceCommit": "edc502dcd9b7fb22cabf4fe31fed1944dbd30321",
+  "githubCommit": "adfed60027940d858a303b0e34dcab7588ba3219",
+  "deploymentId": "appgdep_6b1bcd8c107c8191a93d640ecac9e52e",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T10:18:47.159619+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48761979992,
+    "conclusion": "success"
+  },
+  "catalogRevision": "90ff352709534800e9042bd80def7c94883079894b75da7ca1ea03ef530f6b94",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2025-03-29-notun-note-paowar-dinkhon": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "সেলামি দেওয়া-নেয়ায় রীতিতে",
+        "after": "সেলামি দেওয়া-নেয়ার রীতিতে",
+        "occurrences": 1,
+        "reason": "Correct possessive ending before রীতিতে."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "ধ্বংস বা পুড়ে ফেলা হবে",
+        "after": "ধ্বংস বা পুড়িয়ে ফেলা হবে",
+        "occurrences": 1,
+        "reason": "Correct causative verb spelling in passive construction."
+      }
+    ],
+    "2025-03-13-bank-niye-obimrishshokari-boktobyo": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "মূল্যস্ফীতি কমানো এমনকি বড় কাজ",
+        "after": "মূল্যস্ফীতি কমানো এমন কী বড় কাজ",
+        "occurrences": 1,
+        "reason": "Separate demonstrative এমন and interrogative কী in rhetorical phrase; not conjunction এমনকি."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "বিগত কয়েক বছরে ধরে",
+        "after": "বিগত কয়েক বছর ধরে",
+        "occurrences": 1,
+        "reason": "Remove stray locative vowel before duration postposition ধরে."
+      }
+    ]
+  },
+  "liveSeoEvidence": "live-checkpoint-145.json",
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, feed and anonymous private endpoint denial passed. Four exact corrections verified live. Two initial manifest mismatch attempts failed; final unmodified smoke passed after live/source manifest agreement was independently confirmed.",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 96,
+    "corrected": 54,
+    "reviewedParagraphs": 806,
+    "remaining": 404,
+    "tracks": {
+      "identity": {
+        "verified": 41,
+        "remaining": 459
+      },
+      "datesAndProvenance": {
+        "verified": 42,
+        "remaining": 458
+      },
+      "sourceAvailability": {
+        "verified": 56,
+        "remaining": 444
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 4,
+    "complete": false
+  },
+  "provenance": "Two primary Views Bangladesh dates and one secondary edition verified. Four internal provenance issues remain unresolved."
+}
