@@ -3901,5 +3901,121 @@
       "occurrences": 1,
       "reason": "Correct infinitive vowel."
     }
+  ],
+  "2022-11-12-sorkari-kormokortar-baddhotamulok-obosor": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "তার মন্ত্রী ড. হাসান মাহমুদও",
+      "after": "তার মন্ত্রী ড. হাছান মাহমুদও",
+      "occurrences": 1,
+      "reason": "Correct public minister name consonant; official Gazette https://www.dpp.gov.bd/upload_file/gazettes/33444_92135.pdf."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "প্রথম কূটনৈতিক যিনি",
+      "after": "প্রথম কূটনীতিক যিনি",
+      "occurrences": 1,
+      "reason": "Correct person noun; retain diplomatic adjectives."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "অবশ্য এটাও ঠিক দলীয় পরিচয়",
+      "after": "অবশ্য এটাও ঠিক, দলীয় পরিচয়",
+      "occurrences": 1,
+      "reason": "Separate introductory clause with comma."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "সংঘটিত দুর্নীতির সহায়তা করে",
+      "after": "সংঘটিত দুর্নীতিতে সহায়তা করে",
+      "occurrences": 1,
+      "reason": "Correct noun case ending."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "জনগণ খুশী হবে",
+      "after": "জনগণ খুশি হবে",
+      "occurrences": 1,
+      "reason": "Correct short vowel in খুশি."
+    }
+  ],
+  "2022-11-09-bnpir-sorkar-birodhi-andolon": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "পূর্বের কতগুলো দাবী এখনো",
+      "after": "পূর্বের কতগুলো দাবি এখনো",
+      "occurrences": 1,
+      "reason": "Correct দাবি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "যে সকল দাবী এখনো",
+      "after": "যে সকল দাবি এখনো",
+      "occurrences": 1,
+      "reason": "Correct দাবি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "সমিতির দাবী যুক্তিসঙ্গত",
+      "after": "সমিতির দাবি যুক্তিসঙ্গত",
+      "occurrences": 1,
+      "reason": "Correct দাবি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "চেয়ে বেশী গুরুত্ব",
+      "after": "চেয়ে বেশি গুরুত্ব",
+      "occurrences": 1,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "সমর্থকেরা রিক্সা, ইজিবাইক",
+      "after": "সমর্থকেরা রিকশা, ইজিবাইক",
+      "occurrences": 1,
+      "reason": "Correct vehicle noun consonant."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "নির্বাচন দাবী করছে",
+      "after": "নির্বাচন দাবি করছে",
+      "occurrences": 1,
+      "reason": "Correct দাবি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "যে দাবী বিএনপি করছে",
+      "after": "যে দাবি বিএনপি করছে",
+      "occurrences": 1,
+      "reason": "Correct দাবি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "নিয়ন্ত্রণ করার দাবী নিয়ে",
+      "after": "নিয়ন্ত্রণ করার দাবি নিয়ে",
+      "occurrences": 1,
+      "reason": "Correct দাবি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "পিটিশন করতে রাজী হলে",
+      "after": "পিটিশন করতে রাজি হলে",
+      "occurrences": 1,
+      "reason": "Correct রাজি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "চেয়ে বেশী সরব",
+      "after": "চেয়ে বেশি সরব",
+      "occurrences": 1,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "কর্মীদের তোষামোদী আচরণে",
+      "after": "কর্মীদের তোষামোদি আচরণে",
+      "occurrences": 1,
+      "reason": "Correct non-Sanskrit adjective final vowel."
+    }
   ]
 }

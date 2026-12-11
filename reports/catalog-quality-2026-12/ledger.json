@@ -19794,16 +19794,96 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "0db5d79453d931d760dd1ec20a7321374361eaef7dcc13351a1b61c8cabec3aa"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "d70cc0e2c2c5e09c66c4ac4938447d9b1a7ce249d9c797102bd17982e518e363"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "fb6400cded3f9add57eefac8c331d90d605d1b6a8f3562e2cdca74c2093071c6"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "9b112a297ce9703dd071dff5c2bf4cb9ae9b085d76d97e316cf619e6e84c47e5"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "264d953622d37351fdb83e117d38c42b01463181e94323a558b7337f9586026d"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "22de9c5748adcbbc2bbadfc4d3dec2a255d30bf4adb508e2b174cda587408afe"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "876a7ef131d21301018dd493f6d9c73e8dbec6b65e6b8ef672b96aec98fe1a3c"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "তার মন্ত্রী ড. হাসান মাহমুদও",
+          "after": "তার মন্ত্রী ড. হাছান মাহমুদও",
+          "occurrences": 1,
+          "reason": "Correct public minister name consonant; official Gazette https://www.dpp.gov.bd/upload_file/gazettes/33444_92135.pdf."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "প্রথম কূটনৈতিক যিনি",
+          "after": "প্রথম কূটনীতিক যিনি",
+          "occurrences": 1,
+          "reason": "Correct person noun; retain diplomatic adjectives."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "অবশ্য এটাও ঠিক দলীয় পরিচয়",
+          "after": "অবশ্য এটাও ঠিক, দলীয় পরিচয়",
+          "occurrences": 1,
+          "reason": "Separate introductory clause with comma."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "সংঘটিত দুর্নীতির সহায়তা করে",
+          "after": "সংঘটিত দুর্নীতিতে সহায়তা করে",
+          "occurrences": 1,
+          "reason": "Correct noun case ending."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "জনগণ খুশী হবে",
+          "after": "জনগণ খুশি হবে",
+          "occurrences": 1,
+          "reason": "Correct short vowel in খুশি."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T14:37:19.130Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "3b94b8c17b5a9030aa7fd84f81659b26276543ef923dd940fde71246c04f6370",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all seven paragraphs completely. Five narrow public-name consonant person-noun case vowel and punctuation fixes. Minister spelling official Cabinet Gazette https://www.dpp.gov.bd/upload_file/gazettes/33444_92135.pdf. Preserve family names owner-confirmed মহিউদ্দিন আহমেদ and all other personal names foreign variants quoted direct speech political historical numerical legal and employment claims. Preserve older forms কাহিনী লণ্ডন কর্মসূচী নোয়াখালীর and valid অকর্মক without stylistic substitution. Empty original URL and exact title-author search no matching publisher; no identity or date verification inferred."
+        ]
       }
     },
     {
@@ -19813,19 +19893,165 @@
       "url": "https://zeauddinahmed.com/articles/2022-11-09-bnpir-sorkar-birodhi-andolon",
       "baselineTextSha256": "6fafdd439eaef222b602fc52135d815bac5f7a9321b0bfc072f8c13e9d8b6289",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "e7b8ccd450388a68a6c3fb729602bfa4d1b8f74bc9ebb0501a0dd37d92786365"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "1524a6254b9ea895707d052dfbfd5cd86ef8b546432f73e933276017bef84b37"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "64dcd4996d8f8d305a00dd070adab87cb135ac8dac9361ed5dd93db4ac99f8a0"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "1fc14a20b3e59c0cd12333e62cd6a33710b2b92fba22d538d177c561a53a400c"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "af7380bcf2d2737521a7e6e6650b0f7178605bbabb39d401b47a38a1ac470375"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "a5532c4e0b0b3912b78502319dbe9f5d4bcd07838be04e590ff9d7b9d7447ffa"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "12b619ec786ddad30af75d9e1774dbb08605d3568aeb2cb18ceacfd6b5fd16d0"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "পূর্বের কতগুলো দাবী এখনো",
+          "after": "পূর্বের কতগুলো দাবি এখনো",
+          "occurrences": 1,
+          "reason": "Correct দাবি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "যে সকল দাবী এখনো",
+          "after": "যে সকল দাবি এখনো",
+          "occurrences": 1,
+          "reason": "Correct দাবি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "সমিতির দাবী যুক্তিসঙ্গত",
+          "after": "সমিতির দাবি যুক্তিসঙ্গত",
+          "occurrences": 1,
+          "reason": "Correct দাবি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "চেয়ে বেশী গুরুত্ব",
+          "after": "চেয়ে বেশি গুরুত্ব",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "সমর্থকেরা রিক্সা, ইজিবাইক",
+          "after": "সমর্থকেরা রিকশা, ইজিবাইক",
+          "occurrences": 1,
+          "reason": "Correct vehicle noun consonant."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "নির্বাচন দাবী করছে",
+          "after": "নির্বাচন দাবি করছে",
+          "occurrences": 1,
+          "reason": "Correct দাবি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "যে দাবী বিএনপি করছে",
+          "after": "যে দাবি বিএনপি করছে",
+          "occurrences": 1,
+          "reason": "Correct দাবি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "নিয়ন্ত্রণ করার দাবী নিয়ে",
+          "after": "নিয়ন্ত্রণ করার দাবি নিয়ে",
+          "occurrences": 1,
+          "reason": "Correct দাবি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "পিটিশন করতে রাজী হলে",
+          "after": "পিটিশন করতে রাজি হলে",
+          "occurrences": 1,
+          "reason": "Correct রাজি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "চেয়ে বেশী সরব",
+          "after": "চেয়ে বেশি সরব",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "কর্মীদের তোষামোদী আচরণে",
+          "after": "কর্মীদের তোষামোদি আচরণে",
+          "occurrences": 1,
+          "reason": "Correct non-Sanskrit adjective final vowel."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T14:38:44.219404+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/4992/1667969943",
+        "title": "বিএনপির সরকারবিরোধী আন্দোলন",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "৯ নভেম্বর, ২০২২ ১০:৫৯",
+        "scope": "Read complete publisher main article through author bio in bounded excerpts after initial combined-output truncation, compare all seven local paragraphs. Title apostrophe variant retained. Author online date and complete matching narrative verified with ordinary editorial differences. Preserve manuscript broader sentence structure, legal claims numbers personal and bank names. Printed edition date unknown; direct HTTP status not measured."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T14:38:44.219404+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/4992/1667969943",
+        "title": "বিএনপির সরকারবিরোধী আন্দোলন",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "৯ নভেম্বর, ২০২২ ১০:৫৯",
+        "scope": "Read complete publisher main article through author bio in bounded excerpts after initial combined-output truncation, compare all seven local paragraphs. Title apostrophe variant retained. Author online date and complete matching narrative verified with ordinary editorial differences. Preserve manuscript broader sentence structure, legal claims numbers personal and bank names. Printed edition date unknown; direct HTTP status not measured."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T14:38:44.219404+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/4992/1667969943",
+        "title": "বিএনপির সরকারবিরোধী আন্দোলন",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "৯ নভেম্বর, ২০২২ ১০:৫৯",
+        "scope": "Read complete publisher main article through author bio in bounded excerpts after initial combined-output truncation, compare all seven local paragraphs. Title apostrophe variant retained. Author online date and complete matching narrative verified with ordinary editorial differences. Preserve manuscript broader sentence structure, legal claims numbers personal and bank names. Printed edition date unknown; direct HTTP status not measured."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T14:38:44.901Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "850cdc28ce0d55a1a466aac60236a1b2a18616d052320bd023e8dc69afdcd838",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all seven local paragraphs completely, rereading truncated paragraph 2 in bounded output. Read complete matching Dainik Bangla main article through author bio using separate filtered bounded publisher ranges after initial output truncation. Eleven narrow spelling corrections; preserve apostrophe convention accepted older forms মোকাবেলা পরিবহণ, quoted কোমরভাঙ্গা all personal bank and account names numerical legal political historical assertions and manuscript broader sentence structure without adopting publisher rewrites. Online date and identity verified, printed date unknown."
+        ]
       }
     },
     {
