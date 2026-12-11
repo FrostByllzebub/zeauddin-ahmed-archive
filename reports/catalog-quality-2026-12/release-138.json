@@ -1,0 +1,92 @@
+{
+  "version": 138,
+  "sourceCommit": "d6cd3882ccb6ad6f26cb5a5a1f22a7eca9b42930",
+  "githubCommit": "3cb1d3719d415579a0479d43739e41dda0d27cb8",
+  "deploymentId": "appgdep_6b1bc20e4a3c819192049505006930fb",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T09:29:03.987972+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48754140292,
+    "conclusion": "success"
+  },
+  "catalogRevision": "2109e4b53cddd072b039f9fcec8a52d77b2d7eeb72329c46dc3453ede835b19e",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2025-09-28-nrishongshotar-video-nirob-dorshok-ar-hariye-jaowa-manobota": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "আসাদুজ্জমান নূর",
+        "after": "আসাদুজ্জামান নূর",
+        "occurrences": 1,
+        "reason": "Restore missing vowel sign in identifiable actor name; confirmed established spelling."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "বাবার চৌধুরী সাহেবের হাতে",
+        "after": "বাবা চৌধুরী সাহেবের হাতে",
+        "occurrences": 1,
+        "reason": "Remove duplicated possessive র before the appositive চৌধুরী সাহেবের; preserve relationship and wording."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "মালয়েশীয়ার বনজঙ্গলে",
+        "after": "মালয়েশিয়ার বনজঙ্গলে",
+        "occurrences": 1,
+        "reason": "Correct country-name vowel in possessive Malaysia; no geographic claim changed."
+      }
+    ],
+    "2025-09-18-shongshode-anupatik-protinidhitto": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "আইনশৃঙ্খলা বাহিনী কী আবার মারমুখী হবে?",
+        "after": "আইনশৃঙ্খলা বাহিনী কি আবার মারমুখী হবে?",
+        "occurrences": 1,
+        "reason": "Correct yes/no question particle কি."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "আসন পাওয়া কথা ৯০টি",
+        "after": "আসন পাওয়ার কথা ৯০টি",
+        "occurrences": 1,
+        "reason": "Restore missing র before কথা; numerical claim unchanged."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "ছাত্রশিবিরে অবস্থান দেখে",
+        "after": "ছাত্রশিবিরের অবস্থান দেখে",
+        "occurrences": 1,
+        "reason": "Restore missing possessive র; wording and meaning unchanged."
+      }
+    ],
+    "2025-09-17-chuanno-bochoreo-keno-bangladesh-shishu-roye-gelo": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বাহ্যিক দৃষ্টিকোণ থাকে সুষ্ঠু",
+        "after": "বাহ্যিক দৃষ্টিকোণ থেকে সুষ্ঠু",
+        "occurrences": 1,
+        "reason": "Correct mistyped vowel sign in থেকে; preserve qualification and meaning."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "এক পরিবার’ আর গড়ে ওঠল না",
+        "after": "এক পরিবার’ আর গড়ে উঠল না",
+        "occurrences": 1,
+        "reason": "Correct past-tense verb vowel উঠল; no tense or meaning change."
+      }
+    ]
+  },
+  "liveSeoEvidence": "live-checkpoint-138.json",
+  "smoke": "All 500 routes/images, catalog/search revisions, document headers, feed and anonymous private endpoint denial passed. Eight exact edits verified in production HTML.",
+  "progress": {
+    "freshlyProofread": 74,
+    "reviewedParagraphs": 603,
+    "remaining": 426,
+    "complete": false
+  },
+  "provenance": "Views Bangladesh identity/date verified for 2025-09-17. Sangbad URL serves generic category; Deshkal direct request returned HTTP 403. Limitations documented without date/content/deletion claims."
+}
