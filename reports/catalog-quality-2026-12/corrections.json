@@ -161,5 +161,64 @@
       "occurrences": 1,
       "reason": "Remove stray র before পাওয়ার; minimal typographical correction."
     }
+  ],
+  "2026-03-07-notun-governor-oporiharjo-chilo": [
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "অবিমৃশ্যকারী",
+      "after": "অবিমৃষ্যকারী",
+      "occurrences": 1,
+      "reason": "Dictionary-attested spelling অবিমৃষ্যকারী; correct শ to ষ."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "চালুর করার",
+      "after": "চালু করার",
+      "occurrences": 1,
+      "reason": "Remove stray র before করার; minimal typographical correction."
+    }
+  ],
+  "2026-02-21-bnp-pass-jamat-o-pass": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "ভোটারদের কেন্দ্রে প্রবেশ করতে না দেওয়া হয়নি",
+      "after": "ভোটারদের কেন্দ্রে প্রবেশ করতে দেওয়া হয়নি",
+      "occurrences": 1,
+      "reason": "Owner explicitly confirmed removing duplicate না on 2026-12-11; no independent factual revision."
+    }
+  ],
+  "2026-02-14-ontorborti-shorkar-jatike-ki-dilo": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "মিজানুর রহমান আজাহারীও",
+      "after": "মিজানুর রহমান আজহারীও",
+      "occurrences": 1,
+      "reason": "Correct identifiable public-figure name আজহারী; agrees with the next occurrence and established Bengali spelling."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "দেশের সব প্রায় সব সেক্টরের",
+      "after": "দেশের প্রায় সব সেক্টরের",
+      "occurrences": 1,
+      "reason": "Remove accidentally duplicated সব; retain the qualifier প্রায় and the intended meaning."
+    }
+  ],
+  "2026-02-07-oitihashik-nirbachone-jamayat": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "জামায়াতকে সরকারে সমর্থন দেওয়ার",
+      "after": "জামায়াতকে সরকারের সমর্থন দেওয়ার",
+      "occurrences": 1,
+      "reason": "Restore missing র in সরকারের; preserve existing statement and wording."
+    }
+  ],
+  "2026-01-24-bank-dhosher-day-kar": [
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "অবিমৃশ্যকারী",
+      "after": "অবিমৃষ্যকারী",
+      "occurrences": 1,
+      "reason": "Dictionary-attested spelling অবিমৃষ্যকারী with ষ."
+    }
   ]
 }
