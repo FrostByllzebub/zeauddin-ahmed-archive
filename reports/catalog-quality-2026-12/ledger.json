@@ -11378,17 +11378,87 @@
       "paragraphCount": 10,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "490380a8f5c14652c2b18436419b9257f7741ca44b5b6693de220c792a6561fb"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "73aa1277c74d42d56b188cab2e9293c3665ae7f3f751e536600f748335b767c3"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e42d43ec11b5eefe8526e3c22e64e08121897e9fe9b5c44dc1dc71599443cff9"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "c3db3ac6516f9a053f51cf4d4e94ac869bc7d86128a7ce67e1309028cc1e41e0"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "097a77c44ab903ef6ae0d686c4a078a3f4588d6efb69af531a1cd20617570182"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "a8f484efdf2e44932a20389f837070c6fc7b03deab748bf655f4b00e6dfd44cd"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "4091856e188bb7103dea8125e4a1c8bcdd2fc6a06f682322a8af8a4a46814a8d"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "76c837b73f708a9d9d994142fe7b7757cfc4819926f3dd016c99deeb65c76b3e"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "1c14351d8aa10a0ee5fbcfc450cf29eadf40ebe9a1182b0ae90ca8591d21e2ae"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "4781aed262acfc171d522bc3b6c9ea05c9db2cc73e482ee0ce8b6046263db464"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "সিপিডি’র ফেলো",
+          "after": "সিপিডির ফেলো",
+          "occurrences": 1,
+          "reason": "Remove unnecessary possessive apostrophe."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "outcome": "Fresh exact-title plus author search returned unrelated results, no safe matching publisher URL.",
+        "originalUrl": null,
+        "scope": "Search attempt only, primary identity/date not verified.",
+        "checkedAt": "2026-12-11T11:14:13.226220+00:00"
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T11:14:13.689Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "b3294cce3151a129b7118c342a90d03adde81611e1ec60b8b35a8c2fde39b061",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all ten paragraphs. Removed one unnecessary possessive apostrophe only. Preserved names, quotations, banking assertions and paragraph boundaries. No safe publisher source recovered."
+        ]
       }
     },
     {
@@ -11398,19 +11468,131 @@
       "url": "https://zeauddinahmed.com/articles/2024-06-08-nojirbihin-benzir",
       "baselineTextSha256": "c8d23dfbadfbda45f696271ffeba904d45f52a4558c49ea0074459bb125d444d",
       "paragraphCount": 13,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "942263d43362633e9636c09c4dd5425178895fd90e0c08bfd8ce8b24b20c2adb"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "9de560b877c3b4840d6be267ae1da7c7ab98e314c2887919f485c22e76016524"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "eec06119072d93fc520f9b96045f040c90fec769bb55eede20703b3f795f05a8"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "9958e726461c2bb67c3cf3e57b6e5377866f9e317ffe2cc429ff544e1b29d187"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "6792f75bd94561cc44f1c0066505f9ef01eb3de87a3db142ef2395c2df46bfbb"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "2b12e9796f79e4d784a08192462d30261140c1491d370285252ed44dddfd9261"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "918b72943deb0e61c8be599b88ed7991df87ad3c1f6dc4831cbfdd8d48076042"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "3da79fabf5ffa8574f0f093dcc810172fcf149360d7474b4696691c65fe159b3"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "b1d44e3adfbd582a4071d32f212c996bb694ab2c093eccef25c71a6a58b34352"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "62f73c8df1d2f095021c796609b5ac8df4765ed98a4088d76cb2b49dfa6704dc"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "b2317f21207c536d13d0a02c48a3a0a09482a994f17c5c67e6c8b1f0562120a6"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "8be9e8226b2516971de78fbcc729e8b526a98c8a5f9de31fa8c16d5008284f98"
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "sha256": "3d6ce87286f03b9dcc446f4ed7cc87cb7ad88d234d8c9b271d033f04127a7329"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "অন্য সাংবাদিকেরা ভয়ে গাজা ছাড়েননি।",
+          "after": "অন্য সাংবাদিকেরা ভয়ে গাজা ছাড়েননি?",
+          "occurrences": 1,
+          "reason": "Use question mark to close the sentence introduced by সাংবাদিকগণ কি জানেন না."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "url": "https://bn.viewsbangladesh.com/no-one-knows-about-corruption-of-powerful-while-they-are-in-power/",
+        "title": "ক্ষমতায় থাকাকালে প্রভাবশালীদের দুর্নীতির কথা কেউ জানে না!",
+        "kicker": "নজিরবিহীন বেনজীর",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-06-10T08:11:42.286Z",
+        "scope": "Secondary matching article, shortened ending. Existing source note names a different secondary headline; preserve historical intake and track current-headline reconciliation. Primary Sangbad 8 June retained, not independently verified.",
+        "checkedAt": "2026-12-11T11:14:13.226416+00:00"
+      },
+      "identityEvidence": {
+        "url": "https://bn.viewsbangladesh.com/no-one-knows-about-corruption-of-powerful-while-they-are-in-power/",
+        "title": "ক্ষমতায় থাকাকালে প্রভাবশালীদের দুর্নীতির কথা কেউ জানে না!",
+        "kicker": "নজিরবিহীন বেনজীর",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-06-10T08:11:42.286Z",
+        "scope": "Secondary matching article, shortened ending. Existing source note names a different secondary headline; preserve historical intake and track current-headline reconciliation. Primary Sangbad 8 June retained, not independently verified.",
+        "checkedAt": "2026-12-11T11:14:13.226416+00:00"
+      },
+      "datesAndProvenanceEvidence": {
+        "url": "https://bn.viewsbangladesh.com/no-one-knows-about-corruption-of-powerful-while-they-are-in-power/",
+        "title": "ক্ষমতায় থাকাকালে প্রভাবশালীদের দুর্নীতির কথা কেউ জানে না!",
+        "kicker": "নজিরবিহীন বেনজীর",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-06-10T08:11:42.286Z",
+        "scope": "Secondary matching article, shortened ending. Existing source note names a different secondary headline; preserve historical intake and track current-headline reconciliation. Primary Sangbad 8 June retained, not independently verified.",
+        "checkedAt": "2026-12-11T11:14:13.226416+00:00"
+      },
+      "provenanceIssues": [
+        {
+          "field": "authorNote",
+          "issue": "Historical note names a different secondary headline from the freshly retrieved Views Bangladesh headline.",
+          "owner": "archive editorial maintainer",
+          "status": "unresolved",
+          "action": "Preserve historical intake and reconcile current publisher headline through guarded provenance overlay. Primary date remains unchanged."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T11:14:14.170Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "f4be99412566d957768d6c77e50b65d45c62e594fcc3f97d6f1b6f55ec3895e1",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all thirteen paragraphs. Corrected one sentence-ending question mark only. Preserved names, allegations, figures and historical assertions. Matching secondary publisher edition checked; primary date remains unchanged and current headline discrepancy tracked."
+        ]
       }
     },
     {
@@ -11422,17 +11604,98 @@
       "paragraphCount": 11,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "df713da5ab0c3e2cb032263a9fd9e1fffd51d4a20baa2683dd97d2bf2fb546cd"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "816e1add9359036d714feafd668916d725c88efc1ad1334fa36dfaeb3bca658c"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "3c6e410dc3e3f7d4b17a19bb27b92a1387dac91b66ee1397de873544f04d369f"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "e1ec92cccc691c97cc6ed9d498402a7f448d0870dd30507bc3afc40ddfc8edf4"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "37bf05f84398257a999619a15247d087349e84bd6f45a2be4fc303fd5a5bf455"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "e540311c89bd307c43ac15405e08e650bea903fce0a5503db7eaf57c08d0194b"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "304ee31b13504a67321421e3185727f963294e380ec2b478c5c98aa6a67e2f7b"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "694a5b834156f1f1edd9690073e73e93977a6135aa6761e4ed6311374707ec71"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "6e128a3d1f90d016f9130ed619c78898ad039c41074f79529158661e71a856ad"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "f5ab63905507226827ec55367a8cf40a79c7b55d77f237d47389f2dddc2d35a1"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "430887a9960103c9545b8703663d7a217f0c66ac33145820a9f11ac582b6ecc5"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "৪১ হাজার কোটি টাকা বিপরীতে",
+          "after": "৪১ হাজার কোটি টাকার বিপরীতে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive ending before বিপরীতে."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "নিজেদের ক্ষমতার জাহির করত",
+          "after": "নিজেদের ক্ষমতা জাহির করত",
+          "occurrences": 1,
+          "reason": "Remove stray possessive ending before জাহির করত."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T11:14:40.535400+00:00",
+        "url": "https://bn.viewsbangladesh.com/in-the-perspective-of-free-market-economics-closure-of-all-weak-banks-is-necessary",
+        "outcome": "Secondary URL in historical source note inaccessible through fresh web retrieval; primary URL empty.",
+        "scope": "Availability attempt only, primary identity/date remain pending."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T11:14:41.041Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ebac6e35f23eac848959778f15f38b3a4ace4cf96aaf42e14fa1818faa2ddccd",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eleven paragraphs. Corrected two possessive endings only. Preserved names, figures, historical assertions, paragraph boundaries and attested older spelling লাটবহর. Primary identity/date remain pending."
+        ]
       }
     },
     {

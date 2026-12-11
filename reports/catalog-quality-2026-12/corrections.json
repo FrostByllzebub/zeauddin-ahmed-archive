@@ -1402,5 +1402,39 @@
       "occurrences": 1,
       "reason": "Remove stray possessive ending before ছেড়ে."
     }
+  ],
+  "2024-06-15-bangladesh-bank-e-sangbadikder-probesh-niye-bitorko": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "সিপিডি’র ফেলো",
+      "after": "সিপিডির ফেলো",
+      "occurrences": 1,
+      "reason": "Remove unnecessary possessive apostrophe."
+    }
+  ],
+  "2024-06-08-nojirbihin-benzir": [
+    {
+      "field": "body.0.paragraphs.10",
+      "before": "অন্য সাংবাদিকেরা ভয়ে গাজা ছাড়েননি।",
+      "after": "অন্য সাংবাদিকেরা ভয়ে গাজা ছাড়েননি?",
+      "occurrences": 1,
+      "reason": "Use question mark to close the sentence introduced by সাংবাদিকগণ কি জানেন না."
+    }
+  ],
+  "2024-06-01-durbal-banker-sadgoti-dorkar": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "৪১ হাজার কোটি টাকা বিপরীতে",
+      "after": "৪১ হাজার কোটি টাকার বিপরীতে",
+      "occurrences": 1,
+      "reason": "Restore missing possessive ending before বিপরীতে."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "নিজেদের ক্ষমতার জাহির করত",
+      "after": "নিজেদের ক্ষমতা জাহির করত",
+      "occurrences": 1,
+      "reason": "Remove stray possessive ending before জাহির করত."
+    }
   ]
 }
