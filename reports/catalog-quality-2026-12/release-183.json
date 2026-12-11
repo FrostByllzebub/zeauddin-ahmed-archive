@@ -1,0 +1,209 @@
+{
+  "version": 183,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-10-15-rajnitir-boro-ostro-tel-gas": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "দ্বিগুণেরও বেশী",
+        "after": "দ্বিগুণেরও বেশি",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "১৩৯ ডলার পৌঁছে যায়",
+        "after": "১৩৯ ডলারে পৌঁছে যায়",
+        "occurrences": 1,
+        "reason": "Restore locative vowel."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "বেশী দরে গ্যাস",
+        "after": "বেশি দরে গ্যাস",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "দ্বিগুণের চেয়েও বেশী",
+        "after": "দ্বিগুণের চেয়েও বেশি",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "খাতটি বেশী অবহেলিত",
+        "after": "খাতটি বেশি অবহেলিত",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "কেন্দ্র থেকে বেশী দরে",
+        "after": "কেন্দ্র থেকে বেশি দরে",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "এত বেশী নির্ভরশীল",
+        "after": "এত বেশি নির্ভরশীল",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "গ্যাসের মজুত বেশী নেই",
+        "after": "গ্যাসের মজুত বেশি নেই",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "গ্যাস উৎপাদ বৃদ্ধি",
+        "after": "গ্যাস উৎপাদন বৃদ্ধি",
+        "occurrences": 1,
+        "reason": "Restore missing final consonant in production noun."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "গ্যাস নিতে অস্বীকৃত জানিয়েছে",
+        "after": "গ্যাস নিতে অস্বীকৃতি জানিয়েছে",
+        "occurrences": 1,
+        "reason": "Correct refusal noun final vowel."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "যত বেশী নিষেধাজ্ঞা",
+        "after": "যত বেশি নিষেধাজ্ঞা",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "তত বেশী অস্থির",
+        "after": "তত বেশি অস্থির",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "গ্যাস ও জ্বালানি তেল দর",
+        "after": "গ্যাস ও জ্বালানি তেলের দর",
+        "occurrences": 1,
+        "reason": "Restore possessive ending."
+      }
+    ],
+    "2022-10-12-eden-college-proshonge-chhatro-rajniti": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "মিডিয়ায় সাথে কথা বলায়",
+        "after": "মিডিয়ার সাথে কথা বলায়",
+        "occurrences": 1,
+        "reason": "Correct possessive case ending."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "যিনি যত বেশী চাঁদা",
+        "after": "যিনি যত বেশি চাঁদা",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "তিনি তত বেশী সফল",
+        "after": "তিনি তত বেশি সফল",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "আশীর্বাদের সামর্থ্য বেশী বলেই",
+        "after": "আশীর্বাদের সামর্থ্য বেশি বলেই",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "ব্যক্তিস্বার্থ মুখ্য হয়ে উঠে",
+        "after": "ব্যক্তিস্বার্থ মুখ্য হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "কোন্দল মাথাচাড়া দিয়ে উঠে",
+        "after": "কোন্দল মাথাচাড়া দিয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "তা আরও বেশী অশ্লীল",
+        "after": "তা আরও বেশি অশ্লীল",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "চরিত্র ও বর্ণনায় ঠাঁসা",
+        "after": "চরিত্র ও বর্ণনায় ঠাসা",
+        "occurrences": 1,
+        "reason": "Remove erroneous nasal sign; dictionary https://ovidhan.khichuri.net/ঠাসা/."
+      }
+    ]
+  },
+  "correctedOccurrences": 21,
+  "liveSeoEvidence": "live-checkpoint-183.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 175,
+    "corrected": 131,
+    "reviewedParagraphs": 1507,
+    "remaining": 325,
+    "tracks": {
+      "identity": {
+        "verified": 89,
+        "remaining": 411
+      },
+      "datesAndProvenance": {
+        "verified": 88,
+        "remaining": 412
+      },
+      "sourceAvailability": {
+        "verified": 150,
+        "remaining": 350
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "All narrow field occurrence and corrected-context absence guards passed before mutations. Full manuscript reads and publisher article reads recorded in bounded chunks; paragraph and metadata hashes preserved.",
+  "provenance": "Read columns 205 and 206 completely, eight and seven paragraphs respectively including title caption headings. Thirteen narrow spelling/inflection fixes in oil-gas column; original URL empty, fresh exact title-author query unrelated archive only; preserve all numerical units prices pipeline-geography technical military economic political allegations and period predictions. Eden column eight narrow spelling/finite-verb/case fixes; complete Dainik Bangla publisher article through bio credits author and online 12 October 2022 09:34. Publisher substantially abridges final paragraph; keep longer supplied manuscript and document edition difference through guarded note reconciliation, correcting old overly broad whole-body agreement claim without rewriting frozen history or changing primary metadata. All allegations opinions social scientific historical political assertions names and broader wording preserved, no factual verification claimed. Printed date unknown. Two prior explicit provenance issues and all prior owner wording questions remain unresolved.",
+  "warnings": [
+    "GitHub action v4 Node 20 metadata warning persists; forced Node 24 validation succeeded. Infrastructure action upgrade remains separate."
+  ],
+  "sourceCommit": "7a2393853b1580c9ae8100d2adfe93e22642b154",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "githubCommit": "0f1f35ea278b04974a9991066460c50236b4b197",
+  "deploymentId": "appgdep_6b1c119f34248191a4dd81c7ba781580",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "168548e36f156ef7db2b0e0112fa2289d5b9f17d039b0514afc1bddc0f30f24a",
+  "verifiedAt": "2026-12-11T15:08:19.626409+00:00",
+  "githubValidation": {
+    "runId": 48809635202,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 article routes and images, revisions, security headers, search, feed and anonymous private endpoint denial passed. All twenty-one correction rules / occurrences verified using eleven complete expected live paragraphs; original paragraphs absent."
+}
