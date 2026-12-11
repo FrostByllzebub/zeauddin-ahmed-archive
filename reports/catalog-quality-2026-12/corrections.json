@@ -4645,5 +4645,107 @@
       "occurrences": 1,
       "reason": "Remove erroneous possessive ending before finite passive predicate."
     }
+  ],
+  "2022-09-10-mrityudonder-bidhane-ki-dhorshon-komechhe": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "বেশী",
+      "after": "বেশি",
+      "occurrences": 2,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "পৌরুষত্ব জেগে উঠে",
+      "after": "পৌরুষত্ব জেগে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "সমাজ থেকে রব উঠে",
+      "after": "সমাজ থেকে রব ওঠে",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "যৌন হয়রানীর শিকার",
+      "after": "যৌন হয়রানির শিকার",
+      "occurrences": 1,
+      "reason": "Correct short vowel in harassment noun."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "চাঁদা দাবী করে",
+      "after": "চাঁদা দাবি করে",
+      "occurrences": 1,
+      "reason": "Correct দাবি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "ছাত্র, ছাত্রীরা যৌনতার",
+      "after": "ছাত্র-ছাত্রীরা যৌনতার",
+      "occurrences": 1,
+      "reason": "Use compound hyphen instead of comma splitting subject."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "ভিয়েতনামী মহিলাদের",
+      "after": "ভিয়েতনামি মহিলাদের",
+      "occurrences": 1,
+      "reason": "Correct demonym short final vowel."
+    }
+  ],
+  "2022-09-03-bilkis-banu-osohay-narir-artanad": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "লড়াই করা জন্য",
+      "after": "লড়াই করার জন্য",
+      "occurrences": 1,
+      "reason": "Restore possessive case ending."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "বেশী",
+      "after": "বেশি",
+      "occurrences": 2,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বলে অভিযোগ উঠে",
+      "after": "বলে অভিযোগ ওঠে",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "জনপ্রিয় হয়ে উঠেন",
+      "after": "জনপ্রিয় হয়ে ওঠেন",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বরং বেশীরভাগ সাম্প্রদায়িক",
+      "after": "বরং বেশিরভাগ সাম্প্রদায়িক",
+      "occurrences": 1,
+      "reason": "Correct বেশি compound vowel."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "অনেক বেশী ধর্মান্ধ",
+      "after": "অনেক বেশি ধর্মান্ধ",
+      "occurrences": 1,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "সংঘবদ্ধ হয়ে উঠার",
+      "after": "সংঘবদ্ধ হয়ে ওঠার",
+      "occurrences": 1,
+      "reason": "Correct verbal noun vowel."
+    }
   ]
 }

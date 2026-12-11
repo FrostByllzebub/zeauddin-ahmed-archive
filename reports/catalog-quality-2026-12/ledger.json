@@ -21532,17 +21532,118 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "dcda0606a3176d36f1ef45377d49caa916ad3cdd933409ae6abb7f191df2e6e7"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "216ee7bb8a190f6b532af9f79c046fe369fd1c7dd0a1aea87f94f6a3a4001139"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "10e00cd0944b0d524ec056c392812d0bf3462cbac885543ae9533603d76a2a8e"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "bc30eb339a2bf803d2f919ecf3042e96c0332fb2580644e8e0cbcdab6afce203"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "a62a5d65a27924c658d72fd87f4b14ba214c48894b2e9d0dfe9371d0316eaf3d"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "d2504613851790c6e0837f5622a677e585df0ae18f39f524b7c3b96d639fb82a"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "f3786e84b0003dd7ed6e934d13e3f2b378977a43718577fdfd77eba7dd3b71a5"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "a3ba1cb9a9abd61955e43a04560b3ad2371ee0511087e5068a659141a3adbbd7"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বেশী",
+          "after": "বেশি",
+          "occurrences": 2,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "পৌরুষত্ব জেগে উঠে",
+          "after": "পৌরুষত্ব জেগে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সমাজ থেকে রব উঠে",
+          "after": "সমাজ থেকে রব ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "যৌন হয়রানীর শিকার",
+          "after": "যৌন হয়রানির শিকার",
+          "occurrences": 1,
+          "reason": "Correct short vowel in harassment noun."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "চাঁদা দাবী করে",
+          "after": "চাঁদা দাবি করে",
+          "occurrences": 1,
+          "reason": "Correct দাবি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "ছাত্র, ছাত্রীরা যৌনতার",
+          "after": "ছাত্র-ছাত্রীরা যৌনতার",
+          "occurrences": 1,
+          "reason": "Use compound hyphen instead of comma splitting subject."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "ভিয়েতনামী মহিলাদের",
+          "after": "ভিয়েতনামি মহিলাদের",
+          "occurrences": 1,
+          "reason": "Correct demonym short final vowel."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh exact-title and author web search returned no results. No fresh publisher identity/date verification inferred."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T15:34:10.018Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "4aacb6ed12e9682f4f19ea047ae6c104db0c97a6410e32c4e94b8c2ff421ed95",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight paragraphs, title, caption and headings fully in three bounded chunks. Eight spelling/finite-verb/punctuation occurrences only. Preserve names, quotations, dialect, older forms, descriptions of crimes, historical political legal religious social claims and all numbers. Empty source URL and no matching exact-title search; no fresh source identity or date claimed."
+        ]
       }
     },
     {
@@ -21554,17 +21655,118 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "743f5446c9f98b4bc8408549df2c6b48954747664050f6ed691a86803edb1c30"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "f9e43f984430614a738446fdcf09991c7e5f01f17ed6afa5ef084c3c68720824"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "a37ffff72b206a00187a91d66b39c0fb0ab9d558cee0982ca34f864051a44489"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "30f25a240bd489d1188eb06f94c14e58d3ec8e17e5bc0c1b38e4c6a7118d25a3"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "02cb048756618425fdc4c0305c79a9cc8e580bd5ce2be5d8a17446e662a95714"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "f7271bfdd25255834f2cebbc58cd5d435edf3d7941c7f245a4322a651d4f9fcb"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "b288d707aa0721ce0bc5fd10b5821f49e3083a74a1cb6e9b816ee738b094b3b1"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "1eed8f88d3aa58925748a611d31a374fa0865980f089c775618c050f290f674a"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "লড়াই করা জন্য",
+          "after": "লড়াই করার জন্য",
+          "occurrences": 1,
+          "reason": "Restore possessive case ending."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বেশী",
+          "after": "বেশি",
+          "occurrences": 2,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বলে অভিযোগ উঠে",
+          "after": "বলে অভিযোগ ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "জনপ্রিয় হয়ে উঠেন",
+          "after": "জনপ্রিয় হয়ে ওঠেন",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বরং বেশীরভাগ সাম্প্রদায়িক",
+          "after": "বরং বেশিরভাগ সাম্প্রদায়িক",
+          "occurrences": 1,
+          "reason": "Correct বেশি compound vowel."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "অনেক বেশী ধর্মান্ধ",
+          "after": "অনেক বেশি ধর্মান্ধ",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "সংঘবদ্ধ হয়ে উঠার",
+          "after": "সংঘবদ্ধ হয়ে ওঠার",
+          "occurrences": 1,
+          "reason": "Correct verbal noun vowel."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Empty original URL; fresh exact title query returned unrelated pages, no matching publisher article. No fresh identity/date verification inferred."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T15:34:48.272Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "35871b8eb948be06e71a8e2ed91a218d96ade26077745565476829e66497a4de",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all eight paragraphs fully in three bounded chunks. Eight narrow vowel and case-ending spelling corrections. Preserve all named persons quotations older accepted forms and all political historical legal chronological numerical assertions predictions and arguments. Original source URL empty and fresh title query unrelated; no date or identity verification inferred."
+        ]
       }
     },
     {
