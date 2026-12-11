@@ -1,0 +1,188 @@
+{
+  "version": 177,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-12-03-americar-moddhoborti-nirbachon": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "তিনি পেশীবলে সবকিছুর",
+        "after": "তিনি পেশিবলে সবকিছুর",
+        "occurrences": 1,
+        "reason": "Correct short vowel in পেশি compound."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "কোন অভিযোগ উঠেনি",
+        "after": "কোন অভিযোগ ওঠেনি",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "একটু বেশী নমনীয়",
+        "after": "একটু বেশি নমনীয়",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "আফ্রিকার বেশীরভাগ দেশে",
+        "after": "আফ্রিকার বেশিরভাগ দেশে",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি compound."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "মধ্যবর্তী নির্বাচন বলা হয়েছে থাকে",
+        "after": "মধ্যবর্তী নির্বাচন বলা হয়ে থাকে",
+        "occurrences": 1,
+        "reason": "Remove stray verb inflection."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "অতীতে বেশীরভাগ মধ্যবর্তী",
+        "after": "অতীতে বেশিরভাগ মধ্যবর্তী",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি compound."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "মার্কিন জনগণ মনে হচ্ছে যুদ্ধ",
+        "after": "মার্কিন জনগণ, মনে হচ্ছে, যুদ্ধ",
+        "occurrences": 1,
+        "reason": "Set off parenthetical মনে হচ্ছে with commas; preserve substantive assertion."
+      }
+    ],
+    "2022-12-01-roktokkhoi-shadhinota-songram": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "বিমাতাসুলভ আচরণের",
+        "after": "বিমাতৃসুলভ আচরণের",
+        "occurrences": 1,
+        "reason": "Correct compound spelling; dictionary https://ovidhan.khichuri.net/বিমাতৃসুলভ/."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "সকল আসামীকে মুক্ত",
+        "after": "সকল আসামিকে মুক্ত",
+        "occurrences": 1,
+        "reason": "Correct short vowel in আসামি."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "সাম্প্রদায়িকতার বিরুদ্ধে সোচ্চার ছিলেন: কিন্তু",
+        "after": "সাম্প্রদায়িকতার বিরুদ্ধে সোচ্চার ছিলেন; কিন্তু",
+        "occurrences": 1,
+        "reason": "Use semicolon between contrasting independent clauses."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "জামায়াত-ই- ইসলাম এবং",
+        "after": "জামায়াত-ই-ইসলামী এবং",
+        "occurrences": 1,
+        "reason": "Correct final vowel and stray space in political party name."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "জামায়াত-ই-ইসলাম কল্পনাও",
+        "after": "জামায়াত-ই-ইসলামী কল্পনাও",
+        "occurrences": 1,
+        "reason": "Correct final vowel in political party name."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "এই বিভাজনে স্পষ্ট হয়ে উঠে যে",
+        "after": "এই বিভাজনে স্পষ্ট হয়ে ওঠে যে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "ক্ষমতার অধিকারী হয়ে উঠে।",
+        "after": "ক্ষমতার অধিকারী হয়ে ওঠে।",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "পরিস্থিতি হয়ে উঠে আরও",
+        "after": "পরিস্থিতি হয়ে ওঠে আরও",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "ঘোষণাপত্র পাঠ করেন৷ পরদিন",
+        "after": "ঘোষণাপত্র পাঠ করেন। পরদিন",
+        "occurrences": 1,
+        "reason": "Use Bengali sentence-ending danda consistently."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "ভুট্টো মরিয়া হয়ে উঠেন",
+        "after": "ভুট্টো মরিয়া হয়ে ওঠেন",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "বঙ্গবন্ধু রাজী হননি",
+        "after": "বঙ্গবন্ধু রাজি হননি",
+        "occurrences": 1,
+        "reason": "Correct short vowel in রাজি."
+      }
+    ]
+  },
+  "correctedOccurrences": 18,
+  "liveSeoEvidence": "live-checkpoint-177.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 164,
+    "corrected": 120,
+    "reviewedParagraphs": 1423,
+    "remaining": 336,
+    "tracks": {
+      "identity": {
+        "verified": 86,
+        "remaining": 414
+      },
+      "datesAndProvenance": {
+        "verified": 85,
+        "remaining": 415
+      },
+      "sourceAvailability": {
+        "verified": 147,
+        "remaining": 353
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "All narrow field occurrence and corrected-context absence guards passed before mutations. Complete local article reads recorded with paragraph hashes and title caption heading hashes. No numerical historical religious political or biographical assertions changed.",
+  "provenance": "Read columns 193 and 194 completely, seven and nine paragraphs respectively. Seven corrections in US midterm column, eleven in independence-struggle column. Preserve older forms foreign-name transliterations dialect quotes and all substantive claims. First column has no original URL and exact title-author search no matching publication. Deshkal URL 96736 initially exposed matching headline, but repeated full retrieval on original and alternate host failed, so no fresh full source identity date verification inferred. বিমাতৃসুলভ dictionary spelling corroborated. Two earlier explicit provenance issues and pending owner wording questions remain unresolved.",
+  "warnings": [
+    "GitHub action v4 Node 20 metadata warning persists; forced Node 24 validation succeeded. Infrastructure action upgrade remains separate."
+  ],
+  "sourceCommit": "2f80d0987108e35c384c71de0ef05a412604f80f",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "githubCommit": "330ed80b1a5ac69259d08d9304b055890b142554",
+  "deploymentId": "appgdep_6b1c0894ea38819190793166eb35f654",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "1ba1ae144c3393f98dc160b1625469b9b1bb8e7b12a19162ace7fd38dacba075",
+  "verifiedAt": "2026-12-11T14:29:43.464850+00:00",
+  "githubValidation": {
+    "runId": 48802532196,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 article routes and images, revisions, security headers, search, feed and anonymous private endpoint denial passed. All 18 correction rules / occurrences verified using thirteen complete expected live paragraphs; original paragraphs absent."
+}
