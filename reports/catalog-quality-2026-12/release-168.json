@@ -1,0 +1,136 @@
+{
+  "version": 168,
+  "sourceCommit": "3c1ce79a52153c197a4b7814aec996f1b005041b",
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2023-04-01-amerikar-banking-khate-songkot": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "মনিটরিং থাকে নেই",
+        "after": "মনিটরিং নেই",
+        "occurrences": 1,
+        "reason": "Remove accidental extra verb before negative; publisher also has নেই."
+      }
+    ],
+    "2023-03-25-orokkhito-non-dr-muhammad-yunus": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "সমঝোতার হলে",
+        "after": "সমঝোতা হলে",
+        "occurrences": 1,
+        "reason": "Remove stray possessive ending."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "বড় অংকের অর্থ",
+        "after": "বড় অঙ্কের অর্থ",
+        "occurrences": 1,
+        "reason": "Correct consonant cluster in অঙ্ক."
+      }
+    ],
+    "2023-03-23-muktijuddhe-parashoktigulor-bhumika": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "উজ্জীবিত হয়ে উঠে",
+        "after": "উজ্জীবিত হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "যুক্তরাষ্ট্রমুখী হয়ে উঠে",
+        "after": "যুক্তরাষ্ট্রমুখী হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "অনুকূল মনোভাব গড়ে উঠে",
+        "after": "অনুকূল মনোভাব গড়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "আওয়ামী লীগ বিরোধিতা করতে",
+        "after": "আওয়ামী লীগের বিরোধিতা করতে",
+        "occurrences": 1,
+        "reason": "Restore missing possessive ending."
+      }
+    ],
+    "2023-03-18-adanir-bidyut-niye-bitorko": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "এতে আদানির এক বিলিয়ন ডলার সাশ্রয় করবে",
+        "after": "এতে আদানি এক বিলিয়ন ডলার সাশ্রয় করবে",
+        "occurrences": 1,
+        "reason": "Remove stray possessive ending from subject before finite verb; preserve saving amount and beneficiary."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "গড়ে উঠেনি",
+        "after": "গড়ে ওঠেনি",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "রিক্সা-বেবীট্যাক্সি",
+        "after": "রিকশা-বেবিট্যাক্সি",
+        "occurrences": 1,
+        "reason": "Correct consonant and short vowel in borrowed vehicle names."
+      }
+    ]
+  },
+  "correctedOccurrences": 10,
+  "liveSeoEvidence": "live-checkpoint-168.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 145,
+    "corrected": 101,
+    "reviewedParagraphs": 1270,
+    "remaining": 355,
+    "tracks": {
+      "identity": {
+        "verified": 80,
+        "remaining": 420
+      },
+      "datesAndProvenance": {
+        "verified": 79,
+        "remaining": 421
+      },
+      "sourceAvailability": {
+        "verified": 130,
+        "remaining": 370
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "All field-specific forward/reverse occurrence guards passed before editing. Full build and all 65 tests passed. Primary dates publications slugs and quotations unchanged.",
+  "provenance": "Read columns 167-170 completely (9,9,9,8 paragraphs). Columns 167 and 170 completed; columns 168 and 169 retain owner-dependent সমর্থনযোগ্য হয় and বৈমাত্রীয়সুলভ wording and are not counted as complete. Verified Dainik Bangla 1 April 2023 08:27 title author and complete matching article with edition differences; current direct 403 but web article accessible. Historical Sangbad 18 March 2023 title author and complete main body match column 170; direct current URL redirects to generic opinion category, recorded as documented availability/date limitation. Deshkal column 169 source 403; exact search found no matching column 168 publisher. Proper names older spellings quotes political historical and financial claims preserved. Two earlier explicit date/edition issues remain owner-dependent.",
+  "warnings": [
+    "GitHub reports actions/checkout@v4 and actions/setup-node@v4 use deprecated Node.js 20 metadata; runner forces Node.js 24 and validation succeeded. Action major-version upgrade deferred to infrastructure work."
+  ],
+  "githubCommit": "a1036d5de37bdefa6aadc20e7058e6bc16981dc4",
+  "deploymentId": "appgdep_6b1bf7b619908191a6f5ed8f2ba977ba",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "512d3175a3675abb80944c3a926aeb3baaa727831bf3b821fb0ab205323da224",
+  "smoke": "All 500 article routes/images, catalog/search revisions, security headers, search, feed and anonymous private endpoint denial passed. All ten exact correction rules / occurrences verified live after revision confirmation.",
+  "verifiedAt": "2026-12-11T13:18:37.370926+00:00",
+  "githubValidation": {
+    "runId": 48790402509,
+    "conclusion": "success"
+  }
+}
