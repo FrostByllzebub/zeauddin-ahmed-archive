@@ -1,0 +1,148 @@
+{
+  "version": 172,
+  "sourceCommit": "78ca604866435e194aade6f036c2f3a49822f109",
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2023-01-23-bharateo-bhirte-pareni-ursa-major": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "আর রাজী হয়নি",
+        "after": "আর রাজি হয়নি",
+        "occurrences": 1,
+        "reason": "Correct short vowel in রাজি."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "ভারতের মধ্য প্রতিযোগিতা",
+        "after": "ভারতের মধ্যে প্রতিযোগিতা",
+        "occurrences": 1,
+        "reason": "Restore missing locative vowel."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "গরিব দেশগুলোকেও নাকানিচুবানি খাচ্ছে",
+        "after": "গরিব দেশগুলোও নাকানিচুবানি খাচ্ছে",
+        "occurrences": 1,
+        "reason": "Remove stray object ending from subject; publisher corroborates."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "বাংলাদেশ আমেরিকার স্বার্থবিরোধী কোন কাজ করছি",
+        "after": "বাংলাদেশ আমেরিকার স্বার্থবিরোধী কোন কাজ করছে",
+        "occurrences": 1,
+        "reason": "Restore third-person verb ending matching Bangladesh; publisher corroborates."
+      }
+    ],
+    "2023-01-21-nirbachon-komishoner-bishshoyjoggyota": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "থাকার অভিযোগ উঠে।",
+        "after": "থাকার অভিযোগ ওঠে।",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "কাস্টিং বেশী দেখাবেই",
+        "after": "কাস্টিং বেশি দেখাবেই",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "খুব বেশী উদ্গ্রীব",
+        "after": "খুব বেশি উদ্গ্রীব",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "ভূমিকা খুব বেশী অনুভূত",
+        "after": "ভূমিকা খুব বেশি অনুভূত",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "সংশ্লিষ্ট সাংসদের নিয়ে সরকার",
+        "after": "সংশ্লিষ্ট সাংসদদের নিয়ে সরকার",
+        "occurrences": 1,
+        "reason": "Restore missing plural consonant before নিয়ে."
+      }
+    ],
+    "2023-01-14-rashiar-jahaj-ferot-dewar-siddhanto": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "তালেবান সৃষ্ট করেছিল",
+        "after": "তালেবান সৃষ্টি করেছিল",
+        "occurrences": 1,
+        "reason": "Restore missing vowel in verbal noun creation."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "রেষারেষি করে টিকা যাবে না",
+        "after": "রেষারেষি করে টিকে যাবে না",
+        "occurrences": 1,
+        "reason": "Correct vowel in survive/stay construction."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "আমেরিকা দায়ী করছেন",
+        "after": "আমেরিকাকে দায়ী করছেন",
+        "occurrences": 1,
+        "reason": "Restore missing object case ending."
+      }
+    ]
+  },
+  "correctedOccurrences": 12,
+  "liveSeoEvidence": "live-checkpoint-172.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 156,
+    "corrected": 112,
+    "reviewedParagraphs": 1357,
+    "remaining": 344,
+    "tracks": {
+      "identity": {
+        "verified": 83,
+        "remaining": 417
+      },
+      "datesAndProvenance": {
+        "verified": 82,
+        "remaining": 418
+      },
+      "sourceAvailability": {
+        "verified": 143,
+        "remaining": 357
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "All field-specific occurrence guards passed. Full build and all 65 tests passed. Dates publications slugs quotations and factual claims unchanged. Complete-paragraph live comparisons avoid substring prefix false positives.",
+  "provenance": "Read columns 181-183 completely (7,7,8 paragraphs); all completed. Dainik Bangla 181 publisher kicker plus headline match combined local title; author online 23 January 2023 10:49 and complete corresponding main body through bio checked, note upgraded from opening-only evidence through guarded reconciliation. Printed date unknown. Exact original sources for 182 and 183 not recovered. Column 183 shares material with later 181 but has distinct full narrative and date, so no consolidation or source inference. Preserved constitutional article numbers historical assertions sanctions and port claims all names and dates. Official former-president roster attests হোসেন মোহাম্মদ এরশাদ and published sources attest টি এন সেশন; retain both. Two earlier explicit edition/date issues and all owner-dependent wording questions remain open.",
+  "warnings": [
+    "GitHub reports actions/checkout@v4 and actions/setup-node@v4 use deprecated Node.js 20 metadata; runner forces Node.js 24 and validation succeeded. Action major-version upgrade deferred to infrastructure work."
+  ],
+  "githubCommit": "300ea3e32cea2536276d4ebaf4b46dd48684c11c",
+  "deploymentId": "appgdep_6b1bff5d69b88191921a4eafd9067c57",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "d74bd425592bb433612f328dc853bcdf6e02f9ce4f495a7d6e44b4d1ad1b56d0",
+  "smoke": "All 500 article routes/images, catalog/search revisions, security headers, search, feed and anonymous private endpoint denial passed. All twelve correction rules / occurrences verified by matching complete expected live paragraphs and rejecting original paragraphs.",
+  "verifiedAt": "2026-12-11T13:51:20.592521+00:00",
+  "githubValidation": {
+    "runId": 48795817089,
+    "conclusion": "success"
+  }
+}
