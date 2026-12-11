@@ -23304,17 +23304,171 @@
       "paragraphCount": 9,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "d75e65c3e9f3705737c5982022524d6008fe1c7c5ce366f724a1a09049442825"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "76dfb5388b75012898e8225a54cd4060d84cc80165be7f550480621503ddd3c9"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "d0bc585ea9ec6bc52d167baf33be09214861b0a58a718a517d3f135abeb5ed16"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "8b12add538922dcb482b6f5fa4191bcfe9d2ae50d83dbaaca7dc805771060da1"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "fbb9e1f818f9d5e28c27cb6d419c50fe0f9a0136e12cb5faec05173584f8a50e"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "700e29ae65becee7705e65f8d499472dfe6d557e810b9d1fa6b8850e43b61e19"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "350dbb876a6f54de238f57324ff43df05a5ef9b5cd81b97e1e58c6e295d4beae"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "a5df788103bb2d10849e6e7cad86dcb142b81237bd49931e310999a7c0b4cecb"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "6acdfafd9da3e5dea2f74a1716ad22baa31b00be8d9cdfd8e24dd050be9fdb9b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "নভিন জিন্দাল",
+          "after": "নবীন জিন্দাল",
+          "occurrences": 2,
+          "reason": "Correct vowel/finite form or narrow public-name spelling; সুগন্ধি denotes perfume noun, সুগন্ধী adjective preserved elsewhere."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "সমাজে কমবেশী লক্ষ্য",
+          "after": "সমাজে কমবেশি লক্ষ্য",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite form or narrow public-name spelling; সুগন্ধি denotes perfume noun, সুগন্ধী adjective preserved elsewhere."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "পরিচয় ফুটে উঠে",
+          "after": "পরিচয় ফুটে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite form or narrow public-name spelling; সুগন্ধি denotes perfume noun, সুগন্ধী adjective preserved elsewhere."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "তারা জাতির কাছে হয়ে উঠেন",
+          "after": "তারা জাতির কাছে হয়ে ওঠেন",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite form or narrow public-name spelling; সুগন্ধি denotes perfume noun, সুগন্ধী adjective preserved elsewhere."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সম্মতিতে গড়ে উঠা কংগ্রেসকে",
+          "after": "সম্মতিতে গড়ে ওঠা কংগ্রেসকে",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite form or narrow public-name spelling; সুগন্ধি denotes perfume noun, সুগন্ধী adjective preserved elsewhere."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "আবাসভূমির দাবীদার",
+          "after": "আবাসভূমির দাবিদার",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite form or narrow public-name spelling; সুগন্ধি denotes perfume noun, সুগন্ধী adjective preserved elsewhere."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বেশী দিন ক্ষমতায়",
+          "after": "বেশি দিন ক্ষমতায়",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite form or narrow public-name spelling; সুগন্ধি denotes perfume noun, সুগন্ধী adjective preserved elsewhere."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "সহিষ্ণু হয়ে উঠে না",
+          "after": "সহিষ্ণু হয়ে ওঠে না",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite form or narrow public-name spelling; সুগন্ধি denotes perfume noun, সুগন্ধী adjective preserved elsewhere."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "কারো দাবী না থাকা",
+          "after": "কারো দাবি না থাকা",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite form or narrow public-name spelling; সুগন্ধি denotes perfume noun, সুগন্ধী adjective preserved elsewhere."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "ধর্মের কথা বেশী বলে",
+          "after": "ধর্মের কথা বেশি বলে",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite form or narrow public-name spelling; সুগন্ধি denotes perfume noun, সুগন্ধী adjective preserved elsewhere."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "হালাল সুগন্ধীর বিজ্ঞপ্তিতে",
+          "after": "হালাল সুগন্ধির বিজ্ঞপ্তিতে",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite form or narrow public-name spelling; সুগন্ধি denotes perfume noun, সুগন্ধী adjective preserved elsewhere."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "ফ্রান্স খুব বেশী গুরুত্ব",
+          "after": "ফ্রান্স খুব বেশি গুরুত্ব",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite form or narrow public-name spelling; সুগন্ধি denotes perfume noun, সুগন্ধী adjective preserved elsewhere."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "কয়েক গুণ বেশী",
+          "after": "কয়েক গুণ বেশি",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite form or narrow public-name spelling; সুগন্ধি denotes perfume noun, সুগন্ধী adjective preserved elsewhere."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "তাড়াতে পারলে খুশী হয়",
+          "after": "তাড়াতে পারলে খুশি হয়",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite form or narrow public-name spelling; সুগন্ধি denotes perfume noun, সুগন্ধী adjective preserved elsewhere."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty, exact-title author query no matching publisher page. Name নবীন জিন্দাল for same BJP media role/event attested contemporary https://www.shyamalsylhet.net/news/104043 and Daily Inqilab 9 June2022 article492243. Perfume noun সুগন্ধি versus adjective সুগন্ধী attested https://ovidhan.khichuri.net/সু/. These spelling references do not verify publication date/identity."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T16:19:08.279Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "e84950ae3008d73ef9f9fb6f95d59ef21921f05e7fbb192ed2e76c8ac11041c9",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all nine paragraphs title caption headings fully in three bounded chunks. Fifteen narrow vowel/finite/name spelling occurrences, including same BJP media-role name নবীন জিন্দাল attested contemporary reporting and perfume noun সুগন্ধি, dictionary distinguishes long-vowel adjective. Preserve all religious quotations/honorifics names older forms নবীজী হযরত আলেকজাণ্ডার মোঘল যুগিয়েছেন, political historical demographic theological legal assertions numbers dates and arguments. Keep paragraph7/8 split and author vocabulary বিজ্ঞপ্তি, no semantic replacement by বিজ্ঞাপন. No factual or religious adjudication. Empty source URL, no fresh matching title query; historical note not fresh date/identity evidence."
+        ]
       }
     },
     {
@@ -23324,19 +23478,142 @@
       "url": "https://zeauddinahmed.com/articles/2022-06-16-prostabito-bcs-bishwobidyaloy",
       "baselineTextSha256": "19f9f870d93727ecfefc30f0f05ce5e6476564020dbb7316370ff20c152143f2",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "2b4b22f03fd3e614f4e22848e276ee063e592bfe624fb8e9c94b4eea3235d01b"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "f32e3bbafcb2c9b956990c284480e70a61d0248eaf956965eae7c95b2b4f5e77"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "85da49c66cdbaedcfd59d2bbb1a837d650e7da7b1958021d81510187c595bca2"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "1ae9531c031566335e705605453636af74d7968fadcfbe84f9e6f4170d603c7c"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "c6e4bfa5f9609db641df957dedcb65f374af1eec8b355b0518ced058c24a3794"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "88788ef23378f4700f21f05af6277094bb4785929c75a1cc383249bf8daba47c"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "9b167511eeab3dd14e053a26ee72bbcaa7c6cc4b0172bff92bed799214b8c25d"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "81d219fbe8850dc7ec50dceeb6551447dde06d5ca6cc41d8c336a83b3be39e97"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "দেওয়া হয়ে উঠেনি",
+          "after": "দেওয়া হয়ে ওঠেনি",
+          "occurrences": 1,
+          "reason": "Correct vowel/consonant spelling or redundant sentence stop after question mark; preserve quoted words."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "ভাতাদি কিছুটা বেশী",
+          "after": "ভাতাদি কিছুটা বেশি",
+          "occurrences": 1,
+          "reason": "Correct vowel/consonant spelling or redundant sentence stop after question mark; preserve quoted words."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "‘কেমন লাগছে?’।",
+          "after": "‘কেমন লাগছে?’",
+          "occurrences": 1,
+          "reason": "Correct vowel/consonant spelling or redundant sentence stop after question mark; preserve quoted words."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "বিএসএস ক্যাডারধারীদের",
+          "after": "বিসিএস ক্যাডারধারীদের",
+          "occurrences": 1,
+          "reason": "Correct vowel/consonant spelling or redundant sentence stop after question mark; preserve quoted words."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "পোস্ট-গ্রাজুয়েশন ডিগ্রী অর্জন",
+          "after": "পোস্ট-গ্রাজুয়েশন ডিগ্রি অর্জন",
+          "occurrences": 1,
+          "reason": "Correct ডিগ্রি vowel in unique context; preserve already correct occurrence during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "পোস্ট গ্রাজুয়েশন ডিগ্রী ছাড়া",
+          "after": "পোস্ট গ্রাজুয়েশন ডিগ্রি ছাড়া",
+          "occurrences": 1,
+          "reason": "Correct ডিগ্রি vowel in unique context; preserve already correct occurrence during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "ক্ষমতা কমবেশী সব মানুষকে",
+          "after": "ক্ষমতা কমবেশি সব মানুষকে",
+          "occurrences": 1,
+          "reason": "Correct vowel/consonant spelling or redundant sentence stop after question mark; preserve quoted words."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T16:20:10.866997+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/81484",
+        "title": "প্রস্তাবিত বিসিএস বিশ্ববিদ্যালয়",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১৬ জুন ২০২২, ১৫:০৯",
+        "scope": "Read complete Deshkal main article through author bio, lines12–25. Matching title author and original online date. Publisher abridges supplied manuscript, especially local paragraphs2–3 bank/administration details, some paragraph5 quotations/context and paragraphs6–7 professional/cadre analysis. Retain longer supplied version, do not import editorial omissions or publisher typo রুহল. Printed date unknown; direct HTTP not measured."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T16:20:10.866997+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/81484",
+        "title": "প্রস্তাবিত বিসিএস বিশ্ববিদ্যালয়",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১৬ জুন ২০২২, ১৫:০৯",
+        "scope": "Read complete Deshkal main article through author bio, lines12–25. Matching title author and original online date. Publisher abridges supplied manuscript, especially local paragraphs2–3 bank/administration details, some paragraph5 quotations/context and paragraphs6–7 professional/cadre analysis. Retain longer supplied version, do not import editorial omissions or publisher typo রুহল. Printed date unknown; direct HTTP not measured."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T16:20:10.866997+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/81484",
+        "title": "প্রস্তাবিত বিসিএস বিশ্ববিদ্যালয়",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১৬ জুন ২০২২, ১৫:০৯",
+        "scope": "Read complete Deshkal main article through author bio, lines12–25. Matching title author and original online date. Publisher abridges supplied manuscript, especially local paragraphs2–3 bank/administration details, some paragraph5 quotations/context and paragraphs6–7 professional/cadre analysis. Retain longer supplied version, do not import editorial omissions or publisher typo রুহল. Printed date unknown; direct HTTP not measured."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T16:20:11.217Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "9ade725187a95c68a6a4c473dfc53293a74cbecdd721a72688d2f91d21f0763c",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all eight local paragraphs fully in three bounded chunks; read complete publisher main text and author bio. Seven narrow vowel/acronym/punctuation occurrences. Preserve owner-known family/colleague names and quoted wording, remove only redundant danda after question mark. Preserve অঘা চাকুরী রাউণ্ড ধর্ণা লিখার and other older variants, all administrative political numerical historical legal and professional assertions. Publisher matches identity and online date16June2022 15:09 but substantially abridges several manuscript sections; retain longer original and document edition difference via protected provenance overlay. Printed date unknown.",
+          "Initial build correctly rejected broad reverse restoration of ডিগ্রি against one already-correct occurrence. Narrowed two corrected contexts; final reviewed text unchanged and all guards retained."
+        ]
       }
     },
     {

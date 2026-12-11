@@ -791,6 +791,29 @@
           "scope": "Read complete publisher main article through author bio using filtered bounded ranges. Matching first six manuscript paragraphs with normal editing; seventh publisher paragraph substantially abridges the longer manuscript. Preserve longer local version and explicitly document edition difference rather than claiming exact whole-body agreement. Author title and online date agree. Publisher contains spelling ঠাঁসা too, dictionary supports ঠাসা correction. All allegations opinions scientific/social assertions names figures and quoted wording left as supplied, no factual verification claimed. Printed date unknown; direct HTTP not measured."
         }
       }
+    },
+    "2022-06-16-prostabito-bcs-bishwobidyaloy": {
+      "before": {
+        "authorNote": "Exact-title Facebook-profile search for ‘প্রস্তাবিত বিসিএস বিশ্ববিদ্যালয়’ returned no result. A shorter search for ‘বিসিএস বিশ্ববিদ্যালয়’ exposed an unrelated Bitu post titled ‘মেধার চাকুরী’, not this catalog record. No article-body, publication metadata, or original URL was inferred; this record remains unresolved.",
+        "publishedAt": "2022-06-16",
+        "publication": "সাম্প্রতিক দেশকাল",
+        "section": "মতামত",
+        "originalUrl": "https://www.shampratikdeshkal.com/opinion/81484"
+      },
+      "after": {
+        "authorNote": "Fresh audit read the complete Sampratik Deshkal publisher article through the author bio. It credits জিয়াউদ্দীন আহমেদ and displays original online publication 16 June 2022 at 15:09 under প্রস্তাবিত বিসিএস বিশ্ববিদ্যালয়. The publisher substantially abridges the longer supplied manuscript, including banking/administration anecdotes and later professional/cadre analysis; the archive retains that supplied version and its names and claims. The earlier Facebook-search note is preserved in frozen history. Existing primary online date, publication, section and URL are unchanged; printed-edition date is unknown."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-11T16:20:10.866997+00:00",
+          "url": "https://www.shampratikdeshkal.com/opinion/81484",
+          "title": "প্রস্তাবিত বিসিএস বিশ্ববিদ্যালয়",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "displayDate": "১৬ জুন ২০২২, ১৫:০৯",
+          "scope": "Read complete Deshkal main article through author bio, lines12–25. Matching title author and original online date. Publisher abridges supplied manuscript, especially local paragraphs2–3 bank/administration details, some paragraph5 quotations/context and paragraphs6–7 professional/cadre analysis. Retain longer supplied version, do not import editorial omissions or publisher typo রুহল. Printed date unknown; direct HTTP not measured."
+        }
+      }
     }
   }
 }
