@@ -9751,19 +9751,117 @@
       "url": "https://zeauddinahmed.com/articles/2024-11-27-bangladesh-bank-officers-welfare-council-nirbachon",
       "baselineTextSha256": "a60cc46c1bd69f22bd291766c0840199941e76d105c3403b05bbf1e3f5df0f5a",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "57b802436b55c0473af2e9b371e13937fa8b743460bc405f31efb9b89f86581e"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "5f2d25f1cd7a5469a7f9a9c432e3d1711d63f9007dfe9bec3452ca93682e618d"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "618d7fbfe91c5ea18bacb795a2aa13aad1cca4169842b2dee8719a2e3355c6ec"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "4d9017006a5d4e42268650d6047049927e81cd8427998bd2663fe2eeaaa4b614"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "69f726bdbe89ff6da6dbd0782e68458906a7acb9a909b2e6da5bbcbd38f77b38"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "2659d6cd6fd371d45730cd3735514cd9cd2c31a37625f805dbfba2cd724eb78c"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "6755c6c1793299e6d01c04ba3ba5a25e0adce3a326953666cddd658be4d523ca"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "82bdf48fbd46bf03e62cff739428fa809d63e4eefdd776efa0edb6489cdef5be"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "বিএনপি’র",
+          "after": "বিএনপির",
+          "occurrences": 1,
+          "reason": "Remove unnecessary apostrophe before possessive suffix."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বিএনপি’র",
+          "after": "বিএনপির",
+          "occurrences": 1,
+          "reason": "Remove unnecessary apostrophe before possessive suffix."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "সম্প্রতি গঠিত হওয়ার এই দল সম্পর্কে",
+          "after": "সম্প্রতি গঠিত হওয়ায় এই দল সম্পর্কে",
+          "occurrences": 1,
+          "reason": "Correct mistyped causal ending."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "শুনে শুদ্ধ অভিযান চালানোর",
+          "after": "শুনে শুদ্ধি অভিযান চালানোর",
+          "occurrences": 1,
+          "reason": "Restore missing vowel sign in শুদ্ধি অভিযান, also used later in paragraph."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "provenanceEvidence": {
+        "url": "https://bn.viewsbangladesh.com/ignorance-is-the-root-to-problem/",
+        "publisherTitle": "অজ্ঞতাই সমস্যার সূতিকাগার",
+        "publisherKicker": "বাংলাদেশ ব্যাংক অফিসার্স ওয়েলফেয়ার কাউন্সিল নির্বাচন",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2024-11-27T10:50:19.661Z",
+        "method": "Full matching publisher extraction read via web tool; reported older crawl. Catalog combines subject/kicker and headline, retained.",
+        "unknowns": [
+          "Printed edition date not established.",
+          "Current direct HTTP availability not checked."
+        ],
+        "reviewedAt": "2026-12-11T10:38:16.987866+00:00",
+        "publisher": "Views Bangladesh",
+        "catalogDate": "2024-11-27",
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:38:16.987866+00:00",
+        "url": "https://bn.viewsbangladesh.com/ignorance-is-the-root-to-problem/",
+        "outcome": "Full matching publisher extraction available with older crawl; direct current availability not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:38:17.378Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0f13d5bdd5be66e3a065a4cb92d3057b17ef9bfe973a8b1ef0566fe67fdc456b",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eight paragraphs during preceding continuation with durable evidence. Corrected two possessive apostrophes, causal ending and missing vowel in purification term only. Preserved names, recollections, numbers, quotes and accepted variants."
+        ]
       }
     },
     {
@@ -9773,19 +9871,98 @@
       "url": "https://zeauddinahmed.com/articles/2024-11-16-bangladeshe-onushrito-gonotontroer-shorup",
       "baselineTextSha256": "13b7bb634ea9fc964b7d29cf066e6709662f9ef11775f2d27f6ab29e2f6e59aa",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "00e7df3299e41734726d23179be5fed5e1068eb5530802a5bdd1701a0d9418f6"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "00e3958989b918757001bcf511a27039f4e32d636db0b41af98a52442fd425ef"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "65b131d41682c9172bbd2d75fd1d15c2a528c7dc8864fd535163e65165b86e36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "bff57fa8579114da2cf9b7b82bb2fe3a5026e8cd435a53ee4cc16b75c86e84ca"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "b20458e92d00cc5a93b2cfad0506feac837769c5069fe81e7ee1cc768a979a5d"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "463c00f6617a9dea9a374f4c7408ce4798a6ce3898873b232d268505cebbddbb"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "a8b307b0c03cf4f46842896e2a560e8993dd6b4585544507519b1b7d13c05604"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "511cb589eb5d3e4ae90ec2b789e4f8ff2bc6cbb676ea7ee26a3f671abff57bf8"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "294165c274aad46dd74b338daa57a065e52b39ce431100ae70577d6e5117c641"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "পাঁচ বছরে মেয়াদে",
+          "after": "পাঁচ বছরের মেয়াদে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive র before মেয়াদে; preserve duration."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T10:38:52.925417+00:00",
+        "url": "https://viewsbangladesh.com/bn/the-democracy-practiced-in-bangladesh/",
+        "method": "Full matching publisher page read with title, byline, timestamp and distinctive body; web tool reports current crawl. Publisher errors not imported.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "বাংলাদেশে অনুসৃত গণতন্ত্রের স্বরূপ",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2024-11-16T06:22:15.417Z",
+        "catalogDate": "2024-11-16",
+        "unknowns": [
+          "Printed edition date not established."
+        ],
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:38:52.925417+00:00",
+        "url": "https://viewsbangladesh.com/bn/the-democracy-practiced-in-bangladesh/",
+        "outcome": "Matching full publisher page retrieved with current crawl."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:38:53.465Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "10553a4f7308b2dba350bd6aaded31289527ac3218f75b85108390243e361953",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs. Restored one missing possessive ending only. Preserved original paragraph boundaries, quotations, names, accepted spellings, political arguments and numerical claims."
+        ]
       }
     },
     {
@@ -9795,19 +9972,68 @@
       "url": "https://zeauddinahmed.com/articles/2024-11-02-modhyoprachyo-shongkot",
       "baselineTextSha256": "b6f2bcda2ee04d31ccd7c67313efc31ee309504661ebb3ab74ac372414913677",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "প্রতিশোধমূলক হামলা চালানো কথা বলেছেন",
+          "after": "প্রতিশোধমূলক হামলা চালানোর কথা বলেছেন",
+          "occurrences": 1,
+          "reason": "Restore missing possessive র before কথা; preserve attributed statement."
+        }
+      ],
+      "unresolved": [
+        {
+          "field": "body.0.paragraphs.9",
+          "text": "পাল্টা পদক্ষেপ গ্রহণের কথা না বলেননি",
+          "question": "Was বলেননি intended without preceding না?",
+          "owner": "archive owner",
+          "status": "awaiting-owner-confirmation"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "text": "ইসরায়েল কিছুদিন অপেক্ষা ২৬ তারিখেই",
+          "question": "Restore missing করে after অপেক্ষা?",
+          "owner": "archive owner",
+          "status": "awaiting-owner-confirmation"
+        }
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T10:39:42.348292+00:00",
+        "paragraphsRead": 10,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read title, caption and all ten paragraphs. One clear suffix correction; two wording uncertainties await owner confirmation. All names, figures, quotes and military claims preserved."
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T10:39:42.348292+00:00",
+        "url": "https://bn.viewsbangladesh.com/attacks-on-irans-oil-facilities-could-trigger-global-economic-shock/",
+        "method": "Full matching secondary publisher page read; title, author, timestamp and body checked. Both queried defects also present at publisher.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "ইরানের তেল স্থাপনায় হামলা হলে বিশ্ব অর্থনৈতিক সংকটে পড়বে",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2024-11-03T08:10:39.253Z",
+        "catalogDate": "2024-11-02",
+        "unknowns": [
+          "Primary Sangbad URL/date not independently verified.",
+          "Printed edition date not established."
+        ],
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:39:42.348292+00:00",
+        "url": "https://bn.viewsbangladesh.com/attacks-on-irans-oil-facilities-could-trigger-global-economic-shock/",
+        "outcome": "Full matching secondary publisher page available; primary original URL not recovered."
       }
     },
     {

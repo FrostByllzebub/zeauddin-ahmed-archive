@@ -1059,5 +1059,53 @@
       "occurrences": 1,
       "reason": "Remove stray possessive র before করার."
     }
+  ],
+  "2024-11-27-bangladesh-bank-officers-welfare-council-nirbachon": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "বিএনপি’র",
+      "after": "বিএনপির",
+      "occurrences": 1,
+      "reason": "Remove unnecessary apostrophe before possessive suffix."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "বিএনপি’র",
+      "after": "বিএনপির",
+      "occurrences": 1,
+      "reason": "Remove unnecessary apostrophe before possessive suffix."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "সম্প্রতি গঠিত হওয়ার এই দল সম্পর্কে",
+      "after": "সম্প্রতি গঠিত হওয়ায় এই দল সম্পর্কে",
+      "occurrences": 1,
+      "reason": "Correct mistyped causal ending."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "শুনে শুদ্ধ অভিযান চালানোর",
+      "after": "শুনে শুদ্ধি অভিযান চালানোর",
+      "occurrences": 1,
+      "reason": "Restore missing vowel sign in শুদ্ধি অভিযান, also used later in paragraph."
+    }
+  ],
+  "2024-11-16-bangladeshe-onushrito-gonotontroer-shorup": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "পাঁচ বছরে মেয়াদে",
+      "after": "পাঁচ বছরের মেয়াদে",
+      "occurrences": 1,
+      "reason": "Restore missing possessive র before মেয়াদে; preserve duration."
+    }
+  ],
+  "2024-11-02-modhyoprachyo-shongkot": [
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "প্রতিশোধমূলক হামলা চালানো কথা বলেছেন",
+      "after": "প্রতিশোধমূলক হামলা চালানোর কথা বলেছেন",
+      "occurrences": 1,
+      "reason": "Restore missing possessive র before কথা; preserve attributed statement."
+    }
   ]
 }
