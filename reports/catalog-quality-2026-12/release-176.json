@@ -1,0 +1,160 @@
+{
+  "version": 176,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-12-17-tottabodhoyok-sorkar-niye-bitorko": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "দলের প্রতি বেশী অনুগত",
+        "after": "দলের প্রতি বেশি অনুগত",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "জামায়াতে ইসলামের সহায়তা",
+        "after": "জামায়াতে ইসলামীর সহায়তা",
+        "occurrences": 1,
+        "reason": "Restore final vowel in political party name before possessive."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "আওয়ামী লীগ এবং জামায়াতে ইসলাম।",
+        "after": "আওয়ামী লীগ এবং জামায়াতে ইসলামী।",
+        "occurrences": 1,
+        "reason": "Restore final vowel in political party name."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "অবসরপ্রাপ্ত প্রধান বিচারপতি তত্ত্বাবধায়ক সরকারব্যবস্থায়",
+        "after": "অবসরপ্রাপ্ত প্রধান বিচারপতির তত্ত্বাবধায়ক সরকারব্যবস্থায়",
+        "occurrences": 1,
+        "reason": "Restore missing possessive consonant."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "সরকারব্যবস্থা বাতিল করে উচ্চ আদালতের রায়ের পর",
+        "after": "সরকারব্যবস্থা বাতিল করার উচ্চ আদালতের রায়ের পর",
+        "occurrences": 1,
+        "reason": "Correct verbal noun ending before রায়ের."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "অনির্বাচিত টেকনোক্রেট হিসেবে",
+        "after": "অনির্বাচিত টেকনোক্র্যাট হিসেবে",
+        "occurrences": 1,
+        "reason": "Correct loanword vowel."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "বিএনপি’র চেয়ে বেশী চাইবে",
+        "after": "বিএনপি’র চেয়ে বেশি চাইবে",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      }
+    ],
+    "2022-12-10-islami-bank-niye-shorogol": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "ব্যাংক ইসলামি ব্যাংক থেকে",
+        "after": "ব্যাংক ইসলামী ব্যাংক থেকে",
+        "occurrences": 1,
+        "reason": "Use institution proper name consistently."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "দল জামায়াতে ইসলামের নিয়ন্ত্রিত",
+        "after": "দল জামায়াতে ইসলামীর নিয়ন্ত্রিত",
+        "occurrences": 1,
+        "reason": "Restore final vowel in named political party."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "ব্যাংকটির উপর জামায়াতে ইসলামের কর্তৃত্ব",
+        "after": "ব্যাংকটির উপর জামায়াতে ইসলামীর কর্তৃত্ব",
+        "occurrences": 1,
+        "reason": "Restore final vowel in named political party."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "হলে জামায়াতে ইসলামের সাথে",
+        "after": "হলে জামায়াতে ইসলামীর সাথে",
+        "occurrences": 1,
+        "reason": "Restore final vowel in named political party."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "পরিবর্তন হওয়ার পূর্ব ২০১১",
+        "after": "পরিবর্তন হওয়ার পূর্বে ২০১১",
+        "occurrences": 1,
+        "reason": "Restore locative vowel in পূর্বে."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "কোন একটি গ্রুপকে বেশী ঋণ",
+        "after": "কোন একটি গ্রুপকে বেশি ঋণ",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "কোটি টাকারও বেশী হয়েছে",
+        "after": "কোটি টাকারও বেশি হয়েছে",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      }
+    ]
+  },
+  "correctedOccurrences": 14,
+  "liveSeoEvidence": "live-checkpoint-176.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 162,
+    "corrected": 118,
+    "reviewedParagraphs": 1407,
+    "remaining": 338,
+    "tracks": {
+      "identity": {
+        "verified": 86,
+        "remaining": 414
+      },
+      "datesAndProvenance": {
+        "verified": 85,
+        "remaining": 415
+      },
+      "sourceAvailability": {
+        "verified": 147,
+        "remaining": 353
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "All final narrow occurrence and absence guards passed. Initial generic party-name guard found its corrected spelling already present elsewhere in the same paragraph and stopped before any file mutation; replaced with three unique context guards. No weakened validation and no faulty intermediate release. Final two paragraphs of 191 reread bounded after combined output truncation. First supported packaging helper terminated explicitly requesting expired source credential renewal before mutation. Renewed same-project credential in session memory only and restarted terminally failed helper; successful source push packaging and deployment verified.",
+  "provenance": "Read columns 191 and 192 completely, nine paragraphs each, titles captions and headings. Seven narrow spelling/inflection corrections per article. Preserve constitutional legal historical political and financial assertions, numbers dates names accepted older spellings quotations and dialect. Both original URL fields empty; exact title-author searches returned only unrelated sources. No identity date or source verification inferred. Two earlier explicit provenance issues and prior owner wording questions remain unresolved.",
+  "warnings": [
+    "GitHub action v4 Node 20 metadata warning persists; forced Node 24 validation succeeded. Infrastructure action upgrade remains separate."
+  ],
+  "sourceCommit": "b1eb949355dadda9ea96a2e2ee3f469dd0c292ea",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "githubCommit": "e625d8c5d63d27e8dd7a9a550260c7898898de94",
+  "deploymentId": "appgdep_6b1c072e7390819187b372b49e064c59",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "7e17f4ab4347ba3b684941125c45c11989620a61cfeea8bd4b6082fd7d722b9f",
+  "verifiedAt": "2026-12-11T14:23:48.133854+00:00",
+  "githubValidation": {
+    "runId": 48801381940,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 article routes and images, revisions, security headers, search, feed and anonymous private endpoint denial passed. All 14 correction rules / occurrences verified using nine complete expected live paragraphs; original paragraphs absent."
+}
