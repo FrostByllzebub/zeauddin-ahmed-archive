@@ -10640,19 +10640,150 @@
       "url": "https://zeauddinahmed.com/articles/2024-08-31-smoronkaler-bhayaboh-bonna",
       "baselineTextSha256": "dca4ab6344f3a120983aded8d8f7b52f92662b456afed2cfb17b981f648a0b67",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "bfdd1e463c5866d64522b115e13c6d5c8ae7809dddcd7905e1a3232cf24e2a16"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "eaa57b0d7763cb2c51c53436750cb286808b17e70b5882f369096fcf11e69295"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "a36fc94f4673a1d7635552739c3e0bc4c5e26fa67ba5ae2d874576778cab653a"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "cbce47e18f08691d9fc1190dd415d36dcea09548259e4d6e930a49b26f5f5b6e"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "2b917a8ecbf3fb4636772739ea059b2df2c7aef2ac02d5b4dd35e34ff4d0725e"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "d83400e794bd3b8170834887b836837417f32fc9bc45fbe46fe746488c48957a"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "27426cf46e8e783b244f3ccef7f342d9ae5e8bdc6140ea30db1534a7b2e25642"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "4b834aecf1fe3264d814483b09c3caf81ea3be09d3b774a008ca863126666859"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "e547550c4ff0e8b98b140a886d63dd8311a18bca2a326eaad03f1cb94381c5b3"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "16542be2df034c1497062147186e7c2fd0b0ed885367a270197c3e50592b71f7"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "গাছের ডাল, টিনের ছাল",
+          "after": "গাছের ডাল, টিনের চাল",
+          "occurrences": 1,
+          "reason": "Correct roof spelling, not bark."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "সবাই সেখানে জড় হয়েছে",
+          "after": "সবাই সেখানে জড়ো হয়েছে",
+          "occurrences": 1,
+          "reason": "Restore missing vowel in gathering verb."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "ময়মনসিংহের অচ্যুত সেই যৌনকর্মীরাই",
+          "after": "ময়মনসিংহের অচ্ছুত সেই যৌনকর্মীরাই",
+          "occurrences": 1,
+          "reason": "Correct spelling of untouchable; not proper-name অচ্যুত."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "আরও শক্ত করে ধরেছ;",
+          "after": "আরও শক্ত করে ধরেছে;",
+          "occurrences": 1,
+          "reason": "Restore missing third-person verb ending."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "অকুতোভয় ছাত্র-যুবকের দিয়ে",
+          "after": "অকুতোভয় ছাত্র-যুবকদের দিয়ে",
+          "occurrences": 1,
+          "reason": "Restore plural possessive ending before দিয়ে, referring to যারা."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "provenanceEvidence": {
+        "url": "https://bn.viewsbangladesh.com/bodies-set-adrift-due-to-lack-of-dry-burial-grounds/",
+        "publisherTitle": "কবরের শুকনো জায়গা না থাকায় লাশ পানিতে ভাসিয়ে দেয়া হয়েছে",
+        "publisherKicker": "স্মরণকালের ভয়াবহ বন্যা",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2024-09-01T06:45:31.106Z",
+        "method": "Full matching secondary publisher extraction read through web tool; older crawl disclosed.",
+        "unknowns": [
+          "Primary Sangbad URL/date not independently verified.",
+          "Printed edition date not established.",
+          "Current direct HTTP availability not checked."
+        ],
+        "noteIssue": "Existing authorNote says no safe original URL found, while originalUrl now links a matching secondary edition. Preserve history; reconcile current provenance separately.",
+        "reviewedAt": "2026-12-11T10:56:54.364403+00:00",
+        "publisher": "Views Bangladesh",
+        "catalogDate": "2024-08-31",
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:56:54.364403+00:00",
+        "url": "https://bn.viewsbangladesh.com/bodies-set-adrift-due-to-lack-of-dry-burial-grounds/",
+        "outcome": "Full matching secondary publisher extraction available; older crawl disclosed. Primary Sangbad source not recovered; current direct availability not certified."
+      },
+      "spellingReferences": [
+        {
+          "word": "অচ্ছুত",
+          "url": "https://accessibledictionary.gov.bd/inc/inc_bn_bn.php?alp=%E0%A6%85&page=15",
+          "evidence": "Dictionary distinguishes untouchable অচ্ছুত from অচ্যুত."
+        }
+      ],
+      "provenanceIssues": [
+        {
+          "field": "authorNote",
+          "issue": "Existing authorNote says no safe original URL found, while originalUrl now links a matching secondary edition. Preserve history; reconcile current provenance separately.",
+          "status": "unresolved",
+          "owner": "archive editorial maintainer",
+          "action": "Preserve intake history and reconcile current source note with verified secondary edition via guarded overlay."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:56:54.750Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "70ea2da5421d3bc532a2f9b6a0aee7f7fcca0b06f6665a8d8ffb4e3594aa33e2",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all ten paragraphs during preceding continuation with durable evidence. Verified spelling distinction in accessible dictionary. Corrected roof/gathering/untouchable spellings and two verb/case endings only. Preserved names, cyclone reference, literary references, figures and all claims."
+        ]
       }
     },
     {
@@ -10664,17 +10795,83 @@
       "paragraphCount": 9,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "5707e4dc157723e868bb0ec1113f4163161be68fe307255e3099f15760a57a24"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "2539c6b109cd4f4fc2cab3b41b58c8db401dfc6526221614bc900e5e63fe0563"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "2ffc99cf5b33b649229053ca14a70d3bf66fd05c239cc68ce2040c1d11946114"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "e933ff8d8acdfdbf3d380da0140ad60c43d84a5431f15177823033f3b41e857e"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "8e41dcf28f10d260688ed6e4664a4a1cc9440323e2b18173f3cdf708842a1e42"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "a7564e8f74b02dee01d64ade8878171c8b9b776dcaa4e0f720bab7dc98fa306d"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "ba1e7054d2c025928ac54f7ef51bac2d725fb8b847ac37452e4f4cbb852445f4"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "700c02c0390d2e737145e616886fd2f309a6118482501a5b69eea8cdb8a3a328"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "852e8ccad06e76a1e0fd044f68e6f2582d1a128ee7125ef2e6ca2580381e35ae"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "যেখানে মালামাল রাখ হয়",
+          "after": "যেখানে মালামাল রাখা হয়",
+          "occurrences": 1,
+          "reason": "Restore missing vowel in passive রাখা হয়."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:57:34.337900+00:00",
+        "url": null,
+        "outcome": "Catalog originalUrl empty; fresh exact-title/author search returned unrelated material, no safe publisher match.",
+        "scope": "Search attempt only; identity/date remain pending."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:57:34.862Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0e6ad6f48b3ce637fe02fcdb3bb31ccb9c4336cec711831bfe78b82a70c38a12",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs. Restored one missing vowel only. Preserved accepted older spellings, dialect, quoted speech, names, historical/legal claims and descriptions of violence without guessing alternative actions."
+        ]
       }
     },
     {
@@ -10684,19 +10881,101 @@
       "url": "https://zeauddinahmed.com/articles/2024-08-10-ismail-haniyer-karun-mrityu",
       "baselineTextSha256": "f6f781007903ab8fe6d7baedb33566b1d791b20f749c3dd806d6065ae7b752d5",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "025e0ad9f2377b8794db8c7663bdcf90882a72586cd9f54b4b6215b489cd19cf"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "57d4031ab815235b260cf3190e62b7d4aaf93e635e97e7322edde61522b82384"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "cc3fed426cbd234349b8c717c462c28f99f0db9e79af784b8145355cca33d85d"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "0a63b67eb44a7973874265261aa18c2c4b5e59855a75705eacc811ab53d880f1"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "ead7fa802c764eb5f7b292163558d553354cf780db99ec610557e7a19666b1f2"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "91fbef0437084fb0f7245b5d04b222d7c85e6f3ca060e82cc61ccd6382057b7f"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "9041cb1d60eca06de8da5e004354de6faa6ffb3eb4faeb8cd7af839ecf056d9b"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "1648f139b4f3f3fed7ba83012b9a4b2c61c7dd8b73960f67ff45243182553fdf"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "d0f0fa17bb5e8f7bb32cbf8b821c6d86ecb5dd6ee57326e7bb6b7c66acafabfa"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "678cb1ed81cefdfb4f4e4afe51e5492a4ddb2523ef49643c47f5ff1fb549886d"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "প্রেসিডেন্টের আব্বাসের এই সিদ্ধান্ত",
+          "after": "প্রেসিডেন্ট আব্বাসের এই সিদ্ধান্ত",
+          "occurrences": 1,
+          "reason": "Remove duplicated possessive inflection from the title before the personal name."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T11:00:57.348693+00:00",
+        "url": "https://viewsbangladesh.com/tragic-death-of-ismail-haniyeh/",
+        "outcome": "Publisher page freshly retrieved; English edition by Zeauddin Ahmed, timestamp 2024-08-10T07:01:42.333Z, matching article sequence and content.",
+        "scope": "Primary publisher identity and online date supported. Bengali transliteration variants preserved. Printed date remains unknown; prior Facebook/Sangbad note not freshly certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T11:00:57.348693+00:00",
+        "url": "https://viewsbangladesh.com/tragic-death-of-ismail-haniyeh/",
+        "outcome": "Publisher page freshly retrieved; English edition by Zeauddin Ahmed, timestamp 2024-08-10T07:01:42.333Z, matching article sequence and content.",
+        "scope": "Primary publisher identity and online date supported. Bengali transliteration variants preserved. Printed date remains unknown; prior Facebook/Sangbad note not freshly certified."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T11:00:57.348693+00:00",
+        "url": "https://viewsbangladesh.com/tragic-death-of-ismail-haniyeh/",
+        "outcome": "Publisher page freshly retrieved; English edition by Zeauddin Ahmed, timestamp 2024-08-10T07:01:42.333Z, matching article sequence and content.",
+        "scope": "Primary publisher identity and online date supported. Bengali transliteration variants preserved. Printed date remains unknown; prior Facebook/Sangbad note not freshly certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T11:00:57.753Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "82de46b89d729062517e6725dbce26b38e55e7b8ba79f440eb51587cae43e74c",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all ten paragraphs. Removed one duplicated possessive inflection. Preserved foreign name variants, quotations, figures and historical or political assertions without factual rewriting."
+        ]
       }
     },
     {
@@ -10708,18 +10987,53 @@
       "paragraphCount": 11,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "১৫০ জনের মৃত্যুর হয়",
+          "after": "১৫০ জনের মৃত্যু হয়",
+          "occurrences": 1,
+          "reason": "Remove stray possessive ending from মৃত্যু before হয়."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "শাহবাগের মোড়ে আন্দোলন গড়ে তোলে আরেকটি গ্রুপ আগে সফল হয়েছে",
+          "after": "শাহবাগের মোড়ে আন্দোলন গড়ে তুলে আরেকটি গ্রুপ আগে সফল হয়েছে",
+          "occurrences": 1,
+          "reason": "Correct conjunctive verb vowel in গড়ে তুলে before সফল হয়েছে."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 1 quoted slogan has গোড়ার/গোড়ার ডিম; asked whether ঘোড়ার ডিম was intended. Matching secondary publisher edition omits the slogan. Preserve until owner confirms."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
-      }
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T11:01:50.970115+00:00",
+        "paragraphsRead": 11,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all eleven paragraphs. Two clear inflection/vowel fixes applied. Preserved quoted slogan pending confirmation, names and historical/legal claims. Preserved গলদঘর্ম after government dictionary confirmed accepted spelling."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T11:01:50.970127+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/149050",
+        "outcome": "Primary URL inaccessible via web retrieval. Fresh exact-title search recovered matching shortened secondary Views Bangladesh edition dated 2 August 2024 at https://bn.viewsbangladesh.com/everyone-wants-to-share-in-success/.",
+        "scope": "Secondary identity match supports authorship and substantial body, but omits some primary paragraphs and quoted slogan. Catalog primary 31 July 2024 unchanged; primary date verification pending."
+      },
+      "spellingReferences": [
+        {
+          "url": "https://accessibledictionary.gov.bd/bengali-to-english/?alp=&page=180",
+          "finding": "গলদঘর্ম is attested, so existing spelling retained rather than unnecessarily standardized."
+        }
+      ]
     },
     {
       "number": 118,

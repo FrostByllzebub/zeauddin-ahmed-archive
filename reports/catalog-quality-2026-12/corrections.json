@@ -1241,5 +1241,76 @@
       "occurrences": 1,
       "reason": "Restore missing possessive ending before সফলতার."
     }
+  ],
+  "2024-08-31-smoronkaler-bhayaboh-bonna": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "গাছের ডাল, টিনের ছাল",
+      "after": "গাছের ডাল, টিনের চাল",
+      "occurrences": 1,
+      "reason": "Correct roof spelling, not bark."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "সবাই সেখানে জড় হয়েছে",
+      "after": "সবাই সেখানে জড়ো হয়েছে",
+      "occurrences": 1,
+      "reason": "Restore missing vowel in gathering verb."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "ময়মনসিংহের অচ্যুত সেই যৌনকর্মীরাই",
+      "after": "ময়মনসিংহের অচ্ছুত সেই যৌনকর্মীরাই",
+      "occurrences": 1,
+      "reason": "Correct spelling of untouchable; not proper-name অচ্যুত."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "আরও শক্ত করে ধরেছ;",
+      "after": "আরও শক্ত করে ধরেছে;",
+      "occurrences": 1,
+      "reason": "Restore missing third-person verb ending."
+    },
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "অকুতোভয় ছাত্র-যুবকের দিয়ে",
+      "after": "অকুতোভয় ছাত্র-যুবকদের দিয়ে",
+      "occurrences": 1,
+      "reason": "Restore plural possessive ending before দিয়ে, referring to যারা."
+    }
+  ],
+  "2024-08-24-grihokormi-nirjatoner-obshan-hok": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "যেখানে মালামাল রাখ হয়",
+      "after": "যেখানে মালামাল রাখা হয়",
+      "occurrences": 1,
+      "reason": "Restore missing vowel in passive রাখা হয়."
+    }
+  ],
+  "2024-08-10-ismail-haniyer-karun-mrityu": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "প্রেসিডেন্টের আব্বাসের এই সিদ্ধান্ত",
+      "after": "প্রেসিডেন্ট আব্বাসের এই সিদ্ধান্ত",
+      "occurrences": 1,
+      "reason": "Remove duplicated possessive inflection from the title before the personal name."
+    }
+  ],
+  "2024-07-31-shobai-shofolotar-bhagidar-hote-chay": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "১৫০ জনের মৃত্যুর হয়",
+      "after": "১৫০ জনের মৃত্যু হয়",
+      "occurrences": 1,
+      "reason": "Remove stray possessive ending from মৃত্যু before হয়."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "শাহবাগের মোড়ে আন্দোলন গড়ে তোলে আরেকটি গ্রুপ আগে সফল হয়েছে",
+      "after": "শাহবাগের মোড়ে আন্দোলন গড়ে তুলে আরেকটি গ্রুপ আগে সফল হয়েছে",
+      "occurrences": 1,
+      "reason": "Correct conjunctive verb vowel in গড়ে তুলে before সফল হয়েছে."
+    }
   ]
 }
