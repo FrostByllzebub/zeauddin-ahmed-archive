@@ -1,0 +1,77 @@
+{
+  "version": 134,
+  "sourceCommit": "0f7b4c20fc9d302107beb241ef4be5f16b7db78b",
+  "githubCommit": "5ca9f10313154980394fb28108da88453eddc96d",
+  "deploymentId": "appgdep_6b1bbb57772c81919111d5261bb6b449",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T09:01:08.163969+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48749751814,
+    "conclusion": "success"
+  },
+  "catalogRevision": "8a8d39aac59eb105e620bc51ec3f2bdd4075fb27c1bad2c1fee80f41dfb7d947",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2026-01-17-iran-er-dhormovittik-kortittobadi-shashonbebostha": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "শুধু কী তাই,",
+        "after": "শুধু কি তাই,",
+        "occurrences": 1,
+        "reason": "Use yes/no interrogative particle কি in rhetorical question; preserve surrounding wording."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "দুর্নীতি বেড়ছে",
+        "after": "দুর্নীতি বেড়েছে",
+        "occurrences": 1,
+        "reason": "Owner explicitly confirmed বেড়েছে on 2026-12-11; preserve intended tense."
+      }
+    ],
+    "2026-01-10-trump-er-america-first-er-nomuna": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "ভেনেজুয়ালাকে",
+        "after": "ভেনেজুয়েলাকে",
+        "occurrences": 1,
+        "reason": "Correct misspelled country name to the form used elsewhere in the same article."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "নিকোলাই মাদুরোই",
+        "after": "নিকোলাস মাদুরোই",
+        "occurrences": 1,
+        "reason": "Correct identifiable public-figure given name নিকোলাস, consistent with the other occurrences and Bengali reporting."
+      }
+    ],
+    "2025-12-28-charidike-atonko-ar-shonka": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "ওসমান হাদি স্পষ্ট উচ্চারণ",
+        "after": "ওসমান হাদির স্পষ্ট উচ্চারণ",
+        "occurrences": 1,
+        "reason": "Restore missing possessive র in the clearly identified name; no meaning change."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "উদীচি ও",
+        "after": "উদীচী ও",
+        "occurrences": 1,
+        "reason": "Correct organization name to its official Bengali spelling, also used in the next paragraph."
+      }
+    ]
+  },
+  "liveSeoEvidence": "live-checkpoint-134.json",
+  "smoke": "500 routes/images, catalog/search revisions, headers, feed and anonymous private endpoint denial passed. Six exact edits verified in production HTML. Initial post-deploy revision mismatch resolved on recheck.",
+  "progress": {
+    "freshlyProofread": 59,
+    "reviewedParagraphs": 468,
+    "remaining": 441,
+    "complete": false
+  }
+}
