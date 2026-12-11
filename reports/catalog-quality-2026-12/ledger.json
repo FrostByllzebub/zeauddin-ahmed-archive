@@ -9416,19 +9416,111 @@
       "url": "https://zeauddinahmed.com/articles/2024-12-18-israelke-challenge-chhure-asader-poton",
       "baselineTextSha256": "1869e266eadf9f8617f5f52d8cbdd135b47bbce5d66ad624949653a1a5db82cb",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "b6f6b01c53ff2a67caf38f33f74bd3c3953882c3963c66a9ca30d6843ef88d5f"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "029944ce76366c80dd73803d4ea7c64d62c5216ec3efd6d1c7c746c0f40f357b"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "76013b87a2d550d5fe770a59639dbc04ca261293dd15ec034f28825da1f575f4"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "2dc639cbfbd67df33c2700157cc7ed504111338f73f2140821caabb374f62cb7"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "2608b8338d9fd4540c8a253cf5134badb7fe340b91d158e802d95e4d25b71472"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "b264946bc7c88a0a56f07fdb822fc509f1810826dad5a94f9d0f936e609a1f4b"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "a479f3f9297aa617aae25cdbb3d960aa92607f55e4f8c89fc4fc75588ff308fe"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "430f12423029f295bdad3160842e4bf3bae2ee50803a61bb6102c83df8fb77ad"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "38935fd5339809e84ac360be1e4ec9e6cb3fbe3f60fe656b072c615f747a9e68"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "রাজধানী দামেস্ক দখল আসে",
+          "after": "রাজধানী দামেস্ক দখলে আসে",
+          "occurrences": 1,
+          "reason": "Restore missing locative vowel."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "সুন্নি বিদ্রোহী গোষ্ঠী বিজয় সম্ভব হয়",
+          "after": "সুন্নি বিদ্রোহী গোষ্ঠীর বিজয় সম্ভব হয়",
+          "occurrences": 1,
+          "reason": "Restore missing possessive র."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "provenanceEvidence": {
+        "url": "https://bn.viewsbangladesh.com/was-assads-fall-a-result-of-challenging-israel/",
+        "publisherTitle": "তাহলে কি ইসরায়েলকে চ্যালেঞ্জ ছুড়ে আসাদের পতন হলো",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2024-12-18T05:49:17.465Z",
+        "method": "Full matching publisher extraction read through web tool; reported older crawl disclosed.",
+        "unknowns": [
+          "Printed edition date not established.",
+          "Direct HTTP request returned 403; current article availability behind publisher access controls not established."
+        ],
+        "reviewedAt": "2026-12-11T10:32:05.166011+00:00",
+        "publisher": "Views Bangladesh",
+        "catalogDate": "2024-12-18",
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:32:05.166011+00:00",
+        "url": "https://bn.viewsbangladesh.com/was-assads-fall-a-result-of-challenging-israel/",
+        "outcome": "Matching full publisher extraction available with reported older crawl; direct current availability not certified.",
+        "directHttpCheck": {
+          "checkedAt": "2026-12-11T10:33:52.940428+00:00",
+          "status": 403,
+          "outcome": "Direct HTTP request forbidden; matching cached publisher extraction available. Not evidence of deletion."
+        }
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:32:05.549Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "5be97736c0ae9eb6f6608f10340ca395cb7ed3aacf28d4690d87b9c53778b100",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs during preceding continuation with durable evidence. Corrected missing locative and possessive endings only. Preserved historical and geopolitical claims, figures, quotations, names and transliteration variants."
+        ]
       }
     },
     {
@@ -9438,19 +9530,123 @@
       "url": "https://zeauddinahmed.com/articles/2024-12-15-bharat-bangladesh-shomporko",
       "baselineTextSha256": "fc984a69cba62bd3c495af318e563d74ac008889b0ffae5cbb39875f0165d2af",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "35c04fda2157ac445e086682366a586531cc305c5301ed59ccd0bc3d8ffeda1d"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "060b8ab12809ac3ffeaaa82ca391b9a381d4f5c60eedaf1a6fe97beb7454fedb"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "18e162b9259c7de42d55256bb09622542682a3726a2452df15e20bb07378613a"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "9e7f537eed3d5502a476186fe912cce124cd8bff92ab3a537a694df91ef75343"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "e4ba5867f84a70cea28ae95ce79cb85aa179047db070e6fe01b4d32aa9cb9029"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "85686ea2a577f2e3370afff6a5bd00ce0d3b1a8a78a23ffbbab17d95b26d6ced"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "59e1251c2507a145da0d31dd49de3959186d1b33749111b0d0a65568e32d4b5b"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "3cccf33b6d8baa92dc55feb27585acb9d42e0b1bea671fda4eabff7ba5134e86"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "347265060300f3f6851810a1adba91d136c332928987bb5ca320c0d9129c047b"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "0b498c04f878c61a4332fa0fb98a7051d484d7ae3b490a5ad61cfb28c4a32a36"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "পানি স্বভাব নিচে দিকে গড়ানো",
+          "after": "পানির স্বভাব নিচের দিকে গড়ানো",
+          "occurrences": 1,
+          "reason": "Restore two missing possessive endings; matching publisher wording corroborates."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "ভারতের মোট রপ্তানি ২.৫ শতাংশ",
+          "after": "ভারতের মোট রপ্তানির ২.৫ শতাংশ",
+          "occurrences": 1,
+          "reason": "Restore missing possessive ending before percentage; preserve figure."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "উত্তেজনার যতই বাড়ুক না কেন",
+          "after": "উত্তেজনা যতই বাড়ুক না কেন",
+          "occurrences": 1,
+          "reason": "Remove stray possessive র from subject; matching publisher sentence corroborates."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T10:32:47.092407+00:00",
+        "url": "https://bn.viewsbangladesh.com/let-indiabangladesh-ties-be-based-on-justice-not-radical-beliefs/",
+        "method": "Full matching secondary publisher extraction read through web tool, reported older crawl. Same distinctive narrative, author and separately dated edition.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "উগ্র মতবাদ নয়, ভারত ও বাংলাদেশের সম্পর্ক হোক ন্যায্যতার ভিত্তিতে",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2024-12-11T05:40:18.704Z",
+        "catalogDate": "2024-12-15",
+        "unknowns": [
+          "Primary Sangbad URL and date not independently verified.",
+          "Printed edition date not established.",
+          "Direct HTTP request returned 403; current article availability behind publisher access controls not established."
+        ],
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:32:47.092407+00:00",
+        "url": "https://bn.viewsbangladesh.com/let-indiabangladesh-ties-be-based-on-justice-not-radical-beliefs/",
+        "outcome": "Full matching secondary publisher extraction available with older crawl; primary Sangbad link not recovered.",
+        "directHttpCheck": {
+          "checkedAt": "2026-12-11T10:33:52.940449+00:00",
+          "status": 403,
+          "outcome": "Direct HTTP request forbidden; matching cached publisher extraction available. Not evidence of deletion."
+        }
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:32:47.598Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "af6993f4a87233a6f6e0aa8b063390709d8a3e14b3121c01fe260e792d80070b",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all ten paragraphs. Corrected missing possessive endings and stray subject suffix only. Preserved all claims, quotations, numbers and names, including potentially factual abbreviation/wife-nationality wording outside spelling-only scope."
+        ]
       }
     },
     {
@@ -9462,17 +9658,90 @@
       "paragraphCount": 9,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "a0a143bf67826a5ac5299b3a4a2af07c0eb1ce47f518c1499787afbc7f0aa5b1"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "adb14d86cb0b3d736af40c2e7f364f5e43af6e40c4019ceb5320a09e06e6c40b"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "fa47b918eb0dd76e6f93abae979187402db00c348a2e0c6530a441449d2c8f03"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "92cef4b485ac1d9e251c4a3980985e403ac49887712513439a2f57d4233e0e8d"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "f09593c26d0390e71758102cc9e6acc7e673cc6d2d68a1f0c6bcaa402b500fc8"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "9aa96fcfe683251cf722393823d804547e505114f600611212b13776899663fd"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "026f9d13f960d99995969f286d7f30790f9710945db3355dc848fb2a83eef374"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "53ef25cd1aa7bd877a812ca3ca0f77d6e0d4e69856f5bdd8212d3cb5794b7b79"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "0f714193ab3e18f04d1d68d57c33d1b430c2a3f05a338bb0a22a6f3fec6b25a7"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "তাদের শত্রু। ’",
+          "after": "তাদের শত্রু।’",
+          "occurrences": 1,
+          "reason": "Remove stray space before closing quotation mark; preserve quoted wording."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "রাজনীতির লেজুড়বৃত্তির করার অভ্যাস",
+          "after": "রাজনীতির লেজুড়বৃত্তি করার অভ্যাস",
+          "occurrences": 1,
+          "reason": "Remove stray possessive র before করার."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:33:52.940398+00:00",
+        "url": null,
+        "outcome": "Catalog originalUrl is empty. Exact-title/author web search returned no matching publisher article; no replacement inferred.",
+        "scope": "Search attempt only; identity and date remain pending."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:33:53.531Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ed6ec36c3128f2e11d5885a7cc18785dd39488bf66a18526c6d9092806f7560f",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs. Removed stray possessive ending and space before closing quotation only. Preserved all quoted wording, names, dialect, accepted older spelling variants and factual assertions."
+        ]
       }
     },
     {
