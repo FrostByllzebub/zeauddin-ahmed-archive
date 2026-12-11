@@ -1,0 +1,125 @@
+{
+  "version": 190,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-08-06-bishwo-monday-bangladesher-shokti": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "আমেরিকার চেয়ে অনেক বেশী",
+        "after": "আমেরিকার চেয়ে অনেক বেশি",
+        "occurrences": 1,
+        "reason": "Correct vowel or compound spelling; কৃচ্ছ্রসাধন attested dictionary headword."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "পাকিস্তানের চেয়ে বেশী",
+        "after": "পাকিস্তানের চেয়ে বেশি",
+        "occurrences": 1,
+        "reason": "Correct vowel or compound spelling; কৃচ্ছ্রসাধন attested dictionary headword."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "শ্রীলঙ্কানদের মধ্যে বেশীরভাগ",
+        "after": "শ্রীলঙ্কানদের মধ্যে বেশিরভাগ",
+        "occurrences": 1,
+        "reason": "Correct vowel or compound spelling; কৃচ্ছ্রসাধন attested dictionary headword."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "আলু, সবজী উৎপাদনে",
+        "after": "আলু, সবজি উৎপাদনে",
+        "occurrences": 1,
+        "reason": "Correct vowel or compound spelling; কৃচ্ছ্রসাধন attested dictionary headword."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "জিডিপি ও বিদেশী ঋণের",
+        "after": "জিডিপি ও বিদেশি ঋণের",
+        "occurrences": 1,
+        "reason": "Correct vowel or compound spelling; কৃচ্ছ্রসাধন attested dictionary headword."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "বিদেশি ঋণের বেশীরভাগ",
+        "after": "বিদেশি ঋণের বেশিরভাগ",
+        "occurrences": 1,
+        "reason": "Correct vowel or compound spelling; কৃচ্ছ্রসাধন attested dictionary headword."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "সবচেয়ে বেশী ঋণ",
+        "after": "সবচেয়ে বেশি ঋণ",
+        "occurrences": 1,
+        "reason": "Correct vowel or compound spelling; কৃচ্ছ্রসাধন attested dictionary headword."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "কৃচ্ছ্রতাসাধনে",
+        "after": "কৃচ্ছ্রসাধনে",
+        "occurrences": 2,
+        "reason": "Correct vowel or compound spelling; কৃচ্ছ্রসাধন attested dictionary headword."
+      }
+    ],
+    "2022-08-04-bangladeshe-bideshi-biniyog": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "অধঃস্তন অফিস থেকে",
+        "after": "অধস্তন অফিস থেকে",
+        "occurrences": 1,
+        "reason": "Remove erroneous visarga in অধস্তন."
+      }
+    ]
+  },
+  "correctedOccurrences": 10,
+  "verifiedFullLiveParagraphs": 5,
+  "liveSeoEvidence": "live-checkpoint-190.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 184,
+    "corrected": 140,
+    "reviewedParagraphs": 1576,
+    "remaining": 316,
+    "tracks": {
+      "identity": {
+        "verified": 89,
+        "remaining": 411
+      },
+      "datesAndProvenance": {
+        "verified": 88,
+        "remaining": 412
+      },
+      "sourceAvailability": {
+        "verified": 159,
+        "remaining": 341
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "sourceCommit": "8af6a85b8c327bc1f2527aeef13ecabfd5b86439",
+  "githubCommit": "d59f2e022d845a1361ce2f93e9dc9ed383e2f3b8",
+  "deploymentId": "appgdep_6b1c1d4e4f2081918fd57159abb84446",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "bdaf0c8c41d5a1d728110c1e06726f3e00086e984795a62b70570667d73ead59",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-11T15:58:16.783288+00:00",
+  "githubValidation": {
+    "runId": 48819138810,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images revisions security headers search feed and anonymous private endpoint denial passed. All nine correction rules/ten occurrences verified using five complete expected live paragraphs; original paragraphs absent.",
+  "provenance": "Read columns 218 and 219 fully: seven paragraphs each plus title caption headings. First nine narrow vowel/compound corrections including কৃচ্ছ্রতাসাধন to dictionary-attested কৃচ্ছ্রসাধন twice; all economic forecasts numbers history names and opinions unchanged. Second one অধঃস্তন to অধস্তন visarga correction; dictionary-attested ভাগীদার and নিরবচ্ছিন্ন retained. Multi-sentence repetition retained outside spelling/punctuation scope. First source empty/title query no result; second publisher URL inaccessible. Historical Facebook notes not fresh identity/date evidence. Two earlier explicit date issues and owner wording questions remain unresolved.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
