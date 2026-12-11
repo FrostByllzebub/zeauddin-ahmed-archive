@@ -1,0 +1,97 @@
+{
+  "version": 181,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-10-29-kothin-challenge-rishi-sunak": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "দ্বিগুণের চেয়েও বেশী",
+        "after": "দ্বিগুণের চেয়েও বেশি",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "তেল-গ্যাসের বেশীরভাগ আসত",
+        "after": "তেল-গ্যাসের বেশিরভাগ আসত",
+        "occurrences": 1,
+        "reason": "Correct বেশি compound vowel."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "আগাম নির্বাচন দাবী করা",
+        "after": "আগাম নির্বাচন দাবি করা",
+        "occurrences": 1,
+        "reason": "Correct দাবি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "ফাঁসীর রজ্জুতে",
+        "after": "ফাঁসির রজ্জুতে",
+        "occurrences": 1,
+        "reason": "Correct ফাঁসি vowel."
+      }
+    ],
+    "2022-10-26-tista-bandh-niye-mahaporikolpona": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "তাই তিস্তার নদীর পানি",
+        "after": "তাই তিস্তা নদীর পানি",
+        "occurrences": 1,
+        "reason": "Remove erroneous possessive ending from river proper name before নদীর."
+      }
+    ]
+  },
+  "correctedOccurrences": 5,
+  "liveSeoEvidence": "live-checkpoint-181.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 171,
+    "corrected": 127,
+    "reviewedParagraphs": 1475,
+    "remaining": 329,
+    "tracks": {
+      "identity": {
+        "verified": 88,
+        "remaining": 412
+      },
+      "datesAndProvenance": {
+        "verified": 87,
+        "remaining": 413
+      },
+      "sourceAvailability": {
+        "verified": 149,
+        "remaining": 351
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "All narrow field occurrence and corrected-context absence guards passed before mutations. Full local reads recorded. Publisher main article read completely using bounded filtered line ranges with no truncated paragraph accepted as reviewed.",
+  "provenance": "Read columns 201 and 202 completely, seven paragraphs each with title caption headings. Four narrow spelling corrections in Rishi Sunak column; no original source recovered by exact title-author query, identity date pending. Preserve accepted ঝাঁজরা dictionary variant and all named persons historical political economic claims and period predictions. Teesta column one possessive-case correction, full matching Dainik Bangla publisher body through bio checked; author and original online 26 October 2022 09:45 verified, updated 15:12 distinguished. Guarded note reconciliation retains primary publication date URL and manuscript edition differences. All project costs dimensions geography historical international-law hydrological and political assertions and proper-name variants preserved; printed date unknown. Two earlier explicit provenance issues and prior owner wording questions remain unresolved.",
+  "warnings": [
+    "GitHub action v4 Node 20 metadata warning persists; forced Node 24 validation succeeded. Infrastructure action upgrade remains separate."
+  ],
+  "sourceCommit": "4f5e96bdded082dff96f6ed47a74936bbd81a7fe",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "githubCommit": "969ba7bd5e55153c1ab657e41de3a30b9449c37b",
+  "deploymentId": "appgdep_6b1c0ea178848191bd2477f93ad54eeb",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "040a97a0fe12c232eceacf44ce5975c61c742a7016388351a68bc856cdb4fa80",
+  "verifiedAt": "2026-12-11T14:55:36.473574+00:00",
+  "githubValidation": {
+    "runId": 48807264401,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 article routes and images, revisions, security headers, search, feed and anonymous private endpoint denial passed. All five correction rules / occurrences verified using five complete expected live paragraphs; original paragraphs absent."
+}
