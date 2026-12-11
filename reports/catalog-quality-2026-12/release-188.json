@@ -1,0 +1,245 @@
+{
+  "version": 188,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-09-01-cha-shromikder-jibonman": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "চা শ্রমিকদের মজুরী তুলনামূলক",
+        "after": "চা শ্রমিকদের মজুরি তুলনামূলক",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "দৈনিক মজুরী ২৩২",
+        "after": "দৈনিক মজুরি ২৩২",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "দেড় লাখের বেশী শ্রমিক",
+        "after": "দেড় লাখের বেশি শ্রমিক",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "৩০০ টাকা মজুরীর",
+        "after": "৩০০ টাকা মজুরির",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "যে হারে মজুরী বেড়েছে",
+        "after": "যে হারে মজুরি বেড়েছে",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "সমপরিমাণ মজুরী বোনাস",
+        "after": "সমপরিমাণ মজুরি বোনাস",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "এত বেশী মজুরি",
+        "after": "এত বেশি মজুরি",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "দাবী নিয়ে সোচ্চার",
+        "after": "দাবি নিয়ে সোচ্চার",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "বৃদ্ধির দাবী আগে",
+        "after": "বৃদ্ধির দাবি আগে",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "এই মজুরী থেকে",
+        "after": "এই মজুরি থেকে",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "কম মজুরী দিত",
+        "after": "কম মজুরি দিত",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "যে মজুরী দেওয়া হতো",
+        "after": "যে মজুরি দেওয়া হতো",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "মুদ্রায় মজুরী দেওয়া হতো",
+        "after": "মুদ্রায় মজুরি দেওয়া হতো",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "শ্রমের মূল্য বেশী বলে",
+        "after": "শ্রমের মূল্য বেশি বলে",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "দৈনিক মজুরী শুধু",
+        "after": "দৈনিক মজুরি শুধু",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "মজুরী আনুপাতিক",
+        "after": "মজুরি আনুপাতিক",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "তাদের মজুরী এতদিন",
+        "after": "তাদের মজুরি এতদিন",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "অনেক বেশী মজুরি পায়",
+        "after": "অনেক বেশি মজুরি পায়",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "কোটার বেশী তোলা হলে",
+        "after": "কোটার বেশি তোলা হলে",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "হারে বেশীও দেওয়া হয়",
+        "after": "হারে বেশিও দেওয়া হয়",
+        "occurrences": 1,
+        "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "গোর্খা সেনারা গুলি ছোড়ে বহু শ্রমিককে হত্যা করে",
+        "after": "গোর্খা সেনারা গুলি ছুড়ে বহু শ্রমিককে হত্যা করে",
+        "occurrences": 1,
+        "reason": "Correct participial verb vowel before হত্যা করে."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "১৯৬৬ সনের পরিসংখ্যানে অনুযায়ী",
+        "after": "১৯৬৬ সনের পরিসংখ্যান অনুযায়ী",
+        "occurrences": 1,
+        "reason": "Remove erroneous locative vowel before অনুযায়ী."
+      }
+    ],
+    "2022-08-27-sohojat-rajnaitik-netar-ovab": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "ড. হাসান মাহমুদ",
+        "after": "ড. হাছান মাহমুদ",
+        "occurrences": 1,
+        "reason": "Correct information minister personal spelling, attested contemporary BSS reporting; same identified officeholder."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "ড. হাসান মাহমুদ",
+        "after": "ড. হাছান মাহমুদ",
+        "occurrences": 1,
+        "reason": "Correct information minister personal spelling, attested contemporary BSS reporting; same identified officeholder."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "ড. হাসান মাহমুদ",
+        "after": "ড. হাছান মাহমুদ",
+        "occurrences": 1,
+        "reason": "Correct information minister personal spelling, attested contemporary BSS reporting; same identified officeholder."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "আমাদের চেয়ে বেশী",
+        "after": "আমাদের চেয়ে বেশি",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      }
+    ]
+  },
+  "correctedOccurrences": 26,
+  "verifiedFullLiveParagraphs": 11,
+  "liveSeoEvidence": "live-checkpoint-188.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 181,
+    "corrected": 137,
+    "reviewedParagraphs": 1555,
+    "remaining": 319,
+    "tracks": {
+      "identity": {
+        "verified": 89,
+        "remaining": 411
+      },
+      "datesAndProvenance": {
+        "verified": 88,
+        "remaining": 412
+      },
+      "sourceAvailability": {
+        "verified": 155,
+        "remaining": 345
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "sourceCommit": "c120ac7de669d2c54e0ea2cb4e9dfc5939dd6c19",
+  "githubCommit": "9ad0a036d2252f8dd878b21e96209cefc410209c",
+  "deploymentId": "appgdep_6b1c1a73906481918e512f487a8bec41",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "e61af2d4729cad918d3efca7ae23b84c3484fb0fb30cef5e3138d2c4f19f7691",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-11T15:46:20.938504+00:00",
+  "githubValidation": {
+    "runId": 48816787208,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images revisions security headers search feed and anonymous private endpoint denial passed. All twenty-six correction rules/occurrences verified using eleven complete expected live paragraphs; original paragraphs absent.",
+  "validationHistory": "Initial build rejected broad reverse-restoration matches against already correct মজুরি; narrowed every vowel correction to unique contexts, preserving identical reviewed final prose and all strict tests. Full rebuild then passed. First live paragraph check caught catalog-revision propagation race; rechecked same deployment after exact revision matched, all eleven paragraphs passed. No redeployment or weakened validation.",
+  "provenance": "Read columns 214 and 215 fully, seven and six paragraphs plus title caption headings. Tea-worker column wage and historical claims and numbers preserved; narrow vowels finite-participle and noun case corrections only. Second column three public minister spelling fixes হাসান to হাছান corroborated by contemporary BSS, one বেশি vowel. Foreign variants older forms quotations political historical economic assertions and forecasts unchanged. Deshkal source inaccessible; second source empty; fresh title searches unrelated, no primary dates/identity newly verified. Two earlier provenance issues and owner wording questions remain open.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
