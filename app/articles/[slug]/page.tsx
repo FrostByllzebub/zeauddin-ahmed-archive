@@ -9,6 +9,7 @@ import ArticleReadingTools from "../../../components/article-reading-tools";
 import { editorialCovers } from "../../../lib/editorialCovers";
 import { articleImages } from "../../../lib/articleImages";
 import { brokenSourceUrls } from "../../../lib/brokenSourceUrls";
+import { articleDescription, socialImage } from "../../../lib/article-seo";
 
 import { getRepublications } from "../../../lib/publication-history";
 
@@ -18,18 +19,13 @@ export function generateStaticParams() {
   return [...articles.map((article) => ({ slug: article.slug })), ...(process.env.ARCHIVE_STATIC_EXPORT === "1" ? Object.keys(legacyArticleSlugs).map(slug => ({ slug })) : [])];
 }
 
-function articleDescription(article: NonNullable<ReturnType<typeof getArticle>>) {
-  const firstParagraph = article.body.find((section) => section.paragraphs.length)?.paragraphs[0] ?? article.title;
-  return firstParagraph.length > 160 ? `${firstParagraph.slice(0, 157)}…` : firstParagraph;
-}
-
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const article = getArticle(legacyArticleSlugs[slug] ?? slug);
   if (!article) return {};
   const canonical = `/articles/${article.slug}`;
   const description = articleDescription(article);
-  const image = editorialCovers[article.slug]?.src ?? article.heroImage;
+  const image = socialImage(editorialCovers[article.slug]?.src ?? article.heroImage);
   return { title: `${article.title} | জিয়ার দৃষ্টিতে`, description, authors: [{ name: article.author }], alternates: { canonical }, openGraph: { type: "article", url: canonical, title: article.title, description, ...(article.publicationStatus === "unpublished" ? {} : { publishedTime: article.publishedAt }), authors: [article.author], section: article.section, images: [{ url: image, alt: editorialCovers[article.slug]?.alt ?? article.title }] }, twitter: { card: "summary", title: article.title, description, images: [image] } };
 }
 
@@ -48,7 +44,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const sourceUrl = article.displayOriginalUrl || article.originalUrl;
   const sourceUnavailable = brokenSourceUrls.has(article.originalUrl);
   const description = articleDescription(article);
-  const structuredData = { "@context": "https://schema.org", "@type": "Article", headline: article.title, description, image: siteOrigin + heroImage, ...(article.publicationStatus === "unpublished" ? {} : { datePublished: article.publishedAt }), author: { "@type": "Person", name: article.author }, publisher: { "@type": "Organization", name: "জিয়ার দৃষ্টিতে", url: siteOrigin }, isPartOf: { "@type": "WebSite", name: "জিয়ার দৃষ্টিতে", url: siteOrigin }, mainEntityOfPage: `${siteOrigin}/articles/${article.slug}` };
+  const structuredData = { "@context": "https://schema.org", "@type": "Article", headline: article.title, description, image: siteOrigin + heroImage, ...(article.publicationStatus === "unpublished" ? {} : { datePublished: article.publishedAt }), inLanguage: "bn-BD", author: { "@type": "Person", name: article.author, url: siteOrigin + "/about" }, publisher: { "@type": "Organization", name: "জিয়ার দৃষ্টিতে", url: siteOrigin }, isPartOf: { "@type": "WebSite", name: "জিয়ার দৃষ্টিতে", url: siteOrigin }, mainEntityOfPage: `${siteOrigin}/articles/${article.slug}` };
 
   return <main className="site-shell">
     {legacyArticleSlugs[slug] && <meta httpEquiv="refresh" content={`0;url=/articles/${article.slug}`} />}

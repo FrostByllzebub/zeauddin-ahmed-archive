@@ -41,7 +41,9 @@ export function publicationArtifacts() {
   output.set('public/feed.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>জিয়ার দৃষ্টিতে</title><link>'+siteOrigin+'</link><description>জিয়াউদ্দীন আহমেদের কলাম ও প্রবন্ধ</description><language>bn</language>'+feedArticles.map(a=>'<item><title>'+escape(a.title)+'</title><link>'+siteOrigin+'/articles/'+a.slug+'</link><guid isPermaLink="true">'+siteOrigin+'/articles/'+a.slug+'</guid><pubDate>'+new Date(a.publishedAt+'T00:00:00+06:00').toUTCString()+'</pubDate><description>'+escape(a.body.flatMap(s=>s.paragraphs).join(' ').slice(0,400))+'</description></item>').join('')+'</channel></rss>\n');
   output.set('public/catalog-version.json', JSON.stringify({count:articles.length, revision:createHash('sha256').update(JSON.stringify(articles)).digest('hex'), slugs:articles.map(a=>a.slug)})+'\n');
   const urls: Array<{ path: string; lastmod?: string }> = [...sitePages.map(page => ({ path: page.path })),
-    ...articles.map(article => ({ path: `/articles/${article.slug}`, lastmod: article.publishedAt }))];
+    // Historical newspaper publication dates do not establish when our web page
+    // was last significantly updated. Omit optional lastmod until tracked.
+    ...articles.map(article => ({ path: `/articles/${article.slug}` }))];
   output.set('public/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(({ path, lastmod }) => `  <url><loc>${escape(siteOrigin + path)}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
   output.set('public/robots.txt', `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\nSitemap: ${siteOrigin}/sitemap.xml\n`);
   output.set('public/_redirects', [...retiredSitePaths.map(route => `${route} /archive 301`), ...Object.entries(legacyArticleSlugs).map(([legacy, canonical]) => `/articles/${legacy} /articles/${canonical} 301`)].join('\n') + '\n');

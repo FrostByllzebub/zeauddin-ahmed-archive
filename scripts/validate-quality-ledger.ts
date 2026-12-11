@@ -1,0 +1,27 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {articles} from '../lib/articles';
+const directory='reports/catalog-quality-2026-12';
+const ledger=JSON.parse(fs.readFileSync(directory+'/ledger.json','utf8'));
+assert.equal(ledger.records.length,articles.length,'Every current catalog entry needs a ledger row');
+assert.equal(new Set(ledger.records.map((r:any)=>r.slug)).size,articles.length,'Duplicate ledger identity');
+let paragraphs=0,reviewed=0,corrected=0;
+for(const a of articles){
+ const r=ledger.records.find((r:any)=>r.slug===a.slug);assert(r,'Missing '+a.slug);
+ const fields=a.body.flatMap((s,si)=>s.paragraphs.map((p,pi)=>({field:`body.${si}.paragraphs.${pi}`,sha256:createHash('sha256').update(p).digest('hex')})));
+ assert.equal(r.paragraphCount,fields.length,'Paragraph count drift '+a.slug);
+ for(const evidence of r.reviewedParagraphs)assert(fields.some(f=>f.field===evidence.field&&f.sha256===evidence.sha256),'Stale paragraph review '+a.slug+'/'+evidence.field);
+ if(r.proofreading.startsWith('reviewed-')){
+  assert.deepEqual(r.reviewedParagraphs,fields,'Incomplete paragraph review '+a.slug);
+  assert(r.proofreadingEvidence?.titleAndCaptionReviewed,'Title/caption evidence missing '+a.slug);
+  assert(r.proofreadingEvidence?.reviewedAt,'Review timestamp missing '+a.slug);
+  assert.equal(r.unresolved.length,0,'Unresolved wording cannot be marked reviewed '+a.slug);
+  if(r.proofreading==='reviewed-corrected'){assert(r.changes.length>0,'Corrections need exact before/after evidence');corrected++;}
+  reviewed++;paragraphs+=fields.length;
+ }
+}
+const summary={articles:articles.length,freshlyProofread:reviewed,corrected,reviewedParagraphs:paragraphs,remaining:articles.length-reviewed,complete:reviewed===articles.length&&ledger.records.every((r:any)=>['verified','verified-with-documented-unknowns'].includes(r.identity)&&['verified','verified-with-documented-unknowns'].includes(r.datesAndProvenance)&&r.seo==='verified')};
+fs.writeFileSync(directory+'/progress.json',JSON.stringify(summary,null,2)+'\n');
+console.log(JSON.stringify(summary));
+if(process.argv.includes('--require-complete'))assert(summary.complete,'Audit has required work remaining');

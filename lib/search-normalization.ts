@@ -11,6 +11,9 @@ export function normalizeSearchText(value: string) {
     .replace(/ইসরাইল/g, "ইসরায়েল")
     .replace(/ইসলামী/g, "ইসলাম")
     .replace(/ইসলামি/g, "ইসলাম")
+    // Documented retrieval equivalents only; article prose remains unchanged.
+    .replace(/টাঁকশাল/g, "টাকশাল")
+    .replace(/কাওয়্যা/g, "কাউয়া")
     .replace(/[০-৯]/g, (digit) => String(bengaliDigits.indexOf(digit)))
     .replace(/[^\u0980-\u09FFA-Za-z0-9]+/g, " ")
     .trim()
