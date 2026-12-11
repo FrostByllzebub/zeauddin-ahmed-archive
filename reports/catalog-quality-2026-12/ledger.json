@@ -8863,9 +8863,9 @@
       "url": "https://zeauddinahmed.com/articles/2025-02-16-votadhikar-punoruddharer-shongskar",
       "baselineTextSha256": "df679df0b56ecc2b1fd59555ade07210de0a0a8275da1878267bdfea7a17be99",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
@@ -8875,6 +8875,13 @@
           "field": "body.0.paragraphs.2",
           "text": "সম্ভব হবে বলে হয় না",
           "question": "Restore apparently missing মনে before হয় না?",
+          "owner": "archive owner",
+          "status": "awaiting-owner-confirmation"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "text": "ইলেকট্রনিক ভোটার মেশিন",
+          "question": "Should this read ইলেকট্রনিক ভোটিং মেশিন, as defined earlier in the paragraph? Publisher has both forms.",
           "owner": "archive owner",
           "status": "awaiting-owner-confirmation"
         }
@@ -8890,6 +8897,27 @@
         "paragraphsRead": 10,
         "titleAndCaptionReviewed": true,
         "notes": "Read all ten paragraphs including first-part label. Awaiting missing-word confirmation. Preserved names, quotations and original paragraph boundaries; technical ভোটার মেশিন phrase not silently rewritten."
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T10:25:32.267109+00:00",
+        "url": "https://bn.viewsbangladesh.com/reforms-to-restore-voting-rights/",
+        "method": "Fresh full matching secondary publisher page read; title, byline, timestamp and distinctive narrative checked. Both queried wording defects also appear in publisher text.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "ভোটাধিকার পুনরুদ্ধারের সংস্কার",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-02-13T04:57:03.029Z",
+        "catalogDate": "2025-02-16",
+        "unknowns": [
+          "Primary Sangbad edition URL/date not independently verified.",
+          "Printed edition date not established."
+        ],
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:25:32.267109+00:00",
+        "url": "https://bn.viewsbangladesh.com/reforms-to-restore-voting-rights/",
+        "outcome": "Full secondary edition available; primary Sangbad source not recovered.",
+        "scope": "Secondary edition only."
       }
     },
     {

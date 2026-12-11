@@ -1,0 +1,129 @@
+{
+  "version": 146,
+  "sourceCommit": "0818a4385d942aaf66c38a07dcaa95183a04e99a",
+  "githubCommit": "7d25784e686f07d5bb68b77327e73438784d717c",
+  "deploymentId": "appgdep_6b1bcf59318881919037bff4adb8c171",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T10:25:57.084193+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48763209282,
+    "conclusion": "success"
+  },
+  "catalogRevision": "7b620e18b34784689c48ff9bdb79bfef79576a83b68d76c3a0034ccc148701ab",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2025-02-09-proshongo-shongbidhan-shongskar-comission-er-shuparish": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "লিখতে মানসম্মানে বাঁধছে",
+        "after": "লিখতে মানসম্মানে বাধছে",
+        "occurrences": 1,
+        "reason": "Correct বাধা-derived verb; not বাঁধা meaning tying."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "রাজনৈতিক দলগুলো স্বৈরতন্ত্র বিশ্বাস করে",
+        "after": "রাজনৈতিক দলগুলো স্বৈরতন্ত্রে বিশ্বাস করে",
+        "occurrences": 1,
+        "reason": "Restore missing locative vowel before বিশ্বাস করে."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "জাতীয় পার্টি ক্ষমতা থাকাকালীন",
+        "after": "জাতীয় পার্টি ক্ষমতায় থাকাকালীন",
+        "occurrences": 1,
+        "reason": "Restore missing locative ending before থাকাকালীন."
+      }
+    ],
+    "2025-02-02-ontorborti-shorkar-nagorikder-prottasha-ki-puron-hobe": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "সাহসী হয়ে ওঠছে",
+        "after": "সাহসী হয়ে উঠছে",
+        "occurrences": 1,
+        "reason": "Correct progressive verb vowel; publisher also prints উঠছে."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "আওয়ামী লীগকে খোঁড়াতে ঢুকানোর পক্ষে",
+        "after": "আওয়ামী লীগকে খোঁয়াড়ে ঢুকানোর পক্ষে",
+        "occurrences": 1,
+        "reason": "Correct corrupted word using matching publisher sentence, which prints খোঁয়াড়ে."
+      }
+    ],
+    "2025-01-05-shetpotre-notun-ki-ache": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "তবে বন্ধ করার যেত না",
+        "after": "তবে বন্ধ করা যেত না",
+        "occurrences": 1,
+        "reason": "Remove stray possessive ending in passive verb construction."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "মালয়েশীয়ার সেকেন্ড হোমে",
+        "after": "মালয়েশিয়ার সেকেন্ড হোমে",
+        "occurrences": 1,
+        "reason": "Correct country-name possessive spelling."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "কষ্ট করার দরকার ছিল কী?",
+        "after": "কষ্ট করার দরকার ছিল কি?",
+        "occurrences": 1,
+        "reason": "Use yes/no interrogative particle কি."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "শেখ হাসিনা শাসনামলের",
+        "after": "শেখ হাসিনার শাসনামলের",
+        "occurrences": 1,
+        "reason": "Restore missing possessive র."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "এই সব ক্ষেত্র চরম বিপর্যয়ের",
+        "after": "এই সব ক্ষেত্রে চরম বিপর্যয়ের",
+        "occurrences": 1,
+        "reason": "Restore missing locative vowel."
+      }
+    ]
+  },
+  "liveSeoEvidence": "live-checkpoint-146.json",
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, feed and anonymous private endpoint denial passed. Ten exact corrections verified live.",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 99,
+    "corrected": 57,
+    "reviewedParagraphs": 837,
+    "remaining": 401,
+    "tracks": {
+      "identity": {
+        "verified": 45,
+        "remaining": 455
+      },
+      "datesAndProvenance": {
+        "verified": 46,
+        "remaining": 454
+      },
+      "sourceAvailability": {
+        "verified": 60,
+        "remaining": 440
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 5,
+    "complete": false
+  },
+  "provenance": "Parliament row 455 corroborates title/author/Sangbad/day for column 98; primary URL and online-versus-print day remain unknown. Two matching secondary publisher editions verified for corrected columns. Column 97 secondary edition checked with two wording questions still awaiting owner confirmation. Five internal provenance issues remain unresolved."
+}
