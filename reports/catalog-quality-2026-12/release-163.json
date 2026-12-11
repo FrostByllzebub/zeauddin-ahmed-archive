@@ -1,0 +1,182 @@
+{
+  "version": 163,
+  "sourceCommit": "af8b5da8c6e693b06b665c48dd2b63598baae39e",
+  "githubCommit": "95aa250895bc8580b7589f5bb205d191ca732da0",
+  "deploymentId": "appgdep_6b1bedb377508191ad193f29e8b424dd",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T12:35:31.097651+00:00",
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48783381250,
+    "conclusion": "success"
+  },
+  "catalogRevision": "5f14a96c1a48c6998fe0d1fbc35703d6fb9641b2ead264643e1bbb6225855399",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2023-06-24-prostabito-bajet-o-ghoshito-mudraniti": [
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "আমানতে সুদহার বাড়ীর কারণে",
+        "after": "আমানতে সুদহার বাড়ার কারণে",
+        "occurrences": 1,
+        "reason": "Correct mistyped action-noun vowel in বাড়ার."
+      }
+    ],
+    "2023-06-17-jatiyo-bajet-2023-2024": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "এখন আরও কম কিনা হচ্ছে",
+        "after": "এখন আরও কম কেনা হচ্ছে",
+        "occurrences": 1,
+        "reason": "Correct passive verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "দ্বিগুণেরও বেশী",
+        "after": "দ্বিগুণেরও বেশি",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "বিশৃঙ্খল পরিস্থিতি কারণে",
+        "after": "বিশৃঙ্খল পরিস্থিতির কারণে",
+        "occurrences": 1,
+        "reason": "Restore missing possessive ending."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "কর্মহীন ও দারিদ্র্য মানুষের",
+        "after": "কর্মহীন ও দরিদ্র মানুষের",
+        "occurrences": 1,
+        "reason": "Use adjective modifying people."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "এই সুবিধার আওতা দেশীয়",
+        "after": "এই সুবিধার আওতায় দেশীয়",
+        "occurrences": 1,
+        "reason": "Restore missing locative ending."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "গুরুত্ব দেওয়া হয়েছে প্রস্তাবিত বাজেট।",
+        "after": "গুরুত্ব দেওয়া হয়েছে প্রস্তাবিত বাজেটে।",
+        "occurrences": 1,
+        "reason": "Restore missing locative ending."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "১৪ হাজারের বেশী",
+        "after": "১৪ হাজারের বেশি",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "টাকা কর হিসেব আদায়",
+        "after": "টাকা কর হিসেবে আদায়",
+        "occurrences": 1,
+        "reason": "Restore missing conjunctive ending."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "প্রথম উচ্চাভিলাষীর বাজেট",
+        "after": "প্রথম উচ্চাভিলাষী বাজেট",
+        "occurrences": 1,
+        "reason": "Remove stray possessive ending from adjective."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "সিদ্ধান্ত গ্রহণে বেশী ধীরস্থির",
+        "after": "সিদ্ধান্ত গ্রহণে বেশি ধীরস্থির",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      }
+    ],
+    "2023-06-10-visaniti-kon-nishedhaggya-noy": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "অবাধ, সুষ্ঠু ও শান্তিপূর্ণ নির্বাচনে যে বা যারা বাধাগ্রস্ত করবে",
+        "after": "অবাধ, সুষ্ঠু ও শান্তিপূর্ণ নির্বাচনকে যে বা যারা বাধাগ্রস্ত করবে",
+        "occurrences": 1,
+        "reason": "Correct object case ending of the election being obstructed."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "আমার সহকর্মীর এবতাদুল ইসলাম",
+        "after": "আমার সহকর্মী এবতাদুল ইসলাম",
+        "occurrences": 1,
+        "reason": "Remove stray possessive ending before subject name."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "এপিজে আবুল কালামকে",
+        "after": "এপিজে আবদুল কালামকে",
+        "occurrences": 1,
+        "reason": "Restore missing consonant in verified former Indian president name Abdul Kalam."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "বিএনপি কেন খুশী",
+        "after": "বিএনপি কেন খুশি",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      }
+    ],
+    "2023-06-04-gazipure-awami-lig-keno-harlo": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "আদালতে শরণাপন্ন হয়েও",
+        "after": "আদালতের শরণাপন্ন হয়েও",
+        "occurrences": 1,
+        "reason": "Correct possessive case ending before শরণাপন্ন."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "প্রায় ১০ বছর গাজীপুর ছিলাম",
+        "after": "প্রায় ১০ বছর গাজীপুরে ছিলাম",
+        "occurrences": 1,
+        "reason": "Restore missing locative ending in place name."
+      }
+    ]
+  },
+  "correctedOccurrences": 17,
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, search, feed and anonymous private endpoint denial passed. All 17 new correction rules / occurrences verified live after revision confirmation.",
+  "liveSeoEvidence": "live-checkpoint-163.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 136,
+    "corrected": 92,
+    "reviewedParagraphs": 1190,
+    "remaining": 364,
+    "tracks": {
+      "identity": {
+        "verified": 77,
+        "remaining": 423
+      },
+      "datesAndProvenance": {
+        "verified": 77,
+        "remaining": 423
+      },
+      "sourceAvailability": {
+        "verified": 114,
+        "remaining": 386
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 1,
+    "complete": false
+  },
+  "validationHistory": "All new exact forward and reverse occurrence guards passed before first full build; 65 tests passed. Current public revision confirmed before exact-text checks. No publication dates or slugs changed.",
+  "provenance": "June 24 publisher metadata and complete main body compared, agreeing with catalog date. June 17 cached publisher title/author/date and text corresponding to local paragraphs 0-8 compared; follow-up tool errors prevented publisher ending retrieval, and direct current HTTP redirects to generic category. All thirteen local paragraphs read; double negative pending owner clarification and not counted complete. June 10 full thirteen local paragraphs read, lawyer identity pending and not counted complete. APJ Abdul Kalam missing consonant independently supported by official Indian presidential roster. June 4 no safe publisher URL recovered; two spelling/case corrections, primary identity/date stay pending."
+}
