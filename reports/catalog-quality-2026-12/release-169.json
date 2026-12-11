@@ -1,0 +1,227 @@
+{
+  "version": 169,
+  "sourceCommit": "957a473de322bffeda85492a6c519e69d0b26226",
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2023-03-11-kadiyanider-biruddhe-joto-kshobh": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "জামায়াতে ইসলাম ও মাওলানা",
+        "after": "জামায়াতে ইসলামী ও মাওলানা",
+        "occurrences": 1,
+        "reason": "Restore missing final vowel in the attested organization name."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "আহমদিয়া পাকিস্তান চলে আসে",
+        "after": "আহমদিয়া পাকিস্তানে চলে আসে",
+        "occurrences": 1,
+        "reason": "Restore missing locative ending for migration destination."
+      }
+    ],
+    "2023-03-09-imf-er-rin-o-shart": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "পরিমাণ বেশী,",
+        "after": "পরিমাণ বেশি,",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "অনেক বেশী ডলার",
+        "after": "অনেক বেশি ডলার",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "যত বেশী দুর্নীতি",
+        "after": "যত বেশি দুর্নীতি",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "তত বেশী অর্থ",
+        "after": "তত বেশি অর্থ",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "টাকা বেশী হলে",
+        "after": "টাকা বেশি হলে",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "খুব বেশী হলে",
+        "after": "খুব বেশি হলে",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "সরকার বেশী দরে",
+        "after": "সরকার বেশি দরে",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "এত বেশী বৃদ্ধি",
+        "after": "এত বেশি বৃদ্ধি",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "জন্য বেশী চাপ",
+        "after": "জন্য বেশি চাপ",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "বেশী দামে চাল",
+        "after": "বেশি দামে চাল",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "বাংলাদেশে দ্রুতগতিতে অর্থনৈতিক পুনরুদ্ধার করতে",
+        "after": "বাংলাদেশ দ্রুতগতিতে অর্থনৈতিক পুনরুদ্ধার করতে",
+        "occurrences": 1,
+        "reason": "Remove stray locative ending from subject."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বাক্সপেটেরা",
+        "after": "বাক্সপেটরা",
+        "occurrences": 1,
+        "reason": "Correct dictionary-attested compound spelling."
+      }
+    ],
+    "2023-03-04-raggingyer-day-kar": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "ফুলপরী খাতুন সম্প্রতি",
+        "after": "ফুলপরী খাতুনের সম্প্রতি",
+        "occurrences": 1,
+        "reason": "Restore missing possessive ending before nominal complaint construction."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "বিশ্ববিদ্যালয়ের অঙ্গিনায়",
+        "after": "বিশ্ববিদ্যালয়ের আঙিনায়",
+        "occurrences": 1,
+        "reason": "Correct courtyard noun spelling attested in government dictionary."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "পেশীশক্তি",
+        "after": "পেশিশক্তি",
+        "occurrences": 2,
+        "reason": "Correct short vowel in পেশি."
+      }
+    ],
+    "2023-03-02-bhumikkhompo-mokabilay-desh-koto-prostut": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "এক মিনিটেও কম সময়",
+        "after": "এক মিনিটেরও কম সময়",
+        "occurrences": 1,
+        "reason": "Restore missing possessive consonant in comparative duration."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "মৃত্যুর সংখ্যা ক্রমান্বয় বাড়তে",
+        "after": "মৃত্যুর সংখ্যা ক্রমান্বয়ে বাড়তে",
+        "occurrences": 1,
+        "reason": "Restore missing adverbial ending."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "যেতে রাজী নয়",
+        "after": "যেতে রাজি নয়",
+        "occurrences": 1,
+        "reason": "Correct short vowel in রাজি."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "এতে উদ্ধারকাজে কিছুটা বিলম্বিতও হয়েছে",
+        "after": "এতে উদ্ধারকাজ কিছুটা বিলম্বিতও হয়েছে",
+        "occurrences": 1,
+        "reason": "Remove stray locative ending from subject."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "কয়েকদিন পূর্বে ৬.১ মাত্রার ভূমিকম্পে কেঁপে উঠছে",
+        "after": "কয়েকদিন পূর্বে ৬.১ মাত্রার ভূমিকম্পে কেঁপে উঠেছে",
+        "occurrences": 1,
+        "reason": "Restore missing vowel in completed verb explicitly anchored to prior event."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "যখন পর্যাপ্ত পুলিশ ভূমিকম্পের আঘাত থেকে রক্ষা পাবে। See less",
+        "after": "যখন পর্যাপ্ত পুলিশ ভূমিকম্পের আঘাত থেকে রক্ষা পাবে।",
+        "occurrences": 1,
+        "reason": "Remove copied platform interface label from end; preserve complete author sentence."
+      }
+    ]
+  },
+  "correctedOccurrences": 24,
+  "liveSeoEvidence": "live-checkpoint-169.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 149,
+    "corrected": 105,
+    "reviewedParagraphs": 1301,
+    "remaining": 351,
+    "tracks": {
+      "identity": {
+        "verified": 81,
+        "remaining": 419
+      },
+      "datesAndProvenance": {
+        "verified": 80,
+        "remaining": 420
+      },
+      "sourceAvailability": {
+        "verified": 134,
+        "remaining": 366
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "Full build and all 65 tests passed. Initial broad বেশি guard rejected an existing বেশির substring before mutations; replaced with ten unique context-specific phrase rules and rerecorded the final review hashes. No failing attempt published. UI removal uses full sentence as reversible exact guard. Primary dates publications slugs and quotations unchanged.",
+  "provenance": "Read columns 171-174 completely (8,8,8,7 paragraphs); all four completed. Preserved religious theological historical and political assertions quotations names dialect and older accepted variants. Exact source searches found no matching original publisher for 171 and 173; Deshkal 172 URL inaccessible and direct HTTP 403, identity/date tracks pending. Dainik Bangla 174 title author online 2 March 2023 09:04 and complete corresponding main article through author bio verified via web text; guarded stale note reconciled while original frozen history retained. Printed date unknown. All prior owner-dependent editorial questions and two explicit edition/date issues remain open.",
+  "warnings": [
+    "GitHub reports actions/checkout@v4 and actions/setup-node@v4 use deprecated Node.js 20 metadata; runner forces Node.js 24 and validation succeeded. Action major-version upgrade deferred to infrastructure work."
+  ],
+  "githubCommit": "b50b9a0cd6d8713cf0c59d4b3a36f7320f759108",
+  "deploymentId": "appgdep_6b1bf9fd99948191b981d7e758c6ff86",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "f2c43dc1116da4fe21ba0121829b34b333e8b509b554b851b6a7c9ce5338f5e3",
+  "smoke": "All 500 article routes/images, catalog/search revisions, security headers, search, feed and anonymous private endpoint denial passed. All 23 correction rules / 24 occurrences verified live after revision confirmation.",
+  "verifiedAt": "2026-12-11T13:28:21.344896+00:00",
+  "githubValidation": {
+    "runId": 48791995303,
+    "conclusion": "success"
+  }
+}
