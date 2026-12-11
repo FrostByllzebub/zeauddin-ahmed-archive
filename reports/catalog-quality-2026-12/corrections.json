@@ -1652,5 +1652,55 @@
       "occurrences": 1,
       "reason": "Use full stop for abbreviation, supported by publisher spelling."
     }
+  ],
+  "2024-01-06-mnda-arthnitih-smpdshali-votprarthi": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "ব্যবসা ইত্যাদি খাত প্রাপ্ত বেনিফিট",
+      "after": "ব্যবসা ইত্যাদি খাতে প্রাপ্ত বেনিফিট",
+      "occurrences": 1,
+      "reason": "Restore missing locative ending before প্রাপ্ত."
+    }
+  ],
+  "2023-12-16-transgender-o-shomajer-drishtibhongi": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "ইমেইলে হোচিমিনের সেশন স্পিকার হিসেবে আমন্ত্রণ",
+      "after": "ইমেইলে হোচিমিনকে সেশন স্পিকার হিসেবে আমন্ত্রণ",
+      "occurrences": 1,
+      "reason": "Correct object case ending for the invited guest."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "ছেলের শরীর নিয়ে জন্মে নিলেও",
+      "after": "ছেলের শরীর নিয়ে জন্ম নিলেও",
+      "occurrences": 1,
+      "reason": "Remove stray vowel from noun জন্ম before নিলেও."
+    }
+  ],
+  "2023-12-09-bharotbidbesh-keno-bangladesher-jatiyo-issue": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "অসংখ্য নারীর ধর্ষিতার দায়ে",
+      "after": "অসংখ্য নারীর ধর্ষণের দায়ে",
+      "occurrences": 1,
+      "reason": "Correct action-noun form in the existing allegation; preserve the allegation without factual rewriting."
+    }
+  ],
+  "2023-10-28-filistine-hamas-ki-chay": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "আর কোন জায়গায়ই থাকল না",
+      "after": "আর কোন জায়গাই থাকল না",
+      "occurrences": 1,
+      "reason": "Remove stray locative ending from subject জায়গাই."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "হাসান শুধু মুসলমান হলে",
+      "after": "হামাস শুধু মুসলমান হলে",
+      "occurrences": 1,
+      "reason": "Correct mistyped organization name in the paragraph consistently discussing হামাস."
+    }
   ]
 }

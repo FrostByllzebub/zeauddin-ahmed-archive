@@ -2,7 +2,7 @@ import type {ArchiveArticle} from './articles';
 import reconciliations from '../reports/catalog-quality-2026-12/provenance-reconciliations.json' with {type:'json'};
 
 type Reconciliation={
- before:Pick<ArchiveArticle,'authorNote'|'publishedAt'|'publication'|'section'|'originalUrl'>;
+ before:Pick<ArchiveArticle,'authorNote'|'publishedAt'|'publication'|'section'|'originalUrl'>&Partial<Pick<ArchiveArticle,'printedPublishedAt'|'hideOriginalSource'>>;
  after:{authorNote:string;section?:string};
 };
 const entries=reconciliations.entries as Record<string,Reconciliation>;
@@ -15,6 +15,9 @@ export function applyCatalogProvenance(article:ArchiveArticle):ArchiveArticle{
  if(reconciliation){
   for(const field of protectedFields){
    if(article[field]!==reconciliation.before[field])throw Error('Catalog provenance source drift: '+article.slug+'/'+field);
+  }
+  for(const field of ['printedPublishedAt','hideOriginalSource'] as const){
+   if(Object.hasOwn(reconciliation.before,field)&&article[field]!==reconciliation.before[field])throw Error('Catalog provenance source drift: '+article.slug+'/'+field);
   }
   if(Object.keys(reconciliation.after).some(field=>field!=='authorNote'&&field!=='section'))throw Error('Protected provenance output field: '+article.slug);
   return {...article,...reconciliation.after};

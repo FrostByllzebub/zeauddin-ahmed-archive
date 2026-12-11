@@ -438,6 +438,31 @@
         },
         "reviewedAt": "2026-12-11T11:44:35.838267+00:00"
       }
+    },
+    "2023-12-16-transgender-o-shomajer-drishtibhongi": {
+      "before": {
+        "authorNote": "Publisher-page verification matched Sangbad Online article https://sangbad.net.bd/opinion/post-editorial/111580/: the page credits জিয়াউদ্দীন আহমেদ, dates the printed article ১৬ December ২০২৩, and its body matches this archive record. The catalog retains ১৬ December as the online date and the canonical URL was added; direct Facebook verification remains pending because the profile-search session is temporarily rate-limited.",
+        "publishedAt": "2023-12-16",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/111580/",
+        "printedPublishedAt": "2023-12-17",
+        "hideOriginalSource": true
+      },
+      "after": {
+        "authorNote": "Historical verification recorded a matching Sangbad article at https://sangbad.net.bd/opinion/post-editorial/111580/. The owner later explicitly requested the printed copy be recorded as the next day, 2023-12-17, while retaining online 2023-12-16 and hiding the public original-source row. The URL remains stored for backend recordkeeping. A fresh audit retrieval on 2026-12-11 redirects to the generic opinion category at https://sangbad.net/opinion/post-editorial/111580/ and does not independently expose the historical title, author, body or date. The earlier note calling 16 December the printed date is preserved in reconciliation history; current printed metadata follows the owner confirmation, not that earlier label."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-11T11:52:22.567723+00:00",
+          "url": "https://sangbad.net.bd/opinion/post-editorial/111580/",
+          "redirectedUrl": "https://sangbad.net/opinion/post-editorial/111580/",
+          "outcome": "Fresh retrieval redirects to generic opinion category, not the historical article.",
+          "scope": "Cannot freshly verify historical identity/date/body from current response. Prior source-note claim is historical only. Owner explicitly requested printed next day 17 December, hidden public source row and preserved backend URL."
+        },
+        "reviewedAt": "2026-12-11T11:52:22.568530+00:00"
+      }
     }
   }
 }

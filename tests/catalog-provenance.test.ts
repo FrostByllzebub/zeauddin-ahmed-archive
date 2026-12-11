@@ -51,3 +51,15 @@ test('secondary source timestamps use Bangladesh dates without replacing primary
  assert.equal(category.section,'দেশ ও রাজনীতি');
  assert.equal(category.publishedAt,'2025-05-09');
 });
+
+test('edition-specific notes preserve the owner-confirmed print date and hidden source link',()=>{
+ const slug='2023-12-16-transgender-o-shomajer-drishtibhongi';
+ const source=catalogSourceRecords.find(article=>article.slug===slug)!;
+ const current=applyCatalogProvenance(source);
+ assert.equal(current.publishedAt,'2023-12-16');
+ assert.equal(current.printedPublishedAt,'2023-12-17');
+ assert.equal(current.hideOriginalSource,true);
+ assert.equal(current.originalUrl,'https://sangbad.net.bd/opinion/post-editorial/111580/');
+ assert.throws(()=>applyCatalogProvenance({...source,printedPublishedAt:'2023-12-16'}),/source drift/);
+ assert.throws(()=>applyCatalogProvenance({...source,hideOriginalSource:false}),/source drift/);
+});

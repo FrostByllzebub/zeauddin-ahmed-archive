@@ -13062,17 +13062,38 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "ব্যবসা ইত্যাদি খাত প্রাপ্ত বেনিফিট",
+          "after": "ব্যবসা ইত্যাদি খাতে প্রাপ্ত বেনিফিট",
+          "occurrences": 1,
+          "reason": "Restore missing locative ending before প্রাপ্ত."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 6 নির্বাচনী ইশতেহারে দিয়ে দুর্নীতি রোধে...: removing দিয়ে or changing ইশতেহারে to ইশতেহার are alternatives; ask before deciding."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T11:44:35.746409+00:00",
+        "paragraphsRead": 8,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all eight paragraphs. Corrected one missing locative ending only. Preserved all numerical values, names, quotations and legal/accounting assertions. Ambiguous ইশতেহারে দিয়ে left pending owner."
+      },
+      "sourceAvailabilityEvidence": {
+        "outcome": "Fresh targeted publisher/author/হলফনামা and exact-title fragment searches did not recover a matching publisher page. Catalog originalUrl empty.",
+        "scope": "Availability search only; primary identity/date remain pending.",
+        "checkedAt": "2026-12-11T11:50:24.944165+00:00"
       }
     },
     {
@@ -13084,10 +13105,47 @@
       "paragraphCount": 9,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-no-change",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "4ce5fb97bd2164205aab04e36e4dc7baa83187f714d197271ffd30082c98aca4"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "851e40bea9b0f60aef85df45dff0735db12fafdbfdd526065537b569760be18a"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "9589dba4a63652199c43bcee630493e27269be39a11e8332065e9e1021194588"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "54d9ad14d20b1ddb616f29ce1bf7ddca9fd8716ce5b6e56ef441404911693843"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "16c18ddd5de6e489e9948fcc97e262a96176691c3cb5d7a9d6a299ff22bbc910"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "634e7769395b67179af93eb8035bceee7b38e84d4b5acf454126ee15491f473a"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "4233fac2be3a3bc984d8e6a50451f892d60a2b7766003a60a7d325e09eb3ad2b"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "684e9e4e2b5eee8772cfda8473463bcd49c99f6acedf8fa78ee82904bef1035e"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "11eefa3d35d2ce5740ec5516962c89b3d4a131fec440538db52523df77321769"
+        }
+      ],
       "changes": [],
       "unresolved": [],
       "seoEvidence": {
@@ -13095,6 +13153,27 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T11:50:24.944197+00:00",
+        "url": null,
+        "outcome": "Catalog originalUrl empty. Fresh exact-title and author search attempted; no safe matching original publisher page recovered. Existing note describes a historical Facebook post/photo match, not fresh current availability.",
+        "scope": "Primary publisher link remains unknown; preserve owner-confirmed printed date 2023-12-24 separately. No inferred source URL added."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T11:50:25.453Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "f6b09a16c3d35a612f1f25c6bf5141ac8b9e4ef389a26961e19805376a2b32f5",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs. No unambiguous spelling/punctuation correction needed. Preserved personal names, quotations, accepted variants and all historical/political/numerical claims, including unreconciled sums. Retained owner-approved slug and separate next-day printed date."
+        ]
       }
     },
     {
@@ -13106,17 +13185,55 @@
       "paragraphCount": 9,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "ইমেইলে হোচিমিনের সেশন স্পিকার হিসেবে আমন্ত্রণ",
+          "after": "ইমেইলে হোচিমিনকে সেশন স্পিকার হিসেবে আমন্ত্রণ",
+          "occurrences": 1,
+          "reason": "Correct object case ending for the invited guest."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "ছেলের শরীর নিয়ে জন্মে নিলেও",
+          "after": "ছেলের শরীর নিয়ে জন্ম নিলেও",
+          "occurrences": 1,
+          "reason": "Remove stray vowel from noun জন্ম before নিলেও."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 1 আল্লাহর রাব্বুলের গজব: owner asked which religious wording was intended; preserve until confirmed."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T11:52:22.567704+00:00",
+        "paragraphsRead": 9,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read title, caption and all nine paragraphs, with bounded reread after earlier tool output truncation. Corrected invited-object case and birth noun only. Religious phrase pending; preserved names, quotations and historical/legal/medical assertions."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T11:52:22.567723+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/111580/",
+        "redirectedUrl": "https://sangbad.net/opinion/post-editorial/111580/",
+        "outcome": "Fresh retrieval redirects to generic opinion category, not the historical article.",
+        "scope": "Cannot freshly verify historical identity/date/body from current response. Prior source-note claim is historical only. Owner explicitly requested printed next day 17 December, hidden public source row and preserved backend URL."
+      },
+      "provenanceReconciliationEvidence": {
+        "record": "provenance-reconciliations.json",
+        "fields": [
+          "authorNote"
+        ],
+        "historicalIntakePreserved": true,
+        "primaryDateUnchanged": true
       }
     },
     {
@@ -13126,19 +13243,72 @@
       "url": "https://zeauddinahmed.com/articles/2023-12-09-bharotbidbesh-keno-bangladesher-jatiyo-issue",
       "baselineTextSha256": "ce1679092e05ff06a00617beda7f81cee516afb6109be7a7758d75f9be55b38c",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "অসংখ্য নারীর ধর্ষিতার দায়ে",
+          "after": "অসংখ্য নারীর ধর্ষণের দায়ে",
+          "occurrences": 1,
+          "reason": "Correct action-noun form in the existing allegation; preserve the allegation without factual rewriting."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 3 চীন ধমক খেলে: asked whether চীনের ধমক খেলে intended, as it changes the actor receiving the rebuke. Preserve until confirmed."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T11:54:01.854197+00:00",
+        "paragraphsRead": 7,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read title, caption and all seven paragraphs. Corrected one action-noun spelling only. Directional case ambiguity pending. Preserved personal names, figures, quotations, historical assertions and the source abbreviation আইএস without inferring another organization."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T11:54:01.854217+00:00",
+        "url": "https://viewsbangladesh.com/bn/why-antiindia-sentiment-becomes-national-issue-in-bangladesh/",
+        "title": "ভারতবিদ্বেষ কেন বাংলাদেশের জাতীয় ইস্যু",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2023-12-09T06:57:46.772Z",
+        "bangladeshLocalDate": "2023-12-09",
+        "scope": "Matching primary Bengali publisher body/title/author/date verified. Same ambiguous চীন ধমক phrase at publisher. Printed date unknown."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T11:54:01.854217+00:00",
+        "url": "https://viewsbangladesh.com/bn/why-antiindia-sentiment-becomes-national-issue-in-bangladesh/",
+        "title": "ভারতবিদ্বেষ কেন বাংলাদেশের জাতীয় ইস্যু",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2023-12-09T06:57:46.772Z",
+        "bangladeshLocalDate": "2023-12-09",
+        "scope": "Matching primary Bengali publisher body/title/author/date verified. Same ambiguous চীন ধমক phrase at publisher. Printed date unknown."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T11:54:01.854217+00:00",
+        "url": "https://viewsbangladesh.com/bn/why-antiindia-sentiment-becomes-national-issue-in-bangladesh/",
+        "title": "ভারতবিদ্বেষ কেন বাংলাদেশের জাতীয় ইস্যু",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2023-12-09T06:57:46.772Z",
+        "bangladeshLocalDate": "2023-12-09",
+        "scope": "Matching primary Bengali publisher body/title/author/date verified. Same ambiguous চীন ধমক phrase at publisher. Printed date unknown.",
+        "additionalEditions": [
+          {
+            "language": "en",
+            "url": "https://viewsbangladesh.com/why-antiindia-sentiment-becomes-national-issue-in-bangladesh/",
+            "title": "Why anti-India sentiment becomes national issue in Bangladesh",
+            "author": "Zeauddin Ahmed",
+            "timestamp": "2023-12-09T06:57:46.772Z",
+            "scope": "English edition retrieved; metadata and matching opening/narrative checked. English translation not copyedited as part of Bengali proofreading."
+          }
+        ]
       }
     },
     {
@@ -13150,17 +13320,94 @@
       "paragraphCount": 10,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "36abc83be1ee8adeb3015fea55f85227d936ce2b99cbe340cb477a31f2b04083"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "113e037af4616e1e0a8621ed4dbc752aadb8db3f397ec3f9281542a1b6e51cac"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "2b7a206417a4d00a6d4075e9f2dbda2a42d7fbacb7152624fdf1d0c4478927ae"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "af6b806f047de5c8e6848d3756beb64b8248459aef0f335ac402ef4b69140112"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "6383f55dc5f284cbf89a0079e0a27a90394a76c6b4b695defa0eb3870803c130"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "1d69e0788c0654a44f1958fff9b510f749268d106b6dfdbbf98d7f3a9710a705"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "75ec29acda294fa5ccef8792af0a983af92e64e44e1eeecca1a3947bfaa712f4"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "8715eb0eb820113ae3b15ddacd957876d265f467b6e0e91e15f296bb049767de"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "1b8844bf3cd76199cc576782d1ac1884b1907d82f96d63a88e54e8f5d37df2f9"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "27229dd39a0dcfe0fcd3505b1aa717dba0639941d5ca86b831978d729e03e91e"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "আর কোন জায়গায়ই থাকল না",
+          "after": "আর কোন জায়গাই থাকল না",
+          "occurrences": 1,
+          "reason": "Remove stray locative ending from subject জায়গাই."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "হাসান শুধু মুসলমান হলে",
+          "after": "হামাস শুধু মুসলমান হলে",
+          "occurrences": 1,
+          "reason": "Correct mistyped organization name in the paragraph consistently discussing হামাস."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T11:54:43.704891+00:00",
+        "url": null,
+        "outcome": "Catalog originalUrl empty. Fresh exact-title/author and distinctive secondary-publisher search attempted; no safely matched full publisher page recovered.",
+        "scope": "Availability search only; primary identity/date remain pending."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T11:54:44.116Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "8b6dae1b3f5632f4ebf0f5a687be05bfdabc71323d358e3ced39f84e9f407f32",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all ten paragraphs. Corrected one case ending and one mistyped organization name only. Preserved quotations, accepted variants, other names and all numerical/historical/geographic/legal claims without factual rewriting, including disputed chronology and location labels."
+        ]
       }
     },
     {
