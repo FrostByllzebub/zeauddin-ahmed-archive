@@ -1,0 +1,177 @@
+{
+  "version": 197,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-05-14-chacha-chowkidar-bidhay-thana-bhatijar": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "সমালোচনার ঝড় উঠে",
+        "after": "সমালোচনার ঝড় ওঠে",
+        "occurrences": 1,
+        "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "৫০০ টাকা করে দাবী করেন",
+        "after": "৫০০ টাকা করে দাবি করেন",
+        "occurrences": 1,
+        "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "রশিদ",
+        "after": "রসিদ",
+        "occurrences": 3,
+        "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "রশিদ দেওয়ার নিয়ম",
+        "after": "রসিদ দেওয়ার নিয়ম",
+        "occurrences": 1,
+        "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "মন্ত্রীর স্ত্রী খুশী হবেন",
+        "after": "মন্ত্রীর স্ত্রী খুশি হবেন",
+        "occurrences": 1,
+        "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "রেজিস্ট্রির ফি অনেক বেশী",
+        "after": "রেজিস্ট্রির ফি অনেক বেশি",
+        "occurrences": 1,
+        "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "সততার দাবীদার",
+        "after": "সততার দাবিদার",
+        "occurrences": 1,
+        "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+      }
+    ],
+    "2022-05-07-bangladeshe-manobadhikar-poristhiti": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "আমেরিকার কাছে বেশী গুরুত্বপূর্ণ",
+        "after": "আমেরিকার কাছে বেশি গুরুত্বপূর্ণ",
+        "occurrences": 1,
+        "reason": "Correct বেশি or finite verb vowel in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "দলের ভাবমূর্তি গড়ে উঠে",
+        "after": "দলের ভাবমূর্তি গড়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct বেশি or finite verb vowel in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বিচারপ্রার্থীদের এত বেশী হতাশাগ্রস্ত",
+        "after": "বিচারপ্রার্থীদের এত বেশি হতাশাগ্রস্ত",
+        "occurrences": 1,
+        "reason": "Correct বেশি or finite verb vowel in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "আরেকটু বেশী কৌশলী",
+        "after": "আরেকটু বেশি কৌশলী",
+        "occurrences": 1,
+        "reason": "Correct বেশি or finite verb vowel in narrow context."
+      }
+    ],
+    "2022-04-30-pakistaner-unpredictable-rajniti": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "দৃশ্যমান হয়ে উঠেনি",
+        "after": "দৃশ্যমান হয়ে ওঠেনি",
+        "occurrences": 1,
+        "reason": "Correct short vowel or finite verb spelling in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "বাংলাদেশী এক টাকায়",
+        "after": "বাংলাদেশি এক টাকায়",
+        "occurrences": 1,
+        "reason": "Correct short vowel or finite verb spelling in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "বিরোধ দৃশ্যমান হয়ে উঠে",
+        "after": "বিরোধ দৃশ্যমান হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct short vowel or finite verb spelling in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "এত বেশী বুঁদ হয়ে",
+        "after": "এত বেশি বুঁদ হয়ে",
+        "occurrences": 1,
+        "reason": "Correct short vowel or finite verb spelling in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "জনতার ভীড়ও লক্ষ্য",
+        "after": "জনতার ভিড়ও লক্ষ্য",
+        "occurrences": 1,
+        "reason": "Correct short vowel or finite verb spelling in narrow context."
+      }
+    ]
+  },
+  "correctedOccurrences": 18,
+  "verifiedFullLiveParagraphs": 13,
+  "liveSeoEvidence": "live-checkpoint-197.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 199,
+    "corrected": 155,
+    "reviewedParagraphs": 1696,
+    "remaining": 301,
+    "tracks": {
+      "identity": {
+        "verified": 90,
+        "remaining": 410
+      },
+      "datesAndProvenance": {
+        "verified": 89,
+        "remaining": 411
+      },
+      "sourceAvailability": {
+        "verified": 175,
+        "remaining": 325
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "sourceCommit": "4e72288dec184474ed5fe768797788c8898897ce",
+  "githubCommit": "790c862ca47c63b1a2a72578cc0a9c5fd9c3f453",
+  "deploymentId": "appgdep_6b1c27fdc90c81919fa2b1f0ef7a9c37",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "c83d10566890719744d4184333603d7f51518ff71fbb35dd54463d55b6a0b31b",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-11T16:44:14.956080+00:00",
+  "githubValidation": {
+    "runId": 48827730556,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images revisions security headers search feed and anonymous private endpoint denial passed. Sixteen guarded replacement rules/eighteen occurrences verified using thirteen complete expected live paragraphs; originals absent. Paragraph boundary whitespace trimmed identically to DOM extraction, no internal normalization.",
+  "validationHistory": "First exact-paragraph check caught old catalog revision during propagation. Rechecked same deployment after exact live/source revision matched; all13 paragraphs passed. Smoke/SEO independently passed. No redeployment or weakened guards.",
+  "provenance": "Read column233 seven paragraphs,234 eight,235 seven with titles captions headings fully. First nine narrow spelling/finite-form corrections, four receipt nouns রসিদ supported by government-hosted spelling table; no personal name affected. Second four short vowels/finite form; reread full paragraph6 after combined output truncation; preserve correlative যা যা/তা তা, dictionary-attested অবিমৃষ্যকারী and all rights legal constitutional political demographic geographic claims without adjudication. Third five narrow vowels/finite form; preserve foreign-name variants and all historical political legal financial numerical allegations dates/forecasts. All quotations names personally known colleagues and accepted older forms unchanged. Original URLs empty and fresh exact-title author searches unrelated/no results; historical FB notes not counted new source identity/date evidence. Two earlier explicit date issues and owner questions remain unresolved.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
