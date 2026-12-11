@@ -1,0 +1,111 @@
+{
+  "version": 182,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-10-22-kebinet-sochib-o-mukhyo-sochiber-bari": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "গণভবনে কখনো উঠেননি",
+        "after": "গণভবনে কখনো ওঠেননি",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "দুইটির বেশী সন্তান",
+        "after": "দুইটির বেশি সন্তান",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "অবশ বাড়ি নির্মাণের জন্য",
+        "after": "অবশ্য বাড়ি নির্মাণের জন্য",
+        "occurrences": 1,
+        "reason": "Restore missing conjunct in introductory অবশ্য."
+      }
+    ],
+    "2022-10-20-uponirbachon-batil-o-kichu-proshno": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "আস্থা শূন্যতে নেমে আসে",
+        "after": "আস্থা শূন্যে নেমে আসে",
+        "occurrences": 1,
+        "reason": "Correct locative form."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "যুক্তিসঙ্গত মনে হয় হয়নি",
+        "after": "যুক্তিসঙ্গত মনে হয়নি",
+        "occurrences": 1,
+        "reason": "Remove stray duplicate auxiliary while retaining negative claim."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "তাদের দাবী অনুযায়ী",
+        "after": "তাদের দাবি অনুযায়ী",
+        "occurrences": 1,
+        "reason": "Correct দাবি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "সরকারের দাবীর পক্ষে",
+        "after": "সরকারের দাবির পক্ষে",
+        "occurrences": 1,
+        "reason": "Correct দাবির vowel."
+      }
+    ]
+  },
+  "correctedOccurrences": 7,
+  "liveSeoEvidence": "live-checkpoint-182.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 173,
+    "corrected": 129,
+    "reviewedParagraphs": 1492,
+    "remaining": 327,
+    "tracks": {
+      "identity": {
+        "verified": 88,
+        "remaining": 412
+      },
+      "datesAndProvenance": {
+        "verified": 87,
+        "remaining": 413
+      },
+      "sourceAvailability": {
+        "verified": 149,
+        "remaining": 351
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "All narrow field occurrence and corrected-context absence guards passed before mutations. Full local reads recorded with title caption heading and all paragraph hashes. Stray auxiliary removal retains original negative assertion.",
+  "provenance": "Read columns 203 and 204 completely, eight and nine paragraphs respectively with titles captions headings. Three narrow spelling corrections in secretary-residences column; original URL empty, exact title-author search unrelated material only. Four narrow spelling/inflection corrections in by-election column; retained Deshkal publisher URL unavailable. Preserve quoted elliptical political wording, author-role paragraph, period predictions, names foreign variants older accepted forms all numerical building-cost historical legal electoral and personal claims, and original paragraph split after কিন্তু. No fresh identity/date verification inferred. Two previous explicit provenance issues and prior owner wording questions remain unresolved.",
+  "warnings": [
+    "GitHub action v4 Node 20 metadata warning persists; forced Node 24 validation succeeded. Infrastructure action upgrade remains separate."
+  ],
+  "sourceCommit": "681d1657564f62b616b0ebb95ffd76cc45a8b2c0",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "githubCommit": "e468b4e1e444314918213320c55da0bbc99a5524",
+  "deploymentId": "appgdep_6b1c100c717481919f3f3464641fba60",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "33b03a5821ce4b32486c8e99d0cb19a8c98631ac0adeaf397e5ebdf5b7da3900",
+  "verifiedAt": "2026-12-11T15:01:38.718804+00:00",
+  "githubValidation": {
+    "runId": 48808313134,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 article routes and images, revisions, security headers, search, feed and anonymous private endpoint denial passed. All seven correction rules / occurrences verified using six complete expected live paragraphs; original paragraphs absent."
+}
