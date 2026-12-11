@@ -13419,17 +13419,91 @@
       "paragraphCount": 11,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "366d9f6f52c2b9e5aa8f8c0e0ad3acaa104f519322cf4a0e1ce0590efc044815"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "5685a5fbd2a67639dad74437e9d72c6b68bd13011e164f470901053294b94af9"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "97d28e15e08cd1e9d945fabd80f10eeee1dd5aafd041f3edd3015f19459c32ae"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "be218b1cec97831772689520a577c1dde27a31e667281ee1bf244912b9491d80"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "1b1e0c96289d98972a007a70fc4d3dd19da809509a07066db45aeb6ab5d9221c"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "82bb162670ccb569dbdbc17f8397bc2605656159a861947b4e6ff17e7644ed0e"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "a70c3135d55963f13054195082e287192826e36b4f01fa02dd26a516a45b4ed8"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "476d4eb79e968165d0f7dc80bd6d4140f7273b5736d731576257b15812e665d6"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "5bc2a860caf3870d14ef483fd393252bf235fa09e8ac9d9bcbc4c14778b564d2"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "7c7e37db3c11a0f6994fbe0c93701f4223e1bbc1a5b9dfc75da272d83e028a76"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "ffd17edc6080cf7e709bd91c8c36cdf564f65d68cb39f0d9cf1786a3c84a77cf"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "দেশের নিরাপত্তা বিঘ্ন হয়",
+          "after": "দেশের নিরাপত্তা বিঘ্নিত হয়",
+          "occurrences": 1,
+          "reason": "Restore adjective ending in বিঘ্নিত হয়."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:03:52.080134+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/125832",
+        "outcome": "Current direct retrieval HTTP 403; web tool failed. Earlier cached metadata/opening display 16 October 2023, different title মিথ্যা নয়, আরাধনা হোক সত্যের and matching author. Remaining publisher body not freshly compared.",
+        "scope": "Secondary Deshkal edition is not independent proof of primary Sangbad October 7 date. Frozen prior complete-match assertion retained historically; current verification limitations recorded."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T12:03:52.601Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "10de94eeb972281a2672947dc7208c26f60343fd40e697e1e57c91a02159870e",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption and all eleven paragraphs with bounded reread. Corrected missing adjective ending only. Preserved accepted apostrophe convention quoted speech facts names figures and political claims. Current publisher access blocked and primary date remains independently unverified."
+        ]
       }
     },
     {
@@ -13439,19 +13513,62 @@
       "url": "https://zeauddinahmed.com/articles/2023-10-02-juktorashtrer-visa-nitir-proyog-porjalochona",
       "baselineTextSha256": "eaf96941c02e9c1b7e6422a3970a6c5758639b55747fe13e2a925464e93a1bed",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
       "changes": [],
-      "unresolved": [],
+      "unresolved": [
+        "Paragraph 2 আওয়ামী সূক্ষ্ম: owner asked whether missing লীগ should be restored; publisher also omits the word."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T12:03:52.080134+00:00",
+        "paragraphsRead": 9,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all nine Bengali paragraphs, title and caption. No new unambiguous spelling/punctuation corrections. Preserve যুক্তি করে and all historical/political/numerical claims. Missing party-name word pending. English translation not copyedited or appended."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T12:03:52.080134+00:00",
+        "url": "https://viewsbangladesh.com/bn/discussing-implementation-of-visa-policy-of-usa/",
+        "title": "যুক্তরাষ্ট্রের ভিসা নীতির প্রয়োগ পর্যালোচনা",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2023-10-03T03:44:41.205Z",
+        "bangladeshLocalDate": "2023-10-03",
+        "scope": "Full nine-paragraph Bengali publisher text matches catalog apart from existing proofreading. Catalog October 2 date explicitly owner-confirmed earlier; retain it and document current publisher October 3 discrepancy. Print date unknown. English edition has additional ending material, not silently added to Bengali original."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T12:03:52.080134+00:00",
+        "url": "https://viewsbangladesh.com/bn/discussing-implementation-of-visa-policy-of-usa/",
+        "title": "যুক্তরাষ্ট্রের ভিসা নীতির প্রয়োগ পর্যালোচনা",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2023-10-03T03:44:41.205Z",
+        "bangladeshLocalDate": "2023-10-03",
+        "scope": "Full nine-paragraph Bengali publisher text matches catalog apart from existing proofreading. Catalog October 2 date explicitly owner-confirmed earlier; retain it and document current publisher October 3 discrepancy. Print date unknown. English edition has additional ending material, not silently added to Bengali original."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:03:52.080134+00:00",
+        "url": "https://viewsbangladesh.com/bn/discussing-implementation-of-visa-policy-of-usa/",
+        "title": "যুক্তরাষ্ট্রের ভিসা নীতির প্রয়োগ পর্যালোচনা",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2023-10-03T03:44:41.205Z",
+        "bangladeshLocalDate": "2023-10-03",
+        "scope": "Full nine-paragraph Bengali publisher text matches catalog apart from existing proofreading. Catalog October 2 date explicitly owner-confirmed earlier; retain it and document current publisher October 3 discrepancy. Print date unknown. English edition has additional ending material, not silently added to Bengali original.",
+        "additionalEditions": [
+          {
+            "url": "https://viewsbangladesh.com/en/discussing-implementation-of-visa-policy-of-usa/",
+            "language": "en",
+            "timestamp": "2023-10-03T03:44:41.205Z",
+            "scope": "English title/author/date and complete rendered translation inspected for identity context; translation not copyedited."
+          }
+        ]
       }
     },
     {
@@ -13461,19 +13578,69 @@
       "url": "https://zeauddinahmed.com/articles/2023-09-23-karensir-udbhob-ebong-note-mudrone-bangladesh",
       "baselineTextSha256": "77b164ef8649bb4d297cb219f7b4f60204ebab1b7b9a122a4820c6304b40bc96",
       "paragraphCount": 13,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "পাকিস্তানি টাকার প্রচলন ছিল তখন",
+          "after": "পাকিস্তানি টাকার প্রচলন ছিল; তখন",
+          "occurrences": 1,
+          "reason": "Separate two independent clauses with a semicolon."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "শুধু প্রাকৃতিক দিক থেকেই নয় টাকা",
+          "after": "শুধু প্রাকৃতিক দিক থেকেই নয়, টাকা",
+          "occurrences": 1,
+          "reason": "Insert clause-separating comma."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 4 প্রায় আড়াই হাজার পূর্বে: asked owner whether missing বছর should be restored."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T12:05:13.742567+00:00",
+        "paragraphsRead": 13,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all thirteen Bengali paragraphs title caption and headings. Two clause punctuation corrections; missing time-unit word pending. All dates quantities technical historical claims byline designation and accepted variants preserved."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T12:05:13.742567+00:00",
+        "url": "https://viewsbangladesh.com/bn/origin-of-currency-and-banknote-printing-in-bangladesh/",
+        "title": "কারেন্সির উদ্ভব এবং নোট মুদ্রণে বাংলাদেশ",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2023-09-23T05:32:58.598Z",
+        "bangladeshLocalDate": "2023-09-23",
+        "scope": "Full thirteen-paragraph Bengali text, title, author and graphic credit match. Existing local proofreading differs from publisher typos; do not reintroduce those. Printed edition date unknown."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T12:05:13.742567+00:00",
+        "url": "https://viewsbangladesh.com/bn/origin-of-currency-and-banknote-printing-in-bangladesh/",
+        "title": "কারেন্সির উদ্ভব এবং নোট মুদ্রণে বাংলাদেশ",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2023-09-23T05:32:58.598Z",
+        "bangladeshLocalDate": "2023-09-23",
+        "scope": "Full thirteen-paragraph Bengali text, title, author and graphic credit match. Existing local proofreading differs from publisher typos; do not reintroduce those. Printed edition date unknown."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:05:13.742567+00:00",
+        "url": "https://viewsbangladesh.com/bn/origin-of-currency-and-banknote-printing-in-bangladesh/",
+        "title": "কারেন্সির উদ্ভব এবং নোট মুদ্রণে বাংলাদেশ",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2023-09-23T05:32:58.598Z",
+        "bangladeshLocalDate": "2023-09-23",
+        "scope": "Full thirteen-paragraph Bengali text, title, author and graphic credit match. Existing local proofreading differs from publisher typos; do not reintroduce those. Printed edition date unknown."
       }
     },
     {
@@ -13485,17 +13652,150 @@
       "paragraphCount": 10,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "f9e60e7bf88e063660d4f306d1fee33b953daf894ecbdf2517f835db75eee21f"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "33bec65cef578ec3bef8d95e718af28e0679cd949af7d2d10bfde6dbda3fc7a9"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "ca1cae825f96157ea13822197bccff41de602f68e350ea04e3b2f85de71ab778"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "8ff24b47443687bb57ecb826a1741f4d9c2c59e7df69c4560d23a6dc2a34af7d"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "20ede9dc6eaf3cb3ee38013d144943dba03914b671ac55bed82e0b496e9410b6"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "8829fb044df66bdf4a18daac2a0260fff3a6871506660592c2208dfe21e11660"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "992604f2d71e368fc0f8458069d4b1b214e437adf8f23c889c0fd30532c2b9d9"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "df668311cec2d9dd9ef2a44f97bc7378311cb810b4703f9ffc9ef7bd511ab925"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "c7533936393c9b9137e03a5cc4d5e22450d2cc32afbf2779e897bc77af0a16aa"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "ac55921e5f2650c6e298d01d7464cdf8de15ab95d352a14697115d7ca0b46c2b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "এবারে ডেঙ্গুর রোগীর",
+          "after": "এবারে ডেঙ্গু রোগীর",
+          "occurrences": 1,
+          "reason": "Remove stray possessive ending from disease modifier."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "বাঙ্গালীরা",
+          "after": "বাঙালিরা",
+          "occurrences": 2,
+          "reason": "Correct Bengali ethnonym spelling."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "সর্বাধুনিক মারণাস্ত্র সামনে",
+          "after": "সর্বাধুনিক মারণাস্ত্রের সামনে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive ending before সামনে."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "বেশী",
+          "after": "বেশি",
+          "occurrences": 2,
+          "reason": "Correct vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "মশারী",
+          "after": "মশারি",
+          "occurrences": 1,
+          "reason": "Correct vowel in মশারি."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "বেশী",
+          "after": "বেশি",
+          "occurrences": 1,
+          "reason": "Correct vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "অনেক বলছেন",
+          "after": "অনেকে বলছেন",
+          "occurrences": 1,
+          "reason": "Restore subject ending."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "খুশী",
+          "after": "খুশি",
+          "occurrences": 1,
+          "reason": "Correct vowel in খুশি."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "অন্ধকার পরিবেশ থাকতে",
+          "after": "অন্ধকার পরিবেশে থাকতে",
+          "occurrences": 1,
+          "reason": "Restore missing locative ending."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "কমবেশী",
+          "after": "কমবেশি",
+          "occurrences": 1,
+          "reason": "Correct vowel in কমবেশি."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:05:13.742567+00:00",
+        "url": null,
+        "outcome": "Catalog original URL empty. Fresh exact-title/author and distinctive dengue/Kanta Biswas/author searches yielded no safely attributable publisher article.",
+        "scope": "Primary identity/date remain independently unverified; no inferred URL added."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T12:05:14.232Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "92d2ec03dd99cf5b9db1c390a08632ef6215373bfae60d13e5c6fca41e606fe7",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption and all ten paragraphs. Corrected ethnonym vowels missing case endings and subject ending only. Preserved medical historical and numerical claims personal names and accepted variants. No safe current publisher URL found."
+        ]
       }
     },
     {

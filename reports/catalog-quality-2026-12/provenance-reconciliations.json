@@ -463,6 +463,27 @@
         },
         "reviewedAt": "2026-12-11T11:52:22.568530+00:00"
       }
+    },
+    "2023-10-07-mithyar-noy-aradhna-hok-sotyer": {
+      "before": {
+        "authorNote": "Sampratik Deshkal’s publisher page confirms the matching title, author, publication, and complete article text. It displays publication date ১৬ October ২০২৩, while the local Facebook/catalog record is dated ৭ October ২০২৩; the catalog date is retained and the discrepancy is flagged for review.",
+        "publishedAt": "2023-10-07",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": "https://www.shampratikdeshkal.com/opinion/125832"
+      },
+      "after": {
+        "authorNote": "The primary catalog edition remains সংবাদ, 2023-10-07. A secondary Sampratik Deshkal URL is retained; earlier cached metadata/opening identifies মিথ্যা নয়, আরাধনা হোক সত্যের by জিয়াউদ্দীন আহমেদ, displayed 16 October 2023. Current audit retrieval on 2026-12-11 returned HTTP 403, so the remaining publisher body and primary Sangbad date were not independently reverified. The earlier complete-match assertion is preserved in frozen intake history, not treated as fresh verification. No primary date or source URL was changed."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-11T12:03:52.080134+00:00",
+          "url": "https://www.shampratikdeshkal.com/opinion/125832",
+          "outcome": "Current direct retrieval HTTP 403; web tool failed. Earlier cached metadata/opening display 16 October 2023, different title মিথ্যা নয়, আরাধনা হোক সত্যের and matching author. Remaining publisher body not freshly compared.",
+          "scope": "Secondary Deshkal edition is not independent proof of primary Sangbad October 7 date. Frozen prior complete-match assertion retained historically; current verification limitations recorded."
+        }
+      }
     }
   }
 }
