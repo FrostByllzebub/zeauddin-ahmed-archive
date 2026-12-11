@@ -16531,19 +16531,103 @@
       "url": "https://zeauddinahmed.com/articles/2023-04-01-amerikar-banking-khate-songkot",
       "baselineTextSha256": "3d50321d4d3f4c7eabe6e8ce3fe8f518acb9a1ba2f48a44d337b5f2bc6d8ca26",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "d2330ee09ad84c498737a9373f6d3fb5a08aa5c50c44830787e80f595529770c"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "79a1ee48be563b5b98c57c678acc69dd8f5dfcee866706aaddde3b25b766f903"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "329d1eda29b874b23bbac6802933eea3862214c2c8812f9607fd297e5afddf0b"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "a2e6e41c6f0e1869a3275241f8c538447e1b3b1818dc968473ece899ae65f8b0"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "968cfffbc34ae7e4959c4b0b6424775613583aa6353979a4106fb688c71880e2"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "dd538df2f9f54ddd1574274fa5cabf094f0e19cdf5371e11a018b9ac5ff63546"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "d218dc0fc3a0cc102bf25c5fe1f01aba63f32ce961f3061ea65575dc3a40f9ff"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "963b89cf2cf24621c637627c317f6400cf2ae04e3988083498bddefa0996916c"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "57ad510d53885edfb135977d20abc8d8bc406450350edd054932e688df18d4da"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "মনিটরিং থাকে নেই",
+          "after": "মনিটরিং নেই",
+          "occurrences": 1,
+          "reason": "Remove accidental extra verb before negative; publisher also has নেই."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "url": "https://www.dainikbangla.com.bd/opinion/17547/1680316067",
+        "title": "আমেরিকার ব্যাংকিং খাতে সংকট",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১ এপ্রিল, ২০২৩ ০৮:২৭",
+        "checkedAt": "2026-12-11T13:12:28.133890+00:00",
+        "scope": "Read publisher title author publication timestamp and main body through author bio. All nine manuscript paragraphs correspond, with ordinary copy edits and omission of a Farmers Bank/PK Halder passage in publisher paragraph 4. Preserve manuscript edition differences and all dates amounts and claims. Printed edition date unknown. Direct retrieval 403 but web tool exposes main article."
+      },
+      "datesAndProvenanceEvidence": {
+        "url": "https://www.dainikbangla.com.bd/opinion/17547/1680316067",
+        "title": "আমেরিকার ব্যাংকিং খাতে সংকট",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১ এপ্রিল, ২০২৩ ০৮:২৭",
+        "checkedAt": "2026-12-11T13:12:28.133890+00:00",
+        "scope": "Read publisher title author publication timestamp and main body through author bio. All nine manuscript paragraphs correspond, with ordinary copy edits and omission of a Farmers Bank/PK Halder passage in publisher paragraph 4. Preserve manuscript edition differences and all dates amounts and claims. Printed edition date unknown. Direct retrieval 403 but web tool exposes main article."
+      },
+      "sourceAvailabilityEvidence": {
+        "url": "https://www.dainikbangla.com.bd/opinion/17547/1680316067",
+        "title": "আমেরিকার ব্যাংকিং খাতে সংকট",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১ এপ্রিল, ২০২৩ ০৮:২৭",
+        "checkedAt": "2026-12-11T13:12:28.133890+00:00",
+        "scope": "Read publisher title author publication timestamp and main body through author bio. All nine manuscript paragraphs correspond, with ordinary copy edits and omission of a Farmers Bank/PK Halder passage in publisher paragraph 4. Preserve manuscript edition differences and all dates amounts and claims. Printed edition date unknown. Direct retrieval 403 but web tool exposes main article."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T13:12:28.696Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "bce8da28d243711d7b8f7aa5defbf6fb123525629dc7986bf53453ea719bcc48",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all nine manuscript paragraphs title caption headings and complete publisher article through author bio in bounded outputs. Removed extra থাকে before নেই, corroborated by publisher. Preserved correct কাটছাঁট older সঙ্কট উল্লেখিত যোগান অবসায়ন variants personal names numbers dates historical claims and manuscript edition differences. Verified publisher identity and online date; printed date unknown."
+        ]
       }
     },
     {
@@ -16555,18 +16639,54 @@
       "paragraphCount": 9,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "সমঝোতার হলে",
+          "after": "সমঝোতা হলে",
+          "occurrences": 1,
+          "reason": "Remove stray possessive ending."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "বড় অংকের অর্থ",
+          "after": "বড় অঙ্কের অর্থ",
+          "occurrences": 1,
+          "reason": "Correct consonant cluster in অঙ্ক."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 5 সমর্থনযোগ্য হয়: owner asked whether নয় intended; preserve until confirmed."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
-      }
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T13:12:28.133890+00:00",
+        "paragraphsRead": 9,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all nine paragraphs title caption and headings in bounded outputs. Correct clear inflection spelling or verb vowel errors only. Preserve personal-name transliterations historical dates quoted language political judgments economic figures and factual assertions. Owner-dependent wording remains unchanged."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:12:28.133890+00:00",
+        "url": null,
+        "outcome": "Exact-title author search yielded unrelated material and no matching publisher.",
+        "scope": "Identity and online publication date remain independently unverified."
+      },
+      "preservedNameEvidence": [
+        {
+          "text": "আইজ্যাক রবিন",
+          "url": "https://teachers.gov.bd/content/details/969097",
+          "note": "Attested Bengali transliteration; do not replace with another transliteration as a spelling correction."
+        }
+      ]
     },
     {
       "number": 169,
@@ -16577,18 +16697,68 @@
       "paragraphCount": 9,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "উজ্জীবিত হয়ে উঠে",
+          "after": "উজ্জীবিত হয়ে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "যুক্তরাষ্ট্রমুখী হয়ে উঠে",
+          "after": "যুক্তরাষ্ট্রমুখী হয়ে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "অনুকূল মনোভাব গড়ে উঠে",
+          "after": "অনুকূল মনোভাব গড়ে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "আওয়ামী লীগ বিরোধিতা করতে",
+          "after": "আওয়ামী লীগের বিরোধিতা করতে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive ending."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 8 বৈমাত্রীয়সুলভ: owner asked whether বিমাতৃসুলভ or বৈমাত্রেয়সুলভ intended; preserve until confirmed."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
-      }
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T13:12:28.133890+00:00",
+        "paragraphsRead": 9,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all nine paragraphs title caption and headings in bounded outputs. Correct clear inflection spelling or verb vowel errors only. Preserve personal-name transliterations historical dates quoted language political judgments economic figures and factual assertions. Owner-dependent wording remains unchanged."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:12:28.133890+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/107149",
+        "outcome": "Publisher URL inaccessible through web tool; direct HTTP checked below.",
+        "scope": "Identity and online publication date remain independently unverified.",
+        "directHttpStatus": 403
+      },
+      "lexicalReferences": [
+        {
+          "url": "https://ovidhan.khichuri.net/%E0%A6%AC%E0%A7%88%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A7%9F/",
+          "note": "বৈমাত্রেয় is dictionary form but intended comparison may instead be বিমাতৃসুলভ; await owner rather than infer."
+        }
+      ]
     },
     {
       "number": 170,
@@ -16597,19 +16767,113 @@
       "url": "https://zeauddinahmed.com/articles/2023-03-18-adanir-bidyut-niye-bitorko",
       "baselineTextSha256": "7db64a7f0dbde840e64f2c73678c9fb389b43ace66b6bf0435597d6ab89f3635",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "e1a04adedede417d1e650abf18f48bf862371d3b21d4b6c06204f1e221031a5c"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "c731e81d7e481493e6d16499c8133fb2c3824ac732b194c8d0e323f69b714227"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "7c2c7f1ee3f31b8af0f98ce35188065c51dc022fbb993fc3f4fc70533fe7fac7"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "4ff71884d60c1376b754db155f2e5e0571215bbc6d0841a7a85f11f9a3ec4b5f"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "d4bf09578e0e3295b8c57c4412beb5bfb9c3610d8ac9a459b9e825a100b88965"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "52a7770154856175af91143dc292d6f6f177a7a668351a17313334f074d4163b"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "f9348dd49bbc23df4cf44f848301952c945b24e697d7a5956890e17b039ccd5e"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "f0caf2446c4d3b055bb69e935ce45c728b7b673808103d929a59c84dafb3c010"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "এতে আদানির এক বিলিয়ন ডলার সাশ্রয় করবে",
+          "after": "এতে আদানি এক বিলিয়ন ডলার সাশ্রয় করবে",
+          "occurrences": 1,
+          "reason": "Remove stray possessive ending from subject before finite verb; preserve saving amount and beneficiary."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "গড়ে উঠেনি",
+          "after": "গড়ে ওঠেনি",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "রিক্সা-বেবীট্যাক্সি",
+          "after": "রিকশা-বেবিট্যাক্সি",
+          "occurrences": 1,
+          "reason": "Correct consonant and short vowel in borrowed vehicle names."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T13:13:35.775219+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/90519/",
+        "title": "আদানির বিদ্যুৎ নিয়ে বিতর্ক",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "শনিবার, ১৮ মার্চ ২০২৩",
+        "scope": "Web tool exposes historical publisher page with title author date and complete main body through author bio. All eight manuscript paragraphs compared. Publisher repeats a pullquote and has ordinary editing differences; retained manuscript narrative. Direct HTTP 200 redirects to https://sangbad.net/opinion/post-editorial/90519/ titled মতামত | সংবাদ without this article. Historical page date agrees with catalog; current live publisher body and printed date not verified."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T13:13:35.775219+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/90519/",
+        "title": "আদানির বিদ্যুৎ নিয়ে বিতর্ক",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "শনিবার, ১৮ মার্চ ২০২৩",
+        "scope": "Web tool exposes historical publisher page with title author date and complete main body through author bio. All eight manuscript paragraphs compared. Publisher repeats a pullquote and has ordinary editing differences; retained manuscript narrative. Direct HTTP 200 redirects to https://sangbad.net/opinion/post-editorial/90519/ titled মতামত | সংবাদ without this article. Historical page date agrees with catalog; current live publisher body and printed date not verified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:13:35.775219+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/90519/",
+        "title": "আদানির বিদ্যুৎ নিয়ে বিতর্ক",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "শনিবার, ১৮ মার্চ ২০২৩",
+        "scope": "Web tool exposes historical publisher page with title author date and complete main body through author bio. All eight manuscript paragraphs compared. Publisher repeats a pullquote and has ordinary editing differences; retained manuscript narrative. Direct HTTP 200 redirects to https://sangbad.net/opinion/post-editorial/90519/ titled মতামত | সংবাদ without this article. Historical page date agrees with catalog; current live publisher body and printed date not verified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T13:13:36.214Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "f7b8ac4f501703d523a93d497f6d5388aa5792f4905b89b13a6ef035dab32d6c",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight manuscript paragraphs title caption headings and historical publisher page through author bio. Corrected stray subject possessive ending verb vowel and borrowed vehicle consonant and short vowel. Preserved all technical units costs dates contract terms political opinions and publisher edition differences. Historical source metadata agrees; direct current publisher URL returns a generic category so availability remains documented unknown."
+        ]
       }
     },
     {

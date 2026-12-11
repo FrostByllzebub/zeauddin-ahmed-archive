@@ -2756,5 +2756,83 @@
       "occurrences": 1,
       "reason": "Correct short vowel in non-Sanskrit noun."
     }
+  ],
+  "2023-04-01-amerikar-banking-khate-songkot": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "মনিটরিং থাকে নেই",
+      "after": "মনিটরিং নেই",
+      "occurrences": 1,
+      "reason": "Remove accidental extra verb before negative; publisher also has নেই."
+    }
+  ],
+  "2023-03-25-orokkhito-non-dr-muhammad-yunus": [
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "সমঝোতার হলে",
+      "after": "সমঝোতা হলে",
+      "occurrences": 1,
+      "reason": "Remove stray possessive ending."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "বড় অংকের অর্থ",
+      "after": "বড় অঙ্কের অর্থ",
+      "occurrences": 1,
+      "reason": "Correct consonant cluster in অঙ্ক."
+    }
+  ],
+  "2023-03-23-muktijuddhe-parashoktigulor-bhumika": [
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "উজ্জীবিত হয়ে উঠে",
+      "after": "উজ্জীবিত হয়ে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "যুক্তরাষ্ট্রমুখী হয়ে উঠে",
+      "after": "যুক্তরাষ্ট্রমুখী হয়ে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "অনুকূল মনোভাব গড়ে উঠে",
+      "after": "অনুকূল মনোভাব গড়ে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "আওয়ামী লীগ বিরোধিতা করতে",
+      "after": "আওয়ামী লীগের বিরোধিতা করতে",
+      "occurrences": 1,
+      "reason": "Restore missing possessive ending."
+    }
+  ],
+  "2023-03-18-adanir-bidyut-niye-bitorko": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "এতে আদানির এক বিলিয়ন ডলার সাশ্রয় করবে",
+      "after": "এতে আদানি এক বিলিয়ন ডলার সাশ্রয় করবে",
+      "occurrences": 1,
+      "reason": "Remove stray possessive ending from subject before finite verb; preserve saving amount and beneficiary."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "গড়ে উঠেনি",
+      "after": "গড়ে ওঠেনি",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "রিক্সা-বেবীট্যাক্সি",
+      "after": "রিকশা-বেবিট্যাক্সি",
+      "occurrences": 1,
+      "reason": "Correct consonant and short vowel in borrowed vehicle names."
+    }
   ]
 }

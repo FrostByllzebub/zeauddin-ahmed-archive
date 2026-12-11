@@ -507,6 +507,52 @@
           "scope": "Main publisher article read through author bio, matching narrative from Chandrayaan opening to tailoring closing. Publisher has editorial wording/paragraph changes and omits a manuscript line about afterlife; retain manuscript rather than replacing it. Published headline spelling দরজিগিরি differs from corrected catalog দর্জিগিরি. Primary online date agrees. Printed date unknown; direct HTTP retrieval 403 but web tool exposed article text."
         }
       }
+    },
+    "2023-04-01-amerikar-banking-khate-songkot": {
+      "before": {
+        "authorNote": "Exact-title Facebook-profile search for ‘আমেরিকার ব্যাংকিং খাতে সঙ্কট’ returned a differently titled Bitu post dated ১৯ May ২০২২, ‘বাংলাদেশের আর্থিক স্বাস্থ্য এখনো এত দুর্বল নয়’, rather than this ১ April ২০২৩ record. The broader search ‘ব্যাংকিং খাতে’ surfaced unrelated Bitu posts from ২০১৯, ২০২০, ২০২১, ২০২২, and ২০২৬. No matching article body, publication metadata, or original URL was exposed; this record remains unresolved.",
+        "publishedAt": "2023-04-01",
+        "publication": "দৈনিক বাংলা",
+        "section": "মতামত",
+        "originalUrl": "https://www.dainikbangla.com.bd/opinion/17547/1680316067"
+      },
+      "after": {
+        "authorNote": "The retained Dainik Bangla publisher URL identifies জিয়াউদ্দীন আহমেদ and online publication 1 April 2023 at 08:27 (updated 08:28). The fresh audit read the matching main article through its author bio. Publisher copy editing and the omission of the manuscript Farmers Bank/PK Halder passage remain edition differences; the manuscript is preserved. The headline spelling সংকট and catalog সঙ্কট are retained variants. Earlier unsuccessful Facebook-search notes remain in frozen intake history; printed edition date remains unknown."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "url": "https://www.dainikbangla.com.bd/opinion/17547/1680316067",
+          "title": "আমেরিকার ব্যাংকিং খাতে সংকট",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "displayDate": "১ এপ্রিল, ২০২৩ ০৮:২৭",
+          "checkedAt": "2026-12-11T13:12:28.133890+00:00",
+          "scope": "Read publisher title author publication timestamp and main body through author bio. All nine manuscript paragraphs correspond, with ordinary copy edits and omission of a Farmers Bank/PK Halder passage in publisher paragraph 4. Preserve manuscript edition differences and all dates amounts and claims. Printed edition date unknown. Direct retrieval 403 but web tool exposes main article."
+        }
+      }
+    },
+    "2023-03-18-adanir-bidyut-niye-bitorko": {
+      "before": {
+        "authorNote": "Publisher-page verification matched Sangbad Online article https://sangbad.net.bd/opinion/post-editorial/90519/: the page credits জিয়াউদ্দীন আহমেদ, dates the article ১৮ March ২০২৩, and its body matches this archive record. The canonical URL was added; direct Facebook verification remains pending because the profile-search session is temporarily rate-limited.",
+        "publishedAt": "2023-03-18",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/90519/"
+      },
+      "after": {
+        "authorNote": "The retained Sangbad URL is backed by historical publisher text exposed through the web tool: আদানির বিদ্যুৎ নিয়ে বিতর্ক, জিয়াউদ্দীন আহমেদ, Saturday 18 March 2023. The fresh audit read the complete main article through the author bio and matched all eight manuscript paragraphs; editorial differences and an extra publisher pullquote are preserved as edition differences. A direct HTTP check now redirects to a generic মতামত category page at sangbad.net, so the historical article is not currently confirmed reachable there. Printed edition date remains unknown; earlier Facebook verification is not required to support the historical publisher evidence."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-11T13:13:35.775219+00:00",
+          "url": "https://sangbad.net.bd/opinion/post-editorial/90519/",
+          "title": "আদানির বিদ্যুৎ নিয়ে বিতর্ক",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "displayDate": "শনিবার, ১৮ মার্চ ২০২৩",
+          "scope": "Web tool exposes historical publisher page with title author date and complete main body through author bio. All eight manuscript paragraphs compared. Publisher repeats a pullquote and has ordinary editing differences; retained manuscript narrative. Direct HTTP 200 redirects to https://sangbad.net/opinion/post-editorial/90519/ titled মতামত | সংবাদ without this article. Historical page date agrees with catalog; current live publisher body and printed date not verified."
+        }
+      }
     }
   }
 }
