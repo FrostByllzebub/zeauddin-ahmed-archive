@@ -1,0 +1,133 @@
+{
+  "version": 133,
+  "sourceCommit": "42a25354a64d1d94eb93469b77a5b6f33e24c814",
+  "githubCommit": "84dab90",
+  "deploymentId": "appgdep_6b1bb8f7505c8191a01d8bdb0b5d0dfe",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T08:50:41.962065+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48748054516,
+    "conclusion": "success"
+  },
+  "catalogRevision": "663f345784ec3508c4ad18d921798826385a51a8e1064ba71cb5db9b40d2a8a0",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2026-03-07-notun-governor-oporiharjo-chilo": [
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "অবিমৃশ্যকারী",
+        "after": "অবিমৃষ্যকারী",
+        "occurrences": 1,
+        "reason": "Dictionary-attested spelling অবিমৃষ্যকারী; correct শ to ষ."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "চালুর করার",
+        "after": "চালু করার",
+        "occurrences": 1,
+        "reason": "Remove stray র before করার; minimal typographical correction."
+      }
+    ],
+    "2026-02-21-bnp-pass-jamat-o-pass": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "ভোটারদের কেন্দ্রে প্রবেশ করতে না দেওয়া হয়নি",
+        "after": "ভোটারদের কেন্দ্রে প্রবেশ করতে দেওয়া হয়নি",
+        "occurrences": 1,
+        "reason": "Owner explicitly confirmed removing duplicate না on 2026-12-11; no independent factual revision."
+      }
+    ],
+    "2026-02-14-ontorborti-shorkar-jatike-ki-dilo": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "মিজানুর রহমান আজাহারীও",
+        "after": "মিজানুর রহমান আজহারীও",
+        "occurrences": 1,
+        "reason": "Correct identifiable public-figure name আজহারী; agrees with the next occurrence and established Bengali spelling."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "দেশের সব প্রায় সব সেক্টরের",
+        "after": "দেশের প্রায় সব সেক্টরের",
+        "occurrences": 1,
+        "reason": "Remove accidentally duplicated সব; retain the qualifier প্রায় and the intended meaning."
+      }
+    ],
+    "2026-02-07-oitihashik-nirbachone-jamayat": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "জামায়াতকে সরকারে সমর্থন দেওয়ার",
+        "after": "জামায়াতকে সরকারের সমর্থন দেওয়ার",
+        "occurrences": 1,
+        "reason": "Restore missing র in সরকারের; preserve existing statement and wording."
+      }
+    ],
+    "2026-01-24-bank-dhosher-day-kar": [
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "অবিমৃশ্যকারী",
+        "after": "অবিমৃষ্যকারী",
+        "occurrences": 1,
+        "reason": "Dictionary-attested spelling অবিমৃষ্যকারী with ষ."
+      }
+    ]
+  },
+  "liveSeoEvidence": "live-checkpoint-133.json",
+  "smoke": "500 article routes/images, catalog/search revisions, security headers, feed and anonymous private-endpoint denial passed. All seven edits verified in production HTML.",
+  "provenanceConfirmation": {
+    "slug": "2026-02-21-bnp-pass-jamat-o-pass",
+    "date": "2026-02-21",
+    "ownerConfirmed": true,
+    "frozenSourcePreserved": true,
+    "guardedOverlayTestPassed": true,
+    "compiledModuleWithConfirmation": "dist/server/_next/static/articles-kv2uJMra.js",
+    "scope": "Source record and confirmation coexist. Date label was already 2026; no printed date inferred."
+  },
+  "publisherAvailability": {
+    "checkpoint": "publisher-availability-133.json",
+    "urlsChecked": 170,
+    "missingPublisherUrls": 331,
+    "classificationHints": {
+      "content-needs-review": 59,
+      "network-error": 3,
+      "generic-category-page": 41,
+      "possible-article-match": 33,
+      "http-error": 34
+    },
+    "articleCertification": false
+  },
+  "proofreading": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 55,
+    "corrected": 17,
+    "reviewedParagraphs": 425,
+    "remaining": 445,
+    "tracks": {
+      "identity": {
+        "verified": 21,
+        "remaining": 479
+      },
+      "datesAndProvenance": {
+        "verified": 22,
+        "remaining": 478
+      },
+      "sourceAvailability": {
+        "verified": 22,
+        "remaining": 478
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "complete": false
+  },
+  "goalComplete": false
+}
