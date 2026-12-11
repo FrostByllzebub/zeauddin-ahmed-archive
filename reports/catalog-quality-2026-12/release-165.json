@@ -1,0 +1,124 @@
+{
+  "version": 165,
+  "sourceCommit": "5d76391d3299f0533164186f82ddc164286ea929",
+  "githubCommit": "fdddec08e712b9bdbdcf8cec4fa5b09a72f17503",
+  "deploymentId": "appgdep_6b1bf0eef3f8819187e92cfc1cc0fbe8",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T12:48:56.908391+00:00",
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48785573058,
+    "conclusion": "success"
+  },
+  "catalogRevision": "92a772ba8991a16b3a803ed6cfdb53fb4186adeae14d9156709afea291389af8",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2023-05-12-prdhanmontrir-bidesh-sofor-niye-kotakkh": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "ক্ষমা চাওয়া চাইতে হবে",
+        "after": "ক্ষমা চাইতে হবে",
+        "occurrences": 1,
+        "reason": "Remove accidentally duplicated apology-request construction; preserve the question and actors."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "কিছুদিন আগে সংসদ বলেছেন",
+        "after": "কিছুদিন আগে সংসদে বলেছেন",
+        "occurrences": 1,
+        "reason": "Restore missing locative ending."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "বিশ্বব্যাংক ১২০ কোটি ডলার দেওয়ার কথা ছিল",
+        "after": "বিশ্বব্যাংকের ১২০ কোটি ডলার দেওয়ার কথা ছিল",
+        "occurrences": 1,
+        "reason": "Restore missing possessive ending."
+      }
+    ],
+    "2023-05-11-sudaner-grihoyuddho": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "সামরিক ও বেসামরিক কর্তৃত্বের মধ্য দ্বন্দ্ব",
+        "after": "সামরিক ও বেসামরিক কর্তৃত্বের মধ্যে দ্বন্দ্ব",
+        "occurrences": 1,
+        "reason": "Restore missing locative ending in মধ্যে."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "অস্ত্র সরবরাহ করে থেকে",
+        "after": "অস্ত্র সরবরাহ করে থাকে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      }
+    ],
+    "2023-05-06-bidyanonder-jakat-fand": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "মিসকীনরাই বেশী হকদার",
+        "after": "মিসকীনরাই বেশি হকদার",
+        "occurrences": 1,
+        "reason": "Correct vowel in বেশি; preserve religious transliteration."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "(রাঃ)-কে",
+        "after": "(রা.)-কে",
+        "occurrences": 1,
+        "reason": "Use abbreviation full stop rather than visarga."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "ক্ষুধার্ত ও সুবিধাবঞ্চিতদের মানুষের",
+        "after": "ক্ষুধার্ত ও সুবিধাবঞ্চিত মানুষের",
+        "occurrences": 1,
+        "reason": "Remove stray possessive/plural ending from adjective."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "এতদসত্ত্বেও",
+        "after": "এতৎসত্ত্বেও",
+        "occurrences": 1,
+        "reason": "Correct Sanskrit sandhi consonant spelling."
+      }
+    ]
+  },
+  "correctedOccurrences": 9,
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, search, feed and anonymous private endpoint denial passed. All nine correction rules / occurrences verified live after revision confirmation.",
+  "liveSeoEvidence": "live-checkpoint-165.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 139,
+    "corrected": 95,
+    "reviewedParagraphs": 1215,
+    "remaining": 361,
+    "tracks": {
+      "identity": {
+        "verified": 78,
+        "remaining": 422
+      },
+      "datesAndProvenance": {
+        "verified": 77,
+        "remaining": 423
+      },
+      "sourceAvailability": {
+        "verified": 120,
+        "remaining": 380
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "All new exact forward/reverse occurrence guards passed. First full build and all 65 tests passed. Dates, primary publication names and slugs unchanged.",
+  "provenance": "May 12 catalog edition has matching May 14 Dainik Bangla secondary title/author/full body; original Sangbad attribution and primary date uncertainty assigned to owner and remain unresolved. Current body spelling review complete; date track pending. May 11 Sudan publisher request 403; historical source note retained and current identity/date still pending. May 6 all seven paragraphs read; opening সামর্থ্য wording pending owner, so not counted as complete review. Religious arguments quotations names and historical claims preserved."
+}
