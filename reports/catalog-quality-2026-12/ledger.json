@@ -6410,19 +6410,140 @@
       "url": "https://zeauddinahmed.com/articles/2025-08-28-bibhuranjan-shorkarer-biday-i-ki-shesh-biday-naki-tarpor-o-ache",
       "baselineTextSha256": "836c667392fc40e7caf020ae48af40664fb400dd124899499c07e19b5ba1af33",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "23622f044f75c38674baa27782369ddbf27bee778563026f4323f97e35133a8b"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "869276e6b3b62f00c70bda8d8b46fd5d5a912fc44a940784e06b408b0b4ea064"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "f57472ac66709c48611b9d5ba2d588f4811aa65bc19571c4c113fba83aa70cda"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "8faf8693f98d435ec3eb64c5aeb4904fbd32b862c50ce01dccab7bc811ade3c0"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "3d164c3602ff992f69bd25c228745370b0ec7ec774ef14bb843ddd79cbc5db0a"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "89298ba0f45453dc8775dd6f25585943484aad0b8d6d3a013903f0ee7279918b"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "63e625236cce463869ffb8de97a893022fa813f18aba3007bc298f2eb90ad199"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "f233256b6861c7c907d948832a344c869813df41c388f4f33586ae3701552f12"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "0f534b4a7ef24480fb86abaaeba7534e1a42803808fbd8ce5f217b214c08aa7e"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "cece45f717a5abc247f2561e7560b1bf86fc8e29496ebf07390a67c16fab3315"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "খোলা চিঠি’ অভিধায়ে",
+          "after": "খোলা চিঠি’ অভিধায়",
+          "occurrences": 1,
+          "reason": "Remove extra vowel sign in case-inflected অভিধায় (অভিধা + এ)."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "খন্দকার মনিরুজ্জমান",
+          "after": "খন্দকার মনিরুজ্জামান",
+          "occurrences": 1,
+          "reason": "Restore missing vowel sign in identifiable journalist name; preserve attested first-vowel variant."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "এতদসত্ত্বেও",
+          "after": "এতৎসত্ত্বেও",
+          "occurrences": 1,
+          "reason": "Correct consonant sandhi in established word; preserve meaning."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "editorialReferences": [
+        {
+          "url": "https://bangla.bdnews24.com/bangladesh/b8555d452ee5",
+          "supports": "তারিখ is the attested pseudonym; preserve, do not infer তারেক."
+        },
+        {
+          "url": "https://www.ittefaq.com.bd/341405/গণমাধ্যমের-সহযোগিতা-চাইল-আওয়ামী-লীগ",
+          "supports": "Identifiable journalist name মনিরুজ্জামান attested; restore missing vowel only."
+        },
+        {
+          "url": "https://accessibledictionary.gov.bd/inc/inc_bn_bn.php?alp=অ&page=74",
+          "supports": "Base noun অভিধা."
+        },
+        {
+          "url": "https://bengaligrammar.com/কিছু-শব্দের-অশুদ্ধ-শুদ্ধ/",
+          "supports": "Spelling pair এতদ্সত্ত্বেও / এতৎসত্ত্বেও."
+        },
+        {
+          "url": "https://www.freebanglafont.com/bangla-to-english-alpha.php?key=liquid%2C",
+          "supports": "অবসায়ন attested; preserve original metaphor rather than replace with অবসান."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:29:58.888Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "a66892f28557b86ef8fa19cb15b036d9717c82c7eaaabe60e8777fd064d7505b",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all ten paragraphs in prior continuation, and re-read paragraphs 1 and 4 before edits. Corrected three letter-level spelling errors. Verified and retained pseudonym তারিখ, attested অবসায়ন, names, quotations and all claims. Preserved awkward sentence construction requiring substantive rewriting outside spelling/punctuation scope."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T09:32:41.139632+00:00",
+        "url": "https://bn.viewsbangladesh.com/is-there-still-more-to-come-after-bibhuranjan-sarkars-tragic-departure/",
+        "method": "Freshly inspected publisher heading, byline, visible timestamp and distinctive body passages against catalog. Publisher edits not imported.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "বিভুরঞ্জন সরকারের বিদায়ই কি শেষ বিদায়, নাকি তারপরও আছে!",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-08-28T05:32:00.894Z",
+        "catalogDate": "2025-08-28",
+        "unknowns": [
+          "Printed publication date not independently established or inferred."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Online article identity/date only. No byte-for-byte text agreement claimed."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:32:41.139632+00:00",
+        "url": "https://bn.viewsbangladesh.com/is-there-still-more-to-come-after-bibhuranjan-sarkars-tragic-departure/",
+        "outcome": "Expected full publisher article with recognizable heading, author and online timestamp.",
+        "scope": "Current online article availability."
       }
     },
     {
@@ -6432,19 +6553,100 @@
       "url": "https://zeauddinahmed.com/articles/2025-08-22-shorbodoliyo-oikko-kore-pathor-khaowa-shesh-kore-tilao-khete-hobe",
       "baselineTextSha256": "4383e86879a99086e24e78bbee4b93257a0ee6e210a0aa442f55bc520dde2792",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "653171cb1796bd3449cab4e3876ff30852b180081f41cf48f14de58c18ec755b"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "77c522f07c047cc87a41afad69eedf9ce4fbacdd3979a678281997534bb0804c"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "2582dea9f1914873d0a6eda75e7c83a22b8407fb334eaa2a1a838c17ec02a676"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "e461a25f15d5e2db465c9f62cc304c160a4a9c096f5cc04f4653b06ceda968de"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "6135b503b009d7b4cf233088ba5b91894f257381fad3356da1726d3bdf678eb1"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "06e5dc1afd9c404421cdb71121bebce05911c727dca1a9109b735931f85ac3bd"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "3e6991067701589a05af3eadb6f1111f10e537546d8a4112d25e10a9de78ed38"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "6f338b213fe11f26571a959db238f71077c8c6b7a7eeaf0f89128cf145ce0870"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "9581e9046cb792d18a4203392a232b0df1e17de7ae7794d435e7b3dfcffc59b7"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "ভোলাগঞ্জ পাথর কোয়ারি পাশে",
+          "after": "ভোলাগঞ্জ পাথর কোয়ারির পাশে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive র before পাশে; geography and meaning unchanged."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:30:26.623Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "fcbfcbbf321886fc2662d543d54439a83fc00bb97a59305eb85fca328f8ff6da",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs. Restored one missing case-ending letter. Preserved quotes, colloquialisms, older variants, paragraph continuations, names, figures and all claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T09:32:41.139632+00:00",
+        "url": "https://bn.viewsbangladesh.com/hillocks-will-be-gobbled-up-also-after-stones-thru-allparty-unity/",
+        "method": "Freshly inspected publisher heading, byline, visible timestamp and distinctive body passages against catalog. Publisher edits not imported.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "সর্বদলীয় ঐক্য করে পাথর খাওয়া শেষ করে টিলাও খেতে হবে!",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-08-22T05:15:19.420Z",
+        "catalogDate": "2025-08-22",
+        "unknowns": [
+          "Printed publication date not independently established or inferred."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Online article identity/date only. No byte-for-byte text agreement claimed."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:32:41.139632+00:00",
+        "url": "https://bn.viewsbangladesh.com/hillocks-will-be-gobbled-up-also-after-stones-thru-allparty-unity/",
+        "outcome": "Expected full publisher article with recognizable heading, author and online timestamp.",
+        "scope": "Current online article availability."
       }
     },
     {
@@ -6454,19 +6656,138 @@
       "url": "https://zeauddinahmed.com/articles/2025-08-14-ashonno-jatiyo-nirbachone-jor-jar-mulluk-tar-nitir-oboshan-hok",
       "baselineTextSha256": "dde05b35aa7cd1a6460b8958c0fc0809350614c65956a0427c3458d8194b5cd6",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "43a281010cbc51cfe59812dbd79d2e90382bdd4b7e352126d0820e9ac2e87368"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "2edaac3a3e64abaa2b6588c761a597010e5aea5f31999ae787a3d3a5cef61732"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "73a9cf218fd4f0c19946a5f9db8e7b8e6ad27155a4887916bedacb396802a49c"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "f66557b7d1660af223c9f544e668ad589ec2037d526f0ff1c1e317b017ac516c"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "fbbe5605a7fa8785fb4226d69ffe269621b0fac36852b8932b3ac710f06f6c75"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "f31d7a238234ccb22969d72b9d374c2fd83744011997ffa7a3f119ed9b77db4d"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "20e48caf059c2f57001e06ee23f5e0ffcb44de1a90de820e68e4ce06930175c1"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "0c1e320727215d21058e0b7b46201569c2b45b6936c159079c6d5c4b1cfee506"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "f7cde8175dffc52b542a38acd5ba7fe5811241b8ddd15ef365f0a83113e35b74"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "ছন্দের শৈল্পিক দোলা থাকা,",
+          "after": "ছন্দের শৈল্পিক দোলা থাকে,",
+          "occurrences": 1,
+          "reason": "Correct vowel sign in finite verb থাকে; no meaning change."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "পৃষ্ঠপোষকতা করার অভিযোগ ওঠছে",
+          "after": "পৃষ্ঠপোষকতা করার অভিযোগ উঠছে",
+          "occurrences": 1,
+          "reason": "Correct present-progressive verb vowel উঠছে."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "জামায়েতে ইসলামের অভিযোগ",
+          "after": "জামায়াতে ইসলামের অভিযোগ",
+          "occurrences": 1,
+          "reason": "Correct vowel in party name, matching repeated জামায়াতে elsewhere in article."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সরকারের আনুকূল্য ওঠে গেলে",
+          "after": "সরকারের আনুকূল্য উঠে গেলে",
+          "occurrences": 1,
+          "reason": "Correct conjunctive verb vowel উঠে before গেলে."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "ভোটকেন্দ্রে ‘শুকুইজ্জা’দের সংখ্যাও",
+          "after": "ভোটকেন্দ্রে ‘শুকুজ্জা’দের সংখ্যাও",
+          "occurrences": 1,
+          "reason": "Use owner-confirmed name শুকুজ্জা for the same repeatedly identified person; preserve quotation context. Narrow sentence context makes reversal unambiguous beside existing correct occurrences."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "editorialReferences": [
+        {
+          "url": "https://accessibledictionary.gov.bd/bengali-to-bengali/?alp=&page=839",
+          "supports": "মাজুর attested meaning অক্ষম/অসহায়; preserve."
+        },
+        {
+          "path": "reports/catalog-quality-2026-12/README.md",
+          "supports": "Protected owner-confirmed name শুকুজ্জা; apply in this matching repeated context."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:31:27.180Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "36d5f4a068df1011db75d0483ac1d632e8487e8d917bf4f0de72089ac727a9da",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs. Corrected three verb vowels, one party-name vowel and one owner-confirmed name variant in the same repeated context. Preserved dictionary-attested মাজুর, quotations, other naming shorthand, numbers and all claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T09:32:41.139632+00:00",
+        "url": "https://bn.viewsbangladesh.com/let-might-is-right-policy-end-in-upcoming-national-election/",
+        "method": "Freshly inspected publisher heading, byline, visible timestamp and distinctive body passages against catalog. Publisher edits not imported.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "আসন্ন জাতীয় নির্বাচনে ‘জোর যার মুল্লুক তার’ নীতির অবসান হোক",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-08-14T05:34:31.081Z",
+        "catalogDate": "2025-08-14",
+        "unknowns": [
+          "Printed publication date not independently established or inferred."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Online article identity/date only. No byte-for-byte text agreement claimed."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:32:41.139632+00:00",
+        "url": "https://bn.viewsbangladesh.com/let-might-is-right-policy-end-in-upcoming-national-election/",
+        "outcome": "Expected full publisher article with recognizable heading, author and online timestamp.",
+        "scope": "Current online article availability."
       }
     },
     {
