@@ -24125,17 +24125,114 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "21083db02ea60cccd6c0d82c98af2f177608cda8593173b7030d0b24a9d10b86"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "6f37861b365067c38468e6ba9f5d5335617a68e695781a99b8c57d1f751c6709"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "9806334cd3c65bdd144ac4cdf9d4e76da6cd4d40d119717b700df73695fbbeed"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "66c9d075367c3e05cdbac20e35355b6a55d42a86fad5ec983bea5dac687e2d27"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "3a5eac4804c2ebe446939757713e639dc02b923461bce416be7fe09d934794fb"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "76bb5d577c6b199688723b8ef89aa38b51722e0a495929b2812a673aa5c1ff2b"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "09493e80acde9619f8f07b6a7c5598c520e9b501f0ee939e5829653f87ed4321"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "সমালোচনার ঝড় উঠে",
+          "after": "সমালোচনার ঝড় ওঠে",
+          "occurrences": 1,
+          "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "৫০০ টাকা করে দাবী করেন",
+          "after": "৫০০ টাকা করে দাবি করেন",
+          "occurrences": 1,
+          "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "রশিদ",
+          "after": "রসিদ",
+          "occurrences": 3,
+          "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "রশিদ দেওয়ার নিয়ম",
+          "after": "রসিদ দেওয়ার নিয়ম",
+          "occurrences": 1,
+          "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "মন্ত্রীর স্ত্রী খুশী হবেন",
+          "after": "মন্ত্রীর স্ত্রী খুশি হবেন",
+          "occurrences": 1,
+          "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "রেজিস্ট্রির ফি অনেক বেশী",
+          "after": "রেজিস্ট্রির ফি অনেক বেশি",
+          "occurrences": 1,
+          "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "সততার দাবীদার",
+          "after": "সততার দাবিদার",
+          "occurrences": 1,
+          "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh exact-title author query no matching page. Historical FB note not new date/identity evidence. Receipt রসিদ versus রশিদ supported by spelling table in government-hosted dictionary/spelling reference https://file-chittagong.portal.gov.bd/uploads/d0028341-e7ed-4175-9c4c-619938a6244b/67d/7de/7db/67d7de7db478d016836057.pdf page399; no person named রশিদ affected."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T16:37:54.985Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "28412a8671275e478ca32ffda52fc7379c7b6764f65457d6243c460fbc78cae5",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all seven paragraphs fully in three bounded chunks. Nine narrow spelling/finite-form corrections, including four receipt nouns রসিদ corroborated by government-hosted spelling reference. All quotes/proverb names personally known colleagues currency amounts dates legal/institutional political religious financial allegations and first/third-person experiences preserved; no factual adjudication. Keep accepted older টিকেট এগজামিনার স্বত্ববান হাজী. Empty original URL and no matching exact-title query; no fresh date/identity verification inferred."
+        ]
       }
     },
     {
@@ -24147,17 +24244,97 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "8a161346250510954f3597ace54f1b288411bc8be87a3fcbe7588f3972c4ebbb"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "e00fa300d8b68bd6b5da92f6e894eecda69f302c894575e6bfa11f16bf7436f2"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "b75ac9878451640aee2d778644c1fa228c2f198a47f81e2b493402582dad6b9e"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "02e0769e76c06be48b78b102a86ac4cb2c139da1540c5fd891c6e3dd6e4d2119"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "b739eba3682e78cbb75fb1d5732f0744787c6858ab394d0cd7584834f85e61f5"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "0bfbe269f225a19318d8fc0452273dc1123336af9456aa39be9c339ea4a91ee7"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "758ee215fd80d4c08e6a743bb8157b1e941b94d78df39204b565973f1180b071"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "d27a8ac39aefbf4ed9e0087bafb5a198e226644ccd904eeceed4dfffa404e7a7"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "আমেরিকার কাছে বেশী গুরুত্বপূর্ণ",
+          "after": "আমেরিকার কাছে বেশি গুরুত্বপূর্ণ",
+          "occurrences": 1,
+          "reason": "Correct বেশি or finite verb vowel in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "দলের ভাবমূর্তি গড়ে উঠে",
+          "after": "দলের ভাবমূর্তি গড়ে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct বেশি or finite verb vowel in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বিচারপ্রার্থীদের এত বেশী হতাশাগ্রস্ত",
+          "after": "বিচারপ্রার্থীদের এত বেশি হতাশাগ্রস্ত",
+          "occurrences": 1,
+          "reason": "Correct বেশি or finite verb vowel in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "আরেকটু বেশী কৌশলী",
+          "after": "আরেকটু বেশি কৌশলী",
+          "occurrences": 1,
+          "reason": "Correct বেশি or finite verb vowel in narrow context."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty. Fresh exact-title author/year query returned unrelated parliamentary clipping, not matching article; historical Facebook note not fresh primary date/identity evidence."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T16:38:44.160Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "a355db4b294067ac0c17a9025f65af44056742e2597926719314fea0cf31358a",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all eight paragraphs fully in bounded chunks; reread paragraph6 separately after first combined6–7 output truncated. Four narrow short-vowel/finite-form corrections. Preserve exact correlative যা যা/তা তা, accepted অবিমৃষ্যকারী and older বন্দী এজেণ্ডা বৃটেন forms, all names quotes human-rights/legal/constitutional political demographic historical geographic financial allegations assertions and figures without factual adjudication. Empty original URL, fresh exact title query unrelated; no new identity/date verification."
+        ]
       }
     },
     {
@@ -24169,17 +24346,100 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "a53d323eaa8ddb0d8dd32050d727a27e79863427f69a6b773e70dc26bf13f16e"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "30fcf6e19022cbb479d2055479139cec5d7edbb1fb862ad32da1b1e4c44f5fc1"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "facc321d64aefd1fbf557b1197dcc2513846bb19d8390d1396611d3098399b12"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "e7bcad937c7a1352128b299a659d98c4c9dbd9946cd9d1fe2d58d1ccab41f8a5"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "c445a61a421a41ef4c73bdb691ebfa8b418d2ace03efbcff7a0e5ecbdfa2d758"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "e149fea29da2ee3b0514caae778920bc84c62ab87b8c50d650c83405b2ebda49"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "0d30f8c2ee0224e2f8cad8e9493b0e4e7e807bc26a5b8c38ca3545da6ca0895d"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "দৃশ্যমান হয়ে উঠেনি",
+          "after": "দৃশ্যমান হয়ে ওঠেনি",
+          "occurrences": 1,
+          "reason": "Correct short vowel or finite verb spelling in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "বাংলাদেশী এক টাকায়",
+          "after": "বাংলাদেশি এক টাকায়",
+          "occurrences": 1,
+          "reason": "Correct short vowel or finite verb spelling in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বিরোধ দৃশ্যমান হয়ে উঠে",
+          "after": "বিরোধ দৃশ্যমান হয়ে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct short vowel or finite verb spelling in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "এত বেশী বুঁদ হয়ে",
+          "after": "এত বেশি বুঁদ হয়ে",
+          "occurrences": 1,
+          "reason": "Correct short vowel or finite verb spelling in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "জনতার ভীড়ও লক্ষ্য",
+          "after": "জনতার ভিড়ও লক্ষ্য",
+          "occurrences": 1,
+          "reason": "Correct short vowel or finite verb spelling in narrow context."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh exact-title author query returned no results. Historical FB note matches catalog title/date but is not freshly reverified publisher evidence. No new source identity/date claim."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T16:39:40.044Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "875aede64a50f2678a273678d68b517c1ec2bbd7a7b4bbc8490dc4450533534f",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all seven paragraphs fully in three bounded outputs. Five narrow vowel/finite-form corrections. Preserve all named persons foreign transliterations অং সাং সূচী ক্রিস্টিন কেলার, older থাইল্যাণ্ড গরীব, every political historical legal medical geographic financial numerical assertion allegation date quotation and forecast. No factual adjudication. Original URL empty, exact-title author query no results; no fresh identity/date evidence inferred from historical Facebook note."
+        ]
       }
     },
     {

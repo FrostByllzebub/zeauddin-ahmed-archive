@@ -5800,5 +5800,123 @@
       "occurrences": 1,
       "reason": "Correct short vowel or আনয়ন spelling in narrow context."
     }
+  ],
+  "2022-05-14-chacha-chowkidar-bidhay-thana-bhatijar": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "সমালোচনার ঝড় উঠে",
+      "after": "সমালোচনার ঝড় ওঠে",
+      "occurrences": 1,
+      "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "৫০০ টাকা করে দাবী করেন",
+      "after": "৫০০ টাকা করে দাবি করেন",
+      "occurrences": 1,
+      "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "রশিদ",
+      "after": "রসিদ",
+      "occurrences": 3,
+      "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "রশিদ দেওয়ার নিয়ম",
+      "after": "রসিদ দেওয়ার নিয়ম",
+      "occurrences": 1,
+      "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "মন্ত্রীর স্ত্রী খুশী হবেন",
+      "after": "মন্ত্রীর স্ত্রী খুশি হবেন",
+      "occurrences": 1,
+      "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "রেজিস্ট্রির ফি অনেক বেশী",
+      "after": "রেজিস্ট্রির ফি অনেক বেশি",
+      "occurrences": 1,
+      "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "সততার দাবীদার",
+      "after": "সততার দাবিদার",
+      "occurrences": 1,
+      "reason": "Correct short vowel/finite form or receipt noun রসিদ; no personal name changed."
+    }
+  ],
+  "2022-05-07-bangladeshe-manobadhikar-poristhiti": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "আমেরিকার কাছে বেশী গুরুত্বপূর্ণ",
+      "after": "আমেরিকার কাছে বেশি গুরুত্বপূর্ণ",
+      "occurrences": 1,
+      "reason": "Correct বেশি or finite verb vowel in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "দলের ভাবমূর্তি গড়ে উঠে",
+      "after": "দলের ভাবমূর্তি গড়ে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct বেশি or finite verb vowel in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বিচারপ্রার্থীদের এত বেশী হতাশাগ্রস্ত",
+      "after": "বিচারপ্রার্থীদের এত বেশি হতাশাগ্রস্ত",
+      "occurrences": 1,
+      "reason": "Correct বেশি or finite verb vowel in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "আরেকটু বেশী কৌশলী",
+      "after": "আরেকটু বেশি কৌশলী",
+      "occurrences": 1,
+      "reason": "Correct বেশি or finite verb vowel in narrow context."
+    }
+  ],
+  "2022-04-30-pakistaner-unpredictable-rajniti": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "দৃশ্যমান হয়ে উঠেনি",
+      "after": "দৃশ্যমান হয়ে ওঠেনি",
+      "occurrences": 1,
+      "reason": "Correct short vowel or finite verb spelling in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "বাংলাদেশী এক টাকায়",
+      "after": "বাংলাদেশি এক টাকায়",
+      "occurrences": 1,
+      "reason": "Correct short vowel or finite verb spelling in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "বিরোধ দৃশ্যমান হয়ে উঠে",
+      "after": "বিরোধ দৃশ্যমান হয়ে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct short vowel or finite verb spelling in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "এত বেশী বুঁদ হয়ে",
+      "after": "এত বেশি বুঁদ হয়ে",
+      "occurrences": 1,
+      "reason": "Correct short vowel or finite verb spelling in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "জনতার ভীড়ও লক্ষ্য",
+      "after": "জনতার ভিড়ও লক্ষ্য",
+      "occurrences": 1,
+      "reason": "Correct short vowel or finite verb spelling in narrow context."
+    }
   ]
 }
