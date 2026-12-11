@@ -24849,17 +24849,98 @@
       "paragraphCount": 10,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "b6d000f854ae393d18b09b23a8ba9c1089f1d651ffea012741a9b3bc04f3539d"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "72bdd793f4122339a286c51c49a24a93acf8386621e9b3a9917235ca9ae94612"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "817ce297db935102635006ca5f49d632fc7666ab385f86c41cf0d0bfd8665c2a"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "8d664da97671488c9e5fe5d88979a3ecf6d27b90e41d316451cdafc9425868e2"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "6fffa0eb505fde1b23ead859c41ff1e543eac39256901d154e3a6f0889115bd0"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "032da30fcf6e26744e4de9cf3cc53eaf14211153a01cb3e8037a8b3a4bddf57c"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "4c976348d480a73ea02c6ce2b6db34e8afa029161c8b5ba30942797af6e50172"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "26f7ab8b2d72d59bc995c8959e584c1ba0337eb9cd5df8237d41babc357235aa"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "af4ac51c1bcec59f5d6baf032966258da017e1fa4a3f5ab2d097117126364037"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "ee2de62eee5e2c657cec9dd24851c2a6f8d178cddf168cacb82ad03f11342b3f"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "নারীরা বেশী সৌন্দর্যচর্চা",
+          "after": "নারীরা বেশি সৌন্দর্যচর্চা",
+          "occurrences": 1,
+          "reason": "Correct short vowel, noun suffix or case ending in narrow context; preserve meaning."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "ভিন্ন ভিন্ন রীতি-পদ্ধতির চালু আছে",
+          "after": "ভিন্ন ভিন্ন রীতি-পদ্ধতি চালু আছে",
+          "occurrences": 1,
+          "reason": "Correct short vowel, noun suffix or case ending in narrow context; preserve meaning."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "সাজতে বেশী পছন্দ",
+          "after": "সাজতে বেশি পছন্দ",
+          "occurrences": 1,
+          "reason": "Correct short vowel, noun suffix or case ending in narrow context; preserve meaning."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; exact title/author queries did not recover matching primary publication. No fresh identity/date proof."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T17:00:38.787Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "73d9b51540cf4c70a5714ec6ba6ce94be03145a3559de87a9fdb7b62f51ffdd1",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all ten paragraphs fully. Three narrow short vowel/case ending corrections. Preserve quotations, names, historical religious social theological political assertions without factual adjudication, accepted older spellings বাঙ্গালী হেনস্থা সম্বলিত নবীজী ফাউণ্ডেশন কাহিনী and dictionary-attested ফেরেস্তা alternative (Wiktionary ফেরেস্তা). Empty source URL and title/author searches did not recover matching page; no fresh identity/date evidence."
+        ]
       }
     },
     {
@@ -24871,17 +24952,104 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "30ee7fb9b7baae58e4fc1987cf77317c69160c31a4803ac2a4c94ddfd4c94e1a"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "0f856ab779cd6ad8f2b46ba75f41a01ec86a59fd4cf318db83fd5e7e0934ef80"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "a4683dcd6c2aaabce506ff57088635a7edad82446644ff5f2922fb68a31c9b0b"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "9589c1386367a50c82c4f07dde6a6be5452db48546e2dd87e65ff615bdf7b0d3"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "7f7f3875c7fac972206baf9d8707e845914029183d911c9e89539f31b34b5abd"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "95affa33888277f9cdacda51e8b3020b07372fe6468fa5b3ace304f36483f8fb"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "b2df4523bd82c03063a13f2cddb08bfca05994dedeaffabd9e43707d8c136961"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "669cab7100a314716e00c359c37b3582be072387315fc5b6c7a8db54d5d5cc92"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "সাহিত্যজগতে খুব বেশী পরিচিত",
+          "after": "সাহিত্যজগতে খুব বেশি পরিচিত",
+          "occurrences": 1,
+          "reason": "Correct short vowel, noun suffix or case ending in narrow context; preserve meaning."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "নিজ এলাকায় তার পরিচিত আছে",
+          "after": "নিজ এলাকায় তার পরিচিতি আছে",
+          "occurrences": 1,
+          "reason": "Correct short vowel, noun suffix or case ending in narrow context; preserve meaning."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "মন্ত্রীদের বেশীরভাগ সাহিত্যজগৎ",
+          "after": "মন্ত্রীদের বেশিরভাগ সাহিত্যজগৎ",
+          "occurrences": 1,
+          "reason": "Correct short vowel, noun suffix or case ending in narrow context; preserve meaning."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "এই প্রক্রিয়ার সংশ্লিষ্ট ক্ষেত্রে অবদানের",
+          "after": "এই প্রক্রিয়ায় সংশ্লিষ্ট ক্ষেত্রে অবদানের",
+          "occurrences": 1,
+          "reason": "Correct short vowel, noun suffix or case ending in narrow context; preserve meaning."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "যাবজ্জীবন দণ্ডপ্রাপ্ত আসামী",
+          "after": "যাবজ্জীবন দণ্ডপ্রাপ্ত আসামি",
+          "occurrences": 1,
+          "reason": "Correct short vowel, noun suffix or case ending in narrow context; preserve meaning."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": " inaccessible via web tool; historical note retained but not fresh identity/date evidence."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T17:00:39.150Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "f2f7d69fda547b351648844c956ca4d621c096595a823a9f419bf30b6374667d",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all eight paragraphs fully. Five narrow short-vowel/noun-ending/case-ending corrections. Preserve personal and book names quotes all award legal political historical assertions numbers and author opinion without factual adjudication. Keep শর্ষিনা accepted name attested by Sarsina Darbar own about page, quoted মাহবুবুল আলম চাষী name unchanged. Publisher74740 inaccessible via web tool; historical note retained but not fresh identity/date evidence."
+        ]
       }
     },
     {
