@@ -9398,14 +9398,15 @@
         "catalogDate": "2024-12-29",
         "unknowns": [
           "Printed edition date not established.",
-          "Cached extraction does not certify current direct HTTP availability."
+          "Direct URL now serves generic opinion category; replacement article URL not recovered."
         ],
         "owner": "archive editorial maintainer"
       },
       "sourceAvailabilityEvidence": {
-        "checkedAt": "2026-12-11T10:27:29.901048+00:00",
+        "checkedAt": "2026-12-11T10:30:50.907825+00:00",
         "url": "https://sangbad.net.bd/opinion/post-editorial/2024/131543/",
-        "outcome": "Full matching publisher extraction available via web tool with reported older crawl; direct current availability not certified."
+        "outcome": "Direct HTTP 200 returns generic opinion category titled মতামত | সংবাদ; requested article title absent. Cached web extraction preserves full matching article.",
+        "scope": "Current direct URL unavailable as article; historical identity/date supported by cached matching publisher page."
       }
     },
     {

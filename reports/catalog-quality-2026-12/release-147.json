@@ -1,0 +1,78 @@
+{
+  "version": 147,
+  "sourceCommit": "f90032001e67c0e1ad4eaae756fcf982ccc300b1",
+  "githubCommit": "c23484abbca4d1df158cf53001e6f350d2cdbaa5",
+  "deploymentId": "appgdep_6b1bd0a97504819194153917f3f6fe3a",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T10:31:39.289575+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48764091493,
+    "conclusion": "success"
+  },
+  "catalogRevision": "57f936860badd3abbce7c8c49349599b9089b37c1f38e0cc207e2a450951e7d4",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2025-02-16-votadhikar-punoruddharer-shongskar": [
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "তাই নির্বাচনে ইলেকট্রনিক ভোটার মেশিন বা অনলাইন",
+        "after": "তাই নির্বাচনে ইভিএম (ইলেকট্রনিক ভোটিং মেশিন) বা অনলাইন",
+        "occurrences": 1,
+        "reason": "Owner explicitly approved this exact term and abbreviation in annotation cb32e3b0-038c-4757-8f75-2539507bfc65."
+      }
+    ],
+    "2024-12-29-bibhajito-tablig-jamater-dwondwo": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "কবলিত কলম্বিয়াও মাঝে মাঝে",
+        "after": "কবলিত কলম্বিয়ায়ও মাঝে মাঝে",
+        "occurrences": 1,
+        "reason": "Restore missing locative ending before additive ও."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "তখন কী কেউ ভাবতে পারে",
+        "after": "তখন কি কেউ ভাবতে পারে",
+        "occurrences": 1,
+        "reason": "Use yes/no interrogative কি."
+      }
+    ]
+  },
+  "liveSeoEvidence": "live-checkpoint-147.json",
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, feed and anonymous private endpoint denial passed. Three exact corrections verified in production HTML.",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 100,
+    "corrected": 58,
+    "reviewedParagraphs": 843,
+    "remaining": 400,
+    "tracks": {
+      "identity": {
+        "verified": 46,
+        "remaining": 454
+      },
+      "datesAndProvenance": {
+        "verified": 47,
+        "remaining": 453
+      },
+      "sourceAvailability": {
+        "verified": 61,
+        "remaining": 439
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 5,
+    "complete": false
+  },
+  "provenance": "Column 101 cached matching publisher article supports title/byline/date, but direct HTTP now returns generic opinion category. Owner-approved EVM terminology applied; separate missing-word question keeps column 97 review open. Five internal provenance issues remain unresolved."
+}
