@@ -3003,5 +3003,81 @@
       "occurrences": 1,
       "reason": "Remove copied platform interface label from end; preserve complete author sentence."
     }
+  ],
+  "2023-02-18-bir-muktijoddhader-smorone": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "মুক্তিযোদ্ধা কূটনৈতিক মহিউদ্দিন",
+      "after": "মুক্তিযোদ্ধা কূটনীতিক মহিউদ্দিন",
+      "occurrences": 1,
+      "reason": "Use person noun কূটনীতিক; preserve owner-confirmed family name."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "পেশীশক্তি",
+      "after": "পেশিশক্তি",
+      "occurrences": 1,
+      "reason": "Correct short vowel in পেশি."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "হাফেজ উদ্দিন",
+      "after": "হাফিজ উদ্দিন",
+      "occurrences": 3,
+      "reason": "Use attested public figure name spelling; retain surname."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "মুক্তিযুদ্ধকে সংঘটিত করেছিলেন",
+      "after": "মুক্তিযুদ্ধকে সংগঠিত করেছিলেন",
+      "occurrences": 1,
+      "reason": "Correct confusable spelling for organizing the liberation effort."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "আলাপের বর্ণনা দিয়েছে",
+      "after": "আলাপের বর্ণনা দিয়েছেন",
+      "occurrences": 1,
+      "reason": "Restore honorific verb ending matching তিনি."
+    }
+  ],
+  "2023-02-11-guzob-thekano-jacche-na-keno": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "লেখা অপাঙ্তেয় হয়ে",
+      "after": "লেখা অপাঙ্ক্তেয় হয়ে",
+      "occurrences": 1,
+      "reason": "Correct consonant cluster in অপাঙ্ক্তেয়."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "কোন সাংসদে এভাবে",
+      "after": "কোন সাংসদের এভাবে",
+      "occurrences": 1,
+      "reason": "Restore missing possessive ending before nominal clause."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "জেহাদি হয়ে উঠে",
+      "after": "জেহাদি হয়ে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    }
+  ],
+  "2023-02-10-biporjoyer-mukhomukhi-pakistaner-orthoniti": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "এতদসত্ত্বেও",
+      "after": "এতৎসত্ত্বেও",
+      "occurrences": 1,
+      "reason": "Correct sandhi consonant spelling."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "দুর্নীতির অভিযোগ উঠে,",
+      "after": "দুর্নীতির অভিযোগ ওঠে,",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel; retain narrative tense."
+    }
   ]
 }
