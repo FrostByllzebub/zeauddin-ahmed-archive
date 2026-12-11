@@ -1,0 +1,108 @@
+{
+  "version": 135,
+  "sourceCommit": "e54f68889be4920354fd9ba080dbfc4ee9a42608",
+  "githubCommit": "2e4a8766c9c703af1a8fc3669d609e3b5a0f9545",
+  "deploymentId": "appgdep_6b1bbd1d2b80819187e34936da1ec829",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T09:07:52.144819+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48750870401,
+    "conclusion": "success"
+  },
+  "catalogRevision": "028e48dfac2a230e157b56666d48457c6984e4ffeb9918c542a78e82aa4d5a9d",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2025-12-20-bhikkhabritti-jekhane-onnotomo-pesha": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "ঘুম থেকে ওঠে দেখেন",
+        "after": "ঘুম থেকে উঠে দেখেন",
+        "occurrences": 1,
+        "reason": "Correct conjunctive verb spelling উঠে before দেখেন; preserve tense and meaning."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "পৃথিবীর সব সকল ধনী দেশেই",
+        "after": "পৃথিবীর সকল ধনী দেশেই",
+        "occurrences": 1,
+        "reason": "Remove accidental duplicate universal quantifier সব সকল; retain সকল and the original claim."
+      }
+    ],
+    "2025-12-14-begum-rokeya-ekhono-jagroto": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "হেনাদাস;",
+        "after": "হেনা দাস;",
+        "occurrences": 1,
+        "reason": "Restore missing word space between given name and surname of identifiable public figure."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "রক্ষণশীল হয়ে ওঠছে",
+        "after": "রক্ষণশীল হয়ে উঠছে",
+        "occurrences": 1,
+        "reason": "Correct present-progressive verb vowel to উঠছে; no tense or meaning change."
+      }
+    ],
+    "2025-12-06-shadharon-chuktigulo-o-goponiyo-keno": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "এই সকল আয়োজন বিদেশ হলে",
+        "after": "এই সকল আয়োজন বিদেশে হলে",
+        "occurrences": 1,
+        "reason": "Correct missing or stray case-ending letter in context; preserve vocabulary, meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "অন্তর্বর্তী সরকারে আমলে",
+        "after": "অন্তর্বর্তী সরকারের আমলে",
+        "occurrences": 1,
+        "reason": "Correct missing or stray case-ending letter in context; preserve vocabulary, meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "ব্যাহত হওয়ায় অভিযোগ",
+        "after": "ব্যাহত হওয়ার অভিযোগ",
+        "occurrences": 1,
+        "reason": "Correct missing or stray case-ending letter in context; preserve vocabulary, meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "কিন্তু বন্দরে সক্ষমতা",
+        "after": "কিন্তু বন্দরের সক্ষমতা",
+        "occurrences": 1,
+        "reason": "Correct missing or stray case-ending letter in context; preserve vocabulary, meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.11",
+        "before": "অনিয়ম ও অকর্মকে ভরা",
+        "after": "অনিয়ম ও অকর্মে ভরা",
+        "occurrences": 1,
+        "reason": "Correct missing or stray case-ending letter in context; preserve vocabulary, meaning and factual claims."
+      }
+    ],
+    "2025-11-29-tottabodhayok-shorkar-bebosthar-punorjonmo": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "এতদসংশ্লিষ্ট",
+        "after": "এতৎসংশ্লিষ্ট",
+        "occurrences": 1,
+        "reason": "Correct consonant sandhi before সংশ্লিষ্ট; spelling reference explicitly lists this correction."
+      }
+    ]
+  },
+  "liveSeoEvidence": "live-checkpoint-135.json",
+  "smoke": "500 routes/images, catalog/search revisions, document headers, feed and anonymous private endpoint denial passed. Ten exact edits verified in production HTML. Initial post-deploy revision mismatch resolved on recheck.",
+  "progress": {
+    "freshlyProofread": 63,
+    "reviewedParagraphs": 509,
+    "remaining": 437,
+    "complete": false
+  },
+  "sourceAvailability": "Three recorded Sangbad URLs freshly inspected: HTTP 200 generic opinion category, expected heading and opening absent. Documented unknown replacement URLs and independently unverified historical dates. No source date or factual claims changed."
+}
