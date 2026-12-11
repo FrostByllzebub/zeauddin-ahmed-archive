@@ -1,7 +1,7 @@
 import { articles } from './articles';
 import { searchTokens } from './search-normalization';
 import { startingSlugs,topicNames,topicSlugs } from './topics';
-const stop=new Set(searchTokens('বাংলাদেশ মানুষ তাদের তিনি তিনি তার তারা এবং কিন্তু অথবা থেকে জন্য সঙ্গে একটি অনেক কোনো যেমন তেমন হচ্ছে হয়েছে ছিলেন আমাদের আমার আপনার আমরা তাহলে কারণ যখন তখন এখন এমন যারা শুধু পর্যন্ত নিয়ে করতে করেন করা করে নয় আছে হবে')); 
+const stop=new Set(searchTokens('বাংলাদেশ মানুষ তাদের তিনি তিনি তার তারা এবং কিন্তু অথবা থেকে জন্য সঙ্গে একটি অনেক কোনো যেমন তেমন হচ্ছে হয়েছে ছিলেন আমাদের আমার আপনার আমরা তাহলে কারণ যখন তখন এখন এমন যারা শুধু পর্যন্ত নিয়ে করতে করেন করা করে নয় আছে হবে'));
 let vectors:Map<string,Map<string,number>>|undefined;
 const cache=new Map<string,typeof articles>();
 function articleVectors(){

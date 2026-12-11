@@ -24,4 +24,3 @@ export async function handleBackup(request:Request,env:MemoryEnv) {
  if(new TextEncoder().encode(body).length>24*1024*1024)return response(request,{error:'Export exceeds bounded size'},409);
  return new Response(body,{headers:{'Content-Type':'application/json','Content-Disposition':'attachment; filename="private-database-backup.json"','Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff'}});
 }
-

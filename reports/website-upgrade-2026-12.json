@@ -30,7 +30,12 @@
     "browser": "Passed mobile 390x844 and desktop checks: Bengali search, topic/year/publication/saved filters, persistent font/night mode, continue reading, keyboard skip target, no overflow or CSP errors",
     "deployment": "pending",
     "github": "pending",
-    "worker": "Passed real local Worker WASM upload/re-encoding, consent/review/publication/withdrawal, owner-only 12-table backup, anonymous denial, vitals ingestion, report-only and enforced CSP checks"
+    "worker": "Passed real local Worker WASM upload/re-encoding, consent/review/publication/withdrawal, owner-only 12-table backup, anonymous denial, vitals ingestion, report-only and enforced CSP checks",
+    "deploymentBudget": {
+      "maximumMebibytes": 220,
+      "measuredMebibytes": 207.4,
+      "sourceOriginalsPreserved": true
+    }
   },
   "limits": [
     "Field p75 requires real traffic; no field pass claimed",

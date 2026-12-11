@@ -32,13 +32,25 @@ export function prepareDeploymentAssets(root = process.cwd(), redirects: Record<
       moves.push(from);
     }
   }
+  // Omit only unreferenced generated media copies, never repository originals.
+  const media = path.join(client, 'articles');
+  const required = new Set([...usedImages, ...Object.values(redirects)]);
+  if (fs.existsSync(media)) for (const entry of fs.readdirSync(media, { withFileTypes: true })) {
+    if (!entry.isFile() || !/^[a-z0-9._-]+\.(?:png|jpe?g|webp|gif|pdf)$/i.test(entry.name)) continue;
+    const from = '/articles/' + entry.name;
+    if (moves.includes(from) || required.has(from) || html.some(text => text.includes(entry.name))) continue;
+    const original = path.join(root, 'public', from);
+    assert(fs.existsSync(original), 'No preserved source original: ' + from);
+    assert.equal(hash(path.join(client, from)), hash(original), 'Generated media differs from source: ' + from);
+    moves.push(from);
+  }
   if (moves.length) {
     const runtime = path.join(root, '.sites-runtime');
     fs.mkdirSync(runtime, { recursive: true });
     const stash = fs.mkdtempSync(path.join(runtime, 'deployment-originals-'));
     for (const from of moves) fs.renameSync(path.join(client, from), path.join(stash, path.basename(from)));
   }
-  return { retainedInSource: Object.keys(redirects).length, omittedBuildCopies: moves.length };
+  return { retainedInSource: new Set([...Object.keys(redirects), ...moves]).size, omittedBuildCopies: moves.length };
 }
 
 if (process.argv[1]?.replaceAll('\\', '/').endsWith('/prepare-deployment-assets.ts')) {

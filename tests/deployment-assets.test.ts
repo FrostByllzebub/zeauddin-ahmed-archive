@@ -31,3 +31,13 @@ test('deployment refuses to omit a PNG used by the catalog or a rendered page', 
     assert.throws(() => prepareDeploymentAssets(root, redirects, []), /Rendered page still uses/);
   } finally { fs.rmSync(root, { recursive: true, force: true }); }
 });
+
+test('deployment omits unused build media and preserves source originals and referenced assets',()=>{
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'archive-unused-'));
+ try {
+  for(const dir of ['public/articles','dist/client/articles'])fs.mkdirSync(path.join(root,dir),{recursive:true});
+  for(const name of ['unused.webp','used.webp','original-source.pdf']){fs.writeFileSync(path.join(root,'public/articles',name),name);fs.writeFileSync(path.join(root,'dist/client/articles',name),name);}
+  fs.writeFileSync(path.join(root,'dist/client/index.html'),'<img src="/articles/used.webp">');
+  const result=prepareDeploymentAssets(root,{},[]);assert.equal(result.omittedBuildCopies,2);assert(fs.existsSync(path.join(root,'public/articles/original-source.pdf')));assert(fs.existsSync(path.join(root,'public/articles/unused.webp')));assert(!fs.existsSync(path.join(root,'dist/client/articles/unused.webp')));assert(fs.existsSync(path.join(root,'dist/client/articles/used.webp')));
+ }finally{fs.rmSync(root,{recursive:true,force:true});}
+});

@@ -18,4 +18,3 @@ export function secureResponse(request:Request, response:Response, reportOnly=fa
  const rewritten=new HTMLRewriter().on('script',{element(element){element.setAttribute('nonce',nonce);}}).transform(new Response(response.body,{status:response.status,statusText:response.statusText,headers}));
  return rewritten;
 }
-
