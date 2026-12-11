@@ -29,13 +29,16 @@
     "r2Backup": "Owner sign-in required for actual private-object download; no production photo was changed",
     "browser": "Passed mobile 390x844 and desktop checks: Bengali search, topic/year/publication/saved filters, persistent font/night mode, continue reading, keyboard skip target, no overflow or CSP errors",
     "deployment": "pending",
-    "github": "pending",
+    "github": "Initial upgrade pushed as 3a0051b with successful GitHub CI; header correction pending",
     "worker": "Passed real local Worker WASM upload/re-encoding, consent/review/publication/withdrawal, owner-only 12-table backup, anonymous denial, vitals ingestion, report-only and enforced CSP checks",
     "deploymentBudget": {
       "maximumMebibytes": 220,
-      "measuredMebibytes": 207.4,
+      "measuredMebibytes": 166.9,
+      "maximumWorkerGzipMebibytes": 9.5,
+      "workerGzipMebibytes": 8.98,
       "sourceOriginalsPreserved": true
-    }
+    },
+    "documentHeaders": "Header-protected prerendered documents passed local Worker and browser checks; production correction pending"
   },
   "limits": [
     "Field p75 requires real traffic; no field pass claimed",
