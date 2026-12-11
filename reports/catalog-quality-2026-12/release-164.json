@@ -1,0 +1,152 @@
+{
+  "version": 164,
+  "sourceCommit": "a9d4fa547a0a44554e8de73ae76222e13f02e10d",
+  "githubCommit": "7c4089fef80b5230c38b8a101ea44e6ed8d2ea51",
+  "deploymentId": "appgdep_6b1bef57d5608191bf1a04fe6ffa0a9d",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T12:42:17.947785+00:00",
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48784449871,
+    "conclusion": "success"
+  },
+  "catalogRevision": "be204caa558512bdbfd8540bab51aa0128d53ecc6056abcffae3cf6520eafb5f",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2023-06-01-banking-khater-khelapi-rin": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "বিদেশ ভ্রমণে করছেন",
+        "after": "বিদেশ ভ্রমণ করছেন",
+        "occurrences": 1,
+        "reason": "Remove stray locative ending from object of করছেন."
+      }
+    ],
+    "2023-05-27-dutabaser-baroti-nirapotta-prtyahar": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "মনঃক্ষুণ্ন হয়েছেন",
+        "after": "মনঃক্ষুণ্ণ হয়েছেন",
+        "occurrences": 1,
+        "reason": "Correct consonant cluster in ক্ষুণ্ণ."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "বিদেশি শক্তি প্রেসার থাকলেও",
+        "after": "বিদেশি শক্তির প্রেসার থাকলেও",
+        "occurrences": 1,
+        "reason": "Restore missing possessive ending."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "এই পোশাক কিনে আমেরিকা",
+        "after": "এই পোশাক কেনে আমেরিকা",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "বিএনপি খুব খুশী",
+        "after": "বিএনপি খুব খুশি",
+        "occurrences": 1,
+        "reason": "Correct vowel in খুশি."
+      }
+    ],
+    "2023-05-20-ansmart-chikitsa-smart-bangladesh": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "সে খুব খুশী",
+        "after": "সে খুব খুশি",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "ভাই কূটনৈতিক মহিউদ্দিন",
+        "after": "ভাই কূটনীতিক মহিউদ্দিন",
+        "occurrences": 1,
+        "reason": "Use person noun for diplomat."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "পিটু ছিল মেজাজী",
+        "after": "পিটু ছিল মেজাজি",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "উক্তি অনুষ্ঠান উপভোগ",
+        "after": "উক্ত অনুষ্ঠান উপভোগ",
+        "occurrences": 1,
+        "reason": "Remove stray vowel from demonstrative adjective."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "পরদিনও সকালেও",
+        "after": "পরদিন সকালেও",
+        "occurrences": 1,
+        "reason": "Remove accidentally repeated additive suffix."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "আমার কূটনৈতিক ভাই",
+        "after": "আমার কূটনীতিক ভাই",
+        "occurrences": 1,
+        "reason": "Use person noun for diplomat."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "ওঠলেন",
+        "after": "উঠলেন",
+        "occurrences": 2,
+        "reason": "Correct past-tense verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "রোগীর হাত-পা বেঁধে কখনো কখনো বেঁধে রাখতে হয়",
+        "after": "রোগীর হাত-পা কখনো কখনো বেঁধে রাখতে হয়",
+        "occurrences": 1,
+        "reason": "Remove accidental repeated conjunctive verb, preserving existing statement."
+      }
+    ]
+  },
+  "correctedOccurrences": 14,
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, search, feed and anonymous private endpoint denial passed. All 13 new correction rules / 14 occurrences verified live after revision confirmation.",
+  "liveSeoEvidence": "live-checkpoint-164.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 137,
+    "corrected": 93,
+    "reviewedParagraphs": 1198,
+    "remaining": 363,
+    "tracks": {
+      "identity": {
+        "verified": 77,
+        "remaining": 423
+      },
+      "datesAndProvenance": {
+        "verified": 77,
+        "remaining": 423
+      },
+      "sourceAvailability": {
+        "verified": 117,
+        "remaining": 383
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 1,
+    "complete": false
+  },
+  "validationHistory": "All new exact forward/reverse occurrence guards passed; first full build and all 65 tests passed. No publication dates or slugs changed.",
+  "provenance": "June 1 source request 403; intended মধ্যস্বত্বার noun awaits owner and is not counted complete. May 27 eight-paragraph fresh proofread completed with no safe original publisher URL recovered; identity/date remain pending. May 20 all eight paragraphs read and clear corrections applied; named award সম্প্রতি versus সম্প্রীতি awaits owner and is not counted complete. All medical diplomatic political claims and private names preserved, including owner-confirmed মহিউদ্দিন আহমেদ."
+}
