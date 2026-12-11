@@ -1216,5 +1216,30 @@
       "occurrences": 1,
       "reason": "Restore missing possessive ending before উৎস."
     }
+  ],
+  "2024-09-21-jatiyo-shongit-niye-bitorko": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "এলডিপি’র প্রেসিডেন্ট",
+      "after": "এলডিপির প্রেসিডেন্ট",
+      "occurrences": 1,
+      "reason": "Remove unnecessary possessive apostrophe."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "মামলা হলে আদালতের বলেছে",
+      "after": "মামলা হলে আদালত বলেছে",
+      "occurrences": 1,
+      "reason": "Remove stray possessive ending from subject."
+    }
+  ],
+  "2024-09-14-abar-tora-manush-ho": [
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "বৈষম্যবিরোধী ছাত্র আন্দোলন সফলতার পর",
+      "after": "বৈষম্যবিরোধী ছাত্র আন্দোলনের সফলতার পর",
+      "occurrences": 1,
+      "reason": "Restore missing possessive ending before সফলতার."
+    }
   ]
 }

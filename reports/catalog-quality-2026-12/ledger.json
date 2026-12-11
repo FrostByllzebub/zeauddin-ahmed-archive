@@ -10447,17 +10447,98 @@
       "paragraphCount": 11,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "d449b2d16ea0c73674ffb6c734994d253320e486e20062115310e395db49fd60"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "99c8006a7323b4f9ab87fbacf4f6d926aa387dfa8432ff9994da0d969ee02db9"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "9731a8e2631d044bea6ac39d9a47eb2e0967d96abcd0712770d80bb98ce12213"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "60857de4158869ac6b048d5229c7c31b308450d3797a1c45cf44fc712a7878fe"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "848e57caaf285cc371d6b0b95f17b9a2349488eccf5d014eced4cb422f0d5c3a"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "28d476a63cc875b25e473b406721908b642e646a694f54c08c6b9e302be44810"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "816fe7e70cdd61067e711c6b334bddefbdefe2d5104e97ff189575e290192a5b"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "6458c0ca31d00be104502c1a2e01389a7dae13b585929b8667a33dc2719ae7db"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "de46664377837462d43d93c13b1476174724fadc3aeb5fa59a4d3670ccd7bdf9"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "47c4c83636604d56257fbafcadfb3c10238dd911d498977d4b8c295b8d4ec748"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "225df12f5c58355cb1eb631ecd8828d839273363025b94f20df5a28d1cd0bdfd"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "এলডিপি’র প্রেসিডেন্ট",
+          "after": "এলডিপির প্রেসিডেন্ট",
+          "occurrences": 1,
+          "reason": "Remove unnecessary possessive apostrophe."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "মামলা হলে আদালতের বলেছে",
+          "after": "মামলা হলে আদালত বলেছে",
+          "occurrences": 1,
+          "reason": "Remove stray possessive ending from subject."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "url": "https://sangbad.net.bd/opinion/post-editorial/2024/126091/",
+        "outcome": "Web extraction redirects to sangbad.net and returns generic opinion category, not requested article. Historical authorNote records earlier match; do not independently recertify identity/date from category page.",
+        "checkedAt": "2026-12-11T10:50:51.433075+00:00",
+        "scope": "Current source retrieval only; identity and date not independently certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:50:51.819Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "118b9d3ac374d739438a512af07c5955598ff3eaf79aaee3b8df08aa33f51fc1",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eleven paragraphs during preceding continuation with durable evidence. Corrected unnecessary possessive apostrophe and stray subject suffix only. Preserved all direct quotations, song excerpts, personal-name variants and historical/political claims."
+        ]
       }
     },
     {
@@ -10469,17 +10550,45 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "বৈষম্যবিরোধী ছাত্র আন্দোলন সফলতার পর",
+          "after": "বৈষম্যবিরোধী ছাত্র আন্দোলনের সফলতার পর",
+          "occurrences": 1,
+          "reason": "Restore missing possessive ending before সফলতার."
+        }
+      ],
+      "unresolved": [
+        {
+          "field": "body.0.paragraphs.5",
+          "text": "হত মর্যাদা শত অনুতপ্ত দিয়েও ঘুচানো যায় না",
+          "question": "Confirm intended words/spellings for হত মর্যাদা and অনুতপ্ত; possibly হৃত মর্যাদা and অনুতাপ, no guessed rewrite.",
+          "owner": "archive owner",
+          "status": "awaiting-owner-confirmation"
+        }
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T10:51:39.544437+00:00",
+        "paragraphsRead": 8,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read title, caption and all eight paragraphs. One missing suffix corrected; ambiguous phrase awaiting owner. Preserve family names, quotations, film title/dialect, dates and all assertions."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:51:39.544437+00:00",
+        "url": null,
+        "outcome": "Catalog originalUrl empty; fresh exact-title/author web search returned unrelated cultural and historical pages, no matching publisher article.",
+        "scope": "Search attempt only; identity/date remain pending."
       }
     },
     {
@@ -10491,17 +10600,37 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
       "changes": [],
-      "unresolved": [],
+      "unresolved": [
+        {
+          "field": "body.0.paragraphs.4",
+          "text": "পানি দ্রুত সাগরে নেমে পথে অন্যতম প্রতিবন্ধক",
+          "question": "Restore missing যাওয়ার after নেমে?",
+          "owner": "archive owner",
+          "status": "awaiting-owner-confirmation"
+        }
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T10:52:11.179748+00:00",
+        "paragraphsRead": 8,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read title, caption and all eight paragraphs. No clear spelling/punctuation corrections applied; apparent missing word awaits owner. Preserve all geographic names, figures, hydrological/legal/political assertions and accepted variants."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:52:11.179748+00:00",
+        "url": null,
+        "outcome": "Catalog originalUrl empty; fresh exact-title/author search returned unrelated sources, no safe matching publisher URL.",
+        "scope": "Search attempt only; identity/date pending."
       }
     },
     {
