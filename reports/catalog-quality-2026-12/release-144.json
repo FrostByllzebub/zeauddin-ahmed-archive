@@ -1,0 +1,117 @@
+{
+  "version": 144,
+  "sourceCommit": "fa4f473125a8dbce6fb2ce6d145b7c1d0a0cd019",
+  "githubCommit": "a03e912c58c45a0b9d07734091626375709787d4",
+  "deploymentId": "appgdep_6b1bcc2a88388191a97df698b29fdb22",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T10:12:27.730820+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48761059501,
+    "conclusion": "success"
+  },
+  "catalogRevision": "1305408d0849d68d196ff757feb18ca3b38ddafd77a2aa19c4372dcc37d3a8ac",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2025-04-27-otiter-chayay-notun-bangladesh": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "টিআইবি'র",
+        "after": "টিআইবির",
+        "occurrences": 1,
+        "reason": "Unnecessary apostrophe before Bengali suffix."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "সমর্থন পাওয়ার লক্ষ্য আওয়ামী লীগ",
+        "after": "সমর্থন পাওয়ার লক্ষ্যে আওয়ামী লীগ",
+        "occurrences": 1,
+        "reason": "Missing locative vowel sign."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "নাটক বলে অবহিত করেছে",
+        "after": "নাটক বলে অভিহিত করেছে",
+        "occurrences": 1,
+        "reason": "Correct spelling for naming/describing, not informing."
+      }
+    ],
+    "2025-04-20-durnitir-obishshashyo-khotiyan": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "তিন জনের জ্ঞান-গরিমা উপর",
+        "after": "তিন জনের জ্ঞান-গরিমার উপর",
+        "occurrences": 1,
+        "reason": "Restore missing possessive র before উপর."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "টিউশন ফি’র",
+        "after": "টিউশন ফির",
+        "occurrences": 3,
+        "reason": "Remove unnecessary apostrophe between Bengali noun and possessive suffix."
+      }
+    ],
+    "2025-04-12-bideshi-brand-er-upor-hamla-desher-bhabmurti-nosto-korche": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "নিজেকে বিজ্ঞানী বলে অবহিত করে",
+        "after": "নিজেকে বিজ্ঞানী বলে অভিহিত করে",
+        "occurrences": 1,
+        "reason": "Correct spelling for describing/naming himself, not informing."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "কেএফসি’র খাবার",
+        "after": "কেএফসির খাবার",
+        "occurrences": 1,
+        "reason": "Remove unnecessary apostrophe before Bengali possessive suffix."
+      }
+    ],
+    "2025-04-06-dhorshoner-biruddhe-lorai-ainer-shokti-o-shomajer-durbolota": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "সমাজ থেকে রব উঠে",
+        "after": "সমাজ থেকে রব ওঠে",
+        "occurrences": 1,
+        "reason": "Correct habitual present verb vowel before quoted question."
+      }
+    ]
+  },
+  "liveSeoEvidence": "live-checkpoint-144.json",
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, feed and anonymous private endpoint denial passed. Ten correction occurrences verified in production HTML.",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 93,
+    "corrected": 52,
+    "reviewedParagraphs": 777,
+    "remaining": 407,
+    "tracks": {
+      "identity": {
+        "verified": 38,
+        "remaining": 462
+      },
+      "datesAndProvenance": {
+        "verified": 39,
+        "remaining": 461
+      },
+      "sourceAvailability": {
+        "verified": 53,
+        "remaining": 447
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 4,
+    "complete": false
+  },
+  "provenance": "Two matching Views Bangladesh editions verified; Sangbad source returns generic opinion page rather than requested article. Four provenance issues remain unresolved."
+}
