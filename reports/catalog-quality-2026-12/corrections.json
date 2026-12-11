@@ -1597,5 +1597,60 @@
       "occurrences": 1,
       "reason": "Restore missing locative vowel."
     }
+  ],
+  "2024-02-17-israyeler-gnhtya-dkshn-afrikar-mamla": [
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "ফিলিস্তিনিদের স্বাধীন রাষ্ট্রে ব্যতিরেকে",
+      "after": "ফিলিস্তিনিদের স্বাধীন রাষ্ট্র ব্যতিরেকে",
+      "occurrences": 1,
+      "reason": "Remove stray locative ending before ব্যতিরেকে."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "সম্ভব হবে যদি যদি ইসরায়েল চায়",
+      "after": "সম্ভব হবে যদি ইসরায়েল চায়",
+      "occurrences": 1,
+      "reason": "Remove accidental adjacent word repetition."
+    }
+  ],
+  "2024-02-10-mulyosphiti-kombe-kibhabe": [
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "২৮ শতাংশ আসে রেমিট্যান্সে থেকে",
+      "after": "২৮ শতাংশ আসে রেমিট্যান্স থেকে",
+      "occurrences": 1,
+      "reason": "Remove stray locative ending before থেকে."
+    }
+  ],
+  "2024-02-03-transgender-niye-joto-hattgol": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "ছেলের শরীর নিয়ে জন্মে নিলেও",
+      "after": "ছেলের শরীর নিয়ে জন্ম নিলেও",
+      "occurrences": 1,
+      "reason": "Remove stray vowel from noun জন্ম before নিলেও."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "ঘুম থেকে ওঠে দেখলেন",
+      "after": "ঘুম থেকে উঠে দেখলেন",
+      "occurrences": 1,
+      "reason": "Correct conjunctive verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "অস্ত্রোপচারের সাহায্য নিজেদের",
+      "after": "অস্ত্রোপচারের সাহায্যে নিজেদের",
+      "occurrences": 1,
+      "reason": "Restore missing locative ending."
+    },
+    {
+      "field": "body.0.paragraphs.10",
+      "before": "নবী করিম (স:)",
+      "after": "নবী করিম (স.)",
+      "occurrences": 1,
+      "reason": "Use full stop for abbreviation, supported by publisher spelling."
+    }
   ]
 }

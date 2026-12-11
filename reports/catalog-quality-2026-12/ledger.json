@@ -12614,19 +12614,121 @@
       "url": "https://zeauddinahmed.com/articles/2024-02-17-israyeler-gnhtya-dkshn-afrikar-mamla",
       "baselineTextSha256": "90c97ca7040e29d35fda8893f2539f66de70acf97183c50e8250662623d9cd60",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "2fa37a0626cf12a7e3d83b440d217f1ccdfc3d6e8dd85d83fc450a28335d77c8"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "9d7e3061aa9294a79902f780bd3a854df25555d0b4f35ee55debb3163a16a4c8"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "84be5850e64356b89e58ef19ecaabf63f80bf1693a3e590bec100ee9e6286d19"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "6489a9374c582c9e115a0659d10617bd70be3034611b1ae1895530f7466ecbb5"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "fd93058963291588b71fea22c0b59658e641b8fc0e01ab46421fa9d40673598a"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "9ff14be73ae4360be8d05281344b02666c6b9b2df1a565ac71d6107dbadf8cd9"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "cfc14924b7c1bceeefdb57c8d62913d47fa7ac8c9be57f08e4fd64e0b92c0ed5"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "57c1a025e33f8916ab816fc14c4a79ddfe806b18ae931fc18cd172ae24358abd"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "6eec6c8cedac936b9cba6de78befd10b445e664d129102e417805fce975d75fc"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "ফিলিস্তিনিদের স্বাধীন রাষ্ট্রে ব্যতিরেকে",
+          "after": "ফিলিস্তিনিদের স্বাধীন রাষ্ট্র ব্যতিরেকে",
+          "occurrences": 1,
+          "reason": "Remove stray locative ending before ব্যতিরেকে."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "সম্ভব হবে যদি যদি ইসরায়েল চায়",
+          "after": "সম্ভব হবে যদি ইসরায়েল চায়",
+          "occurrences": 1,
+          "reason": "Remove accidental adjacent word repetition."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "url": "https://viewsbangladesh.com/bn/genocide-in-israel-the-south-african-case/",
+        "title": "ইসরায়েলের গণহত্যা: দক্ষিণ আফ্রিকার মামলা",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-02-15T20:13:49.913Z",
+        "bangladeshLocalDate": "2024-02-16",
+        "scope": "Matching secondary publisher extraction retrieved (older crawl), also explicitly displays Friday 16 February 2024. Timestamp from publisher author index agrees. Primary Sangbad 17 February retained, not independently verified; printed date unknown. Current direct HTTP availability not certified.",
+        "checkedAt": "2026-12-11T11:41:02.241929+00:00"
+      },
+      "datesAndProvenanceEvidence": {
+        "url": "https://viewsbangladesh.com/bn/genocide-in-israel-the-south-african-case/",
+        "title": "ইসরায়েলের গণহত্যা: দক্ষিণ আফ্রিকার মামলা",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-02-15T20:13:49.913Z",
+        "bangladeshLocalDate": "2024-02-16",
+        "scope": "Matching secondary publisher extraction retrieved (older crawl), also explicitly displays Friday 16 February 2024. Timestamp from publisher author index agrees. Primary Sangbad 17 February retained, not independently verified; printed date unknown. Current direct HTTP availability not certified.",
+        "checkedAt": "2026-12-11T11:41:02.241929+00:00"
+      },
+      "sourceAvailabilityEvidence": {
+        "url": "https://viewsbangladesh.com/bn/genocide-in-israel-the-south-african-case/",
+        "title": "ইসরায়েলের গণহত্যা: দক্ষিণ আফ্রিকার মামলা",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-02-15T20:13:49.913Z",
+        "bangladeshLocalDate": "2024-02-16",
+        "scope": "Matching secondary publisher extraction retrieved (older crawl), also explicitly displays Friday 16 February 2024. Timestamp from publisher author index agrees. Primary Sangbad 17 February retained, not independently verified; printed date unknown. Current direct HTTP availability not certified.",
+        "checkedAt": "2026-12-11T11:41:02.241929+00:00"
+      },
+      "provenanceReconciliationEvidence": {
+        "record": "provenance-reconciliations.json",
+        "fields": [
+          "authorNote"
+        ],
+        "historicalIntakePreserved": true,
+        "primaryDateUnchanged": true
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T11:41:02.786Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "4627695aac6dd032e3fa3255c61cd686c5a266b62bf2fc842315d96645284cce",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs. Removed a stray locative ending and accidental adjacent repetition only. Preserved all names, quotations, numerical values and historical/legal/political assertions. Matching secondary publisher evidence reconciled separately, preserving primary date and frozen note."
+        ]
       }
     },
     {
@@ -12636,19 +12738,70 @@
       "url": "https://zeauddinahmed.com/articles/2024-02-10-mulyosphiti-kombe-kibhabe",
       "baselineTextSha256": "15b91fafa56b8301a95819b23fd05653bf17972aa3b9edfbbd3aff7c993408cf",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "২৮ শতাংশ আসে রেমিট্যান্সে থেকে",
+          "after": "২৮ শতাংশ আসে রেমিট্যান্স থেকে",
+          "occurrences": 1,
+          "reason": "Remove stray locative ending before থেকে."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 6 শেষ sentence টাকার আরও অবমূল্যায়ন করা মূল্যস্ফীতিও আরও বেড়ে যাবে: owner asked whether missing হলে should be restored. Same omission at publisher. Preserve until confirmed."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T11:41:41.721744+00:00",
+        "paragraphsRead": 8,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read title, caption and all eight paragraphs. Corrected one stray case ending only; missing conditional word awaits owner. Preserved figures, economic assertions, names and accepted older variants including অর্থনৈতিক terms. Retained বুদ্ধিভিত্তিক as a meaningful compound rather than importing publisher wording."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T11:41:41.721759+00:00",
+        "url": "https://viewsbangladesh.com/bn/reducing-inflation-is-much-more-difficult-than-controlling-protests/",
+        "title": "মূল্যস্ফীতি কমানো আন্দোলন নিয়ন্ত্রণের চেয়ে অনেক বেশি কঠিন",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-02-10T09:40:38.761Z",
+        "bangladeshLocalDate": "2024-02-10",
+        "scope": "Matching secondary publisher edition with editing and paragraph differences. Primary Sangbad 10 February retained, not independently verified. Printed date unknown. Same missing হলে omission at publisher."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T11:41:41.721759+00:00",
+        "url": "https://viewsbangladesh.com/bn/reducing-inflation-is-much-more-difficult-than-controlling-protests/",
+        "title": "মূল্যস্ফীতি কমানো আন্দোলন নিয়ন্ত্রণের চেয়ে অনেক বেশি কঠিন",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-02-10T09:40:38.761Z",
+        "bangladeshLocalDate": "2024-02-10",
+        "scope": "Matching secondary publisher edition with editing and paragraph differences. Primary Sangbad 10 February retained, not independently verified. Printed date unknown. Same missing হলে omission at publisher."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T11:41:41.721759+00:00",
+        "url": "https://viewsbangladesh.com/bn/reducing-inflation-is-much-more-difficult-than-controlling-protests/",
+        "title": "মূল্যস্ফীতি কমানো আন্দোলন নিয়ন্ত্রণের চেয়ে অনেক বেশি কঠিন",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-02-10T09:40:38.761Z",
+        "bangladeshLocalDate": "2024-02-10",
+        "scope": "Matching secondary publisher edition with editing and paragraph differences. Primary Sangbad 10 February retained, not independently verified. Printed date unknown. Same missing হলে omission at publisher."
+      },
+      "provenanceReconciliationEvidence": {
+        "record": "provenance-reconciliations.json",
+        "fields": [
+          "authorNote"
+        ],
+        "historicalIntakePreserved": true,
+        "primaryDateUnchanged": true
       }
     },
     {
@@ -12658,19 +12811,144 @@
       "url": "https://zeauddinahmed.com/articles/2024-02-03-transgender-niye-joto-hattgol",
       "baselineTextSha256": "496eff017d251a1b0ab1c83338a238ece02a9f2106f8435bb4f25a2a039fad14",
       "paragraphCount": 12,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "e81d4a92495d25d8b46f4934a6a6727f13712d2de0da48e3f0be3e3eb1373e8f"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "a7502008fe88ac8644aadb037f24866b791733cd0fbe874ac0e840538ea9b16b"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "29859c729b1b85fe41b8e12932a45d42986f2ff9adba37613eea56f56f8f2b76"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "a8d6a2263f0e7e07f3e0768133c0a8acf93c6f4639b2490529ee04e77dbca114"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "b61f6b3c381e78e3cdb1e51e42dc5c411c8361e861f40791ee7c9c023d8c6638"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "e8009a8ede6905a8f12998a1a2782191da2b97e24c23dcf057571519ef248d85"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "8ef8867e3c676bee141828ec65c3471357a70c4884d219b384aed26e1100d54d"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "1f7bcebc336ae3de84203a157de3c5d5fd6449cbcb84f927f66e36afc61c2f1b"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "c24cf5504329f3508325598f493c49615cbef243772c1024d3b8c597fe0982d0"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "f69cedabc9a9946451a05293be36524613b2b8aa01e5e1852a47c66f038cec9c"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "f94bb1250f92d05847b853a319db779df9e912eae59cd25d361e52166e5adb1c"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "d0e74972e7283626b8c46f68f49c32597b852993c5cf9fa6755fee15886ee6d9"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "ছেলের শরীর নিয়ে জন্মে নিলেও",
+          "after": "ছেলের শরীর নিয়ে জন্ম নিলেও",
+          "occurrences": 1,
+          "reason": "Remove stray vowel from noun জন্ম before নিলেও."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "ঘুম থেকে ওঠে দেখলেন",
+          "after": "ঘুম থেকে উঠে দেখলেন",
+          "occurrences": 1,
+          "reason": "Correct conjunctive verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "অস্ত্রোপচারের সাহায্য নিজেদের",
+          "after": "অস্ত্রোপচারের সাহায্যে নিজেদের",
+          "occurrences": 1,
+          "reason": "Restore missing locative ending."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "নবী করিম (স:)",
+          "after": "নবী করিম (স.)",
+          "occurrences": 1,
+          "reason": "Use full stop for abbreviation, supported by publisher spelling."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T11:42:49.444564+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/2024/114062/",
+        "title": "ট্রান্সজেন্ডার নিয়ে যত হট্টগোল",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "publisherDisplayedDate": "রোববার, ০৪ ফেব্রুয়ারী ২০২৪",
+        "scope": "Matching original publisher extraction retrieved from older crawl. Publisher page displays 4 February without independently distinguishing online/print. Frozen date-review label explicitly records online 3 February and printed 4 February; single online date 3 February retained. Current direct HTTP availability not certified."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T11:42:49.444564+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/2024/114062/",
+        "title": "ট্রান্সজেন্ডার নিয়ে যত হট্টগোল",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "publisherDisplayedDate": "রোববার, ০৪ ফেব্রুয়ারী ২০২৪",
+        "scope": "Matching original publisher extraction retrieved from older crawl. Publisher page displays 4 February without independently distinguishing online/print. Frozen date-review label explicitly records online 3 February and printed 4 February; single online date 3 February retained. Current direct HTTP availability not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T11:42:49.444564+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/2024/114062/",
+        "title": "ট্রান্সজেন্ডার নিয়ে যত হট্টগোল",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "publisherDisplayedDate": "রোববার, ০৪ ফেব্রুয়ারী ২০২৪",
+        "scope": "Matching original publisher extraction retrieved from older crawl. Publisher page displays 4 February without independently distinguishing online/print. Frozen date-review label explicitly records online 3 February and printed 4 February; single online date 3 February retained. Current direct HTTP availability not certified."
+      },
+      "provenanceReconciliationEvidence": {
+        "record": "provenance-reconciliations.json",
+        "fields": [
+          "authorNote"
+        ],
+        "historicalIntakePreserved": true,
+        "primaryDateUnchanged": true
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T11:42:49.990Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "72c79f32cc962509a3df3e31c3be4e46334cf128b1e0908d395e8eff2f27d374",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all twelve paragraphs. Corrected birth noun inflection, conjunctive verb vowel, instrumental ending and abbreviation punctuation only. Preserved personal names, quotations, all historical/legal/religious and medical assertions without factual rewriting; preserved paragraph boundaries and accepted older variants."
+        ]
       }
     },
     {
@@ -12682,10 +12960,59 @@
       "paragraphCount": 12,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-no-change",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "7d7aafeaf6f20f9a367721dbc35c1c6aa5e85ac8ff86a96747154dde46c39d59"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "44c6880d790e88301205079c7a0416c07efac037f4b2fead8fe87974f8bea4a1"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "4ca40205283dec9203f407e97d0e2db1d9ebabfbd34d5f421a6731ef438119da"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "ffd8b2f074267d1732008fe0f38d44cf0a1a8e2e07e7c05a9f8cd29ab0e87071"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "bba958a51bd86325a15c7ee03cb0072e637e0de71913048f638dbcd10eb791eb"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "b7011e8d48ce208d5b1a3f20f469162db157ec05fcedd97b30d2baab10e1bb96"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "af30a6477cc2bd996c657b9efec0f17693612bb73437c60e5bf5a4562fe31b87"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "4966e35770d317cc9efb0936c769355fb1dbfe34c44c22c44baa0096ff09caa5"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "4d8a285dcd7c053e286d22c68a245813951d4eb0a3fbe14d6f70b1802e7af6ec"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "be836f6c8feeb32b378b21bdce120879f81d5a7f0bea9c1851933bb08a6acafe"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "84fe0b2c5faaf26683bb533ad71910cb6cf671dbcf971b32deda13e8337fbc80"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "40992ec3d2694fa07345a30b252ef33bd990da36328e01ab39ca7cfc9400710c"
+        }
+      ],
       "changes": [],
       "unresolved": [],
       "seoEvidence": {
@@ -12693,6 +13020,37 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T11:44:35.814146+00:00",
+        "url": "https://library.parliament.gov.bd/e-clipping-single-archive-month.show/1/2024",
+        "indexedHeadline": "দ্বাদশ জাতীয় সংসদ নির্বাচনের একরারনামা - জিয়াউদ্দীন আহমেদ",
+        "indexedPublisher": "সংবাদ",
+        "indexedDate": "2024-01-21",
+        "scope": "Fresh clipping-index search lists this headline on 21 January, not 27 January as historical note claimed. Clipping body not inspected, so this is not a verified alternate title or date for the catalog article. Primary source and catalog date remain unverified; originalUrl stays blank."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T11:43:18.208Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "cbb9fa1a8a7932b70333a67aab4002630b0be7ab43fc6de7cde4c22820d55348",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all twelve paragraphs. No unambiguous spelling or punctuation correction needed. Preserved names, accepted variants, rhetorical wording, quotations and all figures and economic/political assertions. Clipping-index lead does not certify full article identity or date."
+        ]
+      },
+      "provenanceReconciliationEvidence": {
+        "record": "provenance-reconciliations.json",
+        "fields": [
+          "authorNote"
+        ],
+        "historicalIntakePreserved": true,
+        "primaryDateUnchanged": true
       }
     },
     {
