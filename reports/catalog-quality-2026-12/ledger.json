@@ -16257,17 +16257,53 @@
       "paragraphCount": 10,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "সবুজ স্কুলে পড় এবং",
+          "after": "সবুজ স্কুলে পড়ে এবং",
+          "occurrences": 1,
+          "reason": "Restore missing finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "রাজমিস্ত্রীর কাজ",
+          "after": "রাজমিস্ত্রির কাজ",
+          "occurrences": 1,
+          "reason": "Use short vowel in non-Sanskrit occupational noun."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "মানুষ না খেয়েও মরার সম্ভাবনা",
+          "after": "মানুষের না খেয়েও মরার সম্ভাবনা",
+          "occurrences": 1,
+          "reason": "Restore missing possessive ending before verbal noun."
+        }
+      ],
+      "unresolved": [
+        "Title and paragraph 6 তুল্য: asked whether intended তুল্য or তুচ্ছ; preserve until owner confirms."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T13:03:33.872777+00:00",
+        "paragraphsRead": 10,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all ten paragraphs title caption and headings in bounded outputs. Preserve quotations dialect accepted historical spellings personal names all political historical and numerical claims. Correct only clear spelling and inflection errors; unresolved wording not inferred. Existing split paragraphs preserved."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:03:33.872777+00:00",
+        "url": null,
+        "outcome": "Exact-title author search found no matching source.",
+        "scope": "Primary identity and publication date remain independently unverified; no invented URL or date."
       }
     },
     {
@@ -16279,18 +16315,68 @@
       "paragraphCount": 10,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "খিস্তিখেওর",
+          "after": "খিস্তিখেউড়",
+          "occurrences": 1,
+          "reason": "Correct dictionary-attested compound spelling."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "পুড়তে পারবে",
+          "after": "পোড়াতে পারবে",
+          "occurrences": 2,
+          "reason": "Restore causative vowel for burning an object rather than oneself."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "মর্মেও রিপোর্টও উল্লেখ",
+          "after": "মর্মেও রিপোর্টে উল্লেখ",
+          "occurrences": 1,
+          "reason": "Restore missing locative ending in report."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "সরকারের থাকলে",
+          "after": "সরকারে থাকলে",
+          "occurrences": 1,
+          "reason": "Correct locative ending in being in government."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 2 বিজ্ঞপ্তির সুবিধা: asked whether বিজ্ঞাপনের সুবিধা intended; preserve until owner confirms."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
-      }
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T13:03:33.872777+00:00",
+        "paragraphsRead": 10,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all ten paragraphs title caption and headings in bounded outputs. Preserve quotations dialect accepted historical spellings personal names all political historical and numerical claims. Correct only clear spelling and inflection errors; unresolved wording not inferred. Existing split paragraphs preserved."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:03:33.872777+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/108439",
+        "outcome": "Publisher URL inaccessible through web tool; direct HTTP status checked below.",
+        "scope": "Primary identity and publication date remain independently unverified; no invented URL or date.",
+        "directHttpStatus": 403
+      },
+      "lexicalReferences": [
+        {
+          "url": "https://accessibledictionary.gov.bd/inc/inc_en_bn.php?alp=S&page=14",
+          "note": "Government Accessible Dictionary scold/scolding entries attest খিস্তিখেউড়."
+        }
+      ]
     },
     {
       "number": 166,
@@ -16301,17 +16387,141 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "28b20728a86037b486791a6730199dd16136247251323b7517706766674c082b"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "0aa0e8d6b7f501f6cd694448bb42f974ddfec892c5db6547af45421cd855df80"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "4a354a4ad1c7ae84afb1c1ab258998bffbc215b739df0ef1a8b80ff2179dcae2"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "5179247c30c4633ed3e479994ce6907e92847e144f1fcb8b666ca7ddb931c8dc"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "1be300d2f18342845838b228399f059bb87d7170734019cd5047ac261941bb33"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "404f1f33a1541ede648a8ec09ed48da132abc747124ecc1bf0f12e01a0f76b01"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "0db22097c8076916c65dcd3c86e8baf5965918efa00c955a78a8385e8496fc6e"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "06b8cd1f181549de3b69a8604edeb6ebe35312c7a49c816ce59255910138b9bb"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "এক সাংবাদিকদের উপরে",
+          "after": "এক সাংবাদিকের উপরে",
+          "occurrences": 1,
+          "reason": "Restore singular possessive ending after এক."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "মানুষ খুশী হয়",
+          "after": "মানুষ খুশি হয়",
+          "occurrences": 1,
+          "reason": "Correct vowel in খুশি."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "মালয়েশীয়ার গমন করি",
+          "after": "মালয়েশিয়ায় গমন করি",
+          "occurrences": 1,
+          "reason": "Correct country-name vowel and locative ending for travelling to Malaysia."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "ব্যাংক নিগারা মালয়েশীয়া",
+          "after": "ব্যাংক নিগারা মালয়েশিয়া",
+          "occurrences": 1,
+          "reason": "Correct short vowel in country name; preserve institutional transliteration."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "সকল আসামীকে",
+          "after": "সকল আসামিকে",
+          "occurrences": 1,
+          "reason": "Correct short vowel in non-Sanskrit noun."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "খুব বেশী পাত্তা",
+          "after": "খুব বেশি পাত্তা",
+          "occurrences": 1,
+          "reason": "Correct vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "অপাঙ্তেয় শব্দ",
+          "after": "অপাঙ্ক্তেয় শব্দ",
+          "occurrences": 1,
+          "reason": "Restore conjunct consonant in অপাঙ্ক্তেয়."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "সম্ভবত আরও বেশী",
+          "after": "সম্ভবত আরও বেশি",
+          "occurrences": 1,
+          "reason": "Correct vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "আসামী ধরতে",
+          "after": "আসামি ধরতে",
+          "occurrences": 1,
+          "reason": "Correct short vowel in non-Sanskrit noun."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:04:19.145963+00:00",
+        "url": null,
+        "outcome": "Fresh exact-title/author and Sangbad-domain searches returned unrelated content; no matching publisher body or date recovered.",
+        "scope": "Identity and date tracks remain pending; no invented URL."
+      },
+      "lexicalReferences": [
+        {
+          "url": "https://ovidhan.khichuri.net/alphabet/অ/page/235/",
+          "note": "Dictionary attests অপাঙ্ক্তেয়; previously checked in this audit."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T13:04:19.702Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0dd2932e663dff27f4b334ce8e00f5575951dc63e3468d714f28c8cfcabb72eb",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight paragraphs title caption headings in bounded outputs. Corrected singular ending country-name vowel and locative ending short vowels and অপাঙ্ক্তেয় cluster. Preserved personal names official titles Bank Nigara transliteration father family memories dates quoted dialogue constitutional quotation factual and political claims and stylistic repetition. Exact source searches found no matching publisher."
+        ]
       }
     },
     {

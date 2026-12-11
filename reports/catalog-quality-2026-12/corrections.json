@@ -2638,5 +2638,123 @@
       "occurrences": 1,
       "reason": "Correct consonant cluster in ক্ষুণ্ণ."
     }
+  ],
+  "2023-04-08-swadhinota-kon-tulya-bostu-noy": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "সবুজ স্কুলে পড় এবং",
+      "after": "সবুজ স্কুলে পড়ে এবং",
+      "occurrences": 1,
+      "reason": "Restore missing finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "রাজমিস্ত্রীর কাজ",
+      "after": "রাজমিস্ত্রির কাজ",
+      "occurrences": 1,
+      "reason": "Use short vowel in non-Sanskrit occupational noun."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "মানুষ না খেয়েও মরার সম্ভাবনা",
+      "after": "মানুষের না খেয়েও মরার সম্ভাবনা",
+      "occurrences": 1,
+      "reason": "Restore missing possessive ending before verbal noun."
+    }
+  ],
+  "2023-04-06-manobadhikar-niye-markin-report": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "খিস্তিখেওর",
+      "after": "খিস্তিখেউড়",
+      "occurrences": 1,
+      "reason": "Correct dictionary-attested compound spelling."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "পুড়তে পারবে",
+      "after": "পোড়াতে পারবে",
+      "occurrences": 2,
+      "reason": "Restore causative vowel for burning an object rather than oneself."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "মর্মেও রিপোর্টও উল্লেখ",
+      "after": "মর্মেও রিপোর্টে উল্লেখ",
+      "occurrences": 1,
+      "reason": "Restore missing locative ending in report."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "সরকারের থাকলে",
+      "after": "সরকারে থাকলে",
+      "occurrences": 1,
+      "reason": "Correct locative ending in being in government."
+    }
+  ],
+  "2023-04-01-sar-sombodhon-niye-tulkalam-kand": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "এক সাংবাদিকদের উপরে",
+      "after": "এক সাংবাদিকের উপরে",
+      "occurrences": 1,
+      "reason": "Restore singular possessive ending after এক."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "মানুষ খুশী হয়",
+      "after": "মানুষ খুশি হয়",
+      "occurrences": 1,
+      "reason": "Correct vowel in খুশি."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "মালয়েশীয়ার গমন করি",
+      "after": "মালয়েশিয়ায় গমন করি",
+      "occurrences": 1,
+      "reason": "Correct country-name vowel and locative ending for travelling to Malaysia."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "ব্যাংক নিগারা মালয়েশীয়া",
+      "after": "ব্যাংক নিগারা মালয়েশিয়া",
+      "occurrences": 1,
+      "reason": "Correct short vowel in country name; preserve institutional transliteration."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "সকল আসামীকে",
+      "after": "সকল আসামিকে",
+      "occurrences": 1,
+      "reason": "Correct short vowel in non-Sanskrit noun."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "খুব বেশী পাত্তা",
+      "after": "খুব বেশি পাত্তা",
+      "occurrences": 1,
+      "reason": "Correct vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "অপাঙ্তেয় শব্দ",
+      "after": "অপাঙ্ক্তেয় শব্দ",
+      "occurrences": 1,
+      "reason": "Restore conjunct consonant in অপাঙ্ক্তেয়."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "সম্ভবত আরও বেশী",
+      "after": "সম্ভবত আরও বেশি",
+      "occurrences": 1,
+      "reason": "Correct vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "আসামী ধরতে",
+      "after": "আসামি ধরতে",
+      "occurrences": 1,
+      "reason": "Correct short vowel in non-Sanskrit noun."
+    }
   ]
 }
