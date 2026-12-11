@@ -24722,17 +24722,122 @@
       "paragraphCount": 9,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "ebdcdf3abd207b36ca1189e42e6ebcd50d4b8237e47c216d9e2b83eaaf71938c"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "1d64c7ffb9bf7db1579c4b6ad6f88a63b8fcf29182a7ae9e2e5868a8cdc086f0"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "0aa62477e2c8403b527c9548433a92432278f17d12ae201097d8824513d44f48"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "aebe24e23298fa64d1ff649340d818d9b0fccaaf1fdf4bdee8ce5ef9f8052916"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "e50ce1e495e6838e07766caab9f058c23b1def1a8a6f4c6991549d68ab185e4c"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "f57d20e257fc54ffbc5376a97224d7cbe3e18ac0050c8c51050c24a25179b125"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "d16ba47ef09901b8479a00dc47afc859a07664fa2a76d436f678c014f36810c3"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "cc166089f655b37e2628e6b74a549a4a9d44d87c62e80aa2765e03aabac70ac6"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "175fbd6c68399613b5ee57e1d48f91ab881ec7916cf90c763b2818b579a28f69"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "অনেক বেশী শক্তিশালী",
+          "after": "অনেক বেশি শক্তিশালী",
+          "occurrences": 1,
+          "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "জিডিপি’র চেয়ে বেশী",
+          "after": "জিডিপি’র চেয়ে বেশি",
+          "occurrences": 1,
+          "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "ডলারেরও বেশী",
+          "after": "ডলারেরও বেশি",
+          "occurrences": 1,
+          "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "আমদানি বেশী",
+          "after": "আমদানি বেশি",
+          "occurrences": 1,
+          "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "আমদানি ব্যয় বেশী",
+          "after": "আমদানি ব্যয় বেশি",
+          "occurrences": 1,
+          "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "অনেক বেশী গ্রহণযোগ্য",
+          "after": "অনেক বেশি গ্রহণযোগ্য",
+          "occurrences": 1,
+          "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "বিদেশ থেকে বেশী দামে",
+          "after": "বিদেশ থেকে বেশি দামে",
+          "occurrences": 1,
+          "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL absent. Fresh exact-title author search returned unrelated parliamentary clipping index and current news, no matching publisher page. Historical FB note retained, not counted as fresh identity/date proof."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T16:55:40.285Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "c348dfa89de493058cfe75821f96e76fe2209c0fce6ceb436b37c0859e85a39c",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all nine paragraphs fully. Seven narrow short-vowel spelling corrections. Preserve historical and current economic statistics forecasts ratios numbers prices project names political historical allegations and judgments without factual adjudication. Keep accepted older variants শ্রীলংকা সঙ্কট ধর্ণা ছিলো নেয়া and author wording. No new publisher identity/date verification; original URL absent and search unrelated."
+        ]
       }
     },
     {

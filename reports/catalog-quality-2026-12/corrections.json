@@ -6048,5 +6048,56 @@
       "occurrences": 1,
       "reason": "Correct short vowel or consonant spelling in specific context."
     }
+  ],
+  "2022-04-16-srilankar-moto-hobe-na-bangladesh": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "অনেক বেশী শক্তিশালী",
+      "after": "অনেক বেশি শক্তিশালী",
+      "occurrences": 1,
+      "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "জিডিপি’র চেয়ে বেশী",
+      "after": "জিডিপি’র চেয়ে বেশি",
+      "occurrences": 1,
+      "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "ডলারেরও বেশী",
+      "after": "ডলারেরও বেশি",
+      "occurrences": 1,
+      "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "আমদানি বেশী",
+      "after": "আমদানি বেশি",
+      "occurrences": 1,
+      "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "আমদানি ব্যয় বেশী",
+      "after": "আমদানি ব্যয় বেশি",
+      "occurrences": 1,
+      "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "অনেক বেশী গ্রহণযোগ্য",
+      "after": "অনেক বেশি গ্রহণযোগ্য",
+      "occurrences": 1,
+      "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "বিদেশ থেকে বেশী দামে",
+      "after": "বিদেশ থেকে বেশি দামে",
+      "occurrences": 1,
+      "reason": "Correct short vowel spelling বেশি in narrow context; preserve meaning and all figures."
+    }
   ]
 }
