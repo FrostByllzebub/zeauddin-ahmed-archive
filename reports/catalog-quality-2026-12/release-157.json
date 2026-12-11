@@ -1,0 +1,62 @@
+{
+  "version": 157,
+  "sourceCommit": "17767a8b55033cfba426a7c5d7dfdb2822057f9c",
+  "githubCommit": "edcb1792fe10fab29a4f46043669bf5fc2f12b80",
+  "deploymentId": "appgdep_6b1be095ba148191af2464d0cfccf821",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T11:40:11.262344+00:00",
+  "tests": {
+    "passed": 64,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48774858369,
+    "conclusion": "success"
+  },
+  "catalogRevision": "5adda92f618e5ce3f40f3a9fb4b5ac53dde25dbe35fbe28317a2449250469625",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "provenanceReconciliations": {
+    "record": "provenance-reconciliations.json",
+    "articles": 12,
+    "notesCorrected": 12,
+    "categoryCorrections": 1,
+    "resolvedIssues": 13,
+    "sourceHistoryPreserved": true,
+    "primaryDatesUnchanged": true,
+    "articleTextUnchanged": true,
+    "scope": "Exact before-field guards and tests cover every manifest entry. Published exact source commit; live full-catalog revision matches generated source revision. Private backend notes were not exposed to verify them."
+  },
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, feed and anonymous private endpoint denial passed.",
+  "liveSeoEvidence": "live-checkpoint-157.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 121,
+    "corrected": 79,
+    "reviewedParagraphs": 1041,
+    "remaining": 379,
+    "tracks": {
+      "identity": {
+        "verified": 64,
+        "remaining": 436
+      },
+      "datesAndProvenance": {
+        "verified": 65,
+        "remaining": 435
+      },
+      "sourceAvailability": {
+        "verified": 90,
+        "remaining": 410
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 0,
+    "complete": false
+  },
+  "provenance": "Resolved misleading current notes and one publisher category discrepancy, preserving full historical intake. Independent primary identity/date/source unknowns remain incomplete in their own tracks. Fresh proofreading count unchanged; no new article prose review claimed."
+}
