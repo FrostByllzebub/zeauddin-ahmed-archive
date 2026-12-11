@@ -13805,19 +13805,181 @@
       "url": "https://zeauddinahmed.com/articles/2023-09-16-abar-dr-yunuske-niye-bibriti",
       "baselineTextSha256": "704e9570b4a2db659154f5123244bf915a93a13bb1cbe336277377cc293c2827",
       "paragraphCount": 11,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "bc18dd34e8ca69a495b33cfb56993fcb1136b64c082291d362c55317a90eb3f8"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "f784ebe67da2fe8c254bf1467573c92c0e81ac82a018e1aaa31584988f0a67c8"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "aaa5491fa08acc4b92449082cd16eca7b82f1b94cb7a2467a11d66d9f8377f06"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "771473bfc664ec7508277c9fce60c689d2dce5ad0bfba2b68d953317f553c2a4"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "d45ac3b691a6b50d04d5f7f17282f85238e88e384ca9d6cc78924c0fa70d49c6"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "6a3b838ab98fdd34e387439d17f0a3dc54cbdec1dbc09ec8f6aa4d40d9697581"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "81ceb2bda54439b573376dfdd393c83dcb6ba735503b7ef938e14c6e978865c8"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "dd0291f1eb4bb1c3747ee36912d1be0b684ac77f6b66f2c15652371952982a53"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "5d912311fffa9c30526cf4f13c8bfbce8d7c4064acd71b4b12fe4c32c101149a"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "5590fe9b75f131fb21ca45d26a3ec21cdaea60a26d930f6b5b6ef4e15d1a8fc5"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "1eca46d1691f337cf965a3a170c722f52d273e1d758ac1af9d63bf378da0c830"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "ন্যায্যতা প্রতিষ্ঠাতায়",
+          "after": "ন্যায্যতা প্রতিষ্ঠায়",
+          "occurrences": 1,
+          "reason": "Remove stray syllable from প্রতিষ্ঠায়."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "অধিকার ক্ষুণ্ন হলে",
+          "after": "অধিকার ক্ষুণ্ণ হলে",
+          "occurrences": 1,
+          "reason": "Correct consonant cluster in ক্ষুণ্ণ."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "সেই দাবী আইনসম্মত",
+          "after": "সেই দাবি আইনসম্মত",
+          "occurrences": 1,
+          "reason": "Correct vowel in দাবি."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "রিভিউ করার দাবী পূর্বোক্ত",
+          "after": "রিভিউ করার দাবি পূর্বোক্ত",
+          "occurrences": 1,
+          "reason": "Correct vowel in দাবি."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "তাদের দাবী সরাসরি",
+          "after": "তাদের দাবি সরাসরি",
+          "occurrences": 1,
+          "reason": "Correct vowel in দাবি."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "হয়রাণি",
+          "after": "হয়রানি",
+          "occurrences": 1,
+          "reason": "Correct consonant in হয়রানি."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "অধিকার ক্ষুণ্ন হবে",
+          "after": "অধিকার ক্ষুণ্ণ হবে",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "মুহাম্মদ ইউনুসকে",
+          "after": "মুহাম্মদ ইউনূসকে",
+          "occurrences": 2,
+          "reason": "Match the verified public name and publisher spelling."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "ড. ইউনুসের সাথে",
+          "after": "ড. ইউনূসের সাথে",
+          "occurrences": 1,
+          "reason": "Match the verified public name and publisher spelling."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বিতর্কের ঝড় উঠে",
+          "after": "বিতর্কের ঝড় ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "দায়ে আসামী হতে",
+          "after": "দায়ে আসামি হতে",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T12:11:24.421074+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/31218/1694833955",
+        "title": "আবার ড. ইউনূসকে নিয়ে বিবৃতি",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১৬ সেপ্টেম্বর, ২০২৩ ০৯:১২",
+        "scope": "Publisher article body read through closing and author bio. Text identity matches with editorial differences. Main article ends before unrelated recommendations. Publisher consistently uses ইউনূস, supports public-name vowel correction. Publisher also prints প্রতিষ্ঠাতায় and ক্ষুণ্ন; independent spelling corrections remain justified. Do not adopt publisher factual/wording changes such as party-name expansion or allegation rewriting. Printed edition date unknown; online date agrees with September 16 catalog."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T12:11:24.421074+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/31218/1694833955",
+        "title": "আবার ড. ইউনূসকে নিয়ে বিবৃতি",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১৬ সেপ্টেম্বর, ২০২৩ ০৯:১২",
+        "scope": "Publisher article body read through closing and author bio. Text identity matches with editorial differences. Main article ends before unrelated recommendations. Publisher consistently uses ইউনূস, supports public-name vowel correction. Publisher also prints প্রতিষ্ঠাতায় and ক্ষুণ্ন; independent spelling corrections remain justified. Do not adopt publisher factual/wording changes such as party-name expansion or allegation rewriting. Printed edition date unknown; online date agrees with September 16 catalog."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:11:24.421074+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/31218/1694833955",
+        "title": "আবার ড. ইউনূসকে নিয়ে বিবৃতি",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১৬ সেপ্টেম্বর, ২০২৩ ০৯:১২",
+        "scope": "Publisher article body read through closing and author bio. Text identity matches with editorial differences. Main article ends before unrelated recommendations. Publisher consistently uses ইউনূস, supports public-name vowel correction. Publisher also prints প্রতিষ্ঠাতায় and ক্ষুণ্ন; independent spelling corrections remain justified. Do not adopt publisher factual/wording changes such as party-name expansion or allegation rewriting. Printed edition date unknown; online date agrees with September 16 catalog."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T12:11:24.940Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "fbfe7853606a05d2a73794c354d62ebc81ea9fa96ccc1f799260ca62b9ad259c",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption and every paragraph again in bounded sections. Corrected noun and verb endings vowels ক্ষুণ্ণ and verified public-name spelling only. Preserved names other than verified Yunus vowel quotations allegations historical figures and existing paragraph structure. Publisher identity date and complete main body checked."
+        ]
       }
     },
     {
@@ -13827,19 +13989,194 @@
       "url": "https://zeauddinahmed.com/articles/2023-09-09-amader-ki-dorjigiri-korei-jibondharon",
       "baselineTextSha256": "e9131cfd63c33e38db48df99f8c4352b6105f08dcbed469c6471baa15d6ec509",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "e527c667b7d83d195c6236792b5a9f7eed31571b70631b1088860af5ec7789c7"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "ebee330b8cb4758126dea40f313facf8c050c60f68c4130da0c2891fb942e291"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "66bb2e43f4ad893a7c0af053941ead3e69ee3951ca8b6bdf58698b816e21f57d"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "9d3d67e8e39d86b81f23f12fbce5e6522a30dbe3afd39b082e932657be0e6e43"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "1445317186b8191d428746d9b0e9ee9fd5942f96c5f1c8dd07b1b9d0c2956016"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "0d68a5f4b74d61af8da992e1400747da83e0af03dbfe22a78c6e604df5fdaea9"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "9705ac9d5979d21728a8289efd9a9c43337b4d82ff6f287082b641877cf7257e"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "614af36d619a4268d296ce1d4319f34cbbd263e52152ab304d5552bd11db32b0"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "2b61322fc9eddede5a0b3346ff9baa1850f78be0a8052f0c7f4fd0773c473aa7"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "বাংলাদেশী টাকায়",
+          "after": "বাংলাদেশি টাকায়",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "বাঙ্গালী জাতির",
+          "after": "বাঙালি জাতির",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "টাকশালে আমার",
+          "after": "টাঁকশালে আমার",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বাঙ্গালী সমাজে",
+          "after": "বাঙালি সমাজে",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "আরও কিছু বাঙ্গালী দেশে",
+          "after": "আরও কিছু বাঙালি দেশে",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "তারা বাঙ্গালী হলেও",
+          "after": "তারা বাঙালি হলেও",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বেশী",
+          "after": "বেশি",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "দলীয় আনুগত্য ভিত্তিতে",
+          "after": "দলীয় আনুগত্যের ভিত্তিতে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive ending before ভিত্তিতে."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বেশী",
+          "after": "বেশি",
+          "occurrences": 4,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বাঙ্গালী মুসলমান",
+          "after": "বাঙালি মুসলমান",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "আখ্যা দিয়ে দেশছাড় করেছে",
+          "after": "আখ্যা দিয়ে দেশছাড়া করেছে",
+          "occurrences": 1,
+          "reason": "Restore missing final vowel in দেশছাড়া করা."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "এস সোমনাথের দাবী",
+          "after": "এস সোমনাথের দাবি",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "চাকুরিজীবনে",
+          "after": "চাকরিজীবনে",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "খুশী",
+          "after": "খুশি",
+          "occurrences": 2,
+          "reason": "Correct spelling without changing meaning."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T12:12:43.729771+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/30693/1694231706",
+        "title": "আমাদের কি দরজিগিরি করেই জীবন ধারণ করতে হবে",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "৯ সেপ্টেম্বর, ২০২৩ ০৯:৫৫",
+        "scope": "Main publisher article read through author bio, matching narrative from Chandrayaan opening to tailoring closing. Publisher has editorial wording/paragraph changes and omits a manuscript line about afterlife; retain manuscript rather than replacing it. Published headline spelling দরজিগিরি differs from corrected catalog দর্জিগিরি. Primary online date agrees. Printed date unknown; direct HTTP retrieval 403 but web tool exposed article text."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T12:12:43.729771+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/30693/1694231706",
+        "title": "আমাদের কি দরজিগিরি করেই জীবন ধারণ করতে হবে",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "৯ সেপ্টেম্বর, ২০২৩ ০৯:৫৫",
+        "scope": "Main publisher article read through author bio, matching narrative from Chandrayaan opening to tailoring closing. Publisher has editorial wording/paragraph changes and omits a manuscript line about afterlife; retain manuscript rather than replacing it. Published headline spelling দরজিগিরি differs from corrected catalog দর্জিগিরি. Primary online date agrees. Printed date unknown; direct HTTP retrieval 403 but web tool exposed article text."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:12:43.729771+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/30693/1694231706",
+        "title": "আমাদের কি দরজিগিরি করেই জীবন ধারণ করতে হবে",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "৯ সেপ্টেম্বর, ২০২৩ ০৯:৫৫",
+        "scope": "Main publisher article read through author bio, matching narrative from Chandrayaan opening to tailoring closing. Publisher has editorial wording/paragraph changes and omits a manuscript line about afterlife; retain manuscript rather than replacing it. Published headline spelling দরজিগিরি differs from corrected catalog দর্জিগিরি. Primary online date agrees. Printed date unknown; direct HTTP retrieval 403 but web tool exposed article text."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T12:12:44.237Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "e0f2c1554454418df56950e8a62d61ac871f1dcaf58babec25f090db3c2a8849",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all nine paragraphs title caption and headings. Corrected ethnonym noun vowels case ending and missing final vowel only. Preserved quotation wording accepted আতসবাজি variant older foreign transliterations names country-list repetition factual assertions and manuscript-only sentence. Matching publisher title author online date and main body verified."
+        ]
       }
     },
     {
@@ -13851,17 +14188,32 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
       "changes": [],
-      "unresolved": [],
+      "unresolved": [
+        "Paragraph 1 তার জন্য সংকুচিত হয়ে ওঠে: asked owner whether missing সময় should be restored."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T12:13:33.324776+00:00",
+        "paragraphsRead": 7,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read title caption headings and all seven paragraphs. No unambiguous new spelling or punctuation correction. Preserved accepted করিতকর্মা দফতর and all political financial historical claims. Missing subject/time word awaits confirmation."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:13:33.324776+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/104077/",
+        "redirectedUrl": "https://sangbad.net/opinion/post-editorial/104077/",
+        "outcome": "Current publisher response is generic opinion/category content, not the historical article. Exact-title/author and distinctive sentence searches did not recover safe matching replacement.",
+        "scope": "Historical note credits Sangbad based on earlier publisher inspection. Fresh primary identity/date/body cannot be independently confirmed from current category response. Publication/date unchanged."
       }
     },
     {
@@ -13873,17 +14225,138 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "817919d7b2c9036ae81603f398005d024e00f8d55a1f94647463eb7dcae0117c"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "d2c22173e8fe77acaf924d9dbcc1020c6c4be0ec2975061ee453bca82f78ba04"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "b841b118ae7f4c40400878892013ba62c0aa20cb901fe2bc27ca6ff775811999"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "cca96859a311c4ff18c2098bdee924a8b1c0e07e898ed7df149487878783c072"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "abfe8a3b0caf5733058f14aa6c9fab7d581de0d3c064f8c28177c00942cf8b64"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "01626ca42ab4809e1e73ecf54afda54bb41eacf8cc3d9a02de4ec29241323e63"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "8f9ad8fc62eca121b1995bf4d86cebe09849e39a7188ab765ca87b037151e747"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "fff205dbd69305c6a931f69d05744b4e18c4fdeb680e30f831defd79df39423a"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "ব্যক্তি কূটনৈতিক নয়",
+          "after": "ব্যক্তি কূটনীতিক নয়",
+          "occurrences": 1,
+          "reason": "Use person noun কূটনীতিক rather than adjective কূটনৈতিক."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "সব দেশের কূটনৈতিকরা",
+          "after": "সব দেশের কূটনীতিকরা",
+          "occurrences": 1,
+          "reason": "Use diplomat person noun."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "উন্নয়নের গতি স্লথ হবে",
+          "after": "উন্নয়নের গতি শ্লথ হবে",
+          "occurrences": 1,
+          "reason": "Correct শ্লথ meaning slow, verified in dictionary."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "একজন জাত কূটনৈতিক শত্রুর",
+          "after": "একজন জাত কূটনীতিক শত্রুর",
+          "occurrences": 1,
+          "reason": "Use diplomat person noun."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "বিদেশি কূটনৈতিকদের",
+          "after": "বিদেশি কূটনীতিকদের",
+          "occurrences": 2,
+          "reason": "Use diplomat person noun."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "অভ্যস্ত হয়ে উঠে",
+          "after": "অভ্যস্ত হয়ে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "মুরব্বী হয়ে",
+          "after": "মুরব্বি হয়ে",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "বিএনপি’র চেহারাও পরিবর্তন এনেছে",
+          "after": "বিএনপি’র চেহারায়ও পরিবর্তন এনেছে",
+          "occurrences": 1,
+          "reason": "Restore locative case ending in পরিবর্তন আনা construction."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:14:36.375236+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/29685/",
+        "outcome": "Web retrieval returned tool error for recorded URL with and without trailing slash. Direct HTTP request returned 403. Fresh exact-title search yielded no safely attributable replacement.",
+        "scope": "No claim that publisher deleted article; historical note remains preserved, but current article body identity and date not freshly verified."
+      },
+      "lexicalEvidence": [
+        {
+          "url": "https://www.english-bangla.com/bntobn/index/শ্লথ",
+          "finding": "শ্লথ adjective means slow/মন্থর; retain sense of existing development-speed statement."
+        },
+        {
+          "url": "https://accessibledictionary.gov.bd/inc/bn-to-en-home.php?alp=চ&page=17",
+          "finding": "চিকন and চিকণ listed as variants; preserve চিকণ rather than force modernization."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T12:14:36.841Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "bf4e27d0e232d505e9d151f3d501f647631c92a7708741e01ca30cbafa85e125",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all eight paragraphs. Corrected diplomat noun adjective confusion slow adjective finite vowel locative ending and common noun vowel. Preserved dictionary accepted চিকণ owner preserved ধর্ণা apostrophe convention quotations proper names and all political legal claims. Current publisher 403 and tool error do not prove deletion."
+        ]
       }
     },
     {

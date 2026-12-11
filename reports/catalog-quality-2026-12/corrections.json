@@ -1799,5 +1799,242 @@
       "occurrences": 1,
       "reason": "Correct vowel in কমবেশি."
     }
+  ],
+  "2023-09-16-abar-dr-yunuske-niye-bibriti": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "ন্যায্যতা প্রতিষ্ঠাতায়",
+      "after": "ন্যায্যতা প্রতিষ্ঠায়",
+      "occurrences": 1,
+      "reason": "Remove stray syllable from প্রতিষ্ঠায়."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "অধিকার ক্ষুণ্ন হলে",
+      "after": "অধিকার ক্ষুণ্ণ হলে",
+      "occurrences": 1,
+      "reason": "Correct consonant cluster in ক্ষুণ্ণ."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "সেই দাবী আইনসম্মত",
+      "after": "সেই দাবি আইনসম্মত",
+      "occurrences": 1,
+      "reason": "Correct vowel in দাবি."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "রিভিউ করার দাবী পূর্বোক্ত",
+      "after": "রিভিউ করার দাবি পূর্বোক্ত",
+      "occurrences": 1,
+      "reason": "Correct vowel in দাবি."
+    },
+    {
+      "field": "body.0.paragraphs.10",
+      "before": "তাদের দাবী সরাসরি",
+      "after": "তাদের দাবি সরাসরি",
+      "occurrences": 1,
+      "reason": "Correct vowel in দাবি."
+    },
+    {
+      "field": "body.0.paragraphs.10",
+      "before": "হয়রাণি",
+      "after": "হয়রানি",
+      "occurrences": 1,
+      "reason": "Correct consonant in হয়রানি."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "অধিকার ক্ষুণ্ন হবে",
+      "after": "অধিকার ক্ষুণ্ণ হবে",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "মুহাম্মদ ইউনুসকে",
+      "after": "মুহাম্মদ ইউনূসকে",
+      "occurrences": 2,
+      "reason": "Match the verified public name and publisher spelling."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "ড. ইউনুসের সাথে",
+      "after": "ড. ইউনূসের সাথে",
+      "occurrences": 1,
+      "reason": "Match the verified public name and publisher spelling."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "বিতর্কের ঝড় উঠে",
+      "after": "বিতর্কের ঝড় ওঠে",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "দায়ে আসামী হতে",
+      "after": "দায়ে আসামি হতে",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    }
+  ],
+  "2023-09-09-amader-ki-dorjigiri-korei-jibondharon": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "বাংলাদেশী টাকায়",
+      "after": "বাংলাদেশি টাকায়",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "বাঙ্গালী জাতির",
+      "after": "বাঙালি জাতির",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "টাকশালে আমার",
+      "after": "টাঁকশালে আমার",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "বাঙ্গালী সমাজে",
+      "after": "বাঙালি সমাজে",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "আরও কিছু বাঙ্গালী দেশে",
+      "after": "আরও কিছু বাঙালি দেশে",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "তারা বাঙ্গালী হলেও",
+      "after": "তারা বাঙালি হলেও",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "বেশী",
+      "after": "বেশি",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "দলীয় আনুগত্য ভিত্তিতে",
+      "after": "দলীয় আনুগত্যের ভিত্তিতে",
+      "occurrences": 1,
+      "reason": "Restore missing possessive ending before ভিত্তিতে."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বেশী",
+      "after": "বেশি",
+      "occurrences": 4,
+      "reason": "Correct spelling without changing meaning."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "বাঙ্গালী মুসলমান",
+      "after": "বাঙালি মুসলমান",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "আখ্যা দিয়ে দেশছাড় করেছে",
+      "after": "আখ্যা দিয়ে দেশছাড়া করেছে",
+      "occurrences": 1,
+      "reason": "Restore missing final vowel in দেশছাড়া করা."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "এস সোমনাথের দাবী",
+      "after": "এস সোমনাথের দাবি",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "চাকুরিজীবনে",
+      "after": "চাকরিজীবনে",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "খুশী",
+      "after": "খুশি",
+      "occurrences": 2,
+      "reason": "Correct spelling without changing meaning."
+    }
+  ],
+  "2023-08-26-american-rashtrduter-indemnity": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "ব্যক্তি কূটনৈতিক নয়",
+      "after": "ব্যক্তি কূটনীতিক নয়",
+      "occurrences": 1,
+      "reason": "Use person noun কূটনীতিক rather than adjective কূটনৈতিক."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "সব দেশের কূটনৈতিকরা",
+      "after": "সব দেশের কূটনীতিকরা",
+      "occurrences": 1,
+      "reason": "Use diplomat person noun."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "উন্নয়নের গতি স্লথ হবে",
+      "after": "উন্নয়নের গতি শ্লথ হবে",
+      "occurrences": 1,
+      "reason": "Correct শ্লথ meaning slow, verified in dictionary."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "একজন জাত কূটনৈতিক শত্রুর",
+      "after": "একজন জাত কূটনীতিক শত্রুর",
+      "occurrences": 1,
+      "reason": "Use diplomat person noun."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "বিদেশি কূটনৈতিকদের",
+      "after": "বিদেশি কূটনীতিকদের",
+      "occurrences": 2,
+      "reason": "Use diplomat person noun."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "অভ্যস্ত হয়ে উঠে",
+      "after": "অভ্যস্ত হয়ে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "মুরব্বী হয়ে",
+      "after": "মুরব্বি হয়ে",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "বিএনপি’র চেহারাও পরিবর্তন এনেছে",
+      "after": "বিএনপি’র চেহারায়ও পরিবর্তন এনেছে",
+      "occurrences": 1,
+      "reason": "Restore locative case ending in পরিবর্তন আনা construction."
+    }
   ]
 }
