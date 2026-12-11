@@ -23854,17 +23854,101 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "126f8defed37345ee6586c2d2fb81dd3e04b2b2cf89cbcb9a0e7850a1169d5ab"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "66338122fcf6cdf2410b2bd6980c0e3353471ca677492d4e2eed1ec87e156515"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "c5197057b59fc2e2b69774621a4bb39605d63524e76e7710391e86dec9efc480"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "c51d1ec873464e68f469995150201f439a1083c71a0d7dc90a68f10cd1c4e3dc"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "5b640b83c76ab2379728db55f40b6fb80cd8f66409b4666398c958ff76b3f76a"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "7aef28cd94d6952f1d579b943c5e4b1d1a0aea820414974dcc698e49f2261f99"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "152683951e63b901d2511c7cc67baa72940da9c3ce1757b68791777144ff0fff"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "অনেক বেশী—এমন অভিযোগ",
+          "after": "অনেক বেশি—এমন অভিযোগ",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel or locative case suffix in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "আরও বেশী দুর্নীতি",
+          "after": "আরও বেশি দুর্নীতি",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel or locative case suffix in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বাংলাদেশের চেয়ে আরও বেশী",
+          "after": "বাংলাদেশের চেয়ে আরও বেশি",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel or locative case suffix in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "সবচেয়ে বেশী দুর্নীতিগ্রস্ত",
+          "after": "সবচেয়ে বেশি দুর্নীতিগ্রস্ত",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel or locative case suffix in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "সব সরকারের আমলই দেখা গেছে",
+          "after": "সব সরকারের আমলেই দেখা গেছে",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel or locative case suffix in narrow context."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T16:31:52.507594+00:00",
+        "scope": "Freshly read all seven paragraphs. Original URL empty, exact-title author search unrelated. Existing authorNote describes a different headline পাকিস্তানের আনপ্রেডিক্টেবল রাজনীতি dated30April2022, while this canonical record is দুর্নীতি ও দোষারোপের রাজনীতি dated21May2022. That note cannot verify this record. Preserve primary catalog date/publication and immutable history; no new verified primary date or source inferred."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T16:31:52.880Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "f9d81cd561746b5a4a1b0e4b16a1c3c8f85c60f4b194f0344057f010f9bcdca0",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all seven paragraphs fully in three bounded outputs. Four বেশি vowels and one locative আমলেই correction. All legal political financial historical allegations names percentages chronology court/procurement assertions and quotes preserved, including bridge-name claim and older হাল্কা. No factual adjudication. Detected earlier provenance note describing different title/date, replaced via protected overlay with honest pending-source note; preserve frozen history and primary metadata. No fresh identity/date claim."
+        ]
       }
     },
     {
@@ -23876,17 +23960,160 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "a83508358dc257c6513d4f57fc88236bdaf87e40d16a36ed91d1993111a192cd"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "585858665f351f5dc3e5f40904204497dcea4b2b4658bb231684f8831fb4c43a"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "d45a42977eb46f82f7c8c16ae3339838401420926a5e2ff173cc6d80d6c85e2e"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "04378c27d7f5f904d59dd28757d2682529f0fdb7a435cbacf209776c20e5f8c9"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "fff6e09bfb23fc427b7c0afc11c15a54f8879e02c035371a2605f7c5dc6304f8"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "92d2ddded77b8d3571bb79ef97539ebd3bb6f8e585fa35a94dd149b93ddc0c6e"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "0985e369801a6b2c44f160d50382bb01636ce3f8afd65b8472c681d017029194"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "ff541de7268326c61735dcdca0790fdb0a96fc4dc28e026caf665d5fc0959846"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "পদত্যাগ দাবী করছে",
+          "after": "পদত্যাগ দাবি করছে",
+          "occurrences": 1,
+          "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "হস্তান্তরে রাজী হয়েছেন",
+          "after": "হস্তান্তরে রাজি হয়েছেন",
+          "occurrences": 1,
+          "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "দ্বিগুণ বেশী ভোট",
+          "after": "দ্বিগুণ বেশি ভোট",
+          "occurrences": 1,
+          "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সমৃদ্ধি আনায়নে জরুরি",
+          "after": "সমৃদ্ধি আনয়নে জরুরি",
+          "occurrences": 1,
+          "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "ঋণ দিতেও রাজী হচ্ছে না",
+          "after": "ঋণ দিতেও রাজি হচ্ছে না",
+          "occurrences": 1,
+          "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বাংলাদেশ দিতে রাজী হয়নি",
+          "after": "বাংলাদেশ দিতে রাজি হয়নি",
+          "occurrences": 1,
+          "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "ডলারেরও বেশী",
+          "after": "ডলারেরও বেশি",
+          "occurrences": 1,
+          "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "সূচক অনেক বেশী শক্তিশালী",
+          "after": "সূচক অনেক বেশি শক্তিশালী",
+          "occurrences": 1,
+          "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "বেশী সুদ ও স্বল্পমেয়াদের",
+          "after": "বেশি সুদ ও স্বল্পমেয়াদের",
+          "occurrences": 1,
+          "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "বাংলাদেশের বেশীরভাগ বৈদেশিক",
+          "after": "বাংলাদেশের বেশিরভাগ বৈদেশিক",
+          "occurrences": 1,
+          "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "এই ঋণের বেশীরভাগ",
+          "after": "এই ঋণের বেশিরভাগ",
+          "occurrences": 1,
+          "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "পণ্য কিন্তু বেশী ঢুকছে না",
+          "after": "পণ্য কিন্তু বেশি ঢুকছে না",
+          "occurrences": 1,
+          "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "আরও বেশী সতর্ক",
+          "after": "আরও বেশি সতর্ক",
+          "occurrences": 1,
+          "reason": "Correct short vowel or আনয়ন spelling in narrow context."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh exact-title author query returned unrelated parliamentary clipping, not matching article. Historical FB match note not fresh source identity/date evidence. আনয়ন attested dictionary noun, no rewording of economic assertion."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T16:32:51.079Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "de120324f0b02855328e88c758025147b8f832c1d8be5c3da7f89c6b6fc2a76b",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight paragraphs title caption headings fully in three bounded outputs. Thirteen narrow spelling corrections: eight বেশি compounds/vowels, three রাজি, one দাবি, one আনয়ন. Preserve all historical financial economic political statistical numerical and technical assertions forecasts figures percentages exchange rates dates named persons and quotations, older forms ধরণ ফিলিপিন্স ফিনল্যাণ্ড তের. No factual adjudication or hindsight rewrite. Original URL empty, exact title query unrelated; no fresh source date/identity verification inferred."
+        ]
       }
     },
     {

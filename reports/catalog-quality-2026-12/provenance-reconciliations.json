@@ -814,6 +814,25 @@
           "scope": "Read complete Deshkal main article through author bio, lines12–25. Matching title author and original online date. Publisher abridges supplied manuscript, especially local paragraphs2–3 bank/administration details, some paragraph5 quotations/context and paragraphs6–7 professional/cadre analysis. Retain longer supplied version, do not import editorial omissions or publisher typo রুহল. Printed date unknown; direct HTTP not measured."
         }
       }
+    },
+    "2022-05-21-durniti-o-dosharoper-rajniti": {
+      "before": {
+        "authorNote": "Public Facebook post dated ৩০ April ২০২২ identifies দৈনিক সংবাদ, states that the online column appeared that day and the printed column would appear on ১ May, and exposes the complete article text for ‘পাকিস্তানের আনপ্রেডিক্টেবল রাজনীতি’; the body matches this archive record. No original newspaper URL was safely verified.",
+        "publishedAt": "2022-05-21",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Fresh audit reviewed the complete supplied manuscript for দুর্নীতি ও দোষারোপের রাজনীতি. The earlier attached Facebook note concerns a different headline, পাকিস্তানের আনপ্রেডিক্টেবল রাজনীতি, dated 30 April 2022, and does not establish provenance for this record. It is preserved in frozen history, not treated as matching evidence. The catalog online date 21 May 2022 and সংবাদ attribution remain unchanged pending direct source reconciliation. Original publisher URL is unavailable and a fresh exact-title author search returned unrelated material; no primary publication date, printed-edition date or publisher identity has been newly verified."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-11T16:31:52.507594+00:00",
+          "scope": "Freshly read all seven paragraphs. Original URL empty, exact-title author search unrelated. Existing authorNote describes a different headline পাকিস্তানের আনপ্রেডিক্টেবল রাজনীতি dated30April2022, while this canonical record is দুর্নীতি ও দোষারোপের রাজনীতি dated21May2022. That note cannot verify this record. Preserve primary catalog date/publication and immutable history; no new verified primary date or source inferred."
+        }
+      }
     }
   }
 }
