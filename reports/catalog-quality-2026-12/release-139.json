@@ -1,0 +1,100 @@
+{
+  "version": 139,
+  "sourceCommit": "1519b3e939dbbf6250e91ddb6ebf77307ef3fb95",
+  "githubCommit": "4c51c509695d7fcac08fe673f305501021ae4c74",
+  "deploymentId": "appgdep_6b1bc3b80dec819194a73d20a7e67f96",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T09:36:35.721960+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48755306378,
+    "conclusion": "success"
+  },
+  "catalogRevision": "bf512d679508f2245bfc97be4f0e1fcb1f646746f20fda22279bf92e37235187",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2025-08-28-bibhuranjan-shorkarer-biday-i-ki-shesh-biday-naki-tarpor-o-ache": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "খোলা চিঠি’ অভিধায়ে",
+        "after": "খোলা চিঠি’ অভিধায়",
+        "occurrences": 1,
+        "reason": "Remove extra vowel sign in case-inflected অভিধায় (অভিধা + এ)."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "খন্দকার মনিরুজ্জমান",
+        "after": "খন্দকার মনিরুজ্জামান",
+        "occurrences": 1,
+        "reason": "Restore missing vowel sign in identifiable journalist name; preserve attested first-vowel variant."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "এতদসত্ত্বেও",
+        "after": "এতৎসত্ত্বেও",
+        "occurrences": 1,
+        "reason": "Correct consonant sandhi in established word; preserve meaning."
+      }
+    ],
+    "2025-08-22-shorbodoliyo-oikko-kore-pathor-khaowa-shesh-kore-tilao-khete-hobe": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "ভোলাগঞ্জ পাথর কোয়ারি পাশে",
+        "after": "ভোলাগঞ্জ পাথর কোয়ারির পাশে",
+        "occurrences": 1,
+        "reason": "Restore missing possessive র before পাশে; geography and meaning unchanged."
+      }
+    ],
+    "2025-08-14-ashonno-jatiyo-nirbachone-jor-jar-mulluk-tar-nitir-oboshan-hok": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "ছন্দের শৈল্পিক দোলা থাকা,",
+        "after": "ছন্দের শৈল্পিক দোলা থাকে,",
+        "occurrences": 1,
+        "reason": "Correct vowel sign in finite verb থাকে; no meaning change."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "পৃষ্ঠপোষকতা করার অভিযোগ ওঠছে",
+        "after": "পৃষ্ঠপোষকতা করার অভিযোগ উঠছে",
+        "occurrences": 1,
+        "reason": "Correct present-progressive verb vowel উঠছে."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "জামায়েতে ইসলামের অভিযোগ",
+        "after": "জামায়াতে ইসলামের অভিযোগ",
+        "occurrences": 1,
+        "reason": "Correct vowel in party name, matching repeated জামায়াতে elsewhere in article."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "সরকারের আনুকূল্য ওঠে গেলে",
+        "after": "সরকারের আনুকূল্য উঠে গেলে",
+        "occurrences": 1,
+        "reason": "Correct conjunctive verb vowel উঠে before গেলে."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "ভোটকেন্দ্রে ‘শুকুইজ্জা’দের সংখ্যাও",
+        "after": "ভোটকেন্দ্রে ‘শুকুজ্জা’দের সংখ্যাও",
+        "occurrences": 1,
+        "reason": "Use owner-confirmed name শুকুজ্জা for the same repeatedly identified person; preserve quotation context. Narrow sentence context makes reversal unambiguous beside existing correct occurrences."
+      }
+    ]
+  },
+  "liveSeoEvidence": "live-checkpoint-139.json",
+  "smoke": "All 500 routes/images, catalog/search revisions, headers, feed and anonymous private endpoint denial passed. Nine exact edits verified in production HTML.",
+  "progress": {
+    "freshlyProofread": 77,
+    "reviewedParagraphs": 631,
+    "remaining": 423,
+    "complete": false
+  },
+  "provenance": "All three recorded Views Bangladesh author/title/online-date checks passed. Printed dates not inferred.",
+  "validationNote": "Initial copy-edit reverse guard detected ambiguous short-name match; narrowed correction to unique sentence context, preserving all guard requirements. Final full build passed."
+}

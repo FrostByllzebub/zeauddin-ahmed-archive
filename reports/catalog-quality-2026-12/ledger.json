@@ -6797,19 +6797,100 @@
       "url": "https://zeauddinahmed.com/articles/2025-08-09-bishshobyapi-markinider-protishodhmulok-shulko-arope-bangladesher-obosthan-kemon-holo",
       "baselineTextSha256": "619aece9e295b6933e62a56cfc479d65e3926b07d684a3bb74373b73b6d27d9c",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "5433bc364d7ddceb15b8c6fe30c15bf5f1cfab7a8cb4e856d58c0810569c9b2e"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "4a2eb3c697c7c630bbc87103ac76944173d2a9c2d1245f169e1826389f068ca8"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "135bf620f33ea1fdb7b9cb6736176e3487784426d8e1ea77cb006866635719ba"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "bbfa2574ffec87a3ba7fd06237f72ac2a32f9ab7c380d90706c63698ff7d7a80"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "4e9343f204c51b07939fb8a6357e33ae4f2dc86a8a60eb7ba108c23c00c48bba"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "5ad2c402867d89192daffd8c4e104e573b3daa541f35c98ecead208c51028159"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "dc7ef17f23773ee9f8980db8f6ab53058c24eb8a57baa75293c71fdee184005a"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "3d5ae324a27831c09534b906749407b998713f99041f6476a31305b4211130fc"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "eca05403592babc03228653637872c42732d2880c20a719ccea143f977d3b788"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "দেশগুলোর যুক্তরাষ্ট্রের রপ্তানি হ্রাসের",
+          "after": "দেশগুলোর যুক্তরাষ্ট্রে রপ্তানি হ্রাসের",
+          "occurrences": 1,
+          "reason": "Owner explicitly confirmed যুক্তরাষ্ট্রে রপ্তানি on 2026-12-11; remove stray possessive র without independently revising trade claim."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:36:09.081Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ad76bf82e7d168e002fafa74d5f8653f0b094e1b2f3c166045c4b500f4f9ad4b",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs during current continuation. Owner confirmed correcting যুক্তরাষ্ট্রের to যুক্তরাষ্ট্রে in the export destination phrase. No other definite spelling/punctuation correction; preserved all figures, quotations, older variants, names and economic claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T09:37:03.975733+00:00",
+        "url": "https://bn.viewsbangladesh.com/where-does-bangladesh-stand-amidst-uss-global-retaliatory-tariffs/",
+        "method": "Freshly inspected publisher heading, byline, online timestamp and all distinctive text sections. Publisher editorial differences not imported.",
+        "publisher": "Views Bangladesh",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTitle": "বিশ্বব্যাপী মার্কিনিদের প্রতিশোধমূলক শুল্কারোপে বাংলাদেশের অবস্থান কেমন হলো!",
+        "publisherTimestamp": "2025-08-09T05:06:39.932Z",
+        "catalogDate": "2025-08-09",
+        "unknowns": [
+          "Printed edition date not established or inferred."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Online article identity/date. Owner-confirmed typo is present in publisher text too; confirmation retained in exact correction record."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:37:03.975733+00:00",
+        "url": "https://bn.viewsbangladesh.com/where-does-bangladesh-stand-amidst-uss-global-retaliatory-tariffs/",
+        "outcome": "Expected full publisher article with matching title/author and visible date.",
+        "scope": "Current online article availability."
       }
     },
     {
