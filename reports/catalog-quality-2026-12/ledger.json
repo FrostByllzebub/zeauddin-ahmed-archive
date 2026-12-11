@@ -21778,17 +21778,221 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "1e9347476d759c94ec0163037878e9ed48e87ada34a122f5461b36a5ef569835"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "87e8a38485f7ce9f7a749fb73d078e48bac0238b47ae3ac1324637b9874e91e2"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "d77d1ab8d755d4500d45188e3adba7744188930b272215ffb52954e9790ed4bd"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "040742058d1d4171eaa0d5a88ce908d3264bbed8f8ca49cb1d0b0ae408efcf8c"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "18f1239dd97603b9bb7d686d18977b6abe90f7a2e13f436bbb40ff6b9f265730"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "9d0f2d1d478a87e3c032eda7711ad353886ec0cc1954c20fd1bc3d5b260e7e25"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "28f9e8789db220fff73813935578238d0eb93345210c410248534bc4907c436d"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "চা শ্রমিকদের মজুরী তুলনামূলক",
+          "after": "চা শ্রমিকদের মজুরি তুলনামূলক",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "দৈনিক মজুরী ২৩২",
+          "after": "দৈনিক মজুরি ২৩২",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "দেড় লাখের বেশী শ্রমিক",
+          "after": "দেড় লাখের বেশি শ্রমিক",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "৩০০ টাকা মজুরীর",
+          "after": "৩০০ টাকা মজুরির",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "যে হারে মজুরী বেড়েছে",
+          "after": "যে হারে মজুরি বেড়েছে",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "সমপরিমাণ মজুরী বোনাস",
+          "after": "সমপরিমাণ মজুরি বোনাস",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "এত বেশী মজুরি",
+          "after": "এত বেশি মজুরি",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "দাবী নিয়ে সোচ্চার",
+          "after": "দাবি নিয়ে সোচ্চার",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "বৃদ্ধির দাবী আগে",
+          "after": "বৃদ্ধির দাবি আগে",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "এই মজুরী থেকে",
+          "after": "এই মজুরি থেকে",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "কম মজুরী দিত",
+          "after": "কম মজুরি দিত",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "যে মজুরী দেওয়া হতো",
+          "after": "যে মজুরি দেওয়া হতো",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "মুদ্রায় মজুরী দেওয়া হতো",
+          "after": "মুদ্রায় মজুরি দেওয়া হতো",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "শ্রমের মূল্য বেশী বলে",
+          "after": "শ্রমের মূল্য বেশি বলে",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "দৈনিক মজুরী শুধু",
+          "after": "দৈনিক মজুরি শুধু",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "মজুরী আনুপাতিক",
+          "after": "মজুরি আনুপাতিক",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "তাদের মজুরী এতদিন",
+          "after": "তাদের মজুরি এতদিন",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "অনেক বেশী মজুরি পায়",
+          "after": "অনেক বেশি মজুরি পায়",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "কোটার বেশী তোলা হলে",
+          "after": "কোটার বেশি তোলা হলে",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "হারে বেশীও দেওয়া হয়",
+          "after": "হারে বেশিও দেওয়া হয়",
+          "occurrences": 1,
+          "reason": "Correct short vowel in specific context; preserve already correct occurrences during reverse restoration."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "গোর্খা সেনারা গুলি ছোড়ে বহু শ্রমিককে হত্যা করে",
+          "after": "গোর্খা সেনারা গুলি ছুড়ে বহু শ্রমিককে হত্যা করে",
+          "occurrences": 1,
+          "reason": "Correct participial verb vowel before হত্যা করে."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "১৯৬৬ সনের পরিসংখ্যানে অনুযায়ী",
+          "after": "১৯৬৬ সনের পরিসংখ্যান অনুযায়ী",
+          "occurrences": 1,
+          "reason": "Remove erroneous locative vowel before অনুযায়ী."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "url": "https://www.shampratikdeshkal.com/opinion/88588",
+        "notes": "Fresh publisher fetch inaccessible via web tool; exact title and author query returned unrelated pages. Historical Facebook-search note not fresh identity/date verification. Preserve catalog date and attribution."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T15:40:11.701Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "cbb7a6926741d82404452ecd6d235f2f7721bb21558304c1fab3c8bb3e726891",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all seven paragraphs fully in three bounded chunks, title caption and headings. Narrow vowel and noun-case corrections only. Preserve worker wage rates, dates, historical economic political social demographic claims, colonial narrative, names quotations older variants and all numbers. Current publisher URL unavailable and title query unrelated; no new identity or date verification.",
+          "Initial build correctly rejected broad reverse-restoration matches against already correct words; replaced with narrow unique contexts. Final reviewed prose unchanged, no validation weakened."
+        ]
       }
     },
     {
@@ -21800,17 +22004,89 @@
       "paragraphCount": 6,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "80dd9154d5723f44547b6530ad8d41928287c712e57144c489487e055cccaffc"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "a8aac015ce73480ea12f02ff23bfb6f2b52ef17704efa53f901c06b47ce3ad85"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "368f652b5287c269e0c7b2e1d34f03ed968563a4794e99fca28ceef9d827f414"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "f70c9bb30a9e151d3120058f989a67dfcc09ed29b42c1603f934ee88137bd691"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "84f4b98d34962cb4e4c9253faf187c57ffb76d2a67112ccafdeffafb318beb78"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "51ff496dd9a9e388b784e50387e316c66160a04d7f5f76191a743be12f9ec04d"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "ড. হাসান মাহমুদ",
+          "after": "ড. হাছান মাহমুদ",
+          "occurrences": 1,
+          "reason": "Correct information minister personal spelling, attested contemporary BSS reporting; same identified officeholder."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "ড. হাসান মাহমুদ",
+          "after": "ড. হাছান মাহমুদ",
+          "occurrences": 1,
+          "reason": "Correct information minister personal spelling, attested contemporary BSS reporting; same identified officeholder."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "ড. হাসান মাহমুদ",
+          "after": "ড. হাছান মাহমুদ",
+          "occurrences": 1,
+          "reason": "Correct information minister personal spelling, attested contemporary BSS reporting; same identified officeholder."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "আমাদের চেয়ে বেশী",
+          "after": "আমাদের চেয়ে বেশি",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh exact-title author query yielded unrelated historical texts. No fresh publisher date or identity verification. Same public minister name spelling attested by BSS contemporary 2022 reporting https://www.bssnews.net/bangla/national/72376 and https://www.bssnews.net/bangla/news-flash/57817; not a source for this article publication."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T15:40:58.917Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "612000327569080c21de5e9f7be2135f14f56795027730c63a93fe7cfd00b9ea",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all six paragraphs fully; reread paragraph 4 and paragraph 5 separately after a combined output truncated paragraph 4. Three occurrences of public minister spelling হাসান to হাছান corroborated by contemporary BSS, one বেশি vowel. Preserve all quotations foreign name variants political historical economic claims dates numbers speech durations predictions and colloquial/older forms. Empty original URL and unrelated title search; no fresh date identity verification."
+        ]
       }
     },
     {
