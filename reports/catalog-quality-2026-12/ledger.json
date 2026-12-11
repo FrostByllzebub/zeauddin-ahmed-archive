@@ -6902,17 +6902,103 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "084c9b992954f2181f996443ec26d5a7d48ff90db1c46bf6bc53eb342534b422"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "426e36920aca9280aea5f2c3dc9e621861e0b3f43b103bea5be766a6a6f44d69"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "2b7e375861395ed9b4dfcb915e730f83ec429bbfcefdb90a79408b09efe991f5"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "c6b5f4c0caf8bfdf5d7e0686620f8db8c6bdd2948d4c3f3e67d75aee4f6be03d"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "b37927d7de1682441b7a265ac58e1b278942162f6b3078ba075041622d58f8c0"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "5665e2fbf37f97c8c58050de16545324f0e86d7311c568972180460caf8f6365"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "e15dbb54d001d6eefb50fde9fcaf92250c63c7f17b4e5c02bb8915883c29758b"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "2328983df29feca6619a8fd11c84c30cacb5d9947c90be66fe8e31ccb9a1b473"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "আবার অনেক মতে",
+          "after": "আবার অনেকের মতে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive ending before মতে; retain attribution."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "সমুদ্র সৈকত গিয়ে",
+          "after": "সমুদ্র সৈকতে গিয়ে",
+          "occurrences": 1,
+          "reason": "Restore missing locative vowel before গিয়ে; no meaning change."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "editorialReferences": [
+        {
+          "url": "https://accessibledictionary.gov.bd/bengali-to-bengali/?alp=&page=547",
+          "supports": "ধরন and ধরণ both attested; preserve original."
+        },
+        {
+          "url": "https://accessibledictionary.gov.bd/bengali-to-english/?q=ক্ষণ",
+          "supports": "এক্ষুণি attested; preserve original."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:40:42.471Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "aa397efd239248e9d58bd5f971ae24fa44cf77ab921c8d4b9349f71b478eb006",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eight paragraphs in prior continuation. Corrected two missing case endings only. Preserved attested এক্ষুণি/ধরণ, older variants, quotations, personal names, numbers and all medical/military/historical claims."
+        ]
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:43:05.931704+00:00",
+        "url": "https://sangbad.net/opinion/post-editorial/2025/153433/",
+        "httpStatus": 200,
+        "pageTitle": "মতামত | সংবাদ",
+        "outcome": "Freshly inspected generic opinion category; expected article title and opening absent.",
+        "unknowns": [
+          "Replacement publisher URL not recovered.",
+          "Current category cannot independently verify historical publication date."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Current URL behavior only. Original link and historical captures retained."
       }
     },
     {
@@ -6922,19 +7008,109 @@
       "url": "https://zeauddinahmed.com/articles/2025-07-20-shongskar-o-orthonoitik-unnoyoner-poth-proshostho-korun",
       "baselineTextSha256": "ffa8359447a3c923ccf2e7f66079d663d5f050b04cc959db17234412aa13c9a0",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "bf04f3fa9f1a6df3e6cad1c4b632dfee746e8721fc7aabdfbb3d2feb8955aa6c"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "6e052510f95f4bde0557d85e480a4f772b77aed7a91ce7ee1ae4d5d215c065ee"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "b92506fa4912a3f684502b6174a581ab83e6f1907d2cfd012ce94934d54e4891"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "af8b917b45a0aa13ce24b452cb76ab088f3cd3331defb4a0ab3cc5763b23c22c"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "32257f4bf11baa48edd9b564c032cdeb75312fde132b0ed81ab5caa2fd020d66"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "248c0a128a337cc197e10a54e3f534de424a48936701fe0150f5863b9c4190ff"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "8a25803e85c558175b7d88730cbf8db48e8c9cacd8edab613f8a99ff345dd76c"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "583b2218e2fd2167dfaa8d0b1b604bb2f9ad364e51713383380232315fc85ca7"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "সব দলের সমর্থকদের মধ্য ইস্পাত-কঠিন",
+          "after": "সব দলের সমর্থকদের মধ্যে ইস্পাত-কঠিন",
+          "occurrences": 1,
+          "reason": "Restore missing locative vowel before ইস্পাত-কঠিন."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "ঐক্য গড় উঠবে",
+          "after": "ঐক্য গড়ে উঠবে",
+          "occurrences": 1,
+          "reason": "Restore missing conjunctive vowel before উঠবে; no meaning change."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "editorialReferences": [
+        {
+          "url": "https://accessibledictionary.gov.bd/bengali-to-bengali/?alp=ধ&page=1",
+          "supports": "Dictionary literary example uses ধর্ণা; preserve historical form instead of imposing modern ধরনা."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:41:29.648Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "c2562de5aa4048bf3a704e74e5d48e552c4e40e763b36218b2abd3e30a0905b4",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eight paragraphs, with separate re-read of paragraph 2 after truncation. Corrected two omitted vowel signs. Preserved attested historical ধর্ণা, quotations, names, statistics, political/legal claims and paragraph continuation."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T09:43:05.931704+00:00",
+        "url": "https://bn.viewsbangladesh.com/clear-the-path-for-reform-and-economic-progress/",
+        "method": "Freshly inspected publisher title, author byline, visible timestamp and distinctive body sections. Publisher editing differences not imported.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "সংস্কার ও অর্থনৈতিক উন্নয়নের পথ প্রশস্ত করুন",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-07-20T05:22:12.430Z",
+        "catalogDate": "2025-07-20",
+        "unknowns": [
+          "Printed edition day not established or inferred."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Online identity/date only; complete byte-for-byte text agreement not asserted."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:43:05.931704+00:00",
+        "url": "https://bn.viewsbangladesh.com/clear-the-path-for-reform-and-economic-progress/",
+        "outcome": "Expected full publisher article with identifiable title/author and visible online timestamp.",
+        "scope": "Current online availability."
       }
     },
     {
@@ -6944,19 +7120,118 @@
       "url": "https://zeauddinahmed.com/articles/2025-07-10-mega-prokolpe-durnitir-shorup",
       "baselineTextSha256": "5abba6381d5d10ecd963cee102e5fda1ebdd7e093dd1ee521170f3bb8919abac",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "9f9d1aeb351e0c739f811217d8caef46845be1fd5b3d5c7f3b608b7986b82be6"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "774ea90b3965938d6cbbd907acd1d030b36ca5c3c372f987ce0c6c7a054ba177"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "1802ff92d0d6aa5e0c93c53f6f86b3c8148278facc014816a345d4a623cdd99f"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "d6488f36a4e088fca3eabddf06f3b666bb2db71883f5d5912e0b9e7f2f3097bb"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "86b79027eac57fca9529ad54f198797c1f4a29d9b00dceb3b44cad8a779d1790"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "93904e6ff038605af120b45466524a0e614e9db4e1f4ef845304ae1af90b76d2"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "36c6c592e39588da4a81c1f620929b9e3d7ab48fc50b9aae670de6aebfd061cc"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "b176a06ff93e0443349ee87a1666fe428a369878c85993718b653ac7c3a8cfd9"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "7822a760be7867c2f24bd2e20be9622721d0ad9f1f943d60b01c8a9bc6bf4603"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "8d618911cacf68d64b1fb6aab50574bc79d517fc7730f361f369ac2bd90bb4c6"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "যখন দুর্নীতি অভিযোগ তোলা হয়",
+          "after": "যখন দুর্নীতির অভিযোগ তোলা হয়",
+          "occurrences": 1,
+          "reason": "Restore missing possessive র before অভিযোগ."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "দুর্নীতির অভিযোগ ওঠল",
+          "after": "দুর্নীতির অভিযোগ উঠল",
+          "occurrences": 1,
+          "reason": "Correct past-tense verb vowel উঠল."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "প্রকল্পটির দুর্নীতির নিয়ে",
+          "after": "প্রকল্পটির দুর্নীতি নিয়ে",
+          "occurrences": 1,
+          "reason": "Remove stray possessive র before নিয়ে; retain meaning and claim."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:41:58.839Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "50905e65b7eb06d4a026a051a57eccbe598e61f767530bcbe26d81af23e39579",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all ten paragraphs. Corrected missing/stray case endings and one verb vowel. Preserved quotations, names/transliteration variants, dates, figures and all technical, economic and political claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T09:43:05.931704+00:00",
+        "url": "https://bn.viewsbangladesh.com/nature-of-corruption-in-mega-projects/",
+        "method": "Freshly inspected publisher title, author byline, visible timestamp and distinctive body sections. Publisher editing differences not imported.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "মেগা প্রকল্পে দুর্নীতির স্বরূপ",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-07-10T05:29:21.724Z",
+        "catalogDate": "2025-07-10",
+        "unknowns": [
+          "Printed edition day not established or inferred."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Online identity/date only; complete byte-for-byte text agreement not asserted."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:43:05.931704+00:00",
+        "url": "https://bn.viewsbangladesh.com/nature-of-corruption-in-mega-projects/",
+        "outcome": "Expected full publisher article with identifiable title/author and visible online timestamp.",
+        "scope": "Current online availability."
       }
     },
     {

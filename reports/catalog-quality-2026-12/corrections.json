@@ -626,5 +626,60 @@
       "occurrences": 1,
       "reason": "Owner explicitly confirmed যুক্তরাষ্ট্রে রপ্তানি on 2026-12-11; remove stray possessive র without independently revising trade claim."
     }
+  ],
+  "2025-08-02-bibhishikamoy-korun-mrittu": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "আবার অনেক মতে",
+      "after": "আবার অনেকের মতে",
+      "occurrences": 1,
+      "reason": "Restore missing possessive ending before মতে; retain attribution."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "সমুদ্র সৈকত গিয়ে",
+      "after": "সমুদ্র সৈকতে গিয়ে",
+      "occurrences": 1,
+      "reason": "Restore missing locative vowel before গিয়ে; no meaning change."
+    }
+  ],
+  "2025-07-20-shongskar-o-orthonoitik-unnoyoner-poth-proshostho-korun": [
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "সব দলের সমর্থকদের মধ্য ইস্পাত-কঠিন",
+      "after": "সব দলের সমর্থকদের মধ্যে ইস্পাত-কঠিন",
+      "occurrences": 1,
+      "reason": "Restore missing locative vowel before ইস্পাত-কঠিন."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "ঐক্য গড় উঠবে",
+      "after": "ঐক্য গড়ে উঠবে",
+      "occurrences": 1,
+      "reason": "Restore missing conjunctive vowel before উঠবে; no meaning change."
+    }
+  ],
+  "2025-07-10-mega-prokolpe-durnitir-shorup": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "যখন দুর্নীতি অভিযোগ তোলা হয়",
+      "after": "যখন দুর্নীতির অভিযোগ তোলা হয়",
+      "occurrences": 1,
+      "reason": "Restore missing possessive র before অভিযোগ."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "দুর্নীতির অভিযোগ ওঠল",
+      "after": "দুর্নীতির অভিযোগ উঠল",
+      "occurrences": 1,
+      "reason": "Correct past-tense verb vowel উঠল."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "প্রকল্পটির দুর্নীতির নিয়ে",
+      "after": "প্রকল্পটির দুর্নীতি নিয়ে",
+      "occurrences": 1,
+      "reason": "Remove stray possessive র before নিয়ে; retain meaning and claim."
+    }
   ]
 }
