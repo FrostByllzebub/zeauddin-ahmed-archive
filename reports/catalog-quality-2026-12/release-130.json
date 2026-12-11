@@ -1,0 +1,54 @@
+{
+  "version": 130,
+  "sourceCommit": "9f839f507d1640a3328fcc9af791f37459eda422",
+  "githubCommit": "f38f509",
+  "deploymentId": "appgdep_6b1bb0f075f48191a305ebe4dac61f5b",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T08:15:54.517442+00:00",
+  "tests": {
+    "passed": 61,
+    "failed": 0
+  },
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "catalogRevision": "317b3437aa81fd4e71eef4a9c7627f1e3440250bb2b9db73934593ef2793d799",
+  "liveCorrections": [
+    "ওয়াহিবীদের → ওয়াহাবীদের",
+    "আহুত বৈঠকে → আহূত বৈঠকে",
+    "আড়াইশ’তম → আড়াইশতম"
+  ],
+  "liveSeoEvidence": "live-checkpoint-130.json",
+  "smoke": "500 article routes/images; catalog and index revision agreement; feed; document headers; anonymous private-endpoint denial all passed. Exact before/after text checked on all three changed production article pages.",
+  "proofreading": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 32,
+    "corrected": 5,
+    "reviewedParagraphs": 232,
+    "remaining": 468,
+    "complete": false
+  },
+  "provenance": {
+    "identityVerified": 10,
+    "datesVerifiedOrDocumented": 10,
+    "newEvidence": "Four live publisher article headers and opening text, plus six preserved primary publisher headers rechecked. No print dates inferred."
+  },
+  "goalComplete": false,
+  "githubValidation": {
+    "runId": 48743078657,
+    "status": "completed",
+    "conclusion": "success",
+    "sourceCommit": "f38f509"
+  },
+  "proofreadingAfterReleaseCheckpoint": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 33,
+    "corrected": 5,
+    "reviewedParagraphs": 238,
+    "remaining": 467,
+    "complete": false
+  }
+}
