@@ -8869,19 +8869,20 @@
       "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "তাই নির্বাচনে ইলেকট্রনিক ভোটার মেশিন বা অনলাইন",
+          "after": "তাই নির্বাচনে ইভিএম (ইলেকট্রনিক ভোটিং মেশিন) বা অনলাইন",
+          "occurrences": 1,
+          "reason": "Owner explicitly approved this exact term and abbreviation in annotation cb32e3b0-038c-4757-8f75-2539507bfc65."
+        }
+      ],
       "unresolved": [
         {
           "field": "body.0.paragraphs.2",
           "text": "সম্ভব হবে বলে হয় না",
           "question": "Restore apparently missing মনে before হয় না?",
-          "owner": "archive owner",
-          "status": "awaiting-owner-confirmation"
-        },
-        {
-          "field": "body.0.paragraphs.8",
-          "text": "ইলেকট্রনিক ভোটার মেশিন",
-          "question": "Should this read ইলেকট্রনিক ভোটিং মেশিন, as defined earlier in the paragraph? Publisher has both forms.",
           "owner": "archive owner",
           "status": "awaiting-owner-confirmation"
         }
@@ -8918,7 +8919,17 @@
         "url": "https://bn.viewsbangladesh.com/reforms-to-restore-voting-rights/",
         "outcome": "Full secondary edition available; primary Sangbad source not recovered.",
         "scope": "Secondary edition only."
-      }
+      },
+      "ownerConfirmations": [
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "ইলেকট্রনিক ভোটার মেশিন",
+          "after": "ইভিএম (ইলেকট্রনিক ভোটিং মেশিন)",
+          "decision": "Use exact owner-approved abbreviation and expansion.",
+          "annotationId": "cb32e3b0-038c-4757-8f75-2539507bfc65",
+          "confirmedAt": "2026-12-11T10:27:11.432823+00:00"
+        }
+      ]
     },
     {
       "number": 98,
@@ -9307,19 +9318,94 @@
       "url": "https://zeauddinahmed.com/articles/2024-12-29-bibhajito-tablig-jamater-dwondwo",
       "baselineTextSha256": "5ed282f33c625131504c9f2a75db6d295214c00adccfc2ad609d614bcb71e647",
       "paragraphCount": 6,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "f442ef3dd97dc5fda553aaa8dcc4814339c5d7a091c6042be7ee9188febdb0df"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "ae4959359da2fb0e1f187699d2506f6d9896cf022058cc33f44113499bc17fcf"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "73a568f792aaac6907c1fb1a0be407093550c9b7298ba7d7aa499bad6ddbd899"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "e6715cd4919d1422b5dc914c19d56a5c3da678a0986eb33f560d0f6133296e67"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "b7fe9c50c74a58411178276e324998c43dd33bfbcaf83c981e4692ef48897ab6"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "daec0eefee3d93426edf9c10aae18f67378490ddded8cf264d35d99739ce0af5"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "কবলিত কলম্বিয়াও মাঝে মাঝে",
+          "after": "কবলিত কলম্বিয়ায়ও মাঝে মাঝে",
+          "occurrences": 1,
+          "reason": "Restore missing locative ending before additive ও."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "তখন কী কেউ ভাবতে পারে",
+          "after": "তখন কি কেউ ভাবতে পারে",
+          "occurrences": 1,
+          "reason": "Use yes/no interrogative কি."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:27:11.323Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "7fbc6ae80e0d41f40bd482ec7eb49aeb987545cb873942cbb3f18ded5b14c9d6",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all six paragraphs in preceding continuation with durable evidence. Rechecked full publisher body. Corrected locative ending and interrogative particle only. Preserved names, transliteration apostrophes, quotations and all claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T10:27:29.901048+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/2024/131543/",
+        "method": "Full matching publisher extraction read through web tool; older crawl disclosed. Title, byline and publication day match.",
+        "publisher": "সংবাদ",
+        "publisherTitle": "বিভাজিত তাবলিগ জামাতের দ্বন্দ্ব",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherDateLabel": "রোববার, ২৯ ডিসেম্বর ২০২৪",
+        "catalogDate": "2024-12-29",
+        "unknowns": [
+          "Printed edition date not established.",
+          "Cached extraction does not certify current direct HTTP availability."
+        ],
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:27:29.901048+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/2024/131543/",
+        "outcome": "Full matching publisher extraction available via web tool with reported older crawl; direct current availability not certified."
       }
     },
     {

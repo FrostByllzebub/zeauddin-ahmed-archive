@@ -979,5 +979,30 @@
       "occurrences": 1,
       "reason": "Restore missing locative vowel."
     }
+  ],
+  "2024-12-29-bibhajito-tablig-jamater-dwondwo": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "কবলিত কলম্বিয়াও মাঝে মাঝে",
+      "after": "কবলিত কলম্বিয়ায়ও মাঝে মাঝে",
+      "occurrences": 1,
+      "reason": "Restore missing locative ending before additive ও."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "তখন কী কেউ ভাবতে পারে",
+      "after": "তখন কি কেউ ভাবতে পারে",
+      "occurrences": 1,
+      "reason": "Use yes/no interrogative কি."
+    }
+  ],
+  "2025-02-16-votadhikar-punoruddharer-shongskar": [
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "তাই নির্বাচনে ইলেকট্রনিক ভোটার মেশিন বা অনলাইন",
+      "after": "তাই নির্বাচনে ইভিএম (ইলেকট্রনিক ভোটিং মেশিন) বা অনলাইন",
+      "occurrences": 1,
+      "reason": "Owner explicitly approved this exact term and abbreviation in annotation cb32e3b0-038c-4757-8f75-2539507bfc65."
+    }
   ]
 }
