@@ -5357,5 +5357,86 @@
       "occurrences": 1,
       "reason": "Correct two বেশি short vowels in one narrow phrase."
     }
+  ],
+  "2022-07-02-padma-setu-jatir-gorber-protik": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "ঘুষ চেয়েছিলেন বলে অভিযোগ উঠে",
+      "after": "ঘুষ চেয়েছিলেন বলে অভিযোগ ওঠে",
+      "occurrences": 1,
+      "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "৬৫ বছরের বেশী বয়সের",
+      "after": "৬৫ বছরের বেশি বয়সের",
+      "occurrences": 1,
+      "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "যারা বেশী ব্যয়ের কথা",
+      "after": "যারা বেশি ব্যয়ের কথা",
+      "occurrences": 1,
+      "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "খরচ স্বাভাবিকভাবেই বেশী",
+      "after": "খরচ স্বাভাবিকভাবেই বেশি",
+      "occurrences": 1,
+      "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "টাকার অমূল্যায়নে",
+      "after": "টাকার অবমূল্যায়নে",
+      "occurrences": 1,
+      "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "নির্মাণ খরচ বেশী প্রদর্শিত",
+      "after": "নির্মাণ খরচ বেশি প্রদর্শিত",
+      "occurrences": 1,
+      "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+    }
+  ],
+  "2022-06-25-bhoy-nei-ami-eshe-gechi": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "মৃত্যুদণ্ডপ্রাপ্ত আসামীদের",
+      "after": "মৃত্যুদণ্ডপ্রাপ্ত আসামিদের",
+      "occurrences": 1,
+      "reason": "Correct short vowel/consonant or person-noun কূটনীতিক in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "বিচারে আসামী পক্ষের",
+      "after": "বিচারে আসামি পক্ষের",
+      "occurrences": 1,
+      "reason": "Correct short vowel/consonant or person-noun কূটনীতিক in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "সিনিয়র কূটনৈতিক রেজাউল করীম",
+      "after": "সিনিয়র কূটনীতিক রেজাউল করীম",
+      "occurrences": 1,
+      "reason": "Correct short vowel/consonant or person-noun কূটনীতিক in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "রিক্সা",
+      "after": "রিকশা",
+      "occurrences": 5,
+      "reason": "Correct short vowel/consonant or person-noun কূটনীতিক in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "যাত্রী উঠে না",
+      "after": "যাত্রী ওঠে না",
+      "occurrences": 1,
+      "reason": "Correct short vowel/consonant or person-noun কূটনীতিক in narrow context."
+    }
   ]
 }

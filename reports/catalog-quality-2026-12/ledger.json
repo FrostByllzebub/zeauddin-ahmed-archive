@@ -23071,17 +23071,111 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "8717d3790096ff4e3cf2a0d820387ed4709310c4d87a03aebc66babba5695af5"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "1beb5d28960d0ff0182d4954c278de1861f1d488f20ed8c4c69be200dc5601ca"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "2c2d664652550bed61a3b1544272b5fa8b98abd8023506d864e36a59cdec089f"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "6c9015c1dcf0c6b5d9ecda8a3f12211321f8e974c249bc32697a2896a64adaea"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "a85134cb459eaf4d07d40c8ae14cf5830950df9bf5436e97db694c99fb87623a"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "c896b8600b3b3619d97ad32750c0097d0da8701b1135695641d8b41953175899"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "c407b0538e3cc5a63ae3aa9953e016967604c12c501a6c64c227a179cf877925"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "3463ee67d9397388bc3c4394a080214a1bc9d411a1cac34b845962afe26cf219"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "ঘুষ চেয়েছিলেন বলে অভিযোগ উঠে",
+          "after": "ঘুষ চেয়েছিলেন বলে অভিযোগ ওঠে",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "৬৫ বছরের বেশী বয়সের",
+          "after": "৬৫ বছরের বেশি বয়সের",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "যারা বেশী ব্যয়ের কথা",
+          "after": "যারা বেশি ব্যয়ের কথা",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "খরচ স্বাভাবিকভাবেই বেশী",
+          "after": "খরচ স্বাভাবিকভাবেই বেশি",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "টাকার অমূল্যায়নে",
+          "after": "টাকার অবমূল্যায়নে",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "নির্মাণ খরচ বেশী প্রদর্শিত",
+          "after": "নির্মাণ খরচ বেশি প্রদর্শিত",
+          "occurrences": 1,
+          "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh exact-title author query yielded unrelated parliamentary clippings. Historical Facebook match note not fresh publication identity/date evidence."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T16:11:52.597Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ff535f84b79d3326a260712c0fdcef2d0582268d2c0992d91d404bb7cf33f9e0",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all eight paragraphs fully in three bounded chunks including short paragraph4 and all engineering figures. Six narrow short-vowel finite-verb or missing consonant corrections. Explicit exchange-rate cost context makes অবমূল্যায়ন a missing-ব spelling correction; no numerical claim changed. Preserve every technical engineering construction historical legal political financial assertion date number named person company and allegation, quotations foreign name variants older forms and paragraph3/4 split বিশ্ব/ব্যাংক. Empty source and unrelated exact-title query; no fresh identity/date verification inferred."
+        ]
       }
     },
     {
@@ -23093,17 +23187,112 @@
       "paragraphCount": 10,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "36fbf82749b0331c0a77e59ebe37d4cdbdb719995b0ec0d0d5038ad2a23dee24"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "b68a9afe630161f58b12ead77bfafd5af05c0f4c6b1c7fc66c3f2f148b63cda3"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "63811c505ad8c7363237f2edaf138ec0f5e1615d9942c5b9f9edcfbf8c565c2c"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "722e1dbdd0c488ce09fe1e18c56a9996a69a9ce3701d72d9741b379afef931f4"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "b28bbc4a68861a3ebe13709a7ae94bbffc27d488813f3d77645e74c8324d04a4"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "a8b4db1204fcac437ba70662c0f667f0a35a5fa591391f4b10e232515153db61"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "2b0518c61bd8293c51b73f67d831f76ce68fa98b1db8549c88dfeea47ca1841d"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "ec9e462d61e6f7bd23dc19da24e8e2d3f76fe236fd7c0b0194a09e4a2747de78"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "fe440a5f6069fa9983d6b4c30af80035f88ffeec200367e0265b15024c49f3a4"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "217ec016f0e1e9253e016c2700ee7fe8390348c4edc376060df9eb693b522cb6"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "মৃত্যুদণ্ডপ্রাপ্ত আসামীদের",
+          "after": "মৃত্যুদণ্ডপ্রাপ্ত আসামিদের",
+          "occurrences": 1,
+          "reason": "Correct short vowel/consonant or person-noun কূটনীতিক in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বিচারে আসামী পক্ষের",
+          "after": "বিচারে আসামি পক্ষের",
+          "occurrences": 1,
+          "reason": "Correct short vowel/consonant or person-noun কূটনীতিক in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "সিনিয়র কূটনৈতিক রেজাউল করীম",
+          "after": "সিনিয়র কূটনীতিক রেজাউল করীম",
+          "occurrences": 1,
+          "reason": "Correct short vowel/consonant or person-noun কূটনীতিক in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "রিক্সা",
+          "after": "রিকশা",
+          "occurrences": 5,
+          "reason": "Correct short vowel/consonant or person-noun কূটনীতিক in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "যাত্রী উঠে না",
+          "after": "যাত্রী ওঠে না",
+          "occurrences": 1,
+          "reason": "Correct short vowel/consonant or person-noun কূটনীতিক in narrow context."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh exact-title author query yielded unrelated parliamentary clippings. Historical Facebook body-match and edition-date note not new publisher date or identity verification."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T16:12:48.577Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "9c2a7ecd0fe1b37057a2995c85677222b80c77ee1b4bbc10d694565eb65cc279",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all ten paragraphs fully in four bounded outputs. Nine spelling/person-noun corrections: five রিকশা occurrences, two আসামি, one কূটনীতিক, one finite ওঠে. Preserve owner-confirmed family name মহিউদ্দিন আহমেদ and other personally known names, historical political legal medical financial assertions every number/date quotation, older forms including আণ্ডার গ্রাউণ্ড বন্দী চাকুরী বাঙ্গালী পাউণ্ড লণ্ডন আপোষহীন and past উঠল. Quoted পাকিস্তান সরকারে wording untouched. Empty source and unrelated exact-title query; no fresh identity/date verification."
+        ]
       }
     },
     {
