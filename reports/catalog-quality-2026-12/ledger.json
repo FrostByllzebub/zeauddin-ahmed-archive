@@ -2417,7 +2417,7 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
+      "sourceAvailability": "verified",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
@@ -2480,6 +2480,12 @@
         "notes": [
           "Read title, illustration caption and all seven paragraphs. Removed stray র in শাস্তির দিতে only. Preserved quotations, religious/legal claims, numbers, proper names and all substantive wording."
         ]
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T08:24:46.352124+00:00",
+        "url": "https://sangbad.net/news/7105/",
+        "method": "Direct HTTP fetch after browser-reader tool failed. HTTP 200, exact article h1, publication header ৬ জুন ২০২৬ ০৭:১৩ পিএম and matching opening subject রামিসা inspected.",
+        "limitation": "This availability evidence does not independently close remaining identity/provenance review."
       }
     },
     {
@@ -2625,7 +2631,15 @@
         "notes": [
           "Read title, illustration caption and all six paragraphs. Preserved accepted ঈদ/ইদ, কুরবানি and রফতানি/রপ্তানি variants, numbers, religious terms and claims. No definite spelling/punctuation correction."
         ]
-      }
+      },
+      "sourceAttempts": [
+        {
+          "checkedAt": "2026-12-11T08:24:46.352124+00:00",
+          "url": "https://www.chaarcha.com/thoughts/chupdsqx7nfd",
+          "result": "Reader tool unavailable; direct HTTP fetch exceeded a 20-second deadline.",
+          "interpretation": "Unresolved; not evidence of deletion or publisher access blocking. Retry/source-capture inspection remains required."
+        }
+      ]
     },
     {
       "number": 38,

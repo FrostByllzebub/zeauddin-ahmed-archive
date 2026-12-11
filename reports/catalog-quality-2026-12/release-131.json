@@ -1,0 +1,57 @@
+{
+  "version": 131,
+  "sourceCommit": "5f3087c3d6f2037a7a6e689f076ea1af9f95c6d1",
+  "githubCommit": "1f1a285",
+  "deploymentId": "appgdep_6b1bb303b28081919f588a538cbd737f",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T08:25:08.631883+00:00",
+  "tests": {
+    "passed": 61,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48744273681,
+    "conclusion": "success"
+  },
+  "catalogRevision": "4044891e15481038509d2543f7c4f9bd1ea03f7c1ea1cadd18cc10617f10fc1f",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveTextChecks": [
+    "শাস্তির দিতে → শাস্তি দিতে",
+    "শুধু কী মাদ্রাসার শিক্ষক? → শুধু কি মাদ্রাসার শিক্ষক?",
+    "২০০৮ সনে থেকে → ২০০৮ সন থেকে",
+    "Restored original আড়াইশ’তম; earlier punctuation deletion withdrawn."
+  ],
+  "liveSeoEvidence": "live-checkpoint-131.json",
+  "smoke": "500 article routes/images, catalog/search revisions, security headers, feed and anonymous private-endpoint denial passed.",
+  "initialObservation": "Immediate post-deployment checks briefly saw mixed old/new content; reinspection found matching expected manifest on both origins and full rerun passed. No root cause asserted.",
+  "proofreading": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 41,
+    "corrected": 7,
+    "reviewedParagraphs": 299,
+    "remaining": 459,
+    "tracks": {
+      "identity": {
+        "verified": 16,
+        "remaining": 484
+      },
+      "datesAndProvenance": {
+        "verified": 16,
+        "remaining": 484
+      },
+      "sourceAvailability": {
+        "verified": 11,
+        "remaining": 489
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "complete": false
+  },
+  "goalComplete": false
+}
