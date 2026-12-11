@@ -1,0 +1,24 @@
+{
+  "version": 129,
+  "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
+  "githubCommit": "c92133a",
+  "deploymentId": "appgdep_6b1baf3a3d548191ad6657fd735d6d9a",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T08:08:42.280866+00:00",
+  "tests": {
+    "passed": 61,
+    "failed": 0
+  },
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "catalogRevision": "bcf3f2f316a32c3470503a30cb7f0f263467f5b7f3029b8998cb11950a4158fc",
+  "ownerCorrection": "হারামও হাল হয় → হারামও হালাল হয়",
+  "search": {
+    "query": "ব্যাংক দুর্বল",
+    "results": 66,
+    "firstSlug": "2024-06-01-durbal-banker-sadgoti-dorkar"
+  },
+  "smoke": "All 500 article routes and images, security headers, catalog and search revisions, feed, anonymous private-endpoint denial passed.",
+  "completion": false,
+  "remaining": "477 articles await fresh completed proofreading; provenance verification and owner-dependent search-engine evidence remain separate."
+}
