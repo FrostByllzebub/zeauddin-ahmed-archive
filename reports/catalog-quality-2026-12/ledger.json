@@ -19358,16 +19358,110 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "1033c9ba4a97a807d4c3e36509d2a60ea050d773ef271f53ba31290cdf5d90db"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "1d10b1e627781722ea6487899d1a9d917345e234e3f22dd7764f263341ac03f8"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "8d099f89a39eb67a8020c42535a026355886ccd2b702ab9cf241af6badd5927c"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "1f4f49ee5473391a4179ba9dadef464b959dc83a9e2bc87a81cf0d64997bd3b9"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "00de992a8d9873625a8fa1d947a2f31cffd3609004f23f335ad726449c62ccaa"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "32b32160c5ff01866a0ee7ee90a403c9b1db4dc5d8d225677cb3f73adcae4efa"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "67080b4841e45c57beee79b41569b1b79bf846615684d04c4e54501c901aed7b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "তিনি পেশীবলে সবকিছুর",
+          "after": "তিনি পেশিবলে সবকিছুর",
+          "occurrences": 1,
+          "reason": "Correct short vowel in পেশি compound."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "কোন অভিযোগ উঠেনি",
+          "after": "কোন অভিযোগ ওঠেনি",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "একটু বেশী নমনীয়",
+          "after": "একটু বেশি নমনীয়",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "আফ্রিকার বেশীরভাগ দেশে",
+          "after": "আফ্রিকার বেশিরভাগ দেশে",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি compound."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "মধ্যবর্তী নির্বাচন বলা হয়েছে থাকে",
+          "after": "মধ্যবর্তী নির্বাচন বলা হয়ে থাকে",
+          "occurrences": 1,
+          "reason": "Remove stray verb inflection."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "অতীতে বেশীরভাগ মধ্যবর্তী",
+          "after": "অতীতে বেশিরভাগ মধ্যবর্তী",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি compound."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "মার্কিন জনগণ মনে হচ্ছে যুদ্ধ",
+          "after": "মার্কিন জনগণ, মনে হচ্ছে, যুদ্ধ",
+          "occurrences": 1,
+          "reason": "Set off parenthetical মনে হচ্ছে with commas; preserve substantive assertion."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T14:24:40.001Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "af4507edd020bb75d57539e1597b861e792c04742b0f8c5ef98dcf4c178e5e14",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all seven paragraphs in two bounded chunks. Seven narrow spelling verb and punctuation corrections. Preserve all political historical religious electoral economic assertions numerical claims names foreign transliterations older spellings dialect and quoted wording. In particular retain substantive final claim about public support for war and Bible without reversing it based on argument or hindsight. Empty original URL and exact title-author search returned unrelated documents; no publisher identity or date verification inferred."
+        ]
       }
     },
     {
@@ -19380,16 +19474,146 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "70e6c1434b8c6e041a9edbf0e5ee30f1ffc48eac38db782577295dd16de79c19"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "3c969cccf15e9bcac1716cf8a162b67f2cd073f0a37606d7824135fa8f49fe63"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "b9b2923eaa2d4fa8b1a937eff9bacb320c7c97f12e92baa59071368b888f686a"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "9f69973a437d0f2972fd2e4b2482bcf98af4b857bdb6bfc1c173f34de35eae13"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "bded60687dbfd8597f776828fca6a995a419cfe47ea5d22573c21a5a41931936"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "bb9059e77463b456b62ef14fb39d803b4bc833cda7258c0ed00bdb82615f14b9"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "fc50e933bd8e4ec3842de6eb5f096649dabc776e0edc241944bef4027ee6dc4f"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "9f8dc4dd5bf94e173c7ce3dc02bd197e47921d206ea25810c99d0ae5a4456cf1"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "e9a72dce0d87a15bb22e178e21cb75a74bf4457244771fc58409954325d58ad0"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "বিমাতাসুলভ আচরণের",
+          "after": "বিমাতৃসুলভ আচরণের",
+          "occurrences": 1,
+          "reason": "Correct compound spelling; dictionary https://ovidhan.khichuri.net/বিমাতৃসুলভ/."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "সকল আসামীকে মুক্ত",
+          "after": "সকল আসামিকে মুক্ত",
+          "occurrences": 1,
+          "reason": "Correct short vowel in আসামি."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "সাম্প্রদায়িকতার বিরুদ্ধে সোচ্চার ছিলেন: কিন্তু",
+          "after": "সাম্প্রদায়িকতার বিরুদ্ধে সোচ্চার ছিলেন; কিন্তু",
+          "occurrences": 1,
+          "reason": "Use semicolon between contrasting independent clauses."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "জামায়াত-ই- ইসলাম এবং",
+          "after": "জামায়াত-ই-ইসলামী এবং",
+          "occurrences": 1,
+          "reason": "Correct final vowel and stray space in political party name."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "জামায়াত-ই-ইসলাম কল্পনাও",
+          "after": "জামায়াত-ই-ইসলামী কল্পনাও",
+          "occurrences": 1,
+          "reason": "Correct final vowel in political party name."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "এই বিভাজনে স্পষ্ট হয়ে উঠে যে",
+          "after": "এই বিভাজনে স্পষ্ট হয়ে ওঠে যে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "ক্ষমতার অধিকারী হয়ে উঠে।",
+          "after": "ক্ষমতার অধিকারী হয়ে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "পরিস্থিতি হয়ে উঠে আরও",
+          "after": "পরিস্থিতি হয়ে ওঠে আরও",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "ঘোষণাপত্র পাঠ করেন৷ পরদিন",
+          "after": "ঘোষণাপত্র পাঠ করেন। পরদিন",
+          "occurrences": 1,
+          "reason": "Use Bengali sentence-ending danda consistently."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "ভুট্টো মরিয়া হয়ে উঠেন",
+          "after": "ভুট্টো মরিয়া হয়ে ওঠেন",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "বঙ্গবন্ধু রাজী হননি",
+          "after": "বঙ্গবন্ধু রাজি হননি",
+          "occurrences": 1,
+          "reason": "Correct short vowel in রাজি."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T14:25:49.022Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "44977fbd4fcb862aa750526e246beb952d41bc3ed8240e2847dedd89c30bc616",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all nine local paragraphs in three bounded chunks. Eleven narrow spelling verb case-ending and punctuation corrections. বিমাতৃসুলভ verified in dictionary. Preserve all historical political military constitutional and biographical assertions dates counts named persons quoted slogans and speeches; preserve older বাঙ্গালী লণ্ডন শ্লোগান and dialect. Source URL initially exposed matching title but subsequent full retrieval failed on original and alternate host, so complete publisher identity date and body not verified. Retain earlier history rather than inventing publication evidence."
+        ]
       }
     },
     {
