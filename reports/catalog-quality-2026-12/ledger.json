@@ -11725,17 +11725,98 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "82e30ce2877dc97892b7d1a6f3450c01b6b302a49426e2a3486f6ec21093f684"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "83a58c2d44d9ea1b1c9afdbdbeba1f113926cdd9985241f708ff395840b7ab07"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "11cd2844f663c038de2c61d9da4faa492a83f19ad6dc03359235e32f00a1c825"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "52c6c8636ba977e9add96f160fe6d2f9ba2f1846ba2fae702d5fbdfe5b1d3bf2"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "3857ca7ddfee5ba05ee3c69f6c93d0d2f61c56c7f56cd43decc11c40c84e84d3"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "1a19c87a3932a72f8248163de02d8448f99a8b3cfdb74c6bae9441284539bbee"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "b3f274626ebc3f0daf6fed2796944600418d31abe3ef11a6158b3879235fbd05"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "8a398374ebd6035ff8abb35fd319031a9af0b1d9bde99dca432ed99713eaa444"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "ধর্মীয় অনুভূতিতে আঘাত লাগার অভিযোগ ওঠলে",
+          "after": "ধর্মীয় অনুভূতিতে আঘাত লাগার অভিযোগ উঠলে",
+          "occurrences": 1,
+          "reason": "Correct conditional verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "লালনের যে গানের খৎনার কথা লিখে",
+          "after": "লালনের যে গানে খৎনার কথা লিখে",
+          "occurrences": 1,
+          "reason": "Correct case ending on গানে before খৎনার কথা."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "চরণ দুটি ওঠে আসায়",
+          "after": "চরণ দুটি উঠে আসায়",
+          "occurrences": 1,
+          "reason": "Correct conjunctive verb vowel."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "outcome": "Exact-title and author web search did not recover a matching publisher source. Catalog originalUrl empty.",
+        "scope": "Availability attempt only; primary identity/date remain pending.",
+        "checkedAt": "2026-12-11T11:20:27.484506+00:00"
+      },
+      "spellingReferences": [
+        {
+          "url": "https://accessibledictionary.gov.bd/inc/inc_bn_bn.php?alp=%E0%A6%95&page=24",
+          "finding": "Both করিতকর্মা and করিৎকর্মা attested; preserve original করিতকর্মা."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T11:20:27.901Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "546d2cc29e46ab8d903d9fd79dec35950dc16ee97ebac184325a46829cb07dcd",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eight paragraphs. Corrected two verb vowels and one case ending only. Preserved song/poem quotations, names, religious/historical claims and figures. Dictionary confirms করিতকর্মা is accepted and was retained. No safe primary publisher source recovered."
+        ]
       }
     },
     {
@@ -11745,20 +11826,72 @@
       "url": "https://zeauddinahmed.com/articles/2024-05-18-takar-obomullayon-ki-joruri-chhilo",
       "baselineTextSha256": "3021396447774ade9bcc2b170abc42703a47ed22930b546f599f59754c6eafb6",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "ত্বরিত ব্যবস্থা নেওয়ার ক্ষেত্র বাংলাদেশ ব্যাংককে",
+          "after": "ত্বরিত ব্যবস্থা নেওয়ার ক্ষেত্রে বাংলাদেশ ব্যাংককে",
+          "occurrences": 1,
+          "reason": "Restore missing locative ending before following subject."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 7: অনিয়ম বিচারে ব্যক্তির সাথে কারো বা সম্পর্ক বিবেচ্য হওয়া উচিত নয়। Do not remove or replace বা without confirming intended wording."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
-      }
+      },
+      "sourceAvailabilityEvidence": {
+        "url": "https://bn.viewsbangladesh.com/was-devaluation-necessary/",
+        "title": "টাকার অবমূল্যায়ন কি জরুরি ছিল",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-05-19T23:08:27.965Z",
+        "bangladeshLocalDate": "2024-05-20",
+        "scope": "Matching secondary body verified; same ambiguous কারও বা সম্পর্ক appears. Primary Sangbad 18 May remains unchanged. Historical note shorter title and 19 May UTC date need guarded reconciliation.",
+        "checkedAt": "2026-12-11T11:20:27.484636+00:00"
+      },
+      "identityEvidence": {
+        "url": "https://bn.viewsbangladesh.com/was-devaluation-necessary/",
+        "title": "টাকার অবমূল্যায়ন কি জরুরি ছিল",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-05-19T23:08:27.965Z",
+        "bangladeshLocalDate": "2024-05-20",
+        "scope": "Matching secondary body verified; same ambiguous কারও বা সম্পর্ক appears. Primary Sangbad 18 May remains unchanged. Historical note shorter title and 19 May UTC date need guarded reconciliation.",
+        "checkedAt": "2026-12-11T11:20:27.484636+00:00"
+      },
+      "datesAndProvenanceEvidence": {
+        "url": "https://bn.viewsbangladesh.com/was-devaluation-necessary/",
+        "title": "টাকার অবমূল্যায়ন কি জরুরি ছিল",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "timestamp": "2024-05-19T23:08:27.965Z",
+        "bangladeshLocalDate": "2024-05-20",
+        "scope": "Matching secondary body verified; same ambiguous কারও বা সম্পর্ক appears. Primary Sangbad 18 May remains unchanged. Historical note shorter title and 19 May UTC date need guarded reconciliation.",
+        "checkedAt": "2026-12-11T11:20:27.484636+00:00"
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T11:16:44.413343+00:00",
+        "paragraphsRead": 8,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all eight paragraphs. Corrected one missing locative ending; preserve ambiguous কারো বা সম্পর্ক pending owner. Preserved names, numerical claims, allegations and foreign terminology."
+      },
+      "provenanceIssues": [
+        {
+          "field": "authorNote",
+          "issue": "Historical secondary title is shortened and 19 May date reflects UTC; current publisher headline is টাকার অবমূল্যায়ন কি জরুরি ছিল, timestamp 2024-05-19T23:08:27.965Z is 20 May Bangladesh.",
+          "status": "unresolved",
+          "owner": "archive editorial maintainer",
+          "action": "Preserve frozen intake; reconcile current secondary headline and timezone-aware date using guarded overlay. Primary Sangbad 18 May retained."
+        }
+      ]
     },
     {
       "number": 126,
@@ -11769,17 +11902,79 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "9059e52310ff59c00b15dc8b2fd53818d19ae2c205ac38431463e38198adab06"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "fb328d85c3a2c60864170be4165cd749d3cd622eaa95cc2f73626ed77dbfc719"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "f0028f2cf01ef5281a791854a07da51522cdee9049be587335191b0ae34693e4"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "cdf1da09b9d03d29a086439bb1545681fabaaddc46c329a35056b996e6034c0f"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "b56178c2eca7cc4341a96d85b08b170a764a278729e31950f51b4d5e0698ef3e"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "6bf13ca1673e64edce3b2bdf9bee9e44f485b88be4a29cdbfcb9ce9ae67458a6"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "68afbe9eab3bed18ec228120a78203a618fb30dec3a99a88c7f797c0463e0a26"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "14c8a83fe1ca1484065ceb40c8399cfcd7322d7a75b368702cb83fdaceda813e"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "মাটিতে সেজদা দিতে দেখে যায়",
+          "after": "মাটিতে সেজদা দিতে দেখা যায়",
+          "occurrences": 1,
+          "reason": "Correct passive দেখা যায় vowel."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T11:20:47.476302+00:00",
+        "url": null,
+        "outcome": "Catalog originalUrl empty; fresh exact-title/author search attempted, no safe matching publisher source recovered.",
+        "scope": "Availability attempt only; primary identity/date remain pending."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T11:20:47.998Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "e88d624a083f91e59eae5ec931e52d2a85b85d7587ba3eb0693621f773223443",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eight paragraphs. Corrected one passive verb vowel only. Preserved names and transliteration variants, quoted speech, religious/legal assertions and figures without factual rewriting."
+        ]
       }
     },
     {

@@ -1436,5 +1436,46 @@
       "occurrences": 1,
       "reason": "Remove stray possessive ending before জাহির করত."
     }
+  ],
+  "2024-05-25-laloner-gan-o-dhormiyo-onubhuti": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "ধর্মীয় অনুভূতিতে আঘাত লাগার অভিযোগ ওঠলে",
+      "after": "ধর্মীয় অনুভূতিতে আঘাত লাগার অভিযোগ উঠলে",
+      "occurrences": 1,
+      "reason": "Correct conditional verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "লালনের যে গানের খৎনার কথা লিখে",
+      "after": "লালনের যে গানে খৎনার কথা লিখে",
+      "occurrences": 1,
+      "reason": "Correct case ending on গানে before খৎনার কথা."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "চরণ দুটি ওঠে আসায়",
+      "after": "চরণ দুটি উঠে আসায়",
+      "occurrences": 1,
+      "reason": "Correct conjunctive verb vowel."
+    }
+  ],
+  "2024-05-18-takar-obomullayon-ki-joruri-chhilo": [
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "ত্বরিত ব্যবস্থা নেওয়ার ক্ষেত্র বাংলাদেশ ব্যাংককে",
+      "after": "ত্বরিত ব্যবস্থা নেওয়ার ক্ষেত্রে বাংলাদেশ ব্যাংককে",
+      "occurrences": 1,
+      "reason": "Restore missing locative ending before following subject."
+    }
+  ],
+  "2024-05-11-khelar-cheye-dhula-beshi": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "মাটিতে সেজদা দিতে দেখে যায়",
+      "after": "মাটিতে সেজদা দিতে দেখা যায়",
+      "occurrences": 1,
+      "reason": "Correct passive দেখা যায় vowel."
+    }
   ]
 }
