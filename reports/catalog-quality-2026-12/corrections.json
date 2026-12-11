@@ -417,5 +417,74 @@
       "occurrences": 1,
       "reason": "Correct stray vowel/case-ending letter in the existing verb construction; preserve meaning and wording."
     }
+  ],
+  "2025-10-18-boishommer-bibidh-mukh": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "তাহলে আসিফ নজরুল তখন আওয়ামী লীগ সরকারের উপর মুক্তিযোদ্ধাদের দায়ের করা মামলার দায় আওয়ামী লীগ সরকারের উপর চাপিয়ে দিয়েছিলেন",
+      "after": "তাহলে আসিফ নজরুল তখন মুক্তিযোদ্ধাদের দায়ের করা মামলার দায় আওয়ামী লীগ সরকারের উপর চাপিয়ে দিয়েছিলেন",
+      "occurrences": 1,
+      "reason": "Remove accidentally duplicated আওয়ামী লীগ সরকারের উপর; retain the other occurrence and claim."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "আইনি প্রক্রিয়ার নিষ্পন্ন",
+      "after": "আইনি প্রক্রিয়ায় নিষ্পন্ন",
+      "occurrences": 1,
+      "reason": "Correct case-ending letter before নিষ্পন্ন; preserve meaning."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "বাংলাদেশ মানুষ",
+      "after": "বাংলাদেশের মানুষ",
+      "occurrences": 1,
+      "reason": "Restore missing possessive ending; no meaning change."
+    }
+  ],
+  "2025-10-11-durniti-ar-chadabaji-rajnoitik-shongskritir-ongsho": [
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "নতুন বন্দোবস্ত থাকার কথা নয়",
+      "after": "নতুন বন্দোবস্তে থাকার কথা নয়",
+      "occurrences": 1,
+      "reason": "Restore missing locative vowel sign in the existing phrase; no meaning change."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "চেয়ারম্যান দুর্নীতি অভিযোগ তুলেছিলেন",
+      "after": "চেয়ারম্যান দুর্নীতির অভিযোগ তুলেছিলেন",
+      "occurrences": 1,
+      "reason": "Restore missing possessive র before অভিযোগ; preserve attribution and claim."
+    }
+  ],
+  "2025-10-09-jatishongher-odhibeshone-shorbochcho-sat-jon-uposthit-thakte-paren-tahole-eto-lotbohor-keno": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "গাড়িতে ওঠে বসে",
+      "after": "গাড়িতে উঠে বসে",
+      "occurrences": 1,
+      "reason": "Correct conjunctive verb vowel before বসে."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "প্রশ্ন ওঠছে",
+      "after": "প্রশ্ন উঠছে",
+      "occurrences": 1,
+      "reason": "Correct present-progressive verb vowel; tense unchanged."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "৭ জন উপস্থিতি থাকতে পারবেন",
+      "after": "৭ জন উপস্থিত থাকতে পারবেন",
+      "occurrences": 1,
+      "reason": "Remove stray vowel sign in উপস্থিত before থাকতে."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "সাহাবউদ্দিন আহমেদের",
+      "after": "সাহাবুদ্দিন আহমেদের",
+      "occurrences": 1,
+      "reason": "Correct mistyped vowel placement in identifiable former president given name; retain surname transliteration."
+    }
   ]
 }

@@ -15,5 +15,21 @@
     "reference": "https://sattacademy.com/guide/বিরামচিহ্ন-85994",
     "originalRemovedInVersion": 129,
     "persistedInVersion": 130
+  },
+  {
+    "slug": "2025-10-18-boishommer-bibidh-mukh",
+    "withdrawnAt": "2026-12-11T09:17:09.423386+00:00",
+    "previousCorrection": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "অঘোরে বৃষ্টি",
+        "after": "অঝোরে বৃষ্টি",
+        "occurrences": 1,
+        "reason": "Correct misspelled adverb for incessant rain; dictionary attests অঝোরে বৃষ্টি."
+      }
+    ],
+    "decision": "Withdraw before publication: dictionary attests অঘোর with severe-weather example অঘোর বাদল. Preserve original rather than assume অঝোরে was intended.",
+    "reference": "https://accessibledictionary.gov.bd/inc/bn-to-en-home.php?alp=অ&page=9",
+    "published": false
   }
 ]

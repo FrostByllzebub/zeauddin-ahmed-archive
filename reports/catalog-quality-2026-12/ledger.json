@@ -5730,17 +5730,102 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "fa52f33c9fc50ad7920cff5785d5972fcfb9d3281a6cb09880b5117f9d2cdfdb"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "b7d0c3249c1a050aa8b6cd72bbae23a702226d4e6ca0d2a219935cf73ee00f6c"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "371a0ad8842f33f6c440c16bb7169c81c4258c8ddcca7678a6fd3ccf99addc34"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "4f6c4515d5e679350e590f2319898df841ce47ed7b5fbb31f28dc84fd732bdcb"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "cf5a5c76f69e50cde7ffca747473134f48a6f441d6802d9ee23722d4149beaf8"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "5a6d5a508994549fbb66909caab34d0c143a111e11e282fa74bc5ca2158f9534"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "e9126571e38845dbafca721071b7da9625fe39d67508c86b0f7c3eb941e55b12"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "তাহলে আসিফ নজরুল তখন আওয়ামী লীগ সরকারের উপর মুক্তিযোদ্ধাদের দায়ের করা মামলার দায় আওয়ামী লীগ সরকারের উপর চাপিয়ে দিয়েছিলেন",
+          "after": "তাহলে আসিফ নজরুল তখন মুক্তিযোদ্ধাদের দায়ের করা মামলার দায় আওয়ামী লীগ সরকারের উপর চাপিয়ে দিয়েছিলেন",
+          "occurrences": 1,
+          "reason": "Remove accidentally duplicated আওয়ামী লীগ সরকারের উপর; retain the other occurrence and claim."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "আইনি প্রক্রিয়ার নিষ্পন্ন",
+          "after": "আইনি প্রক্রিয়ায় নিষ্পন্ন",
+          "occurrences": 1,
+          "reason": "Correct case-ending letter before নিষ্পন্ন; preserve meaning."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "বাংলাদেশ মানুষ",
+          "after": "বাংলাদেশের মানুষ",
+          "occurrences": 1,
+          "reason": "Restore missing possessive ending; no meaning change."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "editorialReferences": [
+        {
+          "url": "https://accessibledictionary.gov.bd/inc/bn-to-en-home.php?alp=অ&page=9",
+          "supports": "অঘোর has sense terrible/awful with example অঘোর বাদল; retain original rain wording as uncertain rather than force অঝোরে."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:17:09.760Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "5fc423ace4f7451e701557f9ed91dd4765226c1b4dff8dbc67ecf0db3b03ddeb",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all seven paragraphs, title and caption; re-read paragraphs 2 and 6 before edits. Corrected two case endings and one duplicated phrase. Withdrew proposed অঘোরে change before publication after dictionary weather sense found. Preserve original, quotations, facts and style."
+        ]
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:19:06.283000+00:00",
+        "url": "https://sangbad.net/opinion/post-editorial/2025/163051/",
+        "httpStatus": 200,
+        "pageTitle": "মতামত | সংবাদ",
+        "outcome": "Freshly inspected generic opinion category; expected title and distinctive opening absent.",
+        "unknowns": [
+          "Replacement publisher URL not recovered.",
+          "Current category cannot establish historical identity or publication date."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Current URL behavior only; original URL, source captures and dates retained."
       }
     },
     {
@@ -5750,19 +5835,110 @@
       "url": "https://zeauddinahmed.com/articles/2025-10-11-durniti-ar-chadabaji-rajnoitik-shongskritir-ongsho",
       "baselineTextSha256": "e8dec867aa9e7617d63a7a02c5ed2daa9e299a7ab488b5cf6c8d8490c1b18928",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "fce4ef214fbddb5f31c457e135ff09c01ff8a35e7fff15247d9c312062d54451"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "eea47013d88333147149e9c236d5735ba41bbbdadde10f54b6897f901466cbcf"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "97d239be553ab716295d70dbcf5c785de72bd2ee2702c77d313c65eebb6e2c0b"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "8318922a660affeac75252a3559deba6d0620adfd03e70474625ae4866b88adf"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "8b8dd04ff7879c73f07dbedea83fcae3fb1e55b13d7557dbb0905aa0041735cc"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "7f567762b8988431e132b045962aadf0f058da167f5f4d300e2409875898281d"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "d2016228de8415689a347d58a62e8b0646b3232986a270e04d7f4d70893eb3ae"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "5570181f838e58b0555eb7cfba9ec6fbf0f7a0d04b4d2526cffe5497d48676ea"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "নতুন বন্দোবস্ত থাকার কথা নয়",
+          "after": "নতুন বন্দোবস্তে থাকার কথা নয়",
+          "occurrences": 1,
+          "reason": "Restore missing locative vowel sign in the existing phrase; no meaning change."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "চেয়ারম্যান দুর্নীতি অভিযোগ তুলেছিলেন",
+          "after": "চেয়ারম্যান দুর্নীতির অভিযোগ তুলেছিলেন",
+          "occurrences": 1,
+          "reason": "Restore missing possessive র before অভিযোগ; preserve attribution and claim."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "editorialReferences": [
+        {
+          "url": "https://accessibledictionary.gov.bd/bengali-to-bengali/?q=অগা",
+          "supports": "অঘা is attested meaning foolish/ignorant; retain."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:17:10.107Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "469912f91139ed07c6107b7523d97bbf3d56ed78aa1d664edfedcd60867fd550",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eight paragraphs. Corrected two missing case-ending letters. Preserved dictionary-attested অঘা, private names, quotations, attested variants, numbers and all claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T09:19:06.283000+00:00",
+        "url": "https://bn.viewsbangladesh.com/corruption-extortion-part-of-political-culture/",
+        "method": "Freshly inspected publisher article heading, byline, visible timestamp and distinctive opening/body paragraphs against the catalog. Publisher editing and spelling differences are retained separately; no factual text imported.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "দুর্নীতি আর চাঁদাবাজি রাজনৈতিক-সংস্কৃতির অংশ",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-10-11T05:21:09.465Z",
+        "catalogDate": "2025-10-11",
+        "catalogPublication": "Views Bangladesh",
+        "unknowns": [
+          "Printed publication date not established or inferred."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Online publication identity and date. Full byte-for-byte text agreement is not claimed."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:19:06.283000+00:00",
+        "url": "https://bn.viewsbangladesh.com/corruption-extortion-part-of-political-culture/",
+        "outcome": "Publisher page serves the expected full article with identifiable author/title and timestamp.",
+        "scope": "Current online article availability."
       }
     },
     {
@@ -5772,19 +5948,128 @@
       "url": "https://zeauddinahmed.com/articles/2025-10-09-jatishongher-odhibeshone-shorbochcho-sat-jon-uposthit-thakte-paren-tahole-eto-lotbohor-keno",
       "baselineTextSha256": "8f4cc357ccca42502a21849621c9698797c978537a6302a0b795c45bf12f6098",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "cbb663ae9d051f6bd6ead860bf4c278a621dbd149488ec83a50307c0f2c67954"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "5d1a84c347b287b2ccb0b08860f5f5fb7093dbdfb3b78068d8d0ea98a50ef17e"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "d067454fac14034278f10d0acbafc7a9b9587aa3f3314dcea40d2d9348aed097"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "7b03b561c9950db5e28f8f0dba1f0d2f00cb72481c501d9de399eb3379311d71"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "e83e361287fc22d7f546aa302be180e98d5ec149ba03fe792719940d3f0980bc"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "21d0ee1197527f664833a3b4ff178e13d4ee5c670be8962b2bc36c32b9b884eb"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "c9a04272cd6dd7167edadcbccce0a892e705710d0d7ec6241f4ae4c52efdd237"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "dd1f5238d79a0882c0988f7512a8827a72db2f5f68085136346316f39e95c35d"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "7a5eed91999f2460fa631d89d5a1793a1b3c742bce47d44acd292a43bb84012e"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "গাড়িতে ওঠে বসে",
+          "after": "গাড়িতে উঠে বসে",
+          "occurrences": 1,
+          "reason": "Correct conjunctive verb vowel before বসে."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "প্রশ্ন ওঠছে",
+          "after": "প্রশ্ন উঠছে",
+          "occurrences": 1,
+          "reason": "Correct present-progressive verb vowel; tense unchanged."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "৭ জন উপস্থিতি থাকতে পারবেন",
+          "after": "৭ জন উপস্থিত থাকতে পারবেন",
+          "occurrences": 1,
+          "reason": "Remove stray vowel sign in উপস্থিত before থাকতে."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "সাহাবউদ্দিন আহমেদের",
+          "after": "সাহাবুদ্দিন আহমেদের",
+          "occurrences": 1,
+          "reason": "Correct mistyped vowel placement in identifiable former president given name; retain surname transliteration."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:17:48.325Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "d76d460f1a6d62a3f4a520ca8bded001899d0fdd622cef6753cbb735285b8f57",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs. Corrected four letter-level errors in verb forms, adjective and identifiable former-president given name. Preserved surname transliterations, quotations, repetitive but nonidentical phrasing, numbers and all political claims."
+        ]
+      },
+      "editorialReferences": [
+        {
+          "url": "https://www.bssnews.net/bangla/national/34933",
+          "supports": "Former president given-name spelling সাহাবুদ্দিন."
+        }
+      ],
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T09:19:06.283000+00:00",
+        "url": "https://bn.viewsbangladesh.com/why-such-large-entourage-when-only-7-can-attend-unga/",
+        "method": "Freshly inspected publisher article heading, byline, visible timestamp and distinctive opening/body paragraphs against the catalog. Publisher editing and spelling differences are retained separately; no factual text imported.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "জাতিসংঘের অধিবেশনে সর্বোচ্চ ৭ জন উপস্থিত থাকতে পারেন, তাহলে বিরাট লটবহর কেন?",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-10-09T05:54:21.616Z",
+        "catalogDate": "2025-10-09",
+        "catalogPublication": "Views Bangladesh",
+        "unknowns": [
+          "Printed publication date not established or inferred."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Online publication identity and date. Full byte-for-byte text agreement is not claimed."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:19:06.283000+00:00",
+        "url": "https://bn.viewsbangladesh.com/why-such-large-entourage-when-only-7-can-attend-unga/",
+        "outcome": "Publisher page serves the expected full article with identifiable author/title and timestamp.",
+        "scope": "Current online article availability."
       }
     },
     {
