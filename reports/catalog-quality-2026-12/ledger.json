@@ -14890,19 +14890,107 @@
       "url": "https://zeauddinahmed.com/articles/2023-06-24-prostabito-bajet-o-ghoshito-mudraniti",
       "baselineTextSha256": "385283cc17bad3d35fe392c7ef3d7201c64f82a4959e05c3e10143135a8efae2",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "e7b902e155903a8fb398b86f5710a06fe3d56c4710ff924f75c4c4b6c9998860"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "15ca553ceb1144a68d21199c57a3cd7fc7adc1cd076d315e37c6829c2ac298f4"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "3d6b3ff63a02e54da9e4fa0aa8be3637abf4ac57b0ffe01dc8a47136a1b2d509"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "e316ee705970164b4c5f837b90273bd679332f44b9d2a06a9828b7b628fe636d"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "91b7882af32ec295f1571f282ef74a3a970b345c27e7c68cbfee50d16884de2b"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "ebd072dde7d1c21e976c79cd2adf62768e52732fff603971b5924d6e7b98c318"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "f797a7b76eef00cfbcc8d5bcb776c7b628c997ab6433e7d0359d898f5f6ef154"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "ae68e57b6eb6bf9ea27ea04735dcef6e202ff0d9b26ea41e7629715e92e5c636"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "bfee990f4564d37544d49a20ee8e580b5cc2fe97914c9f8d3ee750503b1c6941"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "f7638af8fb4d5481fb13c80dcd3e7d20d9c1e9aa7c9942f3728ddf2d0b22ef27"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "আমানতে সুদহার বাড়ীর কারণে",
+          "after": "আমানতে সুদহার বাড়ার কারণে",
+          "occurrences": 1,
+          "reason": "Correct mistyped action-noun vowel in বাড়ার."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "url": "https://www.dainikbangla.com.bd/opinion/24868/1687581343",
+        "title": "প্রস্তাবিত বাজেট ও ঘোষিত মুদ্রানীতি",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২৪ জুন, ২০২৩ ১০:৩৫",
+        "scope": "Read main publisher metadata and all ten corresponding paragraphs including final alternative-budget paragraph. Title author online June 24 date and narrative match, with normal publisher copy editing. Final paragraph retrieved separately. Preserve local correct সরবরাহ rather than publisher typo সরবারহ; preserve names as supplied and all financial claims. Printed edition date unknown.",
+        "checkedAt": "2026-12-11T12:27:54.205762+00:00"
+      },
+      "datesAndProvenanceEvidence": {
+        "url": "https://www.dainikbangla.com.bd/opinion/24868/1687581343",
+        "title": "প্রস্তাবিত বাজেট ও ঘোষিত মুদ্রানীতি",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২৪ জুন, ২০২৩ ১০:৩৫",
+        "scope": "Read main publisher metadata and all ten corresponding paragraphs including final alternative-budget paragraph. Title author online June 24 date and narrative match, with normal publisher copy editing. Final paragraph retrieved separately. Preserve local correct সরবরাহ rather than publisher typo সরবারহ; preserve names as supplied and all financial claims. Printed edition date unknown.",
+        "checkedAt": "2026-12-11T12:27:54.205762+00:00"
+      },
+      "sourceAvailabilityEvidence": {
+        "url": "https://www.dainikbangla.com.bd/opinion/24868/1687581343",
+        "title": "প্রস্তাবিত বাজেট ও ঘোষিত মুদ্রানীতি",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২৪ জুন, ২০২৩ ১০:৩৫",
+        "scope": "Read main publisher metadata and all ten corresponding paragraphs including final alternative-budget paragraph. Title author online June 24 date and narrative match, with normal publisher copy editing. Final paragraph retrieved separately. Preserve local correct সরবরাহ rather than publisher typo সরবারহ; preserve names as supplied and all financial claims. Printed edition date unknown.",
+        "checkedAt": "2026-12-11T12:27:54.205762+00:00"
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T12:27:54.638Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "284155de17c7f501ffec9dcc8224dc23caa74da5a3e1d273836bb5d9e5331cfb",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all ten paragraphs title caption and headings in bounded sections and compared complete publisher main article including separately retrieved ending. Corrected mistyped বাড়ীর to বাড়ার only. Preserved all financial figures targets personal names technical terms and accepted যোগান চাঙ্গা সঙ্গতি variants."
+        ]
       }
     },
     {
@@ -14912,10 +15000,10 @@
       "url": "https://zeauddinahmed.com/articles/2023-06-17-jatiyo-bajet-2023-2024",
       "baselineTextSha256": "5051940fd14f1513bf5be0995449b5a76378769698358e5022dad33134780102",
       "paragraphCount": 13,
-      "identity": "author-spelling-corrected-other-checks-pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
       "changes": [
@@ -14925,14 +15013,116 @@
           "after": "জিয়াউদ্দীন আহমেদ",
           "occurrences": 1,
           "reason": "Owner-confirmed author spelling; metadata only."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "এখন আরও কম কিনা হচ্ছে",
+          "after": "এখন আরও কম কেনা হচ্ছে",
+          "occurrences": 1,
+          "reason": "Correct passive verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "দ্বিগুণেরও বেশী",
+          "after": "দ্বিগুণেরও বেশি",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বিশৃঙ্খল পরিস্থিতি কারণে",
+          "after": "বিশৃঙ্খল পরিস্থিতির কারণে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive ending."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "কর্মহীন ও দারিদ্র্য মানুষের",
+          "after": "কর্মহীন ও দরিদ্র মানুষের",
+          "occurrences": 1,
+          "reason": "Use adjective modifying people."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "এই সুবিধার আওতা দেশীয়",
+          "after": "এই সুবিধার আওতায় দেশীয়",
+          "occurrences": 1,
+          "reason": "Restore missing locative ending."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "গুরুত্ব দেওয়া হয়েছে প্রস্তাবিত বাজেট।",
+          "after": "গুরুত্ব দেওয়া হয়েছে প্রস্তাবিত বাজেটে।",
+          "occurrences": 1,
+          "reason": "Restore missing locative ending."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "১৪ হাজারের বেশী",
+          "after": "১৪ হাজারের বেশি",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "টাকা কর হিসেব আদায়",
+          "after": "টাকা কর হিসেবে আদায়",
+          "occurrences": 1,
+          "reason": "Restore missing conjunctive ending."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "প্রথম উচ্চাভিলাষীর বাজেট",
+          "after": "প্রথম উচ্চাভিলাষী বাজেট",
+          "occurrences": 1,
+          "reason": "Remove stray possessive ending from adjective."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "সিদ্ধান্ত গ্রহণে বেশী ধীরস্থির",
+          "after": "সিদ্ধান্ত গ্রহণে বেশি ধীরস্থির",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
         }
       ],
-      "unresolved": [],
+      "unresolved": [
+        "Paragraph 3 করযোগ্য আয় না থাকবে না: asked whether আয় থাকবে না intended; publisher contains same double negative."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T12:30:19.653323+00:00",
+        "paragraphsRead": 13,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read title caption headings and all thirteen paragraphs in bounded sections. Corrected ten unambiguous word spelling and case endings only. Preserved figures missing monetary units political assertions quoted budget title author bio and accepted early-idiom এত সকাল. Double negative awaits confirmation."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T12:30:19.653323+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/97936/",
+        "title": "জাতীয় বাজেট ২০২৩-২০২৪",
+        "author": "জিয়াউদ্দিন আহমেদ",
+        "displayDate": "শনিবার, ১৭ জুন ২০২৩",
+        "scope": "Cached publisher title author online date and main text corresponding to local paragraphs 0-8 retrieved and compared. Remaining publisher paragraphs 9-12 not freshly retrieved because follow-up tool errors; all local paragraphs still read. Current direct HTTP 200 redirects to generic Sangbad category without target title/opening. Historical publisher identity/date supported; current article URL availability unknown. Print date unknown."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T12:30:19.653323+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/97936/",
+        "title": "জাতীয় বাজেট ২০২৩-২০২৪",
+        "author": "জিয়াউদ্দিন আহমেদ",
+        "displayDate": "শনিবার, ১৭ জুন ২০২৩",
+        "scope": "Cached publisher title author online date and main text corresponding to local paragraphs 0-8 retrieved and compared. Remaining publisher paragraphs 9-12 not freshly retrieved because follow-up tool errors; all local paragraphs still read. Current direct HTTP 200 redirects to generic Sangbad category without target title/opening. Historical publisher identity/date supported; current article URL availability unknown. Print date unknown."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:30:19.653323+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/97936/",
+        "title": "জাতীয় বাজেট ২০২৩-২০২৪",
+        "author": "জিয়াউদ্দিন আহমেদ",
+        "displayDate": "শনিবার, ১৭ জুন ২০২৩",
+        "scope": "Cached publisher title author online date and main text corresponding to local paragraphs 0-8 retrieved and compared. Remaining publisher paragraphs 9-12 not freshly retrieved because follow-up tool errors; all local paragraphs still read. Current direct HTTP 200 redirects to generic Sangbad category without target title/opening. Historical publisher identity/date supported; current article URL availability unknown. Print date unknown."
       }
     },
     {
@@ -14944,18 +15134,67 @@
       "paragraphCount": 13,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "অবাধ, সুষ্ঠু ও শান্তিপূর্ণ নির্বাচনে যে বা যারা বাধাগ্রস্ত করবে",
+          "after": "অবাধ, সুষ্ঠু ও শান্তিপূর্ণ নির্বাচনকে যে বা যারা বাধাগ্রস্ত করবে",
+          "occurrences": 1,
+          "reason": "Correct object case ending of the election being obstructed."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "আমার সহকর্মীর এবতাদুল ইসলাম",
+          "after": "আমার সহকর্মী এবতাদুল ইসলাম",
+          "occurrences": 1,
+          "reason": "Remove stray possessive ending before subject name."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "এপিজে আবুল কালামকে",
+          "after": "এপিজে আবদুল কালামকে",
+          "occurrences": 1,
+          "reason": "Restore missing consonant in verified former Indian president name Abdul Kalam."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "বিএনপি কেন খুশী",
+          "after": "বিএনপি কেন খুশি",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 10 ব্যারিস্টার আমিনুল ইসলাম: asked whether আমীর-উল ইসলাম intended or a different lawyer; preserve attribution until confirmed."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
-      }
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T12:30:19.653323+00:00",
+        "paragraphsRead": 13,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all thirteen paragraphs including ending author bio, title caption headings in bounded sections. Corrected two case endings one independently verified public-name consonant and খুশি vowel. Preserve quotations names of private colleagues accepted কোন title form historical political claims rhetorical Afghanistan sentence and source date pending."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:30:19.653323+00:00",
+        "url": null,
+        "outcome": "Catalog original URL empty. Fresh exact-title/author query found no safely attributable primary publisher page.",
+        "scope": "No invented URL or verified primary online date; retain existing catalog attribution and date pending independent evidence."
+      },
+      "lexicalEvidence": [
+        {
+          "url": "https://www.presidentofindia.gov.in/former-presidents",
+          "finding": "Official former-president roster identifies Dr. A.P.J. Abdul Kalam; correct আবুল to আবদুল in existing name without changing article claim."
+        }
+      ]
     },
     {
       "number": 154,
@@ -14966,17 +15205,86 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "e2bd34d66bb1a75b41d69e80cd4e988c174390334eaf7487b9c72fc740f81951"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "0346e542da6b97d9ba4de309d19455f6221afc7b683e890d8c68ce1d1ebb8a97"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "7421836d3990589524538fb90c4d66746abe06088c805642f1c02eee85373683"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "c9c21bd3a6da65935c3aad3edae4290c31e719d5dda8ea02d46a5d1d4fd00c60"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "02efe9f35a5ad968906ffc8ceeda899abe76d9024dd85b298deb8baeb9b02823"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "935a7fb7ba6439689daeb9c7a896b50bbbb1ddebbdda069661d57de330df3cb4"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "14a1265269aa9637c7cefac6a4845d4b4ab84594ee759d285dfeec849440b60b"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "d88937c0d821facdb91d6b09a604d0f0e72365e069d1e857f5a63af14a65812a"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "আদালতে শরণাপন্ন হয়েও",
+          "after": "আদালতের শরণাপন্ন হয়েও",
+          "occurrences": 1,
+          "reason": "Correct possessive case ending before শরণাপন্ন."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "প্রায় ১০ বছর গাজীপুর ছিলাম",
+          "after": "প্রায় ১০ বছর গাজীপুরে ছিলাম",
+          "occurrences": 1,
+          "reason": "Restore missing locative ending in place name."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:31:03.839392+00:00",
+        "url": null,
+        "outcome": "Catalog original URL empty. Fresh exact-title/author and title-variant searches found an unrelated Inqilab news report and unrelated category pages, not this author column.",
+        "scope": "No safely attributable primary article recovered; identity and date stay pending. No source URL invented and no historical claims changed."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T12:31:04.276Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "13d3c649531d48277f8226cc5b52eea29545399fd09286aa263e86958a47fae2",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight paragraphs title caption and headings in bounded sections. Corrected two missing case endings only. Preserved all personal names including alternate উল্লা উল্লাহ forms electoral figures historical claims author opinions and accepted variants. Exact-title searches found no safe original publisher match."
+        ]
       }
     },
     {

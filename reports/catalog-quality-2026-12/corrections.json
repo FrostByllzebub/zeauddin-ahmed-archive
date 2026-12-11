@@ -73,6 +73,76 @@
       "after": "জিয়াউদ্দীন আহমেদ",
       "occurrences": 1,
       "reason": "Owner-confirmed author spelling; metadata only."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "এখন আরও কম কিনা হচ্ছে",
+      "after": "এখন আরও কম কেনা হচ্ছে",
+      "occurrences": 1,
+      "reason": "Correct passive verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "দ্বিগুণেরও বেশী",
+      "after": "দ্বিগুণেরও বেশি",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "বিশৃঙ্খল পরিস্থিতি কারণে",
+      "after": "বিশৃঙ্খল পরিস্থিতির কারণে",
+      "occurrences": 1,
+      "reason": "Restore missing possessive ending."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "কর্মহীন ও দারিদ্র্য মানুষের",
+      "after": "কর্মহীন ও দরিদ্র মানুষের",
+      "occurrences": 1,
+      "reason": "Use adjective modifying people."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "এই সুবিধার আওতা দেশীয়",
+      "after": "এই সুবিধার আওতায় দেশীয়",
+      "occurrences": 1,
+      "reason": "Restore missing locative ending."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "গুরুত্ব দেওয়া হয়েছে প্রস্তাবিত বাজেট।",
+      "after": "গুরুত্ব দেওয়া হয়েছে প্রস্তাবিত বাজেটে।",
+      "occurrences": 1,
+      "reason": "Restore missing locative ending."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "১৪ হাজারের বেশী",
+      "after": "১৪ হাজারের বেশি",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "টাকা কর হিসেব আদায়",
+      "after": "টাকা কর হিসেবে আদায়",
+      "occurrences": 1,
+      "reason": "Restore missing conjunctive ending."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "প্রথম উচ্চাভিলাষীর বাজেট",
+      "after": "প্রথম উচ্চাভিলাষী বাজেট",
+      "occurrences": 1,
+      "reason": "Remove stray possessive ending from adjective."
+    },
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "সিদ্ধান্ত গ্রহণে বেশী ধীরস্থির",
+      "after": "সিদ্ধান্ত গ্রহণে বেশি ধীরস্থির",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
     }
   ],
   "2026-10-24-saudi-arbe-dui-bangladeshir-mrityudondo-rastrer-kutnoitik-byarthota": [
@@ -2214,6 +2284,61 @@
       "after": "সরকারের ঋণ কমলে",
       "occurrences": 1,
       "reason": "Restore missing possessive ending."
+    }
+  ],
+  "2023-06-24-prostabito-bajet-o-ghoshito-mudraniti": [
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "আমানতে সুদহার বাড়ীর কারণে",
+      "after": "আমানতে সুদহার বাড়ার কারণে",
+      "occurrences": 1,
+      "reason": "Correct mistyped action-noun vowel in বাড়ার."
+    }
+  ],
+  "2023-06-10-visaniti-kon-nishedhaggya-noy": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "অবাধ, সুষ্ঠু ও শান্তিপূর্ণ নির্বাচনে যে বা যারা বাধাগ্রস্ত করবে",
+      "after": "অবাধ, সুষ্ঠু ও শান্তিপূর্ণ নির্বাচনকে যে বা যারা বাধাগ্রস্ত করবে",
+      "occurrences": 1,
+      "reason": "Correct object case ending of the election being obstructed."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "আমার সহকর্মীর এবতাদুল ইসলাম",
+      "after": "আমার সহকর্মী এবতাদুল ইসলাম",
+      "occurrences": 1,
+      "reason": "Remove stray possessive ending before subject name."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "এপিজে আবুল কালামকে",
+      "after": "এপিজে আবদুল কালামকে",
+      "occurrences": 1,
+      "reason": "Restore missing consonant in verified former Indian president name Abdul Kalam."
+    },
+    {
+      "field": "body.0.paragraphs.10",
+      "before": "বিএনপি কেন খুশী",
+      "after": "বিএনপি কেন খুশি",
+      "occurrences": 1,
+      "reason": "Correct spelling without changing meaning."
+    }
+  ],
+  "2023-06-04-gazipure-awami-lig-keno-harlo": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "আদালতে শরণাপন্ন হয়েও",
+      "after": "আদালতের শরণাপন্ন হয়েও",
+      "occurrences": 1,
+      "reason": "Correct possessive case ending before শরণাপন্ন."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "প্রায় ১০ বছর গাজীপুর ছিলাম",
+      "after": "প্রায় ১০ বছর গাজীপুরে ছিলাম",
+      "occurrences": 1,
+      "reason": "Restore missing locative ending in place name."
     }
   ]
 }
