@@ -21255,16 +21255,96 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "রহস্য আজও ভেদ করা যায়নি৷",
+          "after": "রহস্য আজও ভেদ করা যায়নি।",
+          "occurrences": 1,
+          "reason": "Use Bengali sentence-ending danda."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "এত বেশী ক্ষমতার প্রয়োগ",
+          "after": "এত বেশি ক্ষমতার প্রয়োগ",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "পূর্ব জার্মানী গঠিত",
+          "after": "পূর্ব জার্মানি গঠিত",
+          "occurrences": 1,
+          "reason": "Correct country-name short vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "হদিশ আজও মিলেনি",
+          "after": "হদিশ আজও মেলেনি",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "৭ ডিবি পুলিশকে আটক করছে সেনাবাহিনী",
+          "after": "৭ ডিবি পুলিশকে আটক করেছে সেনাবাহিনী",
+          "occurrences": 1,
+          "reason": "Restore completed-past vowel consonant sequence in explicit earlier incident."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "সমালোচনার ঝড় উঠে",
+          "after": "সমালোচনার ঝড় ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "আইনশৃঙ্খলা বাহিনী তৎপরতা নেই",
+          "after": "আইনশৃঙ্খলা বাহিনীর তৎপরতা নেই",
+          "occurrences": 1,
+          "reason": "Restore possessive consonant."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "আজও সন্ধান মিলেনি",
+          "after": "আজও সন্ধান মেলেনি",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "ক্রমশ কমে আসছে৷",
+          "after": "ক্রমশ কমে আসছে।",
+          "occurrences": 1,
+          "reason": "Use Bengali sentence-ending danda."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "দৃশ্যমান হয়ে উঠে",
+          "after": "দৃশ্যমান হয়ে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 5 উৎফল দত্ত and ওয়েভ: owner asked whether journalist উৎপল দাস and generic ওয়েব intended; contemporary https://bangla.bdnews24.com/bangladesh/article1411656.bdnews reports different surname and matching 2017 disappearance, so no silent identity substitution.",
+        "Paragraph 0 সংগঠিত versus সংঘটিত: organized and occurred both possible substantive meanings; owner asked, retain original."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T15:16:51.041671+00:00",
+        "paragraphsRead": 9,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read title caption headings and all nine paragraphs fully in three bounded chunks. Ten narrow finite-verb case vowel and sentence-end punctuation corrections. Preserve all political historical legal military security allegations biographies numerical claims disputed narrative and names foreign variants quotations dialect and period statements. Current Sangbad URL redirects to generic opinion listing without matching body, so historical note not counted as fresh date or identity evidence. Reporter-name portal-word and organized/occurred meanings pending owner; not counted complete."
       }
     },
     {
@@ -21277,16 +21357,74 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "প্রমিলা ফুটবল খেলায়",
+          "after": "প্রমীলা ফুটবল খেলায়",
+          "occurrences": 1,
+          "reason": "Correct Sanskrit-derived word vowel; official dictionary and spelling guide attest প্রমীলা."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "মূল পর্বে উঠা ১১ জনের",
+          "after": "মূল পর্বে ওঠা ১১ জনের",
+          "occurrences": 1,
+          "reason": "Correct infinitive vowel."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "মুখরিত হয়ে উঠে পুরো",
+          "after": "মুখরিত হয়ে ওঠে পুরো",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "অনেক বেশী করতে পারে",
+          "after": "অনেক বেশি করতে পারে",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "মেরাডোনা",
+          "after": "মারাদোনা",
+          "occurrences": 2,
+          "reason": "Correct footballer name first vowel to attested Bengali spelling; same named player, no identity substitution."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "চাকরি পাওয়ায় আশায়",
+          "after": "চাকরি পাওয়ার আশায়",
+          "occurrences": 1,
+          "reason": "Correct possessive case ending."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "আরও একটু বেশী কিছু",
+          "after": "আরও একটু বেশি কিছু",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 2 সানজিদা খাতুন: same open-top-bus event is attributed to সানজিদা আক্তার in contemporary reporting, but whole surname substitution could change identity; owner asked before editing."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T15:18:34.380784+00:00",
+        "paragraphsRead": 8,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read title caption headings and all eight paragraphs fully in three bounded chunks. Eight correction occurrences in Sanskrit word vowel, finite/infinitive vowels, case ending বেশি and attested public footballer-name vowel. Preserve all sporting score tournament/year financial historical demographic religious and social assertions numbers names and poem/footballer direct quotations. Preserve older ক্ষুদে attested in official accessible dictionary despite modern preference খুদে, and older proper forms পাটনী কাঠমাণ্ডু বাঁধভাঙ্গা. Whole surname of named footballer pending owner; not counted complete. Original URL empty and exact title-author query did not locate original publisher; no identity/date inference."
       }
     },
     {

@@ -4499,5 +4499,128 @@
       "occurrences": 2,
       "reason": "Correct final vowel in Sanskrit-derived adjective; retain the original word rather than substituting a synonym."
     }
+  ],
+  "2022-10-01-atmogopon-nikhonj-ar-gum": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "রহস্য আজও ভেদ করা যায়নি৷",
+      "after": "রহস্য আজও ভেদ করা যায়নি।",
+      "occurrences": 1,
+      "reason": "Use Bengali sentence-ending danda."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "এত বেশী ক্ষমতার প্রয়োগ",
+      "after": "এত বেশি ক্ষমতার প্রয়োগ",
+      "occurrences": 1,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "পূর্ব জার্মানী গঠিত",
+      "after": "পূর্ব জার্মানি গঠিত",
+      "occurrences": 1,
+      "reason": "Correct country-name short vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "হদিশ আজও মিলেনি",
+      "after": "হদিশ আজও মেলেনি",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "৭ ডিবি পুলিশকে আটক করছে সেনাবাহিনী",
+      "after": "৭ ডিবি পুলিশকে আটক করেছে সেনাবাহিনী",
+      "occurrences": 1,
+      "reason": "Restore completed-past vowel consonant sequence in explicit earlier incident."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "সমালোচনার ঝড় উঠে",
+      "after": "সমালোচনার ঝড় ওঠে",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "আইনশৃঙ্খলা বাহিনী তৎপরতা নেই",
+      "after": "আইনশৃঙ্খলা বাহিনীর তৎপরতা নেই",
+      "occurrences": 1,
+      "reason": "Restore possessive consonant."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "আজও সন্ধান মিলেনি",
+      "after": "আজও সন্ধান মেলেনি",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "ক্রমশ কমে আসছে৷",
+      "after": "ক্রমশ কমে আসছে।",
+      "occurrences": 1,
+      "reason": "Use Bengali sentence-ending danda."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "দৃশ্যমান হয়ে উঠে",
+      "after": "দৃশ্যমান হয়ে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    }
+  ],
+  "2022-09-24-har-na-mana-lal-shobujer-meyera": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "প্রমিলা ফুটবল খেলায়",
+      "after": "প্রমীলা ফুটবল খেলায়",
+      "occurrences": 1,
+      "reason": "Correct Sanskrit-derived word vowel; official dictionary and spelling guide attest প্রমীলা."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "মূল পর্বে উঠা ১১ জনের",
+      "after": "মূল পর্বে ওঠা ১১ জনের",
+      "occurrences": 1,
+      "reason": "Correct infinitive vowel."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "মুখরিত হয়ে উঠে পুরো",
+      "after": "মুখরিত হয়ে ওঠে পুরো",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "অনেক বেশী করতে পারে",
+      "after": "অনেক বেশি করতে পারে",
+      "occurrences": 1,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "মেরাডোনা",
+      "after": "মারাদোনা",
+      "occurrences": 2,
+      "reason": "Correct footballer name first vowel to attested Bengali spelling; same named player, no identity substitution."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "চাকরি পাওয়ায় আশায়",
+      "after": "চাকরি পাওয়ার আশায়",
+      "occurrences": 1,
+      "reason": "Correct possessive case ending."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "আরও একটু বেশী কিছু",
+      "after": "আরও একটু বেশি কিছু",
+      "occurrences": 1,
+      "reason": "Correct বেশি vowel."
+    }
   ]
 }
