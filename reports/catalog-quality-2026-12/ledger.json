@@ -15842,17 +15842,153 @@
       "paragraphCount": 10,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "64210bf1a878408691051af0f6d5cade4337a32b1bcc1d6273d82ad5e76220fa"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "534576ef1f1aba88c26f4d5275717136543a06f6d16ce161472cbd051be4328a"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "506fd2f34ab61a1174d846eae6fbd9ffb63cf3ef6f03280e322117d82ba345cb"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "9632fbe15fabd044c5b9bafad86d57a08fc6a783403052e241d6268be4c2a7ec"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "c525523d1c986daeb972303971c88a5e56d3eca9da823b2729c832839b88250c"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "2df051c2ef788f22d581b4f811b30f25b39eb6b11547124d437aeaa27ac52dd1"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "dbdef68248a83def6134ba4f79e88565794b32a98602a839c612dc480e838643"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "8f1f1ce7eec111f6c0f7fcd9e96f86cc281824c8d88853b87f16dd40884112f5"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "78d677669dbbbe4a4ca645e437608fad1ff74fb554b00ff9274e2ed224f1aa0b"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "76ddf2191c72b369914c57f5df05c07c38193661692c3965503358f440d89834"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "কথাই বলা হয়েছে থাকে",
+          "after": "কথাই বলা হয়ে থাকে",
+          "occurrences": 1,
+          "reason": "Correct habitual passive verb form."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "জনগণের সহানুভূতির রাখা",
+          "after": "জনগণের সহানুভূতি রাখা",
+          "occurrences": 1,
+          "reason": "Remove stray possessive ending from object noun."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "এত দাবী কেন",
+          "after": "এত দাবি কেন",
+          "occurrences": 1,
+          "reason": "Correct vowel in দাবি."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "শহীদউল্লাহ হলের",
+          "after": "শহীদুল্লাহ হলের",
+          "occurrences": 1,
+          "reason": "Correct university hall name to official university spelling."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "কারণ উদঘাটন জরুরি",
+          "after": "কারণ উদ্ঘাটন জরুরি",
+          "occurrences": 1,
+          "reason": "Restore conjunct spelling supported by dictionary and official textbook."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "আ ক ম বাহার উদ্দিনের",
+          "after": "আ ক ম বাহাউদ্দিনের",
+          "occurrences": 1,
+          "reason": "Correct public MP name using official election gazette spelling."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "অচ্ছুত অপাঙ্তেয়",
+          "after": "অচ্ছুত অপাঙ্ক্তেয়",
+          "occurrences": 1,
+          "reason": "Restore missing consonant cluster in dictionary spelling."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:50:10.578013+00:00",
+        "url": null,
+        "outcome": "Catalog original URL empty. Fresh exact-title distinctive phrase and author search retrieved unrelated historical pages, not safely attributable matching original article.",
+        "scope": "No original URL invented; primary identity/date stay pending."
+      },
+      "lexicalEvidence": [
+        {
+          "url": "https://du.ac.bd/history/hsh",
+          "finding": "University history identifies শহীদুল্লাহ hall; spelling-only name correction."
+        },
+        {
+          "url": "https://www.dpp.gov.bd/upload_file/gazettes/31883_74507.pdf",
+          "page": 27,
+          "finding": "Official gazette names কুমিল্লা-৬ MP হাজী আ ক ম বাহাউদ্দিন বাহার; correct mistyped বাহার উদ্দিন without expanding name."
+        },
+        {
+          "url": "https://www.ebookbou.edu.bd/Books/Text/OS/SSC/ssc_2651_2026.pdf",
+          "page": 39,
+          "finding": "Official university textbook gives উৎ + ঘাটন = উদ্ঘাটন."
+        },
+        {
+          "url": "https://ovidhan.khichuri.net/alphabet/অ/page/235/",
+          "finding": "Dictionary entry অপাঙ্ক্তেয় supports restored missing consonant cluster."
+        },
+        {
+          "url": "https://accessibledictionary.gov.bd/bengali-to-bengali.php?q=লেখা",
+          "finding": "লিখা and লেখা listed variants; retain লিখা."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T12:50:11.090Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0c5119f51a7a300def3f708e254940194817dbecc66c62b710ec9c83d92d470b",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all ten paragraphs title caption headings in three bounded outputs; reread paragraph five after later output truncation. Corrected verb form possessive ending vowel dictionary consonant clusters and two publicly verified name spellings. Preserved dictionary accepted লিখা all quotes incident dates financial figures allegations political claims names and manuscript structure. No primary publisher URL recovered."
+        ]
       }
     },
     {
@@ -15864,17 +16000,154 @@
       "paragraphCount": 12,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "7f1270febc90f03cea8ee8e7050b4db7ef2c5e3ec867125dcefa6c8b04146873"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "21b091edc76750b29dfa2d63247df72003b3e6e5dc15e943cfc4ceb3359ab64b"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "921c2d67fb374e12c58f855bbfbcccc9e50b2dfcbe5d461c65b30a582d079bd2"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "aa21063c6d31b8315acc5e7c30399f1a185bf6d3d036d32fb8dbcb6a08bd2479"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "28ce21a505f9dcde314eaf181feaa54a221fc5b123fb0d5978bd788bc2fad863"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "1ee3dd2960e95f0f0f78102251498cfb7db138942b067a0c19b67b3cd6f5e480"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "79f1a56dbfa288e412126bd60919bed2fde6e2426ab80fe9a8f51ec76859653f"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "a5a0c4868ed626ec22f7b9bfc9c1e32c672acc7cf9bb07892ba42dbbf4cd1c1d"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "973390dffa7d3edf74e7e23d44348e61a04b652e3dc21f3cefb357fbc20d3e71"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "92574ee9a4054426c16d3cf6bcba8824feac75874171a0cd5c082cd98669638d"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "219226fc90b98a0bcb4ed287ff515557792b400d896cabc72e422092ea2536dc"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "8e537ea4df8a6beee8a6dd7282032847328acd2a6f7af3f7d0d4ef42003dcae1"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "বেশি গুরুত্বপূর্ণ হয়ে উঠে",
+          "after": "বেশি গুরুত্বপূর্ণ হয়ে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "আমার কূটনৈতিক ভাই",
+          "after": "আমার কূটনীতিক ভাই",
+          "occurrences": 1,
+          "reason": "Use diplomat person noun outside quotation."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বিচারপতি আবু সাইদ চৌধুরীর",
+          "after": "বিচারপতি আবু সাঈদ চৌধুরীর",
+          "occurrences": 1,
+          "reason": "Match independently verified public name spelling."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "মেয়েরা কাঠমিস্ত্রী",
+          "after": "মেয়েরা কাঠমিস্ত্রি",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "ক্ষেপে ওঠেছিলেন",
+          "after": "ক্ষেপে উঠেছিলেন",
+          "occurrences": 1,
+          "reason": "Correct past-tense verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "স্বাতন্ত্র্য ব্যক্তিত্ব দিয়েছিল",
+          "after": "স্বতন্ত্র ব্যক্তিত্ব দিয়েছিল",
+          "occurrences": 1,
+          "reason": "Use adjective modifying ব্যক্তিত্ব."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "কাদের মোল্যা",
+          "after": "কাদের মোল্লা",
+          "occurrences": 2,
+          "reason": "Match verified public name spelling without changing attributed claim."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "ফুঁসে ওঠতেন",
+          "after": "ফুঁসে উঠতেন",
+          "occurrences": 1,
+          "reason": "Correct habitual past verb vowel."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:53:26.130527+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/110208",
+        "outcome": "HTTPError: HTTP Error 403: Forbidden Web retrieval also returned access error.",
+        "scope": "No fresh publisher identity/date/body recovered. Historical source notes preserved; primary identity/date remain pending."
+      },
+      "lexicalEvidence": [
+        {
+          "url": "https://bangabhaban.gov.bd/pages/static-pages/694032d235ce18e1c0562fb7",
+          "finding": "Official former-president list names বিচারপতি আবু সাঈদ; correct given-name vowel only, retain local correct surname rather than source typo."
+        },
+        {
+          "url": "https://www.supremecourt.gov.bd/resources/documents/601845_CrlA_24_25_2013.pdf",
+          "finding": "Official judgment identifies আব্দুল কাদের মোল্লা; spelling correction only, no factual/legal claims revised."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T12:53:26.734Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "6dd5f732572b7b91a3061667c065d825604300d0e561eba88ab6526eb201ba9d",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all twelve paragraphs title caption headings in three bounded outputs. Corrected finite verb vowels noun adjective forms and independently verified public-name spellings. Kept quoted condolence wording কূটনৈতিক unchanged. Preserved owner-confirmed family names all allegations medical historical political claims figures quotations and author opinions. Current publisher inaccessible; identity date not freshly verified."
+        ]
       }
     },
     {
@@ -15886,17 +16159,93 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "31390a6521a53f74b1fa6e8e8bfc45f79cafe59e53f80994bc9d57c01b0d3725"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "588ab64cd64b0136aa682ac4003ce878fafa59eec7e226657e23441a43ef9ac6"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "8c43e8fd895dad78beca181f66d39a7d56a4c0b6cbbd60d6c2556a1b0a630bcf"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "bf59670d78744376822c4a71555ae3701a3003481976c3f1d06b7083dd04396f"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "cc1341529f104d8ec1405a5f1d63c240cc36aa6232d029d808456e7b5a8e2653"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "68ecd5259556573719075131dd288a6e5ddea8f279f6e05b5756aef44e229662"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "5e1017937fd4fa53c77d42015846741fd423f90048971b73427e8b6acfe44575"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "f3ca7870913215e9b82993a37dda385c1ecb07a3df35988b1811ed49b9c01f8c"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "আশ্চর্য জগদীশ চন্দ্র বসুর",
+          "after": "আচার্য জগদীশ চন্দ্র বসুর",
+          "occurrences": 1,
+          "reason": "Use owner-confirmed honorific and name spelling."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "পুতুল নিয়ে খেলতে নিষেধ করেনি",
+          "after": "পুতুল নিয়ে খেলতে নিষেধ করেননি",
+          "occurrences": 1,
+          "reason": "Restore missing honorific verb consonant, matching sentence subject."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "ধর্মীয় অধিকার ক্ষুণ্ন করেছেন",
+          "after": "ধর্মীয় অধিকার ক্ষুণ্ণ করেছেন",
+          "occurrences": 1,
+          "reason": "Correct consonant cluster in ক্ষুণ্ণ."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:54:24.769203+00:00",
+        "url": null,
+        "outcome": "Catalog original URL empty. Fresh exact-title/author web search returned no results.",
+        "scope": "Primary publisher identity/date remain independently unverified; no URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T12:54:25.225Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "a971d911badc09a74cbc34c54fe31a9ec93c42dbc51f9e81627ae264cef1aa05",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight paragraphs title caption headings in two bounded outputs. Corrected owner-confirmed আচার্য জগদীশ চন্দ্র বসু honorific/name one honorific verb ending and ক্ষুণ্ণ cluster. Preserved all religious historical political claims quotations personal names transliterations and accepted সম্বলিত variants; no substantive theology or information corrected. Exact title search found no original publisher."
+        ]
       }
     },
     {
