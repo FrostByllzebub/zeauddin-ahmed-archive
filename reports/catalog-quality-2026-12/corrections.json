@@ -3595,5 +3595,107 @@
       "occurrences": 1,
       "reason": "Restore final vowel in named political party; retain separate ideological uses elsewhere."
     }
+  ],
+  "2022-12-17-tottabodhoyok-sorkar-niye-bitorko": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "দলের প্রতি বেশী অনুগত",
+      "after": "দলের প্রতি বেশি অনুগত",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "জামায়াতে ইসলামের সহায়তা",
+      "after": "জামায়াতে ইসলামীর সহায়তা",
+      "occurrences": 1,
+      "reason": "Restore final vowel in political party name before possessive."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "আওয়ামী লীগ এবং জামায়াতে ইসলাম।",
+      "after": "আওয়ামী লীগ এবং জামায়াতে ইসলামী।",
+      "occurrences": 1,
+      "reason": "Restore final vowel in political party name."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "অবসরপ্রাপ্ত প্রধান বিচারপতি তত্ত্বাবধায়ক সরকারব্যবস্থায়",
+      "after": "অবসরপ্রাপ্ত প্রধান বিচারপতির তত্ত্বাবধায়ক সরকারব্যবস্থায়",
+      "occurrences": 1,
+      "reason": "Restore missing possessive consonant."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "সরকারব্যবস্থা বাতিল করে উচ্চ আদালতের রায়ের পর",
+      "after": "সরকারব্যবস্থা বাতিল করার উচ্চ আদালতের রায়ের পর",
+      "occurrences": 1,
+      "reason": "Correct verbal noun ending before রায়ের."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "অনির্বাচিত টেকনোক্রেট হিসেবে",
+      "after": "অনির্বাচিত টেকনোক্র্যাট হিসেবে",
+      "occurrences": 1,
+      "reason": "Correct loanword vowel."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "বিএনপি’র চেয়ে বেশী চাইবে",
+      "after": "বিএনপি’র চেয়ে বেশি চাইবে",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    }
+  ],
+  "2022-12-10-islami-bank-niye-shorogol": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "ব্যাংক ইসলামি ব্যাংক থেকে",
+      "after": "ব্যাংক ইসলামী ব্যাংক থেকে",
+      "occurrences": 1,
+      "reason": "Use institution proper name consistently."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "দল জামায়াতে ইসলামের নিয়ন্ত্রিত",
+      "after": "দল জামায়াতে ইসলামীর নিয়ন্ত্রিত",
+      "occurrences": 1,
+      "reason": "Restore final vowel in named political party."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "ব্যাংকটির উপর জামায়াতে ইসলামের কর্তৃত্ব",
+      "after": "ব্যাংকটির উপর জামায়াতে ইসলামীর কর্তৃত্ব",
+      "occurrences": 1,
+      "reason": "Restore final vowel in named political party."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "হলে জামায়াতে ইসলামের সাথে",
+      "after": "হলে জামায়াতে ইসলামীর সাথে",
+      "occurrences": 1,
+      "reason": "Restore final vowel in named political party."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "পরিবর্তন হওয়ার পূর্ব ২০১১",
+      "after": "পরিবর্তন হওয়ার পূর্বে ২০১১",
+      "occurrences": 1,
+      "reason": "Restore locative vowel in পূর্বে."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "কোন একটি গ্রুপকে বেশী ঋণ",
+      "after": "কোন একটি গ্রুপকে বেশি ঋণ",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "কোটি টাকারও বেশী হয়েছে",
+      "after": "কোটি টাকারও বেশি হয়েছে",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    }
   ]
 }

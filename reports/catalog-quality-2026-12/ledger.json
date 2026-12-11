@@ -19110,16 +19110,118 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "b194f105b6d1730f0f120d4e785fc8039814c2f30732b5c0bf1249b1fe2a6947"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "47005940a7d6faef16adf3f9930152c8351bb8e2dbfa9398e21dc08eab33580f"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "abfe38181ad8610ca2cf176247a1da0025d97417626584638bead537c9a1cd48"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "849f85cab8bce8d1a6a9acb01679cb5aa347289f8b709a9843501fc84ed534ab"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "5333e99100f02fe00cd76a213b449df24a413444b05547a5134b92eae20bb4c8"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "d4bedb90a153f15dee34b7a5de0ac0f67d9b1b2714a0a66ca186db28d04e99e4"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "dd23b977718a78d730f6d51ee91b0360924ee911fb7af8cd481645d14ed3a9c0"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "bfe5268ded3242f255c3be6395af97bb1f808df8cd3cc4402e8bb78489e442ae"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "e8ea8b8efe5c388dd352007f51c27bece50325723ecb536c9f127fd1fe3fb941"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "দলের প্রতি বেশী অনুগত",
+          "after": "দলের প্রতি বেশি অনুগত",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "জামায়াতে ইসলামের সহায়তা",
+          "after": "জামায়াতে ইসলামীর সহায়তা",
+          "occurrences": 1,
+          "reason": "Restore final vowel in political party name before possessive."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "আওয়ামী লীগ এবং জামায়াতে ইসলাম।",
+          "after": "আওয়ামী লীগ এবং জামায়াতে ইসলামী।",
+          "occurrences": 1,
+          "reason": "Restore final vowel in political party name."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "অবসরপ্রাপ্ত প্রধান বিচারপতি তত্ত্বাবধায়ক সরকারব্যবস্থায়",
+          "after": "অবসরপ্রাপ্ত প্রধান বিচারপতির তত্ত্বাবধায়ক সরকারব্যবস্থায়",
+          "occurrences": 1,
+          "reason": "Restore missing possessive consonant."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "সরকারব্যবস্থা বাতিল করে উচ্চ আদালতের রায়ের পর",
+          "after": "সরকারব্যবস্থা বাতিল করার উচ্চ আদালতের রায়ের পর",
+          "occurrences": 1,
+          "reason": "Correct verbal noun ending before রায়ের."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "অনির্বাচিত টেকনোক্রেট হিসেবে",
+          "after": "অনির্বাচিত টেকনোক্র্যাট হিসেবে",
+          "occurrences": 1,
+          "reason": "Correct loanword vowel."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "বিএনপি’র চেয়ে বেশী চাইবে",
+          "after": "বিএনপি’র চেয়ে বেশি চাইবে",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T14:18:11.308Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "5460c34391c504b0ae70d2448aa46d88e0ef33c633f06e0d50b1c973a2e12460",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all nine paragraphs; final two reread bounded after combined tool output truncation. Seven narrow vowel case-ending and finite nominal inflection corrections. Preserve all election constitutional legal numerical historical and political assertions including amendment numbers electoral counts and dates, older forms dialect quotations and named persons. No source URL; fresh exact title author search found unrelated sources only, so identity and publication date remain unverified."
+        ]
       }
     },
     {
@@ -19132,16 +19234,118 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "5e54f90934852f31f211619c5539ed0577c0f170dd2e381706d9eaef3b17e29b"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "faf5aa5ab3093ce574431e933e3dc97132a9a14d65c1a1037b4f252b46d1051b"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "151fbef60294cb504793454712ee5fd9a4187fd2f76ddf92afca3577d5a46bb9"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "80d749440f7a43afbbfcae885a21271af70fb7faf9ca05b8a1e1a8d6ed234e5e"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "349e61bca55208afff050af13c7f42b77664d961725388e5e2bb01ae4c96e5b0"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "53295487ca10f08897d6fa363cca5bcd059942ff4da44a70903cc6053b150b5c"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "e2147e723d41793f1d8eb7bd4ed67ff19476f3e5a3a56bccd4f77db1af135e09"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "6b5fe7f1128456fe373e0f31f32237637bd45791e8dae4d6cac3b33c5c4a2597"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "6794ff3cbc74dac665a890dcf338667f508d0c372e427f9df25df1b2f773c331"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "ব্যাংক ইসলামি ব্যাংক থেকে",
+          "after": "ব্যাংক ইসলামী ব্যাংক থেকে",
+          "occurrences": 1,
+          "reason": "Use institution proper name consistently."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "দল জামায়াতে ইসলামের নিয়ন্ত্রিত",
+          "after": "দল জামায়াতে ইসলামীর নিয়ন্ত্রিত",
+          "occurrences": 1,
+          "reason": "Restore final vowel in named political party."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "ব্যাংকটির উপর জামায়াতে ইসলামের কর্তৃত্ব",
+          "after": "ব্যাংকটির উপর জামায়াতে ইসলামীর কর্তৃত্ব",
+          "occurrences": 1,
+          "reason": "Restore final vowel in named political party."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "হলে জামায়াতে ইসলামের সাথে",
+          "after": "হলে জামায়াতে ইসলামীর সাথে",
+          "occurrences": 1,
+          "reason": "Restore final vowel in named political party."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "পরিবর্তন হওয়ার পূর্ব ২০১১",
+          "after": "পরিবর্তন হওয়ার পূর্বে ২০১১",
+          "occurrences": 1,
+          "reason": "Restore locative vowel in পূর্বে."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "কোন একটি গ্রুপকে বেশী ঋণ",
+          "after": "কোন একটি গ্রুপকে বেশি ঋণ",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "কোটি টাকারও বেশী হয়েছে",
+          "after": "কোটি টাকারও বেশি হয়েছে",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T14:19:22.571Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "b72dff7223399061ff7a711c579d325421af4cea264ce392b9674afff3aea33e",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all nine paragraphs completely in three bounded chunks. Seven occurrences corrected: named bank and party spellings, missing locative vowel, বেশি. Preserve all financial allegations figures units dates historical legal regulatory assertions and institutional/company/personal names, accepted older forms including তপশিলী হ্যাণ্ডল পারফরমেন্স and quoted statements; no factual corrections. Original URL empty and exact title-author search returned unrelated texts only. Identity and date remain unverified."
+        ]
       }
     },
     {
