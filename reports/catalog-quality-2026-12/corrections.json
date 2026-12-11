@@ -903,5 +903,81 @@
       "occurrences": 1,
       "reason": "Remove stray locative vowel before duration postposition ধরে."
     }
+  ],
+  "2025-02-09-proshongo-shongbidhan-shongskar-comission-er-shuparish": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "লিখতে মানসম্মানে বাঁধছে",
+      "after": "লিখতে মানসম্মানে বাধছে",
+      "occurrences": 1,
+      "reason": "Correct বাধা-derived verb; not বাঁধা meaning tying."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "রাজনৈতিক দলগুলো স্বৈরতন্ত্র বিশ্বাস করে",
+      "after": "রাজনৈতিক দলগুলো স্বৈরতন্ত্রে বিশ্বাস করে",
+      "occurrences": 1,
+      "reason": "Restore missing locative vowel before বিশ্বাস করে."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "জাতীয় পার্টি ক্ষমতা থাকাকালীন",
+      "after": "জাতীয় পার্টি ক্ষমতায় থাকাকালীন",
+      "occurrences": 1,
+      "reason": "Restore missing locative ending before থাকাকালীন."
+    }
+  ],
+  "2025-02-02-ontorborti-shorkar-nagorikder-prottasha-ki-puron-hobe": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "সাহসী হয়ে ওঠছে",
+      "after": "সাহসী হয়ে উঠছে",
+      "occurrences": 1,
+      "reason": "Correct progressive verb vowel; publisher also prints উঠছে."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "আওয়ামী লীগকে খোঁড়াতে ঢুকানোর পক্ষে",
+      "after": "আওয়ামী লীগকে খোঁয়াড়ে ঢুকানোর পক্ষে",
+      "occurrences": 1,
+      "reason": "Correct corrupted word using matching publisher sentence, which prints খোঁয়াড়ে."
+    }
+  ],
+  "2025-01-05-shetpotre-notun-ki-ache": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "তবে বন্ধ করার যেত না",
+      "after": "তবে বন্ধ করা যেত না",
+      "occurrences": 1,
+      "reason": "Remove stray possessive ending in passive verb construction."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "মালয়েশীয়ার সেকেন্ড হোমে",
+      "after": "মালয়েশিয়ার সেকেন্ড হোমে",
+      "occurrences": 1,
+      "reason": "Correct country-name possessive spelling."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "কষ্ট করার দরকার ছিল কী?",
+      "after": "কষ্ট করার দরকার ছিল কি?",
+      "occurrences": 1,
+      "reason": "Use yes/no interrogative particle কি."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "শেখ হাসিনা শাসনামলের",
+      "after": "শেখ হাসিনার শাসনামলের",
+      "occurrences": 1,
+      "reason": "Restore missing possessive র."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "এই সব ক্ষেত্র চরম বিপর্যয়ের",
+      "after": "এই সব ক্ষেত্রে চরম বিপর্যয়ের",
+      "occurrences": 1,
+      "reason": "Restore missing locative vowel."
+    }
   ]
 }

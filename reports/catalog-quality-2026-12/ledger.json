@@ -8899,19 +8899,119 @@
       "url": "https://zeauddinahmed.com/articles/2025-02-09-proshongo-shongbidhan-shongskar-comission-er-shuparish",
       "baselineTextSha256": "d6dd70bb85692933ba51efd29b39d755e3513c3bf446c45573a906134bbb63b9",
       "paragraphCount": 11,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "715a79165b662a28b542381d7abbfddf9773d214c7b6000f00e396b1b5b32a3b"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "ad34aa23f2f25b475e0c249d44d5dfabd23e1377587e67db59072a3e4d67b87c"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "23a21fcf305838864597fbb6b62c3d4a50986da00e78250524ab0fb8303aa0c0"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "7f0485da7c57538da0cf3ccc98d36bb1f9214a6934feb821f5e205c79a0da721"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "a71ffc00c8bd4f0e4c18a94e11dd97278edc1d55a8a0c40944e543d47ac339c4"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "20d3262c9fe52886b2c867a8a342695cdcd4cca271628d2ce3155f226c1f7187"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "8d52145f3e813095828c9c77f07cb140bbce308c7a866e538cde6f308f3771d6"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "93820db9fe22ec2e2d9ee2bb3e9550a238c95c4d797b70f5675984afba0693c8"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "10f45e380ae2338284b26790e5aa4bcb2903574a99eba5ac9e0e60f224342091"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "3498f5305743bc690aa245249b9fa5195dceda06a2a3d71ab98bda69cc046562"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "c88751c75973458c589abc8278dcef819e185c485be48ea3e1a8578fde770e71"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "লিখতে মানসম্মানে বাঁধছে",
+          "after": "লিখতে মানসম্মানে বাধছে",
+          "occurrences": 1,
+          "reason": "Correct বাধা-derived verb; not বাঁধা meaning tying."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "রাজনৈতিক দলগুলো স্বৈরতন্ত্র বিশ্বাস করে",
+          "after": "রাজনৈতিক দলগুলো স্বৈরতন্ত্রে বিশ্বাস করে",
+          "occurrences": 1,
+          "reason": "Restore missing locative vowel before বিশ্বাস করে."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "জাতীয় পার্টি ক্ষমতা থাকাকালীন",
+          "after": "জাতীয় পার্টি ক্ষমতায় থাকাকালীন",
+          "occurrences": 1,
+          "reason": "Restore missing locative ending before থাকাকালীন."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:19:49.055Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "c455d0da82ed3176e37f96b3b6fdd1af9420eeacd2084242ee8b5bbe88e508ea",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eleven paragraphs. Corrected বাধছে and two missing locative endings only. Preserved quoted terminology including জামিন, names, legal claims, council numbers and all factual statements."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T10:21:36.898833+00:00",
+        "url": "https://library.parliament.gov.bd/e-clipping-single-archive.show/2025",
+        "method": "Fresh HTTP retrieval and exact table row 455 read; disambiguated from row 316 by different author and publisher.",
+        "indexRow": "455 প্রসঙ্গঃ সংবিধান সংস্কার কমিশনের সুপারিশ - জিয়াউদ্দীন আহমেদ Article সংবাদ 09-Feb-2025",
+        "catalogDate": "2025-02-09",
+        "unknowns": [
+          "Index corroborates publication day but does not establish online versus printed day.",
+          "Original publisher full-text URL not exposed."
+        ],
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:21:36.898833+00:00",
+        "url": "https://library.parliament.gov.bd/e-clipping-single-archive.show/2025",
+        "outcome": "Parliament index available via direct HTTP; web extraction tool error. Matching index row verified, original article URL not available.",
+        "scope": "Index record, not full publisher article."
       }
     },
     {
@@ -8921,19 +9021,116 @@
       "url": "https://zeauddinahmed.com/articles/2025-02-02-ontorborti-shorkar-nagorikder-prottasha-ki-puron-hobe",
       "baselineTextSha256": "d54b67e8b30e0c95cb4e7273ecd0b7f8e8424e9d84381b121a2ab5c6ed16c76f",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "dfec15a36d564164522a4d5cb9f89a9fba2148fc72cb995d5a4576e1cff2f6b2"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "214c06830c40fd1044fca5213dce372f4b2260174719b698dfc07197ffa6fd5b"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "ae1f4cd3548209244cce2fa82e2b165723248ff9c3d85b4f6f8f9b8789043db8"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "d7031564c3f92e4f881a8500dbbbd5e46be1e6f6361ea7092bc5b9ed619432bf"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "9c1f1f15b060ae85994b58930790972d1710347e3d1c4b1cabdb2be1c146d363"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "3ba2e9c2c4cf90e6c9832c7913f5cfbb014f4733b30554d2a3bfe1574613cbbf"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "2e031cc2d277d6cea8503f9822bca97ee5610b99e7810b4a4b722be717ade16a"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "f21ba0a09339b9bb4ee7d55c0d41e0f022af0330e107288bc9ae68946e6368f5"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "6d0d6fa64e18ebec1a52ea3126f70865791f7419b0078f4eb487f250a27f7b6a"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সাহসী হয়ে ওঠছে",
+          "after": "সাহসী হয়ে উঠছে",
+          "occurrences": 1,
+          "reason": "Correct progressive verb vowel; publisher also prints উঠছে."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "আওয়ামী লীগকে খোঁড়াতে ঢুকানোর পক্ষে",
+          "after": "আওয়ামী লীগকে খোঁয়াড়ে ঢুকানোর পক্ষে",
+          "occurrences": 1,
+          "reason": "Correct corrupted word using matching publisher sentence, which prints খোঁয়াড়ে."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T10:20:32.539421+00:00",
+        "url": "https://bn.viewsbangladesh.com/interim-governments-failure-threatens-alternative-governance-ideas/",
+        "method": "Fresh secondary publisher full-page read; matching distinctive body, author and timestamp. Publisher headline/wording differences recorded separately.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "অন্তর্বর্তী সরকার হোঁচট খেলে রাষ্ট্র পরিচালনায় জনগণের বিকল্প ভাবনারও মৃত্যু ঘটবে",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-02-04T07:14:03.785Z",
+        "catalogDate": "2025-02-02",
+        "unknowns": [
+          "Primary Sangbad edition URL/date not independently verified.",
+          "Printed edition date not established."
+        ],
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:20:32.539421+00:00",
+        "url": "https://bn.viewsbangladesh.com/interim-governments-failure-threatens-alternative-governance-ideas/",
+        "outcome": "Secondary full article available; primary Sangbad URL not recovered.",
+        "scope": "Secondary edition only."
+      },
+      "provenanceIssues": [
+        {
+          "field": "authorNote",
+          "issue": "Existing secondary publication headline differs from freshly retrieved live publisher headline.",
+          "status": "unresolved",
+          "owner": "archive editorial maintainer",
+          "action": "Preserve frozen intake and record current publisher headline through guarded provenance overlay."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:20:33.033Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "20db5cb25e176402b37666654810388b341f00f813e1ffe346449ffddaa32ec6",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs. Corrected progressive verb and corrupted খোঁয়াড়ে using matching publisher sentence. Preserved quotations, names, figures and political claims."
+        ]
       }
     },
     {
@@ -8943,19 +9140,136 @@
       "url": "https://zeauddinahmed.com/articles/2025-01-05-shetpotre-notun-ki-ache",
       "baselineTextSha256": "c00835758c1350238ead34493ec88c4824ab695bdb5428914a5075a0bb33258c",
       "paragraphCount": 11,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "fa1a996b2ecacff49bbf4648cf1500f1188a429b652bccea383b310e767864a3"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "9f92f4a070cdace7fb0fd89712df9ba13d68af32ff62eeae225d181d26a28fa3"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "058a1aaa09635ee7c09822a9cd4f4b5530d6eaeaf9412c9d55472bd051e1590a"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "966db3d2ca6b0ea65d194c8712a346ac1a18e107c4d0ffab59ce79bbc5c41f43"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "fa2bfd880921552e043829243f84b8de9884eac10b628cca24f980bef6d588a4"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "ee7f46ff441e5d1aecd38ca3599de9bb3794fc427950982caa98120ccbf2c7da"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "25f57e2cc776b0996555f00bc9bb354d043624bf13bb60c1c534b2f91675784f"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "9e358a978f848b378af69141042a4a9f8170f41c618b3e9bc1edf3585fa1fbc5"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "6b4e8364b8968d74c96c0feae608b53fd8f7312a49ef6c1fa4e3541e0981b9ed"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "24816e3700169dddf5f578e370245e1e47f9d911d04f06c569571305e7b251cc"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "ac46c47b6272621adad909d7680bbb828ec0402350d02765aaa2690e50fa6049"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "তবে বন্ধ করার যেত না",
+          "after": "তবে বন্ধ করা যেত না",
+          "occurrences": 1,
+          "reason": "Remove stray possessive ending in passive verb construction."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "মালয়েশীয়ার সেকেন্ড হোমে",
+          "after": "মালয়েশিয়ার সেকেন্ড হোমে",
+          "occurrences": 1,
+          "reason": "Correct country-name possessive spelling."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "কষ্ট করার দরকার ছিল কী?",
+          "after": "কষ্ট করার দরকার ছিল কি?",
+          "occurrences": 1,
+          "reason": "Use yes/no interrogative particle কি."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "শেখ হাসিনা শাসনামলের",
+          "after": "শেখ হাসিনার শাসনামলের",
+          "occurrences": 1,
+          "reason": "Restore missing possessive র."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "এই সব ক্ষেত্র চরম বিপর্যয়ের",
+          "after": "এই সব ক্ষেত্রে চরম বিপর্যয়ের",
+          "occurrences": 1,
+          "reason": "Restore missing locative vowel."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T10:22:02.803548+00:00",
+        "url": "https://bn.viewsbangladesh.com/why-the-white-paper-failed-to-make-an-impact/",
+        "method": "Fresh matching secondary publisher page read with author, headline, timestamp and full narrative. Primary attribution preserved.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "যে কারণে শ্বেতপত্র কোনো আলোড়ন তোলেনি",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-01-03T05:24:06.706Z",
+        "catalogDate": "2025-01-05",
+        "unknowns": [
+          "Primary Sangbad URL and publication date not independently verified.",
+          "Printed edition date not established."
+        ],
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:22:02.803548+00:00",
+        "url": "https://bn.viewsbangladesh.com/why-the-white-paper-failed-to-make-an-impact/",
+        "outcome": "Matching secondary full article available; primary source URL not recovered.",
+        "scope": "Secondary edition only."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:22:03.166Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0b604ff9830f2b5f5f35a3309e41be189980510193b0698be95fbeb737bfb104",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eleven paragraphs; reread paragraphs 6 and 7 separately after output truncation. Corrected five clear suffix, country-name and interrogative spelling errors. Preserved accepted variants, quotations, names and all claims."
+        ]
       }
     },
     {
