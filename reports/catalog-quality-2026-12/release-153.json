@@ -1,0 +1,144 @@
+{
+  "version": 153,
+  "sourceCommit": "4c221a77e7ada907b65641279e414d4c311af5cb",
+  "githubCommit": "e199b8fbbf94c1110041d1beaa2c95beaebfb847",
+  "deploymentId": "appgdep_6b1bda7925008191bf74c03b87213212",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T11:13:43.857887+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48770782458,
+    "conclusion": "success"
+  },
+  "catalogRevision": "56f074b9a701d3698fd66efe4d75a65b203b7aa747bb8a0c6cbb9f5e77b79b74",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2024-07-27-kota-niye-supreme-court-er-ray": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "বর্তমান নীতি অনুযায়ী নাতি-নাতনি জন্য",
+        "after": "বর্তমান নীতি অনুযায়ী নাতি-নাতনির জন্য",
+        "occurrences": 1,
+        "reason": "Restore missing possessive ending before জন্য."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "বাসে ওঠেই সব যাত্রী",
+        "after": "বাসে উঠেই সব যাত্রী",
+        "occurrences": 1,
+        "reason": "Correct conjunctive verb vowel before following main clause."
+      }
+    ],
+    "2024-06-22-korbanir-chamrar-hokdar": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "ছুরি নিয়ে চারিদিক ছড়িয়ে পড়ে",
+        "after": "ছুরি নিয়ে চারিদিকে ছড়িয়ে পড়ে",
+        "occurrences": 1,
+        "reason": "Restore locative ending before ছড়িয়ে পড়ে."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "আরও মাদ্রাসা গড়ে ওঠছে",
+        "after": "আরও মাদ্রাসা গড়ে উঠছে",
+        "occurrences": 1,
+        "reason": "Correct present progressive verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "দেশের আনাচে-কানাচে মাদ্রাসা গড়ে ওঠছে",
+        "after": "দেশের আনাচে-কানাচে মাদ্রাসা গড়ে উঠছে",
+        "occurrences": 1,
+        "reason": "Correct present progressive verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "বিজ্ঞান শিক্ষায় আগ্রহী আগ্রহী হয়ে উঠছেন",
+        "after": "বিজ্ঞান শিক্ষায় আগ্রহী হয়ে উঠছেন",
+        "occurrences": 1,
+        "reason": "Remove accidentally duplicated adjacent word."
+      }
+    ],
+    "2024-06-20-okutobhoy-kutnaitik-mahiuddin-ahmad": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "স্কয়ারে জড় হয়েছিলেন",
+        "after": "স্কয়ারে জড়ো হয়েছিলেন",
+        "occurrences": 1,
+        "reason": "Restore gathering verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "মঞ্চে ওঠে ঘোষণা দিয়ে",
+        "after": "মঞ্চে উঠে ঘোষণা দিয়ে",
+        "occurrences": 1,
+        "reason": "Correct conjunctive verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "প্রথম কূটনৈতিক যিনি",
+        "after": "প্রথম কূটনীতিক যিনি",
+        "occurrences": 1,
+        "reason": "Use person noun কূটনীতিক rather than adjective কূটনৈতিক."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "আমি এসে গেছি। ’",
+        "after": "আমি এসে গেছি।’",
+        "occurrences": 1,
+        "reason": "Remove stray space before closing quotation mark."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "অনেক বাঙালি কূটনৈতিক বাংলাদেশ",
+        "after": "অনেক বাঙালি কূটনীতিক বাংলাদেশ",
+        "occurrences": 1,
+        "reason": "Use person noun কূটনীতিক rather than adjective কূটনৈতিক."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "পৃথিবীর ছেড়ে চলে যান",
+        "after": "পৃথিবী ছেড়ে চলে যান",
+        "occurrences": 1,
+        "reason": "Remove stray possessive ending before ছেড়ে."
+      }
+    ]
+  },
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, feed and anonymous private endpoint denial passed. Twelve exact corrections verified live.",
+  "liveSeoEvidence": "live-checkpoint-153.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 114,
+    "corrected": 72,
+    "reviewedParagraphs": 974,
+    "remaining": 386,
+    "tracks": {
+      "identity": {
+        "verified": 57,
+        "remaining": 443
+      },
+      "datesAndProvenance": {
+        "verified": 58,
+        "remaining": 442
+      },
+      "sourceAvailability": {
+        "verified": 80,
+        "remaining": 420
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 8,
+    "complete": false
+  },
+  "validationHistory": "Initial local build failed because the reverse correction guard matched an existing correct phrase in column 118. Narrowed before/after context to the intended sentence; unchanged resulting prose. Full build rerun passed without weakening guards or tests.",
+  "provenance": "Column 118 secondary timestamp resolves to 28 July Bangladesh; primary 27 July retained, note discrepancy remains open. Column 120 publisher timestamp confirms 20 June Bangladesh. Column 119 has no safe recovered publisher URL and awaits owner wording confirmation. Eight provenance issues remain open."
+}
