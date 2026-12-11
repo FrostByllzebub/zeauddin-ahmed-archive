@@ -1,0 +1,174 @@
+{
+  "version": 179,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-11-12-sorkari-kormokortar-baddhotamulok-obosor": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "তার মন্ত্রী ড. হাসান মাহমুদও",
+        "after": "তার মন্ত্রী ড. হাছান মাহমুদও",
+        "occurrences": 1,
+        "reason": "Correct public minister name consonant; official Gazette https://www.dpp.gov.bd/upload_file/gazettes/33444_92135.pdf."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "প্রথম কূটনৈতিক যিনি",
+        "after": "প্রথম কূটনীতিক যিনি",
+        "occurrences": 1,
+        "reason": "Correct person noun; retain diplomatic adjectives."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "অবশ্য এটাও ঠিক দলীয় পরিচয়",
+        "after": "অবশ্য এটাও ঠিক, দলীয় পরিচয়",
+        "occurrences": 1,
+        "reason": "Separate introductory clause with comma."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "সংঘটিত দুর্নীতির সহায়তা করে",
+        "after": "সংঘটিত দুর্নীতিতে সহায়তা করে",
+        "occurrences": 1,
+        "reason": "Correct noun case ending."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "জনগণ খুশী হবে",
+        "after": "জনগণ খুশি হবে",
+        "occurrences": 1,
+        "reason": "Correct short vowel in খুশি."
+      }
+    ],
+    "2022-11-09-bnpir-sorkar-birodhi-andolon": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "পূর্বের কতগুলো দাবী এখনো",
+        "after": "পূর্বের কতগুলো দাবি এখনো",
+        "occurrences": 1,
+        "reason": "Correct দাবি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "যে সকল দাবী এখনো",
+        "after": "যে সকল দাবি এখনো",
+        "occurrences": 1,
+        "reason": "Correct দাবি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "সমিতির দাবী যুক্তিসঙ্গত",
+        "after": "সমিতির দাবি যুক্তিসঙ্গত",
+        "occurrences": 1,
+        "reason": "Correct দাবি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "চেয়ে বেশী গুরুত্ব",
+        "after": "চেয়ে বেশি গুরুত্ব",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "সমর্থকেরা রিক্সা, ইজিবাইক",
+        "after": "সমর্থকেরা রিকশা, ইজিবাইক",
+        "occurrences": 1,
+        "reason": "Correct vehicle noun consonant."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "নির্বাচন দাবী করছে",
+        "after": "নির্বাচন দাবি করছে",
+        "occurrences": 1,
+        "reason": "Correct দাবি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "যে দাবী বিএনপি করছে",
+        "after": "যে দাবি বিএনপি করছে",
+        "occurrences": 1,
+        "reason": "Correct দাবি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "নিয়ন্ত্রণ করার দাবী নিয়ে",
+        "after": "নিয়ন্ত্রণ করার দাবি নিয়ে",
+        "occurrences": 1,
+        "reason": "Correct দাবি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "পিটিশন করতে রাজী হলে",
+        "after": "পিটিশন করতে রাজি হলে",
+        "occurrences": 1,
+        "reason": "Correct রাজি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "চেয়ে বেশী সরব",
+        "after": "চেয়ে বেশি সরব",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "কর্মীদের তোষামোদী আচরণে",
+        "after": "কর্মীদের তোষামোদি আচরণে",
+        "occurrences": 1,
+        "reason": "Correct non-Sanskrit adjective final vowel."
+      }
+    ]
+  },
+  "correctedOccurrences": 16,
+  "liveSeoEvidence": "live-checkpoint-179.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 167,
+    "corrected": 123,
+    "reviewedParagraphs": 1444,
+    "remaining": 333,
+    "tracks": {
+      "identity": {
+        "verified": 87,
+        "remaining": 413
+      },
+      "datesAndProvenance": {
+        "verified": 86,
+        "remaining": 414
+      },
+      "sourceAvailability": {
+        "verified": 148,
+        "remaining": 352
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "All narrow field occurrence and corrected-context absence guards passed before mutations. Local paragraph 2 and complete publisher narrative reread in bounded outputs after initial output truncation. No substantive political historical legal financial personal or family assertions changed.",
+  "provenance": "Read columns 197 and 198 completely, seven paragraphs each with titles captions headings. Five corrections in mandatory-retirement column, official Cabinet Gazette confirms minister হাছান মাহমুদ; no original publisher URL recovered so identity/date pending. Eleven spelling corrections in BNP movement column; retained Dainik Bangla source title author online 9 November 2022 10:59 and full main body through bio verified. Preserve local apostrophe title convention broader sentence structure and all bank account names legal assertions figures dates quotes and older variants. Guarded reconciliation updates outdated no-result Facebook intake note without altering frozen history. Printed date unknown. Two previous provenance issues and owner wording questions remain open.",
+  "warnings": [
+    "GitHub action v4 Node 20 metadata warning persists; forced Node 24 validation succeeded. Infrastructure action upgrade remains separate."
+  ],
+  "sourceCommit": "18be9d9bd1985b5ebc5fa1abc29413feccd796b9",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "githubCommit": "f413fc04863604ecbe77b0d3318f555bba77e446",
+  "deploymentId": "appgdep_6b1c0bc852608191a81577f46e9d5ee0",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "2c875bf8e45353dcfcacc7c950d36ac164ab5f9d52f768005fcca571ae96c8f6",
+  "verifiedAt": "2026-12-11T14:43:15.505303+00:00",
+  "githubValidation": {
+    "runId": 48804944282,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 article routes and images, revisions, security headers, search, feed and anonymous private endpoint denial passed. All sixteen correction rules / occurrences verified using nine complete expected live paragraphs; original paragraphs absent."
+}
