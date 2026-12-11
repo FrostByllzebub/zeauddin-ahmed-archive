@@ -18608,16 +18608,86 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "02bb48c0960f0ad9fb33d86c996144d4113c50454bd4f834ab1176b3acdd49f6"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "eea646cfd4eae971122b329b12f4ef254d3c186f34d5f42a68aed5dc48def816"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "266b720cd4bae26e18caa7e3d9921887266ad7d7709559fce6651d5394e88d39"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "bf935177b3c967d0264c4825d51aba026ae61892e42a8fa168e01166ae8629e3"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "363fed1b4a23d54b7ee1aae7f5e2c9e883dea5086d9e9e2941caf4a0b0e96184"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "991e849f06e6799b853795af3b40a0077f201f8289463742ac86c9ebdbeb7030"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "4a2fa877454308921daf4c4247d4b99311089ff2e183b451a66bebbdca12d330"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "234275e1a19712ba9f72d4b1a9289abcfdb4a3df5128d2b10a4d1946b2075c93"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "এখন বিশ্ববিদ্যালয় মেয়েদের জন্য নিষিদ্ধ",
+          "after": "এখন বিশ্ববিদ্যালয়ে মেয়েদের জন্য নিষিদ্ধ",
+          "occurrences": 1,
+          "reason": "Restore locative case ending."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "তারা হয়ে উঠেন কাফের",
+          "after": "তারা হয়ে ওঠেন কাফের",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "শফি হুজুর প্রচুর লেখাপড়া করেছে",
+          "after": "শফি হুজুর প্রচুর লেখাপড়া করেছেন",
+          "occurrences": 1,
+          "reason": "Restore honorific verb ending."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T14:05:13.674Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "00c72f19fb02a416d839f7e105fca0ec7ea006fcd925aaf4bc95cc645d5d4012",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption all headings and all eight paragraphs completely. Three unambiguous case finite-verb and honorific corrections only. Preserve all political religious historical numerical and biographical claims including Nobel totals and named persons; no fact checking edits. Preserve quotations dialect older spellings and transliteration variants. Empty original URL; exact title author search returned no matching publisher, so identity date and source provenance remain unverified."
+        ]
       }
     },
     {
@@ -18630,16 +18700,121 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "c18b87b0dbe860508135210988343f08965e6a89729b95c2fc2d6ead98f120e6"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "018fadd84ab8e154449132b0bb6285d22323c74959d97c29840a3e922670cce2"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "54e3c6051fdf785988e8d61802c19beb66d1f9478ee4b6ef1e3ca16857d46778"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "7a62ee568de737bbc964b23b46950b9584ecfb685fe69ac8ffc11f1cf813720d"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "6d7afe2f4765abc89fbe52585fb8ad76a07d8e4e39f845f9d6e108f678d155e4"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "b1a064c3eebb05f060c7b43f7e7d60a2d642f3db7f75277383aab879f03dfba9"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "34ea0c7f71a23618714f99817aba02a2099fd19ec2940d259536755d8175f246"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "ad32c1ddaafe78b49bae95cc1c39e93fa9adf84491e1a269b56328aaece01dc9"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "কূটনৈতিকদের",
+          "after": "কূটনীতিকদের",
+          "occurrences": 1,
+          "reason": "Correct person noun; retain diplomatic adjective elsewhere."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "ব্যক্তি কূটনৈতিক নয়",
+          "after": "ব্যক্তি কূটনীতিক নয়",
+          "occurrences": 1,
+          "reason": "Correct person noun."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "কূটনৈতিকদের",
+          "after": "কূটনীতিকদের",
+          "occurrences": 3,
+          "reason": "Correct person noun in three contexts."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "হয়ে উঠেন",
+          "after": "হয়ে ওঠেন",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বেশী",
+          "after": "বেশি",
+          "occurrences": 3,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "কূটনৈতিকেরা",
+          "after": "কূটনীতিকেরা",
+          "occurrences": 1,
+          "reason": "Correct person noun."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "সব কূটনৈতিক গল্ফ",
+          "after": "সব কূটনীতিক গল্ফ",
+          "occurrences": 1,
+          "reason": "Correct person noun."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "খুব বেশী ফলপ্রসূ",
+          "after": "খুব বেশি ফলপ্রসূ",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি using unique context."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T14:07:07.699Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "b801ff08903fda858a694ac6642eb145d35782bfefc3ea6dd0942f75eca731f3",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption all headings and all eight paragraphs completely. Correct person-noun morphology in seven contexts, four বেশি spellings and one finite verb. Preserve adjective কূটনৈতিক, all names transliteration variants old spellings dialect political claims historical chronology institutional/legal assertions and dates. Current Deshkal original URL failed web retrieval and exact title author search found no publisher match; do not assert fresh identity date or full source verification."
+        ]
       }
     },
     {

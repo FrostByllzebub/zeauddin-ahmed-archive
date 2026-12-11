@@ -3349,5 +3349,86 @@
       "occurrences": 1,
       "reason": "Correct short vowel in খুশি."
     }
+  ],
+  "2022-12-31-afganistane-nari-shikkha": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "এখন বিশ্ববিদ্যালয় মেয়েদের জন্য নিষিদ্ধ",
+      "after": "এখন বিশ্ববিদ্যালয়ে মেয়েদের জন্য নিষিদ্ধ",
+      "occurrences": 1,
+      "reason": "Restore locative case ending."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "তারা হয়ে উঠেন কাফের",
+      "after": "তারা হয়ে ওঠেন কাফের",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "শফি হুজুর প্রচুর লেখাপড়া করেছে",
+      "after": "শফি হুজুর প্রচুর লেখাপড়া করেছেন",
+      "occurrences": 1,
+      "reason": "Restore honorific verb ending."
+    }
+  ],
+  "2022-12-29-kutniti-sima-porisima": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "কূটনৈতিকদের",
+      "after": "কূটনীতিকদের",
+      "occurrences": 1,
+      "reason": "Correct person noun; retain diplomatic adjective elsewhere."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "ব্যক্তি কূটনৈতিক নয়",
+      "after": "ব্যক্তি কূটনীতিক নয়",
+      "occurrences": 1,
+      "reason": "Correct person noun."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "কূটনৈতিকদের",
+      "after": "কূটনীতিকদের",
+      "occurrences": 3,
+      "reason": "Correct person noun in three contexts."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "হয়ে উঠেন",
+      "after": "হয়ে ওঠেন",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বেশী",
+      "after": "বেশি",
+      "occurrences": 3,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "কূটনৈতিকেরা",
+      "after": "কূটনীতিকেরা",
+      "occurrences": 1,
+      "reason": "Correct person noun."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "সব কূটনৈতিক গল্ফ",
+      "after": "সব কূটনীতিক গল্ফ",
+      "occurrences": 1,
+      "reason": "Correct person noun."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "খুব বেশী ফলপ্রসূ",
+      "after": "খুব বেশি ফলপ্রসূ",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি using unique context."
+    }
   ]
 }
