@@ -14366,19 +14366,189 @@
       "url": "https://zeauddinahmed.com/articles/2023-kushikkha-theke-mukti",
       "baselineTextSha256": "2c150448a7cfd82c7d4c069a63e54b85085d8fb87d94193e19510b4deabdd8d5",
       "paragraphCount": 12,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "163e31bd6e78ed1c59992ff58c09fdb5b0355803673af04467854c3cfed7ae81"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "c3a23ca0e86ed9fd5acd616851a5c85b31815a242c19f9af529c69ba6c95926e"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "69f1ae645df8f49048d06e0189c12d00d1ded0e10e59fe29c396deb67df5e6e9"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "4df96006848d90eaaddd495f3d9b106c1cd869cc15b900b5c497cb667cf99226"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "602918782eeeaa8185b5fa6510765fb8996f3f38bc0f93b55986260c2e146c20"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "086631799ed78ff705ce82da8e03b6eed8bd6075dda5cedcfe9ac7c7dedc1f2d"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "fcaee70703ab1f718f5810e0575b4106389a803025898e40609d551aedeb3b28"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "6e09fc9399ae88af258d2433260f9878af429c0d52f9f19e34e6822965305e68"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "09c4da96ebf264eec7084a2f036f73f49c829667b49115f92355ad3c22d920c6"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "be73ff786817d9d277f15fa230e3de479e96091fcbcdc94e578288747cde5b2d"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "35b5f5a987e574c37136ba0dfcdfe32678e1254ccb1b3714a9486bb43d98a6e7"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "6abdf3ed1f2f7227edfc7fc31cab6885ae31d63d8ff5a54e4cc6995ff74a6483"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "আল্লাহতালার",
+          "after": "আল্লাহ তাআলার",
+          "occurrences": 1,
+          "reason": "Restore spelling of the divine honorific."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "কোরআন শরীফ",
+          "after": "কোরআন শরিফ",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "কোরআন শরীফ",
+          "after": "কোরআন শরিফ",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "নারীর প্রধানমন্ত্রীত্বের",
+          "after": "নারীর প্রধানমন্ত্রিত্বের",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "মিথ্যা ও বিভ্রান্ত সৃষ্টিকারীদের",
+          "after": "মিথ্যা ও বিভ্রান্তি সৃষ্টিকারীদের",
+          "occurrences": 1,
+          "reason": "Restore noun ending in বিভ্রান্তি সৃষ্টি."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "মাওলানা সাইদির মৃত্যুর",
+          "after": "মাওলানা সাঈদীর মৃত্যুর",
+          "occurrences": 1,
+          "reason": "Match verified public name used elsewhere in article and publisher."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "নবীজী বললেন",
+          "after": "নবীজি বললেন",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "আগুনে পুড়ে মারা হয়",
+          "after": "আগুনে পুড়িয়ে মারা হয়",
+          "occurrences": 1,
+          "reason": "Correct transitive conjunctive verb vowel and ending, supported by publisher."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "আল্লাহতালার",
+          "after": "আল্লাহ তাআলার",
+          "occurrences": 1,
+          "reason": "Restore spelling of the divine honorific."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T12:21:47.135822+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/29151/1692417865",
+        "title": "কুশিক্ষা থেকে মুক্তি পেতে বিজ্ঞান শিক্ষার বিকল্প নেই",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১৯ আগস্ট, ২০২৩ ১০:০৪",
+        "scope": "Publisher main article read from opening through ending and author bio. Matching identity/date/narrative with editorial differences. Publisher supports শরিফ সাঈদী নবীজি and transitive পুড়িয়ে. No factual assertions checked or changed. Printed edition date unknown."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T12:21:47.135822+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/29151/1692417865",
+        "title": "কুশিক্ষা থেকে মুক্তি পেতে বিজ্ঞান শিক্ষার বিকল্প নেই",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১৯ আগস্ট, ২০২৩ ১০:০৪",
+        "scope": "Publisher main article read from opening through ending and author bio. Matching identity/date/narrative with editorial differences. Publisher supports শরিফ সাঈদী নবীজি and transitive পুড়িয়ে. No factual assertions checked or changed. Printed edition date unknown."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:21:47.135822+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/29151/1692417865",
+        "title": "কুশিক্ষা থেকে মুক্তি পেতে বিজ্ঞান শিক্ষার বিকল্প নেই",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১৯ আগস্ট, ২০২৩ ১০:০৪",
+        "scope": "Publisher main article read from opening through ending and author bio. Matching identity/date/narrative with editorial differences. Publisher supports শরিফ সাঈদী নবীজি and transitive পুড়িয়ে. No factual assertions checked or changed. Printed edition date unknown."
+      },
+      "lexicalEvidence": [
+        {
+          "word": "আছর",
+          "decision": "Preserve as accepted variant meaning influence/possession.",
+          "url": "https://bn.wiktionary.org/wiki/আসর",
+          "supportingUrl": "https://dailysangram.com/literature-culture/553931/"
+        },
+        {
+          "word": "আল্লাহ তাআলা",
+          "decision": "Candidate honorific spelling supported by published Bengali religious usage; source comparison still pending.",
+          "url": "https://www.ajkerpatrika.com/islam/ajp6jjp7n0c6v"
+        },
+        {
+          "word": "অর্ঘ",
+          "decision": "Preserve: dictionary explicitly lists পূজার উপকরণ; candidate অর্ঘ্য substitution rejected before application.",
+          "url": "https://www.accessibledictionary.gov.bd/inc/inc_bn_bn.php?alp=অ&page=85"
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T12:21:47.616Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "74fdaec84281d94aa2f5562ed5fde260964402f5147b8dbfa4bbff420107a18f",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all twelve paragraphs title caption and headings in bounded sections and compared main publisher text. Corrected honorific name vowels noun ending and transitive verb spelling. Preserved dictionary accepted আছর অর্ঘ and all factual religious historical claims quotations and paragraph structure."
+        ]
       }
     },
     {
@@ -14388,19 +14558,188 @@
       "url": "https://zeauddinahmed.com/articles/2023-08-04-chapano-takay-mulyosphiti",
       "baselineTextSha256": "2ffa75602e73a870d2ed0a27085fbc2ba103eecb5d527286cd27fd5b2c2a6137",
       "paragraphCount": 9,
-      "identity": "pending",
+      "identity": "verified",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "73771e16583c71ef928ac34689624d4d891f41dd24e11a27eb803051d1ed1032"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "2c00ad215bcad05b694b4eaacc329ec56d2ef258e7b4ac9f0d74cb8fa8f4d3b3"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "01b4225ad4d31e80a84431aa85fb62be4bc31be86709263e972a28401ec76dff"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "a4e4f3b990b5ffde3c11ec3544adb55ce5050faede5e151c38ac7d608a90c47e"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "2aa659146fe0af7ab7ec007a65a593b4a0e18eb9743bb46bec9dc87bb35c72d3"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "16a42e45dca5f001984a2ed013e892d4b9e9d917ad1add0deae399aff894af7c"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "bc1ed33c7c21fe5cc1b584e5056dae4ad0565016bb23e4bebf32f42edc3bacb9"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "274db386bbcd9e77e01c36163b79b5cb5dee56b36e0d6382aa8df845e0e9ea4f"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "04c8dfc84f2b1c40fe78cda9d339edc62770d8612ea8646a5c989c046921ac0e"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "জনকণ্ঠে লিখে",
+          "after": "জনকণ্ঠে লেখে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "টাকশালের দায়িত্বে",
+          "after": "টাঁকশালের দায়িত্বে",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "টাকশাল",
+          "after": "টাঁকশাল",
+          "occurrences": 2,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বেশী",
+          "after": "বেশি",
+          "occurrences": 2,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বেশী",
+          "after": "বেশি",
+          "occurrences": 2,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "জমা বেশী হলে",
+          "after": "জমা বেশি হলে",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "বেশী",
+          "after": "বেশি",
+          "occurrences": 2,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "হিসাবি হয়ে উঠে",
+          "after": "হিসাবি হয়ে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "কর্মহীন ও দারিদ্র্য মানুষের",
+          "after": "কর্মহীন ও দরিদ্র মানুষের",
+          "occurrences": 1,
+          "reason": "Use adjective দরিদ্র modifying people, preserving existing claim."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "আরও বেশী জরুরি",
+          "after": "আরও বেশি জরুরি",
+          "occurrences": 1,
+          "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "সরকারে ঋণ কমলে",
+          "after": "সরকারের ঋণ কমলে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive ending."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T12:21:47.135822+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/27680/1690862305",
+        "title": "ছাপানো টাকায় মূল্যস্ফীতি",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১ আগস্ট, ২০২৩ ০৯:৫৮",
+        "scope": "Publisher main article read in full through author bio, matching all nine catalog paragraphs with normal editorial differences. Current publisher explicitly dates online August 1, catalog August 4 remains pending owner clarification; no date or slug changed. Printed date unknown."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T12:21:47.135822+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/27680/1690862305",
+        "title": "ছাপানো টাকায় মূল্যস্ফীতি",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১ আগস্ট, ২০২৩ ০৯:৫৮",
+        "scope": "Publisher main article read in full through author bio, matching all nine catalog paragraphs with normal editorial differences. Current publisher explicitly dates online August 1, catalog August 4 remains pending owner clarification; no date or slug changed. Printed date unknown."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:21:47.135822+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/27680/1690862305",
+        "title": "ছাপানো টাকায় মূল্যস্ফীতি",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "১ আগস্ট, ২০২৩ ০৯:৫৮",
+        "scope": "Publisher main article read in full through author bio, matching all nine catalog paragraphs with normal editorial differences. Current publisher explicitly dates online August 1, catalog August 4 remains pending owner clarification; no date or slug changed. Printed date unknown."
+      },
+      "provenanceIssues": [
+        {
+          "status": "unresolved",
+          "owner": "archive owner",
+          "issue": "Catalog August 4 versus matching publisher online August 1. Asked whether August 4 was print/share date; recommend publisher online date with old date retained privately.",
+          "evidence": {
+            "checkedAt": "2026-12-11T12:21:47.135822+00:00",
+            "url": "https://www.dainikbangla.com.bd/opinion/27680/1690862305",
+            "title": "ছাপানো টাকায় মূল্যস্ফীতি",
+            "author": "জিয়াউদ্দীন আহমেদ",
+            "displayDate": "১ আগস্ট, ২০২৩ ০৯:৫৮",
+            "scope": "Publisher main article read in full through author bio, matching all nine catalog paragraphs with normal editorial differences. Current publisher explicitly dates online August 1, catalog August 4 remains pending owner clarification; no date or slug changed. Printed date unknown."
+          }
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T12:21:48.135Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "cb70b2b68f0eff2f1549e0bf3289ca685c07aea1d3b525b5cf79590520ac8665",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all nine paragraphs title caption and headings and full publisher main body. Corrected finite verb vowels mint spelling adjective and possessive ending only. Preserved family name financial claims figures accepted অনবচ্ছিন্ন যোগান বাৎসরিক and apostrophe convention. Date discrepancy tracked separately and does not certify date provenance."
+        ]
       }
     },
     {
@@ -14410,12 +14749,49 @@
       "url": "https://zeauddinahmed.com/articles/2023-07-22-rajnitir-mathe-chokka-chaifur-theke-hiro-alom",
       "baselineTextSha256": "4aee9d1bd793ec9e9237da436ebd978019b6cc5987e702356d0b51700a1dbf91",
       "paragraphCount": 9,
-      "identity": "author-spelling-corrected-other-checks-pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "f330e0a4c55f07d7ae6290bc4b29d3bd9f32a3f366e589bcbeb2b4e98b2891c3"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "acdec5858c292bccec1fa495e0e8bd8d6c73f1040711c7e2aa845f60888c222c"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "1d25e06077114c7d073712dfee0722f7fb9adcec4f0ff2acc669e3139e02faeb"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "9548cf651c0e090021d9963b2b9d816e9696a73d686cc09e8b6a1e0fbaba01dc"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "25ed2559a4fce909fea93373ee4046a5806d77da9e92ebbcd06798ca3b354e04"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "d4a8782d7c2c646d82c02cbdaa9c4e75bf81ff8621c56a184e1266db0f08ad22"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "1aebb65fbafc120c1f4edd8333c33c2648f39a7a8e100e7c6dccfcb573f99de8"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "227d6357dd8976db2bce6396bc2fcd3a3e0db790a2da49631552d90ed8523c1d"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "311e9cc15cf1b9c6c466da24e0da333e61f8e6bd0fb016e1ff558743a1663354"
+        }
+      ],
       "changes": [
         {
           "field": "author",
@@ -14423,6 +14799,41 @@
           "after": "জিয়াউদ্দীন আহমেদ",
           "occurrences": 1,
           "reason": "Owner-confirmed author spelling; metadata only."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "পুলিশদের ডিঙ্গিয়ে",
+          "after": "পুলিশদের ডিঙিয়ে",
+          "occurrences": 1,
+          "reason": "Correct consonant in ডিঙিয়ে, supported by publisher."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "টেকনোক্রেট মন্ত্রীর",
+          "after": "টেকনোক্র্যাট মন্ত্রীর",
+          "occurrences": 1,
+          "reason": "Correct loanword spelling, supported by publisher."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "নেতার তোষামদ করে",
+          "after": "নেতার তোষামোদ করে",
+          "occurrences": 1,
+          "reason": "Restore vowel in তোষামোদ."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "কমিটিতে পদ ভাগানো",
+          "after": "কমিটিতে পদ বাগানো",
+          "occurrences": 1,
+          "reason": "Correct consonant in বাগানো meaning obtaining a post, supported by publisher."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "কাঠামোর শিরদাঁড় আরও",
+          "after": "কাঠামোর শিরদাঁড়া আরও",
+          "occurrences": 1,
+          "reason": "Restore final vowel in শিরদাঁড়া, supported by publisher."
         }
       ],
       "unresolved": [],
@@ -14431,6 +14842,45 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T12:22:54.493143+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/26863/1689995463",
+        "title": "রাজনীতির মাঠে ‘ছক্কা’ ছয়ফুর থেকে হিরো আলম",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২২ জুলাই, ২০২৩ ০৯:১১",
+        "scope": "Full main publisher article read through final paragraph and author bio. Publisher reorders manuscript paragraphs, starting with Chayfur; matching narrative throughout. Preserve manuscript order and existing owner-confirmed author spelling. Printed edition date unknown."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T12:22:54.493143+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/26863/1689995463",
+        "title": "রাজনীতির মাঠে ‘ছক্কা’ ছয়ফুর থেকে হিরো আলম",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২২ জুলাই, ২০২৩ ০৯:১১",
+        "scope": "Full main publisher article read through final paragraph and author bio. Publisher reorders manuscript paragraphs, starting with Chayfur; matching narrative throughout. Preserve manuscript order and existing owner-confirmed author spelling. Printed edition date unknown."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T12:22:54.493143+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/26863/1689995463",
+        "title": "রাজনীতির মাঠে ‘ছক্কা’ ছয়ফুর থেকে হিরো আলম",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২২ জুলাই, ২০২৩ ০৯:১১",
+        "scope": "Full main publisher article read through final paragraph and author bio. Publisher reorders manuscript paragraphs, starting with Chayfur; matching narrative throughout. Preserve manuscript order and existing owner-confirmed author spelling. Printed edition date unknown."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T12:22:54.881Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "52020aea1f6710f843ea4deb7db0b6c88b778f25c2da7b85a036578d2e1d80d3",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all nine paragraphs title caption and headings and full main publisher article including reordered opening. Corrected five consonant vowel and loanword spellings. Preserved political factual claims personal names quotations accepted variants apostrophe convention hyphens and manuscript order. Existing author metadata correction retained."
+        ]
       }
     },
     {
