@@ -1,0 +1,140 @@
+{
+  "version": 193,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-07-02-padma-setu-jatir-gorber-protik": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "ঘুষ চেয়েছিলেন বলে অভিযোগ উঠে",
+        "after": "ঘুষ চেয়েছিলেন বলে অভিযোগ ওঠে",
+        "occurrences": 1,
+        "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "৬৫ বছরের বেশী বয়সের",
+        "after": "৬৫ বছরের বেশি বয়সের",
+        "occurrences": 1,
+        "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "যারা বেশী ব্যয়ের কথা",
+        "after": "যারা বেশি ব্যয়ের কথা",
+        "occurrences": 1,
+        "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "খরচ স্বাভাবিকভাবেই বেশী",
+        "after": "খরচ স্বাভাবিকভাবেই বেশি",
+        "occurrences": 1,
+        "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "টাকার অমূল্যায়নে",
+        "after": "টাকার অবমূল্যায়নে",
+        "occurrences": 1,
+        "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "নির্মাণ খরচ বেশী প্রদর্শিত",
+        "after": "নির্মাণ খরচ বেশি প্রদর্শিত",
+        "occurrences": 1,
+        "reason": "Correct vowel/finite verb or missing consonant in অবমূল্যায়ন within explicit exchange-rate cost context."
+      }
+    ],
+    "2022-06-25-bhoy-nei-ami-eshe-gechi": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "মৃত্যুদণ্ডপ্রাপ্ত আসামীদের",
+        "after": "মৃত্যুদণ্ডপ্রাপ্ত আসামিদের",
+        "occurrences": 1,
+        "reason": "Correct short vowel/consonant or person-noun কূটনীতিক in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "বিচারে আসামী পক্ষের",
+        "after": "বিচারে আসামি পক্ষের",
+        "occurrences": 1,
+        "reason": "Correct short vowel/consonant or person-noun কূটনীতিক in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "সিনিয়র কূটনৈতিক রেজাউল করীম",
+        "after": "সিনিয়র কূটনীতিক রেজাউল করীম",
+        "occurrences": 1,
+        "reason": "Correct short vowel/consonant or person-noun কূটনীতিক in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "রিক্সা",
+        "after": "রিকশা",
+        "occurrences": 5,
+        "reason": "Correct short vowel/consonant or person-noun কূটনীতিক in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "যাত্রী উঠে না",
+        "after": "যাত্রী ওঠে না",
+        "occurrences": 1,
+        "reason": "Correct short vowel/consonant or person-noun কূটনীতিক in narrow context."
+      }
+    ]
+  },
+  "correctedOccurrences": 15,
+  "verifiedFullLiveParagraphs": 7,
+  "liveSeoEvidence": "live-checkpoint-193.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 190,
+    "corrected": 146,
+    "reviewedParagraphs": 1625,
+    "remaining": 310,
+    "tracks": {
+      "identity": {
+        "verified": 89,
+        "remaining": 411
+      },
+      "datesAndProvenance": {
+        "verified": 88,
+        "remaining": 412
+      },
+      "sourceAvailability": {
+        "verified": 166,
+        "remaining": 334
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "sourceCommit": "43e1134d4b46923131f74f85415c607e94d4f798",
+  "githubCommit": "a7fb51735bc856ab1b4487070db05be16007a65c",
+  "deploymentId": "appgdep_6b1c21b294a88191a1ae067e149a00c6",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "204cecdf83449e3477a354d380e3bba61f33538220bc4bc25959051c2dd21044",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-11T16:17:53.780255+00:00",
+  "githubValidation": {
+    "runId": 48822633023,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images revisions security headers search feed and anonymous private endpoint denial passed. Eleven guarded replacement rules/fifteen occurrences verified using seven complete expected live paragraphs; original paragraphs absent.",
+  "validationHistory": "First live checks caught deployment propagation: old search manifest/catalog revision. Same deployment rechecked after source/live revision matched. One paragraph comparison then found only a pre-existing trailing space omitted by DOM get_text(strip=True): expected1710/actual1709 characters, trim-only equality true and original trimmed paragraph absent. Applied identical paragraph-boundary trim to expected and original; no internal text normalization, all seven complete paragraphs matched. No redeployment or weakened content/source guards.",
+  "provenance": "Read column225 eight paragraphs and226 ten paragraphs, titles captions headings completely in bounded chunks. First six narrow finite-vowel/missing consonant corrections including missing ব in explicit currency অবমূল্যায়ন context; all engineering figures costs dates technical and political/legal assertions preserved. Second nine corrections: five রিকশা, two আসামি, one person কূটনীতিক, one finite ওঠে. Owner-confirmed family মহিউদ্দিন আহমেদ and other personally known names, quotations including পাকিস্তান সরকারে, history dates claims and older/dialect forms preserved. Original URLs empty and fresh exact-title searches unrelated; historical Facebook notes not counted fresh date/identity evidence. Two prior explicit date issues and owner wording questions remain open.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
