@@ -1,0 +1,139 @@
+{
+  "version": 195,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-06-04-ekjon-nitinishtho-sangbadik": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "ভর্তি জন্য তখন",
+        "after": "ভর্তির জন্য তখন",
+        "occurrences": 1,
+        "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "পরিচয় হয়ে উঠেনি",
+        "after": "পরিচয় হয়ে ওঠেনি",
+        "occurrences": 1,
+        "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 4,
+        "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "পিবিআই'র বর্তমান মহাপরিচালক",
+        "after": "পিআইবি'র বর্তমান মহাপরিচালক",
+        "occurrences": 1,
+        "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "খন্দকার হাবিবুর রহমান",
+        "after": "খোন্দকার হাবিবুর রহমান",
+        "occurrences": 1,
+        "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "অনেক বেশী আর্থিক অনটনে",
+        "after": "অনেক বেশি আর্থিক অনটনে",
+        "occurrences": 1,
+        "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "সে লাঠি ভর করে",
+        "after": "সে লাঠিতে ভর করে",
+        "occurrences": 1,
+        "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "একটু বেশী অসুস্থ",
+        "after": "একটু বেশি অসুস্থ",
+        "occurrences": 1,
+        "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+      }
+    ],
+    "2022-05-28-mohumatrik-kolomjoddha": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "দেশি-বিদেশী নানা পুরস্কার",
+        "after": "দেশি-বিদেশি নানা পুরস্কার",
+        "occurrences": 1,
+        "reason": "Correct short vowel in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "রেফারেন্স বেশী দিতেন",
+        "after": "রেফারেন্স বেশি দিতেন",
+        "occurrences": 1,
+        "reason": "Correct short vowel in narrow context."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "একটু বেশী অনুরক্ত",
+        "after": "একটু বেশি অনুরক্ত",
+        "occurrences": 1,
+        "reason": "Correct short vowel in narrow context."
+      }
+    ]
+  },
+  "correctedOccurrences": 14,
+  "verifiedFullLiveParagraphs": 7,
+  "liveSeoEvidence": "live-checkpoint-195.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 194,
+    "corrected": 150,
+    "reviewedParagraphs": 1659,
+    "remaining": 306,
+    "tracks": {
+      "identity": {
+        "verified": 90,
+        "remaining": 410
+      },
+      "datesAndProvenance": {
+        "verified": 89,
+        "remaining": 411
+      },
+      "sourceAvailability": {
+        "verified": 170,
+        "remaining": 330
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "sourceCommit": "f1404e3bb6bc8629ebcbd293e83c51f6e89bc3e9",
+  "githubCommit": "e3b6d8c0be2037e648ee0701d2fba534f83c6802",
+  "deploymentId": "appgdep_6b1c24eeada08191ac55a15f8e58c97b",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "87c0f64c19a498bca5008d655bd67931f513a5481d5cd38a16bab8ecab737da0",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-11T16:30:49.053642+00:00",
+  "githubValidation": {
+    "runId": 48825331696,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images revisions security headers search feed and anonymous private endpoint denial passed. Eleven guarded replacement rules/fourteen occurrences verified using seven complete expected live paragraphs; originals absent. Paragraph boundary whitespace trimmed identically to DOM extraction, no internal normalization.",
+  "provenance": "Read column229 eight paragraphs and230 nine paragraphs fully, titles captions headings included. First eleven narrow vowel case/transposed acronym corrections plus owner-approved খোন্দকার for same classmate হাবিবুর রহমান. Owner-confirmed আবু সাইদ হল and মহিউদ্দিন আহমেদ retained; other persons খন্দকার names untouched. PIB acronym corroborated by next manuscript paragraph institutional full name and contemporary UNB appointment report/official PIB publications, no institutional identity substitution. Second three narrow short vowels only. Name variants আবদুল/আব্দুল attested contemporary BSS retained; exact lyric/film/column titles preserved. All political biographical medical historical award financial numerical assertions dates quotations personally known names and older forms unchanged. Original URLs empty, fresh exact-title searches no results; historical Facebook notes not fresh identity/date evidence. Two earlier explicit provenance issues and owner wording questions remain unresolved.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
