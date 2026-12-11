@@ -1,0 +1,223 @@
+{
+  "version": 175,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-12-24-bishwo-kap-joyi-argentina": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "ঢাকা শহর জেগে উঠে",
+        "after": "ঢাকা শহর জেগে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "খুঁজে পাওয়া যাইনি",
+        "after": "খুঁজে পাওয়া যায়নি",
+        "occurrences": 1,
+        "reason": "Correct impersonal negative verb."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "খেলা বাংলাদেশ প্রায় প্রতিটি লোক",
+        "after": "খেলা বাংলাদেশের প্রায় প্রতিটি লোক",
+        "occurrences": 1,
+        "reason": "Restore missing possessive consonant."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "সবচেয়ে বেশী জনপ্রিয়",
+        "after": "সবচেয়ে বেশি জনপ্রিয়",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "বাংলাদেশের বেশীরভাগ লোক",
+        "after": "বাংলাদেশের বেশিরভাগ লোক",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি compound."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "মেরাদোনার দেশ",
+        "after": "মারাদোনার দেশ",
+        "occurrences": 1,
+        "reason": "Correct well-attested public footballer first vowel; bdnews24 sport/article1830728.bdnews."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "পছন্দের টীমের জয়ে",
+        "after": "পছন্দের টিমের জয়ে",
+        "occurrences": 1,
+        "reason": "Correct short vowel in borrowed team noun."
+      }
+    ],
+    "2022-12-21-bnpir-10-dofa-rajnitir-hisab-nikash": [
+      {
+        "field": "title",
+        "before": "১০ দফা দাবী,",
+        "after": "১০ দফা দাবি,",
+        "occurrences": 1,
+        "reason": "Correct short vowel in দাবি."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "১০ দফা দাবীর উত্থাপন",
+        "after": "১০ দফা দাবির উত্থাপন",
+        "occurrences": 1,
+        "reason": "Correct short vowel in দাবির."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "অনেক বেশী সংঘবদ্ধ",
+        "after": "অনেক বেশি সংঘবদ্ধ",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "চেয়ে বেশী বলা",
+        "after": "চেয়ে বেশি বলা",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "খুব বেশী অপরিহার্য",
+        "after": "খুব বেশি অপরিহার্য",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "বৈরিতা বেশী",
+        "after": "বৈরিতা বেশি",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "যত বেশী সরানোর",
+        "after": "যত বেশি সরানোর",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "তত বেশী লাভবান",
+        "after": "তত বেশি লাভবান",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "গঠনের দাবী করা",
+        "after": "গঠনের দাবি করা",
+        "occurrences": 1,
+        "reason": "Correct দাবি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "পঞ্চম দাবী হচ্ছে",
+        "after": "পঞ্চম দাবি হচ্ছে",
+        "occurrences": 1,
+        "reason": "Correct দাবি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "লীগের দাবী আমলে",
+        "after": "লীগের দাবি আমলে",
+        "occurrences": 1,
+        "reason": "Correct দাবি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বাতিলের দাবী করে",
+        "after": "বাতিলের দাবি করে",
+        "occurrences": 1,
+        "reason": "Correct দাবি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "আনার দাবী করা",
+        "after": "আনার দাবি করা",
+        "occurrences": 1,
+        "reason": "Correct দাবি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "আনতে দাবী করা",
+        "after": "আনতে দাবি করা",
+        "occurrences": 1,
+        "reason": "Correct দাবি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "সব বিরোধী দলেই নিপীড়নমূলক",
+        "after": "সব বিরোধী দলই নিপীড়নমূলক",
+        "occurrences": 1,
+        "reason": "Remove stray locative vowel from emphatic subject; publisher corroborates."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "জামায়াতে ইসলাম, জাতীয় পার্টি",
+        "after": "জামায়াতে ইসলামী, জাতীয় পার্টি",
+        "occurrences": 1,
+        "reason": "Restore final vowel in named political party; retain separate ideological uses elsewhere."
+      }
+    ]
+  },
+  "correctedOccurrences": 23,
+  "liveSeoEvidence": "live-checkpoint-175.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 160,
+    "corrected": 116,
+    "reviewedParagraphs": 1389,
+    "remaining": 340,
+    "tracks": {
+      "identity": {
+        "verified": 86,
+        "remaining": 414
+      },
+      "datesAndProvenance": {
+        "verified": 85,
+        "remaining": 415
+      },
+      "sourceAvailability": {
+        "verified": 147,
+        "remaining": 353
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "Narrow field-specific occurrence guards passed before each mutation. Publisher retrieval initially truncated; bounded repeat read main lines 58-78 completely before verification. First manifest inspection used array index on keyed entries and failed read-only; corrected to keyed access before mutation. No failed mutation or uncertain referent correction released. Mirror copy initial clean-working-diff assertion found no uncommitted files because supported helper had already committed source; no mirror files mutated. Revalidated exact eight-file allowlist using previous source documentation SHA to current HEAD before copying and pushing.",
+  "provenance": "Read all seven paragraphs of both columns 189 and 190 with title caption and headings. Column 189 remains partial because আর্জেন্টাইনকে versus আর্জেন্টিনাকে could change person/country referent; owner asked. Seven clear corrections applied; sports monetary historical religious and political claims and quotations preserved. No original URL recovered. Column 190 matching Dainik Bangla main article read completely through author bio; title author and 21 December 2022 09:36 online publication verified, printed date unknown. Earlier no-result Facebook intake note superseded through guarded reconciliation without rewriting frozen history. Sixteen narrow spelling/morphology corrections, names and all substantive claims retained. Two earlier explicit provenance issues remain unresolved.",
+  "warnings": [
+    "GitHub action v4 Node 20 metadata warning persists; forced Node 24 validation succeeded. Infrastructure action upgrade remains separate."
+  ],
+  "sourceCommit": "b049449f50aaa47328786bd5cf06f562b83d56f6",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "githubCommit": "0488f2c4d176d75e6e9acee4335ba10ba2e95e36",
+  "deploymentId": "appgdep_6b1c05a408bc8191a4c831f014a2ef5a",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "f9a2cbaebd0dfc166452e83621b0ad3930e3488d86d238f7e7c837acb436e26b",
+  "verifiedAt": "2026-12-11T14:17:15.374814+00:00",
+  "githubValidation": {
+    "runId": 48800301530,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 article routes and images, revisions, security headers, search, feed and anonymous private endpoint denial passed. All 23 correction rules / occurrences verified using ten complete expected live paragraphs and one exact H1; original paragraphs absent."
+}
