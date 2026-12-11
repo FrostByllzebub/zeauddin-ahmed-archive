@@ -1324,7 +1324,7 @@ export const archiveMetadata = [
   },
   {
     "slug": "2022-12-21-bnpir-10-dofa-rajnitir-hisab-nikash",
-    "title": "বিএনপির ১০ দফা দাবী, রাজনীতির হিসাব-নিকাশ",
+    "title": "বিএনপির ১০ দফা দাবি, রাজনীতির হিসাব-নিকাশ",
     "publication": "দৈনিক বাংলা",
     "publishedAt": "2022-12-21",
     "publishedDateLabel": "২১ ডিসেম্বর ২০২২"

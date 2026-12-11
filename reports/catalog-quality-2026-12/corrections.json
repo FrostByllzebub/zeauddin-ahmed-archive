@@ -3430,5 +3430,170 @@
       "occurrences": 1,
       "reason": "Correct short vowel in বেশি using unique context."
     }
+  ],
+  "2022-12-24-bishwo-kap-joyi-argentina": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "ঢাকা শহর জেগে উঠে",
+      "after": "ঢাকা শহর জেগে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "খুঁজে পাওয়া যাইনি",
+      "after": "খুঁজে পাওয়া যায়নি",
+      "occurrences": 1,
+      "reason": "Correct impersonal negative verb."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "খেলা বাংলাদেশ প্রায় প্রতিটি লোক",
+      "after": "খেলা বাংলাদেশের প্রায় প্রতিটি লোক",
+      "occurrences": 1,
+      "reason": "Restore missing possessive consonant."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "সবচেয়ে বেশী জনপ্রিয়",
+      "after": "সবচেয়ে বেশি জনপ্রিয়",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "বাংলাদেশের বেশীরভাগ লোক",
+      "after": "বাংলাদেশের বেশিরভাগ লোক",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি compound."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "মেরাদোনার দেশ",
+      "after": "মারাদোনার দেশ",
+      "occurrences": 1,
+      "reason": "Correct well-attested public footballer first vowel; bdnews24 sport/article1830728.bdnews."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "পছন্দের টীমের জয়ে",
+      "after": "পছন্দের টিমের জয়ে",
+      "occurrences": 1,
+      "reason": "Correct short vowel in borrowed team noun."
+    }
+  ],
+  "2022-12-21-bnpir-10-dofa-rajnitir-hisab-nikash": [
+    {
+      "field": "title",
+      "before": "১০ দফা দাবী,",
+      "after": "১০ দফা দাবি,",
+      "occurrences": 1,
+      "reason": "Correct short vowel in দাবি."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "১০ দফা দাবীর উত্থাপন",
+      "after": "১০ দফা দাবির উত্থাপন",
+      "occurrences": 1,
+      "reason": "Correct short vowel in দাবির."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "অনেক বেশী সংঘবদ্ধ",
+      "after": "অনেক বেশি সংঘবদ্ধ",
+      "occurrences": 1,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "চেয়ে বেশী বলা",
+      "after": "চেয়ে বেশি বলা",
+      "occurrences": 1,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "খুব বেশী অপরিহার্য",
+      "after": "খুব বেশি অপরিহার্য",
+      "occurrences": 1,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "বৈরিতা বেশী",
+      "after": "বৈরিতা বেশি",
+      "occurrences": 1,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "যত বেশী সরানোর",
+      "after": "যত বেশি সরানোর",
+      "occurrences": 1,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "তত বেশী লাভবান",
+      "after": "তত বেশি লাভবান",
+      "occurrences": 1,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "গঠনের দাবী করা",
+      "after": "গঠনের দাবি করা",
+      "occurrences": 1,
+      "reason": "Correct দাবি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "পঞ্চম দাবী হচ্ছে",
+      "after": "পঞ্চম দাবি হচ্ছে",
+      "occurrences": 1,
+      "reason": "Correct দাবি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "লীগের দাবী আমলে",
+      "after": "লীগের দাবি আমলে",
+      "occurrences": 1,
+      "reason": "Correct দাবি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বাতিলের দাবী করে",
+      "after": "বাতিলের দাবি করে",
+      "occurrences": 1,
+      "reason": "Correct দাবি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "আনার দাবী করা",
+      "after": "আনার দাবি করা",
+      "occurrences": 1,
+      "reason": "Correct দাবি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "আনতে দাবী করা",
+      "after": "আনতে দাবি করা",
+      "occurrences": 1,
+      "reason": "Correct দাবি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "সব বিরোধী দলেই নিপীড়নমূলক",
+      "after": "সব বিরোধী দলই নিপীড়নমূলক",
+      "occurrences": 1,
+      "reason": "Remove stray locative vowel from emphatic subject; publisher corroborates."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "জামায়াতে ইসলাম, জাতীয় পার্টি",
+      "after": "জামায়াতে ইসলামী, জাতীয় পার্টি",
+      "occurrences": 1,
+      "reason": "Restore final vowel in named political party; retain separate ideological uses elsewhere."
+    }
   ]
 }

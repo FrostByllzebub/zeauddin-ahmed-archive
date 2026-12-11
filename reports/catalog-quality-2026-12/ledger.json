@@ -18827,16 +18827,74 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "ঢাকা শহর জেগে উঠে",
+          "after": "ঢাকা শহর জেগে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "খুঁজে পাওয়া যাইনি",
+          "after": "খুঁজে পাওয়া যায়নি",
+          "occurrences": 1,
+          "reason": "Correct impersonal negative verb."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "খেলা বাংলাদেশ প্রায় প্রতিটি লোক",
+          "after": "খেলা বাংলাদেশের প্রায় প্রতিটি লোক",
+          "occurrences": 1,
+          "reason": "Restore missing possessive consonant."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সবচেয়ে বেশী জনপ্রিয়",
+          "after": "সবচেয়ে বেশি জনপ্রিয়",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বাংলাদেশের বেশীরভাগ লোক",
+          "after": "বাংলাদেশের বেশিরভাগ লোক",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি compound."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "মেরাদোনার দেশ",
+          "after": "মারাদোনার দেশ",
+          "occurrences": 1,
+          "reason": "Correct well-attested public footballer first vowel; bdnews24 sport/article1830728.bdnews."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "পছন্দের টীমের জয়ে",
+          "after": "পছন্দের টিমের জয়ে",
+          "occurrences": 1,
+          "reason": "Correct short vowel in borrowed team noun."
+        }
+      ],
+      "unresolved": [
+        "Final paragraph এই আর্জেন্টাইনকে ... মেরাদোনার দেশ: owner asked whether country আর্জেন্টিনাকে intended; preserve referent until confirmed."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T14:11:52.644227+00:00",
+        "paragraphsRead": 7,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read title caption headings and all seven paragraphs, first three in preceding turn and final four now. Seven narrow spelling inflection and verb corrections; preserve historical monetary sports political religious assertions and names transliteration older forms dialect quotations. Original URL empty; exact title-author search no matching publisher. Maradona spelling attested at https://bangla.bdnews24.com/sport/article1830728.bdnews. Country-versus-person referent pending owner; not counted complete."
       }
     },
     {
@@ -18846,19 +18904,200 @@
       "url": "https://zeauddinahmed.com/articles/2022-12-21-bnpir-10-dofa-rajnitir-hisab-nikash",
       "baselineTextSha256": "b009b13f4ed41e7fb5c2a0fe7d925021a3736cebc0e64f090624aad56a4f5c3a",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "ce3907b176f9db25bee5676a8d6dd8952b417a9f76536001d61b9812af8c9616"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "dcc6d5a0f95288a00f670b3692584e409a8efcdfdf46d70501c7451708f20be6"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "dd634ee528de6e3deaa3e2b54208778d21c530ddc29e1f4d4596be9f45c8cd63"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "d09457475a8867acfd564147cb750a90f859e2f3cfc35d7f36eb13a7d88d51f1"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "275532ecfe6f93580359d1a40019e42a104b59bc295212da5c934e3d0ffa9b6c"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "140f99cdb3e9d052b4abe5c278b8d252379d69cebf07329f895a1589ea170f15"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "2c212338a9a36ea9ca3fe71f610e4c66b62acc5645698968dceda38ce454a0e7"
+        }
+      ],
+      "changes": [
+        {
+          "field": "title",
+          "before": "১০ দফা দাবী,",
+          "after": "১০ দফা দাবি,",
+          "occurrences": 1,
+          "reason": "Correct short vowel in দাবি."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "১০ দফা দাবীর উত্থাপন",
+          "after": "১০ দফা দাবির উত্থাপন",
+          "occurrences": 1,
+          "reason": "Correct short vowel in দাবির."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "অনেক বেশী সংঘবদ্ধ",
+          "after": "অনেক বেশি সংঘবদ্ধ",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "চেয়ে বেশী বলা",
+          "after": "চেয়ে বেশি বলা",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "খুব বেশী অপরিহার্য",
+          "after": "খুব বেশি অপরিহার্য",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বৈরিতা বেশী",
+          "after": "বৈরিতা বেশি",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "যত বেশী সরানোর",
+          "after": "যত বেশি সরানোর",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "তত বেশী লাভবান",
+          "after": "তত বেশি লাভবান",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "গঠনের দাবী করা",
+          "after": "গঠনের দাবি করা",
+          "occurrences": 1,
+          "reason": "Correct দাবি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "পঞ্চম দাবী হচ্ছে",
+          "after": "পঞ্চম দাবি হচ্ছে",
+          "occurrences": 1,
+          "reason": "Correct দাবি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "লীগের দাবী আমলে",
+          "after": "লীগের দাবি আমলে",
+          "occurrences": 1,
+          "reason": "Correct দাবি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বাতিলের দাবী করে",
+          "after": "বাতিলের দাবি করে",
+          "occurrences": 1,
+          "reason": "Correct দাবি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "আনার দাবী করা",
+          "after": "আনার দাবি করা",
+          "occurrences": 1,
+          "reason": "Correct দাবি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "আনতে দাবী করা",
+          "after": "আনতে দাবি করা",
+          "occurrences": 1,
+          "reason": "Correct দাবি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সব বিরোধী দলেই নিপীড়নমূলক",
+          "after": "সব বিরোধী দলই নিপীড়নমূলক",
+          "occurrences": 1,
+          "reason": "Remove stray locative vowel from emphatic subject; publisher corroborates."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "জামায়াতে ইসলাম, জাতীয় পার্টি",
+          "after": "জামায়াতে ইসলামী, জাতীয় পার্টি",
+          "occurrences": 1,
+          "reason": "Restore final vowel in named political party; retain separate ideological uses elsewhere."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T14:13:09.425743+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/8291/1671593767",
+        "title": "বিএনপির ১০ দফা দাবি, রাজনীতির হিসাব-নিকাশ",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২১ ডিসেম্বর, ২০২২ ০৯:৩৬",
+        "scope": "Read complete main publisher article through author bio and compared all seven local manuscript paragraphs, normal editorial differences and paragraph splits. Title author online date agree. Publisher corroborates দাবি বেশি and দলই. Preserve all political historical legal claims numbers names quoted airport names and manuscript wording. Printed date unknown. Web retrieval main text visible; direct HTTP not measured."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T14:13:09.425743+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/8291/1671593767",
+        "title": "বিএনপির ১০ দফা দাবি, রাজনীতির হিসাব-নিকাশ",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২১ ডিসেম্বর, ২০২২ ০৯:৩৬",
+        "scope": "Read complete main publisher article through author bio and compared all seven local manuscript paragraphs, normal editorial differences and paragraph splits. Title author online date agree. Publisher corroborates দাবি বেশি and দলই. Preserve all political historical legal claims numbers names quoted airport names and manuscript wording. Printed date unknown. Web retrieval main text visible; direct HTTP not measured."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T14:13:09.425743+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/8291/1671593767",
+        "title": "বিএনপির ১০ দফা দাবি, রাজনীতির হিসাব-নিকাশ",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২১ ডিসেম্বর, ২০২২ ০৯:৩৬",
+        "scope": "Read complete main publisher article through author bio and compared all seven local manuscript paragraphs, normal editorial differences and paragraph splits. Title author online date agree. Publisher corroborates দাবি বেশি and দলই. Preserve all political historical legal claims numbers names quoted airport names and manuscript wording. Printed date unknown. Web retrieval main text visible; direct HTTP not measured."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T14:13:09.901Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "9b0958ae35649a34ba36615e5bfbbb508a0d811f7bb76eef49accb2a1d7fec19",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all seven local paragraphs completely. Read full matching Dainik Bangla main article through author bio, repeating bounded retrieval after initial combined output truncation. Sixteen narrow corrections across title and body only. Preserve apostrophe convention BNP’r, historical political legal assertions numbers names and chronology; quoted airport names unchanged; manuscript variants retained. Identity author and online date verified; printed edition unknown."
+        ]
       }
     },
     {

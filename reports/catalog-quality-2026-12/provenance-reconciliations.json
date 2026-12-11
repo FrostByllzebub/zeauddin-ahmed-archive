@@ -678,6 +678,29 @@
           "directHttpStatus": 403
         }
       }
+    },
+    "2022-12-21-bnpir-10-dofa-rajnitir-hisab-nikash": {
+      "before": {
+        "authorNote": "Exact-title Facebook-profile search for ‘বিএনপির ১০ দফা দাবী, রাজনীতির হিসাব-নিকাশ’ returned no result. The broader search ‘১০ দফা’ surfaced unrelated posts by other accounts and no attributable Bitu column. No matching article body, publication metadata, or original URL was exposed; this record remains unresolved.",
+        "publishedAt": "2022-12-21",
+        "publication": "দৈনিক বাংলা",
+        "section": "মতামত",
+        "originalUrl": "https://www.dainikbangla.com.bd/opinion/8291/1671593767"
+      },
+      "after": {
+        "authorNote": "Fresh audit verified the retained Dainik Bangla publisher URL, headline বিএনপির ১০ দফা দাবি, রাজনীতির হিসাব-নিকাশ, author জিয়াউদ্দীন আহমেদ and online publication 21 December 2022 at 09:36. Read the complete main article through its author bio and compared all seven local manuscript paragraphs, allowing ordinary editorial differences and paragraph splits. The earlier unsuccessful Facebook search remains retained in frozen intake history; it no longer describes publisher availability. Preserve manuscript political and historical claims, names and wording; printed edition date remains unknown."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-11T14:13:09.425743+00:00",
+          "url": "https://www.dainikbangla.com.bd/opinion/8291/1671593767",
+          "title": "বিএনপির ১০ দফা দাবি, রাজনীতির হিসাব-নিকাশ",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "displayDate": "২১ ডিসেম্বর, ২০২২ ০৯:৩৬",
+          "scope": "Read complete main publisher article through author bio and compared all seven local manuscript paragraphs, normal editorial differences and paragraph splits. Title author online date agree. Publisher corroborates দাবি বেশি and দলই. Preserve all political historical legal claims numbers names quoted airport names and manuscript wording. Printed date unknown. Web retrieval main text visible; direct HTTP not measured."
+        }
+      }
     }
   }
 }
