@@ -1,0 +1,300 @@
+{
+  "version": 161,
+  "sourceCommit": "49ded25df49d3f0edf22166d39bac3c6c150a0c5",
+  "githubCommit": "a6a28ab7995fdce428ab693c09e834c1bc97bdc0",
+  "deploymentId": "appgdep_6b1bea0c0c448191bd9d5a88f3a776b2",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T12:19:42.125197+00:00",
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48780988894,
+    "conclusion": "success"
+  },
+  "catalogRevision": "400c024455744678357b56de224c0f220ec6648f9eba944518866857d13c085e",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2023-09-16-abar-dr-yunuske-niye-bibriti": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "ন্যায্যতা প্রতিষ্ঠাতায়",
+        "after": "ন্যায্যতা প্রতিষ্ঠায়",
+        "occurrences": 1,
+        "reason": "Remove stray syllable from প্রতিষ্ঠায়."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "অধিকার ক্ষুণ্ন হলে",
+        "after": "অধিকার ক্ষুণ্ণ হলে",
+        "occurrences": 1,
+        "reason": "Correct consonant cluster in ক্ষুণ্ণ."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "সেই দাবী আইনসম্মত",
+        "after": "সেই দাবি আইনসম্মত",
+        "occurrences": 1,
+        "reason": "Correct vowel in দাবি."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "রিভিউ করার দাবী পূর্বোক্ত",
+        "after": "রিভিউ করার দাবি পূর্বোক্ত",
+        "occurrences": 1,
+        "reason": "Correct vowel in দাবি."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "তাদের দাবী সরাসরি",
+        "after": "তাদের দাবি সরাসরি",
+        "occurrences": 1,
+        "reason": "Correct vowel in দাবি."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "হয়রাণি",
+        "after": "হয়রানি",
+        "occurrences": 1,
+        "reason": "Correct consonant in হয়রানি."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "অধিকার ক্ষুণ্ন হবে",
+        "after": "অধিকার ক্ষুণ্ণ হবে",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "মুহাম্মদ ইউনুসকে",
+        "after": "মুহাম্মদ ইউনূসকে",
+        "occurrences": 2,
+        "reason": "Match the verified public name and publisher spelling."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "ড. ইউনুসের সাথে",
+        "after": "ড. ইউনূসের সাথে",
+        "occurrences": 1,
+        "reason": "Match the verified public name and publisher spelling."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "বিতর্কের ঝড় উঠে",
+        "after": "বিতর্কের ঝড় ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "দায়ে আসামী হতে",
+        "after": "দায়ে আসামি হতে",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      }
+    ],
+    "2023-09-09-amader-ki-dorjigiri-korei-jibondharon": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "বাংলাদেশী টাকায়",
+        "after": "বাংলাদেশি টাকায়",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "বাঙ্গালী জাতির",
+        "after": "বাঙালি জাতির",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "টাকশালে আমার",
+        "after": "টাঁকশালে আমার",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "বাঙ্গালী সমাজে",
+        "after": "বাঙালি সমাজে",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "আরও কিছু বাঙ্গালী দেশে",
+        "after": "আরও কিছু বাঙালি দেশে",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "তারা বাঙ্গালী হলেও",
+        "after": "তারা বাঙালি হলেও",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "দলীয় আনুগত্য ভিত্তিতে",
+        "after": "দলীয় আনুগত্যের ভিত্তিতে",
+        "occurrences": 1,
+        "reason": "Restore missing possessive ending before ভিত্তিতে."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 4,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "বাঙ্গালী মুসলমান",
+        "after": "বাঙালি মুসলমান",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "আখ্যা দিয়ে দেশছাড় করেছে",
+        "after": "আখ্যা দিয়ে দেশছাড়া করেছে",
+        "occurrences": 1,
+        "reason": "Restore missing final vowel in দেশছাড়া করা."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "এস সোমনাথের দাবী",
+        "after": "এস সোমনাথের দাবি",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "চাকুরিজীবনে",
+        "after": "চাকরিজীবনে",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "খুশী",
+        "after": "খুশি",
+        "occurrences": 2,
+        "reason": "Correct spelling without changing meaning."
+      }
+    ],
+    "2023-08-26-american-rashtrduter-indemnity": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "ব্যক্তি কূটনৈতিক নয়",
+        "after": "ব্যক্তি কূটনীতিক নয়",
+        "occurrences": 1,
+        "reason": "Use person noun কূটনীতিক rather than adjective কূটনৈতিক."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "সব দেশের কূটনৈতিকরা",
+        "after": "সব দেশের কূটনীতিকরা",
+        "occurrences": 1,
+        "reason": "Use diplomat person noun."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "উন্নয়নের গতি স্লথ হবে",
+        "after": "উন্নয়নের গতি শ্লথ হবে",
+        "occurrences": 1,
+        "reason": "Correct শ্লথ meaning slow, verified in dictionary."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "একজন জাত কূটনৈতিক শত্রুর",
+        "after": "একজন জাত কূটনীতিক শত্রুর",
+        "occurrences": 1,
+        "reason": "Use diplomat person noun."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "বিদেশি কূটনৈতিকদের",
+        "after": "বিদেশি কূটনীতিকদের",
+        "occurrences": 2,
+        "reason": "Use diplomat person noun."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "অভ্যস্ত হয়ে উঠে",
+        "after": "অভ্যস্ত হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "মুরব্বী হয়ে",
+        "after": "মুরব্বি হয়ে",
+        "occurrences": 1,
+        "reason": "Correct spelling without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "বিএনপি’র চেহারাও পরিবর্তন এনেছে",
+        "after": "বিএনপি’র চেহারায়ও পরিবর্তন এনেছে",
+        "occurrences": 1,
+        "reason": "Restore locative case ending in পরিবর্তন আনা construction."
+      }
+    ]
+  },
+  "correctedOccurrences": 39,
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, search, feed and anonymous private endpoint denial passed. All 33 exact correction rules / 39 occurrences verified on public custom domain after confirming expected revision.",
+  "liveSeoEvidence": "live-checkpoint-161.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 131,
+    "corrected": 87,
+    "reviewedParagraphs": 1142,
+    "remaining": 369,
+    "tracks": {
+      "identity": {
+        "verified": 72,
+        "remaining": 428
+      },
+      "datesAndProvenance": {
+        "verified": 73,
+        "remaining": 427
+      },
+      "sourceAvailability": {
+        "verified": 107,
+        "remaining": 393
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 0,
+    "complete": false
+  },
+  "provenanceReconciliations": {
+    "record": "provenance-reconciliations.json",
+    "updatedArticles": [
+      "2023-09-09-amader-ki-dorjigiri-korei-jibondharon"
+    ],
+    "primaryDatesUnchanged": true,
+    "sourceHistoryPreserved": true
+  },
+  "validationHistory": "Initial build rejected overly broad reverse matching of দাবি in column 144; second rejected broad বাঙালি reverse matching in column 145. Narrowed only correction contexts, keeping all expected counts and exact drift protections. Verified forward and reverse counts for every new rule, then full build passed. No validation weakened.",
+  "provenance": "Dainik Bangla metadata and main article bodies support September 16 and September 9 identities/dates; manuscript versus publisher editorial differences retained. September 2 source currently generic Sangbad category; apparent missing সময় awaits owner confirmation, not counted complete. August 26 publisher request currently 403 and web-tool error; historical source evidence retained without claiming fresh identity/date verification."
+}
