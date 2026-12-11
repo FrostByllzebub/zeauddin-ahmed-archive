@@ -28,7 +28,9 @@ for(const a of articles){
   reviewed++;paragraphs+=fields.length;
  }
 }
-const summary={articles:articles.length,retainedBaselineRecords:ledger.records.length,consolidated:Object.keys(consolidatedArticles).length,freshlyProofread:reviewed,corrected,reviewedParagraphs:paragraphs,remaining:articles.length-reviewed,complete:reviewed===articles.length&&activeRows.every((r:any)=>['verified','verified-with-documented-unknowns'].includes(r.identity)&&['verified','verified-with-documented-unknowns'].includes(r.datesAndProvenance)&&r.seo==='verified')};
+const verified=(status:string)=>['verified','verified-with-documented-unknowns'].includes(status);
+const tracks=Object.fromEntries(['identity','datesAndProvenance','sourceAvailability','seo'].map(track=>[track,{verified:activeRows.filter((r:any)=>verified(r[track])).length,remaining:activeRows.filter((r:any)=>!verified(r[track])).length}]));
+const summary={articles:articles.length,retainedBaselineRecords:ledger.records.length,consolidated:Object.keys(consolidatedArticles).length,freshlyProofread:reviewed,corrected,reviewedParagraphs:paragraphs,remaining:articles.length-reviewed,tracks,complete:reviewed===articles.length&&Object.values(tracks).every(track=>track.remaining===0)};
 fs.writeFileSync(directory+'/progress.json',JSON.stringify(summary,null,2)+'\n');
 console.log(JSON.stringify(summary));
 if(process.argv.includes('--require-complete'))assert(summary.complete,'Audit has required work remaining');

@@ -62,3 +62,9 @@ The admin shell now has its own canonical URL and explicit noindex/nofollow; rob
 Version 128 (source `7a443f0d7447203f79b9ff188631ba6b2e4dbb8a`) published on 2026-12-11. All 61 tests, type checking and 505 rendered canonical routes passed. `live-checkpoint-128.json` checks all 500 live article pages and reports zero technical failures or missing sitemap members. The lightweight search, bounded requests and fallback, filter reset, 102 substantive description replacements, generic-image schema policy, safe structured-data serialization and admin noindex are deployed. No private records were exposed by these changes.
 
 Owner confirmed changing “হারামও হাল হয়” to “হারামও হালাল হয়” in the 22 August 2026 article; the exact spelling correction is recorded in `corrections.json`. It is included in the following release. Fresh proofreading remains incomplete; see `progress.json`, not the historical review totals.
+
+## Audit checkpoint after release 130
+
+The working ledger reports identity, dates/provenance, source availability and technical SEO separately. Completion now requires every track, including source availability, as well as a fresh complete paragraph-level read of every canonical article. A preserved publisher capture can support historical identity/date evidence without proving current network availability. Temporary tool errors and timeouts are not labeled as publisher deletion or access blocking.
+
+`reconsidered-corrections.json` preserves withdrawn editorial decisions. The apostrophe removal in the 12 July 2026 article is withdrawn: the mark can indicate an omitted letter, so restoration retains the original punctuation instead of treating an accepted older convention as an error. New copy edits remain exact-source guarded in `corrections.json`.

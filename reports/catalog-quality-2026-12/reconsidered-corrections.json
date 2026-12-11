@@ -1,0 +1,19 @@
+[
+  {
+    "slug": "2026-07-12-janaja-ek-monche-utshob-onno-monche",
+    "withdrawnAt": "2026-12-11T08:19:41.989841+00:00",
+    "previousCorrection": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "আড়াইশ’তম",
+        "after": "আড়াইশতম",
+        "occurrences": 1,
+        "reason": "Remove stray apostrophe inside the ordinal; numerical meaning unchanged."
+      }
+    ],
+    "decision": "Restore original আড়াইশ’তম. Apostrophe may mark omitted ত in শত; deletion was not a definite punctuation error and is outside strict correction-only scope.",
+    "reference": "https://sattacademy.com/guide/বিরামচিহ্ন-85994",
+    "originalRemovedInVersion": 129,
+    "persistedInVersion": 130
+  }
+]

@@ -1941,7 +1941,7 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "reviewed-corrected",
+      "proofreading": "reviewed-no-change",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -1962,7 +1962,7 @@
         },
         {
           "field": "body.0.paragraphs.4",
-          "sha256": "fb7783922a05fdcb781a3787b9841c3c841b661578aee533c456b56327494421"
+          "sha256": "1b45c0ce624cb0d9440e131fc48d46d5e89f508b60030439d433e32619fd986f"
         },
         {
           "field": "body.0.paragraphs.5",
@@ -1977,15 +1977,7 @@
           "sha256": "aa6e2493bdd214f3867ce12c8236615bcc19ce9ae5e9f028d5eef02ae7b7b182"
         }
       ],
-      "changes": [
-        {
-          "field": "body.0.paragraphs.4",
-          "before": "আড়াইশ’তম",
-          "after": "আড়াইশতম",
-          "occurrences": 1,
-          "reason": "Remove stray apostrophe inside the ordinal; numerical meaning unchanged."
-        }
-      ],
+      "changes": [],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
@@ -1994,7 +1986,7 @@
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
       },
       "proofreadingEvidence": {
-        "reviewedAt": "2026-12-11T08:11:14.441Z",
+        "reviewedAt": "2026-12-11T08:19:42.357Z",
         "titleAndCaptionReviewed": true,
         "titleSha256": "c19f879f1b3040571911def10b931fbb0acb6ef42cb6868bb0c3761bae756676",
         "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
@@ -2005,7 +1997,7 @@
           }
         ],
         "notes": [
-          "Read title, illustration caption and all eight paragraphs. Removed stray apostrophe within আড়াইশতম only. Preserved transliteration variants, proper names, dates, quotations and all political/historical claims."
+          "Read all eight paragraphs, title and caption. Rechecked ordinal apostrophe against elision usage; restored original আড়াইশ’তম because removing it was modernization rather than a definite correction. Preserved other wording and all claims."
         ]
       }
     },
@@ -2336,12 +2328,49 @@
       "url": "https://zeauddinahmed.com/articles/2026-06-09-islami-bank-niye-rajnoitik-tanaporen-keno",
       "baselineTextSha256": "4bd4bf1ff527be4a17c6cadead27394937e5bdfe068c1efaa823f4b497835184",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-no-change",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "2dccd84156da5e818b88bd5360258af77a83de4a1b44a2ea51ab50e9bd59511b"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "7dd1d978e9f9a14ae8d4a30b79427058d10e2f389418815796f917583fc694c0"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "9cdcd9300adcbe62236f9e3c3ce6c84f15fabd5b8c35d22e4bec21c94313c016"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "b6da49646d0cb121db67eb56ab959560b6f58e3d97ba1781926d3b785c4abd55"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "f71ff40f522c7f2fc1ccf2bea0742f4617b0c23c8e3b8d5bc1e9d99096f7e040"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "29d7b721073cc1e1fad0881e186bad2f45b703ff6e5f63ccc003faca9c1e3b04"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "6ef14883c75c9352b4bd021e28dec3006d7b7cf46cbecf7a849fb80f4afd2036"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "6a2a9f83ab5051b07c274e7dab33bbd027ce781fc8e19379c3fd1eb5d3430dd3"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "ff01dba385508fe8bf4b2d03989293482a9957de94c7bd5b565cbf0f643676c5"
+        }
+      ],
       "changes": [],
       "unresolved": [],
       "seoEvidence": {
@@ -2349,6 +2378,34 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:17:20.895Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "55e4477599fdd5b9183a55d57d658097d768ed4fbbd24a26d42cb1607351f219",
+        "captionSha256": "ede83c23fd1363b03c68805fb0ce42958666581503f83bb6eda8783ceaea686e",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, illustration caption and all nine paragraphs. Checked quoted speech, bank terminology and punctuation. No definite spelling/punctuation correction. Preserved names, percentages, attribution and all financial/political claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T08:21:33.238862+00:00",
+        "method": "Publisher page opened; article headline, author, online প্রকাশ header and identifiable beginning inspected.",
+        "url": "https://www.chaarcha.com/thoughts/ch1sqljwbi3q",
+        "publisherTitle": "ইসলামী ব্যাংক নিয়ে রাজনৈতিক টানাপোড়েন কেন?",
+        "publisherDateLabel": "০৯ জুন ২০২৬, ১৯:৩১",
+        "catalogDate": "2026-06-09",
+        "publication": "চরচা",
+        "unknowns": [
+          "Print date not independently verified or inferred."
+        ],
+        "scope": "Online identity and publication day. Publisher editing may differ from owner manuscript; no substantive changes adopted."
       }
     },
     {
@@ -2361,16 +2418,68 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "14a99d23368da02bdefb21d551d3b26523ffff51a24fee909d8938da56fd051c"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "d9f17d71674068c6fd3e2599f1ff419135fbd4be60a6ecda94e84398eb1d7287"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "c78b882c416695935d8dfa83f479385eaaa8df3c4020603359c9a32e66adf1c2"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "6b1c8ef50f2391d0d934ed6ba7b3016f2287620f4c9ff8ad925ade5b961e1cd9"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "6c26a5601562cafde40ad55021e1680b8cfb305018b15928c14ae29f45a5c207"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "d7d6df06929000dd2273d00e370251470c768bfe4e1743143fbbde9c5e1d4725"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "709b963779dfbdece23fb37c7a5b4cb1583aafd8191f8d2db91c1778b220b5b5"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "শাস্তির দিতে",
+          "after": "শাস্তি দিতে",
+          "occurrences": 1,
+          "reason": "Remove stray final র before দিতে; typographical error, no substantive wording change."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:17:44.950Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "28d1fb22ae2bef105156b83f8283fe9f4c2155e649482c142131c49b308fb5f1",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, illustration caption and all seven paragraphs. Removed stray র in শাস্তির দিতে only. Preserved quotations, religious/legal claims, numbers, proper names and all substantive wording."
+        ]
       }
     },
     {
@@ -2380,12 +2489,45 @@
       "url": "https://zeauddinahmed.com/articles/2026-05-23-honor-killing-sobhyotar-ondhokar-mukh",
       "baselineTextSha256": "2aa516c64a91949c590ed3c4a987276c80bd9e70ea4c80a70062f355a98b19b0",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-no-change",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "005ec57a50baa068e18895a3801dfa2ee26b4e3c55001a8f9527e37664b06e59"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "832f94ef79c1f270d1dcec97a4342ff7b4f82de799563865ea4771eb11a8982b"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "cedf83e9fad23c1ec90bb2197f036c5e51178b310e08d55e6990b029ca113ffd"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "4bdbfc8817ca7f04905f1de2cfd62604635948e3655797e46572f7ed2eb76a08"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "7b3335fa10c30e6e8ccfba6d1d661330e00af4e8b516cf537a1dc86fa61782ef"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "cb6394d2563d242e8ae58538f00b45d1ca1520b639fd9744b513bc5d9e7ec4e5"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "28258fa2b8f107afb50aae79ef25fd245dd998f705629c24148829600e5c8405"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "33cce491ac36918a89b3c7183b16c20ac8938ec3cc31b6ef16d9b66a54119a92"
+        }
+      ],
       "changes": [],
       "unresolved": [],
       "seoEvidence": {
@@ -2393,6 +2535,34 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:18:22.788Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "bf936d05e814219038b6f1816d95d2e99b65121e7e0411a251dae89a18535219",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, illustration caption and all eight paragraphs. Checked names, quotation punctuation and accepted older spellings. Preserved কুদ্দুছ/কুদ্দুস source variants and সংগঠিত, which can mean organized; no inferred factual or word-choice rewriting. No definite spelling/punctuation correction."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T08:21:33.238878+00:00",
+        "method": "Publisher page opened; article headline, author, online প্রকাশ header and identifiable beginning inspected.",
+        "url": "https://sangbad.net/news/5986/",
+        "publisherTitle": "অনার কিলিং: সভ্যতার অন্ধকার মুখ",
+        "publisherDateLabel": "২৩ মে ২০২৬, ০৮:২৭ পিএম",
+        "catalogDate": "2026-05-23",
+        "publication": "সংবাদ",
+        "unknowns": [
+          "Print date not independently verified or inferred."
+        ],
+        "scope": "Online identity and publication day. Publisher editing may differ from owner manuscript; no substantive changes adopted."
       }
     },
     {
@@ -2405,9 +2575,34 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "87612b7f6b75f077ad9418111ff1a0d94ee0ec54b7bc0eb043ee8415a4d95a12"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "0c0466e49ac743dfd8de7ad440ee8d8a241a24fa76e79830c4141f125aaab8e7"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "8a6063ee640d2b8dcdaa3a6f4216889d03ba6fcaac3e79ad44fe8d5e79d957fd"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "1a7a43bca52ca3d1009a63643bb00406bb2a83dc7cd33526096f69ebad03bde8"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "c0b9ef03bccac6aa3b75b74d2eed04db8a14800951b82115aac49476a932a72c"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "46ceaed3fbf34dee7952dc8df87a248ae909dd276374875cf555bf9750e102f1"
+        }
+      ],
       "changes": [],
       "unresolved": [],
       "seoEvidence": {
@@ -2415,6 +2610,21 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:18:23.332Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "c10aab182c37be2e8fcbf878c9f144d93df37a72ba7268ce5e6f18e2c0f6e3c6",
+        "captionSha256": "ede83c23fd1363b03c68805fb0ce42958666581503f83bb6eda8783ceaea686e",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, illustration caption and all six paragraphs. Preserved accepted ঈদ/ইদ, কুরবানি and রফতানি/রপ্তানি variants, numbers, religious terms and claims. No definite spelling/punctuation correction."
+        ]
       }
     },
     {
@@ -2424,19 +2634,84 @@
       "url": "https://zeauddinahmed.com/articles/2026-05-16-shishuder-nirapotta-kothay",
       "baselineTextSha256": "5c7e99a1f76c7f0cf042e648a27779b14b82d2eef748c71092e4e67feedd8e83",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "b885f8d4b9885b829c1de6b5fd1f05dfba29bbae9f9d1f60d7b2f51989c26dbb"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "9327c829a83b0a567ac22c3628e629ee449b717a28723b12916c49df6d72adeb"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "aed3a623fa6fd3f17e80d50f5c56ceb80d5c3c53b45a544678971a03899a1ffe"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "0731f5f6046ba1da50f7e2337874936a674e11801be0182bf72bbfa1a47543f9"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "bbcae1ef3516a7f3d97c81304db3a21b55e5df252fdc8c83372aa0814f9c64c2"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "4f42e34cf7aaef989d8fe1df1e57e4aefda8f13465c4fd4bb994a102a0820e3f"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "693670f63f26e16dafdf48baff2bcc3ecc6ba6b7b8053464c1fb8ef609a3b907"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "শুধু কী মাদ্রাসার শিক্ষক?",
+          "after": "শুধু কি মাদ্রাসার শিক্ষক?",
+          "occurrences": 1,
+          "reason": "Use yes/no interrogative particle কি, rather than the pronoun কী; spelling correction, wording and meaning unchanged."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:18:51.276Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ec24bea622c5e2ed1ac2daee580b6425e367c81cf02ab7f07596e7e927d8a19f",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, illustration caption and all seven paragraphs. Corrected কী to কি in a yes/no question only. Preserved accepted older spellings, religious terms, quotations, names, quantities and claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T08:21:33.238881+00:00",
+        "method": "Publisher page opened; article headline, author, online প্রকাশ header and identifiable beginning inspected.",
+        "url": "https://sangbad.net/news/5271/",
+        "publisherTitle": "শিশুদের নিরাপত্তা কোথায়",
+        "publisherDateLabel": "১৬ মে ২০২৬, ০৫:৫৯ পিএম",
+        "catalogDate": "2026-05-16",
+        "publication": "সংবাদ",
+        "unknowns": [
+          "Print date not independently verified or inferred."
+        ],
+        "scope": "Online identity and publication day. Publisher editing may differ from owner manuscript; no substantive changes adopted."
       }
     },
     {
@@ -2446,12 +2721,49 @@
       "url": "https://zeauddinahmed.com/articles/2026-05-10-juktorashtrer-shonge-shulko-chukti-tara-nirob-keno",
       "baselineTextSha256": "9af6f69be070ebeb289a42770ab3daf59c5f18120b0293e1a56434dc1776ff4d",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-no-change",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "150e905f86608ca04bfa43bf9266a8a8985d6ee68e51ec2862d663c89364ea5a"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "7b379e64b0c330d98aae6f1fecafa9e9258453660869394be4b5414d0a359842"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "61d4735c30fc0677e58cc80bf6362440ff73b777fb686534026997bba36c7018"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "8f92295e129485d4a9187af259e6124c044b0ad118c0d80ce13d5f5747314dfe"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "57ecb412f1c06944ef29494adb1dd033300c784656b4f584136c4102c097df2c"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "09bc20fad48e72c491fa565cf7e02b37aada859c6eb35811697bb01e0d898358"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "0bd13ed26d8ec93b6dc41a92ee449d6ee5f1d1cb404f5e62d925a678af22b4d5"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "f56c0a78d5604bdda6e7202a2936bb64a85eeb77c95cf23a3be2f6225a7e4d0d"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "390c28a3a845f031d45029dd1557884109c6dde684c516090617fdfd6ec65a55"
+        }
+      ],
       "changes": [],
       "unresolved": [],
       "seoEvidence": {
@@ -2459,6 +2771,34 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:19:01.184Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "1d07e51b7c0170e01b9e601fb8e796bf42e6bc20ffff4e396f6813af94a6a995",
+        "captionSha256": "ede83c23fd1363b03c68805fb0ce42958666581503f83bb6eda8783ceaea686e",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, illustration caption and all nine paragraphs. Checked question particles, quotations, transliterations and punctuation. Preserved dialect quotation verbatim, book-title wording, historical names and all claims. No definite spelling/punctuation correction."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T08:21:33.238884+00:00",
+        "method": "Publisher page opened; article headline, author, online প্রকাশ header and identifiable beginning inspected.",
+        "url": "https://www.chaarcha.com/thoughts/chwemhab79uq",
+        "publisherTitle": "যুক্তরাষ্ট্রের সঙ্গে শুল্ক চুক্তি: তারা নীরব কেন?",
+        "publisherDateLabel": "১০ মে ২০২৬, ১৮:২৯",
+        "catalogDate": "2026-05-10",
+        "publication": "চরচা",
+        "unknowns": [
+          "Print date not independently verified or inferred."
+        ],
+        "scope": "Online identity and publication day. Publisher editing may differ from owner manuscript; no substantive changes adopted."
       }
     },
     {
@@ -2468,12 +2808,41 @@
       "url": "https://zeauddinahmed.com/articles/2026-05-09-shongbidhan-shongshodhoner-rajniti",
       "baselineTextSha256": "383a543058e7c499e4998858fd3d7e8c4e8bdfc6077c01819cc2c54a28dc5457",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-no-change",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "483bd062630f1fd45a360dc519e7c977d01c241f5fa50edab7c6b1b6943af0e0"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "1277d478d1805e69633d32af00c85fa0fc7ca1ebf757a83fa936ae4e5ac73bac"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "11ca6e8751ec921b71142f7664da8de47ba7fb90e486fb8513b6465b2b07a658"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "dc88477b143ac7b8c7076d972adf3b448750602cda548a020e0c0a62a71a984b"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "506f5f15e7c85b7025e4940a591db3762bd5ad1c8a35b04d5f7b7beedceac84d"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "ce2daea1037bb89b02069a5221fd2469565049281230589713c6983f1e36e837"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "9da389c0a30f25d86d4d47606fb52892aefc6cd86d428ed61df2f4bed9dfdb30"
+        }
+      ],
       "changes": [],
       "unresolved": [],
       "seoEvidence": {
@@ -2481,6 +2850,34 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:19:42.718Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "b96589d868a90997c475db5feab6d867eece0528fd62c4b4a9e4f545b3668418",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all seven paragraphs. Preserved intentional numeric elision ১শ’টি, quotations, names and constitutional claims. No definite spelling/punctuation correction."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T08:21:33.238886+00:00",
+        "method": "Publisher page opened; article headline, author, online প্রকাশ header and identifiable beginning inspected.",
+        "url": "https://sangbad.net/news/4472/",
+        "publisherTitle": "সংবিধান সংশোধনের রাজনীতি",
+        "publisherDateLabel": "৯ মে ২০২৬, ০৭:২৭ পিএম",
+        "catalogDate": "2026-05-09",
+        "publication": "সংবাদ",
+        "unknowns": [
+          "Print date not independently verified or inferred."
+        ],
+        "scope": "Online identity and publication day. Publisher editing may differ from owner manuscript; no substantive changes adopted."
       }
     },
     {
@@ -2490,19 +2887,88 @@
       "url": "https://zeauddinahmed.com/articles/2026-05-02-unnoyonshiler-pothe-biroti-siddhanter-pechoner-proshno",
       "baselineTextSha256": "d5a6e774fa82e8fc47a82426ddf6b6b4d237b1039197205fe4832f6dff4dcd40",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "0d4cad1b03709574b17124857ea80b39e8751d8e95a21002568f053df9680d9f"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "1ef185064d786a5a2720f38f66860a030a75771d7eb2ac61f7728239cd36ff5a"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "f7a6c787874bc521fc2485fe6902f59594bc99639a1a6b21ef591336adccd5f4"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "154eb450ca84af535fb3f3dbf3592cfbe1965094849526af4932c072fe6f7d4c"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "0b838f22a001b01e5c2c39b599046bffb7c7bc9cabee4a3a940d2efbb8fa7fef"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "5dfb6e021c947f6c32c024336ca193cec5426cc3cd87849beca6ce1e81f6e727"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "ac3642af59b1691f041f89eef746107052b811dd28b134f9df9f405e8292b7b4"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "222499f90a37236343dc97f90550ff2637606d6d673b7ba3a01356bef4d25fea"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "২০০৮ সনে থেকে",
+          "after": "২০০৮ সন থেকে",
+          "occurrences": 1,
+          "reason": "Remove stray vowel sign before থেকে; preserve year and wording."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:20:09.462Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "420e411d15fadf89506a392d853532525ca0f5909a83abc2f8b5b8a868f9c290",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, illustration caption and all eight paragraphs. Removed the extra vowel sign in ২০০৮ সনে থেকে only. Preserved year, quotations, proper names, statistics and all policy claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T08:21:33.238888+00:00",
+        "method": "Publisher page opened; article headline, author, online প্রকাশ header and identifiable beginning inspected.",
+        "url": "https://sangbad.net/news/3773/",
+        "publisherTitle": "উন্নয়নশীলের পথে বিরতি: সিদ্ধান্তের পেছনের প্রশ্ন",
+        "publisherDateLabel": "২ মে ২০২৬, ০৬:২৬ পিএম",
+        "catalogDate": "2026-05-02",
+        "publication": "সংবাদ",
+        "unknowns": [
+          "Print date not independently verified or inferred."
+        ],
+        "scope": "Online identity and publication day. Publisher editing may differ from owner manuscript; no substantive changes adopted."
       }
     },
     {

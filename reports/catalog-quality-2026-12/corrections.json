@@ -62,13 +62,31 @@
       "reason": "আহূত means summoned/invited; আহুত means offered in sacrifice. Correct contextual spelling of convened meeting."
     }
   ],
-  "2026-07-12-janaja-ek-monche-utshob-onno-monche": [
+  "2026-06-06-shastir-prodorshon-noy-bichar-nishchito-hok": [
     {
-      "field": "body.0.paragraphs.4",
-      "before": "আড়াইশ’তম",
-      "after": "আড়াইশতম",
+      "field": "body.0.paragraphs.1",
+      "before": "শাস্তির দিতে",
+      "after": "শাস্তি দিতে",
       "occurrences": 1,
-      "reason": "Remove stray apostrophe inside the ordinal; numerical meaning unchanged."
+      "reason": "Remove stray final র before দিতে; typographical error, no substantive wording change."
+    }
+  ],
+  "2026-05-16-shishuder-nirapotta-kothay": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "শুধু কী মাদ্রাসার শিক্ষক?",
+      "after": "শুধু কি মাদ্রাসার শিক্ষক?",
+      "occurrences": 1,
+      "reason": "Use yes/no interrogative particle কি, rather than the pronoun কী; spelling correction, wording and meaning unchanged."
+    }
+  ],
+  "2026-05-02-unnoyonshiler-pothe-biroti-siddhanter-pechoner-proshno": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "২০০৮ সনে থেকে",
+      "after": "২০০৮ সন থেকে",
+      "occurrences": 1,
+      "reason": "Remove stray vowel sign before থেকে; preserve year and wording."
     }
   ]
 }

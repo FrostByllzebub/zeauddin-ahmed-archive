@@ -2,9 +2,27 @@
   "articles": 500,
   "retainedBaselineRecords": 501,
   "consolidated": 1,
-  "freshlyProofread": 33,
-  "corrected": 5,
-  "reviewedParagraphs": 238,
-  "remaining": 467,
+  "freshlyProofread": 41,
+  "corrected": 7,
+  "reviewedParagraphs": 299,
+  "remaining": 459,
+  "tracks": {
+    "identity": {
+      "verified": 16,
+      "remaining": 484
+    },
+    "datesAndProvenance": {
+      "verified": 16,
+      "remaining": 484
+    },
+    "sourceAvailability": {
+      "verified": 10,
+      "remaining": 490
+    },
+    "seo": {
+      "verified": 500,
+      "remaining": 0
+    }
+  },
   "complete": false
 }
