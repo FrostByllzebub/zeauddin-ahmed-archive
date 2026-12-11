@@ -752,5 +752,60 @@
       "occurrences": 1,
       "reason": "Restore missing locative vowel sign before বড়; preserve comparison and claim."
     }
+  ],
+  "2025-05-28-paribarik-shohingshota-protirodhe-druto-bebostha-nin": [
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "পাকিস্তান নিয়ে সামিয়াকে হত্যা করে",
+      "after": "পাকিস্তানে নিয়ে সামিয়াকে হত্যা করে",
+      "occurrences": 1,
+      "reason": "Restore missing locative vowel sign before নিয়ে; preserve the reported claim."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "শুধু কী ক্ষমতার লড়াই!",
+      "after": "শুধু কি ক্ষমতার লড়াই!",
+      "occurrences": 1,
+      "reason": "Use interrogative particle কি in rhetorical yes/no question."
+    }
+  ],
+  "2025-05-17-rohingya-der-prottaborton-adou-hobe-kina-shondeho": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "হচ্ছে না।তুরস্কসহ",
+      "after": "হচ্ছে না। তুরস্কসহ",
+      "occurrences": 1,
+      "reason": "Restore missing space after sentence-ending punctuation."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "আরাকান মিয়ানমার থাকে আলাদা",
+      "after": "আরাকান মিয়ানমার থেকে আলাদা",
+      "occurrences": 1,
+      "reason": "Correct mistyped postposition থেকে; retain the hypothetical political statement."
+    }
+  ],
+  "2025-05-09-ontorborti-shorkar-shongskare-drishtanto-sthapon-na-korle-ar-hobe-na": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "ফর্মুলায় শুরু হলো তত্ত্বাবধায়ক সরকারের জন্য গণআন্দোলন শুরু হলে",
+      "after": "ফর্মুলায় তত্ত্বাবধায়ক সরকারের জন্য গণআন্দোলন শুরু হলে",
+      "occurrences": 1,
+      "reason": "Remove duplicated start phrase; matching publisher construction confirms."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "খেসারত দিয়ে হয় ক্ষমতা হারিয়ে",
+      "after": "খেসারত দিতে হয় ক্ষমতা হারিয়ে",
+      "occurrences": 1,
+      "reason": "Correct verb typo before হয়."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "ব্যক্তিপূজা ওঠে যাবে",
+      "after": "ব্যক্তিপূজা উঠে যাবে",
+      "occurrences": 1,
+      "reason": "Correct conjunctive vowel before যাবে."
+    }
   ]
 }

@@ -7677,19 +7677,113 @@
       "url": "https://zeauddinahmed.com/articles/2025-05-28-paribarik-shohingshota-protirodhe-druto-bebostha-nin",
       "baselineTextSha256": "90e6d759c0cd959b891e9652afd1498fc8ed61b3fdde625ae9e1e6f50670f3ee",
       "paragraphCount": 11,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "998c829b898ecd7209f59a07916c657722017f4608e12ccc35c270ec8b7618cb"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "73e0581e9dfc9a9558201e15e2165eb4dad845c6f672b8f0679a053975e9d4e7"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "8bb9ce8010776879eeca4ae95c030173ad8460c9c5faa9b2ef4b24977a61426e"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "5fad7e0e4c7c4794e7f4e541aa51dbe26233919db2eb01589600658e5574d378"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "50dbda8e8a49b1e656f8fbea1787ff5b5ddab4d25794bdeaa258bafba98bf422"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "547d2008f9ef084379f977f540029040e321a753a7e17b087a4b011721c97fcf"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "b327cb7a199c18a2ac234f46567489c408c83cd56ba51c618495ce65c064ddab"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "fca06071308b21acb3b727f3f688ed3592fd6f7f3935c8f083e64eb1048fe10a"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "2f6a1647aba0969502d875a2cf10471bbbca289c6f9e274615ab8876d2b807a4"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "d05002dcd378634ae5efb8af44ba8589c20e2012bf55920bc6a4e29ef53f31cc"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "6bd3575a30e0af2e4422dcd3d45183cecb3b304b2c76c985d69cfa1cd9c77f20"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "পাকিস্তান নিয়ে সামিয়াকে হত্যা করে",
+          "after": "পাকিস্তানে নিয়ে সামিয়াকে হত্যা করে",
+          "occurrences": 1,
+          "reason": "Restore missing locative vowel sign before নিয়ে; preserve the reported claim."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "শুধু কী ক্ষমতার লড়াই!",
+          "after": "শুধু কি ক্ষমতার লড়াই!",
+          "occurrences": 1,
+          "reason": "Use interrogative particle কি in rhetorical yes/no question."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:58:45.155Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "adb0ff11c5ee1bf097de50232a15d9385a0d538a4fce5755a90fcdfa23bb84d6",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eleven paragraphs. Corrected missing locative vowel and interrogative particle only. Retained names, quotations, historical accounts and all factual claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T09:59:01.308668+00:00",
+        "url": "https://viewsbangladesh.com/bn/take-swift-action-to-prevent-domestic-violence/",
+        "method": "Fresh full publisher page read; matching title, author and distinctive body. Publisher edits retained separately.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "পারিবারিক সহিংসতা প্রতিরোধে দ্রুত ব্যবস্থা নিন",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-05-28T08:58:14.702Z",
+        "catalogDate": "2025-05-28",
+        "unknowns": [
+          "Printed edition date not independently established."
+        ],
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:59:01.308683+00:00",
+        "url": "https://viewsbangladesh.com/bn/take-swift-action-to-prevent-domestic-violence/",
+        "outcome": "Live full matching article with title, byline and timestamp."
       }
     },
     {
@@ -7702,16 +7796,93 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "22e6b5a35d9d6f03e9114a75fdb1d15b576b1645d41f661b752b76b821f17598"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "ba4652fd009d448ac3c3c046d657be0747c6620ec5af378ffe99be1eb2e09507"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "7554a863490a58a37ad90fed3fabc91c5e3e28d8037108b44032df79b927ab6c"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "bdd83c0a8b355194a407011461cb5d5815835dd71e6b37aa7dc9929af7e3c448"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "e5c5c305b78314a05c1fd4e8509cb8c62827888c5bda054079385a60902c9384"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "0962ce8c45883bbe0b9f289e5dcbea1016d6be6f5eadffb92e36c9b4b48d32a9"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "94a00960505370ad728f75e3351972e1399b4fc18db5ce6bf4071a2e086396b3"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "8a7d2e4cf311751c42fa154c54612b15e0d343c0090db71c461126e6b3a83025"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "হচ্ছে না।তুরস্কসহ",
+          "after": "হচ্ছে না। তুরস্কসহ",
+          "occurrences": 1,
+          "reason": "Restore missing space after sentence-ending punctuation."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "আরাকান মিয়ানমার থাকে আলাদা",
+          "after": "আরাকান মিয়ানমার থেকে আলাদা",
+          "occurrences": 1,
+          "reason": "Correct mistyped postposition থেকে; retain the hypothetical political statement."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T09:59:28.595065+00:00",
+        "paragraphsRead": 8,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all eight paragraphs. Two unambiguous corrections recorded; one malformed expression remains pending owner confirmation. Names, quotations, historical figures and all factual claims preserved."
+      },
+      "ownerConfirmations": [
+        {
+          "field": "body.0.paragraphs.3",
+          "text": "এক পায়ে দাঁড়া",
+          "decision": "Preserve exactly; owner confirmed this expression is correct.",
+          "confirmedAt": "2026-12-11T10:00:16.999504+00:00"
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:00:17.334Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "81744e7a21f58c47801086e88363f0e31fab45c3c56e323c2207603858f2c4d9",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eight paragraphs. Corrected mistyped postposition and missing sentence space only. Owner explicitly confirmed preserving এক পায়ে দাঁড়া. Preserved names, quotations and all political and historical claims."
+        ]
       }
     },
     {
@@ -7721,19 +7892,124 @@
       "url": "https://zeauddinahmed.com/articles/2025-05-09-ontorborti-shorkar-shongskare-drishtanto-sthapon-na-korle-ar-hobe-na",
       "baselineTextSha256": "ba3159c045ee65c18ab8cc7cf88bd6e7ea97433b286caa87ca9485f4625620c4",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "c0819055d8cddb14c40186cf34451e5b0f8131a483797916cb0486831eeeff11"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "16a1a6c8e75e292086d490e4ff077e1b1501d6d7166d2d5468434cc937ab98dc"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e57af2379c600aa6d8293406c1c258361ae0bff0565a7ee0ef336c5536f14992"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "9dbdb202913d60257188a266c46afece069af166b32f049870c65957f6a90626"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "e535c23d8fd2292bd25b0b9ce429c8a94b3f5bc35574fb73a211bfff7cba74cb"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "2656a13aa06bc1e33bbced92deb2c94dc9c3a016794a6616a72bd8e635cc8544"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "4c4dca200edb3fafec53dd089e78cfe9edc6156d7fe6aeea66186cdea8c628c9"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "32debfff752a2ed62ca9cf0866edc54dfa227b3e7d7fabf3860a43b9c60e5944"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "ফর্মুলায় শুরু হলো তত্ত্বাবধায়ক সরকারের জন্য গণআন্দোলন শুরু হলে",
+          "after": "ফর্মুলায় তত্ত্বাবধায়ক সরকারের জন্য গণআন্দোলন শুরু হলে",
+          "occurrences": 1,
+          "reason": "Remove duplicated start phrase; matching publisher construction confirms."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "খেসারত দিয়ে হয় ক্ষমতা হারিয়ে",
+          "after": "খেসারত দিতে হয় ক্ষমতা হারিয়ে",
+          "occurrences": 1,
+          "reason": "Correct verb typo before হয়."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "ব্যক্তিপূজা ওঠে যাবে",
+          "after": "ব্যক্তিপূজা উঠে যাবে",
+          "occurrences": 1,
+          "reason": "Correct conjunctive vowel before যাবে."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T10:01:40.651847+00:00",
+        "url": "https://viewsbangladesh.com/bn/if-interim-government-doesnt-set-an-example-in-reform-it-wont-happen-again/",
+        "method": "Fresh full publisher page read, matching title, author and distinctive body. Publisher editorial cuts not imported.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "অন্তর্বর্তী সরকার সংস্কারে দৃষ্টান্ত স্থাপন না করলে, আর হবে না!",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-05-09T05:16:43.124Z",
+        "catalogDate": "2025-05-09",
+        "unknowns": [
+          "Printed edition date not established."
+        ],
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T10:01:40.651860+00:00",
+        "url": "https://viewsbangladesh.com/bn/if-interim-government-doesnt-set-an-example-in-reform-it-wont-happen-again/",
+        "outcome": "Live full matching article."
+      },
+      "provenanceIssues": [
+        {
+          "field": "authorNote",
+          "issue": "Existing note discusses 14 June Facebook card titled নোট, unrelated to this May reform article.",
+          "status": "unresolved",
+          "owner": "archive editorial maintainer",
+          "action": "Preserve frozen intake; investigate history and correct current provenance separately."
+        },
+        {
+          "field": "section",
+          "issue": "Archive section অর্থনীতি differs from publisher category দেশ ও রাজনীতি.",
+          "status": "unresolved",
+          "owner": "archive editorial maintainer",
+          "action": "Check whether archive taxonomy is intentional before changing category."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:01:41.015Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "9bec2524e90ba86504695e9a780d7f85c9f02f19e8199dc3779979163a833086",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eight paragraphs. Corrected duplicated start phrase and two verb vowels. Preserved quotations, names and factual claims; publisher cuts not imported."
+        ]
       }
     },
     {
@@ -7746,9 +8022,42 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "6de28a83422d9bf3354eee5212bdb8a30a0bcbab45c96f565ebec26f001c50b9"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "bfde78dac6e3140ad2bab9e9bc22c139c22a896b72c2079a5a9fdf6a41941a01"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "b85d29785da0d17e18f628d04d00f8769509f5860ad70c2b20cdabacd64addaf"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "3bcf15c1b803d8f1a55178a165464f071ab2ed96fd6e6241833b2592a84dfff7"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "e30c1104ba2abb8b3013670f6aaba0b5042c0b942639dcad15c65170df97327a"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "963c4391e1193be732984a953478f9bc4904a2161529dcfb30cc03c24fae8d6b"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "82b9ccb807cc06ea3ee547553ef6d52e63aec6c942b00ac5838767553add13a2"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "e7ddc56b702fa03846941033e6d8b83d8688daac5a8d84681c1f0161fbbee644"
+        }
+      ],
       "changes": [],
       "unresolved": [],
       "seoEvidence": {
@@ -7756,6 +8065,21 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T10:02:07.070Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "17c18231a244052cd72ed177ee358b93575fc200176bbc92ebe7b89a4120dfb4",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eight paragraphs. No unambiguous spelling or punctuation corrections needed. Preserved owner-confirmed ডোরিনা লাইজু শিখা, other personal names, quotations, transliterations, accepted historical spelling variants and all claims. Source absence and legacy slug/date difference remain provenance work."
+        ]
       }
     },
     {
