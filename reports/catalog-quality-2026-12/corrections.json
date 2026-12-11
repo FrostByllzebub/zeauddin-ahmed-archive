@@ -6159,5 +6159,65 @@
       "occurrences": 1,
       "reason": "Correct short vowel, noun suffix or case ending in narrow context; preserve meaning."
     }
+  ],
+  "2022-04-02-sunny-leoner-dhaka-sofor-o-protibad": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "নিকট দাবী করে",
+      "after": "নিকট দাবি করে",
+      "occurrences": 1,
+      "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "নামীদামী অভিনেত্রী",
+      "after": "নামিদামি অভিনেত্রী",
+      "occurrences": 1,
+      "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "খুব বেশী নারী",
+      "after": "খুব বেশি নারী",
+      "occurrences": 1,
+      "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "কোলকাতার সোনাগাজি পতিতালয়",
+      "after": "কোলকাতার সোনাগাছি পতিতালয়",
+      "occurrences": 1,
+      "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "আরবী",
+      "after": "আরবি",
+      "occurrences": 2,
+      "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "মালয়েশীয়া",
+      "after": "মালয়েশিয়া",
+      "occurrences": 3,
+      "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+    }
+  ],
+  "2022-03-26-koronay-labh-khoter-hisab": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "লোকদের টিকা দেয়ায় ব্যবস্থা",
+      "after": "লোকদের টিকা দেয়ার ব্যবস্থা",
+      "occurrences": 1,
+      "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "করোনা মহামারীর প্রাদুর্ভাবের",
+      "after": "করোনা মহামারির প্রাদুর্ভাবের",
+      "occurrences": 1,
+      "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+    }
   ]
 }

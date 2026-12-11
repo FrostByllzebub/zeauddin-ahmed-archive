@@ -25061,17 +25061,71 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "নিকট দাবী করে",
+          "after": "নিকট দাবি করে",
+          "occurrences": 1,
+          "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "নামীদামী অভিনেত্রী",
+          "after": "নামিদামি অভিনেত্রী",
+          "occurrences": 1,
+          "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "খুব বেশী নারী",
+          "after": "খুব বেশি নারী",
+          "occurrences": 1,
+          "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "কোলকাতার সোনাগাজি পতিতালয়",
+          "after": "কোলকাতার সোনাগাছি পতিতালয়",
+          "occurrences": 1,
+          "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "আরবী",
+          "after": "আরবি",
+          "occurrences": 2,
+          "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "মালয়েশীয়া",
+          "after": "মালয়েশিয়া",
+          "occurrences": 3,
+          "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+        }
+      ],
+      "unresolved": [
+        "Paragraph3 মধ্যপ্রাচ্যের রাজপুত ও ধনকুবেরেরা: owner asked whether রাজপুত্র intended; original রাজপুত retained pending answer."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh exact title/author queries did not recover matching original publication. Historical Facebook note not fresh date/identity verification."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T17:06:16.194386+00:00",
+        "paragraphsRead": 7,
+        "titleAndCaptionReviewed": true,
+        "notes": "All seven paragraphs title caption headings read fully including split sentence across paragraphs4/5. Nine narrow spelling fixes in six rules. Preserve all names quotations historical political legal religious sexual/social claims and figures, accepted older forms থাইল্যাণ্ড কাহিনী বাঙ্গালী চাকুরি মুরব্বী. আপসোস preserved: government accessible dictionary attests alternative (https://accessibledictionary.gov.bd/bengali-to-english.php?q=আফসোস,+আপসোস). Sonagachi Bengali spelling corroborated Kolkata Anandabazar1540106, same explicitly named location; no factual relocation. Pending lexical ambiguity রাজপুত vs রাজপুত্র prevents full completion; no fresh primary source/date proof."
       }
     },
     {
@@ -25083,17 +25137,83 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "2b46e1319dfe46a074e28e931c15809a6e1e5480da87a7b1e5ef4a0eab9a190a"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "90cff36a8a7186cc7f0a972a255f17e2457a10824ba9cdc7ffaa41c2a95e808a"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "5597d3b34922a9b09cbd667faff02b02acfe180796c17abf9cba008f8e2217a1"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "12b91235bfd255f74d56910954ae19b86c59c14311657b83a41b7ef08c0fd336"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "c9f45376ec5b38698aab7286ce6d215e58dc9157e931539e322ac2ced7e1cfff"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "61e20085aa57d3ca10e2643205226f793b00c3a4c851c72bc00cf1caf4184c3a"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "6df33a95a22ffce82b5b8af927a341d62c9b1d1640034337e366bceb4052c031"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "decea74e86cc00bffa0cd835b53f56b383ec433fa6d3e775bc9f2416b637b986"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "লোকদের টিকা দেয়ায় ব্যবস্থা",
+          "after": "লোকদের টিকা দেয়ার ব্যবস্থা",
+          "occurrences": 1,
+          "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "করোনা মহামারীর প্রাদুর্ভাবের",
+          "after": "করোনা মহামারির প্রাদুর্ভাবের",
+          "occurrences": 1,
+          "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh exact title/author queries did not recover matching original publication. Historical Facebook note not fresh date/identity verification."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T17:06:16.656Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ed24de5e0ecad0143686dcf19a22289cec123b65ca4c664ea0292367b131a86a",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all eight paragraphs fully. Correct two narrow vowel/suffix spellings only. Preserve every historical medical public-health environmental political economic claim and statistical figure, religious quotations and personal voice without factual/medical adjudication or providing guidance; accepted older variants অনবচ্ছিন্ন মহৌষধ সঙ্কট গৃহবন্দী পরিবহণ নেয়া retained. Original URL empty; title author search unrelated; historical Facebook note not fresh primary identity/date evidence."
+        ]
       }
     },
     {
