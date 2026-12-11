@@ -486,5 +486,67 @@
       "occurrences": 1,
       "reason": "Correct mistyped vowel placement in identifiable former president given name; retain surname transliteration."
     }
+  ],
+  "2025-09-28-nrishongshotar-video-nirob-dorshok-ar-hariye-jaowa-manobota": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "আসাদুজ্জমান নূর",
+      "after": "আসাদুজ্জামান নূর",
+      "occurrences": 1,
+      "reason": "Restore missing vowel sign in identifiable actor name; confirmed established spelling."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "বাবার চৌধুরী সাহেবের হাতে",
+      "after": "বাবা চৌধুরী সাহেবের হাতে",
+      "occurrences": 1,
+      "reason": "Remove duplicated possessive র before the appositive চৌধুরী সাহেবের; preserve relationship and wording."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "মালয়েশীয়ার বনজঙ্গলে",
+      "after": "মালয়েশিয়ার বনজঙ্গলে",
+      "occurrences": 1,
+      "reason": "Correct country-name vowel in possessive Malaysia; no geographic claim changed."
+    }
+  ],
+  "2025-09-18-shongshode-anupatik-protinidhitto": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "আইনশৃঙ্খলা বাহিনী কী আবার মারমুখী হবে?",
+      "after": "আইনশৃঙ্খলা বাহিনী কি আবার মারমুখী হবে?",
+      "occurrences": 1,
+      "reason": "Correct yes/no question particle কি."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "আসন পাওয়া কথা ৯০টি",
+      "after": "আসন পাওয়ার কথা ৯০টি",
+      "occurrences": 1,
+      "reason": "Restore missing র before কথা; numerical claim unchanged."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "ছাত্রশিবিরে অবস্থান দেখে",
+      "after": "ছাত্রশিবিরের অবস্থান দেখে",
+      "occurrences": 1,
+      "reason": "Restore missing possessive র; wording and meaning unchanged."
+    }
+  ],
+  "2025-09-17-chuanno-bochoreo-keno-bangladesh-shishu-roye-gelo": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বাহ্যিক দৃষ্টিকোণ থাকে সুষ্ঠু",
+      "after": "বাহ্যিক দৃষ্টিকোণ থেকে সুষ্ঠু",
+      "occurrences": 1,
+      "reason": "Correct mistyped vowel sign in থেকে; preserve qualification and meaning."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "এক পরিবার’ আর গড়ে ওঠল না",
+      "after": "এক পরিবার’ আর গড়ে উঠল না",
+      "occurrences": 1,
+      "reason": "Correct past-tense verb vowel উঠল; no tense or meaning change."
+    }
   ]
 }

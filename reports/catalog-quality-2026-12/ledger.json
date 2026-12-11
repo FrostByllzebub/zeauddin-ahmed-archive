@@ -6081,17 +6081,106 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "7e4a1e3c3e60067908f7d2f969ba5abef2920da6ecad9ab899a19fe1575519fc"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "7d8773456d895d712867554e14ed6c96e192ee8b05aeaffa69eec49a93f2332e"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "f83df84bdc48a4c1335e05e9a10bcede5ab2dfbf81cf11c52930d9149ee4a049"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "bd807ca0484df29c480578efc2861edfedef37dac47d178917dbcc3824f13514"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "abdd9736944eda31f8497a114d2b23a3e5bd6b0144f2e80a42f8a9a167f46d45"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "b6787bd8879828d0d82ddea216b0c7204492c20ca0423c0ee0a3dc5ca64f6644"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "e81daf0a8d7b64152a82a27c76f36626863eb7cddb5d255118f39aad3e6acbcd"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "3da28785c60537b2f47a3e87f88c138188d0535fd78bab810622eb3d3278d16f"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "আসাদুজ্জমান নূর",
+          "after": "আসাদুজ্জামান নূর",
+          "occurrences": 1,
+          "reason": "Restore missing vowel sign in identifiable actor name; confirmed established spelling."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বাবার চৌধুরী সাহেবের হাতে",
+          "after": "বাবা চৌধুরী সাহেবের হাতে",
+          "occurrences": 1,
+          "reason": "Remove duplicated possessive র before the appositive চৌধুরী সাহেবের; preserve relationship and wording."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "মালয়েশীয়ার বনজঙ্গলে",
+          "after": "মালয়েশিয়ার বনজঙ্গলে",
+          "occurrences": 1,
+          "reason": "Correct country-name vowel in possessive Malaysia; no geographic claim changed."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "editorialReferences": [
+        {
+          "url": "https://www.bssnews.net/bangla/national/152434",
+          "supports": "Given-name spelling আসাদুজ্জামান নূর."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:22:36.289Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "b9dec5c4c252611d705eefbd021804675a5b4bc96b8d45be39c6072ba8ef6a47",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eight paragraphs during preceding continuation. Corrected missing vowel in public actor name, duplicated possessive ending and country-name vowel. Preserved quotations, dialect, historical spellings, figures and all claims."
+        ]
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:25:34.664900+00:00",
+        "url": "https://sangbad.net/opinion/post-editorial/2025/160574/",
+        "httpStatus": 200,
+        "pageTitle": "মতামত | সংবাদ",
+        "outcome": "Fresh fetch serves generic opinion category; expected article title and opening absent.",
+        "unknowns": [
+          "Replacement publisher URL unknown.",
+          "Current category cannot verify historical publication date."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Current behavior only. Original URL, historic captures and catalog date retained."
       }
     },
     {
@@ -6103,17 +6192,103 @@
       "paragraphCount": 9,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "31f33991736712d4d52c8760061699a7b4c5bf690df0f016e1ff1a6b05af2244"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "9aac9e0168d440212c862163ebf01237612844a4482f54589a07c0441b00d7d6"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "fa4f665c6cbf8540c6fc0bf03adf3402408abafe564c59c0b5585c73dce4ef51"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "1effc83679ab80ad7ed56515bc87a47de27edbb91c6a2a62db915b8b2a05a7fc"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "fe2ff21d9bf27834e8a916c8dd8e1915451de6330bd9493a634bcc0521faae54"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "15ae702259a75319f8f7fc6a6294e29472f29870c5ef375abd703af5bf67b638"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "1a0768326666f527dfcc4affe35bc6fd78f4cc77ed9b63e3d630bc4ff0c706ff"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "808e4e678e2b1dce7a082690599b4143d2df9349719ef95ce273429124cfb740"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "bd22ae43c39d4ba8405579b7d55e1c5924afd8c0915fa0976a7e1147c4aaebca"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "আইনশৃঙ্খলা বাহিনী কী আবার মারমুখী হবে?",
+          "after": "আইনশৃঙ্খলা বাহিনী কি আবার মারমুখী হবে?",
+          "occurrences": 1,
+          "reason": "Correct yes/no question particle কি."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "আসন পাওয়া কথা ৯০টি",
+          "after": "আসন পাওয়ার কথা ৯০টি",
+          "occurrences": 1,
+          "reason": "Restore missing র before কথা; numerical claim unchanged."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "ছাত্রশিবিরে অবস্থান দেখে",
+          "after": "ছাত্রশিবিরের অবস্থান দেখে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive র; wording and meaning unchanged."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:23:14.189Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0bfafae93e2a5d44e80662d9d1625144cdc2fff061a0b964a857219e585bfbfd",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all nine paragraphs. Corrected question particle and two missing case-ending letters. Preserved quotes, transliterations, older variants, shorthand, all figures and political analysis. No substantive rewriting."
+        ]
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:25:34.664900+00:00",
+        "url": "https://www.shampratikdeshkal.com/others/169079",
+        "httpStatus": 403,
+        "outcome": "Fresh direct HTTPS request returned Forbidden. Web reader also could not retrieve the page.",
+        "unknowns": [
+          "Whether article remains readable in an authenticated or normal user browser.",
+          "Publisher content and date were not independently verified in this check."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Access result from current audit environment only; no claim of deletion or permanent unavailability."
       }
     },
     {
@@ -6123,19 +6298,109 @@
       "url": "https://zeauddinahmed.com/articles/2025-09-17-chuanno-bochoreo-keno-bangladesh-shishu-roye-gelo",
       "baselineTextSha256": "15f0d5344e2a200bf7bd37f357497015721800f60a8423d8c99707eec5f8c1cf",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "cb9c1736ba773d78250475a200b02aa1cb5b904e27fecbe7965ec64e9feff5c6"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "caf7356199ddbdf7a568db763a21599cccce24a034b97c63116a7aa8d1029215"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "a7914c17930d1bf1ebe0c74c17267b930ad43e3322c2eeae4fa8866b9127493e"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "c1efe6469bcd282d6f2467821b0a1b8e26a494f9a438d6c30a6b0eed1c673d7b"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "2103e0b01a899ad9fd579e6c4be08f577b72dfeeab0522474484bcffc9396ab9"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "786b21d8ce6d60b41ebcae2e32370201a52f5fc7b5979515cf762839a9494901"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "24e382a4d8ba26eac0226a22e86a8d95d58dc48dc201ae2f8c6739768bd1a7f2"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "34b22d630b479f10c10991493599ef5e5a345c5f30dde31efcef76c4f6c66427"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বাহ্যিক দৃষ্টিকোণ থাকে সুষ্ঠু",
+          "after": "বাহ্যিক দৃষ্টিকোণ থেকে সুষ্ঠু",
+          "occurrences": 1,
+          "reason": "Correct mistyped vowel sign in থেকে; preserve qualification and meaning."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "এক পরিবার’ আর গড়ে ওঠল না",
+          "after": "এক পরিবার’ আর গড়ে উঠল না",
+          "occurrences": 1,
+          "reason": "Correct past-tense verb vowel উঠল; no tense or meaning change."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "editorialReferences": [
+        {
+          "url": "https://accessibledictionary.gov.bd/inc/inc_bn_bn.php?alp=আ&page=4",
+          "supports": "আঁৎকে ওঠা and আঁতকে ওঠা both attested; preserve original আঁৎকে."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T09:23:46.857Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0c3c546071b772d862b22a52f208499bda32ad891ca41ccbd7fd58262a5000e2",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all eight paragraphs, re-read paragraph 5 after truncation. Corrected two vowel-sign typos. Preserved dictionary-attested আঁৎকে, quotations, names, older/colloquial forms, figures and all claims."
+        ]
+      },
+      "provenanceEvidence": {
+        "reviewedAt": "2026-12-11T09:25:34.664900+00:00",
+        "url": "https://bn.viewsbangladesh.com/why-bangladesh-still-a-child-even-at-54/",
+        "method": "Freshly inspected publisher title, byline, timestamp and distinctive body passages against catalog. Publisher editorial differences not imported.",
+        "publisher": "Views Bangladesh",
+        "publisherTitle": "চুয়ান্ন বছর বয়সেও কেন বাংলাদেশ শিশু রয়ে গেল?",
+        "publisherAuthor": "জিয়াউদ্দীন আহমেদ",
+        "publisherTimestamp": "2025-09-17T09:22:39.520Z",
+        "catalogDate": "2025-09-17",
+        "unknowns": [
+          "Printed edition date not established or inferred."
+        ],
+        "owner": "archive editorial maintainer",
+        "scope": "Online article identity/date only; complete byte-for-byte body agreement is not asserted."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T09:25:34.664900+00:00",
+        "url": "https://bn.viewsbangladesh.com/why-bangladesh-still-a-child-even-at-54/",
+        "outcome": "Expected full article page with matching author/title and visible timestamp.",
+        "scope": "Current online article availability."
       }
     },
     {
