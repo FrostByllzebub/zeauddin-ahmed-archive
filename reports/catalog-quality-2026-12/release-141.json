@@ -1,0 +1,85 @@
+{
+  "version": 141,
+  "sourceCommit": "d30e17122aac63b674bdf052a2c5d4e03d7a4946",
+  "githubCommit": "ce84ab182ae6085423e6d0e43748eb0e2183ce7f",
+  "deploymentId": "appgdep_6b1bc623e87081919e63b5c1c4c5415a",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T09:46:13.500756+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48756910122,
+    "conclusion": "success"
+  },
+  "catalogRevision": "7ea0f8b97cd3221893bb75cad5c2ac9c69163005fd7609e8bf8eb62ae6e95996",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2025-08-02-bibhishikamoy-korun-mrittu": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "আবার অনেক মতে",
+        "after": "আবার অনেকের মতে",
+        "occurrences": 1,
+        "reason": "Restore missing possessive ending before মতে; retain attribution."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "সমুদ্র সৈকত গিয়ে",
+        "after": "সমুদ্র সৈকতে গিয়ে",
+        "occurrences": 1,
+        "reason": "Restore missing locative vowel before গিয়ে; no meaning change."
+      }
+    ],
+    "2025-07-20-shongskar-o-orthonoitik-unnoyoner-poth-proshostho-korun": [
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "সব দলের সমর্থকদের মধ্য ইস্পাত-কঠিন",
+        "after": "সব দলের সমর্থকদের মধ্যে ইস্পাত-কঠিন",
+        "occurrences": 1,
+        "reason": "Restore missing locative vowel before ইস্পাত-কঠিন."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "ঐক্য গড় উঠবে",
+        "after": "ঐক্য গড়ে উঠবে",
+        "occurrences": 1,
+        "reason": "Restore missing conjunctive vowel before উঠবে; no meaning change."
+      }
+    ],
+    "2025-07-10-mega-prokolpe-durnitir-shorup": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "যখন দুর্নীতি অভিযোগ তোলা হয়",
+        "after": "যখন দুর্নীতির অভিযোগ তোলা হয়",
+        "occurrences": 1,
+        "reason": "Restore missing possessive র before অভিযোগ."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "দুর্নীতির অভিযোগ ওঠল",
+        "after": "দুর্নীতির অভিযোগ উঠল",
+        "occurrences": 1,
+        "reason": "Correct past-tense verb vowel উঠল."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "প্রকল্পটির দুর্নীতির নিয়ে",
+        "after": "প্রকল্পটির দুর্নীতি নিয়ে",
+        "occurrences": 1,
+        "reason": "Remove stray possessive র before নিয়ে; retain meaning and claim."
+      }
+    ]
+  },
+  "liveSeoEvidence": "live-checkpoint-141.json",
+  "smoke": "All 500 routes/images, catalog/search revisions, headers, feed and anonymous private endpoint denial passed. Seven exact corrections verified in production HTML.",
+  "progress": {
+    "freshlyProofread": 81,
+    "reviewedParagraphs": 666,
+    "remaining": 419,
+    "complete": false
+  },
+  "provenance": "Two Views Bangladesh titles/authors/online dates independently checked. Sangbad URL serves generic opinion category; unknown replacement and historical date verification documented."
+}
