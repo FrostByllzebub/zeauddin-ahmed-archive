@@ -4017,5 +4017,93 @@
       "occurrences": 1,
       "reason": "Correct non-Sanskrit adjective final vowel."
     }
+  ],
+  "2022-11-05-bhawal-bir-shohid-ahsanullah-master": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "বিএনপি-জামাত জোট সরকার",
+      "after": "বিএনপি-জামায়াত জোট সরকার",
+      "occurrences": 1,
+      "reason": "Correct named political party spelling."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "সন্ন্যাসীর হাতে খুন নিহত হন",
+      "after": "সন্ন্যাসীর হাতে নিহত হন",
+      "occurrences": 1,
+      "reason": "Remove redundant accidental adjacent killing/death wording; preserve claim."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "অর্থনীতিবিদ, কূটনৈতিক, রাজনৈতিক ব্যক্তিত্ব",
+      "after": "অর্থনীতিবিদ, কূটনীতিক, রাজনৈতিক ব্যক্তিত্ব",
+      "occurrences": 1,
+      "reason": "Correct person noun."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "বীর আহসানুল্লাহ মাস্টার ছিলেন",
+      "after": "বীর আহসানউল্লাহ মাস্টার ছিলেন",
+      "occurrences": 1,
+      "reason": "Correct one internal spelling of same named subject, matching title and other paragraphs."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "এতদসত্ত্বেও শ্রমিকেরা",
+      "after": "এতৎসত্ত্বেও শ্রমিকেরা",
+      "occurrences": 1,
+      "reason": "Correct Sanskrit sandhi."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "আহসানউল্লাহ মাস্টারকে স্মরণে",
+      "after": "আহসানউল্লাহ মাস্টারের স্মরণে",
+      "occurrences": 1,
+      "reason": "Correct possessive case ending."
+    }
+  ],
+  "2022-11-03-evm-niye-joto-proshno": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "ইলেক্ট্রনিক ভোটিং মেশিন বা ইভিএম",
+      "after": "ইলেকট্রনিক ভোটিং মেশিন বা ইভিএম",
+      "occurrences": 1,
+      "reason": "Use owner-confirmed electronic-voting-machine Bengali spelling."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "প্রাথমিক খরচ বেশী হলেও",
+      "after": "প্রাথমিক খরচ বেশি হলেও",
+      "occurrences": 1,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "আরও বেশী আতঙ্কিত করেছে",
+      "after": "আরও বেশি আতঙ্কিত করেছে",
+      "occurrences": 1,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "থাকায় নির্বাচন সময় আরম্ভ",
+      "after": "থাকায় নির্বাচনের সময় আরম্ভ",
+      "occurrences": 1,
+      "reason": "Restore possessive case ending."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "কারচুপি করে জিতার জন্য",
+      "after": "কারচুপি করে জেতার জন্য",
+      "occurrences": 1,
+      "reason": "Correct infinitive vowel."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "মূল্যবোধ উজ্জীবিত হতে",
+      "after": "মূল্যবোধে উজ্জীবিত হতে",
+      "occurrences": 1,
+      "reason": "Restore missing locative vowel."
+    }
   ]
 }

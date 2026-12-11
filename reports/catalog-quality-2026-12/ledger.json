@@ -20064,16 +20064,111 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "497b991968c1c03ad904815e0a1f7e0e8367154973701e715bf72b3f0d842611"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "4e7958e8451256e7c39389008a9986e6a82efdbe6f0c20ea8aa7db6ad418516e"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "1476ac105c7901db748ee97766acf7e9c4619a0d7d6ab5152e176f5e21a76e89"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "27472c92f50e2c5296fea8d68b54024c99f53e836aeb727f08ebc5f9340cffe1"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "2224a71e8f6d817ce4f4f32076a536ecb931ed424ce378b4ffc2f4ae4320c4e9"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "3b48a5d64cd49abba77727582690b7e6ebb968c2658641b9400bc7eb3a378086"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "5e9541800896d20f126bd44faf836e76b23242e260404e029e1c06714c18f664"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "a5ccc1d6e76f0812061fc76b4d1d8be5c3840873b611d32db22a7da50a6ac4b0"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "c4982c367d32737a074a36a87203963cba156d86a53ac5ccba168694dfa7daae"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "বিএনপি-জামাত জোট সরকার",
+          "after": "বিএনপি-জামায়াত জোট সরকার",
+          "occurrences": 1,
+          "reason": "Correct named political party spelling."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সন্ন্যাসীর হাতে খুন নিহত হন",
+          "after": "সন্ন্যাসীর হাতে নিহত হন",
+          "occurrences": 1,
+          "reason": "Remove redundant accidental adjacent killing/death wording; preserve claim."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "অর্থনীতিবিদ, কূটনৈতিক, রাজনৈতিক ব্যক্তিত্ব",
+          "after": "অর্থনীতিবিদ, কূটনীতিক, রাজনৈতিক ব্যক্তিত্ব",
+          "occurrences": 1,
+          "reason": "Correct person noun."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "বীর আহসানুল্লাহ মাস্টার ছিলেন",
+          "after": "বীর আহসানউল্লাহ মাস্টার ছিলেন",
+          "occurrences": 1,
+          "reason": "Correct one internal spelling of same named subject, matching title and other paragraphs."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "এতদসত্ত্বেও শ্রমিকেরা",
+          "after": "এতৎসত্ত্বেও শ্রমিকেরা",
+          "occurrences": 1,
+          "reason": "Correct Sanskrit sandhi."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "আহসানউল্লাহ মাস্টারকে স্মরণে",
+          "after": "আহসানউল্লাহ মাস্টারের স্মরণে",
+          "occurrences": 1,
+          "reason": "Correct possessive case ending."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T14:44:25.371Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "9222a21ca3a2e05cb3ad6686cd11803c4c647f84488b88d5824f0494763b885f",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all nine paragraphs completely in three bounded chunks. Six narrow spelling case person-noun and accidental redundant-word corrections. Preserve all political historical military personal and family allegations memories dates numerical claims and named persons transliteration variants. Quoted family name আবদুর রশীদ মাস্টার retained exactly. Preserve other accepted historical spellings টঙ্গী লণ্ডন টাকশাল name spacing and broader sentence structure, no factual or stylistic rewrites. Empty original URL and exact title author search returned unrelated historical material, no original publisher date or identity evidence inferred."
+        ]
       }
     },
     {
@@ -20086,16 +20181,107 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "3cf25d1d422428cabb0b0ff795327bf03762ddf2f45d69955f0f05fd807dcc22"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "448401e54eda3776d3a8e03933736f0e8009dc60137313fd4773050c88fdf932"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "5e6e9de70cd12e22a249d719b243ff67bc925a64b5cfefa90674ac850f440395"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "b4b86184ec54288e1fa5b67a78cc6407d54434ea03b0e2a95c632b9a28c23df3"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "662e0a6beef9a3809e941c8739d9082e8fb3eef636fef90fb5fa78ba62ce1f59"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "40ce4928727885a619765b48dfe5f29773df3281d565eff71725c695145746d0"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "2583cb2fad383481e165db8dad7c4d19d0d818b124f476db536b82d77c023bc0"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "87175113bd1fc527e387361fa1e5e34ce596cfb1bab31d98674050469b5fe5f2"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "ইলেক্ট্রনিক ভোটিং মেশিন বা ইভিএম",
+          "after": "ইলেকট্রনিক ভোটিং মেশিন বা ইভিএম",
+          "occurrences": 1,
+          "reason": "Use owner-confirmed electronic-voting-machine Bengali spelling."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "প্রাথমিক খরচ বেশী হলেও",
+          "after": "প্রাথমিক খরচ বেশি হলেও",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "আরও বেশী আতঙ্কিত করেছে",
+          "after": "আরও বেশি আতঙ্কিত করেছে",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "থাকায় নির্বাচন সময় আরম্ভ",
+          "after": "থাকায় নির্বাচনের সময় আরম্ভ",
+          "occurrences": 1,
+          "reason": "Restore possessive case ending."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "কারচুপি করে জিতার জন্য",
+          "after": "কারচুপি করে জেতার জন্য",
+          "occurrences": 1,
+          "reason": "Correct infinitive vowel."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "মূল্যবোধ উজ্জীবিত হতে",
+          "after": "মূল্যবোধে উজ্জীবিত হতে",
+          "occurrences": 1,
+          "reason": "Restore missing locative vowel."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T14:45:38.356Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "b1e6810da6e5d1ed47dba346ca216b92312c2c3be08dff69cb527bf037e28cd4",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all eight paragraphs fully in three bounded chunks. Six narrow owner-confirmed electronic spelling vowel case and infinitive fixes. Preserve all claims about EVM security hacking biometrics programs procurement costs election outcomes figures dates historical assertions and quoted device announcement. Preserve older আঙ্গুল attested alongside আঙুল in dictionary and all other accepted variants; preserve paragraph 5-6 split without merging or broader rewrite. Publisher URL unavailable, so no identity/date verification. Incorrect old provenance note referred to previous unrelated Bhawal article; corrected only via exact guarded reconciliation while preserving frozen intake primary metadata and all unknowns."
+        ]
       }
     },
     {

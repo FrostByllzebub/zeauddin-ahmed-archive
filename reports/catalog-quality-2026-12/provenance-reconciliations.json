@@ -724,6 +724,26 @@
           "scope": "Read complete publisher main article through author bio in bounded excerpts after initial combined-output truncation, compare all seven local paragraphs. Title apostrophe variant retained. Author online date and complete matching narrative verified with ordinary editorial differences. Preserve manuscript broader sentence structure, legal claims numbers personal and bank names. Printed edition date unknown; direct HTTP status not measured."
         }
       }
+    },
+    "2022-11-03-evm-niye-joto-proshno": {
+      "before": {
+        "authorNote": "Exact-title Facebook-profile search for ‘ভাওয়াল বীর শহীদ আহসানউল্লাহ মাস্টার’ did not expose a matching public Zeauddin Ahmed Bitu post. The shorter searches ‘আহসানউল্লাহ মাস্টার’ and ‘ভাওয়াল’ did not identify the target record; ‘ভাওয়াল’ surfaced unrelated Bitu posts, including columns dated ২০২৩ and an undated shared post. No article-body, publication metadata, or original URL was inferred; this record remains unresolved.",
+        "publishedAt": "2022-11-03",
+        "publication": "সাম্প্রতিক দেশকাল",
+        "section": "মতামত",
+        "originalUrl": "https://www.shampratikdeshkal.com/opinion/94069"
+      },
+      "after": {
+        "authorNote": "The fresh audit read the complete eight-paragraph manuscript ইভিএম নিয়ে যত প্রশ্ন and retained its catalog date, publication and original URL without claiming independent verification. The previous note described Facebook searches for the unrelated আহসানউল্লাহ মাস্টার article and was attached to this EVM record in error; that note remains in frozen intake history and is not evidence for this article. The retained Deshkal publisher URL could not be opened during the fresh audit, so the publisher identity, online date and full source text remain unverified. No printed-edition date is known."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-11T14:45:37.776806+00:00",
+          "url": "https://www.shampratikdeshkal.com/opinion/94069",
+          "scope": "Metadata misattachment established by comparing this exact EVM title and full body with old note naming unrelated Bhawal/Ahsanullah searches. Correction is limited to misleading provenance note. Publisher retrieval failed; do not verify date or identity or change primary date publication URL."
+        }
+      }
     }
   }
 }
