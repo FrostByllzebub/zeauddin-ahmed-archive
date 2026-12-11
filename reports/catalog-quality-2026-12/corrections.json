@@ -5589,5 +5589,86 @@
       "occurrences": 1,
       "reason": "Correct vowel/consonant spelling or redundant sentence stop after question mark; preserve quoted words."
     }
+  ],
+  "2022-06-04-ekjon-nitinishtho-sangbadik": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "ভর্তি জন্য তখন",
+      "after": "ভর্তির জন্য তখন",
+      "occurrences": 1,
+      "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "পরিচয় হয়ে উঠেনি",
+      "after": "পরিচয় হয়ে ওঠেনি",
+      "occurrences": 1,
+      "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "বেশী",
+      "after": "বেশি",
+      "occurrences": 4,
+      "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "পিবিআই'র বর্তমান মহাপরিচালক",
+      "after": "পিআইবি'র বর্তমান মহাপরিচালক",
+      "occurrences": 1,
+      "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "খন্দকার হাবিবুর রহমান",
+      "after": "খোন্দকার হাবিবুর রহমান",
+      "occurrences": 1,
+      "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "অনেক বেশী আর্থিক অনটনে",
+      "after": "অনেক বেশি আর্থিক অনটনে",
+      "occurrences": 1,
+      "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "সে লাঠি ভর করে",
+      "after": "সে লাঠিতে ভর করে",
+      "occurrences": 1,
+      "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "একটু বেশী অসুস্থ",
+      "after": "একটু বেশি অসুস্থ",
+      "occurrences": 1,
+      "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+    }
+  ],
+  "2022-05-28-mohumatrik-kolomjoddha": [
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "দেশি-বিদেশী নানা পুরস্কার",
+      "after": "দেশি-বিদেশি নানা পুরস্কার",
+      "occurrences": 1,
+      "reason": "Correct short vowel in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "রেফারেন্স বেশী দিতেন",
+      "after": "রেফারেন্স বেশি দিতেন",
+      "occurrences": 1,
+      "reason": "Correct short vowel in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "একটু বেশী অনুরক্ত",
+      "after": "একটু বেশি অনুরক্ত",
+      "occurrences": 1,
+      "reason": "Correct short vowel in narrow context."
+    }
   ]
 }

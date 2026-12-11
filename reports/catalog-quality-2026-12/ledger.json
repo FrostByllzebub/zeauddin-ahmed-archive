@@ -23625,17 +23625,125 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "65f98223c19671cbd0c404c7e40aaeb74d5757304891cef02819131f372f7567"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "86ab0b7e19c6b77146693fd0540fc74b6871fde7385417c4eccc7baff304c358"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "1bc6086a64e31678e5cbcb219644dbde2d9969aeca3fcb4ed6b43392e33ffc57"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "28249a1388e2f00734f4f0d91b562730135df6a4c5a10a54545a3b2f38eefcb1"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "740f5d3ae51b568c1bb2ecd9191a7c1cfdd22ddf53899032ed98479201727c95"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "5c1b936efc4867075328165d6810f3081ba06939c76ed25e77e11b2ce13c20d0"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "eba30f82dc2907913e1345b0c12e7bc9698c2d6cfba49acd505288db20beb5ef"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "3bf9e13df76383e368123763ff9705ebd25413e233eceec1c59ab1e17b298787"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "ভর্তি জন্য তখন",
+          "after": "ভর্তির জন্য তখন",
+          "occurrences": 1,
+          "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "পরিচয় হয়ে উঠেনি",
+          "after": "পরিচয় হয়ে ওঠেনি",
+          "occurrences": 1,
+          "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "বেশী",
+          "after": "বেশি",
+          "occurrences": 4,
+          "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "পিবিআই'র বর্তমান মহাপরিচালক",
+          "after": "পিআইবি'র বর্তমান মহাপরিচালক",
+          "occurrences": 1,
+          "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "খন্দকার হাবিবুর রহমান",
+          "after": "খোন্দকার হাবিবুর রহমান",
+          "occurrences": 1,
+          "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "অনেক বেশী আর্থিক অনটনে",
+          "after": "অনেক বেশি আর্থিক অনটনে",
+          "occurrences": 1,
+          "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "সে লাঠি ভর করে",
+          "after": "সে লাঠিতে ভর করে",
+          "occurrences": 1,
+          "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "একটু বেশী অসুস্থ",
+          "after": "একটু বেশি অসুস্থ",
+          "occurrences": 1,
+          "reason": "Correct vowel/case or transposed acronym; খোন্দকার follows owner-confirmed same classmate name."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty and exact-title author query no results. Historical Facebook note not fresh date/identity verification. Transposed PIB acronym corroborated by next manuscript paragraph full institutional name and contemporary appointment report https://unb.com.bd/bangla/category/বাংলাদেশ/পিআইবির-নতুন-মহাপরিচালক-সাংবাদিক-জাফর-ওয়াজেদ/9724 and PIB official publications. Owner-confirmed খোন্দকার applies same Dhaka University classmate হাবিবুর রহমান, not other persons খন্দকার মুনীরুজ্জামান. Owner-confirmed আবু সাইদ হল retained."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T16:26:00.699Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "679daf79e8440948b7d24001fea3aaaa364896b6c72c4b4517646c0c76698e93",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all eight paragraphs fully in three bounded chunks. Eleven narrow vowel missing case/transposed acronym occurrences and owner-approved খোন্দকার name. Preserve owner-confirmed আবু সাইদ হল, মহিউদ্দিন আহমেদ; other named friends colleagues family names and lyric নোঙ্গর তোল তোল unchanged. Other persons খন্দকার names preserved. All biographical financial political institutional historical medical assertions dates figures quotations and older variants preserved; no factual adjudication. Empty source and fresh exact query no results, historical FB note not fresh date or identity."
+        ]
       }
     },
     {
@@ -23647,17 +23755,94 @@
       "paragraphCount": 9,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "9e45219f2827f792cab218a6c6e6f69c91d43d639e8502b65ef4442deae8abc1"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "387f93ccf883176333379044a24eaf23aedb9d76e258ad2fafbc6a88cbbd4300"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "c4594414bdb439d68fdd556f71f82f45a214de0a03ce68e68d12e145d4ba1f2e"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "e851a88826e0ff80c3afc25e8747d3ce411348e3cba892253fe1ce480600c4b0"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "2a1c939a250c36512dfc9b35823142aacbb266ed4093455b867697ba20fe95dc"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "e013b9742ec208634a36a37c2491867478f012bb40e99027eb2f7f69e18513a8"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "9a6ca7eddda580ead3b52fe63d1eb9fa8148393e75972940598c9bdcd85d6992"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "d118075a4ae311f02b7e9664661b135228505a52ff9746475eb7c07d3a81d0eb"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "d4ab654746d796bb036cb26a53627310b9d418693c498ba90eaf5e4d5975509e"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "দেশি-বিদেশী নানা পুরস্কার",
+          "after": "দেশি-বিদেশি নানা পুরস্কার",
+          "occurrences": 1,
+          "reason": "Correct short vowel in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "রেফারেন্স বেশী দিতেন",
+          "after": "রেফারেন্স বেশি দিতেন",
+          "occurrences": 1,
+          "reason": "Correct short vowel in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "একটু বেশী অনুরক্ত",
+          "after": "একটু বেশি অনুরক্ত",
+          "occurrences": 1,
+          "reason": "Correct short vowel in narrow context."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh exact-title author query returned no results. Historical Facebook note not fresh date/identity evidence. Contemporary BSS42568/42575 attest both আব্দুল and আবদুল for same writer; retain name variants rather than stylistic normalization."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T16:26:56.250Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "d8f8f0158e7bc3036869f907489dc04d6eb172aa4808d4cc458cf5209eac233a",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all nine paragraphs fully in three bounded chunks. Three short-vowel corrections only. Preserve owner-confirmed মহিউদ্দিন আহমেদ, all other personal names variants, exact quoted lyrics/column names/film title পলাশী থেকে ধানমন্ডী, older forms লণ্ডন বাঙ্গালী আঙ্গিনা টাকশাল and every political biographical medical chronological historical award/numerical claim opinion and quotation. No factual adjudication. Empty original source and exact title no results; no fresh date/identity verification inferred."
+        ]
       }
     },
     {
