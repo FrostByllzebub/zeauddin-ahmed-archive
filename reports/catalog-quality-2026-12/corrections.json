@@ -3155,5 +3155,95 @@
       "occurrences": 1,
       "reason": "Correct vowel in participle; publisher corroborates করে."
     }
+  ],
+  "2023-01-23-bharateo-bhirte-pareni-ursa-major": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "আর রাজী হয়নি",
+      "after": "আর রাজি হয়নি",
+      "occurrences": 1,
+      "reason": "Correct short vowel in রাজি."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "ভারতের মধ্য প্রতিযোগিতা",
+      "after": "ভারতের মধ্যে প্রতিযোগিতা",
+      "occurrences": 1,
+      "reason": "Restore missing locative vowel."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "গরিব দেশগুলোকেও নাকানিচুবানি খাচ্ছে",
+      "after": "গরিব দেশগুলোও নাকানিচুবানি খাচ্ছে",
+      "occurrences": 1,
+      "reason": "Remove stray object ending from subject; publisher corroborates."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "বাংলাদেশ আমেরিকার স্বার্থবিরোধী কোন কাজ করছি",
+      "after": "বাংলাদেশ আমেরিকার স্বার্থবিরোধী কোন কাজ করছে",
+      "occurrences": 1,
+      "reason": "Restore third-person verb ending matching Bangladesh; publisher corroborates."
+    }
+  ],
+  "2023-01-21-nirbachon-komishoner-bishshoyjoggyota": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "থাকার অভিযোগ উঠে।",
+      "after": "থাকার অভিযোগ ওঠে।",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "কাস্টিং বেশী দেখাবেই",
+      "after": "কাস্টিং বেশি দেখাবেই",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "খুব বেশী উদ্গ্রীব",
+      "after": "খুব বেশি উদ্গ্রীব",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "ভূমিকা খুব বেশী অনুভূত",
+      "after": "ভূমিকা খুব বেশি অনুভূত",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "সংশ্লিষ্ট সাংসদের নিয়ে সরকার",
+      "after": "সংশ্লিষ্ট সাংসদদের নিয়ে সরকার",
+      "occurrences": 1,
+      "reason": "Restore missing plural consonant before নিয়ে."
+    }
+  ],
+  "2023-01-14-rashiar-jahaj-ferot-dewar-siddhanto": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "তালেবান সৃষ্ট করেছিল",
+      "after": "তালেবান সৃষ্টি করেছিল",
+      "occurrences": 1,
+      "reason": "Restore missing vowel in verbal noun creation."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "রেষারেষি করে টিকা যাবে না",
+      "after": "রেষারেষি করে টিকে যাবে না",
+      "occurrences": 1,
+      "reason": "Correct vowel in survive/stay construction."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "আমেরিকা দায়ী করছেন",
+      "after": "আমেরিকাকে দায়ী করছেন",
+      "occurrences": 1,
+      "reason": "Restore missing object case ending."
+    }
   ]
 }

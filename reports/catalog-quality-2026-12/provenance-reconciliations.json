@@ -603,6 +603,31 @@
           "scope": "Web tool exposes publisher metadata and complete main text through author bio. Read all eight corresponding manuscript paragraphs. Publisher has normal editing and omits manuscript lockdown detail, India-ship statement, some lists and statistics; retain manuscript edition differences. Published title spacing differs from catalog compound. Online date agrees; printed date unknown. Direct request 403; source evidence is web-exposed publisher text."
         }
       }
+    },
+    "2023-01-23-bharateo-bhirte-pareni-ursa-major": {
+      "before": {
+        "authorNote": "Dainik Bangla’s publisher page confirms the author, the ২৩ January ২০২৩ date, the matching title variant ‘হার রাশিয়ার, জিত আমেরিকার, ক্ষতি বাংলাদেশের’, and the opening article text. The canonical publisher URL is recorded; the local Facebook-derived longer headline is retained.",
+        "publishedAt": "2023-01-23",
+        "publication": "দৈনিক বাংলা",
+        "section": "মতামত",
+        "originalUrl": "https://www.dainikbangla.com.bd/opinion/11100/1674449358"
+      },
+      "after": {
+        "authorNote": "The retained Dainik Bangla URL identifies জিয়াউদ্দীন আহমেদ and online publication 23 January 2023 at 10:49. The fresh audit read the full matching main article through its author bio. The publisher kicker ভারতেও ভিড়তে পারেনি উরসা মেজর and headline হার রাশিয়ার, জিত আমেরিকার, ক্ষতি বাংলাদেশের together match the combined catalog title, which is retained. Publisher paragraph splits and editorial wording are edition differences; manuscript claims and all dates are preserved. Printed edition date remains unknown."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-11T13:44:49.916631+00:00",
+          "url": "https://www.dainikbangla.com.bd/opinion/11100/1674449358",
+          "title": "হার রাশিয়ার, জিত আমেরিকার, ক্ষতি বাংলাদেশের",
+          "kicker": "ভারতেও ভিড়তে পারেনি উরসা মেজর",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "displayDate": "২৩ জানুয়ারি, ২০২৩ ১০:৪৯",
+          "scope": "Read publisher headline kicker author online timestamp and complete main article through author bio. All seven manuscript paragraphs correspond with ordinary copy editing and paragraph splits. Keep combined local title and all original narrative, assertions and dates; published kicker and headline together match. Printed date unknown.",
+          "directHttpStatus": 403
+        }
+      }
     }
   }
 }

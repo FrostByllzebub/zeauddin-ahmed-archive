@@ -17953,19 +17953,122 @@
       "url": "https://zeauddinahmed.com/articles/2023-01-23-bharateo-bhirte-pareni-ursa-major",
       "baselineTextSha256": "a01f8f2b191ff6045d9a509864cb2bc5e01f3218ec9c4f70ed354333cdd35c0d",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "67ac0f55b0788c187d234423783118ffe5918db06961b4f1b162e32fafbf5eec"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "d73fbdd5ef7218fe863c17cfb34a8a3c92607e8db9da524c2f7342f9c9a0c4be"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "43c6052ae4f6d3d7c04e94d6d0fed55a8292d139f94f6326080016c96a55a774"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "a40f9714b1b2c8d2eb819b3d2e2f9b9b7e44b02787190740ac5af06e3a536031"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "1ae4ccd64bad95a83f4aecbb1f2ff9ebf3e303bb03c525b5bd5b65d905149772"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "5ed999d8fd747c57ab78ec6d0952049c53682c34706b223f44e02ecb9e70e527"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "06b41f19f85a422f3763e025f16e19709c0882ecda87f1344123683ee3cbc741"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "আর রাজী হয়নি",
+          "after": "আর রাজি হয়নি",
+          "occurrences": 1,
+          "reason": "Correct short vowel in রাজি."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "ভারতের মধ্য প্রতিযোগিতা",
+          "after": "ভারতের মধ্যে প্রতিযোগিতা",
+          "occurrences": 1,
+          "reason": "Restore missing locative vowel."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "গরিব দেশগুলোকেও নাকানিচুবানি খাচ্ছে",
+          "after": "গরিব দেশগুলোও নাকানিচুবানি খাচ্ছে",
+          "occurrences": 1,
+          "reason": "Remove stray object ending from subject; publisher corroborates."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "বাংলাদেশ আমেরিকার স্বার্থবিরোধী কোন কাজ করছি",
+          "after": "বাংলাদেশ আমেরিকার স্বার্থবিরোধী কোন কাজ করছে",
+          "occurrences": 1,
+          "reason": "Restore third-person verb ending matching Bangladesh; publisher corroborates."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T13:44:49.916631+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/11100/1674449358",
+        "title": "হার রাশিয়ার, জিত আমেরিকার, ক্ষতি বাংলাদেশের",
+        "kicker": "ভারতেও ভিড়তে পারেনি উরসা মেজর",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২৩ জানুয়ারি, ২০২৩ ১০:৪৯",
+        "scope": "Read publisher headline kicker author online timestamp and complete main article through author bio. All seven manuscript paragraphs correspond with ordinary copy editing and paragraph splits. Keep combined local title and all original narrative, assertions and dates; published kicker and headline together match. Printed date unknown.",
+        "directHttpStatus": 403
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T13:44:49.916631+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/11100/1674449358",
+        "title": "হার রাশিয়ার, জিত আমেরিকার, ক্ষতি বাংলাদেশের",
+        "kicker": "ভারতেও ভিড়তে পারেনি উরসা মেজর",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২৩ জানুয়ারি, ২০২৩ ১০:৪৯",
+        "scope": "Read publisher headline kicker author online timestamp and complete main article through author bio. All seven manuscript paragraphs correspond with ordinary copy editing and paragraph splits. Keep combined local title and all original narrative, assertions and dates; published kicker and headline together match. Printed date unknown.",
+        "directHttpStatus": 403
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:44:49.916631+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/11100/1674449358",
+        "title": "হার রাশিয়ার, জিত আমেরিকার, ক্ষতি বাংলাদেশের",
+        "kicker": "ভারতেও ভিড়তে পারেনি উরসা মেজর",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২৩ জানুয়ারি, ২০২৩ ১০:৪৯",
+        "scope": "Read publisher headline kicker author online timestamp and complete main article through author bio. All seven manuscript paragraphs correspond with ordinary copy editing and paragraph splits. Keep combined local title and all original narrative, assertions and dates; published kicker and headline together match. Printed date unknown.",
+        "directHttpStatus": 403
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T13:44:50.596Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "9d92ffeffe042c7c1b39f9126ba910537f457b52fc16823970a54db9ecef2aa6",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all seven manuscript paragraphs title caption headings and complete publisher main article through bio. Corrected রাজি vowel missing locative vowel stray subject ending and third-person verb consonant. Preserved all names political historical allegations commodity and sanctions claims combined headline and edition differences. Publisher identity and online date verified; printed date unknown."
+        ]
       }
     },
     {
@@ -17977,17 +18080,115 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "20f9859dad5de1a79731b9502ad179dcc1e00c4a4c08d6253cc2029960a1db46"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "2fe46eba0544a90d0c7385d9a802f39562f9a26f321859b498dc6e860b4360de"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "5c99e46f049c5453462434bb39bad326be21615d8428e5b0b8c45db9ff4c403f"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "79833ac642e02eb9257a749265d45c50efff70955475bbca92df4f1e70f28468"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "8a35818312c29a300469d2e34e159c141e6f76e7a75565b30c536a49d79de1f5"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "6a5b0e42e6c3ad50bf61bc8193a97a7d6b122084b94e385af85620238df8ea19"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "6c57b2161c54bbe342d1ff816064d7bb9d56f9b420259d33e8aaa877a2128dee"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "থাকার অভিযোগ উঠে।",
+          "after": "থাকার অভিযোগ ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "কাস্টিং বেশী দেখাবেই",
+          "after": "কাস্টিং বেশি দেখাবেই",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "খুব বেশী উদ্গ্রীব",
+          "after": "খুব বেশি উদ্গ্রীব",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "ভূমিকা খুব বেশী অনুভূত",
+          "after": "ভূমিকা খুব বেশি অনুভূত",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "সংশ্লিষ্ট সাংসদের নিয়ে সরকার",
+          "after": "সংশ্লিষ্ট সাংসদদের নিয়ে সরকার",
+          "occurrences": 1,
+          "reason": "Restore missing plural consonant before নিয়ে."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:45:56.408231+00:00",
+        "url": null,
+        "outcome": "Fresh exact-title author/date search found unrelated Parliament clipping archive, no matching original publisher article.",
+        "scope": "Primary identity and date remain independently pending."
+      },
+      "preservedNameEvidence": [
+        {
+          "text": "হোসেন মোহাম্মদ এরশাদ",
+          "url": "https://bangabhaban.gov.bd/pages/static-pages/694032d235ce18e1c0562fb7",
+          "note": "Official former-president roster attests this older full-name variant alongside হুসেইন মুহম্মদ; preserve manuscript spelling."
+        },
+        {
+          "text": "টি এন সেশন",
+          "url": "https://www.prothomalo.com/amp/story/opinion/column/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%9F%E0%A6%BF-%E0%A6%8F%E0%A6%A8-%E0%A6%B8%E0%A7%87%E0%A6%B6%E0%A6%A8-%E0%A6%95%E0%A7%80-%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%E0%A6%A8",
+          "note": "Attested Bengali transliteration; preserve rather than normalize to শেষন."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T13:45:56.916Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "2430d3851b717fde87814050b243bbaf52a40e12f6449d532f2c78c98f4bcaa2",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all seven paragraphs title caption headings in bounded outputs; reread paragraph 6 separately after output truncation. Corrected ওঠে three বেশি vowels and missing plural consonant. Preserved constitutional article numbers chronology court claims party allegations personal-name variants and older চাকুরী spelling. Ershad and Seshan name variants attested and retained. No matching publisher recovered."
+        ]
       }
     },
     {
@@ -17999,17 +18200,93 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "8b79860ae7946322ec144f8ce7dccdf1c229cfbf322a4a964fd891d02bc10706"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "627313f798b85a764d4cd84dadea34c05dcd1caa5e9631c0b1fc901933c115a5"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "1e890fcd42ccc5b187d9f6e465f1ef25fd852b7573aa3ccd4198a78b5efbcc36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "058f905479525ec5d051f476396e9ed3b5e6f511b97d6f2cc19c763cc4961c49"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "3406b37c5d0b1d87785158c393e5ecf19817bff47c0e4a5a9980f62f8675c453"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "b89753beb247c9e2f7f6a625ac7ad92c94b4209f526157e2231d0469d45aa100"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "8ca83817d96e4a886827f7b1e45c8bd0c9382332cf8a456ccce780bf908bd7e5"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "c92ae283028b859ec5f6433e45fe6d7876ec4873467dcf0adf8c572dbcaf1c01"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "তালেবান সৃষ্ট করেছিল",
+          "after": "তালেবান সৃষ্টি করেছিল",
+          "occurrences": 1,
+          "reason": "Restore missing vowel in verbal noun creation."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "রেষারেষি করে টিকা যাবে না",
+          "after": "রেষারেষি করে টিকে যাবে না",
+          "occurrences": 1,
+          "reason": "Correct vowel in survive/stay construction."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "আমেরিকা দায়ী করছেন",
+          "after": "আমেরিকাকে দায়ী করছেন",
+          "occurrences": 1,
+          "reason": "Restore missing object case ending."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:46:39.440798+00:00",
+        "url": null,
+        "outcome": "Fresh exact-title/author searches found related January 23 Dainik Bangla article and unrelated reports but no exact original for this January 14 text.",
+        "scope": "Shared passages do not establish the same publication edition. Retain distinct canonical entry; primary identity/date pending, no source inferred."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T13:46:39.902Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "d10e7e1623d14873ed01f84cee7fa864b1fdb7f75ca6e9ec641651231fda7614",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight paragraphs title caption headings. Corrected সৃষ্টি and টিকে vowels plus missing object ending. Preserved all named-person and country transliterations sanctions allegations historical claims dates cargo and port assertions including chronology differing from later column. Related text found in January 23 column is not exact same edition; no consolidation or original URL inference."
+        ]
       }
     },
     {
