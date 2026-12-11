@@ -22740,17 +22740,126 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "acd8a9cda0ea34cdc127e91ba8a3fc03bd4ddb506c3762d6f3752745a509d716"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "e3b929863a20c5a2d8dd3f7c87202954cf2d612da36391b270ca0b29465caeeb"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "33b0e0d1e8160d2f8f918fe7e40f9811fa964030dbbf78bc3b55e1dd35028391"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "ffbe1c5a4e24492ad08adea736bdb504fb2c2a1b20ff4158f220b9f7f55b2a7f"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "a2d0db00dc81f4db4ee1fa5b83289721c1435669b3ad6abba83df2af30abd518"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "211ffd5394707a2052f3b2c0e9e61392437f2d4b66ba6eda1dc5c90990d76777"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "dd50f5fefb66d512c8be5fce6d95217ddc14a08791372337c7a91d60bf467d53"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "197b0b7cd84d5df0bc31d628ecdd344abce0baf1bbaef6bb7403e8d13582bb0e"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "এত বেশী দরে গ্যাস",
+          "after": "এত বেশি দরে গ্যাস",
+          "occurrences": 1,
+          "reason": "Correct short vowel or missing noun case/consonant in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "মার্কেট থেকে বেশী দরে",
+          "after": "মার্কেট থেকে বেশি দরে",
+          "occurrences": 1,
+          "reason": "Correct short vowel or missing noun case/consonant in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "দাম বেশী হওয়া সত্ত্বেও",
+          "after": "দাম বেশি হওয়া সত্ত্বেও",
+          "occurrences": 1,
+          "reason": "Correct short vowel or missing noun case/consonant in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বাংলাদেশ রপ্তানি আয়",
+          "after": "বাংলাদেশের রপ্তানি আয়",
+          "occurrences": 1,
+          "reason": "Correct short vowel or missing noun case/consonant in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "গ্যাস উৎপাদ বৃদ্ধি",
+          "after": "গ্যাস উৎপাদন বৃদ্ধি",
+          "occurrences": 1,
+          "reason": "Correct short vowel or missing noun case/consonant in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "ব্লকে একটু বেশী",
+          "after": "ব্লকে একটু বেশি",
+          "occurrences": 1,
+          "reason": "Correct short vowel or missing noun case/consonant in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "অর্থনৈতিকভাবে অনেক বেশী",
+          "after": "অর্থনৈতিকভাবে অনেক বেশি",
+          "occurrences": 1,
+          "reason": "Correct short vowel or missing noun case/consonant in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "আবার বেশী দামে ইউরোপ",
+          "after": "আবার বেশি দামে ইউরোপ",
+          "occurrences": 1,
+          "reason": "Correct short vowel or missing noun case/consonant in narrow context."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "url": "https://www.shampratikdeshkal.com/opinion/84604",
+        "notes": "Fresh publisher URL fetch inaccessible. Historical Facebook search note not fresh publisher identity/date evidence; metadata retained."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T16:05:25.859Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "632ff147c1ccb41e9b462b9a1999221626cb4a77cb47c9368d05d46e689ce5a7",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all eight paragraphs fully in three bounded outputs. Six বেশি short-vowel and two missing noun-case/consonant corrections. Preserve all economic political energy security technical geographic historical assertions figures production fuel prices quantities percentages dates forecasts and quotations, names and older forms including শ্রীলংকা ইংল্যাণ্ড নিরবচ্ছিন্ন তুলাধুনো. No factual adjudication or argument rewriting. Current source unavailable; no fresh identity/date verification inferred."
+        ]
       }
     },
     {
@@ -22762,17 +22871,118 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "5656943ed9de202b19cf8c242270390c59c7eac5f3e95eac5d9cfa6ec3475263"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "0676089ac503cdcf5945a15416399387433c19a1684db80d9b8f6a48413355ed"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "d7d0267922a6af4c9d6f81f00a5a20e1f02f413c3c0d8ad153bdcc59dc85cdec"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "62e7ded7a98ca98fa149a01ba32c518c03a92f2afd071af48da537c47b9c1171"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "b8208c057b26066fb3c157d10f141e3ce334ff31c82dc14383c0f60aaaa7d252"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "876823704f5f0544c3fe3c823934962642ba6c849a34e3faf396ea5bb0209697"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "9b320f09f36dd79e0c522b31f3c70d166de42f9b1c8329d67804458908c4194e"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "6b7ffb341ce2585d08034ef8f6c2b217d951308079da0f000e6b8a015f9bb479"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "স্ট্যাম্প দিয়ে পিটিয়ে",
+          "after": "স্টাম্প দিয়ে পিটিয়ে",
+          "occurrences": 1,
+          "reason": "Correct short vowel or finite verb spelling; cricket stump spelling corroborated by contemporaneous reporting."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "যত বেশী ধর্ম",
+          "after": "যত বেশি ধর্ম",
+          "occurrences": 1,
+          "reason": "Correct short vowel or finite verb spelling; cricket stump spelling corroborated by contemporaneous reporting."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "তত বেশী বাড়ছে",
+          "after": "তত বেশি বাড়ছে",
+          "occurrences": 1,
+          "reason": "Correct short vowel or finite verb spelling; cricket stump spelling corroborated by contemporaneous reporting."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "ধর্ম অবমাননার অভিযোগ উঠে",
+          "after": "ধর্ম অবমাননার অভিযোগ ওঠে",
+          "occurrences": 1,
+          "reason": "Correct short vowel or finite verb spelling; cricket stump spelling corroborated by contemporaneous reporting."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "অঘটন তত বেশী হবে",
+          "after": "অঘটন তত বেশি হবে",
+          "occurrences": 1,
+          "reason": "Correct short vowel or finite verb spelling; cricket stump spelling corroborated by contemporaneous reporting."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "এত বেশী নেতিবাচক",
+          "after": "এত বেশি নেতিবাচক",
+          "occurrences": 1,
+          "reason": "Correct short vowel or finite verb spelling; cricket stump spelling corroborated by contemporaneous reporting."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "খুশীর খবর মনে",
+          "after": "খুশির খবর মনে",
+          "occurrences": 1,
+          "reason": "Correct short vowel or finite verb spelling; cricket stump spelling corroborated by contemporaneous reporting."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh exact title query did not produce a matching publisher page. Historical Facebook note not fresh identity/date evidence. Stump spelling attested same incident https://www.ajkerpatrika.com/crime/dhaka/ajpnsascsq0o2 and https://bangla.bdnews24.com/bangladesh/article2083783.bdnews. Name আশরাফুল আহসান also attested by Bdnews judicial report article2083894.bdnews; retain, no identity substitution."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T16:06:06.871Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "79c9a9e6a2065bc6dbf05baead9099eac1cef4ec9327e2d7905123d60ff927ea",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight paragraphs title caption headings fully in three bounded outputs. Seven narrow spelling/finite-verb corrections including cricket স্ট্যাম্প to স্টাম্প supported by contemporaneous incident reporting. All named persons including আশরাফুল আহসান retained, religious political demographic historical legal allegations figures dates quotations older/dialect forms unchanged. No factual adjudication. Empty original URL and no matching fresh exact-title result; historical Facebook note not fresh publication date/identity verification."
+        ]
       }
     },
     {
@@ -22784,17 +22994,72 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "7f11c3d43333264e406dae6a9e85b3f31e92fe8761c3d6c1a814fabc55724426"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "c71e58ec1e9bd91ddaa1cd659fa847b045c4133551c998df064bc8915452d779"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "ef3beee656b66dcfe6bf07ff93ad6520c8fbb4cb6984a6721586e69104f02646"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "93248e5c3ed1045fa7ac6217730380eee4f6c9f4c9e31f66cc32b3abff52b3de"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "347095a285e4ca01c1312db7b8e11b1fa1ae78c97bfd3f8b37c5e70d8ff99e0c"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "47a16010725356fa352f7f17a49d2062cbedfea81c16fa7935da69fe88d62ba8"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "d17f2a39885575e9982060a97aacd8fcbd06406b6019fe6744d145db85165174"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "বেশী বেশী মোনাজাতের",
+          "after": "বেশি বেশি মোনাজাতের",
+          "occurrences": 1,
+          "reason": "Correct two বেশি short vowels in one narrow phrase."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh exact-title author search returned unrelated clippings, not matching publication. Historical Facebook body-match note not fresh identity/date verification."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T16:06:49.175Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "5597f713662933f24e1f780263000a6f801badea9023b33806e1e60ae5483590",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all seven paragraphs fully in three bounded outputs. Two বেশি vowel characters corrected within one repeated phrase/rule. Preserve quoted shop sign ইসলামীক ইলেকট্রিক দোকান, names of personally known friend/professor, older forms including পৌঁছা ফুটাচ্ছে বার, all religious political historical geographic aid/disaster numerical claims interpretations quotations and arguments. No religious or factual adjudication. Empty original URL and unrelated exact-title search, historical Facebook note not fresh identity/date verification."
+        ]
       }
     },
     {

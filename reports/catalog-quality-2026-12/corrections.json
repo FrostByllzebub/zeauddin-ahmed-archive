@@ -5239,5 +5239,123 @@
       "occurrences": 1,
       "reason": "Correct vowel/consonant spelling or separate completed clauses with semicolon; preserve meaning."
     }
+  ],
+  "2022-07-21-loadshedding-niye-shorgol": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "এত বেশী দরে গ্যাস",
+      "after": "এত বেশি দরে গ্যাস",
+      "occurrences": 1,
+      "reason": "Correct short vowel or missing noun case/consonant in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "মার্কেট থেকে বেশী দরে",
+      "after": "মার্কেট থেকে বেশি দরে",
+      "occurrences": 1,
+      "reason": "Correct short vowel or missing noun case/consonant in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "দাম বেশী হওয়া সত্ত্বেও",
+      "after": "দাম বেশি হওয়া সত্ত্বেও",
+      "occurrences": 1,
+      "reason": "Correct short vowel or missing noun case/consonant in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "বাংলাদেশ রপ্তানি আয়",
+      "after": "বাংলাদেশের রপ্তানি আয়",
+      "occurrences": 1,
+      "reason": "Correct short vowel or missing noun case/consonant in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "গ্যাস উৎপাদ বৃদ্ধি",
+      "after": "গ্যাস উৎপাদন বৃদ্ধি",
+      "occurrences": 1,
+      "reason": "Correct short vowel or missing noun case/consonant in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "ব্লকে একটু বেশী",
+      "after": "ব্লকে একটু বেশি",
+      "occurrences": 1,
+      "reason": "Correct short vowel or missing noun case/consonant in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "অর্থনৈতিকভাবে অনেক বেশী",
+      "after": "অর্থনৈতিকভাবে অনেক বেশি",
+      "occurrences": 1,
+      "reason": "Correct short vowel or missing noun case/consonant in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "আবার বেশী দামে ইউরোপ",
+      "after": "আবার বেশি দামে ইউরোপ",
+      "occurrences": 1,
+      "reason": "Correct short vowel or missing noun case/consonant in narrow context."
+    }
+  ],
+  "2022-07-16-bangladesh-shudhu-manusher-hok": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "স্ট্যাম্প দিয়ে পিটিয়ে",
+      "after": "স্টাম্প দিয়ে পিটিয়ে",
+      "occurrences": 1,
+      "reason": "Correct short vowel or finite verb spelling; cricket stump spelling corroborated by contemporaneous reporting."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "যত বেশী ধর্ম",
+      "after": "যত বেশি ধর্ম",
+      "occurrences": 1,
+      "reason": "Correct short vowel or finite verb spelling; cricket stump spelling corroborated by contemporaneous reporting."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "তত বেশী বাড়ছে",
+      "after": "তত বেশি বাড়ছে",
+      "occurrences": 1,
+      "reason": "Correct short vowel or finite verb spelling; cricket stump spelling corroborated by contemporaneous reporting."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "ধর্ম অবমাননার অভিযোগ উঠে",
+      "after": "ধর্ম অবমাননার অভিযোগ ওঠে",
+      "occurrences": 1,
+      "reason": "Correct short vowel or finite verb spelling; cricket stump spelling corroborated by contemporaneous reporting."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "অঘটন তত বেশী হবে",
+      "after": "অঘটন তত বেশি হবে",
+      "occurrences": 1,
+      "reason": "Correct short vowel or finite verb spelling; cricket stump spelling corroborated by contemporaneous reporting."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "এত বেশী নেতিবাচক",
+      "after": "এত বেশি নেতিবাচক",
+      "occurrences": 1,
+      "reason": "Correct short vowel or finite verb spelling; cricket stump spelling corroborated by contemporaneous reporting."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "খুশীর খবর মনে",
+      "after": "খুশির খবর মনে",
+      "occurrences": 1,
+      "reason": "Correct short vowel or finite verb spelling; cricket stump spelling corroborated by contemporaneous reporting."
+    }
+  ],
+  "2022-07-13-bhumikhompe-biporjosto-afganistan": [
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "বেশী বেশী মোনাজাতের",
+      "after": "বেশি বেশি মোনাজাতের",
+      "occurrences": 1,
+      "reason": "Correct two বেশি short vowels in one narrow phrase."
+    }
   ]
 }
