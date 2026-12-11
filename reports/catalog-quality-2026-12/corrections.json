@@ -43,5 +43,32 @@
       "occurrences": 1,
       "reason": "Owner explicitly confirmed হালাল on 2026-12-11; incomplete-word spelling correction only."
     }
+  ],
+  "2026-08-08-gane-gane-gogonbhedi-protibad": [
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "ওয়াহিবীদের",
+      "after": "ওয়াহাবীদের",
+      "occurrences": 1,
+      "reason": "Misspelled Wahhabi movement name; retain the author’s transliteration pattern and long-vowel form, correcting only the erroneous vowel."
+    }
+  ],
+  "2026-07-18-haddi-amar-mangsho-apnar": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "আহুত বৈঠকে",
+      "after": "আহূত বৈঠকে",
+      "occurrences": 1,
+      "reason": "আহূত means summoned/invited; আহুত means offered in sacrifice. Correct contextual spelling of convened meeting."
+    }
+  ],
+  "2026-07-12-janaja-ek-monche-utshob-onno-monche": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "আড়াইশ’তম",
+      "after": "আড়াইশতম",
+      "occurrences": 1,
+      "reason": "Remove stray apostrophe inside the ordinal; numerical meaning unchanged."
+    }
   ]
 }
