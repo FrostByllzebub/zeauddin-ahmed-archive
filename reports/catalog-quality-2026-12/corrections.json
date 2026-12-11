@@ -5151,5 +5151,93 @@
       "occurrences": 1,
       "reason": "Remove erroneous visarga in অধস্তন."
     }
+  ],
+  "2022-07-30-juktorastre-agneyastro-bahoner-sangskriti": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "খামখেয়ালীপনায়",
+      "after": "খামখেয়ালিপনায়",
+      "occurrences": 1,
+      "reason": "Correct short vowel or malformed verbal suffix in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "বেশীরভাগ আততায়ীর",
+      "after": "বেশিরভাগ আততায়ীর",
+      "occurrences": 1,
+      "reason": "Correct short vowel or malformed verbal suffix in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "মানুষের চেয়ে বেশী অস্ত্র",
+      "after": "মানুষের চেয়ে বেশি অস্ত্র",
+      "occurrences": 1,
+      "reason": "Correct short vowel or malformed verbal suffix in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "বলা হয়েছে থাকে",
+      "after": "বলা হয়ে থাকে",
+      "occurrences": 1,
+      "reason": "Correct short vowel or malformed verbal suffix in narrow context."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "নাগরিক করে নিতে পারলে খুশী হয়",
+      "after": "নাগরিক করে নিতে পারলে খুশি হয়",
+      "occurrences": 1,
+      "reason": "Correct short vowel or malformed verbal suffix in narrow context."
+    }
+  ],
+  "2022-07-23-chikitsa-niye-lobdho-oviggota": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "তারা কমবেশী ধনী",
+      "after": "তারা কমবেশি ধনী",
+      "occurrences": 1,
+      "reason": "Correct vowel/consonant spelling or separate completed clauses with semicolon; preserve meaning."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "পেটে প্রচুর পানি এসে গেল ডা.",
+      "after": "পেটে প্রচুর পানি এসে গেল; ডা.",
+      "occurrences": 1,
+      "reason": "Correct vowel/consonant spelling or separate completed clauses with semicolon; preserve meaning."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "রিক্সা, বাস, ট্রেনে",
+      "after": "রিকশা, বাস, ট্রেনে",
+      "occurrences": 1,
+      "reason": "Correct vowel/consonant spelling or separate completed clauses with semicolon; preserve meaning."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "সব ডাক্তারই কমবেশী",
+      "after": "সব ডাক্তারই কমবেশি",
+      "occurrences": 1,
+      "reason": "Correct vowel/consonant spelling or separate completed clauses with semicolon; preserve meaning."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "যত জরুরীই হোক",
+      "after": "যত জরুরিই হোক",
+      "occurrences": 1,
+      "reason": "Correct vowel/consonant spelling or separate completed clauses with semicolon; preserve meaning."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "সবচেয়ে বেশী ভোগান্তি",
+      "after": "সবচেয়ে বেশি ভোগান্তি",
+      "occurrences": 1,
+      "reason": "Correct vowel/consonant spelling or separate completed clauses with semicolon; preserve meaning."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "খেয়ালখুশী মতো",
+      "after": "খেয়ালখুশি মতো",
+      "occurrences": 1,
+      "reason": "Correct vowel/consonant spelling or separate completed clauses with semicolon; preserve meaning."
+    }
   ]
 }

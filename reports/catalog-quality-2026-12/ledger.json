@@ -22551,17 +22551,104 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "7016f7804b16c2f4679c27b51aa8c843afbc5f7576a22e646e75ccf97b3ce9c0"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "e644c95cc446544de3644c64c08ec2165bd82e452ef6e3a5f20c1b3d74cc5c68"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "8c29a37b54c6a8880727c1b9f7da8301aafabc78670590bec54cc23864e061f4"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "87e5f3c553faa3d00bbf03dd280fe94be24a4587b0d67e3a27dbffa0ef35334b"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "cae4001f90e3c6903149bd71e59bc84402394c7927296662cba3f490f14a923a"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "0a2ed1ca572ddbdb8f917c29d17def8d1b45966fc12681847f132ffe4350f203"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "f1dbead74c57f1d11cd154687db87bf8c73841476ac00bb93e67cf95c977037d"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "a0e2751c2251146ac390f9aefde807ba93bf3913d1e10be2e7a58e52eda768d0"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "খামখেয়ালীপনায়",
+          "after": "খামখেয়ালিপনায়",
+          "occurrences": 1,
+          "reason": "Correct short vowel or malformed verbal suffix in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "বেশীরভাগ আততায়ীর",
+          "after": "বেশিরভাগ আততায়ীর",
+          "occurrences": 1,
+          "reason": "Correct short vowel or malformed verbal suffix in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "মানুষের চেয়ে বেশী অস্ত্র",
+          "after": "মানুষের চেয়ে বেশি অস্ত্র",
+          "occurrences": 1,
+          "reason": "Correct short vowel or malformed verbal suffix in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "বলা হয়েছে থাকে",
+          "after": "বলা হয়ে থাকে",
+          "occurrences": 1,
+          "reason": "Correct short vowel or malformed verbal suffix in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "নাগরিক করে নিতে পারলে খুশী হয়",
+          "after": "নাগরিক করে নিতে পারলে খুশি হয়",
+          "occurrences": 1,
+          "reason": "Correct short vowel or malformed verbal suffix in narrow context."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty. Fresh exact-title and author query returned an unrelated historical compilation, no matching publisher page. No new identity/date verification."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T15:59:07.603Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "720e1362a6bb6ed8fc13f0cf4a49248358e74d114ec8fd0ef3e0d345b16b17dc",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight paragraphs, title caption headings fully in three bounded chunks. Five narrow short-vowel or malformed verbal-suffix corrections. Preserve every constitutional legal historical statistical political medical biographical or brand assertion and numerical claim, all names quotations foreign transliterations older/dialect variants including শ্লোগান এলোপাথাড়ি করেছিলো. No factual adjudication. Original source empty and exact title query unrelated; no fresh source identity/date verification."
+        ]
       }
     },
     {
@@ -22573,17 +22660,75 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "তারা কমবেশী ধনী",
+          "after": "তারা কমবেশি ধনী",
+          "occurrences": 1,
+          "reason": "Correct vowel/consonant spelling or separate completed clauses with semicolon; preserve meaning."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "পেটে প্রচুর পানি এসে গেল ডা.",
+          "after": "পেটে প্রচুর পানি এসে গেল; ডা.",
+          "occurrences": 1,
+          "reason": "Correct vowel/consonant spelling or separate completed clauses with semicolon; preserve meaning."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "রিক্সা, বাস, ট্রেনে",
+          "after": "রিকশা, বাস, ট্রেনে",
+          "occurrences": 1,
+          "reason": "Correct vowel/consonant spelling or separate completed clauses with semicolon; preserve meaning."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সব ডাক্তারই কমবেশী",
+          "after": "সব ডাক্তারই কমবেশি",
+          "occurrences": 1,
+          "reason": "Correct vowel/consonant spelling or separate completed clauses with semicolon; preserve meaning."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "যত জরুরীই হোক",
+          "after": "যত জরুরিই হোক",
+          "occurrences": 1,
+          "reason": "Correct vowel/consonant spelling or separate completed clauses with semicolon; preserve meaning."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "সবচেয়ে বেশী ভোগান্তি",
+          "after": "সবচেয়ে বেশি ভোগান্তি",
+          "occurrences": 1,
+          "reason": "Correct vowel/consonant spelling or separate completed clauses with semicolon; preserve meaning."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "খেয়ালখুশী মতো",
+          "after": "খেয়ালখুশি মতো",
+          "occurrences": 1,
+          "reason": "Correct vowel/consonant spelling or separate completed clauses with semicolon; preserve meaning."
+        }
+      ],
+      "unresolved": [
+        "Paragraph5 এই সকল হয়রানি মুক্তি পেতে: owner asked whether missing থেকে intended; original retained pending confirmation."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-11T16:00:02.765546+00:00",
+        "paragraphsRead": 8,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all eight paragraphs title caption headings in three bounded outputs. Seven narrow short-vowel/consonant spelling or clause punctuation corrections. Preserve owner-confirmed family মহিউদ্দিন আহমেদ, all personal/family/doctor names quotations diagnoses test results procedures amounts historical medical political and workplace allegations, accepted older forms and foreign transliterations. Semicolon separates existing completed clauses without changing tense. No medical guidance or factual adjudication. Publisher URL inaccessible; historical matching source note not fresh identity/date evidence. Missing preposition question pending; not counted complete."
       }
     },
     {
