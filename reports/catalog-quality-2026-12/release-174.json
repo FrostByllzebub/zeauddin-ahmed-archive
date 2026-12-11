@@ -1,0 +1,137 @@
+{
+  "version": 174,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-12-31-afganistane-nari-shikkha": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "এখন বিশ্ববিদ্যালয় মেয়েদের জন্য নিষিদ্ধ",
+        "after": "এখন বিশ্ববিদ্যালয়ে মেয়েদের জন্য নিষিদ্ধ",
+        "occurrences": 1,
+        "reason": "Restore locative case ending."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "তারা হয়ে উঠেন কাফের",
+        "after": "তারা হয়ে ওঠেন কাফের",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "শফি হুজুর প্রচুর লেখাপড়া করেছে",
+        "after": "শফি হুজুর প্রচুর লেখাপড়া করেছেন",
+        "occurrences": 1,
+        "reason": "Restore honorific verb ending."
+      }
+    ],
+    "2022-12-29-kutniti-sima-porisima": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "কূটনৈতিকদের",
+        "after": "কূটনীতিকদের",
+        "occurrences": 1,
+        "reason": "Correct person noun; retain diplomatic adjective elsewhere."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "ব্যক্তি কূটনৈতিক নয়",
+        "after": "ব্যক্তি কূটনীতিক নয়",
+        "occurrences": 1,
+        "reason": "Correct person noun."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "কূটনৈতিকদের",
+        "after": "কূটনীতিকদের",
+        "occurrences": 3,
+        "reason": "Correct person noun in three contexts."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "হয়ে উঠেন",
+        "after": "হয়ে ওঠেন",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 3,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "কূটনৈতিকেরা",
+        "after": "কূটনীতিকেরা",
+        "occurrences": 1,
+        "reason": "Correct person noun."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "সব কূটনৈতিক গল্ফ",
+        "after": "সব কূটনীতিক গল্ফ",
+        "occurrences": 1,
+        "reason": "Correct person noun."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "খুব বেশী ফলপ্রসূ",
+        "after": "খুব বেশি ফলপ্রসূ",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি using unique context."
+      }
+    ]
+  },
+  "correctedOccurrences": 15,
+  "liveSeoEvidence": "live-checkpoint-174.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 159,
+    "corrected": 115,
+    "reviewedParagraphs": 1382,
+    "remaining": 341,
+    "tracks": {
+      "identity": {
+        "verified": 85,
+        "remaining": 415
+      },
+      "datesAndProvenance": {
+        "verified": 84,
+        "remaining": 416
+      },
+      "sourceAvailability": {
+        "verified": 146,
+        "remaining": 354
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "All narrow field occurrence guards passed. Initial 187 review recorder used no-change before its changes array was populated; ledger status corrected to reviewed-corrected and validator rerun before publication. Full paragraph hashes reflect corrected article text. No ambiguous meanings or factual assertions altered.",
+  "provenance": "Read columns 187 and 188 completely, eight paragraphs each, including title caption and headings. Original URL empty for 187 and exact title-author search recovered no publisher. Deshkal URL 99360 retrieval failed for 188 and exact title-author search recovered no source. Identity and publication-date tracks remain pending. Preserve numerical religious political historical legal claims and all names or attested transliteration variants. Two prior explicit provenance issues remain unresolved.",
+  "warnings": [],
+  "sourceCommit": "f1e6cc43bbb8cca2675c2c4ba7b88cf385ed360e",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "githubCommit": "3c5913e0161d91d705add4e805eeaea423246e6f",
+  "deploymentId": "appgdep_6b1c0416f74c8191a6613ac16bfd6abc",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "23b59f992e0acb9a89e62adac94bf0d38955021826f664e4c2ab7b52636767e0",
+  "verifiedAt": "2026-12-11T14:10:56.818192+00:00",
+  "githubValidation": {
+    "runId": 48799195610,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 article routes and images, revisions, security headers, search, feed and anonymous private endpoint denial passed. All 11 correction rules and 15 occurrences verified against six complete expected live paragraphs; original paragraphs absent."
+}
