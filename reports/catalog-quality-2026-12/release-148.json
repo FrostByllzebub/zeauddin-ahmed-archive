@@ -1,0 +1,108 @@
+{
+  "version": 148,
+  "sourceCommit": "a7a59a46748dda674ab106ec50220d13768da992",
+  "githubCommit": "c98464bbb594e79ac96686c2fa36955114aae526",
+  "deploymentId": "appgdep_6b1bd22432d08191ac766408014f4467",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T10:37:52.261752+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48765114504,
+    "conclusion": "success"
+  },
+  "catalogRevision": "11e4c2bfcbcbbe4c56535e2e69302ca93be8f058be1a8ae010a37f3a2eb97942",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2024-12-18-israelke-challenge-chhure-asader-poton": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "রাজধানী দামেস্ক দখল আসে",
+        "after": "রাজধানী দামেস্ক দখলে আসে",
+        "occurrences": 1,
+        "reason": "Restore missing locative vowel."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "সুন্নি বিদ্রোহী গোষ্ঠী বিজয় সম্ভব হয়",
+        "after": "সুন্নি বিদ্রোহী গোষ্ঠীর বিজয় সম্ভব হয়",
+        "occurrences": 1,
+        "reason": "Restore missing possessive র."
+      }
+    ],
+    "2024-12-15-bharat-bangladesh-shomporko": [
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "পানি স্বভাব নিচে দিকে গড়ানো",
+        "after": "পানির স্বভাব নিচের দিকে গড়ানো",
+        "occurrences": 1,
+        "reason": "Restore two missing possessive endings; matching publisher wording corroborates."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "ভারতের মোট রপ্তানি ২.৫ শতাংশ",
+        "after": "ভারতের মোট রপ্তানির ২.৫ শতাংশ",
+        "occurrences": 1,
+        "reason": "Restore missing possessive ending before percentage; preserve figure."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "উত্তেজনার যতই বাড়ুক না কেন",
+        "after": "উত্তেজনা যতই বাড়ুক না কেন",
+        "occurrences": 1,
+        "reason": "Remove stray possessive র from subject; matching publisher sentence corroborates."
+      }
+    ],
+    "2024-12-08-manush-ontorborti-sorkarer-shofolota-chay": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "তাদের শত্রু। ’",
+        "after": "তাদের শত্রু।’",
+        "occurrences": 1,
+        "reason": "Remove stray space before closing quotation mark; preserve quoted wording."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "রাজনীতির লেজুড়বৃত্তির করার অভ্যাস",
+        "after": "রাজনীতির লেজুড়বৃত্তি করার অভ্যাস",
+        "occurrences": 1,
+        "reason": "Remove stray possessive র before করার."
+      }
+    ]
+  },
+  "liveSeoEvidence": "live-checkpoint-148.json",
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, feed and anonymous private endpoint denial passed. Seven exact correction records verified live.",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 103,
+    "corrected": 61,
+    "reviewedParagraphs": 871,
+    "remaining": 397,
+    "tracks": {
+      "identity": {
+        "verified": 48,
+        "remaining": 452
+      },
+      "datesAndProvenance": {
+        "verified": 49,
+        "remaining": 451
+      },
+      "sourceAvailability": {
+        "verified": 64,
+        "remaining": 436
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 5,
+    "complete": false
+  },
+  "provenance": "Matching cached publisher editions checked for columns 102 and 103; direct HTTP returned 403, not evidence of deletion. Column 104 original source remains unknown after exact-title search. Five internal provenance issues and column 97 missing-word question remain open."
+}
