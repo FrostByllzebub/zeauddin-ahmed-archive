@@ -4622,5 +4622,28 @@
       "occurrences": 1,
       "reason": "Correct বেশি vowel."
     }
+  ],
+  "2022-09-17-sheikh-hasina-bharat-theke-ki-ki-enechen": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "পদমর্যাদার ব্যক্তি ভারতের এলে",
+      "after": "পদমর্যাদার ব্যক্তি ভারতে এলে",
+      "occurrences": 1,
+      "reason": "Correct locative case ending."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "লোকসংখ্যা বেশী",
+      "after": "লোকসংখ্যা বেশি",
+      "occurrences": 1,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "ভারতের সার্বভৌমত্বের খর্ব হবে",
+      "after": "ভারতের সার্বভৌমত্ব খর্ব হবে",
+      "occurrences": 1,
+      "reason": "Remove erroneous possessive ending before finite passive predicate."
+    }
   ]
 }

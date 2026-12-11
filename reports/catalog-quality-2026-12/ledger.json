@@ -21436,17 +21436,91 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "584b9d5be7df09b49f588120300d71335a04adcbc0f8f957aae1fc9d297cff64"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "93a0818981c6482584b6843f9948d66ed568723ef7a7ea5487ccf97274d03d97"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "ed1a22a09f0ee7362faa28b82216f83636fa4f17cd26a1702b7c017133ca13fe"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "afc4a03bc1022c1ba6844e3302c8a1342ebe79918b97e368254aa697719a87e6"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "284559a8ccd57ecbf6dca1efeb22cc69a121293e4f77b55ace46b8a73fd7f202"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "2d92631c19c3780c9c23eb34ab36fe6c2057ebc25f3524f2dac40f56a38e29ad"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "ad2efd0f7a7cf8d4e8aec767ddadd75806d4370bd817337f505a62a886822103"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "8dca1ef03b0a8977bebe75c0662b05e78c69aeed637661a5104e8137021b6a51"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "পদমর্যাদার ব্যক্তি ভারতের এলে",
+          "after": "পদমর্যাদার ব্যক্তি ভারতে এলে",
+          "occurrences": 1,
+          "reason": "Correct locative case ending."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "লোকসংখ্যা বেশী",
+          "after": "লোকসংখ্যা বেশি",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "ভারতের সার্বভৌমত্বের খর্ব হবে",
+          "after": "ভারতের সার্বভৌমত্ব খর্ব হবে",
+          "occurrences": 1,
+          "reason": "Remove erroneous possessive ending before finite passive predicate."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "url": "https://www.dainikbangla.com.bd/opinion/1977/ভারতের-সঙ্গে-সম্পর্ক-কেন-জরুরি",
+        "notes": "Freshly read all eight Dainik Bangla paragraphs and author bio. Matching cross-publication with parallel headline ভারতের সঙ্গে সম্পর্ক কেন জরুরি, dated 18 September 2022 10:38. Primary Sangbad 17 September metadata remains pending direct reconciliation; do not replace it with secondary edition date. Publisher shares some original case-ending errors; corrections do not alter political or historical claims."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T15:29:18.644Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "8aa81fb9e6a6fbb461da155e8e632acab4f3fbadee5deee4cee2e5e4ab6d009d",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all eight paragraphs fully in bounded chunks; compared all eight publisher paragraphs and bio. Three narrow vowel/case-ending spelling corrections. Preserve all historical political numerical claims forecasts names quotations older variants and primary publication/date; secondary publisher date is not proof of primary date."
+        ]
       }
     },
     {
