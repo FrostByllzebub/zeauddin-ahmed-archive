@@ -1,0 +1,209 @@
+{
+  "version": 189,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-08-20-deshe-deshe-durniti-o-arth-pacharer-sworup": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "দুর্নীতি কমবেশী সব দেশেই",
+        "after": "দুর্নীতি কমবেশি সব দেশেই",
+        "occurrences": 1,
+        "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "দেশে দেশে গড়ে উঠা",
+        "after": "দেশে দেশে গড়ে ওঠা",
+        "occurrences": 1,
+        "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "কিন্তু বেশীরভাগ ক্ষেত্রে",
+        "after": "কিন্তু বেশিরভাগ ক্ষেত্রে",
+        "occurrences": 1,
+        "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "তথ্য আবার সাক্ষী বা প্রমাণক",
+        "after": "তথ্য আবার সাক্ষ্য বা প্রমাণক",
+        "occurrences": 1,
+        "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "পার্থের বাংলাদেশী কয়েকজন",
+        "after": "পার্থের বাংলাদেশি কয়েকজন",
+        "occurrences": 1,
+        "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "মালয়েশীয়া",
+        "after": "মালয়েশিয়া",
+        "occurrences": 2,
+        "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বাংলাদেশ থেকে অনেক বেশী",
+        "after": "বাংলাদেশ থেকে অনেক বেশি",
+        "occurrences": 1,
+        "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "অবৈধ অর্থ পেয়ে খুশী",
+        "after": "অবৈধ অর্থ পেয়ে খুশি",
+        "occurrences": 1,
+        "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "আওয়ামী লীগে নেতাদের দুর্নীতির",
+        "after": "আওয়ামী লীগের নেতাদের দুর্নীতির",
+        "occurrences": 1,
+        "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "বাইরে লোক খুব বেশী নেই",
+        "after": "বাইরে লোক খুব বেশি নেই",
+        "occurrences": 1,
+        "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+      }
+    ],
+    "2022-08-13-jbalani-teler-dam-o-kichu-proshno": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "বিজিপি’র পাহারা",
+        "after": "বিজিবি’র পাহারা",
+        "occurrences": 1,
+        "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "খুব বেশী নয়",
+        "after": "খুব বেশি নয়",
+        "occurrences": 1,
+        "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "দরের চেয়ে বেশী",
+        "after": "দরের চেয়ে বেশি",
+        "occurrences": 1,
+        "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "দাম এখনো বেশী",
+        "after": "দাম এখনো বেশি",
+        "occurrences": 1,
+        "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "অনেক আগে বেশী দামে",
+        "after": "অনেক আগে বেশি দামে",
+        "occurrences": 1,
+        "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "টাকারও বেশী",
+        "after": "টাকারও বেশি",
+        "occurrences": 1,
+        "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "আন্তর্জাতিক বাজারে চাহিদা বেশী",
+        "after": "আন্তর্জাতিক বাজারে চাহিদা বেশি",
+        "occurrences": 1,
+        "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "কম মজুরীর শ্রমের",
+        "after": "কম মজুরির শ্রমের",
+        "occurrences": 1,
+        "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "অফিস করার দাবী কেউ",
+        "after": "অফিস করার দাবি কেউ",
+        "occurrences": 1,
+        "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "রিক্সাচালক বাঁচবে না",
+        "after": "রিকশাচালক বাঁচবে না",
+        "occurrences": 1,
+        "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "ফুল-চাষী ও ফুল-বিক্রেতাকে",
+        "after": "ফুল-চাষি ও ফুল-বিক্রেতাকে",
+        "occurrences": 1,
+        "reason": "Correct vowel or consonant spelling in specific context; border-force acronym বিজিবি attested by official bgb.gov.bd."
+      }
+    ]
+  },
+  "correctedOccurrences": 22,
+  "verifiedFullLiveParagraphs": 8,
+  "liveSeoEvidence": "live-checkpoint-189.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 182,
+    "corrected": 138,
+    "reviewedParagraphs": 1562,
+    "remaining": 318,
+    "tracks": {
+      "identity": {
+        "verified": 89,
+        "remaining": 411
+      },
+      "datesAndProvenance": {
+        "verified": 88,
+        "remaining": 412
+      },
+      "sourceAvailability": {
+        "verified": 157,
+        "remaining": 343
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "sourceCommit": "8279d3a8a99cdeaf791eee6466d906ece78f37bd",
+  "githubCommit": "d42080e2bff03d8dcca3b06ba80f26b884066d5d",
+  "deploymentId": "appgdep_6b1c1be45c9c81918511a62e7742e173",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "13d2cbf93b1f4c137af4d2cf880a5142354c26c3b2306826cdd8b149df8c62b2",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-11T15:52:14.709426+00:00",
+  "githubValidation": {
+    "runId": 48817964769,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images revisions security headers search feed and anonymous private endpoint denial passed. All twenty-one correction rules/twenty-two occurrences verified using eight complete expected live paragraphs; original paragraphs absent.",
+  "provenance": "Read columns 216 and 217 fully, eight and seven paragraphs plus titles captions headings. Column216 eleven narrow spelling case/evidence-noun corrections; owner question ভারতে নিয়ে versus ভারতে গিয়ে preserved and not counted complete. Column217 eleven narrow corrections including Bangladesh border-force acronym বিজিবি corroborated by official bgb.gov.bd, six বেশি vowels, মজুরি দাবি রিকশা চাষি. Preserve all names older forms apostrophes quotations political historical legal financial fuel-price exchange-rate numerical claims and forecasts. Sangbad lead73589 inaccessible;73014 redirects generic opinion listing. Historical Facebook/publisher notes not counted fresh identity/date. Two earlier provenance issues and owner wording questions remain open.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
