@@ -1,0 +1,119 @@
+{
+  "version": 201,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-04-02-sunny-leoner-dhaka-sofor-o-protibad": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "নিকট দাবী করে",
+        "after": "নিকট দাবি করে",
+        "occurrences": 1,
+        "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "নামীদামী অভিনেত্রী",
+        "after": "নামিদামি অভিনেত্রী",
+        "occurrences": 1,
+        "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "খুব বেশী নারী",
+        "after": "খুব বেশি নারী",
+        "occurrences": 1,
+        "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "কোলকাতার সোনাগাজি পতিতালয়",
+        "after": "কোলকাতার সোনাগাছি পতিতালয়",
+        "occurrences": 1,
+        "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "আরবী",
+        "after": "আরবি",
+        "occurrences": 2,
+        "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "মালয়েশীয়া",
+        "after": "মালয়েশিয়া",
+        "occurrences": 3,
+        "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+      }
+    ],
+    "2022-03-26-koronay-labh-khoter-hisab": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "লোকদের টিকা দেয়ায় ব্যবস্থা",
+        "after": "লোকদের টিকা দেয়ার ব্যবস্থা",
+        "occurrences": 1,
+        "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "করোনা মহামারীর প্রাদুর্ভাবের",
+        "after": "করোনা মহামারির প্রাদুর্ভাবের",
+        "occurrences": 1,
+        "reason": "Correct short vowel or suffix spelling; Sonagachi place spelling corroborated by Kolkata local publisher, no location substitution."
+      }
+    ]
+  },
+  "correctedOccurrences": 11,
+  "verifiedFullLiveParagraphs": 5,
+  "liveSeoEvidence": "live-checkpoint-201.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 205,
+    "corrected": 161,
+    "reviewedParagraphs": 1746,
+    "remaining": 295,
+    "tracks": {
+      "identity": {
+        "verified": 90,
+        "remaining": 410
+      },
+      "datesAndProvenance": {
+        "verified": 89,
+        "remaining": 411
+      },
+      "sourceAvailability": {
+        "verified": 182,
+        "remaining": 318
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "sourceCommit": "9a4d8284e8fcd496496d9839d350294c80a403ab",
+  "githubCommit": "c7da027e76585e2bdabcf136d18bf43fea58669a",
+  "deploymentId": "appgdep_6b1c2e2ee674819183354b93ada3988a",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "dae3582c718e5925237ba4f778766f81232917549f324b4915f161586a280388",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-11T17:10:47.890768+00:00",
+  "githubValidation": {
+    "runId": 48832756542,
+    "conclusion": "success"
+  },
+  "smoke": "All500 routes/images revision security headers search feed private endpoint denial passed on retry. Eight guarded rules/eleven occurrences verified in five complete live paragraphs; originals absent; boundary whitespace trimmed only. Source/live catalog revision and search manifest equal.",
+  "validationHistory": "Build65 tests passed terminal0. Live SEO500 zero failures sitemap complete. Exact GitHub code head CI success. First smoke caught production search manifest differing during deployment propagation. Independently re-fetched live catalog revision and search manifest, both exact matches, then reran only failed smoke against same deployment; terminal0. No redeployment or weakened guard.",
+  "provenance": "Column241 all seven paragraphs read including sentence split across paragraphs4/5, nine spelling occurrences fixed. Sonagachi same-location spelling corroborated Anandabazar1540106; preserve dictionary-attested আপসোস (government accessible dictionary), personal/foreign names quoted speech historical political religious legal sexual/social allegations figures and older variants. Explicit guard confirms প্রতিবেশী unchanged; only narrow বেশী context edited. Owner question paragraph3 রাজপুত vs রাজপুত্র unresolved; retain original and partial review, not counted complete. Column242 all eight paragraphs fully read, two narrow suffix/vowel corrections, all medical public-health environmental historical numerical assertions retained without adjudication/guidance. Original URLs empty, fresh exact-title/author queries no match; no fresh primary identity/date proof. Two earlier provenance issues and owner questions remain unresolved.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
