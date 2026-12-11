@@ -1,0 +1,87 @@
+{
+  "version": 154,
+  "sourceCommit": "debc5e17d48b59393f323ab503f770e851957967",
+  "githubCommit": "b459c83a3df2257768e700c380ba1f182de0242e",
+  "deploymentId": "appgdep_6b1bdbd0c31481919cc474033a1cb852",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T11:19:53.081305+00:00",
+  "tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48771681431,
+    "conclusion": "success"
+  },
+  "catalogRevision": "c987e74915064b50dd613642c41fcc86cc6022db450f5b4c9cdb77ae6f0d0c46",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2024-06-15-bangladesh-bank-e-sangbadikder-probesh-niye-bitorko": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "সিপিডি’র ফেলো",
+        "after": "সিপিডির ফেলো",
+        "occurrences": 1,
+        "reason": "Remove unnecessary possessive apostrophe."
+      }
+    ],
+    "2024-06-08-nojirbihin-benzir": [
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "অন্য সাংবাদিকেরা ভয়ে গাজা ছাড়েননি।",
+        "after": "অন্য সাংবাদিকেরা ভয়ে গাজা ছাড়েননি?",
+        "occurrences": 1,
+        "reason": "Use question mark to close the sentence introduced by সাংবাদিকগণ কি জানেন না."
+      }
+    ],
+    "2024-06-01-durbal-banker-sadgoti-dorkar": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "৪১ হাজার কোটি টাকা বিপরীতে",
+        "after": "৪১ হাজার কোটি টাকার বিপরীতে",
+        "occurrences": 1,
+        "reason": "Restore missing possessive ending before বিপরীতে."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "নিজেদের ক্ষমতার জাহির করত",
+        "after": "নিজেদের ক্ষমতা জাহির করত",
+        "occurrences": 1,
+        "reason": "Remove stray possessive ending before জাহির করত."
+      }
+    ]
+  },
+  "smoke": "All 500 routes/images, catalog/search revisions, security headers, feed and anonymous private endpoint denial passed. Four exact corrections verified live.",
+  "liveSeoEvidence": "live-checkpoint-154.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 117,
+    "corrected": 75,
+    "reviewedParagraphs": 1008,
+    "remaining": 383,
+    "tracks": {
+      "identity": {
+        "verified": 59,
+        "remaining": 441
+      },
+      "datesAndProvenance": {
+        "verified": 60,
+        "remaining": 440
+      },
+      "sourceAvailability": {
+        "verified": 83,
+        "remaining": 417
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 9,
+    "complete": false
+  },
+  "provenance": "Column 121 still has no recovered primary source. Column 122 matching secondary publisher has a different current headline, tracked separately. Column 123 secondary edition recovered through publisher /bn/ path after initial bn-subdomain retrieval failed; added documentation evidence after deployment, without runtime changes. Primary dates remain unchanged. Nine provenance issues remain open."
+}
