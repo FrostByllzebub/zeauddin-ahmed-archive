@@ -7,6 +7,7 @@ import { siteOrigin, sitePages } from '../lib/site-pages';
 import type { SearchShard } from '../lib/archive-search';
 import { imageDimensions } from './image-dimensions';
 import { editorialCovers } from '../lib/editorialCovers';
+import { exactPublicationDate } from '../lib/publication-dates';
 
 export function publicationArtifacts() {
   const output = new Map<string, string>();
@@ -38,7 +39,7 @@ export function publicationArtifacts() {
     years: [...shards.keys()].sort().reverse(), revisions, records: articles.length }) + '\n');
   const escape = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&apos;');
   const feedArticles = [...articles].filter(a => a.publicationStatus !== 'unpublished').sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt)).slice(0,50);
-  output.set('public/feed.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>জিয়ার দৃষ্টিতে</title><link>'+siteOrigin+'</link><description>জিয়াউদ্দীন আহমেদের কলাম ও প্রবন্ধ</description><language>bn</language>'+feedArticles.map(a=>'<item><title>'+escape(a.title)+'</title><link>'+siteOrigin+'/articles/'+a.slug+'</link><guid isPermaLink="true">'+siteOrigin+'/articles/'+a.slug+'</guid><pubDate>'+new Date(a.publishedAt+'T00:00:00+06:00').toUTCString()+'</pubDate><description>'+escape(a.body.flatMap(s=>s.paragraphs).join(' ').slice(0,400))+'</description></item>').join('')+'</channel></rss>\n');
+  output.set('public/feed.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>জিয়ার দৃষ্টিতে</title><link>'+siteOrigin+'</link><description>জিয়াউদ্দীন আহমেদের কলাম ও প্রবন্ধ</description><language>bn</language>'+feedArticles.map(a=>'<item><title>'+escape(a.title)+'</title><link>'+siteOrigin+'/articles/'+a.slug+'</link><guid isPermaLink="true">'+siteOrigin+'/articles/'+a.slug+'</guid>'+(exactPublicationDate(a)?'<pubDate>'+new Date(a.publishedAt+'T00:00:00+06:00').toUTCString()+'</pubDate>':'')+'<description>'+escape(a.body.flatMap(s=>s.paragraphs).join(' ').slice(0,400))+'</description></item>').join('')+'</channel></rss>\n');
   output.set('public/catalog-version.json', JSON.stringify({count:articles.length, revision:createHash('sha256').update(JSON.stringify(articles)).digest('hex'), slugs:articles.map(a=>a.slug)})+'\n');
   const urls: Array<{ path: string; lastmod?: string }> = [...sitePages.map(page => ({ path: page.path })),
     // Historical newspaper publication dates do not establish when our web page

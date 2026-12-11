@@ -3,6 +3,8 @@ import { withOnlinePublicationDate } from "./publication-dates";
 import { folderArticles } from "./folderArticles";
 import { applyBengaliCopyEdits } from "./bengali-copy-edit";
 import { applyCatalogCopyEdits } from "./catalog-copy-edits";
+import { consolidatedArticles } from "./consolidated-articles";
+import { applyCatalogCleanup } from "./catalog-cleanup";
 
 export type ArchiveArticle = {
   slug: string;
@@ -4625,7 +4627,7 @@ const correctedArtrirAttohottaArticle = (article: ArchiveArticle): ArchiveArticl
   return { ...article, body };
 };
 
-export const articles: ArchiveArticle[] = [...currentArticles, ...folderArticles]
+export const catalogSourceRecords: ArchiveArticle[] = [...currentArticles, ...folderArticles]
   .map(correctedTabligArticle)
   .map(correctedAsadArticle)
   .map(correctedBharatBangladeshArticle)
@@ -4725,3 +4727,5 @@ export const articles: ArchiveArticle[] = [...currentArticles, ...folderArticles
 export function getArticle(slug: string) {
   return articles.find((article) => article.slug === slug);
 }
+
+export const articles: ArchiveArticle[] = catalogSourceRecords.filter(article=>!consolidatedArticles[article.slug]).map(applyCatalogCleanup);

@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { articles, type ArchiveArticle } from '../lib/articles';
+import { catalogSourceRecords, type ArchiveArticle } from '../lib/articles';
 import ledger from '../reports/bengali-spelling-review.json' with { type: 'json' };
 import dateReview from '../reports/publication-date-review.json' with { type: 'json' };
 import { restoreArticleMaintenance } from '../lib/article-maintenance';
@@ -11,7 +11,7 @@ const hash = (value: unknown) => createHash('sha256').update(JSON.stringify(valu
 
 export function validateBengaliCopyEdits() {
   let reviewed = 0, corrected = 0;
-  const bySlug = new Map(articles.map(restoreCatalogCopyEdits).map(restoreArticleMaintenance).map(article => [article.slug, article]));
+  const bySlug = new Map(catalogSourceRecords.map(restoreCatalogCopyEdits).map(restoreArticleMaintenance).map(article => [article.slug, article]));
   for (const review of ledger.records as Review[]) {
     if (!review.status.startsWith('REVIEWED')) continue;
     const currentArticle = bySlug.get(review.slug);

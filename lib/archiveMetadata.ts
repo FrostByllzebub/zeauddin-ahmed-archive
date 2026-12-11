@@ -1827,13 +1827,6 @@ export const archiveMetadata = [
     "publishedDateLabel": "২৩ ডিসেম্বর ২০২১"
   },
   {
-    "slug": "2021-12-23-amerikake-tusht-rakha-kthin",
-    "title": "আমেরিকাকে তুষ্ট রাখা কঠিন",
-    "publication": "সংবাদ",
-    "publishedAt": "2021-12-23",
-    "publishedDateLabel": "২৩ ডিসেম্বর ২০২১"
-  },
-  {
     "slug": "2021-12-19-mryadapurn-pde-nyuntm-man-chai",
     "title": "মর্যাদাপূর্ণ পদে ন্যূনতম মান চাই",
     "publication": "সংবাদ",

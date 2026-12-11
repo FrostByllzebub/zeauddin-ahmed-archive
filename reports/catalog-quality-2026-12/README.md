@@ -38,3 +38,11 @@ Preserve: খসরুজ্জমান; মর্তুজা; ডোরিন
 Version 125, GitHub commit `23a596eca3dae3b9f8dac5256b099afdd308752a`, published 2026-12-11. All 50 tests, types, 506 rendered canonical routes and the deployment budget passed. Live verification checked all 501 article routes and catalog images, document security headers, current search revisions, feed and anonymous private-endpoint denial. GitHub CI run `48733800796` succeeded. Browser testing confirmed both টাঁকশাল and টাকশাল return the same 26 results with no console errors.
 
 Changes: grapheme/word-safe Bengali descriptions; author profile URL and language in Article structured data; PNG social renditions of the two existing SVG illustrations; documented search equivalents টাঁকশাল/টাকশাল and কাওয়্যা/কাউয়া; removal of unsupported historical-date `lastmod` values. The audit remains incomplete. `progress.json` counts only fresh paragraph-level review, not the historical 486-article review. Three subsequent metadata-only author-name corrections are recorded separately in `corrections.json`.
+
+## Owner-approved follow-up changes
+
+The owner approved consolidating the identical-text 2021-12-23 pair into the Deshkal identity, permanently redirecting the other URL and retaining the attribution uncertainty in private audit history. The private decision record lives in the reference-library private backup folder. The original source record remains intact for the frozen historical review. Public metadata, search, sitemap, feed, neighbors and counts use the 500 canonical entries. Saved and continue-reading slugs migrate to the canonical identity.
+
+The owner separately requested removing the canonical article's first three and last three paragraphs: repeated publication caption, title/byline, trailing author bio and email. Exact-source guards verify the six removals; all seven substantive paragraphs remain byte-identical. This is an authorized structural cleanup, not a claim that the article's fresh proofreading is complete.
+
+Seventeen entries explicitly label the publication day unknown. Their internal sorting dates must not appear as exact `datePublished`, `article:published_time`, RSS publication dates or HTML datetime values. Those values are now omitted without changing the displayed labels or internal catalog dates. Unpublished manuscript receipt dates remain visibly identified as receipt dates.

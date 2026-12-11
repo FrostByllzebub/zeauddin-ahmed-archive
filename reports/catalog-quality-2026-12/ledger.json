@@ -281,11 +281,47 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "pending",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "529bfb096ab8bb9a63c6ebd93e8469ebfd3974b4a668c6c9f33dfe60b8db5a93"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "849f6d50e99002f581cf6b55300ad7d3ed2817547492dd69f6889998126d776f"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "eb8c0f6cf625df3f41d2a54112f7f1c6dea6692cf209a20067d7d7391a322f1d"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "c5736c68bb3e771be489c2ce13b5afaafcd5106c96f8fcc0faf9ce5aeef00b55"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "61feb8b4e63e3c7f7314d4cade1ac00a8b79966b4038e91ef4cfba96973e8e10"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "403cc8465ce5f6158912184fdf4d80cd8d97b6a4629e28c15dbeba7da761af1c"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "82bcea1ef59a2a8458a8e690dbf8f512ed6cc6543ad5c7c723c634e09fe12593"
+        }
+      ],
       "changes": [],
-      "unresolved": []
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T07:15:56.173083+00:00",
+        "titleAndCaptionReviewed": true,
+        "notes": [
+          "Read all seven paragraphs, including religious quotations, foreign names and compounds. No definite spelling or punctuation correction identified; accepted variants and substantive assertions retained."
+        ]
+      }
     },
     {
       "number": 7,
@@ -297,11 +333,55 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "pending",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "1c198b14139b2507f5862a68cea28b76c7383986143121786f2a47a1ffa91286"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "a4b185f537eddc7d3dc5fa7534c2eb525e70b9a3b80c63628579fcb8f7e9b295"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "b2a36d72116ddd2495dd57cb036ff0482cdb744f07f41d5746b508ecb49db8dc"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "4e9ea180f586a742314f795f0a307538d6c08e0128edb2708cde7e574cd02122"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "de6e69aac45c26e31cf06dbb239e252517566fd94e9860fac8d4c93f5908e29b"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "034333e69cfe61bd26d39793a04607d3879f8f215e141f32c61de84a87dae785"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "dc2445ac894c35da45801f2ea6175b69d57a47d4136a20369e846a1a402a152e"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "95a7a235059837d5f00429b22da451c602b92ecba465289c6803b537c69a8f09"
+        }
+      ],
       "changes": [],
-      "unresolved": []
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T07:16:25.117998+00:00",
+        "titleAndCaptionReviewed": true,
+        "notes": [
+          "Read all eight paragraphs. Preserved reported speech, personal names, accepted foreign-name forms and author wording. Investigated পুটলি/পুঁটলি; dictionary records the nonnasal form in পোঁটলা পুটলি, so did not treat it as an unequivocal error."
+        ],
+        "references": [
+          "https://accessibledictionary.gov.bd/bengali-to-bengali/?alp=&page=668",
+          "https://accessibledictionary.gov.bd/inc/inc_bn_bn.php?alp=%E0%A6%AA&page=76"
+        ]
+      }
     },
     {
       "number": 8,
@@ -313,11 +393,47 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "pending",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "483c89bcebeb2110dc44013d66dee85ce7b8978f5f549e251fbd4e3a5b76420f"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "a24b2d8c2c45fd75204f5ea3d070556f291a8fd81382e08ad1dd10134ac577b4"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "7b5e8e9d89a2f6ac12992a86d7d850130b2eee3b1e349b30f843953e0f90bf12"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "2883928a82a2b60649eb92847029975d9706c7f0525826d79893213863ed4ef5"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "f7c314ed8c8fbc1aea66727cf48679218a7c1146c0d86c13aabef49b1fa0ffb9"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "664cf52edefa2d33c1640c635fff022d4cf8b47dd2689bdfaf372e7d045abac0"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "2d2aac9360d46e716a2ae2d046b3ea984ae752b3ebef058b3a5c45d85a8d4ea6"
+        }
+      ],
       "changes": [],
-      "unresolved": []
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T07:16:48.022068+00:00",
+        "titleAndCaptionReviewed": true,
+        "notes": [
+          "Read all seven paragraphs; checked punctuation in quotations and parenthesized references. No definite remaining spelling/punctuation error found. Preserved names, religious terminology, quotations, numbers and claims."
+        ]
+      }
     },
     {
       "number": 9,
@@ -329,11 +445,47 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "pending",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "c138def76e42753d6784644edf4daeebf32f7db0a9770cf449593c78b8307948"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "0164e8dd1f1e0087c0df05c96cb22aa8208e23802bb30fb06a48a7957192a56f"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "37217db180e313663069d894971476cb98b9e77f0860a21b349496a7db8220fd"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "4c31c7ab6bc444691696dbce841530c8d021829158af500d273d626b6b9bd66a"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "21cc7d618d37459a3a9c99521845ad26d0fb0608f17d65b701705cfc247f0ee7"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "36c6a011ff68ed4b504c3448b96c9e4f2738047dbfe01674ab1b7940af202a60"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "bde665d748bb0babb4ac5474a0ba9a08dc1533114f357fb818ac770ada56fade"
+        }
+      ],
       "changes": [],
-      "unresolved": []
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T07:17:07.302617+00:00",
+        "titleAndCaptionReviewed": true,
+        "notes": [
+          "Read all seven paragraphs, quotations and title/caption. No definite spelling or punctuation correction found. Preserved distinct personal surname spellings পশারি/পশারী for different named people; no factual harmonization or inferred identity change."
+        ]
+      }
     },
     {
       "number": 10,
@@ -345,11 +497,55 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "pending",
-      "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": []
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "df8382adc16401542ad2b3e982c1785d74feb5842e4008326e1ed30bec2501c6"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "fe38f47845351732e102c38919fbea218316ea2a9082ed5dfbdc2a6b1469e3e0"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "d023f136436fe0f4370968535dc80adcb06ca4b5780fa997de26414a05c2b29f"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "561fa40b1c212a66872feb551b2a7ba788a518a13cc9181d6514792c4e6e65bb"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "92b7ca58ab3e4e72249130c5449a21482ebfa2c6991f90fbb90525a78387c5d3"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "b8b0916fb63ecd0b66bff3555858183a98f642b618cec25a5d9e07c953e1c47e"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "9fc239da1608041709d4ea179d791d8b2f9b7653d1838c975bf96c965e5316d5"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "আমার প্রয়াত ভাই মহিউদ্দিন আহমদ",
+          "after": "আমার প্রয়াত ভাই মহিউদ্দিন আহমেদ",
+          "occurrences": 1,
+          "reason": "Owner previously confirmed the brother’s name as মহিউদ্দিন আহমেদ; contextual proper-name spelling correction only."
+        }
+      ],
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T07:18:03.875834+00:00",
+        "titleAndCaptionReviewed": true,
+        "notes": [
+          "Read all seven paragraphs. Corrected only the author’s brother’s surname to the owner-confirmed মহিউদ্দিন আহমেদ. Preserved quotations, religious terms, names of other individuals and all factual claims."
+        ]
+      }
     },
     {
       "number": 11,
@@ -361,11 +557,47 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "pending",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "9e9f84d5842df66c985cc64a82b9579155922e0ef3747f73eda0cb836a235253"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "39a9936bce106cd1e6197591258a7491d456641256657cf84bd8f5b0a6d89985"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "835a4bb03685c840070e8dffc632ef930ac5719848a1af985f1408ec9e6c2ca0"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "397407e050c8254cf7d541895213b8e73e8b554910a07008dd3c02c574a3360b"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "5b4f13ca1315fa4f1d3ae03eb667c2b61e160ae78e9ee705b85eb4da8271d9cb"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "0005005bdecfff14ee26b8c4216148f981112cfdc1f820467a18e3b5a4748280"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "8192ad032fa087e844d27519942481368a63befb483ca3134cea62e1dcbbe398"
+        }
+      ],
       "changes": [],
-      "unresolved": []
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T07:18:27.078196+00:00",
+        "titleAndCaptionReviewed": true,
+        "notes": [
+          "Read all seven paragraphs and quotations. Preserved deliberately reported mispronunciation অগ্রাসন, accepted older variants, all names and factual claims. No definite spelling/punctuation correction found."
+        ]
+      }
     },
     {
       "number": 12,
@@ -4381,14 +4613,28 @@
       "title": "আমেরিকাকে তুষ্ট রাখা কঠিন",
       "url": "https://zeauddinahmed.com/articles/2021-12-23-amerikake-tusht-rakha-kthin-samprotik-deshkal",
       "baselineTextSha256": "7d02c793ee0a7d28fcc086b116ae3109694caee8b09afaee98fa2dee59c90ca5",
-      "paragraphCount": 13,
+      "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
       "proofreading": "pending",
       "seo": "pending",
       "reviewedParagraphs": [],
-      "changes": [],
+      "changes": [
+        {
+          "category": "owner-requested-structural-cleanup",
+          "removedOriginalParagraphs": [
+            0,
+            1,
+            2,
+            10,
+            11,
+            12
+          ],
+          "reason": "Remove duplicated publication caption, title/byline, trailing bio and email. All seven substantive paragraphs preserved; original source retained.",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "unresolved": []
     },
     {
@@ -4398,14 +4644,19 @@
       "url": "https://zeauddinahmed.com/articles/2021-12-23-amerikake-tusht-rakha-kthin",
       "baselineTextSha256": "7d02c793ee0a7d28fcc086b116ae3109694caee8b09afaee98fa2dee59c90ca5",
       "paragraphCount": 13,
-      "identity": "pending",
+      "identity": "consolidated-owner-approved",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
       "proofreading": "pending",
       "seo": "pending",
       "reviewedParagraphs": [],
       "changes": [],
-      "unresolved": []
+      "unresolved": [],
+      "consolidatedInto": "2021-12-23-amerikake-tusht-rakha-kthin-samprotik-deshkal",
+      "consolidationEvidence": {
+        "decision": "Owner approved consolidation and permanent redirect; original source retained.",
+        "date": "2026-12-11"
+      }
     },
     {
       "number": 263,

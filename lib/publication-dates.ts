@@ -1,4 +1,10 @@
 type PublicationDate = { publishedAt: string; publishedDateLabel: string };
+// Year-only records retain an internal sorting date, not a verified day.
+// Never expose that placeholder as an exact publication date in HTML or feeds.
+export function exactPublicationDate(article: PublicationDate & {publicationStatus?: string}) {
+  if(article.publicationStatus==='unpublished'||article.publishedDateLabel.includes('অনির্দিষ্ট')) return undefined;
+  return article.publishedAt;
+}
 const bnDigits = '০১২৩৪৫৬৭৮৯';
 const ascii = (s: string) => s.replace(/[০-৯]/g, d => String(bnDigits.indexOf(d)));
 const months: Record<string, number> = { 'জানুয়ারি': 1, 'জানুয়ারি': 1, 'ফেব্রুয়ারি': 2, 'ফেব্রুয়ারি': 2, 'মার্চ': 3, 'এপ্রিল': 4, 'মে': 5, 'জুন': 6, 'জুলাই': 7, 'আগস্ট': 8, 'সেপ্টেম্বর': 9, 'অক্টোবর': 10, 'নভেম্বর': 11, 'ডিসেম্বর': 12 };

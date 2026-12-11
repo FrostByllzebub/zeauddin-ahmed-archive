@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { articles } from '../lib/articles';
 import { siteOrigin, sitePages } from '../lib/site-pages';
 import { legacyArticleSlugs } from '../lib/articleRedirects';
-import { publicationDateNotice } from '../lib/publication-dates';
+import { publicationDateNotice, exactPublicationDate } from '../lib/publication-dates';
 
 const directory = process.argv[process.argv.indexOf('--directory') + 1];
 assert(directory && fs.existsSync(directory), 'A real built HTML directory is required');
@@ -56,7 +56,11 @@ for (const { route, title } of routes) {
       assert(html.includes('পাণ্ডুলিপি প্রাপ্তির তারিখ'), `Receipt date label missing: ${route}`);
       assert(!html.includes('"datePublished"') && !html.includes('article:published_time'), `Unpublished manuscript falsely dated as published: ${route}`);
     }
-    assert(html.includes(`<time dateTime="${article.publishedAt}">${article.publishedDateLabel}</time>`) || html.includes(`<time datetime="${article.publishedAt}">${article.publishedDateLabel}</time>`), `Single online date missing: ${route}`);
+    if(exactPublicationDate(article)) assert(html.includes(`<time dateTime="${article.publishedAt}">${article.publishedDateLabel}</time>`) || html.includes(`<time datetime="${article.publishedAt}">${article.publishedDateLabel}</time>`), `Single online date missing: ${route}`);
+    else if(article.publicationStatus!=='unpublished') {
+      assert(html.includes(`<time>${article.publishedDateLabel}</time>`), `Unknown-date label missing: ${route}`);
+      assert(!html.includes('"datePublished"')&&!html.includes('article:published_time'), `Unknown publication day falsely advertised: ${route}`);
+    }
     const hero = html.match(/<figure class="article-hero">([\s\S]*?)<\/figure>/)?.[1] ?? '';
     assert(/\bwidth="\d+"/.test(hero) && /\bheight="\d+"/.test(hero), `Hero dimensions missing: ${route}`);
   }

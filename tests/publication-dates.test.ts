@@ -1,7 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { articles } from '../lib/articles';
-import { withOnlinePublicationDate } from '../lib/publication-dates';
+import { withOnlinePublicationDate,exactPublicationDate } from '../lib/publication-dates';
+
+test('unknown publication days never become exact machine-readable dates',()=>{
+ const unknown=articles.filter(a=>a.publishedDateLabel.includes('অনির্দিষ্ট'));
+ assert(unknown.length>0);
+ for(const a of unknown)assert.equal(exactPublicationDate(a),undefined,a.slug);
+ for(const a of articles.filter(a=>a.publicationStatus==='unpublished'))assert.equal(exactPublicationDate(a),undefined);
+ assert.equal(exactPublicationDate({publishedAt:'2024-06-15',publishedDateLabel:'১৫ জুন ২০২৪'}),'2024-06-15');
+});
 import { validateBengaliCopyEdits } from '../scripts/validate-bengali-copy-edits';
 import dateReview from '../reports/publication-date-review.json' with { type: 'json' };
 import { legacyArticleSlugs } from '../lib/articleRedirects';
