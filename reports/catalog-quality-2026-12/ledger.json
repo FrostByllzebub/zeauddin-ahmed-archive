@@ -4365,16 +4365,87 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "26aec99a943bc542fe1f6b773babf5983254c7bf3bdfb9e3e3c51eb2a23946e2"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "282ff901ca0ebadadacbde4f32dfdb5e33968bcf19723328987774ff4306a510"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "88ddce039cecbf6b0690b6072f578974ee1c1cc16a2be0730e76d7f1e4e1b4fb"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "b6da5265caf939f38123e9319ef5b1aa35b2dfb2bf234ee768cad311f4c83751"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "fe79912a12493db89ef8d03eb2901f260136b5121879c9d84ec0326e0db37eb5"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "6768470a6ab10f14ab5959a9d7b948d0ec8fb40427baa0a23085cc0826d867f0"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "238e18a0f51f3e6b8443ba74cb85d1dd958de7a631c9ad7829e8fd7147d3ffc0"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "6e771052bbebca214b9372920af41a7edc81839bfc05e19f7d40ae91d545eb2f"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "becfdae3b51dfc24d1a976c94b41eef9a858fb7f291ceee2b931645df10830b7"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "1d01e30f18fb095bd0711a4dbe851872be3556230f18778a3dd0da0463bf4440"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "শুধু কী তাই,",
+          "after": "শুধু কি তাই,",
+          "occurrences": 1,
+          "reason": "Use yes/no interrogative particle কি in rhetorical question; preserve surrounding wording."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "দুর্নীতি বেড়ছে",
+          "after": "দুর্নীতি বেড়েছে",
+          "occurrences": 1,
+          "reason": "Owner explicitly confirmed বেড়েছে on 2026-12-11; preserve intended tense."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:55:59.391Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "e4aba03b434f8570f828c226a87c931c594b1992a69f7190f00c76208933c6bd",
+        "captionSha256": "ede83c23fd1363b03c68805fb0ce42958666581503f83bb6eda8783ceaea686e",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all ten paragraphs. Corrected question particle and owner-confirmed verb spelling বেড়েছে. Preserved quotations, names, older variants and claims."
+        ]
       }
     },
     {
@@ -4387,16 +4458,93 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "43e173d798edd90ba4f1f24edf24999e5b42f6d0d5df9b3c32bd170910671897"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "293c01759f9c6aedc7f4246f057b066fd6420ecd2f9936aac24d7180ebf29808"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "6b33a36c20f41f170ff9df59419a3789987d49a17457460da8416447d7c10be2"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "b6d3f1d44b888462ae8a11bd5578f69300a379aad88137fb4843ac93a329a2d9"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "929f7c55950dd42b65f4171e0ea883d5448610b54b64ba77114a5e6142dc5263"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "9eb7be14c4c46c81bb3dc10dd91f9f93d730b3cd221d10a6f1fe4616de5ddbef"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "b60b6af2abac9794684c8e62d0735fc21e0518d1c41aa6d68678b5e860b5cc21"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "1fd08499d53000940e8fb5d7d0727265702bef244d4bcc014589eb9e53105b99"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "07bc910bacda2d03f9e51239efa93701750d41b9573afabbb9e21507f02e71aa"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "41531aa28613db4469abed8ffe282ba0dec2bc937667a9af8a65dcf1181312ea"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "ভেনেজুয়ালাকে",
+          "after": "ভেনেজুয়েলাকে",
+          "occurrences": 1,
+          "reason": "Correct misspelled country name to the form used elsewhere in the same article."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "নিকোলাই মাদুরোই",
+          "after": "নিকোলাস মাদুরোই",
+          "occurrences": 1,
+          "reason": "Correct identifiable public-figure given name নিকোলাস, consistent with the other occurrences and Bengali reporting."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "editorialReferences": [
+        {
+          "url": "https://bangla.bdnews24.com/world/world/344347293f8e",
+          "supports": "Name spelling নিকোলাস মাদুরো and ভেনেজুয়েলা; no claim imported."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:52:54.122Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "16f9d85d117898effb3f7da0700076ddda86d13d388b65659f6e2c59947fba60",
+        "captionSha256": "ede83c23fd1363b03c68805fb0ce42958666581503f83bb6eda8783ceaea686e",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all ten paragraphs. Corrected two misspelled proper names in clearly identified contexts. Preserved quotations, other transliteration variants, numbers, paragraph continuations and all claims."
+        ]
       }
     },
     {
@@ -4409,9 +4557,58 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "2cdf2c762517572175560cc29ca35c4da6f7ba49261b32ed8484dc5e11b43bb6"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "32ca6e2450f7d29fd223fcfa38fff65569360e63148d966ae1263fb1cfe40f05"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "d5d1af940b513fc4f59e57ebfb46859980261627ccfa36f82a724728d6f8a409"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "2cb0de6cc6a881dcc741db6068c4e897668e62f48ca05706e821dcb928e04120"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "43f84858f766c8a5f3fca9010f2016b3f32fa85a0575dcf845b6e5894581d081"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "a0c6711fd4468a872715b1a55da4de19bc19f9f0c07ef37d56517aa9fa8021c2"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "d4f9e4d52bf3d41c72dc38ab17ddf9bf92de431baa68b9f2684c6230e97427db"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "3d22b9c97dace9fb006c0b4b50c8c594d6fecbc284cf3be5956c4c249befbadf"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "31e1b7ac3ed8cadc62d7f914189ef9611bd3bd8098190391a9d2eb62a51a14dc"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "2ee1fd2dcfffed15a4cf644fdf73a5319186ec5e0f7b70dcfc05f15ceeec6147"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "99fa744054344cbed999de6065cc85daf6d81da8fdf0c2acc7151d347cbe50dd"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "366bfa2241cdfb880d2ea3b43d104d77b89a109eccdab97769bbad4a9489ebcb"
+        }
+      ],
       "changes": [],
       "unresolved": [],
       "seoEvidence": {
@@ -4419,7 +4616,28 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
-      }
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:53:31.231Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "486f7433846c7c15866ee1299cc744f4971b5fb70ab9777069069564b13931f1",
+        "captionSha256": "ede83c23fd1363b03c68805fb0ce42958666581503f83bb6eda8783ceaea686e",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all twelve paragraphs; paragraphs 1 to 6 re-read after combined output truncation. Dictionary confirms তফশিল as an attested variant, so preserved it. No definite spelling/punctuation correction. Preserved quotes, names, numbers and all claims."
+        ]
+      },
+      "editorialReferences": [
+        {
+          "url": "https://accessibledictionary.gov.bd/bengali-to-bengali/?q=তফসিল",
+          "supports": "তফসিল, তফসীল, তফশিল and তপসিল all attested; preserve variant."
+        }
+      ]
     },
     {
       "number": 59,
@@ -4431,16 +4649,101 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "4f28fd919aacc621a9ea43ca44e1eda5aa7489150fc06b7650f622352420d798"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "064eb035bf0721eddf69166924afd7e2f8d6b9ce226f3f68eca2af19e6ce1d1e"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "f62ef75b7ddc161d3be0df3dcbfac7c252f5a3aacd64e16e183af6d16c216651"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "d7467f90d26221994683486ab211b816f272808ff43560476d11e413aaa89b3e"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "10aaf334f0a416ac90edd6be360177fced0fa1f59a57da872cb3904d6c6bfa4d"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "d0d2b2511b50dd47fefec305884bf73a6f243bada5a7f2a619515ea7ea5f1630"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "8e69cb04e4391a29841f2abe1282c79ee5f7226a1e2f964433dcd306b2441153"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "9ea15610e25d27ab88440d7293b89c62ee8e866b4807077e8681367a5c82f77f"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "26f7a9c71924bd080f8e4564dd89acf10fa8744a74eb76010ace15be28e6cdf7"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "2229bce3098ca0f3a0e353494994e5dd1214cbd8e9677c5a4594bb0d57f7848e"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "ea65a721e08dbe6ff7cd1866a3ee0ff8d990817b6f730737d9030db2adc82000"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "ওসমান হাদি স্পষ্ট উচ্চারণ",
+          "after": "ওসমান হাদির স্পষ্ট উচ্চারণ",
+          "occurrences": 1,
+          "reason": "Restore missing possessive র in the clearly identified name; no meaning change."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "উদীচি ও",
+          "after": "উদীচী ও",
+          "occurrences": 1,
+          "reason": "Correct organization name to its official Bengali spelling, also used in the next paragraph."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "editorialReferences": [
+        {
+          "url": "https://www.udichi.org.bd/",
+          "supports": "Official organization spelling বাংলাদেশ উদীচী শিল্পীগোষ্ঠী; no factual content imported."
+        },
+        {
+          "url": "https://file-rajshahi.portal.gov.bd/files/bscic.rajshahi.gov.bd/files/62628c74_11b2_48a4_98e3_e694fdb18021/604f94fbbfa1ac882cb826c1fe5a2784.pdf#page=208",
+          "supports": "Spelling reference lists ঘুণ/ঘুন; preserve existing variant."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:56:32.211Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0dbe56d57954df1668873b579d59769cb17f00dfd35f614d40697b2f5812f4aa",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eleven paragraphs, title and caption, including re-reading paragraphs 1 and 2 after truncated output. Restored missing possessive letter and official organization spelling. Preserved attested ঘুন variant, rhetorical question wording, quotations, names, dates and claims."
+        ]
       }
     },
     {

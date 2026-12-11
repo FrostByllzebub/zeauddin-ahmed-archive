@@ -220,5 +220,53 @@
       "occurrences": 1,
       "reason": "Dictionary-attested spelling অবিমৃষ্যকারী with ষ."
     }
+  ],
+  "2026-01-17-iran-er-dhormovittik-kortittobadi-shashonbebostha": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "শুধু কী তাই,",
+      "after": "শুধু কি তাই,",
+      "occurrences": 1,
+      "reason": "Use yes/no interrogative particle কি in rhetorical question; preserve surrounding wording."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "দুর্নীতি বেড়ছে",
+      "after": "দুর্নীতি বেড়েছে",
+      "occurrences": 1,
+      "reason": "Owner explicitly confirmed বেড়েছে on 2026-12-11; preserve intended tense."
+    }
+  ],
+  "2026-01-10-trump-er-america-first-er-nomuna": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "ভেনেজুয়ালাকে",
+      "after": "ভেনেজুয়েলাকে",
+      "occurrences": 1,
+      "reason": "Correct misspelled country name to the form used elsewhere in the same article."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "নিকোলাই মাদুরোই",
+      "after": "নিকোলাস মাদুরোই",
+      "occurrences": 1,
+      "reason": "Correct identifiable public-figure given name নিকোলাস, consistent with the other occurrences and Bengali reporting."
+    }
+  ],
+  "2025-12-28-charidike-atonko-ar-shonka": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "ওসমান হাদি স্পষ্ট উচ্চারণ",
+      "after": "ওসমান হাদির স্পষ্ট উচ্চারণ",
+      "occurrences": 1,
+      "reason": "Restore missing possessive র in the clearly identified name; no meaning change."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "উদীচি ও",
+      "after": "উদীচী ও",
+      "occurrences": 1,
+      "reason": "Correct organization name to its official Bengali spelling, also used in the next paragraph."
+    }
   ]
 }
