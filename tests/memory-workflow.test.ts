@@ -66,7 +66,7 @@ function fixture() {
       async get(key: string) {
         const r = objects.get(key);
         return r
-          ? { body: r.bytes, httpMetadata: { contentType: r.type } }
+          ? { body: r.bytes, arrayBuffer: async () => r.bytes.buffer.slice(r.bytes.byteOffset,r.bytes.byteOffset+r.bytes.byteLength), httpMetadata: { contentType: r.type } }
           : null;
       },
       async delete(key: string) {
@@ -268,7 +268,7 @@ test("photo requires separate consent, valid bytes, and publication before publi
   const photo = new File(
     [
       Buffer.from(
-        "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aWQAAAABJRU5ErkJggg==",
+        "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAEElEQVR4AQEFAPr/AP8AAP8FAAH/+lyI0QAAAABJRU5ErkJggg==",
         "base64",
       ),
     ],

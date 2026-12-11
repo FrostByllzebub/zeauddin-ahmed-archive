@@ -1,5 +1,7 @@
 "use client";
 
+import { topicNames, topicSlugs } from "../../lib/topics";
+import { readReaderState } from "../../lib/reader-state";
 import SiteBrand from "../../components/site-brand";
 
 
@@ -38,6 +40,11 @@ function highlight(text: string, query: string) {
 }
 
 export default function ArchivePage() {
+  const [visibleCount,setVisibleCount] = useState(16);
+  const [excerpts,setExcerpts] = useState<Record<string,string>>({});
+  const [topic,setTopic] = useState("");
+  const [savedOnly,setSavedOnly] = useState(false);
+  const [savedSlugs,setSavedSlugs] = useState<string[]>([]);
   const [urlReady, setUrlReady] = useState(false);
   const [query, setQuery] = useState("");
   const [searchRecords, setSearchRecords] = useState<SearchRecord[]>([]);
@@ -45,13 +52,19 @@ export default function ArchivePage() {
   const [indexError, setIndexError] = useState(false);
   const [activeFilter, setActiveFilter] = useState({ publication: allPublicationsLabel, year: allYearsLabel });
   const searchInputRef = useRef<HTMLInputElement>(null);
-  const hasFilters = query.trim().length > 0 || activeFilter.publication !== allPublicationsLabel || activeFilter.year !== allYearsLabel;
+  const hasFilters = Boolean(topic) || savedOnly || query.trim().length > 0 || activeFilter.publication !== allPublicationsLabel || activeFilter.year !== allYearsLabel;
 
   useEffect(() => {
     const state = readArchiveQuery(new URLSearchParams(window.location.search), archiveMetadata);
+    const selectedTopic=new URLSearchParams(window.location.search).get("topic") ?? "";
+    if(topicNames.includes(selectedTopic as typeof topicNames[number])) setTopic(selectedTopic);
+    setSavedOnly(new URLSearchParams(window.location.search).get("saved")==="1");
+    const update=()=>setSavedSlugs(readReaderState().saved); update();
+    window.addEventListener("reader-change",update); window.addEventListener("storage",update);
     setQuery(state.query);
     setActiveFilter({ publication: state.publication || allPublicationsLabel, year: state.year || allYearsLabel });
     setUrlReady(true);
+    return ()=>{ window.removeEventListener("reader-change",update); window.removeEventListener("storage",update); };
   }, []);
 
   useEffect(() => {
@@ -88,8 +101,9 @@ export default function ArchivePage() {
     const next = archiveUrl(query,
       activeFilter.publication === allPublicationsLabel ? "" : activeFilter.publication,
       activeFilter.year === allYearsLabel ? "" : activeFilter.year);
-    window.history.replaceState(null, "", next);
-  }, [activeFilter, query, urlReady]);
+    const url=new URL(next,window.location.origin); if(savedOnly) url.searchParams.set("saved","1"); if(topic) url.searchParams.set("topic",topic);
+    window.history.replaceState(null, "",url.pathname+url.search);
+  }, [activeFilter, query, urlReady, savedOnly, topic]);
 
   const publications = [...new Set(archiveMetadata.map((article) => article.publication).filter(Boolean))].sort((a, b) => a.localeCompare(b, "bn-BD"));
   const years = [...new Set(archiveMetadata.map((article) => article.publishedAt.slice(0, 4)).filter(Boolean))].sort().reverse();
@@ -104,13 +118,26 @@ export default function ArchivePage() {
         return article ? { record, article, index } : null;
       })
       .filter((item): item is { record: SearchRecord; article: (typeof archiveMetadata)[number]; index: number } => item !== null
+        && (!topic || topicSlugs(topic).includes(item.article.slug))
+        && (!savedOnly || savedSlugs.includes(item.article.slug))
         && (activeFilter.publication === allPublicationsLabel || item.article.publication === activeFilter.publication)
         && (activeFilter.year === allYearsLabel || item.article.publishedAt.startsWith(activeFilter.year)),
       )
       .sort((a, b) => queryActive
         ? searchScore(b.record, query) - searchScore(a.record, query) || a.index - b.index
         : a.index - b.index);
-  }, [activeFilter, loadedYears, query, searchRecords]);
+  }, [activeFilter, loadedYears, query, searchRecords, savedOnly, savedSlugs, topic]);
+
+  useEffect(()=>{setVisibleCount(16);setExcerpts({});},[query,activeFilter,topic,savedOnly]);
+  const excerptSlugs=query.trim()?filteredArticles.slice(0,visibleCount).map(a=>a.article.slug).join(","):"";
+  useEffect(()=>{
+    if(!excerptSlugs || !query.trim())return;
+    let cancelled=false;const controller=new AbortController();
+    const slugs=excerptSlugs.split(",");
+    const batches=Array.from({length:Math.ceil(slugs.length/16)},(_,i)=>slugs.slice(i*16,(i+1)*16));
+    void Promise.all(batches.map(async batch=>{const params=new URLSearchParams({q:query.trim().slice(0,120),slugs:batch.join(",")});const response=await fetch("/api/search-excerpts?"+params,{signal:controller.signal});if(!response.ok)throw Error("Excerpt unavailable");return response.json() as Promise<Record<string,string>>;})).then(results=>{if(!cancelled)setExcerpts(Object.assign({},...results));}).catch(()=>{});
+    return ()=>{cancelled=true;controller.abort();};
+  },[excerptSlugs,query]);
 
   const clearQuery = () => {
     setIndexError(false);
@@ -133,7 +160,7 @@ export default function ArchivePage() {
       <SiteBrand />
       <nav aria-label="প্রধান নেভিগেশন"><Link href="/archive">আর্কাইভ</Link><Link href="/memories">স্মৃতির খাতা</Link><Link href="/about">পরিচিতি</Link></nav>
       <Link className="header-action" href="/">হোম <span>↗</span></Link>
-    </header>
+    </header><span id="main-content" tabIndex={-1} />
     <section className="page-wrap">
       <div className="page-heading archive-heading"><p className="eyebrow">{resultLabel}</p><h1><em>প্রকাশিত লেখার আর্কাইভ</em></h1></div>
       <div className="archive-toolbar" data-ready={urlReady} role="search" aria-label="আর্কাইভ অনুসন্ধান">
@@ -144,10 +171,14 @@ export default function ArchivePage() {
         </div>
         <label className="filter-control"><span className="sr-only">প্রকাশনা</span><select disabled={!urlReady} aria-label="প্রকাশনা" value={activeFilter.publication} onChange={(event) => setActiveFilter((current) => ({ ...current, publication: event.target.value }))}><option value={allPublicationsLabel}>{allPublicationsLabel}</option>{publications.map((publication) => <option key={publication} value={publication}>{publication}</option>)}</select></label>
         <label className="filter-control"><span className="sr-only">বছর</span><select disabled={!urlReady} aria-label="বছর" value={activeFilter.year} onChange={(event) => setActiveFilter((current) => ({ ...current, year: event.target.value }))}><option value={allYearsLabel}>{allYearsLabel}</option>{years.map((year) => <option key={year} value={year}>{displayYear(year)}</option>)}</select></label>
+        <label className="filter-control"><span className="sr-only">বিষয়</span><select aria-label="বিষয়" disabled={!urlReady} value={topic} onChange={e=>setTopic(e.target.value)}><option value="">সব বিষয়</option>{topicNames.map(t=><option key={t} value={t}>{t}</option>)}</select></label>
         {hasFilters && <button type="button" className="archive-reset" onClick={resetFilters}>সব মুছুন</button>}
       </div>
+      {topic && <p className="topic-description">এই বিষয়ে নির্বাচিত লেখা। সম্পূর্ণ সংগ্রহের জন্য সব বিষয় দেখুন।</p>}
+      <label className="saved-filter"><input type="checkbox" checked={savedOnly} onChange={e=>setSavedOnly(e.target.checked)} /> শুধু সংরক্ষিত লেখা</label>
       <div className="sr-only" role="status" aria-live="polite">{loadingSearch ? "লেখাগুলো খোঁজা হচ্ছে" : resultLabel}</div>
-      {indexError ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">!</div><div><p className="eyebrow">সাময়িক সমস্যা</p><h2>সার্চ প্রস্তুত করা যাচ্ছে না</h2><p>পৃষ্ঠাটি পুনরায় লোড করে আবার চেষ্টা করুন।</p></div></div> : filteredArticles.length === 0 ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">০</div><div><p className="eyebrow">{loadingSearch ? "খোঁজা হচ্ছে" : "ফলাফল নেই"}</p><h2>{loadingSearch ? "লেখাগুলোতে শব্দটি খোঁজা হচ্ছে" : "এই খোঁজের সঙ্গে কোনো লেখা মেলেনি"}</h2><p>{loadingSearch ? "এক মুহূর্ত অপেক্ষা করুন।" : "অন্য শব্দ বা ফিল্টার দিয়ে আবার চেষ্টা করুন।"}</p></div></div> : <div className="archive-results">{filteredArticles.map(({ article, record }) => <article className="content-card" key={article.slug}><h2><Link className="archive-article-link" href={`/articles/${article.slug}`}>{queryActive ? highlight(record.title, query) : article.title}</Link></h2>{queryActive && record.excerpt && <p className="search-excerpt">{highlight(record.excerpt, query)}</p>}<div className="article-meta"><time dateTime={article.publishedAt}>{article.publishedDateLabel}</time></div></article>)}</div>}
+      {indexError ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">!</div><div><p className="eyebrow">সাময়িক সমস্যা</p><h2>সার্চ প্রস্তুত করা যাচ্ছে না</h2><p>পৃষ্ঠাটি পুনরায় লোড করে আবার চেষ্টা করুন।</p></div></div> : filteredArticles.length === 0 ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">০</div><div><p className="eyebrow">{loadingSearch ? "খোঁজা হচ্ছে" : "ফলাফল নেই"}</p><h2>{loadingSearch ? "লেখাগুলোতে শব্দটি খোঁজা হচ্ছে" : "এই খোঁজের সঙ্গে কোনো লেখা মেলেনি"}</h2><p>{loadingSearch ? "এক মুহূর্ত অপেক্ষা করুন।" : "অন্য শব্দ বা ফিল্টার দিয়ে আবার চেষ্টা করুন।"}</p></div></div> : <div className="archive-results">{filteredArticles.slice(0,queryActive?visibleCount:filteredArticles.length).map(({ article, record }) => <article className="content-card" key={article.slug}><h2><Link className="archive-article-link" href={`/articles/${article.slug}`}>{queryActive ? highlight(record.title, query) : article.title}</Link></h2>{queryActive && record.excerpt && <p className="search-excerpt">{highlight(excerpts[article.slug] || record.excerpt, query)}</p>}<div className="article-meta"><time dateTime={article.publishedAt}>{article.publishedDateLabel}</time></div></article>)}</div>}
+      {queryActive && filteredArticles.length>visibleCount && <button className="archive-reset" type="button" onClick={()=>setVisibleCount(n=>n+16)}>আরও ফলাফল দেখুন</button>}
       <details className="archive-date-note"><summary>প্রকাশের তারিখ সম্পর্কে</summary><PublicationDateNotice /></details>
     </section>
     <footer className="site-footer"><span>জিয়ার দৃষ্টিতে</span><span><Link href="/policies">কপিরাইট ও যোগাযোগ</Link></span></footer>

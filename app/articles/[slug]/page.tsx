@@ -1,3 +1,4 @@
+import { relatedArticles } from "../../../lib/related-articles";
 import SiteBrand from "../../../components/site-brand";
 import type { Metadata } from "next";
 import Link from "../../../components/safe-link";
@@ -51,7 +52,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
   return <main className="site-shell">
     {legacyArticleSlugs[slug] && <meta httpEquiv="refresh" content={`0;url=/articles/${article.slug}`} />}
-    <header className="site-header"><SiteBrand /><nav aria-label="প্রধান নেভিগেশন"><Link href="/archive">আর্কাইভ</Link><Link href="/memories">স্মৃতির খাতা</Link><Link href="/about">পরিচিতি</Link></nav><Link className="header-action" href="/archive">আর্কাইভ <span aria-hidden="true">↗</span></Link></header>
+    <header className="site-header"><SiteBrand /><nav aria-label="প্রধান নেভিগেশন"><Link href="/archive">আর্কাইভ</Link><Link href="/memories">স্মৃতির খাতা</Link><Link href="/about">পরিচিতি</Link></nav><Link className="header-action" href="/archive">আর্কাইভ <span aria-hidden="true">↗</span></Link></header><span id="main-content" tabIndex={-1} />
     <article className="article-page page-wrap">
       <ArticleReadingTools title={article.title} />
       <nav className="article-breadcrumb" aria-label="লেখার অবস্থান"><Link href="/archive">← আর্কাইভে ফিরুন</Link><span aria-hidden="true">/</span><span aria-current="page">{article.title}</span></nav>
@@ -63,6 +64,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         {headings.length > 0 && <nav className="article-toc" aria-label="এই লেখার অংশসমূহ"><p className="eyebrow">লেখার অংশ</p><ol>{headings.map((section) => <li key={section.headingId}><a href={`#${section.headingId}`}>{section.heading}</a></li>)}</ol></nav>}
         {sections.map((section, index) => <section key={index}>{section.heading && <h2 id={section.headingId}>{section.heading}</h2>}{section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</section>)}
       </div><aside className="admin-card" aria-label="লেখাটির পরিচিতি"><p className="eyebrow">লেখাটির পরিচিতি</p><dl><div><dt>প্রকাশনা</dt><dd>{article.publication}</dd></div><div><dt>লেখক</dt><dd>{article.author}</dd></div><div><dt>{article.publicationStatus === "unpublished" ? "পাণ্ডুলিপি প্রাপ্তির তারিখ" : "প্রকাশের তারিখ"}</dt><dd><time dateTime={article.publishedAt}>{article.publishedDateLabel}</time></dd></div>{!article.hideOriginalSource && (sourceUrl || sourceUnavailable) && <div><dt>মূল উৎস</dt><dd>{article.sourceEditions?.length ? <div className="source-editions">{article.sourceEditions.map(edition => <a key={edition.url} href={edition.url} lang={edition.language} target="_blank" rel="noreferrer noopener" aria-label={`${edition.language === "bn" ? "বাংলা সংস্করণ" : "English edition"}: ${edition.title}`}>{edition.language === "bn" ? "বাংলা সংস্করণ" : "English edition"}</a>)}</div> : sourceUrl && <a href={sourceUrl} target="_blank" rel="noreferrer noopener" aria-label={`মূল উৎস খুলুন: ${article.title}`}>মূল পাতা <span aria-hidden="true">↗</span></a>}{sourceUnavailable && <span className="source-status source-status-broken">শেষ যাচাইয়ে মূল উৎসের লিংকটি অচল পাওয়া গেছে</span>}</dd></div>}</dl></aside></div>
+      {relatedArticles(article.slug).length > 0 && <section className="related-reading" aria-labelledby="related-title"><h2 id="related-title">আরও পড়তে পারেন</h2><ul>{relatedArticles(article.slug).map(a=><li key={a.slug}><Link href={`/articles/${a.slug}`}>{a.title}</Link></li>)}</ul></section>}
       <nav className="article-neighbors" aria-label="লেখা পরিবর্তন"><div>{olderArticle && <><span className="eyebrow">আগের লেখা</span><Link href={`/articles/${olderArticle.slug}`}>← {olderArticle.title}</Link></>}</div><div>{newerArticle && <><span className="eyebrow">পরের লেখা</span><Link href={`/articles/${newerArticle.slug}`}>{newerArticle.title} →</Link></>}</div></nav>
     </article>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />

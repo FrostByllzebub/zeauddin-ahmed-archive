@@ -1,4 +1,5 @@
 "use client";
+import { prepareMemoryPhoto } from "../lib/prepare-memory-photo";
 import { useEffect, useRef, useState } from "react";
 import type { FormEvent } from "react";
 import { relationships, validateMemory } from "../lib/memory-policy";
@@ -108,7 +109,7 @@ export function MemorySubmissionForm() {
       "website",
       String(new FormData(formRef.current!).get("website") || ""),
     );
-    if (photo) data.set("photo", photo);
+
     const controller = new AbortController(),
       timer = setTimeout(() => controller.abort(), 45000);
     try {

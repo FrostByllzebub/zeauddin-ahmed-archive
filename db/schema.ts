@@ -10,3 +10,5 @@ export const auditEvents = sqliteTable("audit_events", { id: integer("id").prima
 export * from "./memory-schema";
 
 export * from "./editorial-schema";
+
+export * from './performance-schema';

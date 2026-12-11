@@ -1,3 +1,4 @@
+import { sanitizePhoto } from "./photo-sanitizer";
 import {
   publicMemory,
   normalizePhone,
@@ -7,6 +8,7 @@ import {
 } from "../lib/memory-policy";
 export type MemoryEnv = {
   DB: D1Database;
+  CSP_REPORT_ONLY?: string;
   BUCKET: R2Bucket;
   MEMORY_EDITOR_EMAIL?: string;
   MEMORY_PRIVACY_KEY?: string;
@@ -148,9 +150,14 @@ async function photo(
     });
   const obj = await env.BUCKET.get(String(row.photo_key));
   if (!obj) return new Response("Not found", { status: 404 });
-  return new Response(obj.body, {
+  let body: BodyInit = obj.body;
+  if (!editor) {
+    try { body=await sanitizePhoto(new Uint8Array(await obj.arrayBuffer()),String(row.photo_type)) as BodyInit; }
+    catch { return new Response("Image unavailable",{status:422,headers:{"Cache-Control":"no-store"}}); }
+  }
+  return new Response(body, {
     headers: {
-      "Content-Type": String(row.photo_type),
+      "Content-Type": editor ? String(row.photo_type) : "image/webp",
       "Cache-Control": "private, no-store",
       "X-Content-Type-Options": "nosniff",
     },
@@ -256,10 +263,11 @@ export async function handleMemoryRequest(
             { errors: { photo: "সঠিক JPG, PNG বা WebP ছবি দিন।" } },
             400,
           );
+        try { bytes=await sanitizePhoto(bytes,file.type); } catch { return response(request,{errors:{photo:"ছবিটি পড়া যায়নি। সর্বোচ্চ ৪ মেগাপিক্সেলের JPG, PNG বা WebP ছবি দিন।"}},400); }
         const usage = await env.DB.prepare(
           "SELECT COALESCE(SUM(photo_bytes),0) AS total FROM memory_submissions",
         ).first<{ total: number }>();
-        if ((usage?.total || 0) + file.size > 9 * 1024 * 1024 * 1024)
+        if ((usage?.total || 0) + bytes.byteLength > 9 * 1024 * 1024 * 1024)
           return response(
             request,
             { error: "ছবি সংরক্ষণের জায়গা পূর্ণ। ছবি ছাড়া জমা দিন।" },
@@ -272,7 +280,7 @@ export async function handleMemoryRequest(
         now = new Date().toISOString();
       if (photoKey && bytes)
         await env.BUCKET.put(photoKey, bytes, {
-          httpMetadata: { contentType: (file as File).type },
+          httpMetadata: { contentType: "image/webp" },
         });
       try {
         await env.DB.batch([
@@ -289,8 +297,8 @@ export async function handleMemoryRequest(
             input.title?.trim() || "একটি স্মৃতি",
             input.story.trim(),
             photoKey,
-            hasPhoto ? (file as File).type : null,
-            hasPhoto ? (file as File).size : 0,
+            hasPhoto ? "image/webp" : null,
+            hasPhoto ? bytes!.byteLength : 0,
             input.photoCaption?.trim() || null,
             input.photoDate?.trim() || null,
             1,

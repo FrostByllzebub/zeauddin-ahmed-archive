@@ -1,3 +1,4 @@
+import PrivateBackupTools from "../../components/private-backup-tools";
 import SiteBrand from "../../components/site-brand";
 import { AdminModerationDashboard } from "../../components/admin-moderation-dashboard";
 import { EditorialRequestQueue } from "../../components/editorial-request-queue";
@@ -9,7 +10,7 @@ export default function AdminPage() {
         <a className="header-action" href="/memories">
           স্মৃতির খাতা ↗
         </a>
-      </header>
+      </header><span id="main-content" tabIndex={-1} />
       <section className="memory-admin-page">
         <p className="eyebrow">সম্পাদকীয় কর্মক্ষেত্র</p>
         <h1>স্মৃতির পর্যালোচনা</h1>
@@ -17,8 +18,10 @@ export default function AdminPage() {
           অপেক্ষমাণ → পর্যালোচিত → প্রকাশিত। প্রতিটি সিদ্ধান্ত ব্যক্তিগত ইতিহাসে
           সংরক্ষিত থাকবে।
         </p>
+        <PrivateBackupTools />
         <AdminModerationDashboard />
         <EditorialRequestQueue />
+        <p><a href="/api/maintenance/vitals">গত ২৮ দিনের পাঠগত গতি ও স্থিতিশীলতার প্রতিবেদন</a></p>
       </section>
       <footer className="site-footer">
         <span>জিয়ার দৃষ্টিতে</span>

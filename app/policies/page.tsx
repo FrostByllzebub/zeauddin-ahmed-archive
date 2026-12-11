@@ -23,7 +23,7 @@ export default function PoliciesPage() {
         <Link className="header-action" href="/">
           হোম ↗
         </Link>
-      </header>
+      </header><span id="main-content" tabIndex={-1} />
       <div className="policy-document">
         <header className="policy-heading">
           <h1>সম্পাদনা ও গোপনীয়তার নীতি</h1>
@@ -32,7 +32,7 @@ export default function PoliciesPage() {
             কীভাবে সংরক্ষিত ও ব্যবহৃত হয়—এই পাতায় তার বিবরণ পাবেন।
           </p>
           <p className="policy-updated">
-            সর্বশেষ হালনাগাদ: <time dateTime="2026-10-29">২৯ অক্টোবর ২০২৬</time>
+            সর্বশেষ হালনাগাদ: <time dateTime="2026-12-10">১০ ডিসেম্বর ২০২৬</time>
           </p>
         </header>
         <nav className="policy-contents" aria-label="এই পাতায়">
@@ -150,6 +150,7 @@ export default function PoliciesPage() {
             করা হয়।
           </p>
         </section>
+        <section className="policy-section" id="reading-preferences"><h2>পড়ার পছন্দ ও কারিগরি পরিমাপ</h2><p>সংরক্ষিত লেখা, অক্ষরের আকার, রাতের রং ও সর্বশেষ পড়ার অবস্থান এই ব্রাউজারেই থাকে। ব্রাউজারের সাইট-ডেটা মুছলে এগুলো মুছে যায়। কোনো পাঠক-অ্যাকাউন্ট প্রয়োজন নেই।</p><p>পাতা কত দ্রুত দেখা যায়, ব্যবহারে কত দ্রুত সাড়া দেয় এবং কতটা স্থির থাকে—এগুলোর সামগ্রিক পরিমাপ সর্বোচ্চ ৯০ দিন সংরক্ষিত হয়। লেখার নাম, খোঁজার শব্দ, যোগাযোগের তথ্য বা স্থায়ী পাঠক-পরিচয় এই পরিমাপে পাঠানো হয় না। ব্রাউজারের Do Not Track বা Global Privacy Control চালু থাকলে এই পরিমাপ পাঠানো হয় না। ছবি জমা দেওয়ার সময় অবস্থানসহ মূল ছবির মেটাডেটা বাদ দেওয়া হয়।</p></section>
         <section className="policy-section" id="requests">
           <h2>সংশোধন ও প্রত্যাহারের অনুরোধ</h2>
           <div className="policy-action">

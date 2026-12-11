@@ -1,3 +1,5 @@
+import { topicNames, startingSlugs } from "../lib/topics";
+import ReaderShelf from "../components/reader-shelf";
 import SiteBrand from "../components/site-brand";
 import Link from "../components/safe-link";
 import { articles } from "../lib/articles";
@@ -15,7 +17,7 @@ export default function Home() {
     <header className="site-header">
       <SiteBrand />
       <nav aria-label="প্রধান নেভিগেশন">{nav.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}</nav>
-    </header>
+    </header><span id="main-content" tabIndex={-1} />
     <section className="home-hero" aria-labelledby="home-title">
       <h1 id="home-title">জিয়াউদ্দীন আহমেদের<span>কলাম ও প্রবন্ধ</span></h1>
       <div className="home-discovery">
@@ -26,6 +28,8 @@ export default function Home() {
         </form>
       </div>
     </section>
+    <ReaderShelf />
+    <section className="home-topics" aria-label="বিষয় ধরে নির্বাচিত লেখা"><h2>বিষয় ধরে পড়ুন</h2><div className="topic-links">{topicNames.map(topic=><Link key={topic} href={`/archive?topic=${encodeURIComponent(topic)}`}>{topic}</Link>)}</div></section>
     <section className="home-recent" aria-labelledby="home-recent-title">
       <header className="home-section-header"><div><p className="home-collection-count">সংগ্রহে {articles.length.toLocaleString("bn-BD")}টি লেখা</p><h2 id="home-recent-title">সাম্প্রতিক লেখা</h2></div><Link className="text-link" href="/archive">সব লেখা দেখুন <span aria-hidden="true">↗</span></Link></header>
       <div className="home-recent-grid">{recentArticles.map(article => <article className="home-recent-item" key={article.slug}>
@@ -34,6 +38,7 @@ export default function Home() {
         <p className="home-article-excerpt">{excerpt(article)}</p>
       </article>)}</div>
     </section>
+    <section className="home-starting" aria-labelledby="starting-title"><h2 id="starting-title">পড়া শুরু করতে পারেন</h2><div className="home-recent-grid">{startingSlugs.map(slug=>articles.find(a=>a.slug===slug)).filter(a=>a!==undefined).map(a=><article className="home-recent-item" key={a.slug}><h3><Link href={`/articles/${a.slug}`}>{a.title}</Link></h3><p className="home-article-meta">{a.publication} · {a.publishedDateLabel}</p></article>)}</div></section>
     <footer className="site-footer"><span>জিয়ার দৃষ্টিতে</span><span>© ২০২৬ · <Link href="/policies">নীতি ও যোগাযোগ</Link></span></footer>
   </main>;
 }

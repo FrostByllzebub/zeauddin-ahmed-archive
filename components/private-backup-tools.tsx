@@ -1,0 +1,10 @@
+"use client";
+import { useEffect, useMemo, useState } from 'react';
+type StoredObject={key:string;size:number;etag:string;uploaded:string;httpMetadata?:Record<string,unknown>;customMetadata?:Record<string,string>};
+export default function PrivateBackupTools(){
+ const [objects,setObjects]=useState<StoredObject[]>([]),[cursor,setCursor]=useState<string|null>(null),[loaded,setLoaded]=useState(false),[busy,setBusy]=useState(false),[message,setMessage]=useState('');
+ const load=async()=>{setBusy(true);setMessage('');try{const params=new URLSearchParams({objects:'1'});if(cursor)params.set('cursor',cursor);const r=await fetch('/api/maintenance/backup?'+params,{cache:'no-store'});if(!r.ok)throw Error('মালিক হিসেবে সাইন ইন করুন।');const data=await r.json() as {objects:StoredObject[];cursor:string|null};setObjects(previous=>cursor?[...previous,...data.objects]:data.objects);setCursor(data.cursor);setLoaded(true);}catch(error){setMessage(error instanceof Error?error.message:'ব্যাকআপ তালিকা পাওয়া যায়নি।');}finally{setBusy(false);}};
+ const manifest=useMemo(()=>objects.length?URL.createObjectURL(new Blob([JSON.stringify({format:1,createdAt:new Date().toISOString(),complete:loaded&&!cursor,objects},null,2)],{type:'application/json'})):'',[objects,loaded,cursor]);
+ useEffect(()=>()=>{if(manifest)URL.revokeObjectURL(manifest);},[manifest]);
+ return <details className="private-backup"><summary>ব্যক্তিগত ব্যাকআপ</summary><p>ব্যাকআপে ব্যক্তিগত তথ্য থাকে। ব্যক্তিগত স্থানে রাখুন; অনলাইন রিপোজিটরিতে দেবেন না।</p><p><a href="/api/maintenance/backup" download>ডেটাবেস ব্যাকআপ নামান</a></p><button type="button" disabled={busy} onClick={()=>void load()}>{busy?'তালিকা আসছে…':cursor?'আরও ফাইল দেখুন':'সংরক্ষিত ফাইলের তালিকা'}</button><p role="status">{message}</p>{loaded&&<><p>{objects.length.toLocaleString('bn-BD')}টি ফাইল{cursor?' · আরও ফাইল আছে':' · সম্পূর্ণ তালিকা'}</p><ul>{objects.map(o=><li key={o.key}><a download href={'/api/maintenance/backup?'+new URLSearchParams({key:o.key})}>{o.key}</a> ({o.size.toLocaleString('bn-BD')} bytes)</li>)}</ul>{manifest&&<a href={manifest} download="private-object-manifest.json">ফাইলের তালিকা নামান</a>}</>}</details>;
+}

@@ -68,7 +68,7 @@ export function validateMemory(
     errors.photoDate = "সময় বা তারিখ সর্বোচ্চ ১০০ অক্ষরের হতে পারে।";
   return errors;
 }
-export function validPhotoBytes(bytes: Uint8Array, type: string) {
+export function validPhotoBytes(bytes: Uint8Array, type: string, maxPixels = 40000000) {
   let width = 0,
     height = 0;
   const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
@@ -145,7 +145,7 @@ export function validPhotoBytes(bytes: Uint8Array, type: string) {
     height > 0 &&
     width <= 12000 &&
     height <= 12000 &&
-    width * height <= 40000000
+    width * height <= maxPixels
   );
 }
 export function transition(status: string, action: string, consented: boolean) {

@@ -18,7 +18,7 @@ export default function MemoriesPage() {
         <Link className="header-action" href="/">
           হোম ↗
         </Link>
-      </header>
+      </header><span id="main-content" tabIndex={-1} />
       <section className="memories-hero" aria-labelledby="memories-title">
         <div>
           <h1 id="memories-title">

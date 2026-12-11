@@ -1,0 +1,41 @@
+{
+  "objective": "Website security, reliable publishing, discovery and reading improvements",
+  "reviewDate": "2026-12-10",
+  "ownerDeferred": [
+    "MFA/passkeys for hosting, GitHub and registrar",
+    "Genuine permissioned memories"
+  ],
+  "implementedPendingPublication": [
+    "Strict per-page CSP, baseline response headers",
+    "Upload pixel decoding/reconstruction and metadata removal",
+    "Owner-only private backup exports",
+    "Sites-only production deployment and complete-catalog smoke checks",
+    "Mobile type and spacing, keyboard focus, theme contrast",
+    "Editorial topic selections and six starter pieces",
+    "Related reading and contextual search snippets",
+    "Browser-local saved articles, reader settings and continue reading",
+    "RSS feed",
+    "Anonymous bounded Core Web Vitals histograms"
+  ],
+  "validation": {
+    "productionCatalogUnchanged": 501,
+    "databaseBackup": {
+      "tables": 11,
+      "rows": 5,
+      "restoredRowEquality": true,
+      "integrity": "ok",
+      "foreignKeys": "ok"
+    },
+    "r2Backup": "Owner sign-in required for actual private-object download; no production photo was changed",
+    "browser": "Passed mobile 390x844 and desktop checks: Bengali search, topic/year/publication/saved filters, persistent font/night mode, continue reading, keyboard skip target, no overflow or CSP errors",
+    "deployment": "pending",
+    "github": "pending",
+    "worker": "Passed real local Worker WASM upload/re-encoding, consent/review/publication/withdrawal, owner-only 12-table backup, anonymous denial, vitals ingestion, report-only and enforced CSP checks"
+  },
+  "limits": [
+    "Field p75 requires real traffic; no field pass claimed",
+    "Topic groups are explicit selections, not full catalog classifications",
+    "No invented memories or author biography"
+  ],
+  "checkpoint": "Validated implementation before production publication"
+}
