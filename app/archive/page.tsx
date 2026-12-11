@@ -11,8 +11,8 @@ import { exactPublicationDate } from "../../lib/publication-dates";
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "../../components/safe-link";
 import { archiveMetadata } from "../../lib/archiveMetadata";
-import { normalizeSearchText, searchTokens } from "../../lib/search-normalization";
-import { matchingRecordIndexes, filterSearchRecords, loadSearchShard, readArchiveQuery, archiveUrl } from "../../lib/archive-search";
+import { searchTokens } from "../../lib/search-normalization";
+import { fetchArchiveJson,scoreArchiveRecord, matchingRecordIndexes, filterSearchRecords, loadSearchShard, readArchiveQuery, archiveUrl } from "../../lib/archive-search";
 import type { SearchRecord, SearchShard } from "../../lib/archive-search";
 
 const allPublicationsLabel = "সব প্রকাশনা";
@@ -20,16 +20,6 @@ const allYearsLabel = "সব বছর";
 const bengaliDigits = "০১২৩৪৫৬৭৮৯";
 function displayYear(year: string) {
   return year.replace(/\d/g, (digit) => bengaliDigits[Number(digit)]);
-}
-
-function searchScore(record: SearchRecord, query: string) {
-  const normalizedQuery = normalizeSearchText(query);
-  const title = normalizeSearchText(record.title);
-  let score = 1;
-  if (title === normalizedQuery) score += 100;
-  else if (title.includes(normalizedQuery)) score += 40;
-  if (normalizeSearchText(record.excerpt).includes(normalizedQuery)) score += 8;
-  return score;
 }
 
 function highlight(text: string, query: string) {
@@ -74,27 +64,30 @@ export default function ArchivePage() {
     setSearchRecords([]);
     setLoadedYears(new Set());
     const requestedYear = activeFilter.year === allYearsLabel ? "all" : activeFilter.year;
-    const load = fetch("/search-manifest.json", { cache: "no-cache" })
-      .then(response => {
-        if (!response.ok) throw new Error("Search manifest unavailable");
-        return response.json() as Promise<{ years: string[]; revisions: Record<string, string> }>;
-      })
-      .then(manifest => {
-        const years = requestedYear === "all" ? manifest.years : [requestedYear];
-        if (years.some(year => !manifest.years.includes(year))) throw new Error("Unknown archive year");
-        return years.map(year => loadSearchShard(year, manifest.revisions[year]));
-      });
-    void load
-      .then((requests) => Promise.all(requests))
-      .then((response) => {
-        const allRecords = (response as SearchShard[]).flatMap((shard) => matchingRecordIndexes(shard, query).map((index) => shard.records[index]));
-        if (!cancelled) {
-          setSearchRecords(allRecords);
-          setLoadedYears(new Set([requestedYear]));
+    const controller=new AbortController();
+    const legacySearch=async()=>{
+      const manifest=await fetchArchiveJson<{years:string[];revisions:Record<string,string>}>("/search-manifest.json",{cache:"no-cache",signal:controller.signal});
+      const years=requestedYear==="all"?manifest.years:[requestedYear];
+      if(years.some(year=>!manifest.years.includes(year)))throw new Error("Unknown archive year");
+      const shards=await Promise.all(years.map(year=>loadSearchShard(year,manifest.revisions[year])));
+      return shards.flatMap(shard=>matchingRecordIndexes(shard,query).map(index=>shard.records[index]));
+    };
+    const timer=setTimeout(()=>{
+      void (async()=>{
+        try{
+          const params=new URLSearchParams({q:query});if(requestedYear!=="all")params.set("year",requestedYear);
+          const data=await fetchArchiveJson<{format:number;slugs:string[];total:number}>("/api/archive-search?"+params,{cache:"no-store",signal:controller.signal},12000);
+          const metadata=new Map<string,(typeof archiveMetadata)[number]>(archiveMetadata.map(a=>[a.slug,a]));
+          if(data.format!==1||!Array.isArray(data.slugs)||data.slugs.length>archiveMetadata.length||data.total!==data.slugs.length||new Set(data.slugs).size!==data.slugs.length||data.slugs.some(slug=>!metadata.has(slug)))throw new Error("Invalid search response");
+          return data.slugs.map(slug=>({...metadata.get(slug)!,excerpt:""}));
+        }catch(error){
+          if(cancelled)throw error;
+          return legacySearch();
         }
-      })
-      .catch(() => { if (!cancelled) setIndexError(true); });
-    return () => { cancelled = true; };
+      })().then(records=>{if(!cancelled){setSearchRecords(records);setLoadedYears(new Set([requestedYear]));}})
+        .catch(()=>{if(!cancelled)setIndexError(true);});
+    },150);
+    return ()=>{cancelled=true;clearTimeout(timer);controller.abort();};
   }, [activeFilter.year, indexError, query]);
 
   useEffect(() => {
@@ -125,7 +118,7 @@ export default function ArchivePage() {
         && (activeFilter.year === allYearsLabel || item.article.publishedAt.startsWith(activeFilter.year)),
       )
       .sort((a, b) => queryActive
-        ? searchScore(b.record, query) - searchScore(a.record, query) || a.index - b.index
+        ? scoreArchiveRecord(b.record, query) - scoreArchiveRecord(a.record, query) || a.index - b.index
         : a.index - b.index);
   }, [activeFilter, loadedYears, query, searchRecords, savedOnly, savedSlugs, topic]);
 
@@ -150,10 +143,12 @@ export default function ArchivePage() {
     if (searchInputRef.current) searchInputRef.current.value = "";
     setIndexError(false);
     setQuery("");
+    setTopic("");
+    setSavedOnly(false);
     setActiveFilter({ publication: allPublicationsLabel, year: allYearsLabel });
   };
-  const resultLabel = hasFilters ? `এই খোঁজে ${filteredArticles.length.toLocaleString("bn-BD")} লেখা` : `সূচি · ${archiveMetadata.length.toLocaleString("bn-BD")} লেখা`;
   const loadingSearch = Boolean(query.trim()) && !loadedYears.size && !indexError;
+  const resultLabel = loadingSearch ? "লেখাগুলো খোঁজা হচ্ছে" : hasFilters ? `এই খোঁজে ${filteredArticles.length.toLocaleString("bn-BD")} লেখা` : `সূচি · ${archiveMetadata.length.toLocaleString("bn-BD")} লেখা`;
   const queryActive = Boolean(query.trim());
 
   return <main className="site-shell">
@@ -178,7 +173,7 @@ export default function ArchivePage() {
       {topic && <p className="topic-description">এই বিষয়ে নির্বাচিত লেখা। সম্পূর্ণ সংগ্রহের জন্য সব বিষয় দেখুন।</p>}
       <label className="saved-filter"><input type="checkbox" checked={savedOnly} onChange={e=>setSavedOnly(e.target.checked)} /> শুধু সংরক্ষিত লেখা</label>
       <div className="sr-only" role="status" aria-live="polite">{loadingSearch ? "লেখাগুলো খোঁজা হচ্ছে" : resultLabel}</div>
-      {indexError ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">!</div><div><p className="eyebrow">সাময়িক সমস্যা</p><h2>সার্চ প্রস্তুত করা যাচ্ছে না</h2><p>পৃষ্ঠাটি পুনরায় লোড করে আবার চেষ্টা করুন।</p></div></div> : filteredArticles.length === 0 ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">০</div><div><p className="eyebrow">{loadingSearch ? "খোঁজা হচ্ছে" : "ফলাফল নেই"}</p><h2>{loadingSearch ? "লেখাগুলোতে শব্দটি খোঁজা হচ্ছে" : "এই খোঁজের সঙ্গে কোনো লেখা মেলেনি"}</h2><p>{loadingSearch ? "এক মুহূর্ত অপেক্ষা করুন।" : "অন্য শব্দ বা ফিল্টার দিয়ে আবার চেষ্টা করুন।"}</p></div></div> : <div className="archive-results">{filteredArticles.slice(0,queryActive?visibleCount:filteredArticles.length).map(({ article, record }) => <article className="content-card" key={article.slug}><h2><Link className="archive-article-link" href={`/articles/${article.slug}`}>{queryActive ? highlight(record.title, query) : article.title}</Link></h2>{queryActive && record.excerpt && <p className="search-excerpt">{highlight(excerpts[article.slug] || record.excerpt, query)}</p>}<div className="article-meta"><time dateTime={exactPublicationDate(article)}>{article.publishedDateLabel}</time></div></article>)}</div>}
+      {indexError ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">!</div><div><p className="eyebrow">সাময়িক সমস্যা</p><h2>সার্চ প্রস্তুত করা যাচ্ছে না</h2><p>পৃষ্ঠাটি পুনরায় লোড করে আবার চেষ্টা করুন।</p></div></div> : filteredArticles.length === 0 ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">০</div><div><p className="eyebrow">{loadingSearch ? "খোঁজা হচ্ছে" : "ফলাফল নেই"}</p><h2>{loadingSearch ? "লেখাগুলোতে শব্দটি খোঁজা হচ্ছে" : "এই খোঁজের সঙ্গে কোনো লেখা মেলেনি"}</h2><p>{loadingSearch ? "এক মুহূর্ত অপেক্ষা করুন।" : "অন্য শব্দ বা ফিল্টার দিয়ে আবার চেষ্টা করুন।"}</p></div></div> : <div className="archive-results">{filteredArticles.slice(0,queryActive?visibleCount:filteredArticles.length).map(({ article, record }) => <article className="content-card" key={article.slug}><h2><Link className="archive-article-link" href={`/articles/${article.slug}`}>{queryActive ? highlight(record.title, query) : article.title}</Link></h2>{queryActive && (excerpts[article.slug] || record.excerpt) && <p className="search-excerpt">{highlight(excerpts[article.slug] || record.excerpt, query)}</p>}<div className="article-meta"><time dateTime={exactPublicationDate(article)}>{article.publishedDateLabel}</time></div></article>)}</div>}
       {queryActive && filteredArticles.length>visibleCount && <button className="archive-reset" type="button" onClick={()=>setVisibleCount(n=>n+16)}>আরও ফলাফল দেখুন</button>}
       <details className="archive-date-note"><summary>প্রকাশের তারিখ সম্পর্কে</summary><PublicationDateNotice /></details>
     </section>

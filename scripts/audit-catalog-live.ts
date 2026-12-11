@@ -2,6 +2,8 @@ import fs from 'node:fs';
 import { articles } from '../lib/articles';
 import { legacyArticleSlugs } from '../lib/articleRedirects';
 import { exactPublicationDate } from '../lib/publication-dates';
+import {isRepresentativeArticleImage} from '../lib/article-seo';
+import {editorialCovers} from '../lib/editorialCovers';
 const directory='reports/catalog-quality-2026-12';
 const checkpointIndex=process.argv.indexOf('--checkpoint');
 const checkpoint=checkpointIndex>=0?process.argv[checkpointIndex+1]:'live-baseline';
@@ -21,7 +23,7 @@ async function inspect(a:typeof articles[number]){
   const structured=[...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m=>{try{return JSON.parse(m[1])}catch{return null}});
   const article=structured.find(s=>s?.['@type']==='Article');
   const description=meta('description')[0]??'';
-  return {slug:a.slug,url,status:response.status,canonical:canonicals,title:decode(html.match(/<title>([\s\S]*?)<\/title>/)?.[1]??''),description,checks:{httpOk:response.status===200,canonical:canonicals.length===1&&canonicals[0]===url,title:decode(html.match(/<title>([\s\S]*?)<\/title>/)?.[1]??'')===a.title+' | জিয়ার দৃষ্টিতে',description:meta('description').length===1&&description.length>0,ogUrl:meta('og:url')[0]===url,ogTitle:meta('og:title')[0]===a.title,ogImage:!!meta('og:image')[0],twitterImage:!!meta('twitter:image')[0],structuredParse:structured.length>0&&structured.every(s=>s!==null),structuredHeadline:article?.headline===a.title,structuredAuthor:article?.author?.name===a.author,structuredCanonical:article?.mainEntityOfPage===url,structuredDate:exactPublicationDate(a)?article?.datePublished===a.publishedAt:!article?.datePublished&&meta('article:published_time').length===0,structuredImage:typeof article?.image==='string'&&article.image.startsWith(origin+'/'),lang:/<html\b[^>]*lang="bn"/.test(html)},observations:{descriptionEnding:description.slice(-18),authorUrl:article?.author?.url??null,schemaLanguage:article?.inLanguage??null,robots:meta('robots'),socialImage:meta('og:image')[0]??null}};
+  return {slug:a.slug,url,status:response.status,canonical:canonicals,title:decode(html.match(/<title>([\s\S]*?)<\/title>/)?.[1]??''),description,checks:{httpOk:response.status===200,canonical:canonicals.length===1&&canonicals[0]===url,title:decode(html.match(/<title>([\s\S]*?)<\/title>/)?.[1]??'')===a.title+' | জিয়ার দৃষ্টিতে',description:meta('description').length===1&&description.length>0,ogUrl:meta('og:url')[0]===url,ogTitle:meta('og:title')[0]===a.title,ogImage:!!meta('og:image')[0],twitterImage:!!meta('twitter:image')[0],structuredParse:structured.length>0&&structured.every(s=>s!==null),structuredHeadline:article?.headline===a.title,structuredAuthor:article?.author?.name===a.author,structuredCanonical:article?.mainEntityOfPage===url,structuredDate:exactPublicationDate(a)?article?.datePublished===a.publishedAt:!article?.datePublished&&meta('article:published_time').length===0,structuredImage:isRepresentativeArticleImage(editorialCovers[a.slug]?.src??a.heroImage)?typeof article?.image==='string'&&article.image.startsWith(origin+'/'):!article?.image,lang:/<html\b[^>]*lang="bn"/.test(html)},observations:{descriptionEnding:description.slice(-18),authorUrl:article?.author?.url??null,schemaLanguage:article?.inLanguage??null,robots:meta('robots'),socialImage:meta('og:image')[0]??null}};
  }catch(e){return {slug:a.slug,url,error:String(e)}}
 }
 let next=0;

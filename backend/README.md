@@ -60,6 +60,10 @@ Uploads are decoded and reconstructed from pixel data with a pinned Photon WASM 
 
 Cookie-free performance measurement runs only on home/archive/article pages, respects DNT/GPC, and sends only page category, mobile/desktop class, metric name and bounded numeric value. D1 stores daily histogram counts for at most 90 days. No article slug, query, persistent visitor ID, email or raw IP is included in these aggregates. Existing keyed abuse limits also protect ingestion. Owner-only `/api/maintenance/vitals` reports 28-day p75 bucket upper bounds, requiring at least 20 samples per group. A lab/browser check or an empty report cannot establish a field Core Web Vitals pass.
 
+## Public archive search
+
+`GET /api/archive-search?q=<query>&year=<optional-year>` serves ranked public catalog identities and counts with no-store caching. It accepts at most 120 query code units and a catalog year; it reads no private memory or editorial-request tables, and writes no search history. A lazy in-memory index uses the same normalization and prefix-posting contract as the generated year shards. The browser applies publication/topic/saved filters locally; saved identities are never sent to this endpoint. Failed or timed-out service requests fall back to the versioned static indexes. Deadline and retry behavior is in `lib/archive-search.ts`; keep parity tests when changing either search path.
+
 ## Private backup and restoration
 
 Owner-only `GET /api/maintenance/backup` exports application schemas and table rows in a bounded, consistent D1 batch. It refuses tables above 1000 rows or exports above 24 MB; extend pagination before reaching those limits. `?objects=1` lists 100 private R2 objects per page; continue with the returned cursor until null. `?key=<encoded exact key>` downloads the original object as an attachment. All operations are read-only, retain existing owner authorization, and return private/no-store. No restore SQL is ever accepted from a web request.

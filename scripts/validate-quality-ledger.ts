@@ -19,6 +19,10 @@ for(const a of articles){
   assert.deepEqual(r.reviewedParagraphs,fields,'Incomplete paragraph review '+a.slug);
   assert(r.proofreadingEvidence?.titleAndCaptionReviewed,'Title/caption evidence missing '+a.slug);
   assert(r.proofreadingEvidence?.reviewedAt,'Review timestamp missing '+a.slug);
+  const hash=(s:string)=>createHash('sha256').update(s).digest('hex');
+  if(r.proofreadingEvidence.titleSha256)assert.equal(r.proofreadingEvidence.titleSha256,hash(a.title),'Reviewed title drift '+a.slug);
+  if(r.proofreadingEvidence.captionSha256)assert.equal(r.proofreadingEvidence.captionSha256,hash(a.heroCaption),'Reviewed caption drift '+a.slug);
+  for(const h of r.proofreadingEvidence.headings??[])assert.equal(h.sha256,hash(a.body[h.section]?.heading??''),'Reviewed heading drift '+a.slug);
   assert.equal(r.unresolved.length,0,'Unresolved wording cannot be marked reviewed '+a.slug);
   if(r.proofreading==='reviewed-corrected'){assert(r.changes.length>0,'Corrections need exact before/after evidence');corrected++;}
   reviewed++;paragraphs+=fields.length;

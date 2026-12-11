@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {articleDescription} from '../lib/article-seo';
+import {articleDescription,articleStructuredData,isRepresentativeArticleImage,structuredDataJson} from '../lib/article-seo';
 import {articles} from '../lib/articles';
 import {publicationArtifacts} from '../scripts/publication-artifacts';
 import {normalizeSearchText} from '../lib/search-normalization';
@@ -15,6 +15,16 @@ test('Bengali descriptions retain complete graphemes and word boundaries',()=>{
  assert.equal(articleDescription({title:'শিরোনাম',body:[]}), 'শিরোনাম');
  for(const a of articles)assert(articleDescription(a).trim().length>0,a.slug);
 });
+test('Article schema distinguishes branded fallback images from representative images',()=>{
+ for(const a of articles){
+  const schema=articleStructuredData(a,a.heroImage);
+  assert.equal(Object.hasOwn(schema,'image'),isRepresentativeArticleImage(a.heroImage),a.slug);
+  if(a.publishedDateLabel.includes('অনির্দিষ্ট')||a.publicationStatus==='unpublished')assert(!Object.hasOwn(schema,'datePublished'),a.slug);
+ }
+ const robots=publicationArtifacts().get('public/robots.txt')!;
+ assert(!robots.includes('Disallow: /admin'));
+ assert(robots.includes('Disallow: /api/'));
+});
 test('sitemap does not mislabel historical publication dates as page updates',()=>{
  const xml=publicationArtifacts().get('public/sitemap.xml')!;
  assert(!xml.includes('<lastmod>'));
@@ -24,4 +34,17 @@ test('documented spelling variants are equivalent for retrieval',()=>{
  assert.equal(normalizeSearchText('টাঁকশালের'),normalizeSearchText('টাকশালের'));
  assert.equal(normalizeSearchText('কাওয়্যা'),normalizeSearchText('কাউয়া'));
  assert.notEqual(normalizeSearchText('কাক'),normalizeSearchText('কাউয়া'));
+});
+
+test('descriptions skip exact identity and import captions without changing prose',()=>{
+ const article={title:'আমেরিকাকে তুষ্ট রাখা কঠিন',author:'জিয়াউদ্দীন আহমেদ',body:[{paragraphs:['প্রথম পর্ব','আজ রবিবার, ৫ ডিসেম্বর, ২০২১; দৈনিক সংবাদে আমার লেখা উপসম্পাদকীয়:','আমেরিকাকে তুষ্ট রাখা কঠিন','জিয়াউদ্দীন আহমেদ','মানবাধিকার নিয়ে আলোচনার প্রয়োজন আছে।']}]};
+ const original=JSON.stringify(article);
+ assert.equal(articleDescription(article),'মানবাধিকার নিয়ে আলোচনার প্রয়োজন আছে।');
+ assert.equal(JSON.stringify(article),original);
+ const descriptions=articles.map(articleDescription);
+ assert.equal(new Set(descriptions).size,descriptions.length,'Canonical articles need distinct substantive descriptions');
+});
+test('structured data preserves literal text without allowing a closing script tag',()=>{
+ const value={headline:'উদ্ধৃতি </script><script>কথা</script>'};
+ const text=structuredDataJson(value);assert(!text.includes('<'));assert.deepEqual(JSON.parse(text),value);
 });

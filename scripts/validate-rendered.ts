@@ -6,6 +6,8 @@ import { articles } from '../lib/articles';
 import { siteOrigin, sitePages } from '../lib/site-pages';
 import { legacyArticleSlugs } from '../lib/articleRedirects';
 import { publicationDateNotice, exactPublicationDate } from '../lib/publication-dates';
+import {articleDescription,articleStructuredData,socialImage} from '../lib/article-seo';
+import {editorialCovers} from '../lib/editorialCovers';
 
 const directory = process.argv[process.argv.indexOf('--directory') + 1];
 assert(directory && fs.existsSync(directory), 'A real built HTML directory is required');
@@ -45,6 +47,12 @@ for (const { route, title } of routes) {
   if (route.startsWith('/articles/')) {
     assert(!html.includes(publicationDateNotice), `Repetitive article notice returned: ${route}`);
     const article = articles.find(a => route === `/articles/${a.slug}`)!;
+    const meta=(key:string)=>[...html.matchAll(/<meta\b[^>]*>/g)].filter(m=>m[0].includes(`name="${key}"`)||m[0].includes(`property="${key}"`)).map(m=>decode(m[0].match(/content="([^"]*)"/)?.[1]??''));
+    const description=articleDescription(article),image=editorialCovers[article.slug]?.src??article.heroImage;
+    for(const key of ['description','og:description','twitter:description'])assert.deepEqual(meta(key),[description],`Wrong substantive description (${key}): ${route}`);
+    assert.deepEqual(meta('og:image'),[siteOrigin+socialImage(image)],`Wrong social image: ${route}`);
+    const schemas=[...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
+    assert.deepEqual(schemas.find(s=>s['@type']==='Article'),articleStructuredData(article,image),`Structured data drift: ${route}`);
     for (const edition of article.sourceEditions ?? []) {
       assert(html.includes(`href="${edition.url}"`) && html.includes(edition.language === 'bn' ? 'বাংলা সংস্করণ' : 'English edition'), `Language edition link missing: ${route}`);
     }
@@ -71,7 +79,10 @@ if (directory === 'out') for (const [alias, canonical] of Object.entries(legacyA
   const html = fs.readFileSync(file, 'utf8');
   assert(html.includes(`0;url=/articles/${canonical}`), `Missing static redirect: ${alias}`);
 }
-console.log(`Rendered HTML gate passed for all ${routes.length} canonical routes.`);
+const adminHtml=fs.readFileSync(path.join(directory,'admin.html'),'utf8');
+assert([...adminHtml.matchAll(/<meta\b[^>]*>/g)].some(m=>/name="robots"/.test(m[0])&&/content="[^"]*noindex/.test(m[0])),'Admin shell must explicitly prevent indexing');
+assert(adminHtml.includes('rel="canonical" href="https://zeauddinahmed.com/admin"'),'Admin shell canonical must identify itself');
+console.log(`Rendered HTML gate passed for all ${routes.length} canonical routes and admin noindex.`);
 
 if (directory === 'out') {
 const retiredHtml = fs.readFileSync(path.join(directory, 'publications.html'), 'utf8');

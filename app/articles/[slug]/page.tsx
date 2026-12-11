@@ -9,12 +9,10 @@ import ArticleReadingTools from "../../../components/article-reading-tools";
 import { editorialCovers } from "../../../lib/editorialCovers";
 import { articleImages } from "../../../lib/articleImages";
 import { brokenSourceUrls } from "../../../lib/brokenSourceUrls";
-import { articleDescription, socialImage } from "../../../lib/article-seo";
+import { articleDescription, socialImage, articleStructuredData,structuredDataJson } from "../../../lib/article-seo";
 import { exactPublicationDate } from "../../../lib/publication-dates";
 
 import { getRepublications } from "../../../lib/publication-history";
-
-const siteOrigin = "https://zeauddinahmed.com";
 
 export function generateStaticParams() {
   return [...articles.map((article) => ({ slug: article.slug })), ...(process.env.ARCHIVE_STATIC_EXPORT === "1" ? Object.keys(legacyArticleSlugs).map(slug => ({ slug })) : [])];
@@ -44,8 +42,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const headings = sections.filter((section) => section.heading && section.headingId);
   const sourceUrl = article.displayOriginalUrl || article.originalUrl;
   const sourceUnavailable = brokenSourceUrls.has(article.originalUrl);
-  const description = articleDescription(article);
-  const structuredData = { "@context": "https://schema.org", "@type": "Article", headline: article.title, description, image: siteOrigin + heroImage, ...(exactPublicationDate(article) ? { datePublished: exactPublicationDate(article) } : {}), inLanguage: "bn-BD", author: { "@type": "Person", name: article.author, url: siteOrigin + "/about" }, publisher: { "@type": "Organization", name: "জিয়ার দৃষ্টিতে", url: siteOrigin }, isPartOf: { "@type": "WebSite", name: "জিয়ার দৃষ্টিতে", url: siteOrigin }, mainEntityOfPage: `${siteOrigin}/articles/${article.slug}` };
+  const structuredData = articleStructuredData(article, heroImage);
 
   return <main className="site-shell">
     {legacyArticleSlugs[slug] && <meta httpEquiv="refresh" content={`0;url=/articles/${article.slug}`} />}
@@ -64,7 +61,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       {relatedArticles(article.slug).length > 0 && <section className="related-reading" aria-labelledby="related-title"><h2 id="related-title">আরও পড়তে পারেন</h2><ul>{relatedArticles(article.slug).map(a=><li key={a.slug}><Link href={`/articles/${a.slug}`}>{a.title}</Link></li>)}</ul></section>}
       <nav className="article-neighbors" aria-label="লেখা পরিবর্তন"><div>{olderArticle && <><span className="eyebrow">আগের লেখা</span><Link href={`/articles/${olderArticle.slug}`}>← {olderArticle.title}</Link></>}</div><div>{newerArticle && <><span className="eyebrow">পরের লেখা</span><Link href={`/articles/${newerArticle.slug}`}>{newerArticle.title} →</Link></>}</div></nav>
     </article>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: structuredDataJson(structuredData) }} />
     <footer className="site-footer"><span>জিয়ার দৃষ্টিতে</span><span><Link href="/policies">কপিরাইট ও যোগাযোগ</Link></span></footer>
   </main>;
 }

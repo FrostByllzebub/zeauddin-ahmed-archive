@@ -1,4 +1,5 @@
 import { searchExcerpts } from "./search-excerpts";
+import { handleArchiveSearch } from "./archive-search";
 import { handleVitals } from "./vitals";
 import { handleBackup } from "./backup";
 import { secureResponse } from "./security";
@@ -9,6 +10,7 @@ import { handleEditorialRequest } from "./editorial-requests";
 export default {
   async fetch(request: Request, env: MemoryEnv, ctx: ExecutionContext) {
     const secure=(value:Response)=>secureResponse(request,value,env.CSP_REPORT_ONLY === "1");
+    if(new URL(request.url).pathname === "/api/archive-search") return secure(handleArchiveSearch(request));
     if(new URL(request.url).pathname === "/api/search-excerpts") return secure(searchExcerpts(request));
     if(new URL(request.url).pathname === "/api/maintenance/vitals") return secure(await handleVitals(request,env));
     if(new URL(request.url).pathname === "/api/maintenance/backup") return secure(await handleBackup(request,env));

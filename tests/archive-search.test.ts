@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { normalizeSearchText, searchTokens } from '../lib/search-normalization';
-import { matchingRecordIndexes, filterSearchRecords, readArchiveQuery, archiveUrl } from '../lib/archive-search';
+import { fetchArchiveJson,loadSearchShard,scoreArchiveRecord,matchingRecordIndexes, filterSearchRecords, readArchiveQuery, archiveUrl } from '../lib/archive-search';
+import {articles} from '../lib/articles';
 import { pageMetadata } from '../lib/site-pages';
 
 test('Bengali normalization preserves consonants and equivalent nukta forms', () => {
@@ -36,4 +37,30 @@ test('distinct page metadata identifies the page and rejects unknown routes', ()
   assert.equal(pageMetadata('/archive').alternates.canonical, '/archive');
   assert.notEqual(pageMetadata('/about').title, pageMetadata('/archive').title);
   assert.throws(() => pageMetadata('/unknown'));
+});
+
+test('headline relevance rewards reversed-order and prefix terms over incidental body matches',()=>{
+ const record=(title:string,excerpt='')=>({slug:'test',title,excerpt,publication:'সংবাদ',publishedAt:'2024-06-01',publishedDateLabel:''});
+ const headline=record('দুর্বল ব্যাংকের সদগতি দরকার');
+ const bodyOnly=record('অর্থনীতির সংকট','ব্যাংক দুর্বল হয়ে পড়েছে');
+ assert(scoreArchiveRecord(headline,'ব্যাংক দুর্বল')>scoreArchiveRecord(bodyOnly,'ব্যাংক দুর্বল'));
+ assert(scoreArchiveRecord(headline,'দুর্ব ব্যাং')>scoreArchiveRecord(bodyOnly,'দুর্ব ব্যাং'));
+ assert(scoreArchiveRecord(record('ব্যাংক দুর্বল'),'ব্যাংক দুর্বল')>scoreArchiveRecord(headline,'ব্যাংক দুর্বল'));
+ assert.equal(scoreArchiveRecord(headline,'   '),0);
+ for(const a of articles){
+  const self=record(a.title);const distractor=record('অন্য লেখা',a.title);
+  assert(scoreArchiveRecord(self,a.title)>scoreArchiveRecord(distractor,a.title),a.slug);
+ }
+});
+
+test('stalled requests abort and failed shard requests remain retryable',async()=>{
+ const original=globalThis.fetch;
+ try{
+  globalThis.fetch=async(_url,options)=>new Promise((_resolve,reject)=>options?.signal?.addEventListener('abort',()=>reject(new DOMException('Aborted','AbortError')),{once:true}));
+  await assert.rejects(fetchArchiveJson('https://example.test/stalled',{},5),{name:'AbortError'});
+  let calls=0;
+  globalThis.fetch=async()=>++calls===1?new Response('Unavailable',{status:503}):new Response(JSON.stringify({records:[],postings:{}}),{headers:{'Content-Type':'application/json'}});
+  await assert.rejects(loadSearchShard('9998','test-retry'),/503/);
+  assert.deepEqual(await loadSearchShard('9998','test-retry'),{records:[],postings:{}});assert.equal(calls,2);
+ }finally{globalThis.fetch=original;}
 });

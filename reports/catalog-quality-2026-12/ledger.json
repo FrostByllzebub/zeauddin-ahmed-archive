@@ -609,11 +609,63 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "pending",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "c5018fb6b7518eddf9a7b25ad60ceddf4c2034712b2fe7bbc9160da040dd81a7"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "256a41b3f0bbacf31bfc2f61307b6c3aef83cb437cc86765bfbc78854ebf246f"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "b20e4bccb0b486597b008a6b124cd0a445e07864ef59f8cd2856594aac8c7c01"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "8f0f638295dc9345d86ea8869db7176669d3dcbd1a10607ba02d582da1efd743"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "bccd12c2ea6d61838449074c3e55052d9d39b05e1d0662b492cd26af238f76c4"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "98d757fec83e64d46ebb21121eb7f1ef0c298324639767086d7b3d604613d8db"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "5e5004878aa13d09f0aadec1f66a3cec103dbccd44a6c912041c0f7fca5cb574"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "e15d855f5ad5ad6d61215efc61fc78fa90e9b799f76807a9bc120c54aef0588a"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "f74be548d448385ebe40a5ec73a183a22df994cc59e422de443d036599e70d14"
+        }
+      ],
       "changes": [],
-      "unresolved": []
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T07:31:35.782Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "adf23112f1fe97dfd9a8799a8a6c9b916b0b14c94cb45d2aff8f73d100baf667",
+        "captionSha256": "e62da584af67bcbd379bb5007f211327a1615431ce4fbff0c39b9c469e25a3d0",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all nine paragraphs, title and caption. No definite new spelling or punctuation error found. Retained documented accepted older forms গ্র্যাণ্ড and রিমাণ্ড; no factual review or stylistic modernization."
+        ]
+      }
     },
     {
       "number": 13,
@@ -625,11 +677,59 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "pending",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "c460a71c5c97d365cb345db7bebd3b9c1a135e32da89657f57f00c9db2edd9b3"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "0f2563ffef3103b4061557b595114e9351fd05e3b376374364443270b4780e1a"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e2cb2942cd1f170e5d14a8c9069ed9f6a8839b34e38f88cc3cd8cc98983d9f8a"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "bcdfd222a037b1462eee165f2b03018159a980d805be56c4ae5480b4af4c6ce9"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "375afda315471e850da710f8240733b436a02a2129e9f3b5d79cbe39614e7b24"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "d7efe0d69730a99264581088d44ec705c28b16dc8d318294b08958710f898a6c"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "12c76169b5f993d800fbf3867d839c9afe86a8df1ecb9da4771eef110cb0ab8d"
+        }
+      ],
       "changes": [],
-      "unresolved": []
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T07:32:35.150Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "c3cee32e41a046da978c87a4c25fa269dd92b0b190608008787e0abf28021280",
+        "captionSha256": "f48458e5d3098dcdf0cc2a3561d2972bd5a8eea8ad3c693863d49a88dc8f9a97",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all seven paragraphs, title and caption. No definite new correction found. Preserved হেনস্থা as an attested dictionary variant and লণ্ডন as an older proper-name spelling; did not modernize quotations, loanwords, names or factual claims."
+        ],
+        "references": [
+          "https://accessibledictionary.gov.bd/bengali-to-bengali/?alp=&page=1063",
+          "https://rabindra-rachanabali.nltr.org/print/9577"
+        ]
+      }
     },
     {
       "number": 14,
@@ -641,11 +741,59 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "pending",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "369aa4d8f27770c9278629376446037132a3bf1b8489e6d1fb7d26cb17148c16"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "4224c82c395c727a597f9531ec0b1298b516aecf63ffe5ac1841b44772459cc2"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "6b8801dfe97bdabdab516a89d07be08657d4eb7c87651f53e0689c5257c4e772"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "57054e57101ea54e74a556d4f444493db53d526f6527bb77a6be740918e13586"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "248869f3a8ebff9c49f661e69b6b801ca3ceab1d33b6fd15219571966569a150"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "42cbe777f902707da1288f5f130e166dc5f9431c7490efbcacc1056a651544d2"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "e8b29ffec8b21ee1adc5100db4f9dcd74241ff69cf0959d736c5c5d4bfc2f64d"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "f230df1fc188984361f0eb985999ab434791ee643211d5b06502b6571245320d"
+        }
+      ],
       "changes": [],
-      "unresolved": []
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T07:33:25.791Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "75a522498bf3c198e417bb682f9a4ee7ec2e4e1b5fa16470f33ecfd4971203bc",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight paragraphs, title and caption. No definite remaining spelling or punctuation error found. Preserved accepted variants, names, quoted/reported language, numerical claims and political assertions without factual or stylistic revision."
+        ]
+      }
     },
     {
       "number": 15,
@@ -657,11 +805,67 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "pending",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "4dc5d978bd17fd457f31c5ff4ec021c733ae709e8e0e446a05535eb590ae0fd9"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "e038bf93a701e08d3efa20fd7fab8700d989f4ed6aa84ba9dbd0f4f8d3a46374"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "00e215a507aceff620496d0854b3175088bdf5f726e4e5b7bc050bd71daa093a"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "7cd9a69859bf6e4f859f8156caf37faaa06679ce62312b373e6e5deb006628a3"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "4fa464bd0144659f9ceeec9468960299eb5c267d3f05d3b0cadb3bb24d0f6a20"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "4f5c21805c3d7d84e3cac2c5575cd8dc4c16a582e1dd7b26bcb74d717feb25ad"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "3ca83644a4945efcafd5403ed39765de31d9357bf1605bbe574883ee2022aa13"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "2796e1016205a9368a0479c93d2c53a6c5109e917f0fa6b4667082067e42a642"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "554190f6109300a1035c99c4e3038189ce011f8be9d2cb35467294027c9f2ae7"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "5f2c27531599370978058f8c5a075118dd89faeffc05929d5f0c37377cd7ab48"
+        }
+      ],
       "changes": [],
-      "unresolved": []
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T07:37:41.030Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "9496a612e1e117f139de4c6b4d62839cb63d003fdd3f5c836456afd79c0dff74",
+        "captionSha256": "4968d19327997330897d6ed43cfb8077f60665da5beb9ef856b84ff15e9de749",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all ten paragraphs, title and caption. No definite spelling or punctuation error found. Retained foreign names, technical terms, accepted compounds and author wording. No factual revision."
+        ]
+      }
     },
     {
       "number": 16,
@@ -673,11 +877,55 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "pending",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "9fded980ced1a56af9c0dc4d0828c43c4f871cceac02dfbd7ebd68dbebc24898"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "105c9882748a8199a22cc5ee5e707589f67c3be22d2bef4507c1cbef7d35d8a2"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "b66e398e88f16f71f9a7d11101d23626c174c7f442329c949a0aa83a48c5b096"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "233586a71b33e28d0e381d841323a431714dc5a3c091b05c62b3013832bb09bf"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "63058caab22ee5006e52ed6f88fbf68e8c5d599bbba31fcfd726b09a16ae82af"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "4a8bca216e189e947fda58a1bb7ec753212c0de7d9e49e87cd6cc5c277960239"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "d97b99d86241fc2fd664f22c00c1ffb84aa926c53925cefe62f5951586157a79"
+        }
+      ],
       "changes": [],
-      "unresolved": []
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T07:39:41.542Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "f575decde40d654ea4bef78ee6097babbe93e24643dcbed4674d01c505859f54",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all seven paragraphs, title and caption. No definite spelling or punctuation error found. Retained accepted hyphenated date ranges, proper names, organization names, quotations and author wording; no factual review."
+        ]
+      }
     },
     {
       "number": 17,
@@ -689,11 +937,59 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "pending",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "45ac889e0e45fa96a5a73dd161877fa93af25a5df9ef988bb592a2e18988af68"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "6ed64c878a016632fb51786998f3b8c4e4f1bb2865eb13d846139cee0b15552c"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "b9776fb4c111667e9a87d1f4d1228bbc3d36f772bc619ff18c7b5907a064faf4"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "975e35a6738039de473f3e8e2bce36244f7ab150d7dea255f3d450050f93b5bc"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "9660632adfcec41540e32ea9e94aca943da6f06c4314b3009010c41b2b07c9a7"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "bbc7fe3e4d620dd9fe709893b5ac677c8f322dec78096f0b0a6817c5be7bdbb8"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "0e864fb242151be278bae7b095fe07a48cdae7258cfe04079abc157e5fde7648"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "76bccf1528787aea461be88cbf2e527efd6b63960df89f48d35ecd84af157664"
+        }
+      ],
       "changes": [],
-      "unresolved": []
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T07:47:32.179Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "2658ebcd17c8816749c7e3db85ced26c915914caf1c4bbd52f7229869c81bf2b",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight paragraphs, title and caption. No definite spelling or punctuation error found. Preserved proper names, direct/reported speech, accepted loanwords and the potentially intentional কোন question wording without semantic revision."
+        ]
+      }
     },
     {
       "number": 18,
@@ -705,11 +1001,62 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "pending",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "b1f4cf5019596ec53ec7de56a544a9d226a23d892c6c1f9766b55d5659b450b9"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "9b905d9328f5215f23292c0dae4d5cf76908978ec6aaaa3fefcfd4182d99eeec"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "a4106b2239f6dacaa780ec103ea7d6c3b63776a244ed69da7634bf5ed2cdeddc"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "ddfc86907c22a36774aaf3d260dcc8835d291be76a5db3599b48b0949936d7ac"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "c253b9c4910976695e63e5d19270a855b42a9f760d261e44dd7a090ac173fdf2"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "e47220c88a8b9c15ef95c7c35ba10f2cf83835be0f596236feea4291c4ec1e68"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "778a38a0322d8cad54e447a5ed4f54770d637ce811966c60535cf2e0454a0d45"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "7ae4acf8dfc949599e645e93c8967fbc72ebc825575e640dbf1d24e4dcf2f15a"
+        }
+      ],
       "changes": [],
-      "unresolved": []
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T07:55:46.763Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "e9d20922a940666d8beb8025e5d48051102380a4d47ca97a0337b019fc301e61",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight paragraphs, title and caption. No definite spelling/punctuation error found. Retained কোন in its attested indefinite sense, accepted compounds, names and quoted language; no factual or stylistic revision."
+        ],
+        "references": [
+          "https://accessibledictionary.gov.bd/bengali-to-bengali/?alp=&page=257"
+        ]
+      }
     },
     {
       "number": 19,
@@ -721,11 +1068,58 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "pending",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "1d652ea7a8340c66ddcc422e43725120666f65b0d90f2fca909780b41d37c6b5"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "f836ce056080e676fdb026387a6dde30c82049ccfd39687832b58387c5960a29"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "afdee277adbd5bfb7fa511fab8951a3519819b1527098cbf79ea968c6bccf817"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "bb8e96dcd3c5f73714e57cd3d2505f19f2b8ce100549d68e3c527c0c3004d16a"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "7c19e285452a85ebfa523f49af7cf7ae93cb2c876e50a7664f5cead89f025ac4"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "c77a7774badbda033e9864f8f525e385c7b46f67ac22c45d044dbe51ec49b530"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "48f8069f971d74ee77580b7172b4c18bd2a4e5e802b7215fe0d4951223c03bf7"
+        }
+      ],
       "changes": [],
-      "unresolved": []
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T07:56:57.058Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0cbe608217cef6b2ef0232c7eaef24169a2b87c19d71406218edad4195dea503",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all seven paragraphs, title and caption. No definite spelling/punctuation error found. Preserved প্রণালী as a dictionary-attested spelling, accepted loanwords, compounds and quoted phrasing; no substantive revision."
+        ],
+        "references": [
+          "https://accessibledictionary.gov.bd/inc/inc_bn_bn.php?alp=%E0%A6%AA&page=103"
+        ]
+      }
     },
     {
       "number": 20,
@@ -737,11 +1131,55 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "pending",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "4d9d387211b19300a5c72892af86d2c02cb9bb42dfdcb639d9c4ef46864ac141"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "8cc3143fcf6fcf1d6d7f8caee3edb4a31fc5e5f56edea1ee37238226acc3826d"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "3e0cbec2da09e0fa3f6ab81dfb0f865b1618335cab279d11bcaf30df9fbb7620"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "50973604ab0c04cd56c46eb8977e1749a54b7b626b303e3144101fd1f42a9cda"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "43f78960860e35035984cbbacaf189e2cc660fc45d317de788547096909ef5b2"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "908b566ef8219498631fc3ed18c1142ab3ff3b0eb9d62ae8281d0c169636409a"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "4b4e14c8e7d1da528e2bf6eec317c519bcdd0128c9239b40013af4dc3bdf854e"
+        }
+      ],
       "changes": [],
-      "unresolved": []
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T07:59:11.614Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "101dd37746307429460df4828b956b153e31c2a13478e7b04f8cb84e765f7f57",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all seven paragraphs, title and caption. No definite spelling/punctuation correction found. Preserved dictionary-attested ফুটানো/ফোটানো variation, accepted loanwords, names, reported quotations and factual assertions without revision."
+        ]
+      }
     },
     {
       "number": 21,
@@ -753,11 +1191,63 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "pending",
-      "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": []
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "a14785d598e72106ff43a7ca8d5420b34772cee55d69a5557161c2ad026e32e6"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "17ae860bd06b1534dc08c4ec5a135f9f3e4a5d5e80912d040db2c539eef78e8b"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "c8094feb5e4ef8a61fa6177e76395fb10c2e6844c357bd57365d195cc86b37da"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "46d72476256c7914e865bf53d32bae5c34e0663e780a40fc931e2b5e5bf01d7f"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "771f2572545690bbd0b8fc7c40408c1bfa73c40e4a66c4cfd27517adc5baba73"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "aaf4fd899d1fa9d3df2f16fc20c8a315296a29cdfa79a461d8906b70481c8fdf"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "42171bab711816e69060ee4f97ac502446f2af21c83078cbe2867b9ffd5c89cd"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "হারামও হাল হয়",
+          "after": "হারামও হালাল হয়",
+          "occurrences": 1,
+          "reason": "Owner explicitly confirmed হালাল on 2026-12-11; incomplete-word spelling correction only."
+        }
+      ],
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:04:58.443Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "d7f35cbe4130a8ddf8682c33b5d00a087591ae444ec7237b0084bb8183f2039d",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, illustration caption and all seven paragraphs. Owner confirmed হালাল in paragraph 3; corrected that incomplete word only. Preserved other wording, quotations, names and religious/political claims."
+        ]
+      }
     },
     {
       "number": 22,
@@ -769,11 +1259,59 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "pending",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "db0a01c3d0579b9b0d35b1b94fc2f80ed1a62a656bbc24899629c8c06e5c6a2c"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "171f5bc6cd9a2c46c5905f9844bf23be19e2b989a55fc0f4efcc972132eec872"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "522eed61e0d90a4d0265ced5a50a2b859563dd58c29b134fd0ac0abebeab852b"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "ba047f31d8933ba239d45a3f86f4cc943e187bb581c717f11af33d014f2bfd32"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "02642165aa9f02fb850eb091696a40856e18710a833266fdae23c1393bdbba46"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "71ea5be7e611b52a391e280ef3531d8f480689a7f13bbbba74224b89316433dc"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "a82ae9319c50f6491eb8dfe4ce434c24951100565207a276093190ebf5341fe8"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "19217979335c0e2c24b7869317c3d245af1afe5e1ae9cb304d4a277a71a85aec"
+        }
+      ],
       "changes": [],
-      "unresolved": []
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:02:33.470Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "343833c176e7808a3951bfd025ce48867c356872760d5511b82887a16f438f2c",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, illustration caption and all eight paragraphs. No definite spelling or punctuation error found. Preserved accepted forms, numbers, rhetorical fragments and all economic/political claims; no factual or stylistic changes."
+        ]
+      }
     },
     {
       "number": 23,
@@ -785,11 +1323,39 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-no-change",
       "seo": "pending",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "33738dbdc16ac9aa29571c262d0b2ab4054ca822ca37e2d67a62f1013897a216"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "52a5cb798a88f0b12e1eab019f5537539b12b72e05027ddd93656af6aceaebfa"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "ed36b1de5f4be9b4f2df99a88f712df96a42f527dafe1fcf3cf3b74747863248"
+        }
+      ],
       "changes": [],
-      "unresolved": []
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T08:05:38.511Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "594668d8ff8fd5d771ffd66f9f6a2eeaec7aed87d1ad14ba5dd16ba33365b808",
+        "captionSha256": "ede83c23fd1363b03c68805fb0ce42958666581503f83bb6eda8783ceaea686e",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title, caption and all three paragraphs, including the long second and third paragraphs. Checked quoted speech, punctuation, compounds and accepted forms. No definite spelling/punctuation correction; preserved conversational wording and all claims."
+        ]
+      }
     },
     {
       "number": 24,

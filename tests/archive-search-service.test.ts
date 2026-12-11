@@ -1,0 +1,31 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {handleArchiveSearch} from '../server/archive-search';
+import {publicationArtifacts} from '../scripts/publication-artifacts';
+import {matchingRecordIndexes,type SearchShard} from '../lib/archive-search';
+import {articles} from '../lib/articles';
+
+test('lightweight public search agrees with every generated year shard for real Bengali queries',async()=>{
+ const shards=[...publicationArtifacts()].filter(([p])=>p.startsWith('public/search-shards/')).map(([,s])=>JSON.parse(s) as SearchShard);
+ const queries=['বাংলাদেশ ব্যাংক','ব্যাংক দুর্বল','ভিসা নীতি','টাঁকশাল','টাকশাল','কাওয়্যা','কাউয়া','ইসলামী ব্যাংক','ইসরাইল','ইসরায়েল','জিয়াউদ্দীন','২০২৬','অস্তিত্বহীনশব্দপরীক্ষা'];
+ for(const q of queries)for(const year of ['', '2026','2023']){
+  const params=new URLSearchParams({q});if(year)params.set('year',year);
+  const response=handleArchiveSearch(new Request('https://zeauddinahmed.com/api/archive-search?'+params));
+  assert.equal(response.status,200);assert.equal(response.headers.get('Cache-Control'),'no-store');
+  const result=await response.json() as {format:number;slugs:string[];total:number};
+  const expected=shards.flatMap(shard=>matchingRecordIndexes(shard,q).map(i=>shard.records[i])).filter(a=>!year||a.publishedAt.startsWith(year+'-')).map(a=>a.slug).sort();
+  assert.deepEqual([...result.slugs].sort(),expected,q+'/'+year);assert.equal(result.total,expected.length);
+  assert(result.slugs.every(slug=>articles.some(a=>a.slug===slug)));
+ }
+ const result=await handleArchiveSearch(new Request('https://zeauddinahmed.com/api/archive-search?q='+encodeURIComponent('ব্যাংক দুর্বল'))).json() as {slugs:string[]};
+ assert.equal(result.slugs[0],'2024-06-01-durbal-banker-sadgoti-dorkar');
+});
+
+test('search validates method, bounds and year without accepting arbitrary filters',async()=>{
+ const url='https://zeauddinahmed.com/api/archive-search';
+ assert.equal(handleArchiveSearch(new Request(url+'?q=x',{method:'POST'})).status,405);
+ for(const query of ['','?q=','?q='+'a'.repeat(121),'?q=x&year=2999','?q=x&year=all'])assert.equal(handleArchiveSearch(new Request(url+query)).status,400);
+ const response=handleArchiveSearch(new Request(url+'?q='+encodeURIComponent('জিয়াউদ্দীন')));
+ const text=await response.text();assert(Buffer.byteLength(text)<70000,'Even all-catalog results must stay small');
+ assert(!text.includes('paragraphs')&&!text.includes('authorNote')&&!text.includes('email'),'Response exposes only public identities and counts');
+});
