@@ -25225,17 +25225,72 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "60584b2057da07b48ba383bf7130615c06e8c52b9e51d79428e157391fd4fdd3"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "d97c97700cdd21bd4e220000df05f345d5d782d705f1a694e18209163698104d"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "d5648df995a79512472b2c7b3260be4909685c8c5c56c6d01af5e53cc4cf38ba"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "11321e267a9b12a719e73fb6c201e9fc0af9c82b27eb0eedeb13e21dfa159b6a"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "b3f6ee557f513f23816cc6090472255afe1b3ab6c330467c6ae29d34a68222ce"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "ac2c5da5e8ffa75339d26d075b2530ac63049cf6fdd505db68e64a592e4bb176"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "20351d2ea8508788da571f439becd5ea0a82de3dcc7563ba2f0b3f945a8bd565"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "এই ব্যভিচার বাদশাহ-সম্রাট",
+          "after": "এই ব্যভিচারী বাদশাহ-সম্রাট",
+          "occurrences": 1,
+          "reason": "Correct missing suffix/vowel or finite/infinitive spelling in narrow context without changing meaning."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; exact-title author query returned unrelated sources, no matching original article. Historical Facebook note retained, no fresh primary identity/date proof."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T17:12:39.525Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "f08d81bcc483dd59ad5259bf87355cf7dcc7bd0f65420787a28356d3eb3a2e52",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all seven paragraphs fully. Restore missing adjective suffix in ব্যভিচারী only. Preserve every historical legal religious political medical and social assertion quotation figure named person, older accepted spellings খৃষ্টান বৃটেন রিমাণ্ড ফাউণ্ডেশন নবীজী ছিলো and author voice, without factual adjudication or legal/medical/religious guidance. Original URL empty and exact title query unrelated religious works; no fresh identity/date proof."
+        ]
       }
     },
     {
@@ -25247,17 +25302,86 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "58049fbdc3b650299b189d40d77877d3c4426e263a3cf7d950ceb885227307fe"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "a8dd956f9fd4638393c665f1343f57091c647b68d5ec60febf40bfba1bdde0fb"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e63ae0209b6c9c4b8697619ed4f9cb2819b5732ea9a0eda6429e8be58be9ff9b"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "97d151d5da7e8bfc311db72a7849091936eff22075a18854213b5ae6dc65c9e6"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "3e82136144caa6e30a05bbd84627ba80a2e1c6acbf34b6e487f0d717ec5e5c90"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "661ef6021a06364c6be5b857db3078144f7fc40a7c8e955e3ca9f198ae7643ea"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "fc396e54ffc5f8dc2697012632b6cbc0bc97980173501b428dd10944ba9a9eb7"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "অনেকই স্ত্রী ও সন্তানদের",
+          "after": "অনেকেই স্ত্রী ও সন্তানদের",
+          "occurrences": 1,
+          "reason": "Correct missing suffix/vowel or finite/infinitive spelling in narrow context without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "দুর্ঘটনাসংশ্লিষ্ট মামলাগুলোর দ্রুত নিষ্পন্ন",
+          "after": "দুর্ঘটনাসংশ্লিষ্ট মামলাগুলো দ্রুত নিষ্পন্ন",
+          "occurrences": 1,
+          "reason": "Correct missing suffix/vowel or finite/infinitive spelling in narrow context without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "হত্যা করার উদ্দেশ্য বেপরোয়া",
+          "after": "হত্যা করার উদ্দেশ্যে বেপরোয়া",
+          "occurrences": 1,
+          "reason": "Correct missing suffix/vowel or finite/infinitive spelling in narrow context without changing meaning."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; exact-title author query returned unrelated sources, no matching original article. Historical Facebook note retained, no fresh primary identity/date proof."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T17:12:39.962Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "b8901deab3ce66ca0bef094876ac0f77285bb7a15003445dee25588a8665f73e",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all seven paragraphs title caption headings fully; initial combined source/read output truncated so reread in three bounded outputs paragraphs0–2,3–4,5–6. Three missing-vowel/case-ending corrections. Preserve all names relatives historical road-safety/legal/statistical and political allegations figures judgments accepted older পরিবহণ কার্যকরী ছিলো অবিমৃষ্যকারী থাইল্যাণ্ড; repeated complete sentence in paragraph5 retained outside spelling/punctuation scope. Source URL empty and title author query unrelated; no fresh primary identity/date evidence."
+        ]
       }
     },
     {
@@ -25269,17 +25393,90 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "471c9d22b43dfe567f754b5e7c7c3017598e8dd63739f3aa1ac20390580a84b7"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "0ac1b1e634c63c6114369b88c1917a9a3093feda9255969112a946cadd062b54"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "fa53f31a61942f1ee612520fcb95d25fecfdee41748402a1a146e979156b113e"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "b92052ba498663bffa00c84deafcb993bf9c73c9df0fab421c3dd836620d25d0"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "454d6360671523cb718902621a3e90241e9b087fc41b8fee5a73a895b09fdd42"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "78e19f7cd28922b6674c87f1f443bf10c165eaa2659d6f31eb03ba73db6aee37"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "e28a5bc64fb3c92306e186b9d7496b148bab36b43081344fac87c4ad1f7e274b"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "462df51c322a8ad5e9d5fd1d0eb96c68ddbe2b87b94cc010aa8bcbb3bbdb686d"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "অস্থির হয়ে উঠেন",
+          "after": "অস্থির হয়ে ওঠেন",
+          "occurrences": 1,
+          "reason": "Correct missing suffix/vowel or finite/infinitive spelling in narrow context without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "১৯৪৯ সনে গড়ে উঠা",
+          "after": "১৯৪৯ সনে গড়ে ওঠা",
+          "occurrences": 1,
+          "reason": "Correct missing suffix/vowel or finite/infinitive spelling in narrow context without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "এই মর্মেও হুঁশিয়ার উচ্চারণ",
+          "after": "এই মর্মেও হুঁশিয়ারি উচ্চারণ",
+          "occurrences": 1,
+          "reason": "Correct missing suffix/vowel or finite/infinitive spelling in narrow context without changing meaning."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Publisher60514 currently redirects to generic opinion listing; not matching title author or article body. Historical evidence retained but no fresh identity/date verification."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T17:12:40.405Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "4ee7b88d111b624919681be85df7b46a00a5848dc2348ab14eb29e623a08caa9",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all eight paragraphs fully. Three narrow finite/infinitive verb and noun-suffix spelling corrections. Preserve names foreign transliterations all geopolitical economic military legal historical statistical assertions forecasts allegations and numbers, quotations author opinions and accepted older forms ফিনল্যাণ্ড উছিলা ছিলো. Publisher60514 redirects to sangbad.net and renders generic opinion listing, not this article; historical matching-source note not treated as fresh identity/date evidence."
+        ]
       }
     },
     {
