@@ -1,0 +1,80 @@
+{
+  "version": 186,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "sourceCommit": "217e665916a2173f326902497dad918e21016250",
+  "githubCommit": "5e97ecf6f47f18b4d0e0edd4980627bc3d95e391",
+  "deploymentId": "appgdep_6b1c1772e6f08191922eb072105ce741",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "2ac1abf34909faa73aaa60e93c9eb08f71e32c0ebaaaa8b182cbc43e0bfeff5b",
+  "exactLiveEdits": {
+    "2022-09-17-sheikh-hasina-bharat-theke-ki-ki-enechen": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "পদমর্যাদার ব্যক্তি ভারতের এলে",
+        "after": "পদমর্যাদার ব্যক্তি ভারতে এলে",
+        "occurrences": 1,
+        "reason": "Correct locative case ending."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "লোকসংখ্যা বেশী",
+        "after": "লোকসংখ্যা বেশি",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "ভারতের সার্বভৌমত্বের খর্ব হবে",
+        "after": "ভারতের সার্বভৌমত্ব খর্ব হবে",
+        "occurrences": 1,
+        "reason": "Remove erroneous possessive ending before finite passive predicate."
+      }
+    ]
+  },
+  "correctedOccurrences": 3,
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "liveSeoEvidence": "live-checkpoint-186.json",
+  "githubValidation": {
+    "runId": 48814395802,
+    "conclusion": "success"
+  },
+  "verifiedAt": "2026-12-11T15:33:17.442675+00:00",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 177,
+    "corrected": 133,
+    "reviewedParagraphs": 1526,
+    "remaining": 323,
+    "tracks": {
+      "identity": {
+        "verified": 89,
+        "remaining": 411
+      },
+      "datesAndProvenance": {
+        "verified": 88,
+        "remaining": 412
+      },
+      "sourceAvailability": {
+        "verified": 151,
+        "remaining": 349
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "smoke": "All 500 routes/images, revisions, security headers, search, feed and anonymous private endpoint denial passed. Three complete corrected paragraphs matched live; original paragraphs absent.",
+  "provenance": "Column 211 read fully, eight paragraphs plus title caption headings. All eight secondary Dainik Bangla paragraphs and author bio read. Parallel headline and 18 September 2022 10:38 edition documented; Sangbad 17 September primary date retained pending direct reconciliation. Three vowel/case-ending spelling corrections only. Historical political numerical claims quotations names older variants preserved. Two prior explicit date issues and existing owner wording questions remain open.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation succeeded with Node24."
+  ]
+}
