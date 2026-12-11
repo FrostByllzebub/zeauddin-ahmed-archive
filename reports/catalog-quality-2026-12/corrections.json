@@ -4144,5 +4144,58 @@
       "occurrences": 1,
       "reason": "Remove erroneous possessive ending from river proper name before নদীর."
     }
+  ],
+  "2022-10-22-kebinet-sochib-o-mukhyo-sochiber-bari": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "গণভবনে কখনো উঠেননি",
+      "after": "গণভবনে কখনো ওঠেননি",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "দুইটির বেশী সন্তান",
+      "after": "দুইটির বেশি সন্তান",
+      "occurrences": 1,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "অবশ বাড়ি নির্মাণের জন্য",
+      "after": "অবশ্য বাড়ি নির্মাণের জন্য",
+      "occurrences": 1,
+      "reason": "Restore missing conjunct in introductory অবশ্য."
+    }
+  ],
+  "2022-10-20-uponirbachon-batil-o-kichu-proshno": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "আস্থা শূন্যতে নেমে আসে",
+      "after": "আস্থা শূন্যে নেমে আসে",
+      "occurrences": 1,
+      "reason": "Correct locative form."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "যুক্তিসঙ্গত মনে হয় হয়নি",
+      "after": "যুক্তিসঙ্গত মনে হয়নি",
+      "occurrences": 1,
+      "reason": "Remove stray duplicate auxiliary while retaining negative claim."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "তাদের দাবী অনুযায়ী",
+      "after": "তাদের দাবি অনুযায়ী",
+      "occurrences": 1,
+      "reason": "Correct দাবি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "সরকারের দাবীর পক্ষে",
+      "after": "সরকারের দাবির পক্ষে",
+      "occurrences": 1,
+      "reason": "Correct দাবির vowel."
+    }
   ]
 }

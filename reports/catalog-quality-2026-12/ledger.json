@@ -20490,16 +20490,86 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "d5624a216a0fe8955ab0dd280a861b3dd378a2793971cc05a23511be768350c3"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "8dd3354ae35f758689e1bd1aed0dd159eb53846afd25437c7002b980c3a76931"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "645f6e5bde1ba018cc7407dac9ee6231f2df8eb20c97cca796eab07fb94e21c0"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "662f4c7c2ba82b999725c0f56c267e36eb45f1f27c80bf8e06744b2d335386cd"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "5a5e061f9f1d517ccb5d5979a216b52ae1f8ab8cbccddb855bfcd9ee0187f7a8"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "dfd22384bae3c0c04e299e9d1780397ca15464c1bb7859ab9c12baf11e480576"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "25a7e7fd8560a7b634bbb8f3429cadd013d1254cc1b15f7d81df1cc3d2cccb90"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "9542932f3d93dccde63dfad71279bb375b63b7930fdffd2f873ad3b6c7b42888"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "গণভবনে কখনো উঠেননি",
+          "after": "গণভবনে কখনো ওঠেননি",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "দুইটির বেশী সন্তান",
+          "after": "দুইটির বেশি সন্তান",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "অবশ বাড়ি নির্মাণের জন্য",
+          "after": "অবশ্য বাড়ি নির্মাণের জন্য",
+          "occurrences": 1,
+          "reason": "Restore missing conjunct in introductory অবশ্য."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T14:56:41.976Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "85fb0c9671937c94eaf20bbae4effcfd933dfa052a4c99a0f923c2f505901882",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all eight paragraphs completely in three bounded chunks. Three narrow finite-verb vowel বেশি and missing conjunct অবশ্য corrections. Preserve names foreign variants older forms figures costs dimensions construction histories political economic assertions quotations period forecasts and original paragraph split after কিন্তু. Empty original URL and exact title-author search found unrelated material only; no source identity or date verification inferred."
+        ]
       }
     },
     {
@@ -20512,16 +20582,97 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "d6daf966d11283c200125b4f104cdc5a80c61f530e34f3ee92cc2e945c16ecbd"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "89ca9e5bca1f26b4102ae0cb33d86027378b463d1af8d4becd803403d23dda50"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "97fa209ea778dc6fb86585302cc16688bf3a5816156c1771b584570edac454c5"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "f76b6dc09fff51c073ba18af16957b4715b04fe902415f9d9387947abf79cac3"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "0e6720f9e7b3d39f067e8def9d8c28fb87e4471b7c421c5d77790182b705fd05"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "2c200ba678782ecfd371e9eb90ae1800ef3da7b98f15a6b084be301af834394b"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "e9ffc78faac58526a857c73fa3dd48192a9d5c32069ada0762e6a7fcedb95bc2"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "232e1ea27cfcae39bc1f82673c04ea10c1a17b0a57f3cc527cddf806ff195d91"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "9462be8cd09698845a1e0c169f221629683474f27c4b4924dad919bab36ea5e2"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "আস্থা শূন্যতে নেমে আসে",
+          "after": "আস্থা শূন্যে নেমে আসে",
+          "occurrences": 1,
+          "reason": "Correct locative form."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "যুক্তিসঙ্গত মনে হয় হয়নি",
+          "after": "যুক্তিসঙ্গত মনে হয়নি",
+          "occurrences": 1,
+          "reason": "Remove stray duplicate auxiliary while retaining negative claim."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "তাদের দাবী অনুযায়ী",
+          "after": "তাদের দাবি অনুযায়ী",
+          "occurrences": 1,
+          "reason": "Correct দাবি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "সরকারের দাবীর পক্ষে",
+          "after": "সরকারের দাবির পক্ষে",
+          "occurrences": 1,
+          "reason": "Correct দাবির vowel."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T14:57:28.545Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "72b0a53e8cd16091c23f85c9262d83a9518b4156eca7cd79081eb84285939034",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all nine paragraphs including final author-role paragraph completely in three bounded chunks. Four narrow locative vowel and stray auxiliary corrections; preserve negative assertion without reversing meaning. Preserve all electoral historical legal technological numerical and political claims personal memory quotations including elliptical পক্ষপাত আচরণে, author-role paragraph and apostrophe convention. Deshkal original URL retrieval failed, so source identity date and full publisher text unverified; no new inference."
+        ]
       }
     },
     {
