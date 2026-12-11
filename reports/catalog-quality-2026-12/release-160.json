@@ -1,0 +1,160 @@
+{
+  "version": 160,
+  "sourceCommit": "2c58d2fce78db67fc0e0df91a4eb7951682fd4ae",
+  "githubCommit": "08325d456c7105cbf1e9e92fe766794f0fffa946",
+  "deploymentId": "appgdep_6b1be7c586908191baf268dc126c45d6",
+  "deploymentStatus": "succeeded",
+  "verifiedAt": "2026-12-11T12:10:19.807430+00:00",
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48779429736,
+    "conclusion": "success"
+  },
+  "catalogRevision": "01ce3fec861b8c44c0463352574e18a7bdb576ede723b307fee5f41f925c7e0c",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2023-10-07-mithyar-noy-aradhna-hok-sotyer": [
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "দেশের নিরাপত্তা বিঘ্ন হয়",
+        "after": "দেশের নিরাপত্তা বিঘ্নিত হয়",
+        "occurrences": 1,
+        "reason": "Restore adjective ending in বিঘ্নিত হয়."
+      }
+    ],
+    "2023-09-23-karensir-udbhob-ebong-note-mudrone-bangladesh": [
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "পাকিস্তানি টাকার প্রচলন ছিল তখন",
+        "after": "পাকিস্তানি টাকার প্রচলন ছিল; তখন",
+        "occurrences": 1,
+        "reason": "Separate two independent clauses with a semicolon."
+      },
+      {
+        "field": "body.0.paragraphs.12",
+        "before": "শুধু প্রাকৃতিক দিক থেকেই নয় টাকা",
+        "after": "শুধু প্রাকৃতিক দিক থেকেই নয়, টাকা",
+        "occurrences": 1,
+        "reason": "Insert clause-separating comma."
+      }
+    ],
+    "2023-09-23-dengu-rodhe-mansiktar-pryjon": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "এবারে ডেঙ্গুর রোগীর",
+        "after": "এবারে ডেঙ্গু রোগীর",
+        "occurrences": 1,
+        "reason": "Remove stray possessive ending from disease modifier."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "বাঙ্গালীরা",
+        "after": "বাঙালিরা",
+        "occurrences": 2,
+        "reason": "Correct Bengali ethnonym spelling."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "সর্বাধুনিক মারণাস্ত্র সামনে",
+        "after": "সর্বাধুনিক মারণাস্ত্রের সামনে",
+        "occurrences": 1,
+        "reason": "Restore missing possessive ending before সামনে."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 2,
+        "reason": "Correct vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "মশারী",
+        "after": "মশারি",
+        "occurrences": 1,
+        "reason": "Correct vowel in মশারি."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 1,
+        "reason": "Correct vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "অনেক বলছেন",
+        "after": "অনেকে বলছেন",
+        "occurrences": 1,
+        "reason": "Restore subject ending."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "খুশী",
+        "after": "খুশি",
+        "occurrences": 1,
+        "reason": "Correct vowel in খুশি."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "অন্ধকার পরিবেশ থাকতে",
+        "after": "অন্ধকার পরিবেশে থাকতে",
+        "occurrences": 1,
+        "reason": "Restore missing locative ending."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "কমবেশী",
+        "after": "কমবেশি",
+        "occurrences": 1,
+        "reason": "Correct vowel in কমবেশি."
+      }
+    ]
+  },
+  "correctedOccurrences": 15,
+  "smoke": "After propagation, all 500 routes/images, catalog/search revisions, security headers, search, feed and anonymous private endpoint denial passed. All 13 correction rules / 15 occurrences verified on the public custom domain.",
+  "liveSeoEvidence": "live-checkpoint-160.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 128,
+    "corrected": 84,
+    "reviewedParagraphs": 1114,
+    "remaining": 372,
+    "tracks": {
+      "identity": {
+        "verified": 70,
+        "remaining": 430
+      },
+      "datesAndProvenance": {
+        "verified": 71,
+        "remaining": 429
+      },
+      "sourceAvailability": {
+        "verified": 103,
+        "remaining": 397
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 0,
+    "complete": false
+  },
+  "provenanceReconciliations": {
+    "record": "provenance-reconciliations.json",
+    "updatedArticles": [
+      "2023-10-07-mithyar-noy-aradhna-hok-sotyer"
+    ],
+    "primaryDatesUnchanged": true,
+    "sourceHistoryPreserved": true
+  },
+  "validationHistory": "Initial exact-text and smoke checks immediately after successful deployment encountered previous production revision. Read-only inspection then confirmed new revision on both custom and platform domains. Repeated exact-text and full smoke checks passed. Initial logs retained in ignored runtime; no redeployment or weakening of checks. Technical SEO audit found zero failures across all 500 canonical pages.",
+  "provenance": "October 7 primary Sangbad date retained; Deshkal secondary URL currently HTTP 403 and earlier cached metadata dated October 16, with full remaining publisher body not freshly verified. October 2 visa article date explicitly owner-confirmed; current Views publisher timestamp October 3 documented separately. September 23 currency title/author/body/date freshly verified. Missing party-name word and missing year-unit word await owner confirmation, so columns 141/142 are not counted complete."
+}
