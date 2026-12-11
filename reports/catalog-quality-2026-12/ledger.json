@@ -20294,16 +20294,89 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "f8f11679c76370a5defc4794dc52587083352ed03a2dd507fe0dd7225de74639"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "e87690cd99e522bd7afde5610541a17171eabb88328ca5cde47ba62de2481822"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "3717a9ae9dc6f99cfb9e6aad5ba7c9e72aed3a960b36fb8e556553d9a5615f69"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "418ac9a6a04f7d44876715e075962099e49cf216e64968cd64bf77ff64002114"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "9c9c2c0318a2019e11191eae6d4d27b6477fb1113ddbd04f0658100e13718aee"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "6d5522dfe6c91ace2342d1128b3c3c95864217cee73a95fd32376cc9a1a44b5d"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "09c224eb4ada5f2116e20c5b477104350a3dbc3b8a765d7b5194c0a2cb540e16"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "দ্বিগুণের চেয়েও বেশী",
+          "after": "দ্বিগুণের চেয়েও বেশি",
+          "occurrences": 1,
+          "reason": "Correct বেশি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "তেল-গ্যাসের বেশীরভাগ আসত",
+          "after": "তেল-গ্যাসের বেশিরভাগ আসত",
+          "occurrences": 1,
+          "reason": "Correct বেশি compound vowel."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "আগাম নির্বাচন দাবী করা",
+          "after": "আগাম নির্বাচন দাবি করা",
+          "occurrences": 1,
+          "reason": "Correct দাবি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "ফাঁসীর রজ্জুতে",
+          "after": "ফাঁসির রজ্জুতে",
+          "occurrences": 1,
+          "reason": "Correct ফাঁসি vowel."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T14:50:42.640Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "b0802cc582d066885a6c8351fe3f7712881f30f74fc1a1c26981241f83142826",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all seven paragraphs completely in two bounded chunks. Four narrow vowel spelling corrections. Preserve all historical political economic numerical legal geographic and biographical claims names foreign transliteration variants quotations older forms including ঝাঁজরা attested in official dictionary https://accessibledictionary.gov.bd/inc/inc_bn_bn.php?alp=ঝ&page=5 and বৃটেন লণ্ডন পাউণ্ড রিচমণ্ড. Predictions and facts not retrospectively corrected. Empty original URL and exact title author search returned no results; do not infer publisher identity or date."
+        ]
       }
     },
     {
@@ -20313,19 +20386,98 @@
       "url": "https://zeauddinahmed.com/articles/2022-10-26-tista-bandh-niye-mahaporikolpona",
       "baselineTextSha256": "1c3dd93f7f1be77636e27b54a71a3402e0207e1cf8bbfad552045f9bddc083f1",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "78f52eeb6e02e2a4c994817fdeb8cea09ad8f8af72631a16cf5c98b32d82867a"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "54e8da9cad7799718d02e93410b5de9fa11c407ab10061bb238540f0ad3b9dbf"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "139979423a4da15b1bff4833eb05b37f75e190bca34478ba621fd6d41a68b910"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "6b48f7113f0283b2ffc1a285aa6438413f6030c9fc49f80a066ed30ed2cbda7c"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "2f92cfe4a08a9068606627e529affa86049f7a2c704bd0773b619ca683c01bb6"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "90deddcaf56bff18ff21b5dd60598ffcd2e5631e9d677b97e0a5579c9be4ee6a"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "3c42dae5483e8dd9c8d47094a945473035cb87f42039ec80f35c26c3e58d45f3"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "তাই তিস্তার নদীর পানি",
+          "after": "তাই তিস্তা নদীর পানি",
+          "occurrences": 1,
+          "reason": "Remove erroneous possessive ending from river proper name before নদীর."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T14:51:39.624140+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/3931/1666755926",
+        "title": "তিস্তা বাঁধ নিয়ে মহাপরিকল্পনা",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২৬ অক্টোবর, ২০২২ ০৯:৪৫",
+        "displayUpdated": "২৬ অক্টোবর, ২০২২ ১৫:১২",
+        "scope": "Read complete publisher main body through author bio in separately filtered bounded ranges, matching all seven manuscript paragraphs with normal editorial and paragraph-boundary differences. Online publication 09:45 distinguished from later 15:12 update; same calendar date retained. Publisher corroborates corrected তিস্তা নদীর. Preserve all project costs river geography history international-law and political claims older forms নাম spellings. Printed date unknown; direct HTTP not measured."
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T14:51:39.624140+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/3931/1666755926",
+        "title": "তিস্তা বাঁধ নিয়ে মহাপরিকল্পনা",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২৬ অক্টোবর, ২০২২ ০৯:৪৫",
+        "displayUpdated": "২৬ অক্টোবর, ২০২২ ১৫:১২",
+        "scope": "Read complete publisher main body through author bio in separately filtered bounded ranges, matching all seven manuscript paragraphs with normal editorial and paragraph-boundary differences. Online publication 09:45 distinguished from later 15:12 update; same calendar date retained. Publisher corroborates corrected তিস্তা নদীর. Preserve all project costs river geography history international-law and political claims older forms নাম spellings. Printed date unknown; direct HTTP not measured."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T14:51:39.624140+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/3931/1666755926",
+        "title": "তিস্তা বাঁধ নিয়ে মহাপরিকল্পনা",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২৬ অক্টোবর, ২০২২ ০৯:৪৫",
+        "displayUpdated": "২৬ অক্টোবর, ২০২২ ১৫:১২",
+        "scope": "Read complete publisher main body through author bio in separately filtered bounded ranges, matching all seven manuscript paragraphs with normal editorial and paragraph-boundary differences. Online publication 09:45 distinguished from later 15:12 update; same calendar date retained. Publisher corroborates corrected তিস্তা নদীর. Preserve all project costs river geography history international-law and political claims older forms নাম spellings. Printed date unknown; direct HTTP not measured."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T14:51:40.158Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "4ea45263151dec80870653a6e4b951c39aeeaa3dac75ca7f4a1b8a4d0faf94b6",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all seven local paragraphs completely. Read complete publisher main article through author bio in bounded filtered ranges. One narrow possessive-case correction only. Preserve project costs dimensions dates geography climate historical legal hydrological and political assertions names accepted older variants মওসুম ভাঙ্গন and transliterated technical/company names, no factual or stylistic rewrites. Fresh source identity author and original online publication 26 October 2022 09:45 verified separately from update 15:12; printed date unknown."
+        ]
       }
     },
     {

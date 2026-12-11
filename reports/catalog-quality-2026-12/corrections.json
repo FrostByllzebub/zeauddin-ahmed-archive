@@ -4105,5 +4105,44 @@
       "occurrences": 1,
       "reason": "Restore missing locative vowel."
     }
+  ],
+  "2022-10-29-kothin-challenge-rishi-sunak": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "দ্বিগুণের চেয়েও বেশী",
+      "after": "দ্বিগুণের চেয়েও বেশি",
+      "occurrences": 1,
+      "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "তেল-গ্যাসের বেশীরভাগ আসত",
+      "after": "তেল-গ্যাসের বেশিরভাগ আসত",
+      "occurrences": 1,
+      "reason": "Correct বেশি compound vowel."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "আগাম নির্বাচন দাবী করা",
+      "after": "আগাম নির্বাচন দাবি করা",
+      "occurrences": 1,
+      "reason": "Correct দাবি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "ফাঁসীর রজ্জুতে",
+      "after": "ফাঁসির রজ্জুতে",
+      "occurrences": 1,
+      "reason": "Correct ফাঁসি vowel."
+    }
+  ],
+  "2022-10-26-tista-bandh-niye-mahaporikolpona": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "তাই তিস্তার নদীর পানি",
+      "after": "তাই তিস্তা নদীর পানি",
+      "occurrences": 1,
+      "reason": "Remove erroneous possessive ending from river proper name before নদীর."
+    }
   ]
 }
