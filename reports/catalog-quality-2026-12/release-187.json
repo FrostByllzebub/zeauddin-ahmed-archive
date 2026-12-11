@@ -1,0 +1,160 @@
+{
+  "version": 187,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-09-10-mrityudonder-bidhane-ki-dhorshon-komechhe": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 2,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "পৌরুষত্ব জেগে উঠে",
+        "after": "পৌরুষত্ব জেগে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "সমাজ থেকে রব উঠে",
+        "after": "সমাজ থেকে রব ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "যৌন হয়রানীর শিকার",
+        "after": "যৌন হয়রানির শিকার",
+        "occurrences": 1,
+        "reason": "Correct short vowel in harassment noun."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "চাঁদা দাবী করে",
+        "after": "চাঁদা দাবি করে",
+        "occurrences": 1,
+        "reason": "Correct দাবি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "ছাত্র, ছাত্রীরা যৌনতার",
+        "after": "ছাত্র-ছাত্রীরা যৌনতার",
+        "occurrences": 1,
+        "reason": "Use compound hyphen instead of comma splitting subject."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "ভিয়েতনামী মহিলাদের",
+        "after": "ভিয়েতনামি মহিলাদের",
+        "occurrences": 1,
+        "reason": "Correct demonym short final vowel."
+      }
+    ],
+    "2022-09-03-bilkis-banu-osohay-narir-artanad": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "লড়াই করা জন্য",
+        "after": "লড়াই করার জন্য",
+        "occurrences": 1,
+        "reason": "Restore possessive case ending."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 2,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বলে অভিযোগ উঠে",
+        "after": "বলে অভিযোগ ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "জনপ্রিয় হয়ে উঠেন",
+        "after": "জনপ্রিয় হয়ে ওঠেন",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বরং বেশীরভাগ সাম্প্রদায়িক",
+        "after": "বরং বেশিরভাগ সাম্প্রদায়িক",
+        "occurrences": 1,
+        "reason": "Correct বেশি compound vowel."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "অনেক বেশী ধর্মান্ধ",
+        "after": "অনেক বেশি ধর্মান্ধ",
+        "occurrences": 1,
+        "reason": "Correct বেশি vowel."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "সংঘবদ্ধ হয়ে উঠার",
+        "after": "সংঘবদ্ধ হয়ে ওঠার",
+        "occurrences": 1,
+        "reason": "Correct verbal noun vowel."
+      }
+    ]
+  },
+  "correctedOccurrences": 16,
+  "verifiedFullLiveParagraphs": 10,
+  "liveSeoEvidence": "live-checkpoint-187.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 179,
+    "corrected": 135,
+    "reviewedParagraphs": 1542,
+    "remaining": 321,
+    "tracks": {
+      "identity": {
+        "verified": 89,
+        "remaining": 411
+      },
+      "datesAndProvenance": {
+        "verified": 88,
+        "remaining": 412
+      },
+      "sourceAvailability": {
+        "verified": 153,
+        "remaining": 347
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "sourceCommit": "94016c8863dd26dec56197ac1ced3814b4458998",
+  "githubCommit": "b4ce994d5b732ca0f7398ce44c23499a454431c1",
+  "deploymentId": "appgdep_6b1c18da45688191bb4053a1b216208d",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "7f1146ca43c6d6eeb87f81be28f6959065adce90640c19d21b7080cc1af4561d",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-11T15:39:13.683719+00:00",
+  "githubValidation": {
+    "runId": 48815446956,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images revisions security headers search feed and anonymous private endpoint denial passed. All fourteen correction rules and sixteen occurrences verified using ten complete expected live paragraphs; original paragraphs absent.",
+  "provenance": "Read columns 212 and 213 completely: eight paragraphs each, plus titles captions headings. Vowel finite-verb case-ending and punctuation corrections only. All historical political religious legal numerical claims descriptions of crimes names quotations and older forms preserved. Both original URLs empty; fresh title searches yielded no matching publisher pages, so primary identity and dates remain pending. Existing two explicit provenance issues and earlier owner questions remain open.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
