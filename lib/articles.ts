@@ -2,6 +2,7 @@ import { applyArticleMaintenance } from "./article-maintenance";
 import { withOnlinePublicationDate } from "./publication-dates";
 import { folderArticles } from "./folderArticles";
 import { applyBengaliCopyEdits } from "./bengali-copy-edit";
+import { applyCatalogCopyEdits } from "./catalog-copy-edits";
 
 export type ArchiveArticle = {
   slug: string;
@@ -4715,6 +4716,7 @@ export const articles: ArchiveArticle[] = [...currentArticles, ...folderArticles
   .map(applyBengaliCopyEdits)
   .map(withOnlinePublicationDate)
   .map(applyArticleMaintenance)
+  .map(article => applyCatalogCopyEdits(article))
   .sort((a, b) => {
   const dateOrder = b.publishedAt.localeCompare(a.publishedAt);
   return dateOrder || a.title.localeCompare(b.title, "bn");

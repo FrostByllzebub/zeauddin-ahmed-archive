@@ -32,3 +32,9 @@ Preserve: খসরুজ্জমান; মর্তুজা; ডোরিন
 - Metadata descriptions currently slice JavaScript code units and can cut Bengali combining clusters; inspect all rendered descriptions.
 - Sitemap currently copies historical `publishedAt` into `lastmod` without a separately tracked page-modification date.
 - No current audit item is complete merely because an older release passed.
+
+## Verified first release
+
+Version 125, GitHub commit `23a596eca3dae3b9f8dac5256b099afdd308752a`, published 2026-12-11. All 50 tests, types, 506 rendered canonical routes and the deployment budget passed. Live verification checked all 501 article routes and catalog images, document security headers, current search revisions, feed and anonymous private-endpoint denial. GitHub CI run `48733800796` succeeded. Browser testing confirmed both টাঁকশাল and টাকশাল return the same 26 results with no console errors.
+
+Changes: grapheme/word-safe Bengali descriptions; author profile URL and language in Article structured data; PNG social renditions of the two existing SVG illustrations; documented search equivalents টাঁকশাল/টাকশাল and কাওয়্যা/কাউয়া; removal of unsupported historical-date `lastmod` values. The audit remains incomplete. `progress.json` counts only fresh paragraph-level review, not the historical 486-article review. Three subsequent metadata-only author-name corrections are recorded separately in `corrections.json`.
