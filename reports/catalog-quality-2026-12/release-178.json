@@ -1,0 +1,132 @@
+{
+  "version": 178,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-11-26-durnitir-sathe-orth-pacharer-shomporko": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "সংগৃহীত তথ্য সাক্ষী বা প্রমাণ",
+        "after": "সংগৃহীত তথ্য সাক্ষ্য বা প্রমাণ",
+        "occurrences": 1,
+        "reason": "Correct testimony noun spelling."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "৩০০ জনেরও বেশী রাজনীতিক",
+        "after": "৩০০ জনেরও বেশি রাজনীতিক",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বাংলাদেশ থেকে অনেক বেশী",
+        "after": "বাংলাদেশ থেকে অনেক বেশি",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "একজন কর্মকর্তা সাক্ষী দিয়েছিলেন",
+        "after": "একজন কর্মকর্তা সাক্ষ্য দিয়েছিলেন",
+        "occurrences": 1,
+        "reason": "Correct testimony noun spelling."
+      }
+    ],
+    "2022-11-19-argentina-brazil-somorthokder-protijogita": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "ব্যানার টানানোর জায়গা",
+        "after": "ব্যানার টাঙানোর জায়গা",
+        "occurrences": 1,
+        "reason": "Correct consonant in hanging banner verb."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "প্রতিযোগিতায় টিকার জন্য",
+        "after": "প্রতিযোগিতায় টেকার জন্য",
+        "occurrences": 1,
+        "reason": "Correct infinitive vowel in enduring competition."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "উদ্বোধনী খেলা হবে উদ্বোধনী খেলা হবে",
+        "after": "উদ্বোধনী খেলা হবে",
+        "occurrences": 1,
+        "reason": "Remove exact accidental adjacent duplicated phrase."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "ইতালি এবং জার্মান চারবার",
+        "after": "ইতালি এবং জার্মানি চারবার",
+        "occurrences": 1,
+        "reason": "Restore final vowel in country noun; following sentence already uses Germany noun."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "মালয়েশীয়ার",
+        "after": "মালয়েশিয়ার",
+        "occurrences": 2,
+        "reason": "Correct country-name short vowel."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "পরিচিতি গড়ে উঠা সত্ত্বেও",
+        "after": "পরিচিতি গড়ে ওঠা সত্ত্বেও",
+        "occurrences": 1,
+        "reason": "Correct infinitive vowel."
+      }
+    ]
+  },
+  "correctedOccurrences": 11,
+  "liveSeoEvidence": "live-checkpoint-178.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 165,
+    "corrected": 121,
+    "reviewedParagraphs": 1430,
+    "remaining": 335,
+    "tracks": {
+      "identity": {
+        "verified": 86,
+        "remaining": 414
+      },
+      "datesAndProvenance": {
+        "verified": 85,
+        "remaining": 415
+      },
+      "sourceAvailability": {
+        "verified": 147,
+        "remaining": 353
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "All exact field occurrence guards passed; unique corrected contexts absent before mutation except deliberate adjacent duplicate removal whose shorter replacement necessarily occurs inside original. Whole-paragraph live verification required. Progress update initially proposed টিকে থাকার but final one-word spelling correction is টিকার to টেকার, explicitly clarified to owner before publication.",
+  "provenance": "Read columns 195 and 196 completely, nine and seven paragraphs including title caption headings. Column 195 remains partial pending owner means-versus-cause wording ঘুষ-দুর্নীতির মাধ্যমে ... শাস্তি; four clear testimony-noun and vowel fixes only. Current Sangbad original URL redirects to generic opinion page, so historical publisher verification is not counted as fresh identity/date evidence. Column 196 complete with seven correction occurrences, preserve family memories names sporting and political historical geographical monetary claims and older/transliterated forms. No source recovered by exact title-author search; identity and date pending. Two previous explicit provenance issues and all prior owner wording questions remain unresolved.",
+  "warnings": [
+    "GitHub action v4 Node 20 metadata warning persists; forced Node 24 validation succeeded. Infrastructure action upgrade remains separate."
+  ],
+  "sourceCommit": "620c88d656f8a52d632c26c6c4ffd55915976820",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "githubCommit": "8be5c763dbf2070b0fe5120c291821eed782dc65",
+  "deploymentId": "appgdep_6b1c0a118b8c819191707c076804a64c",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "b385cefd1409400b76699e4382edccb82bfb33321500a7bb13e1a1b535fc5623",
+  "verifiedAt": "2026-12-11T14:36:20.107290+00:00",
+  "githubValidation": {
+    "runId": 48803648730,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 article routes and images, revisions, security headers, search, feed and anonymous private endpoint denial passed. All ten correction rules / eleven occurrences verified using seven complete expected live paragraphs; original paragraphs absent."
+}
