@@ -1,0 +1,162 @@
+{
+  "version": 173,
+  "sourceCommit": "5b1ded05e81fed9a32ea0c069f069336edf13362",
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "exactLiveEdits": {
+    "2023-01-12-rashtra-kathamo-meramote-bnpir-27-dofa": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "উপর দিতে দৌড় দিতে",
+        "after": "উপর দিয়ে দৌড় দিতে",
+        "occurrences": 1,
+        "reason": "Correct preposition spelling."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "মালয়েশীয়ার",
+        "after": "মালয়েশিয়ার",
+        "occurrences": 1,
+        "reason": "Correct short vowel in country name."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "ন্যায্য মজুরী নিশ্চিত করার মতো",
+        "after": "ন্যায্য মজুরি নিশ্চিত করার মতো",
+        "occurrences": 1,
+        "reason": "Correct short vowel in মজুরি using unique context."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "আদালত পরে এই বাতিল করে দেয়",
+        "after": "আদালত পরে এই আইন বাতিল করে দেয়",
+        "occurrences": 1,
+        "reason": "Restore publisher-corroborated omitted noun আইন."
+      }
+    ],
+    "2023-01-07-jonmot-gothone-samajik-jogajog-maddhom": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "সংবাদ হয়ে উঠে না",
+        "after": "সংবাদ হয়ে ওঠে না",
+        "occurrences": 1,
+        "reason": "Correct finite verb vowel."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "খুব বেশী তাৎপর্যপূর্ণ",
+        "after": "খুব বেশি তাৎপর্যপূর্ণ",
+        "occurrences": 1,
+        "reason": "Correct short vowel in বেশি."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "সংশ্লিষ্টতা উদঘাটিত হলেই",
+        "after": "সংশ্লিষ্টতা উদ্ঘাটিত হলেই",
+        "occurrences": 1,
+        "reason": "Restore conjunct in উদ্ঘাটিত."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "‘কাওয়্যা’",
+        "after": "‘কাউয়া’",
+        "occurrences": 1,
+        "reason": "Use owner-confirmed spelling of this recurring quoted political epithet."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "হেলান উদ্দিন জনি",
+        "after": "হেলাল উদ্দিন জনি",
+        "occurrences": 1,
+        "reason": "Correct public figure first-name consonant; reporting matches role and event."
+      }
+    ],
+    "2023-01-05-rangpure-nirbachon-awami-liger-jonno-sotorko-sonket": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "রিক্সা",
+        "after": "রিকশা",
+        "occurrences": 4,
+        "reason": "Correct consonant in borrowed vehicle noun and compounds."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "বিজয়ী প্রার্থী মোস্তাফিজুর রহমানও",
+        "after": "বিজয়ী প্রার্থী মোস্তাফিজার রহমানও",
+        "occurrences": 1,
+        "reason": "Correct same winning candidate first-name vowel, matching opening and publisher."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "বিরোধী দলে সত্য-মিথ্যা প্রচারের",
+        "after": "বিরোধী দলের সত্য-মিথ্যা প্রচারের",
+        "occurrences": 1,
+        "reason": "Restore missing possessive consonant."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "‘কাউয়্যা’",
+        "after": "‘কাউয়া’",
+        "occurrences": 1,
+        "reason": "Use owner-confirmed spelling of recurring quoted political epithet."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "খুশীর আরেকটি খবর",
+        "after": "খুশির আরেকটি খবর",
+        "occurrences": 1,
+        "reason": "Correct short vowel in খুশি."
+      }
+    ]
+  },
+  "correctedOccurrences": 17,
+  "liveSeoEvidence": "live-checkpoint-173.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 157,
+    "corrected": 113,
+    "reviewedParagraphs": 1366,
+    "remaining": 343,
+    "tracks": {
+      "identity": {
+        "verified": 85,
+        "remaining": 415
+      },
+      "datesAndProvenance": {
+        "verified": 84,
+        "remaining": 416
+      },
+      "sourceAvailability": {
+        "verified": 146,
+        "remaining": 354
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "validationHistory": "Full build and all 65 tests passed. Initial broad মজুরি context guard found an existing correct occurrence before mutation; narrowed to the unique second sentence and reapplied, preserving correct original wording elsewhere. All final field-specific occurrence guards pass. Primary dates publications slugs factual assertions and quotations unchanged except owner-approved কাউয়া spelling.",
+  "provenance": "Read columns 184-186 completely (9,9,8 paragraphs). Column 185 completed; 184 numeric ২০০৮০-২০১২ and 186 hearing-direction/continuity words remain owner-dependent and are not counted complete. All three have clear fixes published separately. Deshkal 184 full publisher main text through bio corroborates title author online 12 January 2023 12:45 and actual মুক্তবচন section; source also repeats five-digit year. Dainik Bangla 186 full main article including separately retrieved ending corroborates shortened title author online 5 January 2023 08:54 and candidate first-name spelling; publisher rewrites শুনিয়ে and সবসময় do not establish intended local wording, so retained pending owner. Column 185 exact source not recovered; public-name হেলাল corroborated by same-role resignation reporting and recurring quoted কাউয়া owner-approved. Supplied ২০১৩ historical assertion in 185 left unchanged under no factual correction scope. All election arithmetic chronology political assertions quotations dialect and older accepted variants preserved. Two earlier explicit primary date/edition issues remain open.",
+  "warnings": [
+    "GitHub reports actions/checkout@v4 and actions/setup-node@v4 use deprecated Node.js 20 metadata; runner forces Node.js 24 and validation succeeded. Action major-version upgrade deferred to infrastructure work."
+  ],
+  "githubCommit": "70355fc25eaca39e8103b52d10540ee348326976",
+  "deploymentId": "appgdep_6b1c02a20b308191aede323e782afaf5",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "0d9872019d4236a2dfc813002694ea95336bf09d8dc101723114b04ef49d047c",
+  "verifiedAt": "2026-12-11T14:04:25.054666+00:00",
+  "githubValidation": {
+    "runId": 48797511241,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images, revisions, security headers, search, feed and anonymous private endpoint denial passed. All 14 correction rules / 17 occurrences verified using 11 complete live paragraphs across three articles."
+}
