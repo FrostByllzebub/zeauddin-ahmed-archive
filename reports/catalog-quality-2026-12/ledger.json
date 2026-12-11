@@ -22347,17 +22347,121 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "77421844da8e25fe37ae96fbe0d6411829ddb988afc9f63285d9f3a3b9d26fa1"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "e5bc19a64da14dcf203e116a20bd0a1184cf49a5a49e15e20f7e281f586b7f76"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "84b055e83b98755b489d0970029d52c34c180e24ff33d522712e468c31f2fd87"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "23cbc20c6acf7d529011b690a1aa37acba57d4e160f3299be9214f54d8fca284"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "83a4ff127a55a1ca80ee656ebbd3a569a021b858a582c78733508e4e190aa4c0"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "f81b7b4213f352d41d3192e3a410aaeb807482dfd7c82b1c72e82c62fcf8a705"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "1fcf744afb6d456a9331bfdb8b1c91cb9ee5dce716830aad22f20534df53bc86"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "আমেরিকার চেয়ে অনেক বেশী",
+          "after": "আমেরিকার চেয়ে অনেক বেশি",
+          "occurrences": 1,
+          "reason": "Correct vowel or compound spelling; কৃচ্ছ্রসাধন attested dictionary headword."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "পাকিস্তানের চেয়ে বেশী",
+          "after": "পাকিস্তানের চেয়ে বেশি",
+          "occurrences": 1,
+          "reason": "Correct vowel or compound spelling; কৃচ্ছ্রসাধন attested dictionary headword."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "শ্রীলঙ্কানদের মধ্যে বেশীরভাগ",
+          "after": "শ্রীলঙ্কানদের মধ্যে বেশিরভাগ",
+          "occurrences": 1,
+          "reason": "Correct vowel or compound spelling; কৃচ্ছ্রসাধন attested dictionary headword."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "আলু, সবজী উৎপাদনে",
+          "after": "আলু, সবজি উৎপাদনে",
+          "occurrences": 1,
+          "reason": "Correct vowel or compound spelling; কৃচ্ছ্রসাধন attested dictionary headword."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "জিডিপি ও বিদেশী ঋণের",
+          "after": "জিডিপি ও বিদেশি ঋণের",
+          "occurrences": 1,
+          "reason": "Correct vowel or compound spelling; কৃচ্ছ্রসাধন attested dictionary headword."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "বিদেশি ঋণের বেশীরভাগ",
+          "after": "বিদেশি ঋণের বেশিরভাগ",
+          "occurrences": 1,
+          "reason": "Correct vowel or compound spelling; কৃচ্ছ্রসাধন attested dictionary headword."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "সবচেয়ে বেশী ঋণ",
+          "after": "সবচেয়ে বেশি ঋণ",
+          "occurrences": 1,
+          "reason": "Correct vowel or compound spelling; কৃচ্ছ্রসাধন attested dictionary headword."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "কৃচ্ছ্রতাসাধনে",
+          "after": "কৃচ্ছ্রসাধনে",
+          "occurrences": 2,
+          "reason": "Correct vowel or compound spelling; কৃচ্ছ্রসাধন attested dictionary headword."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh exact title and author query returned no results. No fresh publisher identity/date verification. কৃচ্ছ্রসাধন dictionary headword https://ovidhan.khichuri.net/কৃচ্ছ্রসাধন/ used only for spelling."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T15:53:23.623Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "b329a80c75411f1d439a0b3780435a3a04cd153021f6cf304998c091f571f9da",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all seven paragraphs fully in three bounded outputs. Nine short-vowel or compound spelling corrections. Preserve all economic forecasts financial numerical assertions historical biographical statements names quotations older variants and period opinions. No factual adjudication or hindsight rewrite. Original URL empty, fresh title/author query no results; no new identity/date verification."
+        ]
       }
     },
     {
@@ -22369,17 +22473,73 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "75738e565ccd713525b72bfe63facb3dc3ce152421fd479c52f839c27b97ab49"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "c716527d20aa5387b885f0c5f015c1cf5e67f214db00c02dad8fe54309ca51a7"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "60401f1af5bb934a535d32646839ac2e7ed26ab491938662fa2830c76631a438"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "09590dd1c72676d6e4b97c5c3b15a76bb1faaa6cce3da89c00409c20a2a40b53"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "ac0c6460b43543c13345363974d721880f8fc54cfb8f60d3efea41e9d469035f"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "d12774fd53af34b5069db2c8ef00a084ee3b607ee0dedac8ae12966f29e88deb"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "7b36df7aecf1a281afb303a4a7379bf1ed457756df9f7e9dbf8ced1388a893e5"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "অধঃস্তন অফিস থেকে",
+          "after": "অধস্তন অফিস থেকে",
+          "occurrences": 1,
+          "reason": "Remove erroneous visarga in অধস্তন."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "url": "https://www.shampratikdeshkal.com/opinion/85933",
+        "notes": "Fresh publisher fetch inaccessible. Historical Facebook body-match note not fresh identity/date verification. Dictionary-attested ভাগীদার and নিরবচ্ছিন্ন retained. Visarga spelling guidance https://www.shomoyeralo.com/news/195913 corroborates অধস্তন."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T15:54:23.540Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "d99e8a1013cd541d3c5ce69b95c114eadea906bc233825d9ecd4b392b87740f4",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all seven paragraphs fully in three bounded outputs. One narrow অধঃস্তন to অধস্তন spelling correction. Preserve dictionary-attested ভাগীদার and নিরবচ্ছিন্ন, older forms ল্যাণ্ডফোন ধর্ণা, all numbers economic historical political assertions named persons and quotations. Repeated sentences at end of paragraph4 retained: deleting multi-sentence repetition is outside spelling/punctuation scope. Publisher fetch unavailable; no fresh identity/date verification inferred."
+        ]
       }
     },
     {
