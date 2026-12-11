@@ -16885,17 +16885,92 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "f746f36796521b3b3808d1d798d792b85c5fe200133670dbe0b9a1fb7f514e97"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "246aa6ffa897fe7d6732cbce885d907ccbc089e757d801eef6b771c8fc8e216c"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e89b1ec1e91fa0c28977cf1ad4d0a3eb18eb9db68cd1cc1c4b33b5b588fa1e91"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "af14528e4a65ffa25ef69eac1bd7295812f887b2d40c501099d25ef1e6ce5927"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "5c1f04b16db111d079f7f80be07eed7146a1dfd5af0c5e8a9a8975d64d24b3ed"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "8e50c62913ce13ce726ffaca024673ddc45467b50da0c4e827c439b3f7765bd8"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "6a4966bae4d76880f681c9da1b4f591c612d3f852418cbd91a739cb17da8a3fe"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "41f139706c5416de1572152008ae32dec541c0954b0d40d07ea7cfd5342553ae"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "জামায়াতে ইসলাম ও মাওলানা",
+          "after": "জামায়াতে ইসলামী ও মাওলানা",
+          "occurrences": 1,
+          "reason": "Restore missing final vowel in the attested organization name."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "আহমদিয়া পাকিস্তান চলে আসে",
+          "after": "আহমদিয়া পাকিস্তানে চলে আসে",
+          "occurrences": 1,
+          "reason": "Restore missing locative ending for migration destination."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:19:47.185791+00:00",
+        "url": null,
+        "outcome": "Fresh exact-title author and Sangbad-domain searches returned no results.",
+        "scope": "Primary identity and online date remain independently unverified; no invented source."
+      },
+      "lexicalReferences": [
+        {
+          "url": "https://www.supremecourt.gov.bd/resources/documents/179191_WP630of2009final.pdf",
+          "note": "Supreme Court judgment search excerpt page 81 attests organization name জামায়াতে ইসলামী in Mawdudi context; no historical or theological assertion changed."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T13:19:47.707Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "b790160d09ff2c2e68851b70befd3789caddd10cb28d303f2a292480cb79e039",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight paragraphs title caption headings in bounded outputs. Restored organization-name final vowel and missing country locative ending. Preserved Quranic and hadith quotations all religious historical claims death and casualty counts dates names and older transliteration variants including সহি সহিহ শরীক নবীজী আহমদী মাসঊদ. Exact publisher searches returned no match; identity and date pending."
+        ]
       }
     },
     {
@@ -16907,18 +16982,164 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "bb5f52245b30701042988c48bf4d0110d5cb454ada4558dd90ed88065a1b89cc"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "8d90d44cc5abd518da68be7ffd647fa2db8af08c7d655def895f87490a91b3b9"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "b984718ecc56ff42d0a87fed0699bbf0532ef058e94ac2d7f36ae50a108d3d96"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "57fe513a6455e04021da75858442d1a6668464463c9e247cee949c8a27151d16"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "caef0e35dbcccde763964ac5becec90a1066a47d3b41b662b0a6737166c60bfd"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "6dd27cb3b90ce3430a6305e2e44663c6c3a064dfe67de1602f2a6b4dac03480e"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "a424eba33843c4b8ba9b4549a61ded5cbff0f014ad9b76d36c644e7a10ed2a3d"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "a46172d392ed9724934455a8fa63d9dd3a98b26c3811e79f38b8f736064df460"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "পরিমাণ বেশী,",
+          "after": "পরিমাণ বেশি,",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "অনেক বেশী ডলার",
+          "after": "অনেক বেশি ডলার",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "যত বেশী দুর্নীতি",
+          "after": "যত বেশি দুর্নীতি",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "তত বেশী অর্থ",
+          "after": "তত বেশি অর্থ",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "টাকা বেশী হলে",
+          "after": "টাকা বেশি হলে",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "খুব বেশী হলে",
+          "after": "খুব বেশি হলে",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "সরকার বেশী দরে",
+          "after": "সরকার বেশি দরে",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "এত বেশী বৃদ্ধি",
+          "after": "এত বেশি বৃদ্ধি",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "জন্য বেশী চাপ",
+          "after": "জন্য বেশি চাপ",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বেশী দামে চাল",
+          "after": "বেশি দামে চাল",
+          "occurrences": 1,
+          "reason": "Correct short vowel in বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "বাংলাদেশে দ্রুতগতিতে অর্থনৈতিক পুনরুদ্ধার করতে",
+          "after": "বাংলাদেশ দ্রুতগতিতে অর্থনৈতিক পুনরুদ্ধার করতে",
+          "occurrences": 1,
+          "reason": "Remove stray locative ending from subject."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বাক্সপেটেরা",
+          "after": "বাক্সপেটরা",
+          "occurrences": 1,
+          "reason": "Correct dictionary-attested compound spelling."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
-      }
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T13:20:57.152Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ebf56dc4960877e7fe5820f6b46e52c30fcbebb10c648de8681966e3ee4ef6f5",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight paragraphs title caption headings. Corrected ten বেশি vowels one stray subject ending and বাক্সপেটরা spelling. Scoped vowel rules to unique phrases because existing বেশির ভাগ shares the after substring. Preserved amounts policy claims dates names technical terms older variants. Publisher inaccessible; identity/date pending."
+        ]
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:20:56.468423+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/105683",
+        "outcome": "Publisher URL inaccessible via web tool; direct HTTP checked.",
+        "scope": "Primary identity and date independently pending; historical intake note retained.",
+        "directHttpStatus": 403
+      },
+      "lexicalReferences": [
+        {
+          "url": "https://accessibledictionary.gov.bd/inc/inc_en_bn.php?q=pack+1",
+          "note": "Government Accessible Dictionary pack/packhorse entry attests বাক্সপেটরা."
+        }
+      ]
     },
     {
       "number": 173,
@@ -16929,17 +17150,99 @@
       "paragraphCount": 8,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "ca3eddfd6d76a213a8503ad79aec8ec4980c96ad5a9178e8aeceae9b2bdfbf4f"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "f0202b015ef23db85c626ccaa0deba20d6de7e839c04c34c32d18ad1a1835247"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "409dd3b5df365b2a19fa493a5fce470e5ce964cd1a78970b2d8a865183c8e1e3"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "7bf72649491bb2ca03c16f3dd86e96b7cc5476bdcc31600cd308bf077dd80734"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "da21e3da15f602397d17c8d6db8fc91d14fec4b42b6522b2c3d8ad0dd0dd0b96"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "0e64d4fdb3b20264539f40f95ceb8de3594679e47b0287b76e99264b09ee8a16"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "e0bbcc67cb590a938d25519f1f5cbcefc17afdd0c85ffd1171ddc15fd352a78c"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "6fa15d6929edcdf0f0dbd683d753264195c06285c7197707a063ecc59b50dc95"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "ফুলপরী খাতুন সম্প্রতি",
+          "after": "ফুলপরী খাতুনের সম্প্রতি",
+          "occurrences": 1,
+          "reason": "Restore missing possessive ending before nominal complaint construction."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "বিশ্ববিদ্যালয়ের অঙ্গিনায়",
+          "after": "বিশ্ববিদ্যালয়ের আঙিনায়",
+          "occurrences": 1,
+          "reason": "Correct courtyard noun spelling attested in government dictionary."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "পেশীশক্তি",
+          "after": "পেশিশক্তি",
+          "occurrences": 2,
+          "reason": "Correct short vowel in পেশি."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:22:04.237281+00:00",
+        "url": null,
+        "outcome": "Fresh exact-title searches with alternative r‌ya joiner and author name produced unrelated ragging news; no matching original article.",
+        "scope": "Identity and online date remain independently pending; no URL invented."
+      },
+      "lexicalReferences": [
+        {
+          "url": "https://accessibledictionary.gov.bd/bengali-to-bengali/?alp=%E0%A6%86&page=12",
+          "note": "Dictionary attests আঙিনা / আঙ্গিনা, not manuscript অঙ্গিনা."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T13:22:04.675Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "d80423ffbd013f9114e9a64ff4d70e22c2a29ff51de6186994b8fc99cc1b85db",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all eight paragraphs title caption headings. Corrected one possessive ending আঙিনা spelling and two পেশি vowels. Preserved colloquial স্যাঁক শিখাতে ঝর্ণা সম্বলিত older forms personal names school department titles political claims allegations and quotations. No matching publisher recovered."
+        ]
       }
     },
     {
@@ -16949,19 +17252,133 @@
       "url": "https://zeauddinahmed.com/articles/2023-03-02-bhumikkhompo-mokabilay-desh-koto-prostut",
       "baselineTextSha256": "354a744ee9dc84bd728f071cd1125dcfe66452817ccae004b8e1b020e826e5a3",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "956fb122f1e4e2a6aa030c9cdefeb5fa9929666ac5a5f46515d7d58dff922bf9"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "1d4f9179d4bd82219fd4d1258e3a6ba9c375a5b16ea4dc0200e6d2d3b13ab821"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "f9ec8b77c50ae96f03bed57865b1595404afb0bd8f4726dcef378dcc91f852d5"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "41444aa5625ccb60a457ea59290ab54c9c4b3d7e0560b4776043e376ccd2b1f7"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "e58acc1e00cfa933099f0931f33f509607ae7c41e7dcfdb655a4c770a2140676"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "00768d57a3cd5904f5397644088d502bcae57a1705c2161deef0fb731420f3b1"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "3858ce22b29dd7ae82b5c056efd56f63247d71f8cf4ab6de1485f480d45e7161"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "এক মিনিটেও কম সময়",
+          "after": "এক মিনিটেরও কম সময়",
+          "occurrences": 1,
+          "reason": "Restore missing possessive consonant in comparative duration."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "মৃত্যুর সংখ্যা ক্রমান্বয় বাড়তে",
+          "after": "মৃত্যুর সংখ্যা ক্রমান্বয়ে বাড়তে",
+          "occurrences": 1,
+          "reason": "Restore missing adverbial ending."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "যেতে রাজী নয়",
+          "after": "যেতে রাজি নয়",
+          "occurrences": 1,
+          "reason": "Correct short vowel in রাজি."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "এতে উদ্ধারকাজে কিছুটা বিলম্বিতও হয়েছে",
+          "after": "এতে উদ্ধারকাজ কিছুটা বিলম্বিতও হয়েছে",
+          "occurrences": 1,
+          "reason": "Remove stray locative ending from subject."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "কয়েকদিন পূর্বে ৬.১ মাত্রার ভূমিকম্পে কেঁপে উঠছে",
+          "after": "কয়েকদিন পূর্বে ৬.১ মাত্রার ভূমিকম্পে কেঁপে উঠেছে",
+          "occurrences": 1,
+          "reason": "Restore missing vowel in completed verb explicitly anchored to prior event."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "যখন পর্যাপ্ত পুলিশ ভূমিকম্পের আঘাত থেকে রক্ষা পাবে। See less",
+          "after": "যখন পর্যাপ্ত পুলিশ ভূমিকম্পের আঘাত থেকে রক্ষা পাবে।",
+          "occurrences": 1,
+          "reason": "Remove copied platform interface label from end; preserve complete author sentence."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-11T13:23:18.872342+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/14572/1677726293",
+        "title": "ভূমিকম্প মোকাবিলায় দেশ কতটা প্রস্তুত",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২ মার্চ, ২০২৩ ০৯:০৪",
+        "scope": "Read publisher metadata and complete main article through author bio. All seven manuscript paragraphs match, publisher splits them into shorter paragraphs and has normal copy editing. Preserve manuscript figures historical event dates earthquake magnitudes technical claims and earlier spelling corrections rather than replacing from publisher. Printed date unknown. Direct HTTP checked separately.",
+        "directHttpStatus": 403
+      },
+      "datesAndProvenanceEvidence": {
+        "checkedAt": "2026-12-11T13:23:18.872342+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/14572/1677726293",
+        "title": "ভূমিকম্প মোকাবিলায় দেশ কতটা প্রস্তুত",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২ মার্চ, ২০২৩ ০৯:০৪",
+        "scope": "Read publisher metadata and complete main article through author bio. All seven manuscript paragraphs match, publisher splits them into shorter paragraphs and has normal copy editing. Preserve manuscript figures historical event dates earthquake magnitudes technical claims and earlier spelling corrections rather than replacing from publisher. Printed date unknown. Direct HTTP checked separately.",
+        "directHttpStatus": 403
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-11T13:23:18.872342+00:00",
+        "url": "https://www.dainikbangla.com.bd/opinion/14572/1677726293",
+        "title": "ভূমিকম্প মোকাবিলায় দেশ কতটা প্রস্তুত",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২ মার্চ, ২০২৩ ০৯:০৪",
+        "scope": "Read publisher metadata and complete main article through author bio. All seven manuscript paragraphs match, publisher splits them into shorter paragraphs and has normal copy editing. Preserve manuscript figures historical event dates earthquake magnitudes technical claims and earlier spelling corrections rather than replacing from publisher. Printed date unknown. Direct HTTP checked separately.",
+        "directHttpStatus": 403
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-11T13:23:19.495Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "a8af19a387934c94c2bb53d0eb14666f8ab14c59962dbd7723b4fa554f694b27",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all seven paragraphs title caption headings and complete matching publisher body through author bio. Corrected comparative consonant two case endings short vowel completed verb vowel and removed final copied See less UI label without altering author sentence. Preserved all disaster statistics dates earthquake magnitudes scientific claims satirical ending and older foreign-name variants. Verified publisher identity and online date; printed date unknown."
+        ]
       }
     },
     {

@@ -2834,5 +2834,174 @@
       "occurrences": 1,
       "reason": "Correct consonant and short vowel in borrowed vehicle names."
     }
+  ],
+  "2023-03-11-kadiyanider-biruddhe-joto-kshobh": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "জামায়াতে ইসলাম ও মাওলানা",
+      "after": "জামায়াতে ইসলামী ও মাওলানা",
+      "occurrences": 1,
+      "reason": "Restore missing final vowel in the attested organization name."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "আহমদিয়া পাকিস্তান চলে আসে",
+      "after": "আহমদিয়া পাকিস্তানে চলে আসে",
+      "occurrences": 1,
+      "reason": "Restore missing locative ending for migration destination."
+    }
+  ],
+  "2023-03-09-imf-er-rin-o-shart": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "পরিমাণ বেশী,",
+      "after": "পরিমাণ বেশি,",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "অনেক বেশী ডলার",
+      "after": "অনেক বেশি ডলার",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "যত বেশী দুর্নীতি",
+      "after": "যত বেশি দুর্নীতি",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "তত বেশী অর্থ",
+      "after": "তত বেশি অর্থ",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "টাকা বেশী হলে",
+      "after": "টাকা বেশি হলে",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "খুব বেশী হলে",
+      "after": "খুব বেশি হলে",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "সরকার বেশী দরে",
+      "after": "সরকার বেশি দরে",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "এত বেশী বৃদ্ধি",
+      "after": "এত বেশি বৃদ্ধি",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "জন্য বেশী চাপ",
+      "after": "জন্য বেশি চাপ",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "বেশী দামে চাল",
+      "after": "বেশি দামে চাল",
+      "occurrences": 1,
+      "reason": "Correct short vowel in বেশি."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "বাংলাদেশে দ্রুতগতিতে অর্থনৈতিক পুনরুদ্ধার করতে",
+      "after": "বাংলাদেশ দ্রুতগতিতে অর্থনৈতিক পুনরুদ্ধার করতে",
+      "occurrences": 1,
+      "reason": "Remove stray locative ending from subject."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বাক্সপেটেরা",
+      "after": "বাক্সপেটরা",
+      "occurrences": 1,
+      "reason": "Correct dictionary-attested compound spelling."
+    }
+  ],
+  "2023-03-04-raggingyer-day-kar": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "ফুলপরী খাতুন সম্প্রতি",
+      "after": "ফুলপরী খাতুনের সম্প্রতি",
+      "occurrences": 1,
+      "reason": "Restore missing possessive ending before nominal complaint construction."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "বিশ্ববিদ্যালয়ের অঙ্গিনায়",
+      "after": "বিশ্ববিদ্যালয়ের আঙিনায়",
+      "occurrences": 1,
+      "reason": "Correct courtyard noun spelling attested in government dictionary."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "পেশীশক্তি",
+      "after": "পেশিশক্তি",
+      "occurrences": 2,
+      "reason": "Correct short vowel in পেশি."
+    }
+  ],
+  "2023-03-02-bhumikkhompo-mokabilay-desh-koto-prostut": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "এক মিনিটেও কম সময়",
+      "after": "এক মিনিটেরও কম সময়",
+      "occurrences": 1,
+      "reason": "Restore missing possessive consonant in comparative duration."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "মৃত্যুর সংখ্যা ক্রমান্বয় বাড়তে",
+      "after": "মৃত্যুর সংখ্যা ক্রমান্বয়ে বাড়তে",
+      "occurrences": 1,
+      "reason": "Restore missing adverbial ending."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "যেতে রাজী নয়",
+      "after": "যেতে রাজি নয়",
+      "occurrences": 1,
+      "reason": "Correct short vowel in রাজি."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "এতে উদ্ধারকাজে কিছুটা বিলম্বিতও হয়েছে",
+      "after": "এতে উদ্ধারকাজ কিছুটা বিলম্বিতও হয়েছে",
+      "occurrences": 1,
+      "reason": "Remove stray locative ending from subject."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "কয়েকদিন পূর্বে ৬.১ মাত্রার ভূমিকম্পে কেঁপে উঠছে",
+      "after": "কয়েকদিন পূর্বে ৬.১ মাত্রার ভূমিকম্পে কেঁপে উঠেছে",
+      "occurrences": 1,
+      "reason": "Restore missing vowel in completed verb explicitly anchored to prior event."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "যখন পর্যাপ্ত পুলিশ ভূমিকম্পের আঘাত থেকে রক্ষা পাবে। See less",
+      "after": "যখন পর্যাপ্ত পুলিশ ভূমিকম্পের আঘাত থেকে রক্ষা পাবে।",
+      "occurrences": 1,
+      "reason": "Remove copied platform interface label from end; preserve complete author sentence."
+    }
   ]
 }

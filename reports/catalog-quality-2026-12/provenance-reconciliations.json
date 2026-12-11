@@ -553,6 +553,30 @@
           "scope": "Web tool exposes historical publisher page with title author date and complete main body through author bio. All eight manuscript paragraphs compared. Publisher repeats a pullquote and has ordinary editing differences; retained manuscript narrative. Direct HTTP 200 redirects to https://sangbad.net/opinion/post-editorial/90519/ titled মতামত | সংবাদ without this article. Historical page date agrees with catalog; current live publisher body and printed date not verified."
         }
       }
+    },
+    "2023-03-02-bhumikkhompo-mokabilay-desh-koto-prostut": {
+      "before": {
+        "authorNote": "Exact-title Facebook-profile search for ‘ভূমিকম্প মোকাবিলায় দেশ কতটা প্রস্তুত’ returned no public Zeauddin Ahmed Bitu post. The narrower search ‘ভূমিকম্প মোকাবিলা’ also returned no attributable matching result. No matching article body, publication metadata, or original URL was exposed; this record remains unresolved.",
+        "publishedAt": "2023-03-02",
+        "publication": "দৈনিক বাংলা",
+        "section": "মতামত",
+        "originalUrl": "https://www.dainikbangla.com.bd/opinion/14572/1677726293"
+      },
+      "after": {
+        "authorNote": "The retained Dainik Bangla publisher URL identifies জিয়াউদ্দীন আহমেদ and online publication 2 March 2023 at 09:04, updated 09:05. The fresh audit read the complete matching article through its author bio. Publisher paragraph splits and editorial wording remain edition differences; manuscript event dates magnitudes technical claims and earlier correct spelling are preserved. Earlier unsuccessful Facebook-search notes remain in frozen intake history and do not negate publisher evidence. Printed edition date remains unknown."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-11T13:23:18.872342+00:00",
+          "url": "https://www.dainikbangla.com.bd/opinion/14572/1677726293",
+          "title": "ভূমিকম্প মোকাবিলায় দেশ কতটা প্রস্তুত",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "displayDate": "২ মার্চ, ২০২৩ ০৯:০৪",
+          "scope": "Read publisher metadata and complete main article through author bio. All seven manuscript paragraphs match, publisher splits them into shorter paragraphs and has normal copy editing. Preserve manuscript figures historical event dates earthquake magnitudes technical claims and earlier spelling corrections rather than replacing from publisher. Printed date unknown. Direct HTTP checked separately.",
+          "directHttpStatus": 403
+        }
+      }
     }
   }
 }
