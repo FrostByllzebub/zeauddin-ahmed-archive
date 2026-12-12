@@ -31001,7 +31001,7 @@
       "url": "https://zeauddinahmed.com/articles/2021-09-25-taleban-shasne-shriya-ain",
       "baselineTextSha256": "0914b214c44226583595b699892c2e8a755bcb545781d9931b44171525b31bdd",
       "paragraphCount": 16,
-      "identity": "pending",
+      "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
@@ -31131,6 +31131,17 @@
         "notes": [
           "Read all sixteen stored paragraphs, title, caption and headings in five bounded outputs. One narrow মালয়েশিয়ায় correction. Preserve personal/place/ethnic-group names, quotations, religious/foreign word variants including জেহাদী আতশবাজি, all legal/religious/geopolitical/historical assertions, numbers and dates without factual adjudication. Preserve source timestamp/byline/author closing and trailing publisher link. Full web-tool publisher version at Deshkal read through all substantive text and closing lines83–94, with matching title/author/date25September2021; do not adopt publisher spelling errors. Web copy has historical crawl age, separate direct request403. Catalog primary সংবাদ versus verified Deshkal edition remains owner-dependent, no attribution/date change; guarded current provenance note and unresolved publication issue recorded. Text proofreading complete independently of primary-edition verification."
         ]
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T17:14:10.981896+00:00",
+        "checkpoint": "alternate-publisher-verification-020.json",
+        "notes": "All9 main paragraphs match retained publisher blocks8–16 with previous spelling and punctuation edits. Catalog0 intake publication label,1 title,2 byline,12–14 author/biography and15 URL distinguished. Prior web evidence already confirms Deshkal edition; preserved capture independently rechecked. Main Sangbad attribution remains unresolved."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-12T17:14:10.981896+00:00",
+        "checkpoint": "alternate-publisher-verification-020.json",
+        "allAssetHashesPassed": true,
+        "sourceCaptureDate": "2026-11-01T19:03:30.777Z"
       }
     },
     {
@@ -33498,7 +33509,7 @@
       "url": "https://zeauddinahmed.com/articles/2021-06-18-atirikt-atirnjn",
       "baselineTextSha256": "488f3bca43ebe69bfa787e4ace116f93269316449f5d521b1f58fe04075d566e",
       "paragraphCount": 11,
-      "identity": "pending",
+      "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
@@ -33633,6 +33644,17 @@
         "notes": [
           "Read all eleven stored paragraphs plus title/caption/headings in three bounded outputs. Six exact replacement rules address six spelling/punctuation/inflection defects. Preserve attested loanword টাওয়াল (government VAT/tax documents), অনান্তরিক (dictionary usage), ঔচিত্যবোধ, author opinions and all factual/clinical claims. No factual adjudication. Publication discrepancy is a separate open provenance issue, not an unresolved textual reading."
         ]
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T17:14:10.981896+00:00",
+        "checkpoint": "alternate-publisher-verification-020.json",
+        "notes": "All7 main paragraphs match sourceblocks8–14; all non-equal spans already read and documented in preserved-publisher-header-observations-007.json. Explicit manuscript intake names Deshkal18June2021. Main catalog still says Sangbad pending owner choice; identity verification does not settle that choice."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-12T17:14:10.981896+00:00",
+        "checkpoint": "alternate-publisher-verification-020.json",
+        "allAssetHashesPassed": true,
+        "sourceCaptureDate": "2026-11-01T19:03:36.028Z"
       }
     },
     {
@@ -37150,7 +37172,7 @@
       "url": "https://zeauddinahmed.com/articles/2021-01-01-taleban-shasne-afgan-nari",
       "baselineTextSha256": "3dcc61faec7719b9ed7b7cdfa6b02b7166f2c33d004291a7f1bfa9a58986f6ed",
       "paragraphCount": 11,
-      "identity": "pending",
+      "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
@@ -37252,7 +37274,30 @@
         "notes": [
           "Full eleven paragraphs plus title/caption/empty heading actually read in two bounded outputs. Three narrow case-vowel fixes only, not rewriting statements. Preserve ঐতিহাসিক ও/ঔ vowel encodings, names including সুস্মিতা বন্দ্যোপাধ্যায়/জানবাজ খান/জয়নব ফয়েজ, book title, all chronology/history/religious and political claims, all numeric data, original bio and sourceURL paragraph. Unknown publication date stays unknown; no January1 date assertion."
         ]
-      }
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T17:14:10.981896+00:00",
+        "checkpoint": "alternate-publisher-verification-020.json",
+        "notes": "All8 main paragraphs match sourceblocks7–14. Catalog0 is title,9 biography and10 source URL, not main prose. Publisher old-font corruption A Thousand Splendid Suns is restored in existing catalog. Same title/byline/body confirms Deshkal29July2021 edition, but current primary Sangbad attribution and year-only date remain owner-dependent."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-12T17:14:10.981896+00:00",
+        "checkpoint": "alternate-publisher-verification-020.json",
+        "allAssetHashesPassed": true,
+        "sourceCaptureDate": "2026-11-01T19:03:38.455Z"
+      },
+      "provenanceIssues": [
+        {
+          "id": "primary-edition-322",
+          "status": "awaiting-owner-confirmation",
+          "owner": "archive owner",
+          "catalogPublication": "সংবাদ",
+          "catalogDatePrecision": "year-only2021",
+          "verifiedPublisher": "সাম্প্রতিক দেশকাল",
+          "verifiedPublisherDate": "2021-07-29",
+          "question": "Existing owner question asks whether to select Deshkal29July2021 as primary or retain Sangbad with unknown day; no answer received."
+        }
+      ]
     },
     {
       "number": 323,
