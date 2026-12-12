@@ -1,0 +1,457 @@
+{
+  "version": 244,
+  "verifiedAt": "2026-12-12T13:45:29.548773+00:00",
+  "sourceCommit": "9a59b8f828c42ab108e8e7139549aeca1ea0b7f3",
+  "githubCommit": "7b483d049a4dc9e5e8187bdbdc917aeab07bc60b",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_0337c8a955208191821d07f3e615c76f",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000692c81f5b8a0b363299ce902",
+    "content_hash": "sha256:656e3146d92e9e56b03c232e16f8803f4f6d1ac3382b301ecccc12cc532961cd",
+    "size_bytes": 177121280,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d4f98c4cc819180ea774b68f0418b",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_0337c8a955208191821d07f3e615c76f",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T13:44:06.241314+00:00"
+  },
+  "archiveHashScope": "Normalized native TAR returned by save_site_version; separate local gzip hash below.",
+  "localGzipSha256": "b4a56529bd0836369620c9d0ef8419a55b66e11076295cbe4e5c53f860358e67",
+  "localGzipBytes": 129086776,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48981257273,
+    "status": "completed",
+    "conclusion": "success",
+    "headSha": "7b483d049a4dc9e5e8187bdbdc917aeab07bc60b"
+  },
+  "exactLiveVerification": {
+    "verifiedAt": "2026-12-12T13:44:20.311776+00:00",
+    "revision": "a0739074a5c370cb15b9d4f33939ced3bbd5eb35b265dc446bc2c5eba4d76932",
+    "paragraphs": [
+      {
+        "slug": "2018-11-18-pakistaner-asiya-bibi",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2018-11-18-pakistaner-asiya-bibi",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2018-11-18-pakistaner-asiya-bibi",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-11-04-bhu-bibaher-pkshe-okalti",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2018-11-04-bhu-bibaher-pkshe-okalti",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2018-10-28-chritrhin",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-10-21-soudider-hambda-bhab",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2018-10-21-soudider-hambda-bhab",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-10-07-abhishpt-meye-sntan",
+        "field": "body.0.paragraphs.10"
+      }
+    ],
+    "count": 9,
+    "rules": 9,
+    "occurrences": 9,
+    "exactLiveEdits": {
+      "2018-11-18-pakistaner-asiya-bibi": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "রাস্তায় জড় হয়ে তীব্র বিক্ষোভ",
+          "after": "রাস্তায় জড়ো হয়ে তীব্র বিক্ষোভ",
+          "occurrences": 1,
+          "reason": "Correct missing vowel/possessive suffix only; preserve all historical assertions, names, quotations and figures."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "পান করার পর জড় হওয়া সব",
+          "after": "পান করার পর জড়ো হওয়া সব",
+          "occurrences": 1,
+          "reason": "Correct missing vowel/possessive suffix only; preserve all historical assertions, names, quotations and figures."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "আদালতে প্রমাণিত না হওয়ায় পরও",
+          "after": "আদালতে প্রমাণিত না হওয়ার পরও",
+          "occurrences": 1,
+          "reason": "Correct missing vowel/possessive suffix only; preserve all historical assertions, names, quotations and figures."
+        }
+      ],
+      "2018-11-04-bhu-bibaher-pkshe-okalti": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "অনুমতি না দেয়ায় প্রধান কারণ",
+          "after": "অনুমতি না দেয়ার প্রধান কারণ",
+          "occurrences": 1,
+          "reason": "Restore missing possessive suffix only; preserve quoted wording and all historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "বহুবিবাহ অনেক মুসলিম দেশে প্রচলন থাকলেও",
+          "after": "বহুবিবাহের অনেক মুসলিম দেশে প্রচলন থাকলেও",
+          "occurrences": 1,
+          "reason": "Restore missing possessive suffix only; preserve quoted wording and all historical assertions."
+        }
+      ],
+      "2018-10-28-chritrhin": [
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "হঠাৎ গড়ে উঠা তার সমর্থক গোষ্ঠীর",
+          "after": "হঠাৎ গড়ে ওঠা তার সমর্থক গোষ্ঠীর",
+          "occurrences": 1,
+          "reason": "Correct standalone infinitive ওঠা after গড়ে; preserve the rest of the sentence."
+        }
+      ],
+      "2018-10-21-soudider-hambda-bhab": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "ঘোর বিরোধী হয়ে উঠেন",
+          "after": "ঘোর বিরোধী হয়ে ওঠেন",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or missing possessive suffix only; preserve all historical assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "সম্পর্ক উন্নয়নে ব্যাপারে",
+          "after": "সম্পর্ক উন্নয়নের ব্যাপারে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or missing possessive suffix only; preserve all historical assertions and quotations."
+        }
+      ],
+      "2018-10-14-yuddher-astr-dhrshn": [],
+      "2018-10-07-abhishpt-meye-sntan": [
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "নারীর জীবন হয়ে উঠে দুর্বিষহ",
+          "after": "নারীর জীবন হয়ে ওঠে দুর্বিষহ",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel only; preserve historical assertions and quotations."
+        }
+      ]
+    }
+  },
+  "preservedTextVerification": {
+    "verifiedAt": "2026-12-12T13:44:45.577371+00:00",
+    "unchangedParagraphs": [
+      {
+        "slug": "2018-10-14-yuddher-astr-dhrshn",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2018-10-14-yuddher-astr-dhrshn",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2018-10-14-yuddher-astr-dhrshn",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2018-10-14-yuddher-astr-dhrshn",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2018-10-14-yuddher-astr-dhrshn",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2018-10-14-yuddher-astr-dhrshn",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2018-10-14-yuddher-astr-dhrshn",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-10-14-yuddher-astr-dhrshn",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-10-14-yuddher-astr-dhrshn",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-10-14-yuddher-astr-dhrshn",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2018-10-14-yuddher-astr-dhrshn",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-10-14-yuddher-astr-dhrshn",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-10-14-yuddher-astr-dhrshn",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2018-10-14-yuddher-astr-dhrshn",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2018-10-28-chritrhin",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-10-28-chritrhin",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-10-28-chritrhin",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-11-04-bhu-bibaher-pkshe-okalti",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-11-04-bhu-bibaher-pkshe-okalti",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-10-21-soudider-hambda-bhab",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-10-21-soudider-hambda-bhab",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2018-10-07-abhishpt-meye-sntan",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-10-07-abhishpt-meye-sntan",
+        "field": "body.0.paragraphs.9"
+      }
+    ],
+    "count": 23
+  },
+  "liveSeoEvidence": {
+    "checkpoint": "live-checkpoint-244.json",
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": []
+  },
+  "smoke": {
+    "passed": true,
+    "scope": "All500 article routes/images, revision agreement, document security headers, Bengali search, feed and anonymous private-endpoint denial."
+  },
+  "articleReviewEvidence": [
+    {
+      "number": 431,
+      "slug": "2018-11-18-pakistaner-asiya-bibi",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 15,
+      "rules": 3,
+      "evidence": {
+        "reviewedAt": "2026-12-12T13:30:16.439821+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "c8749ffd9d62c203fad68cd3f8ee73ce50b0a50d5a1d6df62eec707e6d17c4f4",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full15 paragraphs/title/caption/empty heading actually read in four bounded outputs during243build. Three future narrow spelling candidates জড়ো twice/হওয়ার. Preserve all historical legal/political/religious/criminal/financial assertions, dates/figures/names and directquotes. Do not fact-correct children4vs5, chronology/historicalevents or currentlegalstatus; no current legal/financialguidance. Preserve authorজোয়ানঅবআর্কreference, old নাঙ্গা/বন্দী/সহিসালামতে/মৌলভী, all intake/bio/email. No primaryURL; Fresh exacttitle/byline query returned unrelated material, independent primaryidentity/date pending.17NovemberFacebookshare18Novembercaption not independent onlinedateproof.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T13:34:20.992Z"
+      }
+    },
+    {
+      "number": 432,
+      "slug": "2018-11-04-bhu-bibaher-pkshe-okalti",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 14,
+      "rules": 2,
+      "evidence": {
+        "reviewedAt": "2026-12-12T13:38:24.856297+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "7a06586e183af63dd3b7f9dabb3cdbccb5e4b331eff0ebe726f4d9595b20c3c6",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all14 paragraphs/title/caption/empty heading in bounded outputs across244 continuation; two missing possessive suffix spelling corrections. Preserve all religious translations/quotations, names, original legal/political/demographic assertions and figures, including paragraph11 apparent male/female numerical inconsistency: factual/meaning changes outside spelling-only scope. No current legal or religious advice. Preserve historical spellings/transliterations and all intake/bio/email. OriginalURL absent; fresh exacttitle/byline search returned no results. Facebook3Novshare/4Novcaption not independent online date evidence.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T13:38:25.438Z"
+      }
+    },
+    {
+      "number": 433,
+      "slug": "2018-10-28-chritrhin",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 15,
+      "rules": 1,
+      "evidence": {
+        "reviewedAt": "2026-12-12T13:39:02.017165+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "904f8721ef7e586344bfe67327ac6341a7ba16358e3bc58bec155512d47a95ca",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all15 paragraphs/title/caption/emptyheading in three bounded outputs. One infinitive vowel correction উঠা→ওঠা. Preserve all direct quotations, allegations, historical political/literary/religious claims and foreign names. Keep owner-confirmed brotherমহিউদ্দিনআহমেদ, attested nominalকূটনৈতিক, old spellings and every intake/bio/email. Fresh exacttitle/byline/year query returned no results; no sourceURL invented. Facebook27Octshare/28Octcaption not independent online date evidence.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T13:39:02.638Z"
+      }
+    },
+    {
+      "number": 434,
+      "slug": "2018-10-21-soudider-hambda-bhab",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 15,
+      "rules": 2,
+      "evidence": {
+        "reviewedAt": "2026-12-12T13:39:43.988521+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ba11d96510bb66f7da17374af2b489d60931492cad0a235700a18826b733145a",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all15 paragraphs/title/caption/emptyheading in three bounded outputs. Two narrow verb-vowel/possessive corrections. Preserve all historical reporting and allegations about Khashoggi, diplomacy, finances, AppleWatch technology, dates, named people and direct quotations. Do not revise article to later-known facts. Preserve nominalকূটনৈতিক and authorvariantsহামবড়া/আঙ্গুল/ইসরাইল/অদৃশ্যমান, all intake/bio/email. Source absent; exacttitle/byline webquery returned no results. Facebook20Octshare/21Octcaption not independent online date verification.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T13:39:44.635Z"
+      }
+    },
+    {
+      "number": 435,
+      "slug": "2018-10-14-yuddher-astr-dhrshn",
+      "status": "reviewed-no-change",
+      "paragraphsRead": 14,
+      "rules": 0,
+      "evidence": {
+        "reviewedAt": "2026-12-12T13:40:22.352394+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "92a5c02deaf58c102ade2a8c71858a2971c4f4f9121b63d6b1fc0355099736e0",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all14 paragraphs/title/caption/empty heading in three bounded outputs. No unambiguous spelling/punctuation error found; text unchanged. Preserve all survivor quotations, names/transliterations (নাদিয়া মুরাদ/ডেনিস মুকওয়েগে/আবিদ সামদিন/মালিক-মালেক তাউস/শেখ আদি ইবনে মুসাফির), historic allegations and religious descriptions, figures, chronology and author commentary. No factual or theological correction within spelling-only scope. Preserve authorvariantsতিউনেসিয়া/কাহিনী/এতদসত্ত্বেও/নেয়া, all intake/bio/email. Exacttitle/byline webquery returned unrelated pages, not matching primary source; original URL absent, independent identity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T13:40:23.005Z"
+      }
+    },
+    {
+      "number": 436,
+      "slug": "2018-10-07-abhishpt-meye-sntan",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 13,
+      "rules": 1,
+      "evidence": {
+        "reviewedAt": "2026-12-12T13:40:56.450443+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "274fe681e58f01640e4e095d6997382f5c9c9cba685b85571d2cf97f46f75b5c",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all13 paragraphs/title/caption/emptyheading in two bounded outputs. One finiteverb vowel correction উঠে→ওঠে. Preserve attestedঅনুপুঙ্খ, authorvariantsজেয়ারত/দুয়েকজন, propernames, directquotes, all historical social/religious/gender assertions and dates/figures (including commemorative day dates); no factual or meaning rewrite. All intake/bio/email retained. Fresh exacttitle/byline query returned unrelated pages; original newspaperURL absent, independent primaryidentity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T13:40:57.150Z"
+      }
+    }
+  ],
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 371,
+    "corrected": 320,
+    "reviewedParagraphs": 3574,
+    "remaining": 129,
+    "tracks": {
+      "identity": {
+        "verified": 103,
+        "remaining": 397
+      },
+      "datesAndProvenance": {
+        "verified": 97,
+        "remaining": 403
+      },
+      "sourceAvailability": {
+        "verified": 375,
+        "remaining": 125
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 16,
+    "complete": false
+  },
+  "completionGate": {
+    "passed": false,
+    "reason": "Audit has required work remaining; strict gate retained."
+  },
+  "limitations": [
+    "Full audit remains active and incomplete.",
+    "Independent primary identity/date verification remains pending where evidence is absent; original URLs431–436 absent and fresh exacttitle/byline searches found no matching primary source.",
+    "Historical factual/religious/legal/political assertions and survivor quotations preserved; no factual rewriting or current guidance.",
+    "Owner-dependent editorial questions and16provenance issues remain open.",
+    "Search Console indexing and field Core Web Vitals not certified."
+  ]
+}
