@@ -1,0 +1,453 @@
+{
+  "version": 235,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2019-12-01-jnmdin-udyapne-jltrngg": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "যিনি গানটি লিখেন এবং",
+        "after": "যিনি গানটি লেখেন এবং",
+        "occurrences": 1,
+        "reason": "Correct unambiguous verb/case spelling only; preserve musical titles, quotations and names."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "এ গানগুলো মধ্যে",
+        "after": "এ গানগুলোর মধ্যে",
+        "occurrences": 1,
+        "reason": "Correct unambiguous verb/case spelling only; preserve musical titles, quotations and names."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "একবার বলে উঠেন,",
+        "after": "একবার বলে ওঠেন,",
+        "occurrences": 1,
+        "reason": "Correct unambiguous verb/case spelling only; preserve musical titles, quotations and names."
+      }
+    ],
+    "2019-11-24-piyajer-jhanj": [
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "ভীতি সৃষ্টি হওয়ায় কারণে",
+        "after": "ভীতি সৃষ্টি হওয়ার কারণে",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/finite/infinitive spelling only; preserve quotes, names and all numerical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "ব্যবস্থাদি গড়ে না উঠা",
+        "after": "ব্যবস্থাদি গড়ে না ওঠা",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/finite/infinitive spelling only; preserve quotes, names and all numerical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "রোজদারিদের নাভিশ্বাস উঠে।",
+        "after": "রোজদারিদের নাভিশ্বাস ওঠে।",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/finite/infinitive spelling only; preserve quotes, names and all numerical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "রসুন খেয়ে মসজিদের যেতে",
+        "after": "রসুন খেয়ে মসজিদে যেতে",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/finite/infinitive spelling only; preserve quotes, names and all numerical assertions."
+      }
+    ],
+    "2019-11-17-duhkh-prkash-o-bktby-prtyahar": [
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "বারবার জেগে উঠে।",
+        "after": "বারবার জেগে ওঠে।",
+        "occurrences": 1,
+        "reason": "Correct finite/infinitive vowel spelling only; preserve names, quotes and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "নিকট মূর্ত হয়ে উঠে।",
+        "after": "নিকট মূর্ত হয়ে ওঠে।",
+        "occurrences": 1,
+        "reason": "Correct finite/infinitive vowel spelling only; preserve names, quotes and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.11",
+        "before": "সংসদ গড়ে উঠার পেছনেও",
+        "after": "সংসদ গড়ে ওঠার পেছনেও",
+        "occurrences": 1,
+        "reason": "Correct finite/infinitive vowel spelling only; preserve names, quotes and historical assertions."
+      }
+    ],
+    "2019-11-10-anubhutir-khesart": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "দৈনিক সংবাদের প্রকাশিত",
+        "after": "দৈনিক সংবাদে প্রকাশিত",
+        "occurrences": 1,
+        "reason": "Correct narrow case/finite vowel spelling or duplicated genitive only; preserve proper-name identity, quotations and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "সজাগ হয়ে উঠে;",
+        "after": "সজাগ হয়ে ওঠে;",
+        "occurrences": 1,
+        "reason": "Correct narrow case/finite vowel spelling or duplicated genitive only; preserve proper-name identity, quotations and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "হিন্দু তরুণের ফেসবুকে থেকে",
+        "after": "হিন্দু তরুণের ফেসবুক থেকে",
+        "occurrences": 1,
+        "reason": "Correct narrow case/finite vowel spelling or duplicated genitive only; preserve proper-name identity, quotations and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "সংবেদনশীল হয়ে উঠে।",
+        "after": "সংবেদনশীল হয়ে ওঠে।",
+        "occurrences": 1,
+        "reason": "Correct narrow case/finite vowel spelling or duplicated genitive only; preserve proper-name identity, quotations and historical assertions."
+      }
+    ],
+    "2019-11-03-abrarer-mrityu-ebng-chhatr-rajniti-2": [
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "পাচপাত্তুরের বুক ও তলপেটে",
+        "after": "পাচপাত্তুর বুক ও তলপেটে",
+        "occurrences": 1,
+        "reason": "Correct narrow case/finite vowel spelling or duplicated genitive only; preserve proper-name identity, quotations and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "জারির পিপিআর মাধ্যমে",
+        "after": "জারির পিপিআরের মাধ্যমে",
+        "occurrences": 1,
+        "reason": "Correct narrow case/finite vowel spelling or duplicated genitive only; preserve proper-name identity, quotations and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "অধিকতর মনোযোগী হয়ে উঠে।",
+        "after": "অধিকতর মনোযোগী হয়ে ওঠে।",
+        "occurrences": 1,
+        "reason": "Correct narrow case/finite vowel spelling or duplicated genitive only; preserve proper-name identity, quotations and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.11",
+        "before": "অন্য রূপ ফুটে উঠে",
+        "after": "অন্য রূপ ফুটে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct narrow case/finite vowel spelling or duplicated genitive only; preserve proper-name identity, quotations and historical assertions."
+      }
+    ],
+    "2019-10-27-abrarer-mrityu-ebng-chhatr-rajniti-1": [
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "তখনও মেধা ভিত্তিতে সিট",
+        "after": "তখনও মেধার ভিত্তিতে সিট",
+        "occurrences": 1,
+        "reason": "Correct narrow case/finite vowel spelling or duplicated genitive only; preserve proper-name identity, quotations and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "তাদের কেউ জানাতে হবে কেন?",
+        "after": "তাদেরকে কেউ জানাতে হবে কেন?",
+        "occurrences": 1,
+        "reason": "Correct narrow case/finite vowel spelling or duplicated genitive only; preserve proper-name identity, quotations and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "জাতীয় পর্যায়ে নেতৃত্ব গড়ে উঠে,",
+        "after": "জাতীয় পর্যায়ে নেতৃত্ব গড়ে ওঠে,",
+        "occurrences": 1,
+        "reason": "Correct narrow case/finite vowel spelling or duplicated genitive only; preserve proper-name identity, quotations and historical assertions."
+      }
+    ]
+  },
+  "correctedOccurrences": 21,
+  "verifiedFullLiveParagraphs": 20,
+  "preservedTextVerification": [
+    {
+      "slug": "2019-12-01-jnmdin-udyapne-jltrngg",
+      "fields": [
+        "body.0.paragraphs.4"
+      ],
+      "preservedTerms": [
+        "বড়– দাসের"
+      ],
+      "fullParagraphScope": "Changed full paragraphs independently covered by live-exact-235.json;382paragraph4 separately checked unchanged."
+    },
+    {
+      "slug": "2019-11-24-piyajer-jhanj",
+      "fields": [
+        "body.0.paragraphs.7"
+      ],
+      "preservedTerms": [
+        "প্রয়োজনাতিরিক্ত পণ্য করে থাকে"
+      ],
+      "fullParagraphScope": "Changed full paragraphs independently covered by live-exact-235.json;382paragraph4 separately checked unchanged."
+    },
+    {
+      "slug": "2019-11-17-duhkh-prkash-o-bktby-prtyahar",
+      "fields": [
+        "body.0.paragraphs.10"
+      ],
+      "preservedTerms": [
+        "ত্যাজ-এ"
+      ],
+      "fullParagraphScope": "Changed full paragraphs independently covered by live-exact-235.json;382paragraph4 separately checked unchanged."
+    },
+    {
+      "slug": "2019-10-27-abrarer-mrityu-ebng-chhatr-rajniti-1",
+      "fields": [
+        "body.0.paragraphs.4"
+      ],
+      "preservedTerms": [
+        "মর্তুজা"
+      ],
+      "fullParagraphScope": "Changed full paragraphs independently covered by live-exact-235.json;382paragraph4 separately checked unchanged."
+    }
+  ],
+  "liveSeoEvidence": "live-checkpoint-235.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 320,
+    "corrected": 272,
+    "reviewedParagraphs": 2917,
+    "remaining": 180,
+    "tracks": {
+      "identity": {
+        "verified": 102,
+        "remaining": 398
+      },
+      "datesAndProvenance": {
+        "verified": 96,
+        "remaining": 404
+      },
+      "sourceAvailability": {
+        "verified": 321,
+        "remaining": 179
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 10,
+    "complete": false
+  },
+  "sourceCommit": "00ee8a44ee92ee06d7efe79f54d6d4b505fdf32f",
+  "githubCommit": "307a43fde5aeb22628f8d28d42f1e04e2d514e2d",
+  "deploymentId": "appgdep_6b1d3a645db881918d94fa944fec249d",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "7205e2facb22403da5688ea0ea58c29e17c1796d59c789c4f21f8378668c2828",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T12:15:30.639837+00:00",
+  "archive": {
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_493fcef89b80819184222e43ae69f042",
+    "sha256": "c5d2af8dd03ff7215a997964394d88eaa6edb97333dbcd3ca23f525030e06ff5",
+    "sizeBytes": 177080320,
+    "files": 1338,
+    "hashScope": "Normalized tar archive returned by save_site_version; distinct from local gzip bytes.",
+    "localGzipSha256": "351a976138774a3dad33c40747f8996fec3bff71268592ebaaa9bc5a316b8620",
+    "localGzipSizeBytes": 129079877
+  },
+  "smoke": "500 article routes/images, exact revision, document security headers, Bengali search, feed and anonymous private endpoint denial passed.21guarded rules verified in20full changed live paragraphs, old full paragraphs absent. Pending377damaged name and378missing-verb wording and379colloquial ত্যাজ-এ preserved in verified changed full paragraphs.382full unchanged paragraph4with owner-confirmed মর্তুজা separately verified.",
+  "validationHistory": "Scope assertions verified exactly six new correction sets and six ledger rows377–382; all prior entries unchanged. Actual saved full377–379reads imported only after every current paragraph/title/caption/heading hash matched.379lexical follow-up resolved with regional usage evidence, distinct from dictionary abandon-verb entry; original ত্যাজ-এ retained, not normalized. Full66-test build,types,505canonical/adminroutes and510document protections passed;Worker gzip9.07MiB. Single saved version235and single deployment succeeded. Exact GitHub code-head CI success. All500liveSEO passed, no sitemap omission. Strict completion gate rejects unfinished work. Next383full15and384full13paragraph reads saved ignored only, neither applied nor counted.",
+  "provenance": "377full12read,three clear corrections লেখেন/গানগুলোর/ওঠেন; বড়– দাসের damaged name owner-pending, partial excluded.378full13read,four clear হওয়ার/ওঠা/ওঠে/মসজিদে corrections; missing ক্রয়/মজুদ verb owner-pending, partial excluded. Dictionary-attested পিয়াজ/পেয়াজ retained. Preserve all original টন figures, later377author লক্ষ টন correction note not applied as out-of-scope informational edit.379full16,three ওঠে/ওঠে/ওঠার corrections; regional ত্যাজ-এ retained with usage attestation not dictionary-standard noun certification.380full14,four narrow সংবাদে/twoওঠে/ফেসবুক case corrections.381full14,four narrow doubled genitive পাচপাত্তুরের→পাচপাত্তুর/root unchanged,পিপিআরের,twoওঠে corrections; valid complex nominalization জিয়াউর রহমানের মুক্তি দিয়ে...করার preserved.382full13,three narrow মেধার/তাদেরকে/ওঠে corrections; owner মর্তুজা preserved. Four completed reviews add57paragraphs reaching320/500and2917paragraphs,272corrected/48nochange. All names/quotes/dialect/intake/bio/email/history/claims/quantities/dates preserved. SourceURLs absent and queries unrelated, source checks321with limitations; independent identity102/date96unchanged.61owner-pending text reviews and10provenance issues remain open,completefalse.",
+  "articleReviewEvidence": [
+    {
+      "number": 377,
+      "slug": "2019-12-01-jnmdin-udyapne-jltrngg",
+      "proofreading": "needs-owner-confirmation",
+      "unresolved": [
+        "Paragraph4 damaged বড়– দাসের record-drama name. Owner asked whether previously approved বড়ু চণ্ডীদাস intended here; do not infer identity from another row."
+      ],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T12:07:43.010393+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-12T12:01:40.713994+00:00",
+        "recordedAt": "2026-12-12T12:07:43.010393+00:00",
+        "paragraphsRead": 12,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "58694ea65b923098248e442a5f2077fbf580a61c3933cbc556e0434a65db2833",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Full twelve stored paragraphs plus title/caption/empty heading actually read in three bounded outputs during234build. Three narrow future spelling candidates লেখেন,গানগুলোর,ওঠেন. Owner asked damaged record-drama name বড়– দাস; preserve until confirmed, no unsupported restoration. Preserve owner brother মহিউদ্দিন আহমেদ and friend মাসুদা খান ইতি, all musician/private names and all song/film/poem titles/lyrics and actor quotes verbatim. Preserve author final correction note about previous onion column লক্ষ টন, originalintake0–2andbio/email10–11. All historic biographical/political/musical/dates/counts assertions unchanged, no factual or attribution correction. Empty originalURL, fresh exact-title/byline query unrelated;1December2019retained without independent primary certification. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      }
+    },
+    {
+      "number": 378,
+      "slug": "2019-11-24-piyajer-jhanj",
+      "proofreading": "needs-owner-confirmation",
+      "unresolved": [
+        "Paragraph7 প্রয়োজনাতিরিক্ত পণ্য করে থাকে: owner asked missing verb ক্রয় or মজুদ; original retained."
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://accessibledictionary.gov.bd/bengali-to-bengali/?alp=&page=656",
+          "scope": "Dictionary lists পিয়াজ/পেয়াজ/পিঁয়াজ/পেঁয়াজ; preserve author title and all body variants."
+        }
+      ],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T12:07:43.204327+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-12T12:04:45.756700+00:00",
+        "recordedAt": "2026-12-12T12:07:43.204327+00:00",
+        "paragraphsRead": 13,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "4801869ea468d765536d67cac69bb4c7a678514e06f1ba888d8c2b7ae6086d72",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Full thirteen paragraphs plus title/caption/empty heading actually read in three bounded outputs during234packaging. Four narrow future spelling candidates হওয়ার কারণে,না ওঠা,নাভিশ্বাস ওঠে,মসজিদে যেতে. Owner asked missing verb after পণ্য; no guessing. Preserve all historical economic/agricultural/medical/religious/asserted-policy facts/counts/date/amounts and direct hadith quote and named coworker জহুরুল ইসলাম নসু. Preserve all statistics units টন despite377author correction note লক্ষ টন; informational unit correction outside spelling-only scope, not applied. Preserve intake0–2andbio/email11–12. Dictionary confirms পিয়াজ and পেয়াজ valid variants; no blanket modernization. SourceURL absent, exact-title/byline query did not recover attributable primary;23Novshare/24Novcaption not independent online publication proof. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      }
+    },
+    {
+      "number": 379,
+      "slug": "2019-11-17-duhkh-prkash-o-bktby-prtyahar",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "usageEvidence": [
+        {
+          "url": "https://bengaliforum.com/তেজ-দেবব্রত-সিংহ-tej-kobita-lyrics-in-bengali/",
+          "scope": "Published regional poem transcription uses বহুত ত্যাজ লাগে in sense spirit/energy; evidence of phonetic dialect usage, not dictionary-standard noun certification. Preserve author colloquial ত্যাজ-এ under instruction to retain dialect."
+        }
+      ],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T12:07:43.408145+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T12:06:24.229945+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "433b03d2f2e63c3a99c3380174a2788290463de82ad5a7d1aae05f979c747978",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full sixteen stored paragraphs plus title/caption/empty heading actually read in four bounded outputs during234CI. Three clear future verb spelling candidates ওঠে/two/ওঠার. Preserve proper names and brother মহিউদ্দিন আহমেদ, full direct slogans/poet/political quotes and all dated political/historical/clinical/criminal allegations, figures/date unchanged. Keep repeated-intake0–2andbio/email14–15, old ডাকটিকেট/ঠাণ্ডা/ইতোপূর্বে, do not normalize honorific inconsistency for style. Uncertain ত্যাজ-এ remains pending internal lexical/owner follow-up; dictionary attests ত্যাজ as poetic abandon verb but not same noun sense, do not miscite that as noun attestation. SourceURL absent, fresh exact-title/byline query unrelated;16Novshare/17Novcaption not independent primary date proof. Follow-up resolved: retain author phonetic ত্যাজ-এ as attested regional noun usage, with explicit usage evidence distinct from government dictionary poetic abandon-verb entry. No normalization or meaning change needed; no owner decision required to preserve original.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T12:07:43.796Z"
+      }
+    },
+    {
+      "number": 380,
+      "slug": "2019-11-10-anubhutir-khesart",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T12:10:17.104763+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T12:10:16.945014+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "387b279af236838673d903e0e20ff98edbf4eaccade7f2d63705c05c9fa91b2d",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full fourteen stored paragraphs plus title/caption/empty heading actually read in three bounded outputs. Four narrow case/finite corrections সংবাদে,twoওঠে,ফেসবুক থেকে. Preserve all religious/political/criminal/historical/private-account assertions, group/place/person names and figures/dates unchanged; no factual correction of story or Facebook complaint procedure. Preserve direct slogans/film/book names and quoted comments, old নবীজী/উছিলা/মালকোঁচা/ভাঙ্গতে and all intake/byline/bio/email paragraphs. Empty originalURL, exact-title/byline query unrelated,9Novshare/10Novcaption not independently verified primary date.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T12:10:17.571Z"
+      }
+    },
+    {
+      "number": 381,
+      "slug": "2019-11-03-abrarer-mrityu-ebng-chhatr-rajniti-2",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T12:10:17.824565+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T12:10:16.945671+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "3f25c9709a7d4f91ee4765d817f5569b28c32babf7cce446473be2a4e4cdc3fe",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full fourteen stored paragraphs plus title/caption/empty heading actually read in four bounded outputs. Four narrow spelling/case edits remove duplicated genitive in পাচপাত্তুরের using same paragraph explicit root পাচপাত্তু and consistent পাচপাত্তুর মৃত্যুসংবাদ, add পিপিআরের,finite ওঠে twice. Preserve underlying name identity/সব other names, all direct political/philosophical/literary quotes, dates/figures and historical criminal/political/legal allegations; no factual or attribution corrections including Voltaire quote. Preserve valid complex genitive nominalization জিয়াউর রহমানের মুক্তি দিয়ে...করার কারণে rather than impose stylistic subject rewriting. Keep খণ্ডানো/নাঙ্গা/ঠেঙ্গানো/হাল্কা/পেশী and all intake0–4andbio/email12–13. SourceURL absent, fresh shared exact-title/byline query unrelated;2Novshare/3Novcaption not independent primary date proof.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T12:10:18.290Z"
+      }
+    },
+    {
+      "number": 382,
+      "slug": "2019-10-27-abrarer-mrityu-ebng-chhatr-rajniti-1",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T12:10:18.559352+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T12:10:16.946293+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "5054887d2fa8d5797b0d6233fbc8dbad874c77d8abf29c91a4af0b647da7219f",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full thirteen stored paragraphs plus title/caption/empty heading actually read in three bounded outputs. Three narrow genitive/object/finite corrections মেধার/তাদেরকে/ওঠে only. Preserve owner-confirmed classmate মর্তুজা, brother মহিউদ্দিন আহমেদ and brother মুনির উদ্দিন আহমেদ, friend জাহাঙ্গীর and all proper names, quotes and colloquial তুই না উঠলে in quoted friend utterance. All historical criminal/academic/political/clinical/legal assertions, quantities/date remain unchanged, no factual or current health/legal guidance. Preserve intake0–3andbio/email11–12, paragraph8ending বিএনপির আমলে continuing9ফারাক্কার, old বেশী/চারিদিকে/মহসিন/হাউজ and rhetorical usage. SourceURL absent, fresh exact-title/byline query unrelated;26Octshare/27Octcaption not independent primary online date proof.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T12:10:19.007Z"
+      }
+    }
+  ],
+  "reviewStatusCounts": {
+    "reviewed-no-change": 48,
+    "reviewed-corrected": 272,
+    "needs-owner-confirmation": 61,
+    "pending": 120
+  },
+  "warnings": [
+    "Full proofreading, independent primary identity/date verification and ten provenance issues remain incomplete. Search Console and field performance not certified."
+  ],
+  "githubValidation": {
+    "runId": 48972833160,
+    "conclusion": "success",
+    "headSha": "307a43fde5aeb22628f8d28d42f1e04e2d514e2d",
+    "status": "completed"
+  }
+}
