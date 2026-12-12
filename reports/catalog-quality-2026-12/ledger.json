@@ -26768,17 +26768,64 @@
       "paragraphCount": 9,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "এক তরুণীকে হেনস্তার করায়",
+          "after": "এক তরুণীকে হেনস্তা করায়",
+          "occurrences": 1,
+          "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "রাজপথ প্রকম্পিত হয়ে উঠে",
+          "after": "রাজপথ প্রকম্পিত হয়ে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "ধরণী কেঁপে উঠে",
+          "after": "ধরণী কেঁপে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "কামাসক্ত হয়ে উঠে কেন",
+          "after": "কামাসক্ত হয়ে ওঠে কেন",
+          "occurrences": 1,
+          "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "পশু-পাখীর কোন পোশাক",
+          "after": "পশু-পাখির কোন পোশাক",
+          "occurrences": 1,
+          "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 0: অপেক্ষা করছিলেন হেনেস্তার তরুণী এবং দুই তরুণ may omit শিকার after হেনেস্তার. Retain original pending owner confirmation; হেনেস্তা itself is dictionary-attested, not a spelling mistake."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty. Fresh title/author query returned unrelated material or no matching primary article. Historical Facebook note remains, not fresh primary identity/date proof."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-12T07:25:36.632296+00:00",
+        "paragraphsRead": 9,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all nine paragraphs, title, caption and headings fully in three bounded outputs. Five narrow noun-case/finite-vowel/পাখির corrections. Preserve all names, quotations, historical religious legal medical political and social assertions and dates without factual adjudication, including the literal অনাবৃত wording and royal/place names. Government dictionary https://accessibledictionary.gov.bd/bengali-to-bengali/?alp=&page=1063 attests হেনস্তা/হেনস্থা/হেনেস্তা/হেনেস্থা; preserve alternate form. Keep other older/dialect/foreign spellings ওজু হিফাযত হজ্জ উছিলা কাহিনী. Possible missing word in paragraph0 unresolved; partial review not counted complete. Year-only publication label and precision must remain unknown-day; internal 2022-01-01 sort placeholder is not an actual online publication date."
       }
     },
     {
@@ -26790,17 +26837,99 @@
       "paragraphCount": 12,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "3dcce20496fc88f9b3f60c6cd4c0a04436e10b42b46c034e8a824c7e355b1e03"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "441f600ff51afafdde162721f57ee9e9b684879909cb86e69456500f3b8781af"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "89cc20478aba85af8c8dcb243772956b856ae8ff9c168dcceaa3e5a103e5aa59"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "48658d0c3f8316d4c196d8dbc59e21fc8255861898789221a30f34dc3f20b88b"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "5c3a380a7de089b3462944ab8ec2cc4d4db85cffe2c2dc653ce6cd8e8d33a3a4"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "b9253cdc3b5345893f7239e3a1ed0e03c2d4c91afa592b6b7fb932fdfadbfef8"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "a8dc1febf5298e19d3403ceb96f0a6f7b541df0558f5783306f2f5ef371b4822"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "402cda2fffa3d61c759f16c1f237ca27d5f820c973941a5e2789626a24dbd8e6"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "f202eb245270254517edb98354e90023a7725e634dbe9bf96cfea6e38eb18939"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "f735467b77f661babef72f05be4698415e4ce044ab2c95403fc01082358f22f4"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "a77aa943eef3ca26a7eef45ef62cda8732b1a204a961bcdc496b86b6b5d7eb2b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "মর্যাদা আদায়ের দাবী নিয়ে",
+          "after": "মর্যাদা আদায়ের দাবি নিয়ে",
+          "occurrences": 1,
+          "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "অংশ হিসেবে দাবী করছে",
+          "after": "অংশ হিসেবে দাবি করছে",
+          "occurrences": 1,
+          "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty. Fresh title/author query returned unrelated material or no matching primary article. Historical Facebook note remains, not fresh primary identity/date proof."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T07:25:37.112Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "441f600ff51afafdde162721f57ee9e9b684879909cb86e69456500f3b8781af",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all twelve stored paragraphs, title, caption and headings fully in four bounded outputs, including supplied introductory publication note, repeated title/byline and trailing author bio/contact. Two narrow দাবি spelling corrections only. Preserve all personal/foreign name variants মুহিবুল্লাহ/মহিবুল্লাহ, organization acronyms, quotations, historical military legal religious social geopolitical statistical allegations and figures without factual adjudication. Keep older বাঙ্গালী নক্সা এক্ষুণি নিরবচ্ছিন্ন and author locative wording উন্নয়নে গতি and স্বাচ্ছন্দ্য জীবনের. Supplied boilerplate retained outside spelling/punctuation scope. Source URL absent, exact-title author query unrelated. Manuscript publication note is internal intake, not independent fresh publisher proof; historical provenance and primary date unchanged."
+        ]
       }
     },
     {

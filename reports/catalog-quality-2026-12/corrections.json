@@ -6566,5 +6566,58 @@
       "occurrences": 1,
       "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
     }
+  ],
+  "2022-narir-poshak-porar-shadhinota": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "এক তরুণীকে হেনস্তার করায়",
+      "after": "এক তরুণীকে হেনস্তা করায়",
+      "occurrences": 1,
+      "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "রাজপথ প্রকম্পিত হয়ে উঠে",
+      "after": "রাজপথ প্রকম্পিত হয়ে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "ধরণী কেঁপে উঠে",
+      "after": "ধরণী কেঁপে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "কামাসক্ত হয়ে উঠে কেন",
+      "after": "কামাসক্ত হয়ে ওঠে কেন",
+      "occurrences": 1,
+      "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "পশু-পাখীর কোন পোশাক",
+      "after": "পশু-পাখির কোন পোশাক",
+      "occurrences": 1,
+      "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+    }
+  ],
+  "2021-12-25-rohinggader-shibire-htyakand": [
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "মর্যাদা আদায়ের দাবী নিয়ে",
+      "after": "মর্যাদা আদায়ের দাবি নিয়ে",
+      "occurrences": 1,
+      "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "অংশ হিসেবে দাবী করছে",
+      "after": "অংশ হিসেবে দাবি করছে",
+      "occurrences": 1,
+      "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+    }
   ]
 }
