@@ -1,0 +1,718 @@
+{
+  "version": 252,
+  "verifiedAt": "2026-12-12T15:05:40.761417+00:00",
+  "sourceCommit": "4de006d9ca2d0f7e8c0093dbe1a7994c45507146",
+  "githubCommit": "5ff448815cdaf7212d833f033dd3fb05f75ebe8c",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_bfe83010c58481919014a96efdf2dec6",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_000000009e5481f583ef748e37c96426",
+    "content_hash": "sha256:7b689d0f00885b2cdcd97e09b3bf7184fb8c7d8561bb2f89232dd32886bb549f",
+    "size_bytes": 177162240,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d6268f7948191b59fd4b7df4074fe",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_bfe83010c58481919014a96efdf2dec6",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T15:04:23.039083+00:00"
+  },
+  "archiveHashScope": "Normalized native TAR returned by save_site_version; separate local gzip hash below.",
+  "localGzipSha256": "c539997651bb4f3f295efd618a44ee36dd3019e049b5d2706b883058d46b6777",
+  "localGzipBytes": 129098070,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48989055877,
+    "conclusion": "success",
+    "headSha": "5ff448815cdaf7212d833f033dd3fb05f75ebe8c",
+    "status": "completed"
+  },
+  "exactLiveVerification": {
+    "verifiedAt": "2026-12-12T15:04:39.306411+00:00",
+    "revision": "69bed3e874a09bafa23df3e6cd1ae5892d57ec6203029c74790cec458be48858",
+    "paragraphs": [
+      {
+        "slug": "2017-12-17-arab-er-lolona-sofia",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2017-12-10-ishwar-i-shorate-pare",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2017-12-10-ishwar-i-shorate-pare",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2017-12-10-ishwar-i-shorate-pare",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2017-12-10-ishwar-i-shorate-pare",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2017-12-04-shopnodroshta-anisul-hoq",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2017-12-04-shopnodroshta-anisul-hoq",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2017-12-04-shopnodroshta-anisul-hoq",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2017-11-26-shomproday-priti-noy-criminal-offense",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2017-11-26-shomproday-priti-noy-criminal-offense",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2017-11-19-shoronarthi-rohingya-kukur",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2017-11-19-shoronarthi-rohingya-kukur",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2017-11-19-shoronarthi-rohingya-kukur",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2017-11-12-hingsro-manush-o-probhubhokto-kukur-2",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2017-11-12-hingsro-manush-o-probhubhokto-kukur-2",
+        "field": "body.0.paragraphs.9"
+      }
+    ],
+    "count": 15,
+    "rules": 18,
+    "occurrences": 18,
+    "exactLiveEdits": {
+      "2017-12-17-arab-er-lolona-sofia": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বিজ্ঞানে অজস্র অবদান ব্যবহারে",
+          "after": "বিজ্ঞানের অজস্র অবদান ব্যবহারে",
+          "occurrences": 1,
+          "reason": "Correct missing possessive suffix or transposed pronoun vowel only; preserve original historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "অবদান ব্যবহারে আমার অভ্যস্ত।",
+          "after": "অবদান ব্যবহারে আমরা অভ্যস্ত।",
+          "occurrences": 1,
+          "reason": "Correct missing possessive suffix or transposed pronoun vowel only; preserve original historical narrative."
+        }
+      ],
+      "2017-12-10-ishwar-i-shorate-pare": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "কৃষ্ণাঙ্গদের সংগ্রামকে বিশ্বের",
+          "after": "কৃষ্ণাঙ্গদের সংগ্রাম বিশ্বের",
+          "occurrences": 1,
+          "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "করায় সেনাবাহিনী ক্ষেপে উঠে।",
+          "after": "করায় সেনাবাহিনী ক্ষেপে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "জিম্বাবুয়ে উৎপাদনের বিপর্যয়কর অবস্থাও",
+          "after": "জিম্বাবুয়ের উৎপাদনের বিপর্যয়কর অবস্থাও",
+          "occurrences": 1,
+          "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "যা এখন ৭% উন্নীত হয়েছে।",
+          "after": "যা এখন ৭%-এ উন্নীত হয়েছে।",
+          "occurrences": 1,
+          "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "জিম্বাবুয়ে দুর্নীতির জন্য মুগাবেকে",
+          "after": "জিম্বাবুয়ের দুর্নীতির জন্য মুগাবেকে",
+          "occurrences": 1,
+          "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+        }
+      ],
+      "2017-12-04-shopnodroshta-anisul-hoq": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "আবার হাসপাতালের নেয়া হয়।",
+          "after": "আবার হাসপাতালে নেয়া হয়।",
+          "occurrences": 1,
+          "reason": "Correct case suffix or possessive pronoun form only; preserve original historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "তিনি দেখা স্বপ্নে ঢাকাবাসীকে",
+          "after": "তার দেখা স্বপ্নে ঢাকাবাসীকে",
+          "occurrences": 1,
+          "reason": "Correct case suffix or possessive pronoun form only; preserve original historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "সিটি করপোরেশনে জন্য সুষ্ঠু প্রশাসন",
+          "after": "সিটি করপোরেশনের জন্য সুষ্ঠু প্রশাসন",
+          "occurrences": 1,
+          "reason": "Correct case suffix or possessive pronoun form only; preserve original historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "নিজের অফিসে সুশাসন প্রতিষ্ঠার দুজন",
+          "after": "নিজের অফিসে সুশাসন প্রতিষ্ঠায় দুজন",
+          "occurrences": 1,
+          "reason": "Correct case suffix or possessive pronoun form only; preserve original historical narrative."
+        }
+      ],
+      "2017-11-26-shomproday-priti-noy-criminal-offense": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "ঘটনা তো এত সকাল বিস্মৃতির অতলে",
+          "after": "ঘটনা তো এত সকালে বিস্মৃতির অতলে",
+          "occurrences": 1,
+          "reason": "Restore missing case suffix or correct finite verb vowel only; preserve historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "অপ্রতিদ্বন্দ্বী উপভোগ্য হয়ে উঠে।",
+          "after": "অপ্রতিদ্বন্দ্বী উপভোগ্য হয়ে ওঠে।",
+          "occurrences": 1,
+          "reason": "Restore missing case suffix or correct finite verb vowel only; preserve historical assertions."
+        }
+      ],
+      "2017-11-19-shoronarthi-rohingya-kukur": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "শেষ আদর করে নৌকায় উঠে।",
+          "after": "শেষ আদর করে নৌকায় ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or participle spelling only; preserve original assertions."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "‘সামায়্যাল’ নামে এখনও",
+          "after": "‘সামায়্যেল’ নামে এখনও",
+          "occurrences": 1,
+          "reason": "Apply owner-confirmed exact spelling সামায়্যেল to same family dog identified in rescue anecdote."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "একটি সমঝোতা চুক্তিও স্বাক্ষর হয়েছে।",
+          "after": "একটি সমঝোতা চুক্তিও স্বাক্ষরিত হয়েছে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or participle spelling only; preserve original assertions."
+        }
+      ],
+      "2017-11-12-hingsro-manush-o-probhubhokto-kukur-2": [
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "কারো জ্বালাতন না করে উচ্ছিষ্ট খেয়ে",
+          "after": "কাউকে জ্বালাতন না করে উচ্ছিষ্ট খেয়ে",
+          "occurrences": 1,
+          "reason": "Correct erroneous grammatical case suffix only; preserve original narrative and names."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "শেখ সাদীর তাঁর কবিতায় উল্লেখ করেছেন",
+          "after": "শেখ সাদী তাঁর কবিতায় উল্লেখ করেছেন",
+          "occurrences": 1,
+          "reason": "Correct erroneous grammatical case suffix only; preserve original narrative and names."
+        }
+      ]
+    }
+  },
+  "preservedTextVerification": {
+    "verifiedAt": "2026-12-12T15:04:39.119701+00:00",
+    "unchangedParagraphs": [
+      {
+        "slug": "2017-12-17-arab-er-lolona-sofia",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2017-12-17-arab-er-lolona-sofia",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2017-12-17-arab-er-lolona-sofia",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2017-12-17-arab-er-lolona-sofia",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2017-12-17-arab-er-lolona-sofia",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2017-12-17-arab-er-lolona-sofia",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2017-12-10-ishwar-i-shorate-pare",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2017-12-10-ishwar-i-shorate-pare",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2017-12-10-ishwar-i-shorate-pare",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2017-12-10-ishwar-i-shorate-pare",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2017-12-10-ishwar-i-shorate-pare",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2017-12-10-ishwar-i-shorate-pare",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2017-12-04-shopnodroshta-anisul-hoq",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2017-12-04-shopnodroshta-anisul-hoq",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2017-12-04-shopnodroshta-anisul-hoq",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2017-12-04-shopnodroshta-anisul-hoq",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2017-12-04-shopnodroshta-anisul-hoq",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2017-11-26-shomproday-priti-noy-criminal-offense",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2017-11-26-shomproday-priti-noy-criminal-offense",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2017-11-26-shomproday-priti-noy-criminal-offense",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2017-11-26-shomproday-priti-noy-criminal-offense",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2017-11-26-shomproday-priti-noy-criminal-offense",
+        "field": "body.0.paragraphs.15"
+      },
+      {
+        "slug": "2017-11-19-shoronarthi-rohingya-kukur",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2017-11-19-shoronarthi-rohingya-kukur",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2017-11-19-shoronarthi-rohingya-kukur",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2017-11-19-shoronarthi-rohingya-kukur",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2017-11-19-shoronarthi-rohingya-kukur",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2017-11-12-hingsro-manush-o-probhubhokto-kukur-2",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2017-11-12-hingsro-manush-o-probhubhokto-kukur-2",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2017-11-12-hingsro-manush-o-probhubhokto-kukur-2",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2017-11-12-hingsro-manush-o-probhubhokto-kukur-2",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2017-11-12-hingsro-manush-o-probhubhokto-kukur-2",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2017-11-12-hingsro-manush-o-probhubhokto-kukur-2",
+        "field": "body.0.paragraphs.13"
+      }
+    ],
+    "count": 33
+  },
+  "liveSeoEvidence": {
+    "checkpoint": "live-checkpoint-252.json",
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": []
+  },
+  "smoke": {
+    "passed": true,
+    "scope": "All500 article routes/images, revision agreement, document security headers, Bengali search, feed and anonymous private-endpoint denial."
+  },
+  "articleReviewEvidence": [
+    {
+      "number": 479,
+      "slug": "2017-12-17-arab-er-lolona-sofia",
+      "status": "needs-owner-confirmation",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:57:02.882943+00:00",
+        "recordedAt": "2026-12-12T14:57:03.059063+00:00",
+        "paragraphsRead": 12,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "03e416b499bf049bd0496971ca007baf91224e2918c5ea17c4da2c5279950b87",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Actually read all12 stored paragraphs/title/caption/emptyheading in two bounded outputs. Two narrow suffix/pronoun corrections বিজ্ঞানের/আমরা. Preserve all technology, historical/religious/biographical/legal claims, names including author MartinLutherKing conflation and Hypatia narrative without factual repair, dates and quotations, family names আবদুর রশীদ মাস্টার/মুনির উদ্দিন আহমেদ, theatrical titles and older কোম্পানী/ডাইনী/শাড়ী/আপোষ/অনবচ্ছিন্ন variants. No structural rewrite. Ambiguous জাগরুক explicitly owner pending. PrimaryURL/authorNote absent, exacttitle/bylinequery noresults; independent identity/date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বিজ্ঞানে অজস্র অবদান ব্যবহারে",
+          "after": "বিজ্ঞানের অজস্র অবদান ব্যবহারে",
+          "occurrences": 1,
+          "reason": "Correct missing possessive suffix or transposed pronoun vowel only; preserve original historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "অবদান ব্যবহারে আমার অভ্যস্ত।",
+          "after": "অবদান ব্যবহারে আমরা অভ্যস্ত।",
+          "occurrences": 1,
+          "reason": "Correct missing possessive suffix or transposed pronoun vowel only; preserve original historical narrative."
+        }
+      ],
+      "unresolved": [
+        "Paragraph4 বোধশক্তির জাগরুক মনে করা হলে: owner asked whether জাগরণ intended; original retained."
+      ]
+    },
+    {
+      "number": 480,
+      "slug": "2017-12-10-ishwar-i-shorate-pare",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:57:47.126399+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "17d517995e94f65e0202090264d050748d73921d5bc028f147a76bcc841df21b",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all13 stored paragraphs/title/caption/emptyheading in two bounded outputs. Five narrow case/finiteverb corrections সংগ্রাম/ওঠে/জিম্বাবুয়ের(two)/৭%-এ. Preserve all historical biographies, economic statistics, exchange rates, numerical strings including11,0000percent and alleged political/corruption claims without factual updates or numeric reinterpretation; propername transliterations, quoted ঈশ্বর declaration, older বন্দী/ভাগীদার/রশিদ author variants intact. No structural cleanup. OriginalURL/authorNote absent and no explicit dated intake; exacttitle/byline query noresults; independent identity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:57:47.679Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "কৃষ্ণাঙ্গদের সংগ্রামকে বিশ্বের",
+          "after": "কৃষ্ণাঙ্গদের সংগ্রাম বিশ্বের",
+          "occurrences": 1,
+          "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "করায় সেনাবাহিনী ক্ষেপে উঠে।",
+          "after": "করায় সেনাবাহিনী ক্ষেপে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "জিম্বাবুয়ে উৎপাদনের বিপর্যয়কর অবস্থাও",
+          "after": "জিম্বাবুয়ের উৎপাদনের বিপর্যয়কর অবস্থাও",
+          "occurrences": 1,
+          "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "যা এখন ৭% উন্নীত হয়েছে।",
+          "after": "যা এখন ৭%-এ উন্নীত হয়েছে।",
+          "occurrences": 1,
+          "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "জিম্বাবুয়ে দুর্নীতির জন্য মুগাবেকে",
+          "after": "জিম্বাবুয়ের দুর্নীতির জন্য মুগাবেকে",
+          "occurrences": 1,
+          "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 481,
+      "slug": "2017-12-04-shopnodroshta-anisul-hoq",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:58:28.530606+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "fadc2444b770c20d31dde4048f26b778826295c5e616820550f8a70779596932",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all10 stored paragraphs/title/caption/emptyheading in two bounded outputs. Four narrow case/pronoun corrections হাসপাতালে/তার দেখা/করপোরেশনের/প্রতিষ্ঠায়. Preserve all biographical, political, medical and urban-development claims, reported counts, historical statements about Nobel and MLK without factual correction; every quoted Facebook tribute/convocation statement retained verbatim. Preserve repeatedparagraph1asparagraph9prefix and author variants রক্তনালী/কাহিনী/নেয়া/বাসোপযোগী, no structural cleanup. OriginalURL/authorNote absent, exacttitle/bylinequery noresults, no independently verified online publication date/identity.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:58:29.107Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "আবার হাসপাতালের নেয়া হয়।",
+          "after": "আবার হাসপাতালে নেয়া হয়।",
+          "occurrences": 1,
+          "reason": "Correct case suffix or possessive pronoun form only; preserve original historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "তিনি দেখা স্বপ্নে ঢাকাবাসীকে",
+          "after": "তার দেখা স্বপ্নে ঢাকাবাসীকে",
+          "occurrences": 1,
+          "reason": "Correct case suffix or possessive pronoun form only; preserve original historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "সিটি করপোরেশনে জন্য সুষ্ঠু প্রশাসন",
+          "after": "সিটি করপোরেশনের জন্য সুষ্ঠু প্রশাসন",
+          "occurrences": 1,
+          "reason": "Correct case suffix or possessive pronoun form only; preserve original historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "নিজের অফিসে সুশাসন প্রতিষ্ঠার দুজন",
+          "after": "নিজের অফিসে সুশাসন প্রতিষ্ঠায় দুজন",
+          "occurrences": 1,
+          "reason": "Correct case suffix or possessive pronoun form only; preserve original historical narrative."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 482,
+      "slug": "2017-11-26-shomproday-priti-noy-criminal-offense",
+      "status": "needs-owner-confirmation",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:59:22.635377+00:00",
+        "recordedAt": "2026-12-12T14:59:22.787950+00:00",
+        "paragraphsRead": 17,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "1b012ae2f4fc7111cf4d33c4b1540ec11c1bb084cc72ae3ab871d838e7eee203",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Actually read all17 stored paragraphs/title/caption/emptyheading in three bounded outputs. Two narrow case/verb corrections সকালে/ওঠে. Preserve historical violence allegations and identified persons, quoted posts and religious quotations, all censusdates/percentages, political and international claims without factual repair; older হাল্কা/ছিলো/হামিদী and authorstyle retained. Ambiguous transitiveverb পুড়বে versus পোড়াবে explicitly ownerpending. No publisherURL/authorNote or datedintake; exacttitle/byline query returned distinct later authorarticle and unrelated books, not matching primarypublication. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "ঘটনা তো এত সকাল বিস্মৃতির অতলে",
+          "after": "ঘটনা তো এত সকালে বিস্মৃতির অতলে",
+          "occurrences": 1,
+          "reason": "Restore missing case suffix or correct finite verb vowel only; preserve historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "অপ্রতিদ্বন্দ্বী উপভোগ্য হয়ে উঠে।",
+          "after": "অপ্রতিদ্বন্দ্বী উপভোগ্য হয়ে ওঠে।",
+          "occurrences": 1,
+          "reason": "Restore missing case suffix or correct finite verb vowel only; preserve historical assertions."
+        }
+      ],
+      "unresolved": [
+        "Paragraph15 পুড়বে দুর্বৃত্তরা গড়বে সরকার: owner asked whether পোড়াবে intended; original retained."
+      ]
+    },
+    {
+      "number": 483,
+      "slug": "2017-11-19-shoronarthi-rohingya-kukur",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T15:00:06.563697+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "9f7fd744d2233072e72ac43b28596317784dad9d7464507e776c55354eeb29b7",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all12 stored paragraphs/title/caption/emptyheading in two bounded outputs. Three narrow corrections ওঠে, same familydog ownerconfirmed সামায়্যেল and স্বাক্ষরিত. Preserve all historical legal/animalbiology/medical claims, alleged cruelty, numbers and original quotations including English AtiurRahman statement verbatim. Ownerconfirmed brother মহিউদ্দিন আহমেদ alreadycorrect. Preserve private names নারগাল/সাগরাদ/আদিবা মেহরাজ শ্রাবণী/সোমেন/কালিয়া, no unsupported name substitution. Preserve paragraph0 repeated in10; no structural or factual rewrite. OriginalURL/authorNote absent, exacttitle/byline search unrelated; independent identity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T15:00:07.168Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "শেষ আদর করে নৌকায় উঠে।",
+          "after": "শেষ আদর করে নৌকায় ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or participle spelling only; preserve original assertions."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "‘সামায়্যাল’ নামে এখনও",
+          "after": "‘সামায়্যেল’ নামে এখনও",
+          "occurrences": 1,
+          "reason": "Apply owner-confirmed exact spelling সামায়্যেল to same family dog identified in rescue anecdote."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "একটি সমঝোতা চুক্তিও স্বাক্ষর হয়েছে।",
+          "after": "একটি সমঝোতা চুক্তিও স্বাক্ষরিত হয়েছে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or participle spelling only; preserve original assertions."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 484,
+      "slug": "2017-11-12-hingsro-manush-o-probhubhokto-kukur-2",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T15:00:52.150340+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "f42689a450eb4015212cc55a3461971414cdae1a62590d0b084a359a09d013c4",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all14 stored paragraphs/title/caption/emptyheading in two bounded outputs. Two narrow case corrections কাউকে/শেখ সাদী. Preserve religious quotations and author paraphrases, historical medical/behavioral claims including hormone and allserialkiller assertions without factual repair or current guidance, propernames and privatefamily names, approved brother মহিউদ্দিন আহমেদ, regional fish শৈল, older কাহিনী/উল্লেখিত variants and quoted dialect. Preserve paragraph13 author own factualcorrection and filmnames exactly, no structural rewrite. OriginalURL/authorNote absent, exacttitle/bylinequery noresults; independent primaryidentity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T15:00:52.798Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "কারো জ্বালাতন না করে উচ্ছিষ্ট খেয়ে",
+          "after": "কাউকে জ্বালাতন না করে উচ্ছিষ্ট খেয়ে",
+          "occurrences": 1,
+          "reason": "Correct erroneous grammatical case suffix only; preserve original narrative and names."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "শেখ সাদীর তাঁর কবিতায় উল্লেখ করেছেন",
+          "after": "শেখ সাদী তাঁর কবিতায় উল্লেখ করেছেন",
+          "occurrences": 1,
+          "reason": "Correct erroneous grammatical case suffix only; preserve original narrative and names."
+        }
+      ],
+      "unresolved": []
+    }
+  ],
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 408,
+    "corrected": 355,
+    "reviewedParagraphs": 4164,
+    "remaining": 92,
+    "tracks": {
+      "identity": {
+        "verified": 103,
+        "remaining": 397
+      },
+      "datesAndProvenance": {
+        "verified": 97,
+        "remaining": 403
+      },
+      "sourceAvailability": {
+        "verified": 423,
+        "remaining": 77
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 16,
+    "complete": false
+  },
+  "completionGate": {
+    "passed": false,
+    "reason": "Audit has required work remaining; strict gate retained."
+  },
+  "limitations": [
+    "Full audit remains active and incomplete.",
+    "Column479 জাগরুক versus জাগরণ and column482 পুড়বে versus পোড়াবে await owner clarification; original phrases retained and verified live, excluded from full-review count.",
+    "Independent primary identity/date verification pending where publisherURLs absent; fresh queries no matching primary publication.",
+    "Historical claims, figures, propernames and quotations preserved without informational rewrites. Same-family-dog spelling সামায়্যেল follows explicit owner confirmation.",
+    "16 provenance issues and other owner-dependent questions remain open.",
+    "Search Console indexing and field Core Web Vitals not certified."
+  ]
+}
