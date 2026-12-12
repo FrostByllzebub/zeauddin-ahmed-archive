@@ -11480,5 +11480,108 @@
       "occurrences": 1,
       "reason": "Correct missing vowel or typographic noun/case ending only; preserve quoted words, figures and historical assertions."
     }
+  ],
+  "2018-04-16-kotar-mundupat": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "থাকলেও পরবর্তী সরকারি-বেসরকারি",
+      "after": "থাকলেও পরবর্তীতে সরকারি-বেসরকারি",
+      "occurrences": 1,
+      "reason": "Correct adverbial/converb ending or adjective spelling only; preserve anecdote, quotation meaning and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "শিশুটি দৌড়তে চেয়ারে বসে পড়ল",
+      "after": "শিশুটি দৌড়ে চেয়ারে বসে পড়ল",
+      "occurrences": 1,
+      "reason": "Correct adverbial/converb ending or adjective spelling only; preserve anecdote, quotation meaning and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "উনি একজন শক্ত সামর্থ্য লোক",
+      "after": "উনি একজন শক্তসমর্থ লোক",
+      "occurrences": 1,
+      "reason": "Correct adverbial/converb ending or adjective spelling only; preserve anecdote, quotation meaning and historical assertions."
+    }
+  ],
+  "2018-04-08-kauke-chhad-deya-hbe-na": [
+    {
+      "field": "body.0.paragraphs.11",
+      "before": "অনেক বিশেষজ্ঞ মতো দেখি।",
+      "after": "অনেক বিশেষজ্ঞের মত দেখি।",
+      "occurrences": 1,
+      "reason": "Correct possessive suffix and noun মত spelling only; preserve author assertion."
+    }
+  ],
+  "2018-04-01-sbjatik-chiki-sa": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "চিকিৎসা আয় থেকে জীবনধারণ",
+      "after": "চিকিৎসার আয় থেকে জীবনধারণ",
+      "occurrences": 1,
+      "reason": "Correct missing case suffix only; preserve named clinicians, anecdotes and historical claims."
+    },
+    {
+      "field": "body.0.paragraphs.12",
+      "before": "সঠিক সময় যথাযথ স্বাস্থ্যসেবা",
+      "after": "সঠিক সময়ে যথাযথ স্বাস্থ্যসেবা",
+      "occurrences": 1,
+      "reason": "Correct missing case suffix only; preserve named clinicians, anecdotes and historical claims."
+    }
+  ],
+  "2018-03-25-bharte-kttrpnthider-jyjykar": [
+    {
+      "field": "body.0.paragraphs.10",
+      "before": "ধর্মের লোভনীয় প্রাপ্তি আশ্বাসে",
+      "after": "ধর্মের লোভনীয় প্রাপ্তির আশ্বাসে",
+      "occurrences": 1,
+      "reason": "Restore missing possessive suffix only; preserve historical political assertion."
+    }
+  ],
+  "2018-03-18-day-mukti-snd": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "সোহরাওয়ার্দীর উদ্যানে",
+      "after": "সোহরাওয়ার্দী উদ্যানে",
+      "occurrences": 1,
+      "reason": "Correct erroneous case suffix or duplicated grammatical marker only; preserve meaning and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "মেয়েকে হেনস্তার করার জোশে",
+      "after": "মেয়েকে হেনস্তা করার জোশে",
+      "occurrences": 1,
+      "reason": "Correct erroneous case suffix or duplicated grammatical marker only; preserve meaning and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "কিছু শব্দ উচ্চারণই করাই লজ্জাজনক ছিল",
+      "after": "কিছু শব্দ উচ্চারণ করাই লজ্জাজনক ছিল",
+      "occurrences": 1,
+      "reason": "Correct erroneous case suffix or duplicated grammatical marker only; preserve meaning and historical assertions."
+    }
+  ],
+  "2018-03-11-mrityunjyi-jafr-ikbal": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বহু পুরস্কারের তিনি ভূষিত হয়েছেন",
+      "after": "বহু পুরস্কারে তিনি ভূষিত হয়েছেন",
+      "occurrences": 1,
+      "reason": "Correct case suffix, verb person or finite verb spelling only; preserve original claims and quotations."
+    },
+    {
+      "field": "body.0.paragraphs.12",
+      "before": "বইটি ফয়জুর পড়েছি কি না সন্দেহ",
+      "after": "বইটি ফয়জুর পড়েছে কি না সন্দেহ",
+      "occurrences": 1,
+      "reason": "Correct case suffix, verb person or finite verb spelling only; preserve original claims and quotations."
+    },
+    {
+      "field": "body.0.paragraphs.13",
+      "before": "ধর্ম অবমাননায় ক্ষেপে উঠে।",
+      "after": "ধর্ম অবমাননায় ক্ষেপে ওঠে।",
+      "occurrences": 1,
+      "reason": "Correct case suffix, verb person or finite verb spelling only; preserve original claims and quotations."
+    }
   ]
 }
