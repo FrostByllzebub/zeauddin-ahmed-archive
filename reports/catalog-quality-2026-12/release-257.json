@@ -1,0 +1,131 @@
+{
+  "version": 257,
+  "verifiedAt": "2026-12-12T16:19:33.201852+00:00",
+  "sourceCommit": "75771c350ffd37354bdadc006a9f0c62a5220fc6",
+  "githubCommit": "76234588ffb022164eafbfcb782a153a0282c02a",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_d8c17e25a8d48191b3894cc4fff1fdc4",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_000000008af881f59a4f66e8a876d1fb",
+    "content_hash": "sha256:46fb4d62925403d86bce555172162a26f568bd0822c0e1986c0040f671945eec",
+    "size_bytes": 177285120,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d73a94a008191a27e1becd46018e9",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_d8c17e25a8d48191b3894cc4fff1fdc4",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T16:17:59.408861+00:00"
+  },
+  "archiveHashScope": "Native normalized TAR hash; local gzip hash recorded separately.",
+  "localGzipSha256": "b10cec88adb9c925f94fdc1e3e2f2a292c52a17264d1581c9d942efe80127be6",
+  "localGzipBytes": 129136340,
+  "tests": {
+    "passed": 67,
+    "failed": 0
+  },
+  "regressionEvidence": {
+    "beforeLog": ".sites-runtime/section-before-257.log",
+    "beforeResult": "New section regression failed against prior implementation: undefined instead of verified category অন্যান্য.",
+    "afterLog": ".sites-runtime/build-257.log",
+    "afterResult": "67 tests passed; all500 article head/schema section checks passed as part of505 canonical route rendered gate."
+  },
+  "githubValidation": {
+    "runId": 48996524966,
+    "headSha": "76234588ffb022164eafbfcb782a153a0282c02a",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "resolvedTechnicalObservation": {
+    "previousRecord": "release-256.json",
+    "field": "knownTechnicalObservation",
+    "status": "resolved",
+    "implementation": "Article schema now includes articleSection. Explicit React meta property is hoisted to head, replacing the serializer-ignored OpenGraph section field. Build/live gates reject absent, duplicated or mismatched category and misplaced tags."
+  },
+  "liveSeoEvidence": {
+    "checkpoint": "live-checkpoint-257.json",
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "newChecksPassed": {
+      "structuredSection": 500,
+      "ogSection": 500,
+      "sectionInHead": 500
+    }
+  },
+  "smoke": {
+    "passed": true,
+    "scope": "All500 routes/images, revision agreement, headers, Bengali search, feed and anonymous private-endpoint denial."
+  },
+  "unchangedCatalogEvidence": {
+    "records": 500,
+    "paragraphs": 5297,
+    "beforeAndAfterCanonicalJsonSha256": "4c1e46813a7ba8ca7d0601aa84d491b64f2314061eb31166380958958677fa62",
+    "scope": "All complete catalog values identical before/after, including text, dates, titles, sections, source URLs and backend notes."
+  },
+  "sectionInventory": {
+    "মতামত": 472,
+    "উপসম্পাদকীয়": 10,
+    "উপ সম্পাদকীয়": 1,
+    "জীবনযাপন": 1,
+    "অপ্রকাশিত লেখা": 1,
+    "মুক্তবচন": 2,
+    "দেশ ও রাজনীতি": 2,
+    "অন্যান্য": 1,
+    "ভাবনা": 10
+  },
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 421,
+    "corrected": 368,
+    "reviewedParagraphs": 4407,
+    "remaining": 79,
+    "tracks": {
+      "identity": {
+        "verified": 130,
+        "remaining": 370
+      },
+      "datesAndProvenance": {
+        "verified": 124,
+        "remaining": 376
+      },
+      "sourceAvailability": {
+        "verified": 500,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 16,
+    "complete": false
+  },
+  "completionGate": {
+    "passed": false,
+    "reason": "Full audit has required work remaining; strict gate retained."
+  },
+  "buildEvidence": {
+    "log": ".sites-runtime/build-257.log",
+    "canonicalRenderedRoutes": 505,
+    "protectedDocuments": 510
+  },
+  "standardsReference": "https://schema.org/articleSection",
+  "limitations": [
+    "Full audit remains active and incomplete.",
+    "SEO section values match current catalog; publisher classification provenance is not independently certified for all500.",
+    "79 wording questions and16 provenance issues remain unresolved; identity/date work remains open.",
+    "Search Console indexing and field Core Web Vitals not certified."
+  ]
+}
