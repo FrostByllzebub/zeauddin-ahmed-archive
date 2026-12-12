@@ -1,0 +1,392 @@
+{
+  "version": 232,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2020-04-06-mrite-chahi-na-ami-sundr-bhubne": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "মানুষের কল্যাণে কিছুর আবিষ্কার",
+        "after": "মানুষের কল্যাণে কিছু আবিষ্কার",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/adjective/finite verb spelling only; preserve full quotations and all historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "শিশু-কিশোর মনে আনন্দে",
+        "after": "শিশু-কিশোর মনের আনন্দে",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/adjective/finite verb spelling only; preserve full quotations and all historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "আবার শক্ত-সামর্থ্য হয়ে",
+        "after": "আবার শক্ত-সমর্থ হয়ে",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/adjective/finite verb spelling only; preserve full quotations and all historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "হয়ে বেঁচে উঠে।",
+        "after": "হয়ে বেঁচে ওঠে।",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/adjective/finite verb spelling only; preserve full quotations and all historical assertions."
+      }
+    ],
+    "2020-03-29-kronabhairaser-kbirajgn": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "রোগ নিরাময়ের নির্দেশন হাদিসে",
+        "after": "রোগ নিরাময়ের নির্দেশনা হাদিসে",
+        "occurrences": 1,
+        "reason": "Correct unambiguous verb/noun vowel spelling only; preserve quotations, names and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "ঈমান ধ্বংস হয় যাবে",
+        "after": "ঈমান ধ্বংস হয়ে যাবে",
+        "occurrences": 1,
+        "reason": "Correct unambiguous verb/noun vowel spelling only; preserve quotations, names and historical assertions."
+      }
+    ],
+    "2020-03-22-mujibbrsh": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "পরিচিত হয়ে উঠেন।",
+        "after": "পরিচিত হয়ে ওঠেন।",
+        "occurrences": 1,
+        "reason": "Correct unambiguous verb/noun vowel spelling only; preserve quotations, names and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "কাজ করা কঠিন হয়ে উঠে।",
+        "after": "কাজ করা কঠিন হয়ে ওঠে।",
+        "occurrences": 1,
+        "reason": "Correct unambiguous verb/noun vowel spelling only; preserve quotations, names and historical assertions."
+      }
+    ],
+    "2020-03-15-kronay-bishbayn-bipryst": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "মানুষের হাতে মুঠোয়।",
+        "after": "মানুষের হাতের মুঠোয়।",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/converb spelling only; preserve quotations, names, meaning and all historical assertions."
+      }
+    ],
+    "2020-03-08-dillir-shahinbag": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "গড়াতে গড়াতে ইসরাইল এসে",
+        "after": "গড়াতে গড়াতে ইসরাইলে এসে",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/converb spelling only; preserve quotations, names, meaning and all historical assertions."
+      }
+    ],
+    "2020-03-01-asusth-rajnitir-bikar": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "প্রেসিডেন্ট চেয়ারে বসেই",
+        "after": "প্রেসিডেন্টের চেয়ারে বসেই",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/converb spelling only; preserve quotations, names, meaning and all historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "ঢাকা বাইরে নেতাদের",
+        "after": "ঢাকার বাইরে নেতাদের",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/converb spelling only; preserve quotations, names, meaning and all historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "একটি ছবি তোলে পরিবার",
+        "after": "একটি ছবি তুলে পরিবার",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/converb spelling only; preserve quotations, names, meaning and all historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "চিকিৎসার জন্য ভারত যাওয়া",
+        "after": "চিকিৎসার জন্য ভারতে যাওয়া",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/converb spelling only; preserve quotations, names, meaning and all historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "বিল ক্লিনটনকে সাহসের সাথে",
+        "after": "বিল ক্লিনটন সাহসের সাথে",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/converb spelling only; preserve quotations, names, meaning and all historical assertions."
+      }
+    ]
+  },
+  "correctedOccurrences": 15,
+  "verifiedFullLiveParagraphs": 13,
+  "preservedTextVerification": [
+    {
+      "slug": "2020-03-22-mujibbrsh",
+      "fields": [
+        "body.0.paragraphs.0",
+        "body.0.paragraphs.7"
+      ],
+      "ownerNames": [
+        "মহিউদ্দিন আহমেদ",
+        "খোন্দকার হাবিবুর রহমান"
+      ],
+      "allUnchangedFullParagraphsVerified": true
+    },
+    {
+      "slug": "2020-04-06-mrite-chahi-na-ami-sundr-bhubne",
+      "fields": [
+        "body.0.paragraphs.7",
+        "body.0.paragraphs.8",
+        "body.0.paragraphs.9",
+        "body.0.paragraphs.10"
+      ],
+      "ownerNames": [],
+      "allUnchangedFullParagraphsVerified": true
+    }
+  ],
+  "liveSeoEvidence": "live-checkpoint-232.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 307,
+    "corrected": 260,
+    "reviewedParagraphs": 2770,
+    "remaining": 193,
+    "tracks": {
+      "identity": {
+        "verified": 102,
+        "remaining": 398
+      },
+      "datesAndProvenance": {
+        "verified": 96,
+        "remaining": 404
+      },
+      "sourceAvailability": {
+        "verified": 303,
+        "remaining": 197
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 10,
+    "complete": false
+  },
+  "sourceCommit": "db829be77894b17d8737accdec1e81d6b44ff99c",
+  "githubCommit": "13cef3d2d4de1970f88bfe6450ab4e5677b1b4d5",
+  "deploymentId": "appgdep_6b1d340676c48191a7917dcd3b296596",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "70ea49122baed781cd9fd78206d83ba6d7e5bd456984d7ef6da8653860c1cd51",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T11:48:36.070026+00:00",
+  "archive": {
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_3a25ea59612c8191803049a3c66fc2eb",
+    "sha256": "1d470e6efa2478cd1769a1cfffc8aba76c63ea94f33eb98159f420c95dd6a508",
+    "sizeBytes": 177059840,
+    "files": 1338,
+    "hashScope": "Normalized tar archive returned by save_site_version; distinct from local gzip bytes.",
+    "localGzipSha256": "8c409296edf30af3332a8a4d80d4f5341cfb867b010ac41bcbcb1345e1779f34",
+    "localGzipSizeBytes": 129077750
+  },
+  "smoke": "500 article routes/images, exact revision, document security headers, Bengali search, feed and anonymous private endpoint denial passed.15guarded rules verified in13full changed live paragraphs, old full paragraphs absent. Six unchanged full live paragraphs independently verified:361paragraphs0and7including owner-confirmed মহিউদ্দিন আহমেদ/খোন্দকার হাবিবুর রহমান,359verseparagraphs7–10.",
+  "validationHistory": "Scope assertions verified exactly six new correction sets and ledger rows359–364; all prior entries unchanged. Actual saved full359read imported only after all current paragraph/title/caption/heading hashes matched. Full66-test build,types,505canonical/adminroutes and510document protections passed;Worker gzip9.07MiB. Single saved version232and single deployment succeeded. Exact GitHub code-head CI success. All500liveSEO passed, no sitemap omission. Strict completion gate rejects unfinished work. Actual next365full13paragraph read and366full9paragraph read saved ignored only, neither applied nor counted; owner asked whether366duplicate paragraph may be removed, no deletion made.",
+  "provenance": "359full11paragraphs,four narrow case/adjective/finite corrections কিছু/মনের/শক্ত-সমর্থ/ওঠে.360full8,two missing vowel endings নির্দেশনা/হয়ে.361full9,two finite ওঠেন/ওঠে; owner family/classmate names retained.362full6,one genitive হাতের.363full7,one locative ইসরাইলে.364full11,five case/converb corrections প্রেসিডেন্টের/ঢাকার/তুলে/ভারতে/ক্লিনটন. Six completed reviews add52paragraphs reaching307/500and2770paragraphs,260corrected/47nochange. All direct quotes/dialect/poetic verse, proper names and historical assertions/figures/dates retained; no factual or current health/legal/financial advice edits. Original publisherURLs absent and fresh title queries absent/unrelated, recorded source checks303with limitations; identity102/date96unchanged.56owner-pending text reviews and10provenance issues remain open; completefalse.",
+  "articleReviewEvidence": [
+    {
+      "number": 359,
+      "slug": "2020-04-06-mrite-chahi-na-ami-sundr-bhubne",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "dictionaryEvidence": [
+        {
+          "url": "https://accessibledictionary.gov.bd/bengali-to-bengali.php?q=%E0%A6%9C%E0%A7%8B%E0%A6%9F%E0%A6%BE",
+          "scope": "Dictionary uses যোগসাজস under জোটাজোট; retain author variant."
+        },
+        {
+          "url": "https://accessibledictionary.gov.bd/inc/inc_bn_bn.php?alp=%E0%A6%B6&page=2",
+          "scope": "শক্ত adjective equated with সমর্থ; সামর্থ্য is noun ability. Correct adjective combination শক্ত-সমর্থ."
+        }
+      ],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:39:36.101035+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T11:38:20.340150+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0eba1d1dd41e1b62b735c6ed502397a956599bbdefe4684c299b46cee55a5b15",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full eleven stored paragraphs plus title/caption/empty heading actually read in three bounded outputs during231packaging/verification. Four narrow spelling candidates কিছু আবিষ্কার, মনের আনন্দে, শক্ত-সমর্থ, বেঁচে ওঠে. Preserve full Rabindranath title and direct quotes including poetic তুঁহুঁ and four separate verseparagraphs7–10; do not fact-correct claimed poem timing. Preserve all colloquial spouse/cleric utterances and all private/public proper names. Keep dictionary-attested যোগসাজস, older চারিদিকে/চাকুরী/গাড়ী/বৃটেন/মেহেরবানী and cultural নারিকেলের forms if present; no stylistic modernization. Historical pandemic/death-count/clinical/religious/military/political/geological/animal anecdotes, all figures/date/temporal statements unchanged, not current medical guidance. Fresh exact-title/byline query did not recover matching primary publication, originalURL absent.6Aprildate retained based earlier author-report note, not newly independently verified.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T11:39:36.633Z"
+      }
+    },
+    {
+      "number": 360,
+      "slug": "2020-03-29-kronabhairaser-kbirajgn",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:40:45.052897+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T11:40:44.872868+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "d5cc09370b9920f33b6ff6a5c1cda220158c76dae93f268e380ec96c428f49f7",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full eight stored paragraphs plus title/caption/empty heading actually read in three bounded outputs. Correct two missing vowel endings নির্দেশনা and হয়ে only. Preserve all direct scripture quotes, hadith/surah references, cleric/private names, reported home remedies and clinical/virology/pandemic assertions, all political/religious rhetoric and dated quantities without validation or current health guidance. Preserve paragraph4ending ফেব্রুয়ারি continuing5দুই মাস and6ending কোন ধর্মই continuing7সামাজিক দায়বদ্ধতা. Keep ধর্না/নবীজী/শরীফ/আযাব and author foreign-name variants; no blanket modernization. OriginalURL absent, fresh exact-title/byline query returned no results; retain29March2020without independent primary identity/date certification.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T11:40:45.567Z"
+      }
+    },
+    {
+      "number": 361,
+      "slug": "2020-03-22-mujibbrsh",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:40:45.861892+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T11:40:44.873791+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "05081c53c2af7c3c21aa09e002849da6465b3aecbd0097bf25b5d2ad3f71f896",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full nine stored paragraphs plus title/caption/empty heading actually read in three bounded outputs. Two finite verb spelling corrections ওঠেন/ওঠে only. Preserve owner-confirmed brother মহিউদ্দিন আহমেদ and classmate খোন্দকার হাবিবুর রহমান; all names/place transliterations/private reminiscences/direct father quote and dates/statistics/historical/political/economic assertions unchanged. In particular no factual correction of আয়ু শতাংশ or comparative claim; out of spelling/punctuation scope. Preserve paragraph5single-sentence and all original boundaries, old চারিদিকে/তিয়াত্তর/নিরহংকারী and rhetorical অজনপ্রিয়. Fresh exact-title/byline/date query did not recover attributable matching primary publication, originalURL absent;21Marchshare/22Marchcaption not independent online date proof.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T11:40:46.377Z"
+      }
+    },
+    {
+      "number": 362,
+      "slug": "2020-03-15-kronay-bishbayn-bipryst",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:42:21.874655+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T11:42:21.683246+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "001edcfeb1ecd810f83483323539645e63d9ee713f805fe44996f1df2e89f833",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full six paragraphs plus title/caption/empty heading actually read in two bounded outputs. Correct only genitive হাতের মুঠোয়. Preserve implicit narrator জানাতাম in childhood account rather than change who acted; all direct spouse/cleric quotations and indirect dream claims unchanged. Preserve all historical pandemic/clinical/trade/economic/political/religious assertions and statistics, names and numbers; no factual or medical updates. Keep উপোস/বন্দী/পূর্বাভাস করেছে and author language, no style rewrite. SourceURL absent, fresh exact-title/byline query yielded unrelated reports, not matching column.15March2020retained without independently certifying primary publication.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T11:42:22.379Z"
+      }
+    },
+    {
+      "number": 363,
+      "slug": "2020-03-08-dillir-shahinbag",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:42:22.660049+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T11:42:21.684410+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "11d6253a7afb6483d892131435ab254d4a5c5185a6ebd616b44b2d1d0543a182",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full seven paragraphs plus title/caption/empty heading actually read in three bounded outputs, with paragraph1 separately reread after initial truncated output. Correct only locative ইসরাইলে. Preserve all direct slogans/quotes, final Humayun Azad passage, all names/private family history and historical legal/NRC/citizenship/political/religious/allegation assertions and figures. Keep শাহীনবাগ/শাহিনবাগ and হুমায়ুন আজাদ as author proper-name variants, no inference from different author হুমায়ূন আহমেদ. No legal factual corrections or current immigration advice. SourceURL absent, fresh exact-title/byline query returned unrelated results rather than attributable primary;8Marchdate retained unverified.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T11:42:23.137Z"
+      }
+    },
+    {
+      "number": 364,
+      "slug": "2020-03-01-asusth-rajnitir-bikar",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:42:23.411862+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T11:42:21.685123+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "c85afa977005e46d3faa9653318a4acd461273cc1ff2cafbf9a83d56f5746d7b",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full eleven stored paragraphs plus title/caption/empty heading actually read in three bounded outputs. Correct five narrow case/converb endings প্রেসিডেন্টের/ঢাকার/তুলে/ভারতে/ক্লিনটন. Preserve owner-confirmed মহিউদ্দিন আহমেদ, distinct politician খন্দকার মোশাররফ হোসেন and all other names; no global খোন্দকার substitution. Preserve paragraph0ending বিকারগ্রস্ত continuing1লোক,5সংশ্লিষ্ট সংগঠনের continuing6সাধারণ সম্পাদক,7মর্মে continuing8বিএনপি. All reported sexual/political/legal/historical/financial allegations and figures remain unchanged, not legal or factual assessment. Keep rhetorical phrase উপলব্ধি থেকে নিয়ে and metaphors rather than rewrite for style; older অবসায়ন/ভাগীদার/বেআইনী/কাহিনী/পীরিতি retained. Fresh exact-title/byline search unrelated, no originalURL,1Marchdate retained without independent primary verification.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T11:42:23.910Z"
+      }
+    }
+  ],
+  "reviewStatusCounts": {
+    "reviewed-no-change": 47,
+    "reviewed-corrected": 260,
+    "needs-owner-confirmation": 56,
+    "pending": 138
+  },
+  "warnings": [
+    "Full proofreading, independent primary identity/date verification and ten provenance issues remain incomplete. Search Console and field performance not certified."
+  ],
+  "githubValidation": {
+    "runId": 48970379826,
+    "conclusion": "success",
+    "headSha": "13cef3d2d4de1970f88bfe6450ab4e5677b1b4d5",
+    "status": "completed"
+  }
+}
