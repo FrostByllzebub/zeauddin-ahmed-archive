@@ -1,0 +1,247 @@
+{
+  "version": 220,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2021-08-01-prdhanmntrir-ashryn-prklp": [
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "কর্মহীন মানুষেরা শহরে পাড়ি দেওয়ার",
+        "after": "কর্মহীন মানুষের শহরে পাড়ি দেওয়ার",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or genitive ending in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "রাজনীতিবিদদের চেয়ে বরং বেশী",
+        "after": "রাজনীতিবিদদের চেয়ে বরং বেশি",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or genitive ending in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "প্রকল্পে খুব বেশী দুর্নীতি",
+        "after": "প্রকল্পে খুব বেশি দুর্নীতি",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or genitive ending in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "বালি বেশী ব্যবহার",
+        "after": "বালি বেশি ব্যবহার",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or genitive ending in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "যারপরনাই খুশী হয়েছে",
+        "after": "যারপরনাই খুশি হয়েছে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or genitive ending in narrow context; preserve author meaning, quotations, names and factual claims."
+      }
+    ],
+    "2021-07-25-jntar-bikshobhe-ashant-kiuba": [
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "নৌঘাঁটি গড়ে তুলেছ;",
+        "after": "নৌঘাঁটি গড়ে তুলেছে;",
+        "occurrences": 1,
+        "reason": "Correct truncated তুলেছে verb or short-vowel দাবি spelling in narrow context; preserve meaning, names, quotations and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "কিউবা দাবী করেছে",
+        "after": "কিউবা দাবি করেছে",
+        "occurrences": 1,
+        "reason": "Correct truncated তুলেছে verb or short-vowel দাবি spelling in narrow context; preserve meaning, names, quotations and factual claims."
+      }
+    ],
+    "2021-07-18-durghtnar-pr-schetnta-briddhi-pay": [],
+    "2021-07-11-lkdaun-na-shatdaun": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "অস্থির হয়ে উঠে বলে",
+        "after": "অস্থির হয়ে ওঠে বলে",
+        "occurrences": 1,
+        "reason": "Correct finite/infinitive vowel, emphatic যখনই, দাবি/বেশিক্ষণ/রিকশা spelling, or the mistyped adjective সমর্থ; preserve historical claims and original wording otherwise."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "সরকার যখনি তাদের",
+        "after": "সরকার যখনই তাদের",
+        "occurrences": 1,
+        "reason": "Correct finite/infinitive vowel, emphatic যখনই, দাবি/বেশিক্ষণ/রিকশা spelling, or the mistyped adjective সমর্থ; preserve historical claims and original wording otherwise."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "মানবতা জেগে উঠে,",
+        "after": "মানবতা জেগে ওঠে,",
+        "occurrences": 1,
+        "reason": "Correct finite/infinitive vowel, emphatic যখনই, দাবি/বেশিক্ষণ/রিকশা spelling, or the mistyped adjective সমর্থ; preserve historical claims and original wording otherwise."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "তাদের দাবী হচ্ছে",
+        "after": "তাদের দাবি হচ্ছে",
+        "occurrences": 1,
+        "reason": "Correct finite/infinitive vowel, emphatic যখনই, দাবি/বেশিক্ষণ/রিকশা spelling, or the mistyped adjective সমর্থ; preserve historical claims and original wording otherwise."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "শক্ত, সামর্থ্য কিছু লোক",
+        "after": "শক্ত, সমর্থ কিছু লোক",
+        "occurrences": 1,
+        "reason": "Correct finite/infinitive vowel, emphatic যখনই, দাবি/বেশিক্ষণ/রিকশা spelling, or the mistyped adjective সমর্থ; preserve historical claims and original wording otherwise."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "বেশীক্ষণ",
+        "after": "বেশিক্ষণ",
+        "occurrences": 1,
+        "reason": "Correct finite/infinitive vowel, emphatic যখনই, দাবি/বেশিক্ষণ/রিকশা spelling, or the mistyped adjective সমর্থ; preserve historical claims and original wording otherwise."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "রিক্সা বা ভ্যান",
+        "after": "রিকশা বা ভ্যান",
+        "occurrences": 1,
+        "reason": "Correct finite/infinitive vowel, emphatic যখনই, দাবি/বেশিক্ষণ/রিকশা spelling, or the mistyped adjective সমর্থ; preserve historical claims and original wording otherwise."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "রিক্সা-ভ্যান চালকদের",
+        "after": "রিকশা-ভ্যান চালকদের",
+        "occurrences": 1,
+        "reason": "Correct finite/infinitive vowel, emphatic যখনই, দাবি/বেশিক্ষণ/রিকশা spelling, or the mistyped adjective সমর্থ; preserve historical claims and original wording otherwise."
+      }
+    ],
+    "2021-07-04-dhaka-bishbbidyaly-rbindrnath-ebng-birodhitar-kahini": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "সাথে বেশী থাকায়",
+        "after": "সাথে বেশি থাকায়",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, infinitive ওঠায়, or missing locative/genitive inflection in narrow context; preserve names, book/song titles, historical assertions and quotations."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "জনপ্রিয় হয়ে উঠায়",
+        "after": "জনপ্রিয় হয়ে ওঠায়",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, infinitive ওঠায়, or missing locative/genitive inflection in narrow context; preserve names, book/song titles, historical assertions and quotations."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "আলী নিয়ামতের একটি লেখাও",
+        "after": "আলী নিয়ামতের একটি লেখায়ও",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, infinitive ওঠায়, or missing locative/genitive inflection in narrow context; preserve names, book/song titles, historical assertions and quotations."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "তাঁর বিলেত যাওয়া কর্মসূচী",
+        "after": "তাঁর বিলেত যাওয়ার কর্মসূচি",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, infinitive ওঠায়, or missing locative/genitive inflection in narrow context; preserve names, book/song titles, historical assertions and quotations."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠাতাদের",
+        "after": "ঢাকা বিশ্ববিদ্যালয়ের প্রতিষ্ঠাতাদের",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, infinitive ওঠায়, or missing locative/genitive inflection in narrow context; preserve names, book/song titles, historical assertions and quotations."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "সবচেয়ে বেশী দৃষ্টিকটু",
+        "after": "সবচেয়ে বেশি দৃষ্টিকটু",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, infinitive ওঠায়, or missing locative/genitive inflection in narrow context; preserve names, book/song titles, historical assertions and quotations."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "প্রতিষ্ঠার দাবী",
+        "after": "প্রতিষ্ঠার দাবি",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, infinitive ওঠায়, or missing locative/genitive inflection in narrow context; preserve names, book/song titles, historical assertions and quotations."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 2,
+        "reason": "Correct short-vowel spelling, infinitive ওঠায়, or missing locative/genitive inflection in narrow context; preserve names, book/song titles, historical assertions and quotations."
+      }
+    ]
+  },
+  "correctedOccurrences": 24,
+  "verifiedFullLiveParagraphs": 16,
+  "verifiedUnchangedArticle": {
+    "slug": "2021-07-18-durghtnar-pr-schetnta-briddhi-pay",
+    "paragraphs": 12,
+    "allUnchangedParagraphsPresent": true,
+    "verifiedAt": "2026-12-12T09:22:35.157913+00:00"
+  },
+  "liveSeoEvidence": "live-checkpoint-220.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 245,
+    "corrected": 200,
+    "reviewedParagraphs": 2187,
+    "remaining": 255,
+    "tracks": {
+      "identity": {
+        "verified": 97,
+        "remaining": 403
+      },
+      "datesAndProvenance": {
+        "verified": 94,
+        "remaining": 406
+      },
+      "sourceAvailability": {
+        "verified": 231,
+        "remaining": 269
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 7,
+    "complete": false
+  },
+  "sourceCommit": "01d3de9d3f58324b6b96b5a667e7513b887b3f37",
+  "githubCommit": "e46106f293296c434b65113afa22a24284eebb77",
+  "deploymentId": "appgdep_6b1d122941a48191a7f9276153b25195",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "2d27d9435851f2e913d1f17caa6fe920d81cffff2e53eb6b4182439901518cfc",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T09:23:11.092447+00:00",
+  "githubValidation": {
+    "runId": 48957117601,
+    "conclusion": "success"
+  },
+  "archive": {
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_8f138cd7c92c819198c2ee070d2c4b9e",
+    "sha256": "0954228bdfe9ef8aa68cc20a44ec169db5b5e94ee2a191571cc442af6e205137",
+    "sizeBytes": 176947200,
+    "files": 1338
+  },
+  "smoke": "All 500 routes/images, exact catalog revision, security headers, Bengali search, feed and anonymous private endpoint denial passed. Twenty-three exact rules / twenty-four replacement occurrences verified in sixteen full changed live paragraphs; original paragraphs absent. All twelve unchanged stored paragraphs of column290 independently matched live. Only paragraph-boundary whitespace trimmed.",
+  "validationHistory": "Pre-build scope assertions confirmed five reviewed ledger rows, four correction sets and one new provenance reconciliation; every earlier row/edit/reconciliation unchanged. Full66-test build and all production gates exited0. Single save/deployment succeeded. Exact GitHub code-head CI passed. All500 live SEO pages passed with no sitemap omissions. Strict completion gate still rejects unfinished work; no requirement weakened. Full-read ignored notes for293 are saved for the next batch and not applied to this release.",
+  "provenance": "Column288 full12-paragraph read imported from saved actual review only after every paragraph hash matched: five corrections to noun case, বেশি and খুশি. Column289 full12: তুলেছে and দাবি. Column290 full12 reviewed unchanged; dictionary-attested বাড়ী গাড়ী নক্সা preserved, as were the author’s ironic inspection assertions. Column291 all12 read; eight guarded rules correct finite ওঠে (twice), যখনই, দাবি, সমর্থ, বেশিক্ষণ and রিকশা (twice). Possible missing যে remains unchanged pending owner; row remains partial. Government dictionary attests সবজি/সবজী and টুকরি, so those were preserved. Column292 full13: eight rules/nine occurrences correct vowels and locative/genitive inflections; combined বিলেত যাওয়া কর্মসূচী to বিলেত যাওয়ার কর্মসূচি addresses both case and vowel. Full same-author secondary repost at https://manikganj.ssbd24.com/2021/07/0239.html read through closing bio, reordered title and displayed 4July2021 08:05AM recorded, timezone unknown. Direct HTTP200 and decoded content markers confirmed. Secondary corroborates identity but does not independently establish the primary Sangbad online date. Guarded current provenance note added while keeping primary date/publisher/URL and frozen intake unchanged. All quotes, names, numeric/historical/legal/clinical/economic claims and original bio/contact retained except the explicitly recorded spelling/inflection changes. Technical audit is complete on500 articles but the full editorial/provenance goal remains incomplete.",
+  "reviewStatusCounts": {
+    "needs-owner-confirmation": 46,
+    "pending": 209,
+    "reviewed-corrected": 200,
+    "reviewed-no-change": 45
+  },
+  "warnings": [
+    "Pre-existing middleware deprecation and TypeScript experimental warnings did not fail build. Existing action runtime metadata warning does not change the exact-head successful validation."
+  ]
+}
