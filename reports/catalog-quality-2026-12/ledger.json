@@ -57619,7 +57619,7 @@
       "baselineTextSha256": "bb7f04541fb5deea0d6e414cb4909385ba9533565d5b5943461d5ceb93f63064",
       "paragraphCount": 26,
       "identity": "verified",
-      "datesAndProvenance": "pending",
+      "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -57785,7 +57785,8 @@
         "onlineDate": "2017-09-10",
         "publisherDateLabel": "| ঢাকা , রবিবার, ১০ সেপ্টেম্বর ২০১৭",
         "printedEditionDate": null,
-        "notes": "Actual historical publisher article day10September2017 agrees with catalog. Header byline differs, so combined date/provenance track stays pending owner clarification despite verified day. Capture timestamp excluded; no separate print day inferred."
+        "notes": "Independent primary publisher article date agrees with catalog. Owner instructed archive author to omit বিটু; canonical জিয়াউদ্দীন আহমেদ already displayed and verified live in sidebar and structured metadata. Historical publisher byline retained without guessing reason. No print day inferred.",
+        "ownerBylineResolution": "owner-byline-resolution-057.json"
       },
       "archivedSourceEvidence": {
         "checkedAt": "2026-12-12T18:20:06.285959+00:00",
@@ -57799,11 +57800,19 @@
       "provenanceIssues": [
         {
           "id": "publisher-byline-491",
-          "status": "open",
+          "status": "resolved",
           "owner": "site owner",
           "question": "Publisher header says জিয়াউদ্দিন বিটু while footer institutional biography/email and full26 main paragraphs match জিয়াউদ্দীন আহমেদ. Was বিটু an author name or publisher byline error?",
           "checkpoint": "archived-publisher-verification-054.json",
-          "catalogAuthorPreserved": "জিয়াউদ্দীন আহমেদ"
+          "catalogAuthorPreserved": "জিয়াউদ্দীন আহমেদ",
+          "resolution": {
+            "recordedAt": "2026-12-12T18:22:59.584333+00:00",
+            "ownerInstruction": "get rid of বিটু",
+            "annotationId": "11ee4089-276c-4ca4-9204-bd4e78b66dac",
+            "scope": "Use জিয়াউদ্দীন আহমেদ in archive author display; applies to the linked repeated byline discrepancy in493. Does not certify why publisher used বিটু or change publisher evidence.",
+            "canonicalAuthor": "জিয়াউদ্দীন আহমেদ"
+          },
+          "resolutionCheckpoint": "owner-byline-resolution-057.json"
         }
       ]
     },
@@ -57959,7 +57968,7 @@
       "baselineTextSha256": "71dafd0c9950c046210560844db71e7125cad51911f9af12338bfe153995d075",
       "paragraphCount": 16,
       "identity": "verified",
-      "datesAndProvenance": "pending",
+      "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -58092,7 +58101,8 @@
         "onlineDate": "2017-08-27",
         "publisherDateLabel": "| ঢাকা , রোববার, ২৭ আগস্ট ২০১৭",
         "printedEditionDate": null,
-        "notes": "Actual publisher article day27August2017 agrees with catalog; archive capture2020 excluded. Combined date/provenance track remains pending byline clarification; no dated manuscript framing asserted."
+        "notes": "Independent primary publisher article date agrees with catalog. Owner instructed archive author to omit বিটু; canonical জিয়াউদ্দীন আহমেদ already displayed and verified live in sidebar and structured metadata. Historical publisher byline retained without guessing reason. No print day inferred.",
+        "ownerBylineResolution": "owner-byline-resolution-057.json"
       },
       "archivedSourceEvidence": {
         "checkedAt": "2026-12-12T18:21:31.140249+00:00",
@@ -58106,12 +58116,20 @@
       "provenanceIssues": [
         {
           "id": "publisher-byline-493",
-          "status": "open",
+          "status": "resolved",
           "owner": "site owner",
           "question": "Publisher header reads জিয়াউদ্দীন বিটু, while full16 main paragraphs and specific institutional biography/email match catalog author. Same clarification as P-491-1; do not ask duplicate question.",
           "relatedDecision": "P-491-1",
           "checkpoint": "archived-publisher-verification-055.json",
-          "catalogAuthorPreserved": "জিয়াউদ্দীন আহমেদ"
+          "catalogAuthorPreserved": "জিয়াউদ্দীন আহমেদ",
+          "resolution": {
+            "recordedAt": "2026-12-12T18:22:59.584333+00:00",
+            "ownerInstruction": "get rid of বিটু",
+            "annotationId": "11ee4089-276c-4ca4-9204-bd4e78b66dac",
+            "scope": "Use জিয়াউদ্দীন আহমেদ in archive author display; applies to the linked repeated byline discrepancy in493. Does not certify why publisher used বিটু or change publisher evidence.",
+            "canonicalAuthor": "জিয়াউদ্দীন আহমেদ"
+          },
+          "resolutionCheckpoint": "owner-byline-resolution-057.json"
         }
       ]
     },
