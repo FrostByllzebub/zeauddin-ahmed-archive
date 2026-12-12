@@ -1968,6 +1968,69 @@
         },
         "reviewedAt": "2026-12-12T19:41:15.103039+00:00"
       }
+    },
+    "2024-10-19-kon-pothe-jamayater-rajniti": {
+      "before": {
+        "authorNote": "Facebook verification is pending because the profile-search session is temporarily rate-limited. Exact-title web searches for ‘কোন পথে জামায়াতের রাজনীতি’ and the author name returned unrelated pages and no safely attributable newspaper article; no original URL was inferred.",
+        "publishedAt": "2024-10-19",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Historical primary Sangbad matching edition recovered: https://sangbad.net.bd/opinion/post-editorial/2024/127577/; archive https://web.archive.org/web/20241214224401/https://sangbad.net.bd/opinion/post-editorial/2024/127577/. Title/byline and all corresponding text verified; publisher19October2024 matches manuscript/catalog. Manuscript additional clauses and all original assertions retained; no factual rewriting. Separate printed day unknown. Earlier unresolved search note remains in audit history."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-12T19:50:51.164697+00:00",
+          "number": 109,
+          "slug": "2024-10-19-kon-pothe-jamayater-rajniti",
+          "catalogTitle": "কোন পথে জামায়াতের রাজনীতি?",
+          "publisherTitle": "কোন পথে জামায়াতের রাজনীতি?",
+          "publisherByline": "জিয়াউদ্দীন আহমেদ",
+          "originalPublisherUrl": "https://sangbad.net.bd/opinion/post-editorial/2024/127577/",
+          "archivedUrl": "https://web.archive.org/web/20241214224401id_/https://sangbad.net.bd/opinion/post-editorial/2024/127577/",
+          "archiveTimestamp": "20241214224401",
+          "htmlSha256": "aa15996c1313e9f6e2d547589735fe1cd2d3e11ef1024f48f4b177745cd7276d",
+          "publisherDateLabel": "শনিবার, ১৯ অক্টোবর ২০২৪",
+          "publisherDate": "2024-10-19",
+          "catalogDate": "2024-10-19",
+          "catalogParagraphs": 7,
+          "publisherParagraphs": 11,
+          "catalogParagraphSha256": [
+            "237ca5fab38b45b15d7a86ac84cb221ac24b42b913ce7ccd29af00c2e7f5e53e",
+            "6991ce63c6a2a5d00776fef88ab13a622bfb3a002e7d01aecbd8fc1c0d08ba2a",
+            "1820f29cca24ef7c6af27f44b58b184d508bb50a17838c977d20309816ad4968",
+            "e37f85860fa7e81b7b89211e7b3e483148ee5956a766b2adcd3a036f2f3c2298",
+            "f6a4e51bba03c694fe28971b666d0a6408d7cae3af1ee9d54ffea0f29ff11d8f",
+            "a6716065f2d3b3f88456ac72c2cdfca9477b743fae1f31515dbfdaeab2ea345c",
+            "05a6eb9c8bdc198e4bace2dc480d3ed7053e38626f5e17d5091c988a0c027adb"
+          ],
+          "publisherParagraphSha256": [
+            "de9065f02217e68d3b4580f60971ce761d2fec754fad23636f762d4d5280d148",
+            "735dda7f6927776b2b2c3a1bc26e3b7ad557226b94aee278443556691cac52ca",
+            "7b98b2062cda468be1a2a6f35165446d340e716209c13c7432cf1451a7193798",
+            "8d9c55f89ddd4bebb26f65f61fc181222c74b0ac601dbbb4f099279cdcdea006",
+            "efb9a84284e1b2ff618b5310edc1ad7a0ef3a10860ed3ca9fcfae55456492657",
+            "90b69eaf504694556d98f73f9d3af7462cf42de3d6c908d493f62971b90af54d",
+            "0a6debee02d95291b6c6a29b9a44de9106ea47064da4f36d9e2722f8f7148d86",
+            "260b7062d7c961f9b039c4005c5d790d6066f50cd1000ad7619db27ff7441fd6",
+            "71e01eccd641f36c78b67357bd4b280671b9ba79bc938c783d55c4e92a0a3c91",
+            "3f3707d5e99bc6b427871619f4f34a8c2bf1bdf56e18236d951ab9e1f5eb4b4d",
+            "e7e02c6c570328d4d47859f9d213069f08dc0eac105987df5e076464c0fe3e1a"
+          ],
+          "notes": "All7 catalog paragraphs correspond to publisher0–9, with joins: catalog0=publisher0/1;catalog1→2;catalog2→3;catalog3→4;catalog4→5;catalog5→6;catalog6→7/8/9. Publisher10biography. Full catalog/publisher text/title/caption/heading read in bounded outputs. Manuscript additionally mentions armychief/AbuSayeed in2, leftparties recommendation in4, and BNP envy in6; preserve all, not import publisher cuts. Other diction/inflection/spelling differences retained, including নক্সাল,হোসেন,জামাত/জামায়াত inquotes. Same title/byline/date19October2024. No factual rewriting or new proofreading completion.",
+          "dateStatus": "verified-matching-primary-date",
+          "limitations": [
+            "Historical primary matching publisher edition; manuscript contains additional clauses retained.",
+            "Original live URL availability not established by archived snapshot.",
+            "No separate print date inferred.",
+            "No prose changes/new proofreading completion/PDF/screenshot capture."
+          ]
+        },
+        "reviewedAt": "2026-12-12T19:50:51.164697+00:00"
+      }
     }
   }
 }
