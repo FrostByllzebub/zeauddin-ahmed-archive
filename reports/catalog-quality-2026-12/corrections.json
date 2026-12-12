@@ -8748,5 +8748,171 @@
       "occurrences": 1,
       "reason": "Correct misplaced/missing Bengali case vowel only (সংসার চালানো, নিপীড়নে বিধ্বস্ত, অল্প বয়সে); preserve all historical/geopolitical claims and names."
     }
+  ],
+  "2020-12-27-bagha-jotiner-bhaskorjo": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "জাতীয়তাবোধ উজ্জীবিত",
+      "after": "জাতীয়তাবোধে উজ্জীবিত",
+      "occurrences": 1,
+      "reason": "Correct missing case vowel, finite ওঠেন, ভিখারি genitive and ভেঙেছে spelling; preserve quoted/historical wording and names."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "অনুরাগী হয়ে উঠেন",
+      "after": "অনুরাগী হয়ে ওঠেন",
+      "occurrences": 1,
+      "reason": "Correct missing case vowel, finite ওঠেন, ভিখারি genitive and ভেঙেছে spelling; preserve quoted/historical wording and names."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "ভিখারীর ছদ্মবেশে",
+      "after": "ভিখারির ছদ্মবেশে",
+      "occurrences": 1,
+      "reason": "Correct missing case vowel, finite ওঠেন, ভিখারি genitive and ভেঙেছে spelling; preserve quoted/historical wording and names."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "ভাস্কর্য ভেঙ্গেছে",
+      "after": "ভাস্কর্য ভেঙেছে",
+      "occurrences": 1,
+      "reason": "Correct missing case vowel, finite ওঠেন, ভিখারি genitive and ভেঙেছে spelling; preserve quoted/historical wording and names."
+    }
+  ],
+  "2020-12-20-chor-dhoreo-chor-hoye-jachchi": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "আপসহীন হয়ে উঠেন",
+      "after": "আপসহীন হয়ে ওঠেন",
+      "occurrences": 1,
+      "reason": "Correct finite ওঠেন/ওঠে and redundant genitive vowel before নিয়ে; preserve political wording, personal memories and all reported claims."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "অপ্রতিরোধ্য হয়ে উঠে",
+      "after": "অপ্রতিরোধ্য হয়ে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct finite ওঠেন/ওঠে and redundant genitive vowel before নিয়ে; preserve political wording, personal memories and all reported claims."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "দুর্বিনীত হয়ে উঠে",
+      "after": "দুর্বিনীত হয়ে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct finite ওঠেন/ওঠে and redundant genitive vowel before নিয়ে; preserve political wording, personal memories and all reported claims."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "স্বাস্থ্যখাতের দুর্নীতির নিয়ে",
+      "after": "স্বাস্থ্যখাতের দুর্নীতি নিয়ে",
+      "occurrences": 1,
+      "reason": "Correct finite ওঠেন/ওঠে and redundant genitive vowel before নিয়ে; preserve political wording, personal memories and all reported claims."
+    }
+  ],
+  "2020-12-13-murti-bnam-bhaskry": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "ভিআইপি লাউঞ্জে জুড়ে",
+      "after": "ভিআইপি লাউঞ্জজুড়ে",
+      "occurrences": 1,
+      "reason": "Correct locative suffix before জুড়ে and dropped ন in honorific করেননি; preserve owner-approved names, historical quotations and religious assertions."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "খেলতে নিষেধ করেনি",
+      "after": "খেলতে নিষেধ করেননি",
+      "occurrences": 1,
+      "reason": "Correct locative suffix before জুড়ে and dropped ন in honorific করেননি; preserve owner-approved names, historical quotations and religious assertions."
+    }
+  ],
+  "2020-12-06-sakiber-kshma-prarthna": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "কাটিমু। ’",
+      "after": "কাটিমু।’",
+      "occurrences": 1,
+      "reason": "Correct missing genitive/finite verb vowel or excess closing-quote space only; preserve dialect and reported religious/political wording."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "না করা প্রতিশ্রুতিও",
+      "after": "না করার প্রতিশ্রুতিও",
+      "occurrences": 1,
+      "reason": "Correct missing genitive/finite verb vowel or excess closing-quote space only; preserve dialect and reported religious/political wording."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "পতাকা আমাদের ছাদে উড়ে",
+      "after": "পতাকা আমাদের ছাদে ওড়ে",
+      "occurrences": 1,
+      "reason": "Correct missing genitive/finite verb vowel or excess closing-quote space only; preserve dialect and reported religious/political wording."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "গণভবন আনন্দে মেতে উঠে",
+      "after": "গণভবন আনন্দে মেতে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct missing genitive/finite verb vowel or excess closing-quote space only; preserve dialect and reported religious/political wording."
+    }
+  ],
+  "2020-11-29-munirujjman-asamprdayik-chetnar-prtibhu": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "নটরডেম কলেজ ভর্তি",
+      "after": "নটরডেম কলেজে ভর্তি",
+      "occurrences": 1,
+      "reason": "Correct missing locative vowel and infinitive/finite ওঠা/ওঠেন/ওঠে only; preserve names, quotations and all biographical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "গড়ে উঠা লড়াইয়ে",
+      "after": "গড়ে ওঠা লড়াইয়ে",
+      "occurrences": 1,
+      "reason": "Correct missing locative vowel and infinitive/finite ওঠা/ওঠেন/ওঠে only; preserve names, quotations and all biographical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "প্রিয় নেতা হয়ে উঠেন",
+      "after": "প্রিয় নেতা হয়ে ওঠেন",
+      "occurrences": 1,
+      "reason": "Correct missing locative vowel and infinitive/finite ওঠা/ওঠেন/ওঠে only; preserve names, quotations and all biographical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "মুখপাত্র হয়ে উঠে",
+      "after": "মুখপাত্র হয়ে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct missing locative vowel and infinitive/finite ওঠা/ওঠেন/ওঠে only; preserve names, quotations and all biographical assertions."
+    }
+  ],
+  "2020-11-22-armeniya-ajarbaijaner-yuddh": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "আর্মেনীয়দের হত্যা হত্যা করে",
+      "after": "আর্মেনীয়দের হত্যা করে",
+      "occurrences": 1,
+      "reason": "Remove accidentally repeated adjacent word, correct dictionary-supported যুদ্ধ বাধা and infinitive ওঠার only; no factual/geopolitical changes."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বিচ্ছিন্নতাবাদীদের মধ্যে যুদ্ধ বাঁধে",
+      "after": "বিচ্ছিন্নতাবাদীদের মধ্যে যুদ্ধ বাধে",
+      "occurrences": 1,
+      "reason": "Remove accidentally repeated adjacent word, correct dictionary-supported যুদ্ধ বাধা and infinitive ওঠার only; no factual/geopolitical changes."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "ব্যাপক যুদ্ধ আর বাঁধেনি",
+      "after": "ব্যাপক যুদ্ধ আর বাধেনি",
+      "occurrences": 1,
+      "reason": "Remove accidentally repeated adjacent word, correct dictionary-supported যুদ্ধ বাধা and infinitive ওঠার only; no factual/geopolitical changes."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "দৃষ্টিগ্রাহ্য হয়ে উঠার",
+      "after": "দৃষ্টিগ্রাহ্য হয়ে ওঠার",
+      "occurrences": 1,
+      "reason": "Remove accidentally repeated adjacent word, correct dictionary-supported যুদ্ধ বাধা and infinitive ওঠার only; no factual/geopolitical changes."
+    }
   ]
 }
