@@ -1,0 +1,447 @@
+{
+  "version": 228,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2020-10-04-dhrshner-brbrta": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "চরম পর্যায় পৌঁছার",
+        "after": "চরম পর্যায়ে পৌঁছার",
+        "occurrences": 1,
+        "reason": "Correct missing/extra case vowel, বেশি spelling and finite ওঠে only; ambiguous হয় wording and all reported claims preserved."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "যৌন সম্পর্কে স্থাপনে",
+        "after": "যৌন সম্পর্ক স্থাপনে",
+        "occurrences": 1,
+        "reason": "Correct missing/extra case vowel, বেশি spelling and finite ওঠে only; ambiguous হয় wording and all reported claims preserved."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "বেশীর ভাগ",
+        "after": "বেশির ভাগ",
+        "occurrences": 1,
+        "reason": "Correct missing/extra case vowel, বেশি spelling and finite ওঠে only; ambiguous হয় wording and all reported claims preserved."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "পৌরুষত্ব জেগে উঠে",
+        "after": "পৌরুষত্ব জেগে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct missing/extra case vowel, বেশি spelling and finite ওঠে only; ambiguous হয় wording and all reported claims preserved."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "অসূর্যস্পর্শা",
+        "after": "অসূর্যস্পশ্যা",
+        "occurrences": 1,
+        "reason": "Correct spelling to dictionary-listed অসূর্যস্পশ্যা, explicitly distinguished as correct from অসূর্যস্পর্শা in Ministry language-guidance table; preserve intended secluded-woman meaning."
+      }
+    ],
+    "2020-09-20-msjide-bisforn": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "ভবনের নকশায় অনুমোদন",
+        "after": "ভবনের নকশার অনুমোদন",
+        "occurrences": 1,
+        "reason": "Correct genitive নকশার and finite ওঠে; preserve names, older attested forms and all reported accident/religious/legal assertions."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "উপাসনালয় গড়ে উঠে",
+        "after": "উপাসনালয় গড়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct genitive নকশার and finite ওঠে; preserve names, older attested forms and all reported accident/religious/legal assertions."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "আগুন জ্বলে উঠে",
+        "after": "আগুন জ্বলে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct genitive নকশার and finite ওঠে; preserve names, older attested forms and all reported accident/religious/legal assertions."
+      }
+    ],
+    "2020-09-13-siti-krporeshner-sarmeyniti": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "জনবসতি গড়ে তোলে একসাথে",
+        "after": "জনবসতি গড়ে তুলে একসাথে",
+        "occurrences": 1,
+        "reason": "Correct converb/finite verb vowel and extraneous locative vowel only; preserve owner-confirmed pet name and all medical/legal/historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "চিৎকার করে উঠেন",
+        "after": "চিৎকার করে ওঠেন",
+        "occurrences": 1,
+        "reason": "Correct converb/finite verb vowel and extraneous locative vowel only; preserve owner-confirmed pet name and all medical/legal/historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "জলাতঙ্কে রোগে আক্রান্ত",
+        "after": "জলাতঙ্ক রোগে আক্রান্ত",
+        "occurrences": 1,
+        "reason": "Correct converb/finite verb vowel and extraneous locative vowel only; preserve owner-confirmed pet name and all medical/legal/historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "শিকারি কুকুরের শিকার করা আনা",
+        "after": "শিকারি কুকুরের শিকার করে আনা",
+        "occurrences": 1,
+        "reason": "Correct converb/finite verb vowel and extraneous locative vowel only; preserve owner-confirmed pet name and all medical/legal/historical assertions."
+      }
+    ],
+    "2020-09-06-bhart-bangladesh-chin": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "পাকিস্তান ভাঙ্গায়",
+        "after": "পাকিস্তান ভাঙায়",
+        "occurrences": 1,
+        "reason": "Correct ভাঙা/খুশি spelling and genitive সংগ্রামের only; preserve dialect quotations, names and all geopolitical/historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বাঙালির মরণপণ সংগ্রামে ঘোর বিরোধিতা",
+        "after": "বাঙালির মরণপণ সংগ্রামের ঘোর বিরোধিতা",
+        "occurrences": 1,
+        "reason": "Correct ভাঙা/খুশি spelling and genitive সংগ্রামের only; preserve dialect quotations, names and all geopolitical/historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "চীন পাকিস্তান ভাঙ্গেনি",
+        "after": "চীন পাকিস্তান ভাঙেনি",
+        "occurrences": 1,
+        "reason": "Correct ভাঙা/খুশি spelling and genitive সংগ্রামের only; preserve dialect quotations, names and all geopolitical/historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "এরা খুশী",
+        "after": "এরা খুশি",
+        "occurrences": 1,
+        "reason": "Correct ভাঙা/খুশি spelling and genitive সংগ্রামের only; preserve dialect quotations, names and all geopolitical/historical assertions."
+      }
+    ],
+    "2020-08-30-manush-banche-manusher-jny": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "‘আল মারকাজুল ইসলাম’",
+        "after": "‘আল মারকাজুল ইসলামী’",
+        "occurrences": 1,
+        "reason": "Restore final vowel in verified public institution name and correct locative/finite vowel only; preserve uncertain agricultural phrase and all historical claims."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "বেসরকারি প্রতিষ্ঠানের চাকরি করছেন",
+        "after": "বেসরকারি প্রতিষ্ঠানে চাকরি করছেন",
+        "occurrences": 1,
+        "reason": "Restore final vowel in verified public institution name and correct locative/finite vowel only; preserve uncertain agricultural phrase and all historical claims."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "সংকীর্ণতা বড় হয়ে উঠে",
+        "after": "সংকীর্ণতা বড় হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Restore final vowel in verified public institution name and correct locative/finite vowel only; preserve uncertain agricultural phrase and all historical claims."
+      }
+    ]
+  },
+  "correctedOccurrences": 19,
+  "verifiedFullLiveParagraphs": 12,
+  "preservedTextVerification": {
+    "verifiedAt": "2026-12-12T11:00:53.026072+00:00",
+    "unchangedArticles": [
+      {
+        "slug": "2020-09-27-khichudi-niye-matm",
+        "fullParagraphs": 5
+      }
+    ],
+    "pendingOwnerWording": [
+      {
+        "slug": "2020-10-04-dhrshner-brbrta",
+        "field": "body.0.paragraphs.4",
+        "preserved": "পাকঘরের বাইরে হয় বলেই",
+        "fullChangedParagraphAlreadyVerified": true
+      },
+      {
+        "slug": "2020-08-30-manush-banche-manusher-jny",
+        "field": "body.0.paragraphs.3",
+        "preserved": "সবজি বিপন্ন কৃষকদের",
+        "fullUnchangedParagraphVerified": true
+      }
+    ]
+  },
+  "liveSeoEvidence": "live-checkpoint-228.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 287,
+    "corrected": 240,
+    "reviewedParagraphs": 2625,
+    "remaining": 213,
+    "tracks": {
+      "identity": {
+        "verified": 102,
+        "remaining": 398
+      },
+      "datesAndProvenance": {
+        "verified": 96,
+        "remaining": 404
+      },
+      "sourceAvailability": {
+        "verified": 279,
+        "remaining": 221
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 9,
+    "complete": false
+  },
+  "sourceCommit": "db866fc895e0ca1f3cfab05ff2b1728702aa7117",
+  "githubCommit": "33c65fb00a135cb27ffda78dba32f32df2ba33a1",
+  "deploymentId": "appgdep_6b1d2917b0f08191bcee8bcae8ded43a",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "2f7b3e30cddfb2e4cb14fcb5be207f9b9c393acabf3fa9f64c173d4eb22f3d66",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T11:03:30.186029+00:00",
+  "githubValidation": {
+    "runId": 48966016200,
+    "conclusion": "success"
+  },
+  "archive": {
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_eb97425c84f88191b92f42ee4270c159",
+    "sha256": "282c11d77744c2f7fbcc24a72f6d8a79943cf323901d98e0a61fa4ea3fe94b53",
+    "sizeBytes": 177039360,
+    "files": 1338,
+    "hashScope": "Normalized tar archive returned by save_site_version; distinct from local gzip bytes.",
+    "localGzipSha256": "3f39beb4e9de74c0f3a89c3ec40fa78e5bb55d419348649a64ef4780d4b57e4d",
+    "localGzipSizeBytes": 129075549
+  },
+  "smoke": "All500 routes/images, exact catalog revision, document security headers, Bengali search, feed and anonymous private endpoint denial passed.19guarded rules/19occurrences verified in12full changed live paragraphs; original full paragraphs absent, paragraph-boundary whitespace only stripped. All five unchanged336paragraphs separately verified. Original owner-pending335phrase remains in verified changed paragraph4;340pending phrase and entire unchanged paragraph3 separately verified.",
+  "validationHistory": "Scope assertions confirmed exactly five new correction sets and six ledger rows335–340, with every earlier entry unchanged. Saved actual full335read imported only after all current paragraphs/title/caption/headings matched; pending word retained, not counted complete. Full66-test build, TypeScript,505canonical routes/adminnoindex and510document protections passed;Worker gzip9.06MiB. One saved228version and one deploy request; deploy response lacked structured output, so existing version deploymentID was retrieved and that same attempt independently confirmed succeeded by get_deployment_status, without duplicate deploy/restart. Exact GitHub code-head CI success. All500liveSEO passed, no sitemap omission. Strict completion gate rejects unfinished work. Next actual full reads341/eightparagraphs and342/nineparagraphs saved ignored during build/publication, not applied or counted;342wording question sent and date follow-up retained. Source-preservation index read only as a recovery lead, not recertification of prior captures.",
+  "provenance": "335all seven read, five corrections:locative পর্যায়ে,object সম্পর্ক স্থাপনে,বেশির,finite ওঠে,dictionary/govt-language-table-supported অসূর্যস্পশ্যা. Ambiguous পাকঘরের বাইরে হয় বলেই preserved awaiting owner; not counted complete.336all five read, no unambiguous spelling/punctuation error; old variants and rhetorical wording preserved.337all seven read, three corrections নকশার,গড়ে ওঠে,জ্বলে ওঠে; all accident/legal/religious claims retained.338all eight read, four corrections converb তুলে,finite ওঠেন,জলাতঙ্ক রোগে,converb শিকার করে আনা; owner pet সামায়্যেল and all medical/dog-behavior/religious/legal assertions unchanged, no current medical guidance.339all six read, four corrections ভাঙায়/ভাঙেনি/খুশি/genitive সংগ্রামের; dialect quotes, all proper names/trade/history/geopolitical assertions retained.340all six read, three corrections public organization name আল মারকাজুল ইসলামী verified by its own website and contemporary2020burial context,locative প্রতিষ্ঠানে চাকরি,finite ওঠে. সবজি বিপন্ন কৃষকদের wording unchanged pending owner; not counted complete. Four complete reviews add26paragraphs reaching287/500and2625paragraphs;335seven and340six excluded until confirmed. Six source checks with documented limitations,279checked; independent primary identity102anddate96unchanged. Nine provenance issues and52articles awaiting owner text confirmation remain open, completefalse.",
+  "articleReviewEvidence": [
+    {
+      "number": 335,
+      "slug": "2020-10-04-dhrshner-brbrta",
+      "status": "needs-owner-confirmation",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:46:13.785666+00:00",
+        "recordedAt": "2026-12-12T10:51:13.213386+00:00",
+        "paragraphsRead": 7,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "a9085109cbd92af70de73f566579007e3790a5558ea346eca8afe320064090a8",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Full seven paragraphs plus title/caption/empty heading actually read in two bounded outputs during227build. Five clear case/finite/vowel/dictionary corrections proposed; unresolved হয়/যায় retained pending owner. Government language-guidance extracted শুদ্ধ/অশুদ্ধ table and independent lexicon support অসূর্যস্পশ্যা; screenshot retrieval failed, no visual-inspection claim. Owner-dependent phrase prevents complete-review count. Preserve owner কাউয়া, individual/institution names, rape allegations and all historical/religious/social statements, counts, dates and rhetorical language. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:51:13.213386+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [
+        {
+          "url": "https://ovidhan.khichuri.net/alphabet/%E0%A6%85/page/25/",
+          "scope": "Lexicon lists অসূর্যস্পশ্যা for sequestered woman who does not see sun; same intended meaning."
+        },
+        {
+          "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mopa/2024/12/8b28e8fe843044b4bad66425e69d4cf6.pdf#page=48",
+          "scope": "Government language-guidance extracted table onp48explicitly lists অসূর্যস্পশ্যা under শুদ্ধ and অসূর্যস্পর্শা under অশুদ্ধ/বর্জনীয়, corroborated by independent lexicon. Web screenshot unavailable, not claimed visually inspected."
+        }
+      ],
+      "provenanceIssues": [],
+      "unresolved": [
+        {
+          "field": "body.0.paragraphs.4",
+          "text": "পাকঘরের বাইরে হয় বলেই তো সমাজে এত অনাচার",
+          "question": "Was পাকঘরের বাইরে যায় বলেই intended? Full surrounding sentence and article link sent to owner; হয় retained.",
+          "owner": "archive owner",
+          "status": "awaiting-owner-confirmation"
+        }
+      ]
+    },
+    {
+      "number": 336,
+      "slug": "2020-09-27-khichudi-niye-matm",
+      "status": "reviewed-no-change",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:52:02.108733+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "3a43a671c4450c5fe7137ad749fa31ff2ca0bc143f5cbac1aac0ab6a6c20c565",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all five paragraphs plus title/caption/empty heading in two bounded outputs. No unambiguous spelling/punctuation correction needed. Preserve attested older অধিদফতর/সম্বলিত/কোন, correct converb উঠে/উঠতো/বেঁধে, compound variants খিচুড়ি/খিচুড়ি, names/project titles and সব numeric budgets/counts/years/allegations. Retain original rhetorical wording প্রকল্পের কাজে কাজ rather than insert/remove words based on assumed idiom. No factual correction or current fiscal/political claim adopted. Historical26September share and27September caption remain separately recorded; fresh primary page not recovered.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T10:52:02.701Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:52:02.255123+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "provenanceIssues": [],
+      "unresolved": []
+    },
+    {
+      "number": 337,
+      "slug": "2020-09-20-msjide-bisforn",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:52:44.200368+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "f4bcd6913fe8ae7bbef77b5531f645d21f35874546108cb4652ab1d616282523",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all seven paragraphs plus title/caption/empty heading in two bounded outputs. Three narrow corrections: genitive নকশার, finite গড়ে ওঠে and জ্বলে ওঠে. Preserve correct উঠতে/উঠেছে/তোলা, attested অনবচ্ছিন্ন and historical পাগড়ী/ধর্না/ওয়াক্ফ/আযান/ইযনে আম, personal/institution names and all accident/electrical/gas/history/legal/religious/statistical claims and numbers. No later investigation outcome inferred, no health/legal/religious guidance supplied. Historical19September share vs20September caption retained without independently verified primary date. Original publisher URL absent; exact-title/byline query unrelated.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T10:52:44.852Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:52:44.369846+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "provenanceIssues": [],
+      "unresolved": []
+    },
+    {
+      "number": 338,
+      "slug": "2020-09-13-siti-krporeshner-sarmeyniti",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:53:38.306481+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "33b58d52d821c773ad6ce6b6ef9db0ccf77ab802d1d29885a89326c6188f398e",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actual full eight paragraphs plus title/caption/empty heading read in two bounded outputs. Four narrow vowel corrections: converb তুলে, finite ওঠেন, noun জলাতঙ্ক রোগে (remove extra case vowel), converb শিকার করে আনা. Preserve owner-confirmed pet সামায়্যেল/সামায়্যেলের, private pet নারগাল, veterinary/person names, all project costs/counts/years/legal quotes, reported rabies/phobia/dog-behavior/clinical and religious assertions unchanged; not current health/legal guidance or factual adjudication. Keep correct converb উঠে শিশুগুলোর and উঠবে/উঠতে, older বাড়ী, author ভালবাসা variants and original boundaries. Primary URL absent, fresh exact-title search unrelated.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T10:53:38.972Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:53:38.496074+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "provenanceIssues": [],
+      "unresolved": []
+    },
+    {
+      "number": 339,
+      "slug": "2020-09-06-bhart-bangladesh-chin",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:54:24.916246+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "548d73582fe57ac0ba0b19f56a80aa8a300ef9db05df1e2df80afb46a2884724",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full six paragraphs plus title/caption/empty heading actually read in three bounded outputs; truncated paragraph1explicitly re-read full. Four spelling/case fixes ভাঙায়, ভাঙেনি, খুশি and genitive সংগ্রামের. Preserve dialect চোরার পুত/লুইট্যা/পুইট্যা/খাইয়া/রাখছোস/বেইচ্যা/পাইমু, proper names/transliteration variants including রাজাপাকসে/সলি/শেরেবাংলা/বাবরী, শ্রীলংকা/শ্রীলঙ্কা, attested ঔৎসুক্য/অনবচ্ছিন্ন, all treaty/trade/border/history/political/clinical claims, quantities/dates/currency/ratios and quotes. No geopolitical/factual correction.5September share vs6September caption retained without primary online date certification; original publisherURL absent, fresh source search unrelated.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T10:54:25.620Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:54:25.097013+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "provenanceIssues": [],
+      "unresolved": []
+    },
+    {
+      "number": 340,
+      "slug": "2020-08-30-manush-banche-manusher-jny",
+      "status": "needs-owner-confirmation",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:55:31.564778+00:00",
+        "recordedAt": "2026-12-12T10:55:31.744192+00:00",
+        "paragraphsRead": 6,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "4f00074bae009ec296efa5e935e963496280e02fd18dabbe754a93e9b76aa6e8",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "All six paragraphs plus title/caption/empty heading actually read in two bounded outputs. Three clear corrections: organization name ইসলামী (own website and contemporary burial context), locative প্রতিষ্ঠানে চাকরি, finite ওঠে. Preserve ambiguous সবজি বিপন্ন কৃষকদের pending owner. Keep নশ্বরবাসী coinage, personal names শর্মিলা/কিশোর কুমার দাশ/সালমান খান ইয়াসীন, all historical pandemic/clinical/political/religious/alleged-event statements, counts/donations/dates and quotation/dialect including গো-চোনা. No factual correction or institution service claims adopted; no current medical advice. Original publisherURL absent; fresh exact-title/byline query returned unrelated results. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:55:31.744192+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [
+        {
+          "url": "https://www.almarkazulislami.org/about",
+          "scope": "Organization self-identifies in Bengali as আল-মারকাজুল ইসলামী, supporting missing final vowel in retained আল মারকাজুল ইসলাম. No change to institution identity or scope of services."
+        },
+        {
+          "url": "https://www.dhakatimes24.com/2020/04/08/159539",
+          "scope": "Contemporary2020report identifies আল মারকাজুল ইসলামী in same pandemic-burial context, corroborating intended institution only; not proof of this column online date."
+        }
+      ],
+      "provenanceIssues": [],
+      "unresolved": [
+        {
+          "field": "body.0.paragraphs.3",
+          "text": "সবজি বিপন্ন কৃষকদের নিকট থেকে সরাসরি সবজি কেনার ব্যবস্থা করেছে।",
+          "question": "Was সবজি বিপণনে বিপন্ন কৃষকদের intended, or another wording? Full surrounding passage and article link sent to owner; original retained.",
+          "owner": "archive owner",
+          "status": "awaiting-owner-confirmation"
+        }
+      ]
+    }
+  ],
+  "reviewStatusCounts": {
+    "reviewed-no-change": 47,
+    "reviewed-corrected": 240,
+    "needs-owner-confirmation": 52,
+    "pending": 161
+  },
+  "warnings": [
+    "Pre-existing TypeScript experimental, middleware deprecation and action-runtime metadata warnings did not fail validation.",
+    "Full catalog proofreading, primary identity/date verification and nine provenance issues remain incomplete; Search Console/field-performance certification is not implied."
+  ]
+}
