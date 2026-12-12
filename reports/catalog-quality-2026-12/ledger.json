@@ -26559,17 +26559,101 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "b2d8beb16b28ef293f57dd61a2ad6c2ba14b67d07d0ca6445b76916e3eb176ff"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "c96e1986a569d696ccafb154eade67debe1d0c363958276989623eec87cdfdb9"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "bc7dfdac2d4a065cf3ffe7f6bea53a8603500d9061f15825d61f969698ed0b25"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "6263909466da9458d51ab3814401ceecf01721118ce1e401e5af10b68072e20a"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "098e80e4fdd655b8dd9e7fb0e2341df80db3d6b43240f75c78af36968cc99eae"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "11732d2f99b50e31d0452c22ef5ecffbef3501cf63b671456437420e2f35d787"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "b2bfad49ca17b47c308abb85ed4c42db07d5350fdb588c5e3197b0b0a8c41be6"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "তীরে উঠা দগ্ধ",
+          "after": "তীরে ওঠা দগ্ধ",
+          "occurrences": 1,
+          "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "লাফ দিয়ে কূলে উঠে।",
+          "after": "লাফ দিয়ে কূলে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "করা মুখ্য হয়ে উঠে",
+          "after": "করা মুখ্য হয়ে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh exact-title/author and shorter targeted queries found no matching primary publisher article. Historical Facebook source note retained but not freshly verified."
+      },
+      "provenanceIssues": [
+        {
+          "field": "publishedAt",
+          "status": "unresolved",
+          "owner": "archive owner / editorial maintainer",
+          "issue": "Historical authorNote says Facebook caption 6 January 2021, while primary catalog date is 6 January 2022. The note also discusses the December 2021 launch fire. This is a legacy-note discrepancy, not fresh proof of a 2021 publication date.",
+          "action": "Confirm intended original online year with owner or independently recover primary publisher evidence. Keep current 2022 date, title, source attribution and slug until confirmed; do not infer publication date solely from event chronology.",
+          "evidence": {
+            "checkedAt": "2026-12-12T07:18:17.680198+00:00",
+            "scope": "Read full current manuscript and existing historical authorNote. Fresh publisher searches unrelated, no live primary confirmation.",
+            "catalogDate": "2022-01-06",
+            "legacyCaptionDate": "2021-01-06"
+          }
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T07:18:18.206Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "da9269c8bbc157c59497246b9e8dca21b08c01a60a77b437013314b974fff028",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all seven paragraphs, title, caption and headings fully in three bounded outputs, including split sentence across paragraphs 4/5. Three narrow finite/infinitive vowel corrections. Preserve every person/place name, quotation, historical legal safety engineering economic political allegation and numerical date/count without factual adjudication. Retain repeated phrase আগুনে স্বেচ্ছায় আগুনে outside spelling/punctuation scope, older নিরবচ্ছিন্ন বিনে চাকুরিজীবী নক্সা ভাঙ্গেনি and valid converb উঠে usages. Historical source-year discrepancy recorded separately, does not invalidate completed spelling review. No date or slug changed; source URL empty and exact/shorter queries unrelated."
+        ]
       }
     },
     {
@@ -26581,17 +26665,98 @@
       "paragraphCount": 6,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "042f41f270d6dd33a5ee021079fcb32388c40359341aad07e4f188767c50dd8e"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "7e95ad30c7cdc91768c90d40af9c470b87218b8952a7571bbbba02244b19ad18"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "18a8d40b2d3266c04c8303429f78001f3872e49ee824c28ec23aa44d26ab8416"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "04f80b02b6d094c50fb1229c3f86bcb86858055a5b10ed1914392fd979a4dacf"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "c358482b89f3b227cddd676cf0caea5915a7e03ec40c2ef7c4d8f5999f878e0c"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "7c2d98384ec3e7350b486020b0ec363f224f2da8e892748586633b515f911083"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "একটি গেস্ট হাউজে উঠে এবং",
+          "after": "একটি গেস্ট হাউজে ওঠে এবং",
+          "occurrences": 1,
+          "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "পরিচালিত এই জরুরি সেবা শুধু পুলিশ নয়",
+          "after": "পরিচালিত এই জরুরি সেবায় শুধু পুলিশ নয়",
+          "occurrences": 1,
+          "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "বিমান উঠানামার রানওয়ে",
+          "after": "বিমান ওঠানামার রানওয়ে",
+          "occurrences": 1,
+          "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh exact-title/author and shorter targeted queries found no matching primary publisher article. Historical Facebook source note retained but not freshly verified."
+      },
+      "provenanceIssues": [
+        {
+          "field": "publishedAt",
+          "status": "unresolved",
+          "owner": "archive owner / editorial maintainer",
+          "issue": "Catalog primary date is 2 January 2022. Historical authorNote distinguishes online publication context 1 January from printed context 2 January; actual original post/publisher not freshly recovered.",
+          "action": "Confirm original online date with owner or primary evidence before changing date/slug. Preserve current primary date and frozen note; do not silently substitute print or share dates.",
+          "evidence": {
+            "checkedAt": "2026-12-12T07:18:17.680198+00:00",
+            "scope": "Read all six local paragraphs and historical authorNote. Exact title/author search returned unrelated material. No fresh primary date proof.",
+            "catalogDate": "2022-01-02",
+            "legacyOnlineDate": "2022-01-01",
+            "legacyPrintDate": "2022-01-02"
+          }
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T07:18:18.733Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "d33ddd21dc19eb1de5ed63e87ac17b3cec918fc62bd43027bbd9c11f2ee4053b",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all six paragraphs, title, caption and headings fully in two bounded outputs. Three narrow finite/compound vowel and locative case corrections. Preserve all personal names, quotations, historical legal social political medical/statistical and tourism assertions, allegations, amounts and dates without factual adjudication or guidance. Preserve author voice and accepted older ছিলো নেয়া হাউজ মিথ্যে দুয়েকজন এগুচ্ছে and foreign names. Historical online/print date inconsistency recorded separately; current primary date/slug and original note unchanged pending owner or primary evidence. Original URL absent; exact-title query unrelated."
+        ]
       }
     },
     {

@@ -6520,5 +6520,51 @@
       "occurrences": 1,
       "reason": "Correct infinitive vowel or possessive-case ending in narrow context without changing meaning or factual claims."
     }
+  ],
+  "2022-01-06-manobotar-majhi-milon-khan": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "তীরে উঠা দগ্ধ",
+      "after": "তীরে ওঠা দগ্ধ",
+      "occurrences": 1,
+      "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "লাফ দিয়ে কূলে উঠে।",
+      "after": "লাফ দিয়ে কূলে ওঠে।",
+      "occurrences": 1,
+      "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "করা মুখ্য হয়ে উঠে",
+      "after": "করা মুখ্য হয়ে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+    }
+  ],
+  "2022-01-02-meyeti-sotti-kharap": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "একটি গেস্ট হাউজে উঠে এবং",
+      "after": "একটি গেস্ট হাউজে ওঠে এবং",
+      "occurrences": 1,
+      "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "পরিচালিত এই জরুরি সেবা শুধু পুলিশ নয়",
+      "after": "পরিচালিত এই জরুরি সেবায় শুধু পুলিশ নয়",
+      "occurrences": 1,
+      "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "বিমান উঠানামার রানওয়ে",
+      "after": "বিমান ওঠানামার রানওয়ে",
+      "occurrences": 1,
+      "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+    }
   ]
 }
