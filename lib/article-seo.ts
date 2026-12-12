@@ -10,7 +10,7 @@ export function isRepresentativeArticleImage(image:string){
 export function articleStructuredData(article:ArchiveArticle,heroImage:string){
  const origin='https://zeauddinahmed.com';
  const date=exactPublicationDate(article);
- return {'@context':'https://schema.org','@type':'Article',headline:article.title,description:articleDescription(article),
+ return {'@context':'https://schema.org','@type':'Article',headline:article.title,articleSection:article.section,description:articleDescription(article),
   ...(isRepresentativeArticleImage(heroImage)?{image:origin+heroImage}:{}),...(date?{datePublished:date}:{}),inLanguage:'bn-BD',
   author:{'@type':'Person',name:article.author,url:origin+'/about'},publisher:{'@type':'Organization',name:'জিয়ার দৃষ্টিতে',url:origin},
   isPartOf:{'@type':'WebSite',name:'জিয়ার দৃষ্টিতে',url:origin},mainEntityOfPage:origin+'/articles/'+article.slug};

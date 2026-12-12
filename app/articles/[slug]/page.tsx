@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const canonical = `/articles/${article.slug}`;
   const description = articleDescription(article);
   const image = socialImage(editorialCovers[article.slug]?.src ?? article.heroImage);
-  return { title: `${article.title} | জিয়ার দৃষ্টিতে`, description, authors: [{ name: article.author }], alternates: { canonical }, openGraph: { type: "article", url: canonical, title: article.title, description, ...(exactPublicationDate(article) ? { publishedTime: exactPublicationDate(article) } : {}), authors: [article.author], section: article.section, images: [{ url: image, alt: editorialCovers[article.slug]?.alt ?? article.title }] }, twitter: { card: "summary", title: article.title, description, images: [image] } };
+  return { title: `${article.title} | জিয়ার দৃষ্টিতে`, description, authors: [{ name: article.author }], alternates: { canonical }, openGraph: { type: "article", url: canonical, title: article.title, description, ...(exactPublicationDate(article) ? { publishedTime: exactPublicationDate(article) } : {}), authors: [article.author], images: [{ url: image, alt: editorialCovers[article.slug]?.alt ?? article.title }] }, twitter: { card: "summary", title: article.title, description, images: [image] } };
 }
 
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
@@ -45,6 +45,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const structuredData = articleStructuredData(article, heroImage);
 
   return <main className="site-shell">
+    {/* React hoists this into head; the framework metadata serializer omits Open Graph section. */}
+    <meta property="article:section" content={article.section} />
     {legacyArticleSlugs[slug] && <meta httpEquiv="refresh" content={`0;url=/articles/${article.slug}`} />}
     <header className="site-header"><SiteBrand /><nav aria-label="প্রধান নেভিগেশন"><Link href="/archive">আর্কাইভ</Link><Link href="/memories">স্মৃতির খাতা</Link><Link href="/about">পরিচিতি</Link></nav><Link className="header-action" href="/archive">আর্কাইভ <span aria-hidden="true">↗</span></Link></header><span id="main-content" tabIndex={-1} />
     <article className="article-page page-wrap">

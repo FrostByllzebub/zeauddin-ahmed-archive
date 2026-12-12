@@ -49,9 +49,14 @@ for (const { route, title } of routes) {
     const article = articles.find(a => route === `/articles/${a.slug}`)!;
     const meta=(key:string)=>[...html.matchAll(/<meta\b[^>]*>/g)].filter(m=>m[0].includes(`name="${key}"`)||m[0].includes(`property="${key}"`)).map(m=>decode(m[0].match(/content="([^"]*)"/)?.[1]??''));
     const description=articleDescription(article),image=editorialCovers[article.slug]?.src??article.heroImage;
+    const head=html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/)?.[1]??'';
+    const sectionTags=[...head.matchAll(/<meta\b[^>]*>/g)].filter(m=>m[0].includes('property="article:section"'));
+    assert.equal(sectionTags.length,1,`One publisher section tag required in head: ${route}`);
+    assert.deepEqual(meta('article:section'),[article.section],`Wrong publisher section: ${route}`);
     for(const key of ['description','og:description','twitter:description'])assert.deepEqual(meta(key),[description],`Wrong substantive description (${key}): ${route}`);
     assert.deepEqual(meta('og:image'),[siteOrigin+socialImage(image)],`Wrong social image: ${route}`);
     const schemas=[...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
+    assert.equal(schemas.find(s=>s['@type']==='Article')?.articleSection,article.section,`Structured publisher section missing: ${route}`);
     assert.deepEqual(schemas.find(s=>s['@type']==='Article'),articleStructuredData(article,image),`Structured data drift: ${route}`);
     for (const edition of article.sourceEditions ?? []) {
       assert(html.includes(`href="${edition.url}"`) && html.includes(edition.language === 'bn' ? 'বাংলা সংস্করণ' : 'English edition'), `Language edition link missing: ${route}`);

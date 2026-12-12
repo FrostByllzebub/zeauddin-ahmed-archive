@@ -48,3 +48,17 @@ test('structured data preserves literal text without allowing a closing script t
  const value={headline:'উদ্ধৃতি </script><script>কথা</script>'};
  const text=structuredDataJson(value);assert(!text.includes('<'));assert.deepEqual(JSON.parse(text),value);
 });
+
+test('Article metadata retains the verified publisher category without changing prose or dates',()=>{
+ const article=articles.find(a=>a.slug==='2025-09-18-shongshode-anupatik-protinidhitto')!;
+ const snapshot=structuredClone(article);
+ assert.equal(article.section,'অন্যান্য');
+ const schema=articleStructuredData(article,article.heroImage);
+ assert.equal((schema as Record<string,unknown>).articleSection,'অন্যান্য');
+ assert.equal(schema.datePublished,'2025-09-18');
+ assert.deepEqual(article,snapshot);
+ for(const a of articles){
+  assert(a.section.trim(),a.slug);
+  assert.equal((articleStructuredData(a,a.heroImage) as Record<string,unknown>).articleSection,a.section,a.slug);
+ }
+});
