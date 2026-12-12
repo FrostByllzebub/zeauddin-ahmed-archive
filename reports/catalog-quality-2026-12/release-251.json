@@ -1,0 +1,669 @@
+{
+  "version": 251,
+  "verifiedAt": "2026-12-12T14:56:04.922292+00:00",
+  "sourceCommit": "7a2721f45504ba14260151af1ea92dd67a3bb4fc",
+  "githubCommit": "270afc2cfcdec031937d62f48e0a69cb77c928c9",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_6fa15ce7b1ec819185a46fd68b78f308",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000b48081f5b50137c3f0b42f74",
+    "content_hash": "sha256:74a5d7058e9a3755cb89a3753ead4e58576c00c1862de8f8d923d656c2c94662",
+    "size_bytes": 177162240,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d60359f2481919474193908b02324",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_6fa15ce7b1ec819185a46fd68b78f308",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T14:54:59.612038+00:00"
+  },
+  "archiveHashScope": "Normalized native TAR returned by save_site_version; separate local gzip hash below.",
+  "localGzipSha256": "720d82e9d24ebb1e941f7328f41fc7db2eb14739d34cf65aabc73091243ac969",
+  "localGzipBytes": 129087691,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48988125340,
+    "conclusion": "success",
+    "headSha": "270afc2cfcdec031937d62f48e0a69cb77c928c9",
+    "status": "completed"
+  },
+  "exactLiveVerification": {
+    "verifiedAt": "2026-12-12T14:55:14.950122+00:00",
+    "revision": "b9361cf43dccdacc05c428b1e75661ba937c63ed3a32e7b9b4ab726add1389f7",
+    "paragraphs": [
+      {
+        "slug": "2018-01-01-medhar-chakuri",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2018-01-01-ye-deshe-amuslim-bhotar-ny",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-01-01-ye-deshe-amuslim-bhotar-ny",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-01-01-lasher-jimmi-nishiddh",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-01-01-lasher-jimmi-nishiddh",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-01-01-lasher-jimmi-nishiddh",
+        "field": "body.0.paragraphs.14"
+      },
+      {
+        "slug": "2018-01-01-shirchchhede-jllader-abhab",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-01-01-shirchchhede-jllader-abhab",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2017-12-31-nobel-puroshkar",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2017-12-31-nobel-puroshkar",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2017-12-24-attohonone-bangali",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2017-12-24-attohonone-bangali",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2017-12-24-attohonone-bangali",
+        "field": "body.0.paragraphs.9"
+      }
+    ],
+    "count": 13,
+    "rules": 15,
+    "occurrences": 15,
+    "exactLiveEdits": {
+      "2018-01-01-medhar-chakuri": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সেগুলোর কমানোর সুযোগ খুবই কম",
+          "after": "সেগুলো কমানোর সুযোগ খুবই কম",
+          "occurrences": 1,
+          "reason": "Remove erroneous possessive suffix from direct object only; preserve original claim."
+        }
+      ],
+      "2018-01-01-ye-deshe-amuslim-bhotar-ny": [
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "এদেশের সংস্কৃতি সঙ্গে",
+          "after": "এদেশের সংস্কৃতির সঙ্গে",
+          "occurrences": 1,
+          "reason": "Correct missing or erroneous case suffix only; preserve historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "মালদ্বীপের ভাষার ব্যবহৃত লিপি",
+          "after": "মালদ্বীপের ভাষায় ব্যবহৃত লিপি",
+          "occurrences": 1,
+          "reason": "Correct missing or erroneous case suffix only; preserve historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "সুপ্রিম কোর্ট নির্দেশে দিয়েছে।",
+          "after": "সুপ্রিম কোর্ট নির্দেশ দিয়েছে।",
+          "occurrences": 1,
+          "reason": "Correct missing or erroneous case suffix only; preserve historical assertions."
+        }
+      ],
+      "2018-01-01-lasher-jimmi-nishiddh": [
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "ব্যবসায়িক প্রতিষ্ঠান অভিধায় অবহিত করা",
+          "after": "ব্যবসায়িক প্রতিষ্ঠান অভিধায় অভিহিত করা",
+          "occurrences": 1,
+          "reason": "Correct word spelling or finite/infinitive verb vowel only; preserve original historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "অনিয়ম, অনাচার কখনো ভেসে উঠে না",
+          "after": "অনিয়ম, অনাচার কখনো ভেসে ওঠে না",
+          "occurrences": 1,
+          "reason": "Correct word spelling or finite/infinitive verb vowel only; preserve original historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.14",
+          "before": "বিরাট এলাকাব্যাপী গড়ে উঠা নতুন",
+          "after": "বিরাট এলাকাব্যাপী গড়ে ওঠা নতুন",
+          "occurrences": 1,
+          "reason": "Correct word spelling or finite/infinitive verb vowel only; preserve original historical narrative."
+        }
+      ],
+      "2018-01-01-shirchchhede-jllader-abhab": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "শিরশ্ছেদ দেখার আনন্দ",
+          "after": "শিরচ্ছেদ দেখার আনন্দ",
+          "occurrences": 1,
+          "reason": "Correct erroneous consonant cluster in শিরচ্ছেদ only; preserve narrative."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "শিরশ্ছেদের সময় দর্শকরা",
+          "after": "শিরচ্ছেদের সময় দর্শকরা",
+          "occurrences": 1,
+          "reason": "Correct erroneous consonant cluster in শিরচ্ছেদ only; preserve narrative."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "বর্তমানে দুর্নীতি দমন নামে",
+          "after": "বর্তমানে দুর্নীতি দমনের নামে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive suffix only; preserve original allegation."
+        }
+      ],
+      "2017-12-31-nobel-puroshkar": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "আলফ্রেড নোবেল শঙ্কিত হয়ে উঠেন।",
+          "after": "আলফ্রেড নোবেল শঙ্কিত হয়ে ওঠেন।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel only; preserve historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "দেওয়া হলে বিতর্কের ঝড় উঠে।",
+          "after": "দেওয়া হলে বিতর্কের ঝড় ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel only; preserve historical assertions."
+        }
+      ],
+      "2017-12-24-attohonone-bangali": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "বাংলাদেশি অভিবাসীরা এমনিতেই উদ্বিগ্নের মধ্যে",
+          "after": "বাংলাদেশি অভিবাসীরা এমনিতেই উদ্বেগের মধ্যে",
+          "occurrences": 1,
+          "reason": "Correct noun form or missing case suffix only; preserve original historical assertion."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "যারা মুসলমান পোশাক-পরিচ্ছদ দেখলেই",
+          "after": "যারা মুসলমানের পোশাক-পরিচ্ছদ দেখলেই",
+          "occurrences": 1,
+          "reason": "Correct noun form or missing case suffix only; preserve original historical assertion."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "আকায়েদের ঘটনা অবহিত হয়েই",
+          "after": "আকায়েদের ঘটনায় অবহিত হয়েই",
+          "occurrences": 1,
+          "reason": "Correct noun form or missing case suffix only; preserve original historical assertion."
+        }
+      ]
+    }
+  },
+  "preservedTextVerification": {
+    "verifiedAt": "2026-12-12T14:55:14.984410+00:00",
+    "unchangedParagraphs": [
+      {
+        "slug": "2018-01-01-medhar-chakuri",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-01-01-medhar-chakuri",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-01-01-medhar-chakuri",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-01-01-medhar-chakuri",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-01-01-medhar-chakuri",
+        "field": "body.0.paragraphs.14"
+      },
+      {
+        "slug": "2018-01-01-ye-deshe-amuslim-bhotar-ny",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2018-01-01-ye-deshe-amuslim-bhotar-ny",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-01-01-ye-deshe-amuslim-bhotar-ny",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2018-01-01-ye-deshe-amuslim-bhotar-ny",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2018-01-01-ye-deshe-amuslim-bhotar-ny",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2018-01-01-ye-deshe-amuslim-bhotar-ny",
+        "field": "body.0.paragraphs.15"
+      },
+      {
+        "slug": "2018-01-01-lasher-jimmi-nishiddh",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2018-01-01-lasher-jimmi-nishiddh",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-01-01-lasher-jimmi-nishiddh",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2018-01-01-lasher-jimmi-nishiddh",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2018-01-01-lasher-jimmi-nishiddh",
+        "field": "body.0.paragraphs.15"
+      },
+      {
+        "slug": "2018-01-01-shirchchhede-jllader-abhab",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-01-01-shirchchhede-jllader-abhab",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-01-01-shirchchhede-jllader-abhab",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2018-01-01-shirchchhede-jllader-abhab",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2018-01-01-shirchchhede-jllader-abhab",
+        "field": "body.0.paragraphs.14"
+      },
+      {
+        "slug": "2018-01-01-shirchchhede-jllader-abhab",
+        "field": "body.0.paragraphs.15"
+      },
+      {
+        "slug": "2017-12-31-nobel-puroshkar",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2017-12-31-nobel-puroshkar",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2017-12-31-nobel-puroshkar",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2017-12-31-nobel-puroshkar",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2017-12-31-nobel-puroshkar",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2017-12-24-attohonone-bangali",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2017-12-24-attohonone-bangali",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2017-12-24-attohonone-bangali",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2017-12-24-attohonone-bangali",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2017-12-24-attohonone-bangali",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2017-12-24-attohonone-bangali",
+        "field": "body.0.paragraphs.11"
+      }
+    ],
+    "count": 33
+  },
+  "liveSeoEvidence": {
+    "checkpoint": "live-checkpoint-251.json",
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": []
+  },
+  "smoke": {
+    "passed": true,
+    "scope": "All500 article routes/images, revision agreement, document security headers, Bengali search, feed and anonymous private-endpoint denial."
+  },
+  "articleReviewEvidence": [
+    {
+      "number": 473,
+      "slug": "2018-01-01-medhar-chakuri",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:47:48.414599+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "b8b608dbc9ed6f92f4400a0e25684d5a0d29c580c3ac90bd87846b9bb1511575",
+        "captionSha256": "b7a6e636e0c2126cbe797e668abcd294994e8913ff4630dd8c9ca08021dbeee8",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all18 stored paragraphs/title/caption/emptyheading in three bounded outputs. One narrow erroneous possessive suffix correction সেগুলো কমানোর. Preserve all quota, recruitment, unemployment arithmetic/statistics, international/legal/historical and political claims and names without factual correction, older চাকুরী/দাবী/বেশী/রপ্তানী/ডিগ্রী/অঘা/নিরবচ্ছিন্ন and author variants. Preserve split paragraphs5–6 and12–13, original intake/bio/email, no structural cleanup. Exact-title/byline search unrelated; sourceURL/authorNote absent, no date inferred from internal chronology or January1 sorting placeholder.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:47:49.081Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সেগুলোর কমানোর সুযোগ খুবই কম",
+          "after": "সেগুলো কমানোর সুযোগ খুবই কম",
+          "occurrences": 1,
+          "reason": "Remove erroneous possessive suffix from direct object only; preserve original claim."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 474,
+      "slug": "2018-01-01-ye-deshe-amuslim-bhotar-ny",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:48:34.531417+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ebd362f45d00a43676d43ab2f59c504bc43109594c569c36b0d982881262fa54",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all18 stored paragraphs/title/caption/emptyheading in three bounded outputs. Three narrow suffix corrections সংস্কৃতির/ভাষায়/নির্দেশ. Preserve all historical dates, constitutional/religious/political claims, geography, demographic/economic figures and firsthand anecdote, variable proper-name transliterations including মুহাম্মদ ইয়েমেন/ইয়েমিন/ইয়ামিন and গাইয়ুম/গাইউম rather than factual identity substitutions. Preserve explicitly memory-based paraphrase of Kayani quotation, old সম্বলিত/শরীয়াহ/আমদানী/সুন্নী/কায়ানী, split paragraphs8–9, intake/bio/email. Manuscript25February2018 not independent online date, year-only precision retained. Exact-title search unrelated; primary identity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:48:35.164Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "এদেশের সংস্কৃতি সঙ্গে",
+          "after": "এদেশের সংস্কৃতির সঙ্গে",
+          "occurrences": 1,
+          "reason": "Correct missing or erroneous case suffix only; preserve historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "মালদ্বীপের ভাষার ব্যবহৃত লিপি",
+          "after": "মালদ্বীপের ভাষায় ব্যবহৃত লিপি",
+          "occurrences": 1,
+          "reason": "Correct missing or erroneous case suffix only; preserve historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "সুপ্রিম কোর্ট নির্দেশে দিয়েছে।",
+          "after": "সুপ্রিম কোর্ট নির্দেশ দিয়েছে।",
+          "occurrences": 1,
+          "reason": "Correct missing or erroneous case suffix only; preserve historical assertions."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 475,
+      "slug": "2018-01-01-lasher-jimmi-nishiddh",
+      "status": "needs-owner-confirmation",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:49:31.685426+00:00",
+        "recordedAt": "2026-12-12T14:49:31.846496+00:00",
+        "paragraphsRead": 19,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "4704bcd1692dee41333adc6d07c7c7cffb998600e70bf4df2dd66eff60906ce5",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Actually read all19 stored paragraphs/title/caption/emptyheading in three bounded outputs. Three clear word/verb spelling corrections অভিহিত/ওঠে/ওঠা. Preserve medical/legal/insurance claims, historical statistics and allegations without factual correction or current guidance, exact quoted Facebook comment including এর ফ্রি/করছেন বলেন rather than editorializing thirdparty quotation, all clinician/official names and biography/email. Two malformed narrative passages explicitly pending owner, retained. Manuscript footer4February2018 not independent online date. Exacttitle/byline search unrelated; primary identity/date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "ব্যবসায়িক প্রতিষ্ঠান অভিধায় অবহিত করা",
+          "after": "ব্যবসায়িক প্রতিষ্ঠান অভিধায় অভিহিত করা",
+          "occurrences": 1,
+          "reason": "Correct word spelling or finite/infinitive verb vowel only; preserve original historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "অনিয়ম, অনাচার কখনো ভেসে উঠে না",
+          "after": "অনিয়ম, অনাচার কখনো ভেসে ওঠে না",
+          "occurrences": 1,
+          "reason": "Correct word spelling or finite/infinitive verb vowel only; preserve original historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.14",
+          "before": "বিরাট এলাকাব্যাপী গড়ে উঠা নতুন",
+          "after": "বিরাট এলাকাব্যাপী গড়ে ওঠা নতুন",
+          "occurrences": 1,
+          "reason": "Correct word spelling or finite/infinitive verb vowel only; preserve original historical narrative."
+        }
+      ],
+      "unresolved": [
+        "Paragraph11 dangling মেরামতের জন্য before সরকারি হাসপাতালগুলো: owner asked whether remove or missing text; original retained.",
+        "Paragraph13 এরা নেতা মাস শেষে বেতন: owner asked whether extra নেতা should be removed; original retained."
+      ]
+    },
+    {
+      "number": 476,
+      "slug": "2018-01-01-shirchchhede-jllader-abhab",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:50:18.998727+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "6adf4c5871a1eec79e0a29b3e2345b5ab37e4b918ace267d3e297bc7762665b6",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all19 stored paragraphs/title/caption/emptyheading in three bounded outputs. Correct two occurrences শিরশ্ছেদ to শিরচ্ছেদ and missing suffix দমনের নামে. Preserve all historical legal/religious/political and demographic assertions, dates/counts/amounts, names including author inconsistency বিন সুলতান versus বিন সালমান without factual identity substitution. Preserve direct regional worker quotation verbatim and cousin anecdote, old ওয়াহাবী/রফতানি/সাহাবী/জানুয়ারী variants, all intake/bio/email. Footer28January2018 not independently verified online date; year-only retained. Exacttitle/byline query noresults.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:50:30.494Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "শিরশ্ছেদ দেখার আনন্দ",
+          "after": "শিরচ্ছেদ দেখার আনন্দ",
+          "occurrences": 1,
+          "reason": "Correct erroneous consonant cluster in শিরচ্ছেদ only; preserve narrative."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "শিরশ্ছেদের সময় দর্শকরা",
+          "after": "শিরচ্ছেদের সময় দর্শকরা",
+          "occurrences": 1,
+          "reason": "Correct erroneous consonant cluster in শিরচ্ছেদ only; preserve narrative."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "বর্তমানে দুর্নীতি দমন নামে",
+          "after": "বর্তমানে দুর্নীতি দমনের নামে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive suffix only; preserve original allegation."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 477,
+      "slug": "2017-12-31-nobel-puroshkar",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:51:10.221845+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "5b308c5e33badc5e5e6c6bd0db365182d86c1ff8f3231539fdb8319eaf60c1d3",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all13 stored paragraphs/title/caption/emptyheading in two bounded outputs. Two narrow finiteverb corrections ওঠেন/ওঠে. Preserve all Nobel histories, dates/figures and allegations, propername transliterations, political assertions, historical ICAN circumstances, exact Malala English quote. Preserve splitparagraph5–6 and author style including ফার্স/উল্লেখিত/সূচি, no factual or structural correction. OriginalURL/authorNote absent and no explicit publicationdate in body; exacttitle/byline/year search unrelated, independent primary identity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:51:10.796Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "আলফ্রেড নোবেল শঙ্কিত হয়ে উঠেন।",
+          "after": "আলফ্রেড নোবেল শঙ্কিত হয়ে ওঠেন।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel only; preserve historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "দেওয়া হলে বিতর্কের ঝড় উঠে।",
+          "after": "দেওয়া হলে বিতর্কের ঝড় ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel only; preserve historical assertions."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 478,
+      "slug": "2017-12-24-attohonone-bangali",
+      "status": "needs-owner-confirmation",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:51:59.116656+00:00",
+        "recordedAt": "2026-12-12T14:51:59.263609+00:00",
+        "paragraphsRead": 13,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "bb318747bdbcb7eed44877d8f43cf64b9875a43279987314b5882db7f2c6720d",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Actually read all13 stored paragraphs/title/caption/emptyheading in two bounded outputs. Three narrow noun/case corrections উদ্বেগের/মুসলমানের/ঘটনায়. Preserve all historical crime allegations, casualties, dates and legal/immigration/religious/political assertions, biographical names including আকায়েদ উল্লাহ, narrator generalizations and older খুশী/চাকুরী/ছিলো/মার্কিনীদের variants without factual correction. Paragraph9 malformed connector explicitly owner pending. No primaryURL/authorNote or dated intake; exacttitle/byline search noresults, independent identity/date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "বাংলাদেশি অভিবাসীরা এমনিতেই উদ্বিগ্নের মধ্যে",
+          "after": "বাংলাদেশি অভিবাসীরা এমনিতেই উদ্বেগের মধ্যে",
+          "occurrences": 1,
+          "reason": "Correct noun form or missing case suffix only; preserve original historical assertion."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "যারা মুসলমান পোশাক-পরিচ্ছদ দেখলেই",
+          "after": "যারা মুসলমানের পোশাক-পরিচ্ছদ দেখলেই",
+          "occurrences": 1,
+          "reason": "Correct noun form or missing case suffix only; preserve original historical assertion."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "আকায়েদের ঘটনা অবহিত হয়েই",
+          "after": "আকায়েদের ঘটনায় অবহিত হয়েই",
+          "occurrences": 1,
+          "reason": "Correct noun form or missing case suffix only; preserve original historical assertion."
+        }
+      ],
+      "unresolved": [
+        "Paragraph9 নতুন ধর্মীয় পরিচয় তৈরি হচ্ছে যা নবপ্রজন্মের জন্য সম্ভাবনাময় দেশগুলো দুর্গম: owner asked whether যার কারণে intended; original retained."
+      ]
+    }
+  ],
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 404,
+    "corrected": 351,
+    "reviewedParagraphs": 4115,
+    "remaining": 96,
+    "tracks": {
+      "identity": {
+        "verified": 103,
+        "remaining": 397
+      },
+      "datesAndProvenance": {
+        "verified": 97,
+        "remaining": 403
+      },
+      "sourceAvailability": {
+        "verified": 417,
+        "remaining": 83
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 16,
+    "complete": false
+  },
+  "completionGate": {
+    "passed": false,
+    "reason": "Audit has required work remaining; strict gate retained."
+  },
+  "limitations": [
+    "Full audit remains active and incomplete.",
+    "Column475 dangling মেরামতের জন্য and extra নেতা; column478 যা versus যার কারণে await owner clarification. Original passages retained and verified live; excluded from full-review count.",
+    "Independent primary identity/date verification pending where original publisher URLs absent. Fresh queries did not identify matching primary publications.",
+    "Historical claims, statistics, propernames and quotations preserved without informational rewrites.",
+    "16 provenance issues and further owner-dependent editorial questions remain open.",
+    "Search Console indexing and field Core Web Vitals not certified."
+  ]
+}
