@@ -1,0 +1,98 @@
+{
+  "version": 214,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2021-11-07-kumilla-kander-akrosh-tripuray": [
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "কয়েকগুণ বেশী মরেছে",
+        "after": "কয়েকগুণ বেশি মরেছে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or noun-case ending in narrow context; preserve meaning, names, quotations and factual claims."
+      }
+    ],
+    "2021-10-31-bodhshuny-manush": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "ভিডিওর বেশীরভাগ ভিন্ন",
+        "after": "ভিডিওর বেশিরভাগ ভিন্ন",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or noun-case ending in narrow context; preserve meaning, names, quotations and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "দেশের বেশীরভাগ নিরক্ষর",
+        "after": "দেশের বেশিরভাগ নিরক্ষর",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or noun-case ending in narrow context; preserve meaning, names, quotations and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "কর্মসংস্থানের দাবী আজ",
+        "after": "কর্মসংস্থানের দাবি আজ",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or noun-case ending in narrow context; preserve meaning, names, quotations and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "একটি কওমি মাদ্রাসায় শিক্ষক",
+        "after": "একটি কওমি মাদ্রাসার শিক্ষক",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or noun-case ending in narrow context; preserve meaning, names, quotations and factual claims."
+      }
+    ]
+  },
+  "correctedOccurrences": 5,
+  "verifiedFullLiveParagraphs": 5,
+  "liveSeoEvidence": "live-checkpoint-214.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 229,
+    "corrected": 185,
+    "reviewedParagraphs": 1970,
+    "remaining": 271,
+    "tracks": {
+      "identity": {
+        "verified": 95,
+        "remaining": 405
+      },
+      "datesAndProvenance": {
+        "verified": 93,
+        "remaining": 407
+      },
+      "sourceAvailability": {
+        "verified": 210,
+        "remaining": 290
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 5,
+    "complete": false
+  },
+  "sourceCommit": "24a39dec490e1baa78389dfbe9860f4125b091ba",
+  "githubCommit": "7d6ffffd5145afe00e776190b444c241d41c141a",
+  "deploymentId": "appgdep_6b1d00e3498c8191aeda9d170ffee15e",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "d43981543d3f6d04292636f9ade31181e404b19e62da1fb73b8587b69b45c011",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T08:08:31.701965+00:00",
+  "githubValidation": {
+    "runId": 48950453471,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images, exact catalog revision, security headers, Bengali search, feed and anonymous private endpoint denial passed. Five exact corrections verified in five complete changed live paragraphs; original paragraphs absent. Boundary whitespace trimming only.",
+  "validationHistory": "Full 66-test build and production gates passed terminal exit0. Single deployment succeeded. Exact revision and five changed paragraphs matched. All 500 live SEO pages passed without sitemap omissions. Smoke terminal exit0 and exact GitHub code-head CI success.",
+  "provenance": "Column270 fully read thirteen stored paragraphs: one বেশি correction. Preserve names/place names, quoted slogans and reported religious/historical/political/social/legal assertions including attributed Einstein quote, figures and dates without factual adjudication. Preserve split paragraph8/9 sentence, supplied intro/closing and older শ্লোগান মোঘল নবীজী. Column271 fully read twelve stored paragraphs: two বেশিরভাগ, দাবি and noun-case মাদ্রাসার শিক্ষক. Government accessible dictionary lists জাহান্নামি and জাহান্নামী; source জাহান্নামী retained. All family/personal/place/institution names, quotations, older সহি কাহিনী সম্বলিত একাউন্ট and all religious/medical/historical/political/social claims preserved. আল্লাহর রাব্বুল আলামিনের কাছে owner-dependent, original retained and partial review not counted complete. No original source URLs, fresh searches did not recover matching publications, no new independent identity/date proof. Source availability210, identity95/date93. Five provenance issues and separate owner wording questions remain; full audit incomplete.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
