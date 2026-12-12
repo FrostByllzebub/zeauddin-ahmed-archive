@@ -1,0 +1,474 @@
+{
+  "version": 258,
+  "verifiedAt": "2026-12-12T16:36:28.252473+00:00",
+  "sourceCommit": "63f4c360743c47719160172ecfbe671150d7cfae",
+  "githubCommit": "cfd8d418909fc22e04d1a05ea64ace3a5b58a3d7",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_d53ed4eba3d48191937802c268952920",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_0000000064e081f5b92cda22d5e1d976",
+    "content_hash": "sha256:ded7b2586b07cb36c0eb29bd9b010af2e6212d145d279e30a5c299051d9a86a1",
+    "size_bytes": 177295360,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d777aee808191914b74bcfbd59754",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_d53ed4eba3d48191937802c268952920",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T16:34:15.276294+00:00"
+  },
+  "archiveHashScope": "Native normalized TAR hash; local gzip recorded separately.",
+  "localGzipSha256": "af4d0fea3b11215f6129da21f8eb38bc35a25cb3b1a20756b29ef5f84b4646a2",
+  "localGzipBytes": 129136920,
+  "tests": {
+    "passed": 67,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48998193710,
+    "headSha": "cfd8d418909fc22e04d1a05ea64ace3a5b58a3d7",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "preservedPublisherEvidence": {
+    "checkpoint": "preserved-publisher-verification-006.json",
+    "identitiesVerified": 6,
+    "onlineDatesVerified": 6,
+    "scope": "Retained primary PDF/screenshot/text asset integrity, visual header/date checks, full corresponding article-text comparison and explicit edition differences."
+  },
+  "proofreadingEvidence": {
+    "number": 169,
+    "slug": "2023-03-23-muktijuddhe-parashoktigulor-bhumika",
+    "status": "reviewed-corrected",
+    "review": {
+      "reviewedAt": "2026-12-12T16:24:05.745Z",
+      "titleAndCaptionReviewed": true,
+      "titleSha256": "d17212086faee0d12a22a67f3a53a15c1cf8dc9bf4df7c5439d1b46c8ba0b8e7",
+      "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+      "headings": [
+        {
+          "section": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "notes": [
+        "Freshly reread all9 current paragraphs/title/caption/empty heading across3 complete bounded outputs on2026-12-12. Correct only বৈমাত্রীয়সুলভ→বৈমাত্রেয়সুলভ after visually checking same primary publisher passage and government dictionary headword. Previous4 narrow edits retained. Preserve historical dates/figures, political assertions, quotations, older অনবচ্ছিন্ন/ইত্যবসরে/বাঙ্গালী/শ্লোগান variants and splitparagraph3–4. No informational or structural rewrite. Older partial row lacked paragraph hashes; this completion rests on actual fresh reread and saved current source hashes, not historical review inference."
+      ]
+    },
+    "newCorrection": {
+      "slug": "2023-03-23-muktijuddhe-parashoktigulor-bhumika",
+      "before": "বৈমাত্রীয়সুলভ",
+      "after": "বৈমাত্রেয়সুলভ",
+      "occurrences": 1
+    },
+    "resolution": {
+      "resolvedAt": "2026-12-12T16:24:05.256709+00:00",
+      "previousQuestion": "Paragraph 8 বৈমাত্রীয়সুলভ: owner asked whether বিমাতৃসুলভ or বৈমাত্রেয়সুলভ intended; preserve until confirmed.",
+      "resolution": "Same primary publisher passage reads বৈমাত্রেয় সুলভ; government dictionary attests বৈমাত্রেয়. Change vowel only and retain joined suffix.",
+      "sourceReference": "Original Source Captures/2023-03-23-muktijuddhe-parashoktigulor-bhumika",
+      "method": "Primary publisher evidence, not guessed wording or claimed owner approval."
+    }
+  },
+  "sourceNotesReconciled": 3,
+  "publisherCategoryCorrection": {
+    "number": 82,
+    "before": "মতামত",
+    "after": "অন্যান্য"
+  },
+  "liveVerification": {
+    "verifiedAt": "2026-12-12T16:34:36.758142+00:00",
+    "revision": "db79b086df5ec83616e51a6ca2d1e72cdf61b74d38ebf84c9f219b9690af4775",
+    "catalogRecordsCompared": 500,
+    "onlyChangedFields": {
+      "2025-06-26-genghis-ar-halagu-khan-er-abirbhav": [
+        "authorNote",
+        "section"
+      ],
+      "2023-06-01-banking-khater-khelapi-rin": [
+        "authorNote"
+      ],
+      "2023-03-23-muktijuddhe-parashoktigulor-bhumika": [
+        "authorNote",
+        "body"
+      ]
+    },
+    "liveParagraphs": [
+      {
+        "slug": "2026-06-06-shastir-prodorshon-noy-bichar-nishchito-hok",
+        "field": "body.0.paragraphs.0",
+        "unchanged": true
+      },
+      {
+        "slug": "2026-06-06-shastir-prodorshon-noy-bichar-nishchito-hok",
+        "field": "body.0.paragraphs.1",
+        "unchanged": true
+      },
+      {
+        "slug": "2026-06-06-shastir-prodorshon-noy-bichar-nishchito-hok",
+        "field": "body.0.paragraphs.2",
+        "unchanged": true
+      },
+      {
+        "slug": "2026-06-06-shastir-prodorshon-noy-bichar-nishchito-hok",
+        "field": "body.0.paragraphs.3",
+        "unchanged": true
+      },
+      {
+        "slug": "2026-06-06-shastir-prodorshon-noy-bichar-nishchito-hok",
+        "field": "body.0.paragraphs.4",
+        "unchanged": true
+      },
+      {
+        "slug": "2026-06-06-shastir-prodorshon-noy-bichar-nishchito-hok",
+        "field": "body.0.paragraphs.5",
+        "unchanged": true
+      },
+      {
+        "slug": "2026-06-06-shastir-prodorshon-noy-bichar-nishchito-hok",
+        "field": "body.0.paragraphs.6",
+        "unchanged": true
+      },
+      {
+        "slug": "2025-06-26-genghis-ar-halagu-khan-er-abirbhav",
+        "field": "body.0.paragraphs.0",
+        "unchanged": true
+      },
+      {
+        "slug": "2025-06-26-genghis-ar-halagu-khan-er-abirbhav",
+        "field": "body.0.paragraphs.1",
+        "unchanged": true
+      },
+      {
+        "slug": "2025-06-26-genghis-ar-halagu-khan-er-abirbhav",
+        "field": "body.0.paragraphs.2",
+        "unchanged": true
+      },
+      {
+        "slug": "2025-06-26-genghis-ar-halagu-khan-er-abirbhav",
+        "field": "body.0.paragraphs.3",
+        "unchanged": true
+      },
+      {
+        "slug": "2025-06-26-genghis-ar-halagu-khan-er-abirbhav",
+        "field": "body.0.paragraphs.4",
+        "unchanged": true
+      },
+      {
+        "slug": "2025-06-26-genghis-ar-halagu-khan-er-abirbhav",
+        "field": "body.0.paragraphs.5",
+        "unchanged": true
+      },
+      {
+        "slug": "2025-06-26-genghis-ar-halagu-khan-er-abirbhav",
+        "field": "body.0.paragraphs.6",
+        "unchanged": true
+      },
+      {
+        "slug": "2025-06-26-genghis-ar-halagu-khan-er-abirbhav",
+        "field": "body.0.paragraphs.7",
+        "unchanged": true
+      },
+      {
+        "slug": "2025-06-26-genghis-ar-halagu-khan-er-abirbhav",
+        "field": "body.0.paragraphs.8",
+        "unchanged": true
+      },
+      {
+        "slug": "2025-06-26-genghis-ar-halagu-khan-er-abirbhav",
+        "field": "body.0.paragraphs.9",
+        "unchanged": true
+      },
+      {
+        "slug": "2025-06-26-genghis-ar-halagu-khan-er-abirbhav",
+        "field": "body.0.paragraphs.10",
+        "unchanged": true
+      },
+      {
+        "slug": "2025-06-26-genghis-ar-halagu-khan-er-abirbhav",
+        "field": "body.0.paragraphs.11",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-08-26-american-rashtrduter-indemnity",
+        "field": "body.0.paragraphs.0",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-08-26-american-rashtrduter-indemnity",
+        "field": "body.0.paragraphs.1",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-08-26-american-rashtrduter-indemnity",
+        "field": "body.0.paragraphs.2",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-08-26-american-rashtrduter-indemnity",
+        "field": "body.0.paragraphs.3",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-08-26-american-rashtrduter-indemnity",
+        "field": "body.0.paragraphs.4",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-08-26-american-rashtrduter-indemnity",
+        "field": "body.0.paragraphs.5",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-08-26-american-rashtrduter-indemnity",
+        "field": "body.0.paragraphs.6",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-08-26-american-rashtrduter-indemnity",
+        "field": "body.0.paragraphs.7",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-06-01-banking-khater-khelapi-rin",
+        "field": "body.0.paragraphs.0",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-06-01-banking-khater-khelapi-rin",
+        "field": "body.0.paragraphs.1",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-06-01-banking-khater-khelapi-rin",
+        "field": "body.0.paragraphs.2",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-06-01-banking-khater-khelapi-rin",
+        "field": "body.0.paragraphs.3",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-06-01-banking-khater-khelapi-rin",
+        "field": "body.0.paragraphs.4",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-06-01-banking-khater-khelapi-rin",
+        "field": "body.0.paragraphs.5",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-06-01-banking-khater-khelapi-rin",
+        "field": "body.0.paragraphs.6",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-06-01-banking-khater-khelapi-rin",
+        "field": "body.0.paragraphs.7",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-05-11-sudaner-grihoyuddho",
+        "field": "body.0.paragraphs.0",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-05-11-sudaner-grihoyuddho",
+        "field": "body.0.paragraphs.1",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-05-11-sudaner-grihoyuddho",
+        "field": "body.0.paragraphs.2",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-05-11-sudaner-grihoyuddho",
+        "field": "body.0.paragraphs.3",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-05-11-sudaner-grihoyuddho",
+        "field": "body.0.paragraphs.4",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-05-11-sudaner-grihoyuddho",
+        "field": "body.0.paragraphs.5",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-05-11-sudaner-grihoyuddho",
+        "field": "body.0.paragraphs.6",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-05-11-sudaner-grihoyuddho",
+        "field": "body.0.paragraphs.7",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-03-23-muktijuddhe-parashoktigulor-bhumika",
+        "field": "body.0.paragraphs.0",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-03-23-muktijuddhe-parashoktigulor-bhumika",
+        "field": "body.0.paragraphs.1",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-03-23-muktijuddhe-parashoktigulor-bhumika",
+        "field": "body.0.paragraphs.2",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-03-23-muktijuddhe-parashoktigulor-bhumika",
+        "field": "body.0.paragraphs.3",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-03-23-muktijuddhe-parashoktigulor-bhumika",
+        "field": "body.0.paragraphs.4",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-03-23-muktijuddhe-parashoktigulor-bhumika",
+        "field": "body.0.paragraphs.5",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-03-23-muktijuddhe-parashoktigulor-bhumika",
+        "field": "body.0.paragraphs.6",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-03-23-muktijuddhe-parashoktigulor-bhumika",
+        "field": "body.0.paragraphs.7",
+        "unchanged": true
+      },
+      {
+        "slug": "2023-03-23-muktijuddhe-parashoktigulor-bhumika",
+        "field": "body.0.paragraphs.8",
+        "unchanged": false
+      }
+    ],
+    "liveParagraphCount": 52,
+    "unchangedLiveParagraphs": 51,
+    "correctedLiveParagraphs": 1,
+    "unchangedLivePublicationDates": [
+      {
+        "slug": "2026-06-06-shastir-prodorshon-noy-bichar-nishchito-hok",
+        "date": "2026-06-06"
+      },
+      {
+        "slug": "2025-06-26-genghis-ar-halagu-khan-er-abirbhav",
+        "date": "2025-06-26"
+      },
+      {
+        "slug": "2023-08-26-american-rashtrduter-indemnity",
+        "date": "2023-08-26"
+      },
+      {
+        "slug": "2023-06-01-banking-khater-khelapi-rin",
+        "date": "2023-06-01"
+      },
+      {
+        "slug": "2023-05-11-sudaner-grihoyuddho",
+        "date": "2023-05-11"
+      },
+      {
+        "slug": "2023-03-23-muktijuddhe-parashoktigulor-bhumika",
+        "date": "2023-03-23"
+      }
+    ],
+    "verifiedPublisherCategory": "অন্যান্য",
+    "pendingOwnerWordIn155Preserved": true,
+    "exactSpellingCorrection": {
+      "slug": "2023-03-23-muktijuddhe-parashoktigulor-bhumika",
+      "before": "বৈমাত্রীয়সুলভ",
+      "after": "বৈমাত্রেয়সুলভ",
+      "occurrences": 1
+    }
+  },
+  "correctedBengaliSearch": {
+    "checkedAt": "2026-12-12T16:35:46.565512+00:00",
+    "query": "বৈমাত্রেয়সুলভ",
+    "year": "2023",
+    "httpStatus": 200,
+    "total": 1,
+    "slugs": [
+      "2023-03-23-muktijuddhe-parashoktigulor-bhumika"
+    ],
+    "expectedArticleFound": true,
+    "requestContext": "Browser-style User-Agent, JSON Accept and same-origin archive Referer.",
+    "diagnostic": "Initial default Python-urllib request received HTTP403; browser-context requests succeeded on custom domain and deployment domain. No server/WAF configuration changed."
+  },
+  "liveSeoEvidence": {
+    "checkpoint": "live-checkpoint-258.json",
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sectionChecksPassed": 500
+  },
+  "smoke": {
+    "passed": true,
+    "scope": "All500 routes/images, catalog revision, security headers, Bengali search, feed and anonymous private-endpoint denial."
+  },
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 422,
+    "corrected": 369,
+    "reviewedParagraphs": 4416,
+    "remaining": 78,
+    "tracks": {
+      "identity": {
+        "verified": 136,
+        "remaining": 364
+      },
+      "datesAndProvenance": {
+        "verified": 130,
+        "remaining": 370
+      },
+      "sourceAvailability": {
+        "verified": 500,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 16,
+    "complete": false
+  },
+  "completionGate": {
+    "passed": false,
+    "reason": "Required audit work remains; strict completion gate retained."
+  },
+  "buildEvidence": {
+    "log": ".sites-runtime/build-258.log",
+    "canonicalRenderedRoutes": 505,
+    "protectedDocuments": 510
+  },
+  "limitations": [
+    "Full audit remains active and incomplete.",
+    "78 wording questions and16 provenance issues remain open.",
+    "Only one new spelling correction169; all other article prose and all primary dates/URLs retained.",
+    "Publisher155headline differs from owner manuscript title and is explicitly documented without changing public title.",
+    "Original publisher captures are not fresh live publisher access; current access status remains separate.",
+    "Search Console indexing and field Core Web Vitals not certified."
+  ]
+}
