@@ -1,0 +1,703 @@
+{
+  "version": 253,
+  "verifiedAt": "2026-12-12T15:15:34.778513+00:00",
+  "sourceCommit": "b1902a3058497b0ffba1582d0366479e918659ce",
+  "githubCommit": "e9ef3ef6589d72752e0f3d7f1a892a8f124bb13e",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_6bb372be75788191802aab0eb8e9da2d",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000db7c81f58bd7564e5612790a",
+    "content_hash": "sha256:f40e68b40815fbfc7e7618cecae7d7b699c325b89fa6b0d5d4c77153c16182a8",
+    "size_bytes": 177172480,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d64bfa66c81919ad9e08adb80d509",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_6bb372be75788191802aab0eb8e9da2d",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T15:14:21.366807+00:00"
+  },
+  "archiveHashScope": "Normalized native TAR returned by save_site_version; separate local gzip hash below.",
+  "localGzipSha256": "1cdcfe04a02a79c516c0e37f0e6e3bf4b59136983d16a382131c94a826904354",
+  "localGzipBytes": 129098419,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48990075898,
+    "conclusion": "success",
+    "headSha": "e9ef3ef6589d72752e0f3d7f1a892a8f124bb13e",
+    "status": "completed"
+  },
+  "exactLiveVerification": {
+    "verifiedAt": "2026-12-12T15:14:36.175222+00:00",
+    "revision": "a41311fe3ae972bda860e11d1ee381a555329cee601b03c2be1467b55a2df7d1",
+    "paragraphs": [
+      {
+        "slug": "2017-11-05-hingsro-manush-o-probhubhokto-kukur-1",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2017-11-05-hingsro-manush-o-probhubhokto-kukur-1",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2017-11-05-hingsro-manush-o-probhubhokto-kukur-1",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2017-10-29-shasther-bideshmukhin-michil-3",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2017-10-22-shasther-bideshmukhin-michil-2",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2017-10-22-shasther-bideshmukhin-michil-2",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2017-10-16-shasther-bideshmukhin-michil-1",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2017-10-16-shasther-bideshmukhin-michil-1",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2017-10-04-shastho-khater-shikriti",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2017-10-04-shastho-khater-shikriti",
+        "field": "body.0.paragraphs.15"
+      },
+      {
+        "slug": "2017-10-04-shastho-khater-shikriti",
+        "field": "body.0.paragraphs.19"
+      },
+      {
+        "slug": "2017-10-04-shastho-khater-shikriti",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2017-09-17-shonir-kobole-facebook",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2017-09-17-shonir-kobole-facebook",
+        "field": "body.0.paragraphs.17"
+      },
+      {
+        "slug": "2017-09-17-shonir-kobole-facebook",
+        "field": "body.0.paragraphs.18"
+      },
+      {
+        "slug": "2017-09-17-shonir-kobole-facebook",
+        "field": "body.0.paragraphs.22"
+      }
+    ],
+    "count": 16,
+    "rules": 16,
+    "occurrences": 16,
+    "exactLiveEdits": {
+      "2017-11-05-hingsro-manush-o-probhubhokto-kukur-1": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "কেন্দ্রীয় পশু হাসপাতালের পাঠানো হয়েছে।",
+          "after": "কেন্দ্রীয় পশু হাসপাতালে পাঠানো হয়েছে।",
+          "occurrences": 1,
+          "reason": "Correct case suffix, verb person vowel or adjective form only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "কোন কুকুর কাউকে কামড় দিয়েছি বলে শুনিনি।",
+          "after": "কোন কুকুর কাউকে কামড় দিয়েছে বলে শুনিনি।",
+          "occurrences": 1,
+          "reason": "Correct case suffix, verb person vowel or adjective form only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "এ দূষণ সংক্রমণ ব্যাধির মতো",
+          "after": "এ দূষণ সংক্রামক ব্যাধির মতো",
+          "occurrences": 1,
+          "reason": "Correct case suffix, verb person vowel or adjective form only; preserve historical narrative."
+        }
+      ],
+      "2017-10-29-shasther-bideshmukhin-michil-3": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "চিকিৎসকদের উপর জনগণের চাহিদাও বেশি আরেকজন ফেসবুক বন্ধু মন্তব্য করেছেন।",
+          "after": "চিকিৎসকদের উপর জনগণের চাহিদাও বেশি—আরেকজন ফেসবুক বন্ধু মন্তব্য করেছেন।",
+          "occurrences": 1,
+          "reason": "Separate reported statement from attribution with em dash only; no words added or removed."
+        }
+      ],
+      "2017-10-22-shasther-bideshmukhin-michil-2": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "মৃতদেহের হঠাৎ জীবিত হয়ে উঠা।",
+          "after": "মৃতদেহের হঠাৎ জীবিত হয়ে ওঠা।",
+          "occurrences": 1,
+          "reason": "Correct infinitive or finite verb vowel only; preserve original historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "তার প্রমাণ মিলে ১৮ অক্টোবরের",
+          "after": "তার প্রমাণ মেলে ১৮ অক্টোবরের",
+          "occurrences": 1,
+          "reason": "Correct infinitive or finite verb vowel only; preserve original historical assertions."
+        }
+      ],
+      "2017-10-16-shasther-bideshmukhin-michil-1": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "যুক্তরাষ্ট্র ও যুক্তরাজ্যেকেও চিকিৎসার",
+          "after": "যুক্তরাষ্ট্র ও যুক্তরাজ্যকেও চিকিৎসার",
+          "occurrences": 1,
+          "reason": "Correct duplicated case suffix or finite verb vowel only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "মৃত্যুপথযাত্রী রোগী সুস্থ হয়ে উঠে তখন",
+          "after": "মৃত্যুপথযাত্রী রোগী সুস্থ হয়ে ওঠে তখন",
+          "occurrences": 1,
+          "reason": "Correct duplicated case suffix or finite verb vowel only; preserve historical narrative."
+        }
+      ],
+      "2017-10-04-shastho-khater-shikriti": [
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "শিশু মৃত্যুহার হার কমানো",
+          "after": "শিশু মৃত্যুহার কমানো",
+          "occurrences": 1,
+          "reason": "Remove duplicated word or correct grammatical case suffix/punctuation only; preserve all original figures and claims."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "শিশুর কম ওজন হার ছিল",
+          "after": "শিশুর কম ওজনের হার ছিল",
+          "occurrences": 1,
+          "reason": "Remove duplicated word or correct grammatical case suffix/punctuation only; preserve all original figures and claims."
+        },
+        {
+          "field": "body.0.paragraphs.15",
+          "before": "বাংলাদেশে এখন ধনুষ্টঙ্কারমুক্তও।",
+          "after": "বাংলাদেশ এখন ধনুষ্টঙ্কারমুক্তও।",
+          "occurrences": 1,
+          "reason": "Remove duplicated word or correct grammatical case suffix/punctuation only; preserve all original figures and claims."
+        },
+        {
+          "field": "body.0.paragraphs.19",
+          "before": "সার্জারি ইনস্টিটিউট’ র নির্মাণকাজ",
+          "after": "সার্জারি ইনস্টিটিউট’-এর নির্মাণকাজ",
+          "occurrences": 1,
+          "reason": "Remove duplicated word or correct grammatical case suffix/punctuation only; preserve all original figures and claims."
+        }
+      ],
+      "2017-09-17-shonir-kobole-facebook": [
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "এরা হয়ে উঠে অশিষ্ট",
+          "after": "এরা হয়ে ওঠে অশিষ্ট",
+          "occurrences": 1,
+          "reason": "Correct finite verb spelling or missing/erroneous case suffix only; preserve historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.17",
+          "before": "হয়ে উঠছে অযৌক্তিক ভাগাড়ে।",
+          "after": "হয়ে উঠছে অযৌক্তিক ভাগাড়।",
+          "occurrences": 1,
+          "reason": "Correct finite verb spelling or missing/erroneous case suffix only; preserve historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.18",
+          "before": "অমিতাভ বচ্চনের মৃত্যু সংবাদে শেয়ার করার পর",
+          "after": "অমিতাভ বচ্চনের মৃত্যু সংবাদ শেয়ার করার পর",
+          "occurrences": 1,
+          "reason": "Correct finite verb spelling or missing/erroneous case suffix only; preserve historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.22",
+          "before": "প্রযুক্তি অপপ্রয়োগ করে মানুষ",
+          "after": "প্রযুক্তির অপপ্রয়োগ করে মানুষ",
+          "occurrences": 1,
+          "reason": "Correct finite verb spelling or missing/erroneous case suffix only; preserve historical assertions."
+        }
+      ]
+    }
+  },
+  "preservedTextVerification": {
+    "verifiedAt": "2026-12-12T15:14:36.461747+00:00",
+    "unchangedParagraphs": [
+      {
+        "slug": "2017-11-05-hingsro-manush-o-probhubhokto-kukur-1",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2017-11-05-hingsro-manush-o-probhubhokto-kukur-1",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2017-11-05-hingsro-manush-o-probhubhokto-kukur-1",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2017-11-05-hingsro-manush-o-probhubhokto-kukur-1",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2017-10-29-shasther-bideshmukhin-michil-3",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2017-10-29-shasther-bideshmukhin-michil-3",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2017-10-29-shasther-bideshmukhin-michil-3",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2017-10-29-shasther-bideshmukhin-michil-3",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2017-10-29-shasther-bideshmukhin-michil-3",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2017-10-22-shasther-bideshmukhin-michil-2",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2017-10-22-shasther-bideshmukhin-michil-2",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2017-10-22-shasther-bideshmukhin-michil-2",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2017-10-22-shasther-bideshmukhin-michil-2",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2017-10-22-shasther-bideshmukhin-michil-2",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2017-10-16-shasther-bideshmukhin-michil-1",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2017-10-16-shasther-bideshmukhin-michil-1",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2017-10-16-shasther-bideshmukhin-michil-1",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2017-10-16-shasther-bideshmukhin-michil-1",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2017-10-16-shasther-bideshmukhin-michil-1",
+        "field": "body.0.paragraphs.16"
+      },
+      {
+        "slug": "2017-10-04-shastho-khater-shikriti",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2017-10-04-shastho-khater-shikriti",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2017-10-04-shastho-khater-shikriti",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2017-10-04-shastho-khater-shikriti",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2017-10-04-shastho-khater-shikriti",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2017-10-04-shastho-khater-shikriti",
+        "field": "body.0.paragraphs.17"
+      },
+      {
+        "slug": "2017-10-04-shastho-khater-shikriti",
+        "field": "body.0.paragraphs.20"
+      },
+      {
+        "slug": "2017-09-17-shonir-kobole-facebook",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2017-09-17-shonir-kobole-facebook",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2017-09-17-shonir-kobole-facebook",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2017-09-17-shonir-kobole-facebook",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2017-09-17-shonir-kobole-facebook",
+        "field": "body.0.paragraphs.21"
+      },
+      {
+        "slug": "2017-09-17-shonir-kobole-facebook",
+        "field": "body.0.paragraphs.27"
+      },
+      {
+        "slug": "2017-09-17-shonir-kobole-facebook",
+        "field": "body.0.paragraphs.29"
+      },
+      {
+        "slug": "2017-09-17-shonir-kobole-facebook",
+        "field": "body.0.paragraphs.30"
+      },
+      {
+        "slug": "2017-09-17-shonir-kobole-facebook",
+        "field": "body.0.paragraphs.31"
+      }
+    ],
+    "count": 35
+  },
+  "liveSeoEvidence": {
+    "checkpoint": "live-checkpoint-253.json",
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": []
+  },
+  "smoke": {
+    "passed": true,
+    "scope": "All500 article routes/images, revision agreement, document security headers, Bengali search, feed and anonymous private-endpoint denial."
+  },
+  "articleReviewEvidence": [
+    {
+      "number": 485,
+      "slug": "2017-11-05-hingsro-manush-o-probhubhokto-kukur-1",
+      "status": "needs-owner-confirmation",
+      "evidence": {
+        "reviewedAt": "2026-12-12T15:06:40.951812+00:00",
+        "recordedAt": "2026-12-12T15:06:41.121556+00:00",
+        "paragraphsRead": 13,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "4a2550de73ca67a118ea05f18b26d91f36ea4344e1e6d2b2db10baee84853258",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Actually read all13 stored paragraphs/title/caption/emptyheading in two bounded outputs. Three narrow corrections হাসপাতালে/দিয়েছে/সংক্রামক adjective. Preserve all historical legal/medical/animalbehavior claims, numericaldetails, allegations and names, direct quoted dialect/religious/literary statements verbatim. Preserve author erroneous queen/filmclaims corrected explicitly in part2paragraph13, no factual rewriting. OriginalURL/authorNote absent, exacttitle/byline/year query noresults. Ambiguous জিঘাংসাকে explicitly ownerpending. Primary identity/date remain pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "কেন্দ্রীয় পশু হাসপাতালের পাঠানো হয়েছে।",
+          "after": "কেন্দ্রীয় পশু হাসপাতালে পাঠানো হয়েছে।",
+          "occurrences": 1,
+          "reason": "Correct case suffix, verb person vowel or adjective form only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "কোন কুকুর কাউকে কামড় দিয়েছি বলে শুনিনি।",
+          "after": "কোন কুকুর কাউকে কামড় দিয়েছে বলে শুনিনি।",
+          "occurrences": 1,
+          "reason": "Correct case suffix, verb person vowel or adjective form only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "এ দূষণ সংক্রমণ ব্যাধির মতো",
+          "after": "এ দূষণ সংক্রামক ব্যাধির মতো",
+          "occurrences": 1,
+          "reason": "Correct case suffix, verb person vowel or adjective form only; preserve historical narrative."
+        }
+      ],
+      "unresolved": [
+        "Paragraph8 এত বেশিসংখ্যক জিঘাংসাকে: owner asked whether জিঘাংসুদের intended; original retained."
+      ]
+    },
+    {
+      "number": 486,
+      "slug": "2017-10-29-shasther-bideshmukhin-michil-3",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T15:07:28.493128+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "4eeceea323553aec6f40e9a08f1678fb175682fdd7971556a695dad24040f679",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all12 stored paragraphs/title/caption/emptyheading in two bounded outputs. One punctuation-only dash separating reported statement from attribution, no added words. Preserve all historical medical claims, care complaints, allegations and names, familydetails অর্ণব/ঐশী and মাওলানা ছালেহ আহমেদ, exact thirdparty quotations, older অধিদফতর/নসীব/বিদেশমুখিন and attested তোষামদ variant. No factual or structural rewrite. OriginalURL/authorNote absent. Exacttitle/byline search no matching primarysource, independent identity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T15:07:29.178Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "চিকিৎসকদের উপর জনগণের চাহিদাও বেশি আরেকজন ফেসবুক বন্ধু মন্তব্য করেছেন।",
+          "after": "চিকিৎসকদের উপর জনগণের চাহিদাও বেশি—আরেকজন ফেসবুক বন্ধু মন্তব্য করেছেন।",
+          "occurrences": 1,
+          "reason": "Separate reported statement from attribution with em dash only; no words added or removed."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 487,
+      "slug": "2017-10-22-shasther-bideshmukhin-michil-2",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T15:08:12.880009+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0e964b7aca57981bb264b523e7c53dc4b7435437a880bfcf82dd5f09a747461a",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all12 stored paragraphs/title/caption/emptyheading in two bounded outputs. Two narrow verbvowel corrections ওঠা/মেলে. Preserve historical medicalclaims, reported malpractice and familytestimonials without factual repair or medicalguidance, private persons দেওয়ান আবদুস সুলতান/আল্লাহ মালিক কাজেমী/পারভীন and all direct quotations including dialect and attribution, dates/counts and old বিদেশমুখিন/কাহিনী/দেয়ার variants. Firstpart16October referenced internally, not independent evidence for current publicationdate. No structural rewrite. PrimaryURL/authorNote absent; exacttitle/partquery noresults; independent identity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T15:08:13.463Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "মৃতদেহের হঠাৎ জীবিত হয়ে উঠা।",
+          "after": "মৃতদেহের হঠাৎ জীবিত হয়ে ওঠা।",
+          "occurrences": 1,
+          "reason": "Correct infinitive or finite verb vowel only; preserve original historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "তার প্রমাণ মিলে ১৮ অক্টোবরের",
+          "after": "তার প্রমাণ মেলে ১৮ অক্টোবরের",
+          "occurrences": 1,
+          "reason": "Correct infinitive or finite verb vowel only; preserve original historical assertions."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 488,
+      "slug": "2017-10-16-shasther-bideshmukhin-michil-1",
+      "status": "needs-owner-confirmation",
+      "evidence": {
+        "reviewedAt": "2026-12-12T15:09:12.189555+00:00",
+        "recordedAt": "2026-12-12T15:09:12.372125+00:00",
+        "paragraphsRead": 18,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "6fdc35d98f3a5dd8db0ed05075819d892c352faeb2c6d2b44f8eb0cb8f253dce",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Actually read all18 stored paragraphs/title/caption/emptyheading in three bounded outputs. Two narrow case/finiteverb corrections যুক্তরাজ্যকেও/ওঠে. Preserve all historical medical/clinical claims including anecdotaldiagnoses/treatments, allegations, officials and propernames, money/counts/dates, direct thirdpartyquotes verbatim (including এয়ার অ্যাম্বুলেন্স ওঠাবেন), older অধিদফতর/আঙ্গিনা/ধর্ণা/এক্ষুণি/স্বত্ববান variants. No current medical guidance, factual corrections or structural rewrite. Ambiguous শরণাপন্ন explicitly ownerpending, no guessed replacement. OriginalURL/authorNote absent; exacttitle/firstpartquery noresults; primaryidentity/online date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "যুক্তরাষ্ট্র ও যুক্তরাজ্যেকেও চিকিৎসার",
+          "after": "যুক্তরাষ্ট্র ও যুক্তরাজ্যকেও চিকিৎসার",
+          "occurrences": 1,
+          "reason": "Correct duplicated case suffix or finite verb vowel only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "মৃত্যুপথযাত্রী রোগী সুস্থ হয়ে উঠে তখন",
+          "after": "মৃত্যুপথযাত্রী রোগী সুস্থ হয়ে ওঠে তখন",
+          "occurrences": 1,
+          "reason": "Correct duplicated case suffix or finite verb vowel only; preserve historical narrative."
+        }
+      ],
+      "unresolved": [
+        "Paragraph13 শরণাপন্ন অবস্থায় বাধ্য হয়ে ছুটলেন ভারতে: owner asked intended wording; original retained."
+      ]
+    },
+    {
+      "number": 489,
+      "slug": "2017-10-04-shastho-khater-shikriti",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T15:10:09.662840+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "895a2c10ca8c14ae589d78f43c8e4289a7161b1968affe25a725e77d15cbed26",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all21 stored paragraphs/title/caption/emptyheading in three bounded outputs. Four narrow duplicate/case corrections mortalityহার duplication, ওজনের, বাংলাদেশ subjectcase, quotedinstitution possessive’-এর. Preserve all historical medical/legal/development/statistical claims including vaccinationcounts, lifespan comparisons, maternaldefinition and numerical contradictions without factual updates or current guidance; propernames and exactquoted reports, older মহামারী/ধনুষ্টঙ্কার/অধিদফতর/অনবচ্ছিন্ন retained. PrimaryURL present but webopen inaccessible; directHTTPS certificate verification failed, no certificatebypass. HistoricalFacebook authorNote4October2017 retained as manuscriptprovenance only, no primaryverification claimed.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T15:10:10.411Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "শিশু মৃত্যুহার হার কমানো",
+          "after": "শিশু মৃত্যুহার কমানো",
+          "occurrences": 1,
+          "reason": "Remove duplicated word or correct grammatical case suffix/punctuation only; preserve all original figures and claims."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "শিশুর কম ওজন হার ছিল",
+          "after": "শিশুর কম ওজনের হার ছিল",
+          "occurrences": 1,
+          "reason": "Remove duplicated word or correct grammatical case suffix/punctuation only; preserve all original figures and claims."
+        },
+        {
+          "field": "body.0.paragraphs.15",
+          "before": "বাংলাদেশে এখন ধনুষ্টঙ্কারমুক্তও।",
+          "after": "বাংলাদেশ এখন ধনুষ্টঙ্কারমুক্তও।",
+          "occurrences": 1,
+          "reason": "Remove duplicated word or correct grammatical case suffix/punctuation only; preserve all original figures and claims."
+        },
+        {
+          "field": "body.0.paragraphs.19",
+          "before": "সার্জারি ইনস্টিটিউট’ র নির্মাণকাজ",
+          "after": "সার্জারি ইনস্টিটিউট’-এর নির্মাণকাজ",
+          "occurrences": 1,
+          "reason": "Remove duplicated word or correct grammatical case suffix/punctuation only; preserve all original figures and claims."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 490,
+      "slug": "2017-09-17-shonir-kobole-facebook",
+      "status": "needs-owner-confirmation",
+      "evidence": {
+        "reviewedAt": "2026-12-12T15:11:13.892113+00:00",
+        "recordedAt": "2026-12-12T15:11:14.085540+00:00",
+        "paragraphsRead": 33,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "f0c60f56b27548511ded43cb2aa49e853f95f8457c213ee0eb9fdb5a8dea9b93",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Actually read all33 stored paragraphs/title/caption/emptyheading in four bounded outputs. Four narrow finiteverb/case corrections ওঠে/ভাগাড়/মৃত্যু সংবাদ/প্রযুক্তির. Preserve all historical legal, medical, political and technology claims including selfitis/Einstein attribution and figures without factual repair or current guidance, exact friendquotes/dialect and familyanecdotes, older ফেইসবুক/পূজারী/কর্পোরেশন/ইসরাইলী/শরীফ/হ্যাকড্ variants. Preserve splitquoteparagraphs0–2 and29–30, no structural rewrite. Ambiguous সমতে explicitly ownerpending. PrimaryURL/authorNote absent, exacttitle/bylinequery noresults; identity/online date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "এরা হয়ে উঠে অশিষ্ট",
+          "after": "এরা হয়ে ওঠে অশিষ্ট",
+          "occurrences": 1,
+          "reason": "Correct finite verb spelling or missing/erroneous case suffix only; preserve historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.17",
+          "before": "হয়ে উঠছে অযৌক্তিক ভাগাড়ে।",
+          "after": "হয়ে উঠছে অযৌক্তিক ভাগাড়।",
+          "occurrences": 1,
+          "reason": "Correct finite verb spelling or missing/erroneous case suffix only; preserve historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.18",
+          "before": "অমিতাভ বচ্চনের মৃত্যু সংবাদে শেয়ার করার পর",
+          "after": "অমিতাভ বচ্চনের মৃত্যু সংবাদ শেয়ার করার পর",
+          "occurrences": 1,
+          "reason": "Correct finite verb spelling or missing/erroneous case suffix only; preserve historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.22",
+          "before": "প্রযুক্তি অপপ্রয়োগ করে মানুষ",
+          "after": "প্রযুক্তির অপপ্রয়োগ করে মানুষ",
+          "occurrences": 1,
+          "reason": "Correct finite verb spelling or missing/erroneous case suffix only; preserve historical assertions."
+        }
+      ],
+      "unresolved": [
+        "Paragraph21 বন্ধুদের সমতে আনার: owner asked whether স্বমতে intended; original retained."
+      ]
+    }
+  ],
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 411,
+    "corrected": 358,
+    "reviewedParagraphs": 4209,
+    "remaining": 89,
+    "tracks": {
+      "identity": {
+        "verified": 103,
+        "remaining": 397
+      },
+      "datesAndProvenance": {
+        "verified": 97,
+        "remaining": 403
+      },
+      "sourceAvailability": {
+        "verified": 429,
+        "remaining": 71
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 16,
+    "complete": false
+  },
+  "completionGate": {
+    "passed": false,
+    "reason": "Audit has required work remaining; strict gate retained."
+  },
+  "limitations": [
+    "Full audit remains active and incomplete.",
+    "Columns485 জিঘাংসাকে,488 শরণাপন্ন অবস্থায় and490 সমতে await owner clarification; original passages retained and verified live, excluded from full-review count.",
+    "Column489 recorded primaryURL inaccessible in webtool and directHTTPS failed certificate verification; no certificate bypass, recovered publisherdate or primarybody claimed.",
+    "Other originalURLs absent; fresh queries no matching primary publications. Independent identity/date verification pending.",
+    "Historical medical/legal/political claims, figures, names and quotations preserved without informational rewrites.",
+    "16 provenance issues and other owner-dependent editorial questions remain open.",
+    "Search Console indexing and field Core Web Vitals not certified."
+  ]
+}
