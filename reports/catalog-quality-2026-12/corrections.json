@@ -11904,5 +11904,129 @@
       "occurrences": 1,
       "reason": "Correct erroneous grammatical case suffix only; preserve original narrative and names."
     }
+  ],
+  "2017-11-05-hingsro-manush-o-probhubhokto-kukur-1": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "কেন্দ্রীয় পশু হাসপাতালের পাঠানো হয়েছে।",
+      "after": "কেন্দ্রীয় পশু হাসপাতালে পাঠানো হয়েছে।",
+      "occurrences": 1,
+      "reason": "Correct case suffix, verb person vowel or adjective form only; preserve historical narrative."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "কোন কুকুর কাউকে কামড় দিয়েছি বলে শুনিনি।",
+      "after": "কোন কুকুর কাউকে কামড় দিয়েছে বলে শুনিনি।",
+      "occurrences": 1,
+      "reason": "Correct case suffix, verb person vowel or adjective form only; preserve historical narrative."
+    },
+    {
+      "field": "body.0.paragraphs.12",
+      "before": "এ দূষণ সংক্রমণ ব্যাধির মতো",
+      "after": "এ দূষণ সংক্রামক ব্যাধির মতো",
+      "occurrences": 1,
+      "reason": "Correct case suffix, verb person vowel or adjective form only; preserve historical narrative."
+    }
+  ],
+  "2017-10-29-shasther-bideshmukhin-michil-3": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "চিকিৎসকদের উপর জনগণের চাহিদাও বেশি আরেকজন ফেসবুক বন্ধু মন্তব্য করেছেন।",
+      "after": "চিকিৎসকদের উপর জনগণের চাহিদাও বেশি—আরেকজন ফেসবুক বন্ধু মন্তব্য করেছেন।",
+      "occurrences": 1,
+      "reason": "Separate reported statement from attribution with em dash only; no words added or removed."
+    }
+  ],
+  "2017-10-22-shasther-bideshmukhin-michil-2": [
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "মৃতদেহের হঠাৎ জীবিত হয়ে উঠা।",
+      "after": "মৃতদেহের হঠাৎ জীবিত হয়ে ওঠা।",
+      "occurrences": 1,
+      "reason": "Correct infinitive or finite verb vowel only; preserve original historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.10",
+      "before": "তার প্রমাণ মিলে ১৮ অক্টোবরের",
+      "after": "তার প্রমাণ মেলে ১৮ অক্টোবরের",
+      "occurrences": 1,
+      "reason": "Correct infinitive or finite verb vowel only; preserve original historical assertions."
+    }
+  ],
+  "2017-10-16-shasther-bideshmukhin-michil-1": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "যুক্তরাষ্ট্র ও যুক্তরাজ্যেকেও চিকিৎসার",
+      "after": "যুক্তরাষ্ট্র ও যুক্তরাজ্যকেও চিকিৎসার",
+      "occurrences": 1,
+      "reason": "Correct duplicated case suffix or finite verb vowel only; preserve historical narrative."
+    },
+    {
+      "field": "body.0.paragraphs.12",
+      "before": "মৃত্যুপথযাত্রী রোগী সুস্থ হয়ে উঠে তখন",
+      "after": "মৃত্যুপথযাত্রী রোগী সুস্থ হয়ে ওঠে তখন",
+      "occurrences": 1,
+      "reason": "Correct duplicated case suffix or finite verb vowel only; preserve historical narrative."
+    }
+  ],
+  "2017-10-04-shastho-khater-shikriti": [
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "শিশু মৃত্যুহার হার কমানো",
+      "after": "শিশু মৃত্যুহার কমানো",
+      "occurrences": 1,
+      "reason": "Remove duplicated word or correct grammatical case suffix/punctuation only; preserve all original figures and claims."
+    },
+    {
+      "field": "body.0.paragraphs.11",
+      "before": "শিশুর কম ওজন হার ছিল",
+      "after": "শিশুর কম ওজনের হার ছিল",
+      "occurrences": 1,
+      "reason": "Remove duplicated word or correct grammatical case suffix/punctuation only; preserve all original figures and claims."
+    },
+    {
+      "field": "body.0.paragraphs.15",
+      "before": "বাংলাদেশে এখন ধনুষ্টঙ্কারমুক্তও।",
+      "after": "বাংলাদেশ এখন ধনুষ্টঙ্কারমুক্তও।",
+      "occurrences": 1,
+      "reason": "Remove duplicated word or correct grammatical case suffix/punctuation only; preserve all original figures and claims."
+    },
+    {
+      "field": "body.0.paragraphs.19",
+      "before": "সার্জারি ইনস্টিটিউট’ র নির্মাণকাজ",
+      "after": "সার্জারি ইনস্টিটিউট’-এর নির্মাণকাজ",
+      "occurrences": 1,
+      "reason": "Remove duplicated word or correct grammatical case suffix/punctuation only; preserve all original figures and claims."
+    }
+  ],
+  "2017-09-17-shonir-kobole-facebook": [
+    {
+      "field": "body.0.paragraphs.10",
+      "before": "এরা হয়ে উঠে অশিষ্ট",
+      "after": "এরা হয়ে ওঠে অশিষ্ট",
+      "occurrences": 1,
+      "reason": "Correct finite verb spelling or missing/erroneous case suffix only; preserve historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.17",
+      "before": "হয়ে উঠছে অযৌক্তিক ভাগাড়ে।",
+      "after": "হয়ে উঠছে অযৌক্তিক ভাগাড়।",
+      "occurrences": 1,
+      "reason": "Correct finite verb spelling or missing/erroneous case suffix only; preserve historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.18",
+      "before": "অমিতাভ বচ্চনের মৃত্যু সংবাদে শেয়ার করার পর",
+      "after": "অমিতাভ বচ্চনের মৃত্যু সংবাদ শেয়ার করার পর",
+      "occurrences": 1,
+      "reason": "Correct finite verb spelling or missing/erroneous case suffix only; preserve historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.22",
+      "before": "প্রযুক্তি অপপ্রয়োগ করে মানুষ",
+      "after": "প্রযুক্তির অপপ্রয়োগ করে মানুষ",
+      "occurrences": 1,
+      "reason": "Correct finite verb spelling or missing/erroneous case suffix only; preserve historical assertions."
+    }
   ]
 }
