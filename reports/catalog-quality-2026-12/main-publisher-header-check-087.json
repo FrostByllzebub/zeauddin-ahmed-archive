@@ -1,0 +1,89 @@
+{
+  "checkedAt": "2026-12-12T19:21:58.871476+00:00",
+  "indexCheckpoint": "publisher-main-source-discovery-078.json",
+  "startNumericIndex": 24,
+  "requestedMaximum": 6,
+  "results": [
+    {
+      "publisherId": "32064",
+      "originalUrl": "http://thesangbad.net/opinion/post-editorial/32064/",
+      "archiveTimestamp": "20210420013131",
+      "archivedUrl": "https://web.archive.org/web/20210420013131id_/http://thesangbad.net/opinion/post-editorial/32064/",
+      "requestedAt": "2026-12-12T19:21:40.275232+00:00",
+      "status": 200,
+      "bytes": 35021,
+      "htmlSha256": "15357a999b175b528eda56433bf5d9f075131c6f953ef0df8a5faa143164163b",
+      "title": "করোনার দ্বিতীয় ঢেউ",
+      "byline": "লতিফা নিলুফার পাপড়ি",
+      "dateLabel": "নিউজ আপলোড : ঢাকা , সোমবার, ০৫ এপ্রিল ২০২১",
+      "container": ".news-details",
+      "scope": "Header extraction only; full text not compared yet."
+    },
+    {
+      "publisherId": "32146",
+      "originalUrl": "http://thesangbad.net/opinion/post-editorial/32146/",
+      "archiveTimestamp": "20210420014903",
+      "archivedUrl": "https://web.archive.org/web/20210420014903id_/http://thesangbad.net/opinion/post-editorial/32146/",
+      "requestedAt": "2026-12-12T19:21:42.164660+00:00",
+      "status": 200,
+      "bytes": 29155,
+      "htmlSha256": "10f76e88ad41acaba0920d10cab4223332d2f003c19131276f349c728d1cc176",
+      "title": "বিশ্ব স্বাস্থ্য দিবস",
+      "byline": "অধ্যাপক ডা. মো. শারফুদ্দিন আহমেদ",
+      "dateLabel": "নিউজ আপলোড : ঢাকা , মঙ্গলবার, ০৬ এপ্রিল ২০২১",
+      "container": ".news-details",
+      "scope": "Header extraction only; full text not compared yet."
+    },
+    {
+      "publisherId": "32228",
+      "originalUrl": "http://thesangbad.net/opinion/post-editorial/32228/",
+      "archiveTimestamp": "20210420020321",
+      "archivedUrl": "https://web.archive.org/web/20210420020321id_/http://thesangbad.net/opinion/post-editorial/32228/",
+      "requestedAt": "2026-12-12T19:21:43.999064+00:00",
+      "status": 200,
+      "bytes": 42715,
+      "htmlSha256": "d4f28ce3deac98f2f60b84fc8297076d49c2e6ba25910d60ca17954cafd33dab",
+      "title": "স্বাস্থ্যবিধি মেনে চলাই একমাত্র উপায়",
+      "byline": "অধ্যাপক অরূপ রতন চৌধুরী",
+      "dateLabel": "নিউজ আপলোড : ঢাকা , বুধবার, ০৭ এপ্রিল ২০২১",
+      "container": ".news-details",
+      "scope": "Header extraction only; full text not compared yet."
+    },
+    {
+      "publisherId": "32229",
+      "originalUrl": "http://thesangbad.net/opinion/post-editorial/32229/",
+      "archiveTimestamp": "20210420015446",
+      "archivedUrl": "https://web.archive.org/web/20210420015446id_/http://thesangbad.net/opinion/post-editorial/32229/",
+      "requestedAt": "2026-12-12T19:21:51.911007+00:00",
+      "status": 200,
+      "bytes": 41754,
+      "htmlSha256": "f6a781f2607c23f46fee5a08e5522aead5ac3fb28ee1d2bf8653679ca6af9b24",
+      "title": "হাওরের পাশে দাঁড়ান",
+      "byline": "পাভেল পার্থ",
+      "dateLabel": "নিউজ আপলোড : ঢাকা , বুধবার, ০৭ এপ্রিল ২০২১",
+      "container": ".news-details",
+      "scope": "Header extraction only; full text not compared yet."
+    },
+    {
+      "publisherId": "32626",
+      "originalUrl": "http://thesangbad.net/opinion/post-editorial/32626/",
+      "archiveTimestamp": "20210412163229",
+      "archivedUrl": "https://web.archive.org/web/20210412163229id_/http://thesangbad.net/opinion/post-editorial/32626/",
+      "requestedAt": "2026-12-12T19:21:54.670673+00:00",
+      "status": 200,
+      "bytes": 43918,
+      "htmlSha256": "266fc768e664e735d4ebe7713af48209e64b817f92408924900911f1f844076a",
+      "title": "বাবুই পাখির ছানা হত্যার বিচার চাই",
+      "byline": "পাভেল পার্থ",
+      "dateLabel": "নিউজ আপলোড : ঢাকা , সোমবার, ১২ এপ্রিল ২০২১",
+      "container": ".news-details",
+      "scope": "Header extraction only; full text not compared yet."
+    }
+  ],
+  "limitations": [
+    "Header extraction only, not article identity/date verification.",
+    "HTTP429 stops batch immediately; no retry.",
+    "Upload date not automatically treated as first online publication."
+  ],
+  "disposition": "All inspected pages name other authors; none accepted as a Zeauddin Ahmed catalog source."
+}

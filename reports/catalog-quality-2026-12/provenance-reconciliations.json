@@ -383,21 +383,81 @@
         "originalUrl": ""
       },
       "after": {
-        "authorNote": "Matching secondary Views Bangladesh edition: মূল্যস্ফীতি কমানো আন্দোলন নিয়ন্ত্রণের চেয়ে অনেক বেশি কঠিন, by জিয়াউদ্দীন আহমেদ, at https://viewsbangladesh.com/bn/reducing-inflation-is-much-more-difficult-than-controlling-protests/. Publisher timestamp 2024-02-10T09:40:38.761Z corresponds to 2024-02-10 in Bangladesh (UTC+06). The secondary edition has editorial and paragraph-boundary differences; it does not replace the archived manuscript. Primary সংবাদ date 2024-02-10 is retained; its original publisher URL and exact timestamp remain independently unverified. Printed date is unknown. The earlier unresolved source note remains preserved in reconciliation history."
+        "authorNote": "Historical primary Sangbad page recovered and full corresponding text/byline compared: https://sangbad.net.bd/opinion/post-editorial/2024/114402/; archived replay https://web.archive.org/web/20240423020951/https://sangbad.net.bd/opinion/post-editorial/2024/114402/. Publisher date 2024-02-11. Catalog/manuscript10February2024 and matching Views Bangladesh edition10February retained pending owner clarification of Sangbad11February date; printed day unknown. Primary paragraph10 contains হলে missing from manuscript and secondary edition; owner wording question remains open. Original manuscript prose and earlier intake/search history retained; no factual rewrite."
       },
       "evidence": {
         "ledger": "reports/catalog-quality-2026-12/ledger.json",
         "source": {
-          "checkedAt": "2026-12-11T11:41:41.721759+00:00",
-          "url": "https://viewsbangladesh.com/bn/reducing-inflation-is-much-more-difficult-than-controlling-protests/",
-          "title": "মূল্যস্ফীতি কমানো আন্দোলন নিয়ন্ত্রণের চেয়ে অনেক বেশি কঠিন",
-          "author": "জিয়াউদ্দীন আহমেদ",
-          "timestamp": "2024-02-10T09:40:38.761Z",
-          "bangladeshLocalDate": "2024-02-10",
-          "scope": "Matching secondary publisher edition with editing and paragraph differences. Primary Sangbad 10 February retained, not independently verified. Printed date unknown. Same missing হলে omission at publisher."
+          "checkedAt": "2026-12-12T19:31:42.861856+00:00",
+          "number": 132,
+          "slug": "2024-02-10-mulyosphiti-kombe-kibhabe",
+          "catalogTitle": "মূল্যস্ফীতি কমবে কীভাবে",
+          "publisherTitle": "মূল্যস্ফীতি কমবে কীভাবে",
+          "publisherByline": "জিয়াউদ্দীন আহমেদ",
+          "originalPublisherUrl": "https://sangbad.net.bd/opinion/post-editorial/2024/114402/",
+          "archivedUrl": "https://web.archive.org/web/20240423020951id_/https://sangbad.net.bd/opinion/post-editorial/2024/114402/",
+          "archiveTimestamp": "20240423020951",
+          "htmlSha256": "a3677aa992618f60f21304ac0f8fbe381a2f80ca65915c792cd21e9f8ce7a602",
+          "publisherDateLabel": "রোববার, ১১ ফেব্রুয়ারী ২০২৪",
+          "publisherDate": "2024-02-11",
+          "catalogDate": "2024-02-10",
+          "catalogParagraphs": 8,
+          "publisherParagraphs": 15,
+          "catalogParagraphSha256": [
+            "895a6c7e563c5fecf3bf27a840dceecb2ce3e7a06d7836de037b8f7220077e10",
+            "c1a32ddfd90eddb82354f07bade7605f14dc8c6dfaaa010738777e5e6cb43c85",
+            "edb2012aa30b484d64e2f04632df192ea149c984d581dd8854f0e7a801bace90",
+            "68178e851a8f4d394aafb4bd5be70145162a3de9cb77e7e0391aae38428073e5",
+            "f8de18e755ea1f9434eeeaa8d4476a396466db12ec711aad9d0004aac3bdabd0",
+            "defc47580bb4d3951d82a1633098f2264aff0866ce85a7e340e303c0b62fd202",
+            "48bd3a3400c4591c04662cd5df927abdd5038aea2a38990053385b7c5c2bf709",
+            "3c18e11f48bb5e1dbec92794590fc6161240a8ac69b46fe172cd691191463cf7"
+          ],
+          "publisherParagraphSha256": [
+            "f2f5705ece19ab8bc276a899394d8161783d3eed9563b035aa44bd38ba3e8719",
+            "1d7866e44d97351928e41651643495a28568d78421bd3587d1fa6be894e58e62",
+            "7fb5bb369914ecc92bc2763c5dbde74718816d4941e1acb7e3c286813aef59be",
+            "f8e66997d7671986b88aab08229686c2d7c3f8406e77a698d1ea8ef309d6eaba",
+            "5697d4d8094963fad590f2426ae2f89b653f6c1ca3135c0c4e667275d02745cf",
+            "6cd476c0628abd440c16c9df92a57ac99f067768a7ceff12b22be2da3976103d",
+            "86c72c424fc94a87bb7c0a7dd8a41cbde42f65552bc2b558ea156ce52fb6fda1",
+            "c38640eb53dd9ba555c7480599c9d17e03313e1117828500371432a0e2a1e066",
+            "1b201cabc3a8a40dffc0fc0ba5b9410ed13678148204b2693abdb2cbd19df587",
+            "d02f4fc68d27459da8aa83f96f21fad1c11a1a1b4835865766866628c18aaf54",
+            "7b2906020e6bca54000c93d27505150c9656cc0fa7d05813784bd746a8bb02a5",
+            "764bd6b0013d0ba763210bacf2a48bc38a46d2f3fb1bf0b38615b580c144fb6c",
+            "6441394ace9c2fb8a3d503e3c26ba71c76634f4e3c2e218ff2e58b224ad4f16e",
+            "aed42e5379c3ea77d1ec8d673b88d651b693294495983687062809c648ff905b",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "reviewScope": "Full catalog and corresponding publisher paragraphs read in bounded outputs. Initial truncated179/182 passages re-read fully. Identity comparison only; no factual or stylistic rewriting.",
+          "limitations": [
+            "Historical archived primary article, not present-day original URL availability.",
+            "No print edition day inferred from archive capture or unlabeled publisher date.",
+            "No new proofreading completion or prose correction claimed.",
+            "No PDF/screenshot capture claimed."
+          ],
+          "notes": "All8 catalog paragraphs correspond to13 publisher main paragraphs with different joins. Publisher paragraph10 explicitly contains হলে missing from catalog6 and secondary Views edition. Owner asked again with new primary evidence. Primary Sangbad date11February differs from manuscript/Views10February; owner online/print question pending. All assertions preserved.",
+          "ownerWordingStatus": "awaiting-owner-confirmation",
+          "dateStatus": "awaiting-owner-confirmation"
         },
-        "reviewedAt": "2026-12-11T11:41:41.738228+00:00"
-      }
+        "reviewedAt": "2026-12-12T19:31:42.861856+00:00"
+      },
+      "previousEvidence": [
+        {
+          "ledger": "reports/catalog-quality-2026-12/ledger.json",
+          "source": {
+            "checkedAt": "2026-12-11T11:41:41.721759+00:00",
+            "url": "https://viewsbangladesh.com/bn/reducing-inflation-is-much-more-difficult-than-controlling-protests/",
+            "title": "মূল্যস্ফীতি কমানো আন্দোলন নিয়ন্ত্রণের চেয়ে অনেক বেশি কঠিন",
+            "author": "জিয়াউদ্দীন আহমেদ",
+            "timestamp": "2024-02-10T09:40:38.761Z",
+            "bangladeshLocalDate": "2024-02-10",
+            "scope": "Matching secondary publisher edition with editing and paragraph differences. Primary Sangbad 10 February retained, not independently verified. Printed date unknown. Same missing হলে omission at publisher."
+          },
+          "reviewedAt": "2026-12-11T11:41:41.738228+00:00"
+        }
+      ]
     },
     "2024-02-03-transgender-niye-joto-hattgol": {
       "before": {
@@ -1517,6 +1577,261 @@
           "scope": "Actual preserved original publisher article plus owner-confirmed online/print distinction; no current original HTTP success asserted."
         },
         "reviewedAt": "2026-12-12T19:09:39.740862+00:00"
+      }
+    },
+    "2024-09-14-abar-tora-manush-ho": {
+      "before": {
+        "authorNote": "Exact-title Facebook-profile search for ‘আবার তোরা মানুষ হ’ returned no public Zeauddin Ahmed Bitu post. The related search ‘মানুষ হ’ returned unrelated posts by other users and no matching Bitu column. Web searches returned similarly titled cultural and opinion pieces by other authors, but no matching ১৪ September ২০২৪ article or safe original URL. This record remains unresolved.",
+        "publishedAt": "2024-09-14",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Historical primary Sangbad page recovered and full corresponding text/byline compared: https://sangbad.net.bd/opinion/post-editorial/2024/125626/; archived replay https://web.archive.org/web/20240925180904/https://sangbad.net.bd/opinion/post-editorial/2024/125626/. Publisher date 2024-09-14. Publisher date matches catalog/manuscript; no separate print day inferred. Original manuscript prose and earlier intake/search history retained; no factual rewrite."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-12T19:31:42.861856+00:00",
+          "number": 112,
+          "slug": "2024-09-14-abar-tora-manush-ho",
+          "catalogTitle": "‘আবার তোরা মানুষ হ’",
+          "publisherTitle": "‘আবার তোরা মানুষ হ’",
+          "publisherByline": "জিয়াউদ্দীন আহমেদ",
+          "originalPublisherUrl": "https://sangbad.net.bd/opinion/post-editorial/2024/125626/",
+          "archivedUrl": "https://web.archive.org/web/20240925180904id_/https://sangbad.net.bd/opinion/post-editorial/2024/125626/",
+          "archiveTimestamp": "20240925180904",
+          "htmlSha256": "591ad378ffa7d59772d9e043aeb964698d773b74da961a2f64a12a5a52a1674a",
+          "publisherDateLabel": "শনিবার, ১৪ সেপ্টেম্বর ২০২৪",
+          "publisherDate": "2024-09-14",
+          "catalogDate": "2024-09-14",
+          "catalogParagraphs": 8,
+          "publisherParagraphs": 12,
+          "catalogParagraphSha256": [
+            "3c528604f8353575218697a20b41e60a87c0d8885ca019776d815dd06f3d5731",
+            "0cc6032e7b6d621cb976bd096e932576325d85ea3380dedcacc7d6ffd8bd3129",
+            "ef52c6b5ae02e0909682f4df0bf88047981dd6f870bd2ea1a3012d88b3edec99",
+            "af5e70ac99e0de66f7c8d7161970b7cf1a30504e48575b3d8c8047dbf37ae76a",
+            "28aadb0e2f993b6587607266792c10eb3c0359133d1f1ca5db840d341aab48e6",
+            "1ff0f35b9ce3c653a72fc28d0b09aaec7859d022fb6c062b3e6d08f2ecbd5825",
+            "7f7d1497ffa27b2fee1d99d3d24726a865a44624d9674f0152adfe0884c154a7",
+            "d630c5b6e6a9aa7990c6d2a481b1a0ff4f06194ffcc58cf00f5d7d72d388bd14"
+          ],
+          "publisherParagraphSha256": [
+            "c11f24cf397330d9fdda47b3ead4c45d57d76ca5d58975d60967ea30a5ad78af",
+            "5fc672e57866dd082c94f92bcaf260f74dd258c7bbba846d6003115939d8dcf8",
+            "3700e0b705ad53433274b06e4c9dd0522344cc3dc78e93602cbebc178d2646c1",
+            "0e2a16feece9110977c6fa8f4f09daa46061bf2e9af2e1d1ea4692a31a9d665e",
+            "357c8af5e90729f400235168046894fe03069289e5c0d69ede78264371503ccb",
+            "9e625df24d8cb4bd29761839b45dca528e75682857fdfba9d48acaae3f82243a",
+            "d7e37e4b3f6e66f94ddc2b7a4e435865e3c5ce6192ab754fcc81462314e70997",
+            "a08d2bbd629a82b76fe2df618eef7684f244038b5ddf3b10200c0b4760a0c7d5",
+            "439ec6bde4597cc42ce987cf887b8b31e7e039b046b65cb4666022e6444a39b9",
+            "a98dc472ee8420bd96d1f73e9e5d6f93c299fd91f2afd76425e4fa1de57d085d",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "reviewScope": "Full catalog and corresponding publisher paragraphs read in bounded outputs. Initial truncated179/182 passages re-read fully. Identity comparison only; no factual or stylistic rewriting.",
+          "limitations": [
+            "Historical archived primary article, not present-day original URL availability.",
+            "No print edition day inferred from archive capture or unlabeled publisher date.",
+            "No new proofreading completion or prose correction claimed.",
+            "No PDF/screenshot capture claimed."
+          ],
+          "notes": "All8 catalog paragraphs correspond to9 primary main paragraphs, catalog7 joins publisher7/8. Publisher3 has substantive edited wording on madrasa allegations; publisher7 omits manuscript professional honorifics. Preserve manuscript and owner-confirmed brother name. Publisher5 reads হত মর্যাদা শত অনুতাপ; combined owner wording question remains open. Date14September matches catalog.",
+          "dateStatus": "verified-matching-primary-date"
+        },
+        "reviewedAt": "2026-12-12T19:31:42.861856+00:00"
+      }
+    },
+    "2023-01-28-pathyo-boite-darwin-er-totto": {
+      "before": {
+        "authorNote": "Exact-title Facebook-profile search for ‘পাঠ্য বইতে ডারউইনের তত্ত্ব’ returned no public Zeauddin Ahmed Bitu post. The narrower search ‘ডারউইনের তত্ত্ব’ surfaced a different Bitu column dated ২৩ April ২০২২, ‘বিশ্বাস আর যুক্তির দ্বন্দ্ব’, not this ২৮ January ২০২৩ record. No matching article body, publication metadata, or original URL was exposed; this record remains unresolved.",
+        "publishedAt": "2023-01-28",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Historical primary Sangbad page recovered and full corresponding text/byline compared: https://sangbad.net.bd/opinion/post-editorial/86596/; archived replay https://web.archive.org/web/20230327004705/https://sangbad.net.bd/opinion/post-editorial/86596/. Publisher date 2023-01-28. Publisher date matches catalog/manuscript; no separate print day inferred. Original manuscript prose and earlier intake/search history retained; no factual rewrite."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-12T19:31:42.861856+00:00",
+          "number": 179,
+          "slug": "2023-01-28-pathyo-boite-darwin-er-totto",
+          "catalogTitle": "পাঠ্যবইতে ডারউইনের তত্ত্ব",
+          "publisherTitle": "পাঠ্য বইয়ে ডারউইনের তত্ত্ব",
+          "publisherByline": "জিয়াউদ্দীন আহমেদ",
+          "originalPublisherUrl": "https://sangbad.net.bd/opinion/post-editorial/86596/",
+          "archivedUrl": "https://web.archive.org/web/20230327004705id_/https://sangbad.net.bd/opinion/post-editorial/86596/",
+          "archiveTimestamp": "20230327004705",
+          "htmlSha256": "96411905d619b67b9aefb3d6af1a2b298cbdafd67f87b2a3f88fcd053de5b2c3",
+          "publisherDateLabel": "শনিবার, ২৮ জানুয়ারী ২০২৩",
+          "publisherDate": "2023-01-28",
+          "catalogDate": "2023-01-28",
+          "catalogParagraphs": 7,
+          "publisherParagraphs": 12,
+          "catalogParagraphSha256": [
+            "0fce1de45216cb4046b4f8d6c26b78c529daa7e69ccc426148025e56a9d183ee",
+            "d8feb65fd3feb05edcedf56b72127325a9a9c6d3f5a9603e784c326d7b5fb476",
+            "eaaaa0b036997c8c88ffacbb5b3982da2798080a5c7cd0cedecdb8a160df00b3",
+            "ead86bdaaf2a59896ea1783231cb3231cfd33650776c19664cfce421a635d93f",
+            "0672f970f44439ec38f4fb9f2aade96fc6476386302594f58a18ca9751d030cf",
+            "29a8ab24c0d0246580f30f1efd87e63585c6d9149d08efa38e05fcfc32f48030",
+            "e0779106c8dd762e740cd0f23bc87126b98c7ef0919c2f9c50007ee40566db98"
+          ],
+          "publisherParagraphSha256": [
+            "3da6c74f0d3caf13294fbf84b33c6762f507cb4297417f08da7e44bd7f0662cc",
+            "ba0403c2570aa3109e2ae979f482b310f2a04948ae1216d48c769cb86fc15ff5",
+            "80db6cb8d81b0a2de81a58f100e6bc4b06f72cfcdd27dd7cc47ebd9c9cea7c89",
+            "ba9e8afb66c8361922afe01b75acc89c403325b8c7cf340cb17c0fa654bff74c",
+            "1e409ca7633c8eeae9475c6b412fe7a83e377ea22742d25d111637ef3331a59d",
+            "ea9bfc9eabb9b6ab704ce14496439ddd60a78faab7cd0cd5e7cde77745806a1f",
+            "ec963f7e5f4cfe5aed1f56227d6cd825115e0d85c9cd0d36cb3779d54e9b3063",
+            "850152a77fbb7e0616045bbf10dd7412000467c3b680dd5d8cfc7c0954e14920",
+            "c6a9ab3caaa57c0b631c4e79914e939f97df068fc75c83922978b558e40c41b4",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "38f544c85b60d873363c8acc2796caa4e5ba2125d0ab6baeecb17f95101694db",
+            "b2765333f255bceb15d60af811bbcdba0b371ed45f0b9bf4527b2b9ec32d1290"
+          ],
+          "reviewScope": "Full catalog and corresponding publisher paragraphs read in bounded outputs. Initial truncated179/182 passages re-read fully. Identity comparison only; no factual or stylistic rewriting.",
+          "limitations": [
+            "Historical archived primary article, not present-day original URL availability.",
+            "No print edition day inferred from archive capture or unlabeled publisher date.",
+            "No new proofreading completion or prose correction claimed.",
+            "No PDF/screenshot capture claimed."
+          ],
+          "notes": "Catalog0–2 correspond to publisher0–2; catalog3 joins publisher3/4; catalog4→publisher5; catalog5→publisher7; catalog6→publisher8. Publisher6 repeats a sentence found in3; excluded from correspondence only, no catalog deletion. Publisher9 empty,10biography,11email. Publisher7 also says সম্ভব হয়: existing polarity question remains open. Title পাঠ্য বইয়ে vs catalog পাঠ্যবইতে retained. All scientific/religious assertions retained.",
+          "dateStatus": "verified-matching-primary-date"
+        },
+        "reviewedAt": "2026-12-12T19:31:42.861856+00:00"
+      }
+    },
+    "2023-01-21-nirbachon-komishoner-bishshoyjoggyota": {
+      "before": {
+        "authorNote": "Exact-title Facebook-profile search for ‘নির্বাচন কমিশনের বিশ্বাসযোগ্যতা’ returned a differently titled Bitu column dated ৯ February ২০২০, ‘আমি ভোট দিয়েছি’. The broader search ‘নির্বাচন কমিশন’ surfaced unrelated Bitu columns from ২০১৯, ২০২১, ২০২৫, and ২০২৬, plus other-account posts. No matching ২১ January ২০২৩ article body, publication metadata, or original URL was exposed; this record remains unresolved.",
+        "publishedAt": "2023-01-21",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Historical primary Sangbad page recovered and full corresponding text/byline compared: https://sangbad.net.bd/opinion/post-editorial/86051/; archived replay https://web.archive.org/web/20230327003412/https://sangbad.net.bd/opinion/post-editorial/86051/. Publisher date 2023-01-21. Publisher date matches catalog/manuscript; no separate print day inferred. Original manuscript prose and earlier intake/search history retained; no factual rewrite."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-12T19:31:42.861856+00:00",
+          "number": 182,
+          "slug": "2023-01-21-nirbachon-komishoner-bishshoyjoggyota",
+          "catalogTitle": "নির্বাচন কমিশনের বিশ্বাসযোগ্যতা",
+          "publisherTitle": "নির্বাচন কমিশনের বিশ্বাসযোগ্যতা",
+          "publisherByline": "জিয়াউদ্দীন আহমেদ",
+          "originalPublisherUrl": "https://sangbad.net.bd/opinion/post-editorial/86051/",
+          "archivedUrl": "https://web.archive.org/web/20230327003412id_/https://sangbad.net.bd/opinion/post-editorial/86051/",
+          "archiveTimestamp": "20230327003412",
+          "htmlSha256": "dd137aed1aa98bace63814030029d7ee9dbeb6c5ef1d8d311ff7e546946d4bde",
+          "publisherDateLabel": "শনিবার, ২১ জানুয়ারী ২০২৩",
+          "publisherDate": "2023-01-21",
+          "catalogDate": "2023-01-21",
+          "catalogParagraphs": 7,
+          "publisherParagraphs": 9,
+          "catalogParagraphSha256": [
+            "20f9859dad5de1a79731b9502ad179dcc1e00c4a4c08d6253cc2029960a1db46",
+            "2fe46eba0544a90d0c7385d9a802f39562f9a26f321859b498dc6e860b4360de",
+            "5c99e46f049c5453462434bb39bad326be21615d8428e5b0b8c45db9ff4c403f",
+            "79833ac642e02eb9257a749265d45c50efff70955475bbca92df4f1e70f28468",
+            "8a35818312c29a300469d2e34e159c141e6f76e7a75565b30c536a49d79de1f5",
+            "6a5b0e42e6c3ad50bf61bc8193a97a7d6b122084b94e385af85620238df8ea19",
+            "6c57b2161c54bbe342d1ff816064d7bb9d56f9b420259d33e8aaa877a2128dee"
+          ],
+          "publisherParagraphSha256": [
+            "a6d117b2ccae9ceb11fada680e08f33d4621d69bba366cdef23940bea0d52fee",
+            "5208c2ba9f386f54d17430358975cc359c6d9eed4bc33d02b45a620d0e2c723a",
+            "068aba237e3e00201c5a13af186ccaa8bcee8aca214f81b5b9249b57a19fd0bf",
+            "b1231e0b8cf4f2ad0ed84aec995d368059ef2a80e1099de02e4fe742ef375edf",
+            "ff2d5981612089f9e598616c348d9f8b37041822d4b0e3f8a2dea1c35bb2bc33",
+            "d1815f5b3a4b106c21f2a158fa4001e681ef7a6f719541926661d3390a444e23",
+            "39d6e0e4153341b16e5c3862a44acaa3badaa800caded58fd5e179bf5da02e2a",
+            "c42da6876eff95aba001d1a64a43c5deb3e7141a9170139acb530fc01e6b7699",
+            "66c48e0f45f2d53ba88269ca9d2f163005a96ca76689801bf85b360aafc11ae6"
+          ],
+          "reviewScope": "Full catalog and corresponding publisher paragraphs read in bounded outputs. Initial truncated179/182 passages re-read fully. Identity comparison only; no factual or stylistic rewriting.",
+          "limitations": [
+            "Historical archived primary article, not present-day original URL availability.",
+            "No print edition day inferred from archive capture or unlabeled publisher date.",
+            "No new proofreading completion or prose correction claimed.",
+            "No PDF/screenshot capture claimed."
+          ],
+          "notes": "All7 catalog paragraphs correspond to publisher0–5 and7. Publisher6 repeats sentence from1. Different words/synonyms/formal inflections retained, including manuscript সাংসদদের vs publisher সংসদ সদস্যদের. Publisher8 biography separate. Same title/byline/date.",
+          "dateStatus": "verified-matching-primary-date"
+        },
+        "reviewedAt": "2026-12-12T19:31:42.861856+00:00"
+      }
+    },
+    "2022-12-03-americar-moddhoborti-nirbachon": {
+      "before": {
+        "authorNote": "Exact-title Facebook-profile search for ‘আমেরিকার মধ্যবর্তী নির্বাচন’ returned no result. The broader search ‘মধ্যবর্তী নির্বাচন’ did not expose an attributable Zeauddin Ahmed Bitu post or matching article body. No publication metadata or original URL was inferred; this record remains unresolved.",
+        "publishedAt": "2022-12-03",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Historical primary Sangbad page recovered and full corresponding text/byline compared: https://sangbad.net.bd/opinion/post-editorial/82220/; archived replay https://web.archive.org/web/20230201085437/https://sangbad.net.bd/opinion/post-editorial/82220/. Publisher date 2022-12-03. Publisher date matches catalog/manuscript; no separate print day inferred. Original manuscript prose and earlier intake/search history retained; no factual rewrite."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-12T19:31:42.861856+00:00",
+          "number": 193,
+          "slug": "2022-12-03-americar-moddhoborti-nirbachon",
+          "catalogTitle": "আমেরিকার মধ্যবর্তী নির্বাচন",
+          "publisherTitle": "আমেরিকার মধ্যবর্তী নির্বাচন",
+          "publisherByline": "জিয়াউদ্দীন আহমেদ",
+          "originalPublisherUrl": "https://sangbad.net.bd/opinion/post-editorial/82220/",
+          "archivedUrl": "https://web.archive.org/web/20230201085437id_/https://sangbad.net.bd/opinion/post-editorial/82220/",
+          "archiveTimestamp": "20230201085437",
+          "htmlSha256": "13753915a8ae7110daf5416cd57c95f550cecbf213b1f877b6cefba0b921a683",
+          "publisherDateLabel": "শনিবার, ০৩ ডিসেম্বর ২০২২",
+          "publisherDate": "2022-12-03",
+          "catalogDate": "2022-12-03",
+          "catalogParagraphs": 7,
+          "publisherParagraphs": 9,
+          "catalogParagraphSha256": [
+            "1033c9ba4a97a807d4c3e36509d2a60ea050d773ef271f53ba31290cdf5d90db",
+            "1d10b1e627781722ea6487899d1a9d917345e234e3f22dd7764f263341ac03f8",
+            "8d099f89a39eb67a8020c42535a026355886ccd2b702ab9cf241af6badd5927c",
+            "1f4f49ee5473391a4179ba9dadef464b959dc83a9e2bc87a81cf0d64997bd3b9",
+            "00de992a8d9873625a8fa1d947a2f31cffd3609004f23f335ad726449c62ccaa",
+            "32b32160c5ff01866a0ee7ee90a403c9b1db4dc5d8d225677cb3f73adcae4efa",
+            "67080b4841e45c57beee79b41569b1b79bf846615684d04c4e54501c901aed7b"
+          ],
+          "publisherParagraphSha256": [
+            "cc1afec0bc4e5af7e5024cbb2e725616009d85e6fbd18e5cea5c39e9e91e135d",
+            "aa1d2e78a814f9bf8e335cb2ad1490031a6ad43b6aba4973448dbb1db895a29c",
+            "18b245900f0d254855596abde1968d751255801793d810f7042bc66962ec407f",
+            "426a9ed62898536741126cd11f01a616006c594f126fecf4f9120e2b66870dfe",
+            "448c0354d7924f732eb75c942937a629a073f47ec02fb27d557de3dab0cb06df",
+            "8ae61655bafc5094dd82dd4d25fea2f0453725887e5925fa86f4d9a60179b340",
+            "71c3e9880ad5d15ecd793edb17f7f1396ec4083777ac20a1134d55d1e434703f",
+            "73fc2e73d601e9d41c516daded54f1c8dc138bf9c8535e2e793f706211d16fe5",
+            "4c1a93665d807a8ac766c7442630ec4e247ae7d66a6520a23b057188f0594fcb"
+          ],
+          "reviewScope": "Full catalog and corresponding publisher paragraphs read in bounded outputs. Initial truncated179/182 passages re-read fully. Identity comparison only; no factual or stylistic rewriting.",
+          "limitations": [
+            "Historical archived primary article, not present-day original URL availability.",
+            "No print edition day inferred from archive capture or unlabeled publisher date.",
+            "No new proofreading completion or prose correction claimed.",
+            "No PDF/screenshot capture claimed."
+          ],
+          "notes": "All7 catalog paragraphs correspond to publisher1–7. Publisher0 repeats a sentence from6; publisher8 biography. Preserve manuscript ক্ষেপা vs publisher ক্ষুব্ধ, ন্যাটো vs নেটো, পূর্বে vs আগে, quote/transliteration and all assertions. Same title/byline/date.",
+          "dateStatus": "verified-matching-primary-date"
+        },
+        "reviewedAt": "2026-12-12T19:31:42.861856+00:00"
       }
     }
   }

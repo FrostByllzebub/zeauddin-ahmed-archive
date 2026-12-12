@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-12T19:23:10.029898+00:00",
+  "indexCheckpoint": "publisher-main-source-discovery-078.json",
+  "indexedRows": 32,
+  "numericArticleRows": 29,
+  "numericPagesInspected": 29,
+  "matchingAuthorPages": 1,
+  "fullTextVerifiedCatalogEntry": 319,
+  "matchedArticleEvidence": "archived-publisher-verification-084.json",
+  "publishedResolution": "release-266.json",
+  "differentAuthorNumericPages": 28,
+  "titleUrlPagesInspected": 2,
+  "titleUrlDifferentAuthors": 2,
+  "titleUrlEvidence": [
+    "rejected-publisher-candidate-079.json",
+    "main-publisher-header-check-088.json"
+  ],
+  "categoryRootRows": 1,
+  "limitations": [
+    "Complete disposition of this specific 32-row index only, not all historical publisher pages.",
+    "Other-author pages excluded using actual headers; full text comparison not claimed.",
+    "No new identity/date or proofreading counts for rejected candidates."
+  ]
+}

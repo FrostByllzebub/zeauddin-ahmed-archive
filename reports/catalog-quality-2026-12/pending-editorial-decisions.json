@@ -199,7 +199,13 @@
           "contextSelection": "longest exact shared text; reading aid, not editorial evidence",
           "paragraphSha256": "48bd3a3400c4591c04662cd5df927abdd5038aea2a38990053385b7c5c2bf709",
           "status": "awaiting-owner-answer",
-          "answer": null
+          "answer": null,
+          "additionalSourceEvidence": {
+            "checkpoint": "archived-publisher-verification-096.json",
+            "archivedUrl": "https://web.archive.org/web/20240423020951id_/https://sangbad.net.bd/opinion/post-editorial/2024/114402/",
+            "publisherText": "টাকার আরও অবমূল্যায়ন করা হলে মূল্যস্ফীতিও আরও বেড়ে যাবে।",
+            "notes": "New primary includes হলে; previous secondary omitted it. Owner asked with new evidence."
+          }
         }
       ]
     },
@@ -2075,8 +2081,29 @@
       "answer": "অনলাইন ১৬ জানুয়ারি; মুদ্রিত ১৭ জানুয়ারি",
       "status": "resolved",
       "resolutionCheckpoint": "archived-publisher-verification-084.json"
+    },
+    {
+      "id": "P-132-1",
+      "number": 132,
+      "title": "মূল্যস্ফীতি কমবে কীভাবে",
+      "url": "https://zeauddinahmed.com/articles/2024-02-10-mulyosphiti-kombe-kibhabe",
+      "currentPublication": "সংবাদ",
+      "currentDateLabel": "১০ ফেব্রুয়ারি ২০২৪",
+      "recordedIssue": {
+        "id": "online-versus-print-date-132",
+        "status": "awaiting-owner-confirmation",
+        "owner": "archive owner",
+        "catalogDate": "2024-02-10",
+        "primaryPublisherDate": "2024-02-11",
+        "secondaryPublisherDate": "2024-02-10",
+        "checkpoint": "archived-publisher-verification-096.json",
+        "askedAt": "2026-12-12T19:31:42.861856+00:00",
+        "question": "Confirm Sangbad online10February2024 / printed11February2024, or retain discrepancy as uncertain? Actual primary header11February, manuscript and Views10February."
+      },
+      "answer": null,
+      "status": "awaiting-owner-answer"
     }
   ],
-  "provenanceQuestionCount": 19,
+  "provenanceQuestionCount": 20,
   "updatedAt": "2026-12-12T18:43:58.294035+00:00"
 }
