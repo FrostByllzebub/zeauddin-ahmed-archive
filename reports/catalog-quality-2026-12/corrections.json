@@ -10706,5 +10706,62 @@
       "occurrences": 1,
       "reason": "Remove accidental repeated করা only; preserve all historical assertions, names and reported religious statements."
     }
+  ],
+  "2019-01-01-nari-oyajer-akrshniy-upjiby": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "চিৎকার করে বলে উঠেন—",
+      "after": "চিৎকার করে বলে ওঠেন—",
+      "occurrences": 1,
+      "reason": "Correct finite ওঠেন/ওঠে only; preserve full dialect/religious quotations, all names and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "উচ্চস্বরে ধমক দিয়ে উঠেন,",
+      "after": "উচ্চস্বরে ধমক দিয়ে ওঠেন,",
+      "occurrences": 1,
+      "reason": "Correct finite ওঠেন/ওঠে only; preserve full dialect/religious quotations, all names and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "গণধর্ষণে মত্ত হয়ে উঠে।",
+      "after": "গণধর্ষণে মত্ত হয়ে ওঠে।",
+      "occurrences": 1,
+      "reason": "Correct finite ওঠেন/ওঠে only; preserve full dialect/religious quotations, all names and historical assertions."
+    }
+  ],
+  "2019-01-01-prkiya-shastiyogy-apradh-ny": [
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "লোকজনের আদালতে শরণাপন্ন",
+      "after": "লোকজনের আদালতের শরণাপন্ন",
+      "occurrences": 1,
+      "reason": "Correct narrow possessive/finite spelling only; preserve all historical legal/personal assertions, figures, names and quotes."
+    },
+    {
+      "field": "body.0.paragraphs.11",
+      "before": "মানুষ পরকীয়া প্রেমে আনন্দ খুঁজে।",
+      "after": "মানুষ পরকীয়া প্রেমে আনন্দ খোঁজে।",
+      "occurrences": 1,
+      "reason": "Correct narrow possessive/finite spelling only; preserve all historical legal/personal assertions, figures, names and quotes."
+    }
+  ],
+  "2019-01-01-mjuribihin-sangbadik": [
+    {
+      "field": "body.0.paragraphs.11",
+      "before": "চাঁদাবাজি করতে সাহসী হয়ে উঠে এবং",
+      "after": "চাঁদাবাজি করতে সাহসী হয়ে ওঠে এবং",
+      "occurrences": 1,
+      "reason": "Correct finite ওঠে only; preserve all proper names, direct quotes and historical assertions."
+    }
+  ],
+  "2019-01-01-soudi-meye-rahaf": [
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "ধর্মত্যাগীর জন্য তা হয়ে উঠে আরও ভয়ঙ্কর।",
+      "after": "ধর্মত্যাগীর জন্য তা হয়ে ওঠে আরও ভয়ঙ্কর।",
+      "occurrences": 1,
+      "reason": "Correct finite ওঠে only; preserve all historical assertions, names and religious quotations."
+    }
   ]
 }
