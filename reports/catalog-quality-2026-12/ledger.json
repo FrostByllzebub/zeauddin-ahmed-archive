@@ -20636,8 +20636,8 @@
       "url": "https://zeauddinahmed.com/articles/2022-12-01-roktokkhoi-shadhinota-songram",
       "baselineTextSha256": "e9e367c468dc19830d3604136460176542bc2485e5d22fe1543cebcdb2b50061",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -20788,6 +20788,25 @@
         "outcome": "http-error",
         "notes": "Direct publisher request received HTTP403. Access blocked in this audit environment; not evidence article was removed. OriginalURL and all prior evidence retained.",
         "httpStatus": 403
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T16:50:10.580680+00:00",
+        "checkpoint": "preserved-publisher-verification-009.json",
+        "notes": "All9 main paragraphs correspond to16 publisher paragraphs. Publisher uses modern বানান and some editorial wording, including অভ্যর্থনা জানান versus রিসিভ করেন in last paragraph. Owner-confirmed মহিউদ্দিন আহমেদ and older variants retained. No historical claims changed."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T16:50:10.580680+00:00",
+        "checkpoint": "preserved-publisher-verification-009.json",
+        "onlineDate": "2022-12-01",
+        "publisherDateLabel": "প্রকাশ: ০১ ডিসেম্বর ২০২২, ১২:১৭",
+        "printedEditionDate": null,
+        "notes": "Article-specific প্রকাশ label visually inspected in preserved PDF. Byline and full corresponding prose checked; masthead and capture date excluded."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-12T16:50:10.580680+00:00",
+        "checkpoint": "preserved-publisher-verification-009.json",
+        "allAssetHashesPassed": true,
+        "sourceCaptureDate": "2026-11-01T19:02:36.300Z"
       }
     },
     {
@@ -21842,8 +21861,8 @@
       "url": "https://zeauddinahmed.com/articles/2022-10-20-uponirbachon-batil-o-kichu-proshno",
       "baselineTextSha256": "c68a1e3c9c3612aab66e77d0d93cdd6553795af92d9397b039df68623af42b96",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -21945,6 +21964,25 @@
         "outcome": "http-error",
         "notes": "Direct publisher request received HTTP403. Access blocked in this audit environment; not evidence article was removed. OriginalURL and all prior evidence retained.",
         "httpStatus": 403
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T16:50:10.580680+00:00",
+        "checkpoint": "preserved-publisher-verification-009.json",
+        "notes": "All8 main paragraphs correspond to11 publisher paragraphs; paragraph8 is a matching author biography. Publisher abridges details and substitutes মজার for ইন্টারেস্টিং. Retain longer manuscript and original arguments; no new text edit."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T16:50:10.580680+00:00",
+        "checkpoint": "preserved-publisher-verification-009.json",
+        "onlineDate": "2022-10-20",
+        "publisherDateLabel": "প্রকাশ: ২০ অক্টোবর ২০২২, ১৪:৫০",
+        "printedEditionDate": null,
+        "notes": "Article-specific প্রকাশ label visually inspected in preserved PDF. Byline and full corresponding prose checked; masthead and capture date excluded."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-12T16:50:10.580680+00:00",
+        "checkpoint": "preserved-publisher-verification-009.json",
+        "allAssetHashesPassed": true,
+        "sourceCaptureDate": "2026-11-01T19:02:47.615Z"
       }
     },
     {
