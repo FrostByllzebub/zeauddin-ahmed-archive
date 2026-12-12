@@ -1,0 +1,582 @@
+{
+  "version": 265,
+  "verifiedAt": "2026-12-12T18:56:18.585085+00:00",
+  "sourceCommit": "81b6f01a73c6d9b5e146ff9b4d50aa89e5f39d1a",
+  "githubCommit": "741189981326862882847d153d97c0c64951815f",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_ea3a573362a481919a14024dd4233d5b",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_000000007de481f588ca0023a4acbaa7",
+    "content_hash": "sha256:a5025947efa809d6b0f3e10134b7517e8d3c973da4e47cd6fc9af094db587251",
+    "size_bytes": 177428480,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d988e54708191b421edb06181c604",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_ea3a573362a481919a14024dd4233d5b",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T18:55:23.267642+00:00"
+  },
+  "localGzipSha256": "73496d6a535425072575d159c22d538707d00ef2f9a38e15388b858f110acbbd",
+  "localGzipBytes": 129173021,
+  "tests": {
+    "passed": 79,
+    "failed": 0
+  },
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49012772544,
+    "headSha": "741189981326862882847d153d97c0c64951815f",
+    "status": "completed"
+  },
+  "sourceLinksAdded": 29,
+  "totalVerifiedArchivedSourceLinks": 46,
+  "missingOriginalPublisherUrlsRecovered": 29,
+  "exactLiveVerification": {
+    "verifiedAt": "2026-12-12T18:55:41.513918+00:00",
+    "results": [
+      {
+        "slug": "2024-09-21-jatiyo-shongit-niye-bitorko",
+        "sourceHref": "https://web.archive.org/web/20240925214049/https://sangbad.net.bd/opinion/post-editorial/2024/126091/",
+        "unchangedParagraphs": 11,
+        "passed": true
+      },
+      {
+        "slug": "2022-11-26-durnitir-sathe-orth-pacharer-shomporko",
+        "sourceHref": "https://web.archive.org/web/20230201101917/https://sangbad.net.bd/opinion/post-editorial/81654/",
+        "unchangedParagraphs": 9,
+        "passed": true
+      },
+      {
+        "slug": "2022-10-01-atmogopon-nikhonj-ar-gum",
+        "sourceHref": "https://web.archive.org/web/20221206080314/https://sangbad.net.bd/opinion/post-editorial/77137/",
+        "unchangedParagraphs": 9,
+        "passed": true
+      },
+      {
+        "slug": "2018-12-30-gonotantrik-nirbachon",
+        "sourceHref": "https://web.archive.org/web/20190320094434/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%97%E0%A6%A3%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%95+%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8-42882/",
+        "unchangedParagraphs": 8,
+        "passed": true
+      },
+      {
+        "slug": "2020-11-22-armeniya-ajarbaijaner-yuddh",
+        "sourceHref": "https://web.archive.org/web/20201129155731/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%86%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0%2B%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7-87030/",
+        "unchangedParagraphs": 7,
+        "passed": true
+      },
+      {
+        "slug": "2019-01-01-prkiya-shastiyogy-apradh-ny",
+        "sourceHref": "https://web.archive.org/web/20190212023134/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A6%B0%E0%A6%95%E0%A7%80%E0%A7%9F%E0%A6%BE+%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF+%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A6%BE%E0%A6%A7+%E0%A6%A8%E0%A7%9F%21-46142/",
+        "unchangedParagraphs": 14,
+        "passed": true
+      },
+      {
+        "slug": "2020-09-27-khichudi-niye-matm",
+        "sourceHref": "https://web.archive.org/web/20210120002621/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%96%E0%A6%BF%E0%A6%9A%E0%A7%81%E0%A7%9C%E0%A6%BF%2B%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87%2B%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%AE%2B-83215/",
+        "unchangedParagraphs": 5,
+        "passed": true
+      },
+      {
+        "slug": "2020-07-26-kronar-bhyaksin",
+        "sourceHref": "https://web.archive.org/web/20200731190058/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0+%E0%A6%AD%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%B8%E0%A6%BF%E0%A6%A8-79707/",
+        "unchangedParagraphs": 6,
+        "passed": true
+      },
+      {
+        "slug": "2020-06-07-ndbd-lkdaun",
+        "sourceHref": "https://web.archive.org/web/20200618223915/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%A8%E0%A7%9C%E0%A6%AC%E0%A7%9C+%E0%A6%B2%E0%A6%95%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8-77054/",
+        "unchangedParagraphs": 6,
+        "passed": true
+      },
+      {
+        "slug": "2020-04-26-maolana-ansarir-janaja",
+        "sourceHref": "https://web.archive.org/web/20210415101416/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%AE%E0%A6%BE%E0%A6%93%E0%A6%B2%E0%A6%BE%E0%A6%A8%E0%A6%BE%2B%E0%A6%86%E0%A6%A8%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%B0%2B%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%BE-75377/",
+        "unchangedParagraphs": 8,
+        "passed": true
+      },
+      {
+        "slug": "2020-04-06-mrite-chahi-na-ami-sundr-bhubne",
+        "sourceHref": "https://web.archive.org/web/20210415120900/http://print.thesangbad.net/opinion/post-editorial/%E2%80%98%E0%A6%AE%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%87%2B%E0%A6%9A%E0%A6%BE%E0%A6%B9%E0%A6%BF%2B%E0%A6%A8%E0%A6%BE%2B%E0%A6%86%E0%A6%AE%E0%A6%BF%2B%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%2B%E0%A6%AD%E0%A7%81%E0%A6%AC%E0%A6%A8%E0%A7%87%E2%80%99-74539/",
+        "unchangedParagraphs": 11,
+        "passed": true
+      },
+      {
+        "slug": "2019-05-19-koutuk-abhineta-anis-bhai",
+        "sourceHref": "https://web.archive.org/web/20190520191458/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A7%8C%E0%A6%A4%E0%A7%81%E0%A6%95+%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE+%E0%A6%86%E0%A6%A8%E0%A6%BF%E0%A6%B8+%E0%A6%AD%E0%A6%BE%E0%A6%87-53067/",
+        "unchangedParagraphs": 12,
+        "passed": true
+      },
+      {
+        "slug": "2020-01-19-jj-miya-mane-sajano-natk",
+        "sourceHref": "https://web.archive.org/web/20200524152803/http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%9C%E0%A6%9C%20%E0%A6%AE%E0%A6%BF%E0%A7%9F%E0%A6%BE%E2%80%99%20%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%87%20%E2%80%98%E0%A6%B8%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A6%95%E2%80%99-69499",
+        "unchangedParagraphs": 9,
+        "passed": true
+      },
+      {
+        "slug": "2019-07-23-srkarer-jbabdihita",
+        "sourceHref": "https://web.archive.org/web/20190814075740/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0+%E0%A6%9C%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%A6%E0%A6%BF%E0%A6%B9%E0%A6%BF%E0%A6%A4%E0%A6%BE-58644/",
+        "unchangedParagraphs": 12,
+        "passed": true
+      },
+      {
+        "slug": "2019-07-07-kshmar-ayogy-brbrta",
+        "sourceHref": "https://web.archive.org/web/20210725123450/https://print.thesangbad.net/opinion/post-editorial/%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%BE%E0%A6%B0%2B%E0%A6%85%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF%2B%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A6%A4%E0%A6%BE-56016/",
+        "unchangedParagraphs": 12,
+        "passed": true
+      },
+      {
+        "slug": "2019-06-16-shekh-hasina-nirbhrta",
+        "sourceHref": "https://web.archive.org/web/20190617153456/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B6%E0%A7%87%E0%A6%96+%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE+%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%B0%E0%A6%A4%E0%A6%BE-55031/",
+        "unchangedParagraphs": 13,
+        "passed": true
+      },
+      {
+        "slug": "2019-06-09-badti-u-padner-bidmbna",
+        "sourceHref": "https://web.archive.org/web/20190617153408/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%A4%E0%A6%BF+%E0%A6%89%E0%A7%8E%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%A8%E0%A7%87%E0%A6%B0+%E0%A6%AC%E0%A6%BF%E0%A7%9C%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%A8%E0%A6%BE-54458/",
+        "unchangedParagraphs": 12,
+        "passed": true
+      },
+      {
+        "slug": "2019-04-21-dhrshker-pkshe-michhil",
+        "sourceHref": "https://web.archive.org/web/20190425134515/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A7%87%E0%A6%B0+%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87+%E0%A6%AE%E0%A6%BF%E0%A6%9B%E0%A6%BF%E0%A6%B2%21+-51199",
+        "unchangedParagraphs": 13,
+        "passed": true
+      },
+      {
+        "slug": "2019-03-10-jitl-imran-khan",
+        "sourceHref": "https://web.archive.org/web/20190313024944/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%9C%E0%A6%BF%E0%A6%A4%E0%A6%B2+%E0%A6%87%E0%A6%AE%E0%A6%B0%E0%A6%BE%E0%A6%A8+%E0%A6%96%E0%A6%BE%E0%A6%A8%21-48134",
+        "unchangedParagraphs": 13,
+        "passed": true
+      },
+      {
+        "slug": "2018-11-18-pakistaner-asiya-bibi",
+        "sourceHref": "https://web.archive.org/web/20181124011033/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0+%E0%A6%86%E0%A6%B8%E0%A6%BF%E0%A7%9F%E0%A6%BE+%E0%A6%AC%E0%A6%BF%E0%A6%AC%E0%A6%BF-39604/",
+        "unchangedParagraphs": 15,
+        "passed": true
+      },
+      {
+        "slug": "2018-10-14-yuddher-astr-dhrshn",
+        "sourceHref": "https://web.archive.org/web/20181018184430/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0+%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0+%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3-36888/",
+        "unchangedParagraphs": 14,
+        "passed": true
+      },
+      {
+        "slug": "2018-09-30-banka-kthay-unnyn-mlin",
+        "sourceHref": "https://web.archive.org/web/20181002161024/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE+%E0%A6%95%E0%A6%A5%E0%A6%BE%E0%A7%9F+%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A7%9F%E0%A6%A8+%E0%A6%AE%E0%A6%B2%E0%A6%BF%E0%A6%A8-35863/",
+        "unchangedParagraphs": 13,
+        "passed": true
+      },
+      {
+        "slug": "2018-09-09-gnpribhne-youn-niryatn",
+        "sourceHref": "https://web.archive.org/web/20180910133401/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%97%E0%A6%A3%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B9%E0%A6%A8%E0%A7%87+%E0%A6%AF%E0%A7%8C%E0%A6%A8+%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A6%A8-34275/",
+        "unchangedParagraphs": 14,
+        "passed": true
+      },
+      {
+        "slug": "2018-09-02-grur-guntay-mrityu",
+        "sourceHref": "https://web.archive.org/web/20180908180758/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%97%E0%A6%B0%E0%A7%81%E0%A6%B0+%E0%A6%97%E0%A7%81%E0%A6%81%E0%A6%A4%E0%A6%BE%E0%A7%9F+%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-33676/",
+        "unchangedParagraphs": 17,
+        "passed": true
+      },
+      {
+        "slug": "2018-08-05-beproya-gadichalk",
+        "sourceHref": "https://web.archive.org/web/20190307153226/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A7%87%E0%A6%AA%E0%A6%B0%E0%A7%8B%E0%A7%9F%E0%A6%BE+%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%95-31781/",
+        "unchangedParagraphs": 17,
+        "passed": true
+      },
+      {
+        "slug": "2018-07-29-sngbad-er-bys-bchhr",
+        "sourceHref": "https://web.archive.org/web/20190307112333/http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%B8%E0%A6%82%E0%A6%AC%E0%A6%BE%E0%A6%A6%E2%80%99%E0%A6%8F%E0%A6%B0%20%E0%A6%AC%E0%A7%9F%E0%A6%B8%20%E0%A7%AC%E0%A7%AD%20%E0%A6%AC%E0%A6%9B%E0%A6%B0%20-31299/",
+        "unchangedParagraphs": 16,
+        "passed": true
+      },
+      {
+        "slug": "2018-07-01-hyakarder-rajtb",
+        "sourceHref": "https://web.archive.org/web/20180706082718/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B9%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%A6%E0%A7%87%E0%A6%B0+%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A4%E0%A7%8D%E0%A6%AC-29232",
+        "unchangedParagraphs": 15,
+        "passed": true
+      },
+      {
+        "slug": "2018-06-19-bangladesher-prmila-kheloyad",
+        "sourceHref": "https://web.archive.org/web/20180627001125/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0+%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A7%80%E0%A6%B2%E0%A6%BE+%E0%A6%96%E0%A7%87%E0%A6%B2%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A7%9C-28314/",
+        "unchangedParagraphs": 18,
+        "passed": true
+      },
+      {
+        "slug": "2018-06-03-ma-der-grbhdharn",
+        "sourceHref": "https://web.archive.org/web/20180805151957/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AE%E0%A6%BE%E2%80%99%E0%A6%A6%E0%A7%87%E0%A6%B0+%E0%A6%97%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3-27322/",
+        "unchangedParagraphs": 15,
+        "passed": true
+      },
+      {
+        "slug": "2018-04-08-kauke-chhad-deya-hbe-na",
+        "sourceHref": "https://web.archive.org/web/20180415193253/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A6%BE%E0%A6%89%E0%A6%95%E0%A7%87+%E0%A6%9B%E0%A6%BE%E0%A7%9C+%E0%A6%A6%E0%A7%87%E0%A7%9F%E0%A6%BE+%E0%A6%B9%E0%A6%AC%E0%A7%87+%E0%A6%A8%E0%A6%BE-23322/",
+        "unchangedParagraphs": 15,
+        "passed": true
+      },
+      {
+        "slug": "2018-03-11-mrityunjyi-jafr-ikbal",
+        "sourceHref": "https://web.archive.org/web/20180315110718/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%9F%E0%A7%80+%E0%A6%9C%E0%A6%BE%E0%A6%AB%E0%A6%B0+%E0%A6%87%E0%A6%95%E0%A6%AC%E0%A6%BE%E0%A6%B2-21403/",
+        "unchangedParagraphs": 17,
+        "passed": true
+      },
+      {
+        "slug": "2018-01-01-kmiuniti-pulishing",
+        "sourceHref": "https://web.archive.org/web/20190227025147/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%9F%E0%A6%BF+%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A6%BF%E0%A6%82-17836/",
+        "unchangedParagraphs": 15,
+        "passed": true
+      },
+      {
+        "slug": "2018-01-01-ftoyabajir-yupkashthe-bli",
+        "sourceHref": "https://web.archive.org/web/20180113130317/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AB%E0%A6%A4%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%B0+%E0%A6%AF%E0%A7%82%E0%A6%AA%E0%A6%95%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A7%87+%E0%A6%AC%E0%A6%B2%E0%A6%BF-16726/",
+        "unchangedParagraphs": 18,
+        "passed": true
+      },
+      {
+        "slug": "2018-01-01-shirchchhede-jllader-abhab",
+        "sourceHref": "https://web.archive.org/web/20180404070602/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B6%E0%A6%BF%E0%A6%B0%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A6%E0%A7%87+%E0%A6%9C%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0+%E0%A6%85%E0%A6%AD%E0%A6%BE%E0%A6%AC-18351",
+        "unchangedParagraphs": 19,
+        "passed": true
+      },
+      {
+        "slug": "2017-12-10-ishwar-i-shorate-pare",
+        "sourceHref": "https://web.archive.org/web/20171222045116/http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%88%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A6%87+%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87+%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87%E2%80%99+-14405/",
+        "unchangedParagraphs": 13,
+        "passed": true
+      },
+      {
+        "slug": "2017-09-10-facebook-er-shuvodik",
+        "sourceHref": "https://web.archive.org/web/20170916074129/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AB%E0%A7%87%E0%A6%B8%E0%A6%AC%E0%A7%81%E0%A6%95%E0%A7%87%E0%A6%B0+%E0%A6%B6%E0%A7%81%E0%A6%AD%E0%A6%A6%E0%A6%BF%E0%A6%95-7103/",
+        "unchangedParagraphs": 26,
+        "passed": true
+      },
+      {
+        "slug": "2017-08-27-choturtho-bishshojuddher-mohora",
+        "sourceHref": "https://web.archive.org/web/20200529161718/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%9A%E0%A6%A4%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%A5%20%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0%20%E0%A6%AE%E0%A6%B9%E0%A7%9C%E0%A6%BE%21-6129",
+        "unchangedParagraphs": 16,
+        "passed": true
+      },
+      {
+        "slug": "2017-08-20-keshto-betai-chor",
+        "sourceHref": "https://web.archive.org/web/20170829051258/http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%95%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE+%E0%A6%AC%E0%A7%87%E0%A6%9F%E0%A6%BE%E0%A6%87+%E0%A6%9A%E0%A7%8B%E0%A6%B0%E2%80%99-5486/",
+        "unchangedParagraphs": 12,
+        "passed": true
+      },
+      {
+        "slug": "2018-04-01-sbjatik-chiki-sa",
+        "sourceHref": "https://web.archive.org/web/20180406052054/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%95+%E0%A6%9A%E0%A6%BF%E0%A6%95%E0%A6%BF%E0%A7%8E%E0%A6%B8%E0%A6%BE-22839/",
+        "unchangedParagraphs": 15,
+        "passed": true
+      },
+      {
+        "slug": "2019-09-15-asam-kamrup-kamakhya-2",
+        "sourceHref": "https://web.archive.org/web/20200920103703/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%AE%2B%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A7%82%E0%A6%AA%2B%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A7%A8%2B-61055/",
+        "unchangedParagraphs": 10,
+        "passed": true
+      },
+      {
+        "slug": "2021-06-06-israile-bhrmn-nishedhajna",
+        "sourceHref": "https://web.archive.org/web/20210731114948/https://print.thesangbad.net/opinion/post-editorial/%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A7%87%2B%E0%A6%AD%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%A3%2B%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A7%87%E0%A6%A7%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE-97801/",
+        "unchangedParagraphs": 13,
+        "passed": true
+      },
+      {
+        "slug": "2020-02-16-jngner-opr-astha-nei",
+        "sourceHref": "https://web.archive.org/web/20200217010916/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%9C%E0%A6%A8%E0%A6%97%E0%A6%A3%E0%A7%87%E0%A6%B0+%E0%A6%93%E0%A6%AA%E0%A6%B0+%E0%A6%86%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE+%E0%A6%A8%E0%A7%87%E0%A6%87-71399/",
+        "unchangedParagraphs": 9,
+        "passed": true
+      },
+      {
+        "slug": "2019-01-01-nana-sngkte-pakistan",
+        "sourceHref": "https://web.archive.org/web/20190302221914/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A6%BE+%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A6%9F%E0%A7%87+%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8-47259/",
+        "unchangedParagraphs": 15,
+        "passed": true
+      },
+      {
+        "slug": "2019-04-28-bidhbngsi-atmghati-boma",
+        "sourceHref": "https://web.archive.org/web/20190504153015/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A7%8D%E0%A6%AC%E0%A6%82%E0%A6%B8%E0%A7%80+%E0%A6%86%E0%A6%A4%E0%A7%8D%E0%A6%AE%E0%A6%98%E0%A6%BE%E0%A6%A4%E0%A7%80+%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE+-51629/",
+        "unchangedParagraphs": 13,
+        "passed": true
+      },
+      {
+        "slug": "2020-10-18-rshid-haydar-tini-ekjni",
+        "sourceHref": "https://web.archive.org/web/20201030012856/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%B0%E0%A6%B6%E0%A7%80%E0%A6%A6%2B%E0%A6%B9%E0%A6%BE%E0%A7%9F%E0%A6%A6%E0%A6%BE%E0%A6%B0%E2%80%98%E0%A6%A4%E0%A6%BF%E0%A6%A8%E0%A6%BF%2B%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8%E0%A6%87%E2%80%99-84638/",
+        "unchangedParagraphs": 10,
+        "passed": true
+      },
+      {
+        "slug": "2018-04-29-prbhman-sngskriti-dbitiy-prb",
+        "sourceHref": "https://web.archive.org/web/20180501004759/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%B9%E0%A6%AE%E0%A6%BE%E0%A6%A8+%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A6%BF-24750/",
+        "unchangedParagraphs": 15,
+        "passed": true
+      }
+    ],
+    "ownerHiddenSourceAbsent": true,
+    "unknownDatePrecisionPreserved": true,
+    "revision": "d90abd5a2461952c7cccd7fd24f3d450ed2dbff0687e45c0ca5fdd5ab28aa34d",
+    "catalogDiff": {
+      "articlesChecked": 500,
+      "changed": [
+        {
+          "slug": "2021-06-06-israile-bhrmn-nishedhajna",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2020-10-18-rshid-haydar-tini-ekjni",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2020-02-16-jngner-opr-astha-nei",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2019-09-15-asam-kamrup-kamakhya-2",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2019-04-28-bidhbngsi-atmghati-boma",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2019-04-21-dhrshker-pkshe-michhil",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2019-03-10-jitl-imran-khan",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2019-01-01-nana-sngkte-pakistan",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2018-11-18-pakistaner-asiya-bibi",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2018-10-14-yuddher-astr-dhrshn",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2018-09-30-banka-kthay-unnyn-mlin",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2018-09-09-gnpribhne-youn-niryatn",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2018-09-02-grur-guntay-mrityu",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2018-08-05-beproya-gadichalk",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2018-07-29-sngbad-er-bys-bchhr",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2018-07-01-hyakarder-rajtb",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2018-06-19-bangladesher-prmila-kheloyad",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2018-06-03-ma-der-grbhdharn",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2018-04-29-prbhman-sngskriti-dbitiy-prb",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2018-04-08-kauke-chhad-deya-hbe-na",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2018-04-01-sbjatik-chiki-sa",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2018-03-11-mrityunjyi-jafr-ikbal",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2018-01-01-kmiuniti-pulishing",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2018-01-01-ftoyabajir-yupkashthe-bli",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2018-01-01-shirchchhede-jllader-abhab",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2017-12-10-ishwar-i-shorate-pare",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2017-09-10-facebook-er-shuvodik",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2017-08-27-choturtho-bishshojuddher-mohora",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        },
+        {
+          "slug": "2017-08-20-keshto-betai-chor",
+          "fields": [
+            "displayOriginalUrl",
+            "originalUrl"
+          ]
+        }
+      ],
+      "originalUrlsRecovered": 29,
+      "textAndDatesUnchanged": true
+    }
+  },
+  "technicalSeo": {
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "smoke": "500routes/images/security/search/feed/private endpoint denial passed.",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 424,
+    "corrected": 371,
+    "reviewedParagraphs": 4431,
+    "remaining": 76,
+    "tracks": {
+      "identity": {
+        "verified": 202,
+        "remaining": 298
+      },
+      "datesAndProvenance": {
+        "verified": 188,
+        "remaining": 312
+      },
+      "sourceAvailability": {
+        "verified": 500,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 19,
+    "complete": false
+  },
+  "limitations": [
+    "Full audit incomplete; pending editorial decisions and independent source checks remain.",
+    "Historical source evidence does not assert fresh original-publisher HTTP success or permanent archive availability.",
+    "Only29 records source URLs changed; all manuscript text, author names, dates, precision and stable article URLs preserved.",
+    "Original publisher wording/byline variants remain in historical evidence; archive canonical author stays owner-confirmed.",
+    "No new PDF/screenshot captures or proofreading completions in this release."
+  ]
+}
