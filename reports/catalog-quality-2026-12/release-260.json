@@ -1,0 +1,118 @@
+{
+  "version": 260,
+  "verifiedAt": "2026-12-12T17:27:17.187248+00:00",
+  "sourceCommit": "1a6d5ebe6f8dff68ec0a8bc435675b465a9a833e",
+  "githubCommit": "02cacc2fd3543a0f6bc31d21ab66c94dd9178f48",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_85dcd23baaec8191b30bb9c7f33afbf1",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000f6dc81f59b4562e7a24c2e96",
+    "content_hash": "sha256:868b747f6b6942e62c6125a0ecf71133c60c5148b4268e6546e04f41a518d4d2",
+    "size_bytes": 177295360,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d83ab5c148191bfc74b11a958ac96",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_85dcd23baaec8191b30bb9c7f33afbf1",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T17:26:16.776876+00:00"
+  },
+  "localGzipSha256": "911b548bffcc269dcc9226552749a93a70846803e110d1f10bc5a0963c180faa",
+  "localGzipBytes": 129138546,
+  "tests": {
+    "passed": 69,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 49003640726,
+    "conclusion": "success",
+    "headSha": "02cacc2fd3543a0f6bc31d21ab66c94dd9178f48",
+    "status": "completed"
+  },
+  "exactLiveVerification": {
+    "verifiedAt": "2026-12-12T17:26:36.699553+00:00",
+    "catalogRecordsCompared": 500,
+    "onlyChangedFields": {
+      "2020-06-07-ndbd-lkdaun": [
+        "body"
+      ]
+    },
+    "liveUrl": "https://zeauddinahmed.com/articles/2020-06-07-ndbd-lkdaun",
+    "liveParagraphsVerified": 6,
+    "unchangedParagraphs": 5,
+    "correctedParagraphs": 1,
+    "onlineDateUnchanged": "2020-06-07",
+    "exactCorrection": {
+      "before": "ঔৎসুক্য আত্মীয়-স্বজন",
+      "after": "উৎসুক আত্মীয়-স্বজন",
+      "occurrences": 1
+    },
+    "revision": "4b1882fd845fc12f2d79472c1eb5e7f75b16687870365901e3589805fcc371b4",
+    "correctedSearch": {
+      "query": "উৎসুক আত্মীয়",
+      "year": "2020",
+      "expectedArticleFound": true,
+      "requestContext": "Browser-style UA, JSON Accept, same-origin archive Referer"
+    }
+  },
+  "historicalPublisherVerification": {
+    "checkpoint": "archived-publisher-verification-025.json",
+    "identitiesVerified": 3,
+    "datesVerified": 3,
+    "proofreadingResolved": 1,
+    "resolutionBasis": "Primary publisher same sentence plus government dictionary; no invented owner approval."
+  },
+  "technicalSeo": {
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "smoke": "500routes/images/security/search/feed/private endpoint denial passed.",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 423,
+    "corrected": 370,
+    "reviewedParagraphs": 4422,
+    "remaining": 77,
+    "tracks": {
+      "identity": {
+        "verified": 165,
+        "remaining": 335
+      },
+      "datesAndProvenance": {
+        "verified": 152,
+        "remaining": 348
+      },
+      "sourceAvailability": {
+        "verified": 500,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 19,
+    "complete": false
+  },
+  "limitations": [
+    "Full audit remains active and incomplete.",
+    "No factual edits, dates or public original URLs changed.",
+    "No original publisher PDF/screenshot captured in this release.",
+    "Technical validation does not certify Search Console indexing, publisher facts or field Core Web Vitals."
+  ],
+  "completionGate": "Strict completion correctly rejects incomplete audit; no criteria relaxed."
+}
