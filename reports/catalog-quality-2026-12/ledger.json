@@ -38361,8 +38361,8 @@
       "url": "https://zeauddinahmed.com/articles/2020-10-18-rshid-haydar-tini-ekjni",
       "baselineTextSha256": "081ba1ecce1f617f4108c286cd5d2fc2a5018d1f5d332314210fbc09cf1cf22d",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -38473,6 +38473,28 @@
           "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
         ],
         "recordedAt": "2026-12-12T10:43:00.441Z"
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T18:39:20.709710+00:00",
+        "checkpoint": "archived-publisher-verification-068.json",
+        "notes": "All10 catalog paragraph blocks map to8 publisher main paragraphs1–8. Publisher1 is split across catalog0+1+2, including sentence break after সত্তরটির; remaining groups3→2 through9→8 match. Every non-equal span inspected in bounded NFC outputs after initial truncation. Publisher byline is outside paragraph list; actual date is publisher paragraph0, not byline. Title punctuation differs only. Owner-confirmed আনিসা আখতার and মহিউদ্দিন আহমেদ, earlier proper names and diction retained without new approval or facts. Publisher9 empty; institutional biography10/email11 separate. No prose/title/date/URL changes or new proofreading completion."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T18:39:20.709710+00:00",
+        "checkpoint": "archived-publisher-verification-068.json",
+        "onlineDate": "2020-10-18",
+        "publisherDateLabel": "| ঢাকা , রোববার, ১৮ অক্টোবর ২০২০",
+        "printedEditionDate": null,
+        "notes": "Actual publisher article day18October2020 agrees with current catalog; capture timestamp excluded, no print day inferred."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-12T18:39:20.709710+00:00",
+        "checkpoint": "archived-publisher-verification-068.json",
+        "url": "https://web.archive.org/web/20201030012856id_/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%B0%E0%A6%B6%E0%A7%80%E0%A6%A6%2B%E0%A6%B9%E0%A6%BE%E0%A7%9F%E0%A6%A6%E0%A6%BE%E0%A6%B0%E2%80%98%E0%A6%A4%E0%A6%BF%E0%A6%A8%E0%A6%BF%2B%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8%E0%A6%87%E2%80%99-84638/",
+        "originalPublisherUrl": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%B0%E0%A6%B6%E0%A7%80%E0%A6%A6%2B%E0%A6%B9%E0%A6%BE%E0%A7%9F%E0%A6%A6%E0%A6%BE%E0%A6%B0%E2%80%98%E0%A6%A4%E0%A6%BF%E0%A6%A8%E0%A6%BF%2B%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8%E0%A6%87%E2%80%99-84638/",
+        "archiveTimestamp": "20201030012856",
+        "htmlSha256": "cab7b04947a57dcb271007386ccb5e8da84910905ef3f2b1906e910fd00af19b",
+        "scope": "Actual full historical publisher article with grouped paragraph correspondence."
       }
     },
     {
