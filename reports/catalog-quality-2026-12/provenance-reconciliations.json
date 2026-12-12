@@ -994,6 +994,60 @@
           }
         }
       }
+    },
+    "2021-09-25-taleban-shasne-shriya-ain": {
+      "before": {
+        "authorNote": "Facebook exact-title search on 2026-09-27 returned only an unrelated ৩০ April ২০২২ দৈনিক সংবাদ post, not the expected ২৫ September ২০২১ author post. The existing newspaper URL is retained as a catalog lead, but Facebook article-text/date reconciliation remains unresolved; no additional provenance was inferred.",
+        "publishedAt": "2021-09-25",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": "https://shampratikdeshkal.com/opinion/news/210957828/%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%AC%E0%A6%BE%E0%A6%A8-%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A6%A8%E0%A7%87-%E0%A6%B6%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%86%E0%A6%87%E0%A6%A8?fbclid=IwAR3C6khNbKa2cO6MMdcFdj7DAGyQlXHXM8bHv78gRs_tUT9e0yNU1Xiu7N4"
+      },
+      "after": {
+        "authorNote": "Publisher page retrieved through the web tool on 2026-12-12 identifies সাম্প্রতিক দেশকাল, the matching title, জিয়াউদ্দীন আহমেদ, and ২৫ সেপ্টেম্বর ২০২১ at ১১:৫৬. Its full substantive text matches this record. The retrieved web version has a historical cache age; a separate direct request returned HTTP 403, so current direct availability is not certified. The catalog still attributes the primary edition to সংবাদ; no matching সংবাদ source was independently verified. Owner confirmation of primary versus additional edition is pending. Primary date, attribution and recorded URL are preserved; the earlier unrelated Facebook result is not evidence for them."
+      },
+      "evidence": {
+        "checkedAt": "2026-12-12T08:33:36.150593+00:00",
+        "source": {
+          "checkedAt": "2026-12-12T08:33:36.150593+00:00",
+          "url": "https://shampratikdeshkal.com/opinion/news/210957828/তালেবান-শাসনে-শরিয়া-আইন",
+          "retrieval": "Web-tool publisher result, full body lines83–91 read with title/byline/date at72/76/78; cached crawl age1.3years. Separate direct HTTP request returned403.",
+          "matchedTitle": "তালেবান শাসনে শরিয়া আইন",
+          "matchedAuthor": "জিয়াউদ্দীন আহমেদ",
+          "publisherDate": "2021-09-25",
+          "publisherTimeLabel": "১১:৫৬",
+          "matchingOpeningAndClosing": true,
+          "articleContentVerified": true,
+          "primaryPublicationVerified": false,
+          "notes": "Full Deshkal version matches substantive catalog text. Do not copy publisher spelling errors or certify current direct HTTP access from cached retrieval. Primary সংবাদ attribution remains unverified pending owner choice."
+        },
+        "scope": "Current note reconciliation only. Exact before fields remain guarded; body, primary publication, dates and recorded source URL unchanged. See ledger for edition uncertainty and wording decisions."
+      }
+    },
+    "2021-09-18-talebander-srkar-gthn": {
+      "before": {
+        "authorNote": "Facebook exact-title search on 2026-09-27 returned only an unrelated ১৩ July ২০২২ দৈনিক সংবাদ post, not the expected ১৮ September ২০২১ author post. The existing newspaper URL is retained as a catalog lead, but Facebook article-text/date reconciliation remains unresolved; no additional provenance was inferred.",
+        "publishedAt": "2021-09-18",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/44970/?fbclid=IwAR1Jkmp-NzcAHf93StwRQq8RPZhQl0YumHnufGskZGbsTXqYZXnx32eMhXc"
+      },
+      "after": {
+        "authorNote": "The recorded Sangbad URL was checked on 2026-12-12: an independent direct HTTP request returned 200 after redirecting to sangbad.net, but the response was the generic মতামত opinion index, not this article. Web-tool retrieval of both domain variants failed. Current publisher identity and date cannot be independently reverified from these responses. The full stored manuscript has been read; one verb-meaning question is preserved separately in the audit ledger. The existing ১৮ সেপ্টেম্বর ২০২১ date and original URL are unchanged; the earlier unrelated Facebook result is not evidence for this article."
+      },
+      "evidence": {
+        "checkedAt": "2026-12-12T08:33:36.150593+00:00",
+        "source": {
+          "checkedAt": "2026-12-12T08:33:36.150593+00:00",
+          "url": "https://sangbad.net.bd/opinion/post-editorial/44970/?fbclid=IwAR1Jkmp-NzcAHf93StwRQq8RPZhQl0YumHnufGskZGbsTXqYZXnx32eMhXc",
+          "status": 200,
+          "finalUrl": "https://sangbad.net/opinion/post-editorial/44970/",
+          "title": "মতামত | সংবাদ",
+          "articleContentVerified": false,
+          "notes": "Web tool failed to retrieve .net.bd and .net variants; independent direct HTTP request succeeded but served a generic opinion page. Do not label tool failure as publisher deletion/blocking or HTTP200 as article identity/date proof."
+        },
+        "scope": "Current note reconciliation only. Exact before fields remain guarded; body, primary publication, dates and recorded source URL unchanged. See ledger for edition uncertainty and wording decisions."
+      }
     }
   }
 }
