@@ -25488,17 +25488,86 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "85d9a18d7bb6218430e575f5eb7984898caec4d7c9bb537533f3595f974cabeb"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "a59590e6f50db89cf31191e5ac163f1f88017cc25264bd25fae54e661bdbb570"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "413d2d5618b5ab6c09a59fe20736e22aa0fd26edb146aee30c8fa57b9651c0fe"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "625ddce6072f9004ffecd2f32af6f826b2b551d61b02282f92cc2633c6c21774"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "7ece8be5e6f574c647c2adc863ddffb4432bd44c9868617b386647a532c78834"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "b358f4ee33596b9a69e2ee4b3a2ad753b216c7301b5e72e31c227db53fafb80b"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "dc6cc5101087a553dc5d526b6a83d238b8cf89d268c0a947c03173d128e08f20"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "মুক্তির উপলক্ষে সন্ধ্যা",
+          "after": "মুক্তি উপলক্ষে সন্ধ্যা",
+          "occurrences": 1,
+          "reason": "Correct vowel/case or grammatical person ending in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "গৌরীপ্রসন্ন মজুমদার লেখা",
+          "after": "গৌরীপ্রসন্ন মজুমদারের লেখা",
+          "occurrences": 1,
+          "reason": "Correct vowel/case or grammatical person ending in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "সহায়ক শক্তি হিসেবে ভূমিকা রেখেছিলাম তাঁদেরসহ",
+          "after": "সহায়ক শক্তি হিসেবে ভূমিকা রেখেছিলেন তাঁদেরসহ",
+          "occurrences": 1,
+          "reason": "Correct vowel/case or grammatical person ending in narrow context; preserve meaning and claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh exact-title author query unrelated, no matching publisher. Historical note retained, no fresh identity/date proof."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T06:30:29.512Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "3dfa952a0c9c85c4e45053aa63728e3878a4062841a9bd1de5dcd712c95c1a1c",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all seven paragraphs fully in three bounded outputs. Three case/person-ending typo corrections, final third-person foreign artists explicitly referred to by তাঁদের so erroneous first-person রেখেছিলাম restored to রেখেছিলেন. Preserve owner বড়ু চণ্ডীদাস, all names transliteration variants lyric/book/film titles and quotations verbatim, all dates historical biographical musical political assertions and figures without factual adjudication. Preserve compound শ্রদ্ধার্ঘ based on accepted অর্ঘ and older ছিলো নেয়া. Empty original URL and exact title author query unrelated historical source; no fresh identity/date proof."
+        ]
       }
     },
     {
@@ -25508,19 +25577,105 @@
       "url": "https://zeauddinahmed.com/articles/2022-02-24-gaser-dam-briddhir-prostab",
       "baselineTextSha256": "cbd1265a771e5f98aa6e343040df42366ea381ba1aba905274afbceb7d62d6c5",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "38efe3c3702f49109652e5cf9f9ab9bd5e1bb4bcdc90db59b1448ec13af04c90"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "32e42f54f1d6b096cd278ff796d2b213a89047c9935190c0ae98253fcc3402bd"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "60650f5b7e7716073dddf9721881a6a83d8d144f9b7b5f51aca76c07230cd6f1"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "6b078125847a67433f11dbcce6d841013c21129e01555df9bcbdc74e9175cada"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "7e8df985dacb335b8c215ef0e2edd4360ac1d7f6f1b634e1761dba1d1a6db13b"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "ca30a815b83029edd174809c54de4434d6ea076ab1dc03b29a965444a2de50f1"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "366f96d7a3c2e83d5db117028bcabebf8acb9e0c28b5ba969ce0f73f7d54d470"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "db1641f78001724898423d6f42cea721cf4c6824ca8c7e99ae270e6845cc447e"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "সাথে উঠানামা করবে না",
+          "after": "সাথে ওঠানামা করবে না",
+          "occurrences": 1,
+          "reason": "Correct vowel/case or grammatical person ending in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "নিত্যপণ্যের দাম ঊর্ধ্বগতি",
+          "after": "নিত্যপণ্যের দামের ঊর্ধ্বগতি",
+          "occurrences": 1,
+          "reason": "Correct vowel/case or grammatical person ending in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "তা উতরিয়ে উঠার পূর্বেই",
+          "after": "তা উতরিয়ে ওঠার পূর্বেই",
+          "occurrences": 1,
+          "reason": "Correct vowel/case or grammatical person ending in narrow context; preserve meaning and claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T06:30:29.143700+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/71468",
+        "title": "গ্যাসের দাম বৃদ্ধির প্রস্তাব",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২৪ ফেব্রুয়ারি ২০২২, ১৭:৪২",
+        "scope": "Read full main publisher article lines79–86 with title author original online date lines69–78. Publisher wording abridges supplied manuscript, especially family anecdote and gas/system-loss explanations; retain longer local manuscript and all data/claims. Ignore repeated article rendering later in page. Printed date unknown. First fetch succeeded, positioned refetch failed; full first response read."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T06:30:29.143700+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/71468",
+        "title": "গ্যাসের দাম বৃদ্ধির প্রস্তাব",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২৪ ফেব্রুয়ারি ২০২২, ১৭:৪২",
+        "scope": "Read full main publisher article lines79–86 with title author original online date lines69–78. Publisher wording abridges supplied manuscript, especially family anecdote and gas/system-loss explanations; retain longer local manuscript and all data/claims. Ignore repeated article rendering later in page. Printed date unknown. First fetch succeeded, positioned refetch failed; full first response read."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T06:30:29.899Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "77379af55f1b44bec5bf4f1360dd6d0c2058e3bdad2bd7372db41d006527c680",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read title caption headings and all eight local paragraphs fully in bounded chunks, then complete original Deshkal main text lines79–86 and title author display date lines69–78. Three vowel/case-ending corrections. Preserve all gas quantities prices ratios economic energy technical political allegations and forecasts, quoted family anecdotes names and accepted older লিখা নেয়া নিরবচ্ছিন্ন. Publisher abridges/edits supplied manuscript; retain longer local text including family and system-loss explanation, do not adopt publisher errors ঘটফুট এশবার. Fresh identity author original online date24February202217:42 verified, no printed date inferred. First open returned full text; subsequent positioned fetch failed but complete first response retained and read; no false inaccessible claim."
+        ]
       }
     },
     {

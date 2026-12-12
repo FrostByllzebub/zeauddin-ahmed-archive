@@ -833,6 +833,29 @@
           "scope": "Freshly read all seven paragraphs. Original URL empty, exact-title author search unrelated. Existing authorNote describes a different headline পাকিস্তানের আনপ্রেডিক্টেবল রাজনীতি dated30April2022, while this canonical record is দুর্নীতি ও দোষারোপের রাজনীতি dated21May2022. That note cannot verify this record. Preserve primary catalog date/publication and immutable history; no new verified primary date or source inferred."
         }
       }
+    },
+    "2022-02-24-gaser-dam-briddhir-prostab": {
+      "before": {
+        "authorNote": "Targeted Facebook-profile searches for the catalog title ‘গ্যাসের দাম বৃদ্ধির প্রস্তাব’ and the shorter phrase ‘গ্যাসের দাম’ did not expose a matching public Zeauddin Ahmed Bitu column post. Generic results were not sufficient to establish the article identity. No Facebook article-body, date, newspaper, or URL claim was inferred; the existing record remains unresolved from Facebook.",
+        "publishedAt": "2022-02-24",
+        "publication": "সাম্প্রতিক দেশকাল",
+        "section": "মতামত",
+        "originalUrl": "https://www.shampratikdeshkal.com/opinion/71468"
+      },
+      "after": {
+        "authorNote": "Fresh audit read the complete Sampratik Deshkal publisher article. It credits জিয়াউদ্দীন আহমেদ and displays original online publication24February2022 at17:42 under গ্যাসের দাম বৃদ্ধির প্রস্তাব. Publisher text abridges and edits the longer supplied manuscript; archive retains that supplied version and its family anecdotes figures and claims. Earlier Facebook-search note remains in frozen history. Existing primary online date publication section URL unchanged; printed-edition date unknown."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-12T06:30:29.143700+00:00",
+          "url": "https://www.shampratikdeshkal.com/opinion/71468",
+          "title": "গ্যাসের দাম বৃদ্ধির প্রস্তাব",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "displayDate": "২৪ ফেব্রুয়ারি ২০২২, ১৭:৪২",
+          "scope": "Read full main publisher article lines79–86 with title author original online date lines69–78. Publisher wording abridges supplied manuscript, especially family anecdote and gas/system-loss explanations; retain longer local manuscript and all data/claims. Ignore repeated article rendering later in page. Printed date unknown. First fetch succeeded, positioned refetch failed; full first response read."
+        }
+      }
     }
   }
 }
