@@ -856,6 +856,29 @@
           "scope": "Read full main publisher article lines79–86 with title author original online date lines69–78. Publisher wording abridges supplied manuscript, especially family anecdote and gas/system-loss explanations; retain longer local manuscript and all data/claims. Ignore repeated article rendering later in page. Printed date unknown. First fetch succeeded, positioned refetch failed; full first response read."
         }
       }
+    },
+    "2022-02-19-hijab-niye-bitorko": {
+      "before": {
+        "authorNote": "Public Facebook post dated ১৯ February ২০২২ identifies দৈনিক সংবাদ and exposes the complete article text for ‘হিজাব নিয়ে বিতর্ক’. Sangbad’s publisher page confirms the matching title, author, and ১৯ February ২০২২ date.",
+        "publishedAt": "2022-02-19",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/59300/"
+      },
+      "after": {
+        "authorNote": "Fresh audit read the complete Sangbad publisher article through the author biography. The page credits জিয়াউদ্দীন আহমেদ and displays Saturday, 19 February 2022 under হিজাব নিয়ে বিতর্ক. The seven-paragraph manuscript matches, with minor publisher wording and spelling differences; retain the supplied archive version. Existing primary online date, publication, section and original URL are unchanged. Printed-edition date is not established by this page."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-12T06:38:11.962459+00:00",
+          "url": "https://sangbad.net.bd/opinion/post-editorial/59300/",
+          "title": "হিজাব নিয়ে বিতর্ক",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "displayDate": "শনিবার, ১৯ ফেব্রুয়ারী ২০২২",
+          "scope": "Read complete main publisher text lines 57–64 through author bio line 65, with title/author/online date lines 52–56. Ignore repeated pull quote line 63. Same seven-paragraph manuscript with minor publisher wording/spelling variations. No print date inferred."
+        }
+      }
     }
   }
 }

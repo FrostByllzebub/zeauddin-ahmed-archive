@@ -25685,19 +25685,94 @@
       "url": "https://zeauddinahmed.com/articles/2022-02-19-hijab-niye-bitorko",
       "baselineTextSha256": "01aa361d8375e4a69377701a78b23b7c3b7194c0ab282e87637564d36e71a1ca",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "bbad480970cf336e4525419b9a0aba308a12d4fbb5a63d23a4d8ad4525c5d3f5"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "52d461da7770c4bf1e37494d9c53fa9847603a7c0af301b9c60e9939c57dcdd4"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e25a8c2216cfa5cf506f9022e36723a07039fa732404a39a166d543612e5de32"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "280449ef6402920a0a77513bb2ba7f366e1b7140fa84513d7ed3d79e220ee149"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "67dc921b794e5b52c1bfb8c5a74dfb4a08323dae24f058b29fb165a9517ec995"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "507aea072ba5d4386487c63071f53aadb50a210b0c06b62421f90c08417e0f0f"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "d06e5a6535cb995c416b5e41660abee5977bd190c95926efce100d984c4c1745"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "চাদরের কিয়দাংশ নিজেদের",
+          "after": "চাদরের কিয়দংশ নিজেদের",
+          "occurrences": 1,
+          "reason": "Correct vowel, consonant or missing case ending in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "গুরগাঁওয়ের লোকদের মধ্য কোন",
+          "after": "গুরগাঁওয়ের লোকদের মধ্যে কোন",
+          "occurrences": 1,
+          "reason": "Correct vowel, consonant or missing case ending in narrow context; preserve meaning and claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T06:38:11.962459+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/59300/",
+        "title": "হিজাব নিয়ে বিতর্ক",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "শনিবার, ১৯ ফেব্রুয়ারী ২০২২",
+        "scope": "Read complete main publisher text lines 57–64 through author bio line 65, with title/author/online date lines 52–56. Ignore repeated pull quote line 63. Same seven-paragraph manuscript with minor publisher wording/spelling variations. No print date inferred."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T06:38:11.962459+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/59300/",
+        "title": "হিজাব নিয়ে বিতর্ক",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "শনিবার, ১৯ ফেব্রুয়ারী ২০২২",
+        "scope": "Read complete main publisher text lines 57–64 through author bio line 65, with title/author/online date lines 52–56. Ignore repeated pull quote line 63. Same seven-paragraph manuscript with minor publisher wording/spelling variations. No print date inferred."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T06:38:12.412Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "008f8cc1a6f1afed766b6c83e28fa199aa8210d428493da3e9157561972ed55a",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all seven local paragraphs, title, caption and headings fully, then the complete main Sangbad article and author bio, lines 52–65. Correct only কিয়দাংশ to কিয়দংশ, matching publisher and spelling table, and missing case vowel মধ্য to মধ্যে. Preserve quotations except this corroborated spelling, all names, historical religious political demographic legal assertions and numbers without adjudication. Fresh original online date and author/title verified. Preserve older accepted forms and author voice."
+        ]
       }
     },
     {
@@ -25709,17 +25784,94 @@
       "paragraphCount": 9,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "acc52dc84187ebeac41184a26df895b1da78c5f385c7475f65aee8c2e31d34e6"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "0353a68703d5d2523fcf93b1da18fddeaafb65aa24998eb374c51e529cb85c5e"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "01996366d277c8b97ac7d89abf636ee68abef6360252d8ca86959130c5f6db3d"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "abdbfc7cbcaadef36a34705d2a0a06c93921774e144e906e740c6bf5ff269c18"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "d03ec0959ab5acc5da4695f849ebe21558d799f648bdb14f6294cf2e59dc4119"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "67b1f3ab7598fb2723bd74dcac0e11b74832bd30c12a26d623bfb1be432167d2"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "7ca42f4b36b25387199fa4449b8eda60fbb38400cc1e5af01b7596478ae284f6"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "3c0dc592fb2daf369bf7554a1859603b826749a8b0484df20f759d0e820208d0"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "da7525583e83c6eaafa2ea753bf0c2bb4473c7e92308bccba7a2021609d67b83"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "মা-বাবার খুশীর সীমা",
+          "after": "মা-বাবার খুশির সীমা",
+          "occurrences": 1,
+          "reason": "Correct vowel, consonant or missing case ending in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "পোশাক পরে খুশী থাকেন",
+          "after": "পোশাক পরে খুশি থাকেন",
+          "occurrences": 1,
+          "reason": "Correct vowel, consonant or missing case ending in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "রিক্সার টুংটাং",
+          "after": "রিকশার টুংটাং",
+          "occurrences": 1,
+          "reason": "Correct vowel, consonant or missing case ending in narrow context; preserve meaning and claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty. Fresh exact-title/author search returned no matching primary publication. Historical Facebook note retained; no fresh identity/date verification."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T06:38:12.901Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "5ff40f79bf13289cad8bb7a3f7b219888ba8b99c8d70d7431a46e93bf1d35806",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all nine paragraphs, title, caption and headings fully in three bounded outputs. Three narrow short-vowel/rickshaw spelling corrections only. Preserve all named persons, quotations, historical medical mental-health legal religious social claims and figures without factual adjudication or clinical advice. Do not alter the author argument. Keep dictionary-attested অপসৃয়মাণ (Subhash Bhattacharya writer/editor dictionary, government spelling table) and উঠাবসা (Bengali idiom dictionary); accepted older ছিলো, ধানমণ্ডি and foreign names retained. Empty source URL and title/author search unrelated; historical note is not fresh identity/date proof."
+        ]
       }
     },
     {
@@ -25731,17 +25883,43 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
       "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "ঠেকানোর জন্য গড়ে উঠা",
+          "after": "ঠেকানোর জন্য গড়ে ওঠা",
+          "occurrences": 1,
+          "reason": "Correct vowel, consonant or missing case ending in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "একই নাতি অব্যাহত রেখেছেন",
+          "after": "একই নীতি অব্যাহত রেখেছেন",
+          "occurrences": 1,
+          "reason": "Correct vowel, consonant or missing case ending in narrow context; preserve meaning and claims."
+        }
+      ],
+      "unresolved": [
+        "Paragraph 6: অ্যাম্পিয়ারিং মেম্বার is unclear; possible intended অ্যাসপায়ারিং মেম্বার. Preserve pending owner confirmation. Ukrainian government report dated 12 March 2018 identifies Aspirant country, which does not prove the exact intended manuscript wording."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty. Fresh exact-title/author search returned no matching primary publication. Historical Facebook note retained; no fresh identity/date verification."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-12T06:38:11.962459+00:00",
+        "paragraphsRead": 7,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all seven paragraphs, title, caption and headings fully in three bounded outputs. Two narrow finite/infinitive and নীতি spelling corrections. Preserve foreign names, all historical military geopolitical economic political legal claims and numerical forecasts without factual adjudication. Keep author wording and older variants ছিলো নেয়া. Ambiguous loan word অ্যাম্পিয়ারিং retained; contextual government source https://www.kmu.gov.ua/en/news/250593535 uses Aspirant country, not proof of exact intended word. Source URL empty; exact title/author search returned no results. Partial review is not counted complete."
       }
     },
     {
