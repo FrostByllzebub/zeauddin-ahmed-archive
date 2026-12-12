@@ -1,0 +1,257 @@
+{
+  "version": 219,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2021-08-29-chhatr-chhatrider-mansik-abstha": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 2,
+        "reason": "Correct short/finite vowel or the clearly mistyped অনভিজ্ঞও হলও phrase in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "অনভিজ্ঞও হলও",
+        "after": "অনভিজ্ঞ হলেও",
+        "occurrences": 1,
+        "reason": "Correct short/finite vowel or the clearly mistyped অনভিজ্ঞও হলও phrase in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "জন্য বেশী উপযোগী",
+        "after": "জন্য বেশি উপযোগী",
+        "occurrences": 1,
+        "reason": "Correct short/finite vowel or the clearly mistyped অনভিজ্ঞও হলও phrase in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "চেয়ে অনেক বেশী স্পর্শকাতর",
+        "after": "চেয়ে অনেক বেশি স্পর্শকাতর",
+        "occurrences": 1,
+        "reason": "Correct short/finite vowel or the clearly mistyped অনভিজ্ঞও হলও phrase in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "আরও বেশী অনিশ্চয়তায়",
+        "after": "আরও বেশি অনিশ্চয়তায়",
+        "occurrences": 1,
+        "reason": "Correct short/finite vowel or the clearly mistyped অনভিজ্ঞও হলও phrase in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "ভরে না উঠে",
+        "after": "ভরে না ওঠে",
+        "occurrences": 1,
+        "reason": "Correct short/finite vowel or the clearly mistyped অনভিজ্ঞও হলও phrase in narrow context; preserve author meaning, quotations, names and factual claims."
+      }
+    ],
+    "2021-08-22-dbitiy-dfay-talebani-shasn": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "বিমানে উঠার",
+        "after": "বিমানে ওঠার",
+        "occurrences": 2,
+        "reason": "Correct infinitive vowel or missing ও vowel in the gathering phrase; preserve meaning, names, quotations and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "সীমান্তে লোক জড় হওয়া",
+        "after": "সীমান্তে লোক জড়ো হওয়া",
+        "occurrences": 1,
+        "reason": "Correct infinitive vowel or missing ও vowel in the gathering phrase; preserve meaning, names, quotations and factual claims."
+      }
+    ],
+    "2021-08-16-yt-dosh-nnd-ghosh": [
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "কক্সবাজার বালুময় সমুদ্রসৈকত",
+        "after": "কক্সবাজারের বালুময় সমুদ্রসৈকত",
+        "occurrences": 1,
+        "reason": "Correct short-vowel/rickshaw spelling or a noun-case ending in narrow context; preserve quoted words, names, meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "উপকারের চেয়ে বেশী",
+        "after": "উপকারের চেয়ে বেশি",
+        "occurrences": 1,
+        "reason": "Correct short-vowel/rickshaw spelling or a noun-case ending in narrow context; preserve quoted words, names, meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "মালয়েশীয়া",
+        "after": "মালয়েশিয়া",
+        "occurrences": 1,
+        "reason": "Correct short-vowel/rickshaw spelling or a noun-case ending in narrow context; preserve quoted words, names, meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "বেশীরভাগ মদ",
+        "after": "বেশিরভাগ মদ",
+        "occurrences": 1,
+        "reason": "Correct short-vowel/rickshaw spelling or a noun-case ending in narrow context; preserve quoted words, names, meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "রিক্সা",
+        "after": "রিকশা",
+        "occurrences": 4,
+        "reason": "Correct short-vowel/rickshaw spelling or a noun-case ending in narrow context; preserve quoted words, names, meaning and factual claims."
+      }
+    ],
+    "2021-08-12-arthnitir-punrgthne-bnggbndhu": [
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "দেশী ব্যাংকে স্থাপিত",
+        "after": "দেশি ব্যাংকে স্থাপিত",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, প্রধান/প্রদান typing error in assurance-provision phrase or subject case ending; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "নিশ্চয়তা প্রধান অপরিহার্য",
+        "after": "নিশ্চয়তা প্রদান অপরিহার্য",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, প্রধান/প্রদান typing error in assurance-provision phrase or subject case ending; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "সরকারি কলোনীর প্রতিটি",
+        "after": "সরকারি কলোনির প্রতিটি",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, প্রধান/প্রদান typing error in assurance-provision phrase or subject case ending; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "সবজী চাষের",
+        "after": "সবজি চাষের",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, প্রধান/প্রদান typing error in assurance-provision phrase or subject case ending; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "সোনালী ধানের",
+        "after": "সোনালি ধানের",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, প্রধান/প্রদান typing error in assurance-provision phrase or subject case ending; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "সমন্বিত কর্মসূচীর অংশ",
+        "after": "সমন্বিত কর্মসূচির অংশ",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, প্রধান/প্রদান typing error in assurance-provision phrase or subject case ending; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "খুব বেশী উদ্যোক্তা",
+        "after": "খুব বেশি উদ্যোক্তা",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, প্রধান/প্রদান typing error in assurance-provision phrase or subject case ending; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.11",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 2,
+        "reason": "Correct short-vowel spelling, প্রধান/প্রদান typing error in assurance-provision phrase or subject case ending; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.11",
+        "before": "দেশী-বিদেশি ষড়যন্ত্রে",
+        "after": "দেশি-বিদেশি ষড়যন্ত্রে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, প্রধান/প্রদান typing error in assurance-provision phrase or subject case ending; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.11",
+        "before": "‘তলাবিহীন ঝুড়ি’ আখ্যায় মুক্তিযুদ্ধে",
+        "after": "‘তলাবিহীন ঝুড়ি’ আখ্যা মুক্তিযুদ্ধে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, প্রধান/প্রদান typing error in assurance-provision phrase or subject case ending; preserve author meaning, quotations, names and factual claims."
+      }
+    ],
+    "2021-08-08-bhunifod-snggthner-biruddhe-abhiyan": [
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "আকাশচুম্বী হয়ে উঠে",
+        "after": "আকাশচুম্বী হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite present vowel, truncated দিচ্ছে verb or short-vowel পদবি spelling in narrow context; preserve quoted words, names, meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "অবিরত পোস্ট দিচ্ছ।",
+        "after": "অবিরত পোস্ট দিচ্ছে।",
+        "occurrences": 1,
+        "reason": "Correct finite present vowel, truncated দিচ্ছে verb or short-vowel পদবি spelling in narrow context; preserve quoted words, names, meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "তারা পদ-পদবী ছাড়তে",
+        "after": "তারা পদ-পদবি ছাড়তে",
+        "occurrences": 1,
+        "reason": "Correct finite present vowel, truncated দিচ্ছে verb or short-vowel পদবি spelling in narrow context; preserve quoted words, names, meaning and factual claims."
+      }
+    ]
+  },
+  "correctedOccurrences": 32,
+  "verifiedFullLiveParagraphs": 17,
+  "liveSeoEvidence": "live-checkpoint-219.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 241,
+    "corrected": 197,
+    "reviewedParagraphs": 2138,
+    "remaining": 259,
+    "tracks": {
+      "identity": {
+        "verified": 96,
+        "remaining": 404
+      },
+      "datesAndProvenance": {
+        "verified": 94,
+        "remaining": 406
+      },
+      "sourceAvailability": {
+        "verified": 226,
+        "remaining": 274
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 7,
+    "complete": false
+  },
+  "sourceCommit": "78472e6396f66d32cb32ff37219933f7919802b1",
+  "githubCommit": "629bf33b78878a4801eba6f2a2bc75bf3732129a",
+  "deploymentId": "appgdep_6b1d0d2b37588191a35c008d9effe55b",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "b3d18ce8fc8882ad8df49724c6bee01fde559adf1473e48ff3b50402c3aff275",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T09:01:17.870353+00:00",
+  "githubValidation": {
+    "runId": 48955078512,
+    "conclusion": "success"
+  },
+  "archive": {
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_e03cf85512e48191a5c07f6a1780480b",
+    "sha256": "9b7bca7d330bbe7cd2882a10fdb63a46d0320160e7a8696faf16c99382281557",
+    "sizeBytes": 176947200,
+    "files": 1338
+  },
+  "smoke": "All 500 routes/images, exact catalog revision, security headers, Bengali search, feed and anonymous private endpoint denial passed. Twenty-six guarded rules / thirty-two occurrences verified in seventeen full changed live paragraphs; original paragraphs absent. Boundary whitespace trimming only.",
+  "validationHistory": "Pre-build scope assertions confirmed only five reviewed ledger rows/correction sets and one new provenance reconciliation; every older row/edit/reconciliation unchanged. Full 66-test build and all production gates passed terminal exit0. Single save/deployment succeeded. Exact revision and seventeen changed paragraphs matched. All 500 live SEO pages passed without sitemap omissions. Smoke exit0 and exact GitHub code-head CI success. Strict completion gate still rejects unfinished work, no requirement weakened.",
+  "provenance": "Columns283 and284 remain partial with original uncertain wording: missing ও after মেধা and দুরন্তপনা/দুরন্ত in283; ব্যভিচারের/ব্যভিচারীর in284. Column283 actual thirteen-paragraph read was imported from saved evidence only after every current source paragraph hash matched, not inferred from historical486 review. Six rules/seven occurrences: five বেশি, অনভিজ্ঞ হলেও and finite ওঠে. All source figures and medical/geographic/history claims unchanged. Column284 full fourteen-paragraph read: two ওঠার and জড়ো, preserving names/foreign variants, correct উঠতেই/উঠিয়ে, older forms/apostrophe and all claims/numbers. Column285 full fourteen-paragraph read: five rules/eight occurrences, genitive কক্সবাজারের, বেশি মালয়েশিয়া বেশিরভাগ four রিকশা. Government dictionary explicitly attests হেরোইন/হিরোইন; original হিরোইন preserved. All book-title quotes, people/place names and medical/legal/historical/political claims retained. Column286 full sixteen-paragraph read plus full search-retrieved publisher text through author closing: ten rules/eleven occurrences including assurance প্রদান, two দেশি, কলোনির সবজি সোনালি কর্মসূচির three বেশি and subject case আখ্যা. Original quotes/numbers/claims/longer manuscript preserved. Deshkal author/edition/date12August2021 independently supported; title variant অর্থনীতি পুনর্গঠনে বঙ্গবন্ধু recorded while manuscript headline অর্থনীতির পুনর্গঠনে বঙ্গবন্ধু retained. Search result historical crawl last month; direct HTTP403 not certified as current access success. Identity/date tracks now96/94; guarded current note reconciles exact-title wording and cache/network distinction. Column287 full fifteen-paragraph read: ওঠে দিচ্ছে পদবি. Attested ডিঙ্গাতে and খড়গহস্ত retained with dictionary references; no stylistic normalization of variants. All claims, quotations, dates and figures untouched by factual adjudication across this batch. Source availability226 with documented unknowns. Seven provenance issues and forty-five wording-dependent reviews remain, with214 pending text reviews. Full goal incomplete.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
