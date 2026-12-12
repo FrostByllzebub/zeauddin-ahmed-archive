@@ -1,0 +1,89 @@
+{
+  "createdAt": "2026-12-12T16:56:19.445443+00:00",
+  "scope": "Fresh direct retrieval of four legacy Sangbad URLs with full-response hash equality and page canonical checks",
+  "records": [
+    {
+      "number": 49,
+      "slug": "2026-03-07-notun-governor-oporiharjo-chilo",
+      "url": "https://sangbad.net/opinion/post-editorial/2026/178015/",
+      "checkedAt": "2026-12-12T16:55:49.591121+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://sangbad.net/opinion/post-editorial/2026/178015/",
+      "htmlSha256": "fea0f2973e5db623b74bf1743b7a1a59bc724fff9c9bc3035229c4930ebb1583",
+      "pageTitle": [
+        "মতামত | সংবাদ"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://sangbad.net/opinion/\" />"
+      ],
+      "exactCatalogTitlePresent": false,
+      "conclusion": "Generic opinion category, not recovered primary article. HTTP200 does not verify article identity or date."
+    },
+    {
+      "number": 50,
+      "slug": "2026-02-28-july-shonod-niye-bnp-er-oshosti",
+      "url": "https://sangbad.net/opinion/post-editorial/2026/177459/",
+      "checkedAt": "2026-12-12T16:55:49.591793+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://sangbad.net/opinion/post-editorial/2026/177459/",
+      "htmlSha256": "fea0f2973e5db623b74bf1743b7a1a59bc724fff9c9bc3035229c4930ebb1583",
+      "pageTitle": [
+        "মতামত | সংবাদ"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://sangbad.net/opinion/\" />"
+      ],
+      "exactCatalogTitlePresent": false,
+      "conclusion": "Generic opinion category, not recovered primary article. HTTP200 does not verify article identity or date."
+    },
+    {
+      "number": 51,
+      "slug": "2026-02-21-bnp-pass-jamat-o-pass",
+      "url": "https://sangbad.net/opinion/post-editorial/2026/176946/",
+      "checkedAt": "2026-12-12T16:55:49.592374+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://sangbad.net/opinion/post-editorial/2026/176946/",
+      "htmlSha256": "fea0f2973e5db623b74bf1743b7a1a59bc724fff9c9bc3035229c4930ebb1583",
+      "pageTitle": [
+        "মতামত | সংবাদ"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://sangbad.net/opinion/\" />"
+      ],
+      "exactCatalogTitlePresent": false,
+      "conclusion": "Generic opinion category, not recovered primary article. HTTP200 does not verify article identity or date."
+    },
+    {
+      "number": 52,
+      "slug": "2026-02-14-ontorborti-shorkar-jatike-ki-dilo",
+      "url": "https://sangbad.net/opinion/post-editorial/2026/176232/",
+      "checkedAt": "2026-12-12T16:55:49.592723+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://sangbad.net/opinion/post-editorial/2026/176232/",
+      "htmlSha256": "fea0f2973e5db623b74bf1743b7a1a59bc724fff9c9bc3035229c4930ebb1583",
+      "pageTitle": [
+        "মতামত | সংবাদ"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://sangbad.net/opinion/\" />"
+      ],
+      "exactCatalogTitlePresent": false,
+      "conclusion": "Generic opinion category, not recovered primary article. HTTP200 does not verify article identity or date."
+    }
+  ],
+  "searchFollowUp": {
+    "queries": [
+      "নতুন গভর্নর অপরিহার্য ছিল জিয়াউদ্দীন",
+      "জুলাই সনদ নিয়ে বিএনপি অস্বস্তি",
+      "বিএনপি পাস, জামাতও পাস",
+      "অন্তর্বর্তী সরকার জাতিকে কী দিল"
+    ],
+    "outcome": "Exact-title web searches did not recover a matching primary article in returned results. Unrelated political news not used as verification."
+  },
+  "limitations": [
+    "No original URL replaced or deleted.",
+    "No proof of historical non-publication or deletion.",
+    "Existing explicit owner date confirmation for51 remains valid and unchanged.",
+    "Identity statuses remain pending; no count inflation."
+  ]
+}
