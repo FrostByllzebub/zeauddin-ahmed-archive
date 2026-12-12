@@ -36907,7 +36907,7 @@
       "url": "https://zeauddinahmed.com/articles/2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat",
       "baselineTextSha256": "ec6f2358f7eea8c7127a8a6d6fd0b56152a9c3b946c436b1c41ed59dface9052",
       "paragraphCount": 11,
-      "identity": "pending",
+      "identity": "verified",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
@@ -37028,7 +37028,58 @@
         "notes": [
           "Actual full eleven paragraphs plus title/caption/empty heading read in two bounded outputs. Eight occurrences corrected: five বেশি, one খুশি and two finite ওঠে. Preserve correct উঠে/উঠেছিলো/উঠবে, historical বাঙ্গালী/কোন/উস্কানি and all geopolitical allegations, casualty/election figures and names. No factual corrections or new primary publication claim."
         ]
-      }
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T19:07:19.802610+00:00",
+        "checkpoint": "archived-publisher-verification-084.json",
+        "notes": "All6 main catalog paragraphs3–8 correspond to publisher2–7; every non-equal span inspected in two bounded NFC outputs after initial truncation. Same title/byline, publisher biography/email match separate manuscript9/10; publisher8 empty. Main-site label explicitly নিউজ আপলোড Saturday16January2021 differs from manuscript Sunday17January2021 and current catalog. Owner asked whether online16/printed17; date unchanged pending answer. Prior spelling/transliteration/diction retained without new facts or approval. No prose/date/URL changes or proofreading completion."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T19:07:19.802610+00:00",
+        "checkpoint": "archived-publisher-verification-084.json",
+        "publisherDateLabel": "নিউজ আপলোড : ঢাকা , শনিবার, ১৬ জানুয়ারী ২০২১",
+        "printedEditionDate": "2021-01-17",
+        "notes": "Owner confirmed online16January2021 and printed17January2021, matching explicit archived news-upload label. Guarded catalog overlay prepared; live verification pending.",
+        "archivedNewsUploadDay": "2021-01-16",
+        "catalogDateRetained": "2021-01-17",
+        "onlineDate": "2021-01-16",
+        "ownerDateConfirmation": {
+          "confirmedAt": "2026-12-12T19:08:40.158436+00:00",
+          "reply": "অনলাইন ১৬ জানুয়ারি; মুদ্রিত ১৭ জানুয়ারি",
+          "onlineDate": "2021-01-16",
+          "printedDate": "2021-01-17"
+        },
+        "implementationStatus": "pending-publication"
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-12T19:07:19.802610+00:00",
+        "checkpoint": "archived-publisher-verification-084.json",
+        "url": "https://web.archive.org/web/20210226182126id_/http://thesangbad.net/opinion/post-editorial/25519/",
+        "originalPublisherUrl": "http://thesangbad.net/opinion/post-editorial/25519/",
+        "archiveTimestamp": "20210226182126",
+        "htmlSha256": "7c1dbaf41654492de1ba302edfbbc1ba0f2787595ef84158a06b3b77f6a4678b",
+        "scope": "Actual full historical publisher article, not title-only match."
+      },
+      "provenanceIssues": [
+        {
+          "id": "online-versus-print-date-319",
+          "status": "resolved",
+          "owner": "archive owner",
+          "catalogDate": "2021-01-17",
+          "manuscriptDate": "2021-01-17",
+          "archivedNewsUploadDay": "2021-01-16",
+          "question": "Confirm online16January2021 and printed17January2021, given explicit source news-upload label and manuscript next day? Current date retained until answer.",
+          "checkpoint": "archived-publisher-verification-084.json",
+          "askedAt": "2026-12-12T19:07:19.910943+00:00",
+          "resolution": {
+            "confirmedAt": "2026-12-12T19:08:40.158436+00:00",
+            "reply": "অনলাইন ১৬ জানুয়ারি; মুদ্রিত ১৭ জানুয়ারি",
+            "onlineDate": "2021-01-16",
+            "printedDate": "2021-01-17"
+          },
+          "resolutionCheckpoint": "archived-publisher-verification-084.json"
+        }
+      ]
     },
     {
       "number": 320,

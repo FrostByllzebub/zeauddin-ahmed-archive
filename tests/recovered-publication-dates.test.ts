@@ -4,6 +4,7 @@ import {articles, catalogSourceRecords} from '../lib/articles';
 import {applyRecoveredPublicationDate} from '../lib/recovered-publication-dates';
 import {exactPublicationDate} from '../lib/publication-dates';
 import {applyVerifiedArchivedSource} from '../lib/verified-archived-sources';
+import {applyCatalogProvenance} from '../lib/catalog-provenance';
 
 const cases = [
   {slug: '2018-01-01-kmiuniti-pulishing', date: '2018-01-21', label: '২১ জানুয়ারি ২০১৮'},
@@ -31,5 +32,20 @@ test('recovered day rejects conflicting identity and manuscript: ' + slug, () =>
 });
 }
 test('articles without recovered dates retain their original precision', () => {
-  for (const a of catalogSourceRecords.filter(a => !cases.some(c => c.slug === a.slug))) assert.equal(applyRecoveredPublicationDate(a), a);
+  for (const a of catalogSourceRecords.filter(a => !cases.some(c => c.slug === a.slug) && a.slug !== '2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat')) assert.equal(applyRecoveredPublicationDate(a), a);
+});
+
+test('owner-confirmed Capitol online day retains the print day privately and stable manuscript URL', () => {
+  const source = catalogSourceRecords.find(a => a.slug === '2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat')!;
+  const snapshot = structuredClone(source);
+  const base = applyVerifiedArchivedSource(applyCatalogProvenance(source));
+  const actual = applyRecoveredPublicationDate(base);
+  assert.deepEqual(actual, {...base, publishedAt: '2021-01-16', publishedDateLabel: '১৬ জানুয়ারি ২০২১', printedPublishedAt: '2021-01-17'});
+  assert.deepEqual(articles.find(a => a.slug === source.slug), actual);
+  assert.deepEqual(source, snapshot);
+  assert.equal(exactPublicationDate(actual), '2021-01-16');
+  for (const field of ['title', 'author', 'publication', 'publishedAt', 'publishedDateLabel', 'printedPublishedAt'] as const) {
+    assert.throws(() => applyRecoveredPublicationDate({...base, [field]: 'unverified'}), /source drift/);
+  }
+  assert.throws(() => applyRecoveredPublicationDate({...base, body: []}), /evidence drift/);
 });

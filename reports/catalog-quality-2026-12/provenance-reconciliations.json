@@ -1489,6 +1489,35 @@
           "checkpoint": "preserved-publisher-verification-006.json"
         }
       ]
+    },
+    "2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat": {
+      "before": {
+        "authorNote": "Public Facebook post by Zeauddin Ahmed Bitu dated ১৭ জানুয়ারি ২০২১ identifies দৈনিক সংবাদ and exposes the complete column text. The expanded text matches this archive record. No original newspaper URL was exposed; none was invented.",
+        "publishedAt": "2021-01-17",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "The supplied manuscript and public Facebook post identify the দৈনিক সংবাদ column with a 17 January 2021 heading. The recovered original publisher page explicitly labels news upload as 16 January 2021; its six main paragraphs, author biography and email match this record. The owner confirmed online publication on 16 January and the printed edition on 17 January 2021. The earlier manuscript date and missing-URL note remain in frozen intake and audit history. Primary evidence: archived-publisher-verification-084.json."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkpoint": "archived-publisher-verification-084.json",
+          "archivedUrl": "https://web.archive.org/web/20210226182126id_/http://thesangbad.net/opinion/post-editorial/25519/",
+          "htmlSha256": "7c1dbaf41654492de1ba302edfbbc1ba0f2787595ef84158a06b3b77f6a4678b",
+          "observedDateLabel": "নিউজ আপলোড : ঢাকা , শনিবার, ১৬ জানুয়ারী ২০২১",
+          "ownerDateConfirmation": {
+            "confirmedAt": "2026-12-12T19:08:40.158436+00:00",
+            "reply": "অনলাইন ১৬ জানুয়ারি; মুদ্রিত ১৭ জানুয়ারি",
+            "onlineDate": "2021-01-16",
+            "printedDate": "2021-01-17"
+          },
+          "scope": "Actual preserved original publisher article plus owner-confirmed online/print distinction; no current original HTTP success asserted."
+        },
+        "reviewedAt": "2026-12-12T19:09:39.740862+00:00"
+      }
     }
   }
 }

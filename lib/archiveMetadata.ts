@@ -2222,8 +2222,8 @@ export const archiveMetadata = [
     "slug": "2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat",
     "title": "ক্যাপিটল হিলে হামলা: মার্কিন গণতন্ত্রের সংকট",
     "publication": "সংবাদ",
-    "publishedAt": "2021-01-17",
-    "publishedDateLabel": "১৭ জানুয়ারি ২০২১"
+    "publishedAt": "2021-01-16",
+    "publishedDateLabel": "১৬ জানুয়ারি ২০২১"
   },
   {
     "slug": "2021-01-10-awami-lige-anuprabeshkari",
