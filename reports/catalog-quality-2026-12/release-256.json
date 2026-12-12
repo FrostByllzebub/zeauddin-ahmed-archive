@@ -1,0 +1,297 @@
+{
+  "version": 256,
+  "verifiedAt": "2026-12-12T16:11:44.340013+00:00",
+  "sourceCommit": "e7e8d15caabdb81577d77e451bb87cb23c31cd98",
+  "githubCommit": "e733732350ebab930973823554207e518dd96c28",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_5e48ca6d8f008191b888895308f1b38f",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000421881f58585644d59f52929",
+    "content_hash": "sha256:509cff03dd6c0baa992ca49ff8daba1ea2233943f0e915286a9b74661abc68ce",
+    "size_bytes": 177192960,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d71c503d481918d6a7cfcbb451c79",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_5e48ca6d8f008191b888895308f1b38f",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T16:09:54.382384+00:00"
+  },
+  "archiveHashScope": "Normalized native TAR returned by save_site_version; separate local gzip hash below.",
+  "localGzipSha256": "76b5569f95ecad27ae933f96f7b6b713fb1e59cc0c344c33a88a5ce484eab5b7",
+  "localGzipBytes": 129100760,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48995693423,
+    "conclusion": "success",
+    "headSha": "e733732350ebab930973823554207e518dd96c28",
+    "status": "completed"
+  },
+  "provenanceLiveVerification": {
+    "verifiedAt": "2026-12-12T16:11:10.045908+00:00",
+    "revision": "d348d81ad3bba14da1f9c69a3bcb24b12504c27af8f42b1aed5c8b5793c7d10b",
+    "catalogScope": 500,
+    "onlyChangedFields": {
+      "2025-09-18-shongshode-anupatik-protinidhitto": [
+        "authorNote",
+        "section"
+      ],
+      "2022-12-29-kutniti-sima-porisima": [
+        "authorNote"
+      ],
+      "2022-11-03-evm-niye-joto-proshno": [
+        "authorNote"
+      ],
+      "2021-02-07-uighur-muslimder-opor-niryaton": [
+        "authorNote"
+      ]
+    },
+    "unchangedLiveParagraphs": [
+      {
+        "slug": "2025-09-18-shongshode-anupatik-protinidhitto",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2025-09-18-shongshode-anupatik-protinidhitto",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2025-09-18-shongshode-anupatik-protinidhitto",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2025-09-18-shongshode-anupatik-protinidhitto",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2025-09-18-shongshode-anupatik-protinidhitto",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2025-09-18-shongshode-anupatik-protinidhitto",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2025-09-18-shongshode-anupatik-protinidhitto",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2025-09-18-shongshode-anupatik-protinidhitto",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2025-09-18-shongshode-anupatik-protinidhitto",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2022-12-29-kutniti-sima-porisima",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2022-12-29-kutniti-sima-porisima",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2022-12-29-kutniti-sima-porisima",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2022-12-29-kutniti-sima-porisima",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2022-12-29-kutniti-sima-porisima",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2022-12-29-kutniti-sima-porisima",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2022-12-29-kutniti-sima-porisima",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2022-12-29-kutniti-sima-porisima",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2022-11-03-evm-niye-joto-proshno",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2022-11-03-evm-niye-joto-proshno",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2022-11-03-evm-niye-joto-proshno",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2022-11-03-evm-niye-joto-proshno",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2022-11-03-evm-niye-joto-proshno",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2022-11-03-evm-niye-joto-proshno",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2022-11-03-evm-niye-joto-proshno",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2022-11-03-evm-niye-joto-proshno",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2021-02-07-uighur-muslimder-opor-niryaton",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2021-02-07-uighur-muslimder-opor-niryaton",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2021-02-07-uighur-muslimder-opor-niryaton",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2021-02-07-uighur-muslimder-opor-niryaton",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2021-02-07-uighur-muslimder-opor-niryaton",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2021-02-07-uighur-muslimder-opor-niryaton",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2021-02-07-uighur-muslimder-opor-niryaton",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2021-02-07-uighur-muslimder-opor-niryaton",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2021-02-07-uighur-muslimder-opor-niryaton",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2021-02-07-uighur-muslimder-opor-niryaton",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2021-02-07-uighur-muslimder-opor-niryaton",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2021-02-07-uighur-muslimder-opor-niryaton",
+        "field": "body.0.paragraphs.11"
+      }
+    ],
+    "unchangedLiveParagraphCount": 37,
+    "unchangedLiveOnlineDates": 4,
+    "verifiedBuiltCatalogCategory": "অন্যান্য",
+    "observedLiveSectionMeta": null,
+    "sectionVerificationScope": "Built catalog export confirms category. Current framework omits article:section; no live category-tag verification claimed.",
+    "backendNotesVerifiedFromCommittedBuildExport": 4
+  },
+  "liveSeoEvidence": {
+    "checkpoint": "live-checkpoint-256.json",
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": []
+  },
+  "smoke": {
+    "passed": true,
+    "scope": "All500 article routes/images, catalog revision agreement, document security headers, Bengali search, feed and anonymous private-endpoint denial."
+  },
+  "preservedSourceEvidence": {
+    "checkpoint": "preserved-publisher-verification-005.json",
+    "captureBundlesChecksumVerified": 29,
+    "identitiesVerified": 4,
+    "onlineDatesVerified": 4,
+    "ownerConfirmedOriginalOnlineDate": {
+      "slug": "2021-02-07-uighur-muslimder-opor-niryaton",
+      "date": "2021-02-07",
+      "reply": "৭ ফেব্রুয়ারি ২০২১"
+    }
+  },
+  "backendProvenanceNotesUpdated": 4,
+  "publisherCategoryCorrection": {
+    "slug": "2025-09-18-shongshode-anupatik-protinidhitto",
+    "before": "মতামত",
+    "after": "অন্যান্য",
+    "basis": "Visually verified retained primary publisher PDF and /others/ source path."
+  },
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 421,
+    "corrected": 368,
+    "reviewedParagraphs": 4407,
+    "remaining": 79,
+    "tracks": {
+      "identity": {
+        "verified": 130,
+        "remaining": 370
+      },
+      "datesAndProvenance": {
+        "verified": 124,
+        "remaining": 376
+      },
+      "sourceAvailability": {
+        "verified": 500,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 16,
+    "complete": false
+  },
+  "completionGate": {
+    "passed": false,
+    "reason": "Audit has required work remaining; strict completion gate retained."
+  },
+  "buildEvidence": {
+    "log": ".sites-runtime/build-256.log",
+    "canonicalRenderedRoutes": 505,
+    "protectedDocuments": 510
+  },
+  "knownTechnicalObservation": {
+    "issue": "Current framework omits article:section despite generateMetadata OpenGraph section value. Catalog field itself is correct.",
+    "scope": "Existing all-article SEO checks do not test this optional tag. No claim that a live category tag was verified.",
+    "status": "open-next-SEO-step"
+  },
+  "limitations": [
+    "Full audit remains active and incomplete.",
+    "79 owner-dependent wording questions remain excluded from proofreading completion;16 provenance issues remain unresolved.",
+    "First-online date314 confirmed by owner; preserved publisher field remains explicitly an update label.",
+    "Publisher metadata/text captured historically is distinguished from currently accessible publisher URLs.",
+    "No article text, titles, primary dates or sourceURLs changed in this release.",
+    "Search Console indexing and field Core Web Vitals not certified."
+  ]
+}
