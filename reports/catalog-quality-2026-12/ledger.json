@@ -39314,7 +39314,7 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -39335,7 +39335,7 @@
         },
         {
           "field": "body.0.paragraphs.4",
-          "sha256": "e82539ab70059717565fc22f1de8ceb9b139da8c2010af47333dad554e047a5e"
+          "sha256": "31d741a5f0daf0eb3457414839c96aa63bfc03faa608c57d2b11808854d6e70f"
         },
         {
           "field": "body.0.paragraphs.5",
@@ -39382,17 +39382,16 @@
           "after": "মোবাইলে ছবি তুলে তা ফেসবুকে",
           "occurrences": 1,
           "reason": "Correct genitive/locative vowel, রিকশা spelling and converb তুলে only; preserve uncertain ঔৎসুক্য wording, owner names and historical claims."
-        }
-      ],
-      "unresolved": [
+        },
         {
           "field": "body.0.paragraphs.4",
-          "text": "ঔৎসুক্য মানুষ মোবাইলে ছবি তোলে তা ফেসবুকে দিচ্ছে।",
-          "question": "Was উৎসুক মানুষ intended? Full sentence and column link sent to owner; ঔৎসুক্য retained pending confirmation.",
-          "owner": "archive owner",
-          "status": "awaiting-owner-confirmation"
+          "before": "ঔৎসুক্য মানুষ",
+          "after": "উৎসুক মানুষ",
+          "occurrences": 1,
+          "reason": "Government Bengali dictionary identifies ঔৎসুক্য as abstract noun and উৎসুক as corresponding adjective. Here people photographing waterlogging are modified by the adjective; correct lexical form only, without rewriting claim."
         }
       ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-257.json",
         "sourceCommit": "75771c350ffd37354bdadc006a9f0c62a5220fc6",
@@ -39437,7 +39436,35 @@
           "sourceUrl": "https://sangbad.net.bd/opinion/sub-editorial/10490/",
           "question": "Confirm online16August2020 and print Monday17August2020? Stored intake claims prior matching publisher date; current publisherURL is general index and cannot freshly confirm. Both dates unchanged pending owner."
         }
-      ]
+      ],
+      "editorialResolutionEvidence": {
+        "checkpoint": "dictionary-wordform-resolution-071.json",
+        "basis": "Government dictionary and full sentence grammatical context, not owner approval or a recovered publisher page.",
+        "previousQuestion": [
+          {
+            "field": "body.0.paragraphs.4",
+            "text": "ঔৎসুক্য মানুষ মোবাইলে ছবি তোলে তা ফেসবুকে দিচ্ছে।",
+            "question": "Was উৎসুক মানুষ intended? Full sentence and column link sent to owner; ঔৎসুক্য retained pending confirmation.",
+            "owner": "archive owner",
+            "status": "awaiting-owner-confirmation"
+          }
+        ]
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T18:43:34.452Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ec7add1ddce237d0d1bdd28265cf1606ffa02fa3b20a6239cf7d4cac631ba483",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Freshly read all9 current paragraphs/title/caption/emptyheading in bounded outputs. One dictionary-supported lexical-form correction ঔৎসুক্য মানুষ→উৎসুক মানুষ; noun versus adjective distinction directly established by government dictionary and full sentence. No owner approval invented; question resolved by new lexical evidence. Preserve prior four narrow edits, all names including ওয়াহিদুজ্জমান, quotations, historical claims, date and stable URL. Paragraph7/8 sentence split preserved; no structural rewrite. Independent publisher identity/date remain pending."
+        ]
+      }
     },
     {
       "number": 343,

@@ -1,0 +1,34 @@
+{
+  "createdAt": "2026-12-12T18:43:33.987819+00:00",
+  "number": 342,
+  "slug": "2020-08-17-khal-o-jlabddhtar-rajniti",
+  "title": "খাল ও জলাবদ্ধতার রাজনীতি",
+  "exactCorrection": {
+    "field": "body.0.paragraphs.4",
+    "before": "ঔৎসুক্য মানুষ",
+    "after": "উৎসুক মানুষ",
+    "occurrences": 1,
+    "reason": "Government Bengali dictionary identifies ঔৎসুক্য as abstract noun and উৎসুক as corresponding adjective. Here people photographing waterlogging are modified by the adjective; correct lexical form only, without rewriting claim."
+  },
+  "dictionaryEvidence": [
+    {
+      "url": "https://accessibledictionary.gov.bd/bengali-to-bengali/?alp=&page=162",
+      "word": "উৎসুক",
+      "partOfSpeech": "বিশেষণ",
+      "sense": "আগ্রহান্বিত; ব্যগ্র; অধীর"
+    },
+    {
+      "url": "https://accessibledictionary.gov.bd/bengali-to-bengali/?alp=&page=188",
+      "word": "ঔৎসুক্য",
+      "partOfSpeech": "বিশেষ্য",
+      "sense": "আগ্রহ; উৎসুক ভাব"
+    }
+  ],
+  "reviewScope": "Freshly read all9 current paragraphs/title/caption/empty heading in bounded outputs; preserve all prior changes, proper names, quotes, historical claims and separate source-date uncertainty.",
+  "resolutionBasis": "Single unambiguous noun/adjective lexical-form correction established by dictionary and complete context; no owner confirmation invented.",
+  "limitations": [
+    "No primary publisher article recovered by fresh exact title search.",
+    "Does not complete independent publication identity/date track.",
+    "No style modernization, paragraph merge or factual claims rewritten."
+  ]
+}

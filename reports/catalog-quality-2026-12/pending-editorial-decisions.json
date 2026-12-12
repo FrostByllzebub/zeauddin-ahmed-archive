@@ -1051,8 +1051,9 @@
           "contextField": "body.0.paragraphs.4",
           "contextSelection": "explicit ledger field",
           "paragraphSha256": "e82539ab70059717565fc22f1de8ceb9b139da8c2010af47333dad554e047a5e",
-          "status": "awaiting-owner-answer",
-          "answer": null
+          "status": "resolved-by-lexical-evidence",
+          "answer": "Dictionary-supported adjective উৎসুক; not owner confirmation.",
+          "resolutionCheckpoint": "dictionary-wordform-resolution-071.json"
         }
       ]
     },
@@ -1588,8 +1589,8 @@
       ]
     }
   ],
-  "articleCount": 77,
-  "questionCount": 88,
+  "articleCount": 76,
+  "questionCount": 87,
   "limitations": [
     "Context is a reading aid selected from current paragraph; follow canonical article link for whole passage.",
     "Existing unresolved wording is copied from authoritative ledger without guessing an answer.",
@@ -2049,5 +2050,5 @@
     }
   ],
   "provenanceQuestionCount": 19,
-  "updatedAt": "2026-12-12T18:22:59.584333+00:00"
+  "updatedAt": "2026-12-12T18:43:58.294035+00:00"
 }
