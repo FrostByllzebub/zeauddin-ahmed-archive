@@ -40694,8 +40694,8 @@
       "url": "https://zeauddinahmed.com/articles/2020-04-26-maolana-ansarir-janaja",
       "baselineTextSha256": "33ae456f1254d97006a0433b057886eecfc76cd0651dc1fe3bc5c0cc4a487d9d",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "needs-owner-confirmation",
       "seo": "verified",
@@ -40771,6 +40771,28 @@
           }
         ],
         "notes": "Full eight stored paragraphs plus title/caption/empty heading actually read in two bounded outputs. One finite verb spelling ওঠেন; preserve paragraph2ending ডিগ্রি continuing3দেওয়া and3হ্যারিসনের continuing4উদ্যোগে. Owner asked ambiguous এগুলো বিপত্তি and কৃতিমান; retain both without inferring extra quantifier or substituting different adjective. Preserve historical pandemic/religious/political/cultural/geographic assertions, all proper-name spellings and quoted claims/statistics/dates. Keep dictionary-attested গোঁয়ার্তুমি and বালসুলভ. SourceURL absent, exact-title/byline query returned unrelated material, no independent primary date/identity confirmation. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T17:29:05.692710+00:00",
+        "checkpoint": "archived-publisher-verification-026.json",
+        "notes": "All8 stored main paragraphs correspond to6 publisher main paragraphs; catalog2–4 split one source paragraph mid-sentence. Author/date and trailing biography/email separately identified. All non-equal spans inspected after NFC normalization. Primary repeats এগুলো বিপত্তি and prints কৃর্তীমান, so existing2 owner-dependent lexical issues remain open. No new correction or inferred owner approval."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T17:29:05.692710+00:00",
+        "checkpoint": "archived-publisher-verification-026.json",
+        "onlineDate": "2020-04-26",
+        "publisherDateLabel": "ঢাকা, রোববার, ২৬ এপ্রিল ২০২০",
+        "printedEditionDate": null,
+        "notes": "Historical publisher article day agrees with existing catalog; capture timestamp not used. No distinct print date inferred."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-12T17:29:05.692710+00:00",
+        "checkpoint": "archived-publisher-verification-026.json",
+        "url": "https://web.archive.org/web/20210415101416id_/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%AE%E0%A6%BE%E0%A6%93%E0%A6%B2%E0%A6%BE%E0%A6%A8%E0%A6%BE%2B%E0%A6%86%E0%A6%A8%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%B0%2B%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%BE-75377/",
+        "originalPublisherUrl": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%AE%E0%A6%BE%E0%A6%93%E0%A6%B2%E0%A6%BE%E0%A6%A8%E0%A6%BE%2B%E0%A6%86%E0%A6%A8%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%B0%2B%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%BE-75377/",
+        "archiveTimestamp": "20210415101416",
+        "htmlSha256": "664b231113cf8f0f4df52897b749b720c388e616de2b6d8e1d34b5eebc692d62",
+        "scope": "Historical primary article, not index-only title match."
       }
     },
     {
