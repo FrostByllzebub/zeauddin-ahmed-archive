@@ -1,0 +1,230 @@
+{
+  "version": 221,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2021-06-27-tiktok-soshyal-midiya-platform": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "নিষিদ্ধের দাবী",
+        "after": "নিষিদ্ধের দাবি",
+        "occurrences": 1,
+        "reason": "Correct দাবি/মালয়েশিয়া/ভাঙছে spelling or the double-plural noun ending after সকল; preserve names, dialect, quotations, numbers and factual assertions."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "এই সকল সমাজবিজ্ঞানীদের জানা উচিত",
+        "after": "এই সকল সমাজবিজ্ঞানীর জানা উচিত",
+        "occurrences": 1,
+        "reason": "Correct দাবি/মালয়েশিয়া/ভাঙছে spelling or the double-plural noun ending after সকল; preserve names, dialect, quotations, numbers and factual assertions."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "মালয়েশীয়া",
+        "after": "মালয়েশিয়া",
+        "occurrences": 2,
+        "reason": "Correct দাবি/মালয়েশিয়া/ভাঙছে spelling or the double-plural noun ending after সকল; preserve names, dialect, quotations, numbers and factual assertions."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "আইন ভাঙ্গছে",
+        "after": "আইন ভাঙছে",
+        "occurrences": 1,
+        "reason": "Correct দাবি/মালয়েশিয়া/ভাঙছে spelling or the double-plural noun ending after সকল; preserve names, dialect, quotations, numbers and factual assertions."
+      }
+    ],
+    "2021-01-01-shhid-jnni-jahanara-imam": [
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "তৎপর হয়ে উঠে।",
+        "after": "তৎপর হয়ে ওঠে।",
+        "occurrences": 1,
+        "reason": "Correct finite-present ওঠে/ওঠেন verb vowels; preserve names, song/book quotations and historical claims."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "সাহসী হয়ে উঠেন",
+        "after": "সাহসী হয়ে ওঠেন",
+        "occurrences": 1,
+        "reason": "Correct finite-present ওঠে/ওঠেন verb vowels; preserve names, song/book quotations and historical claims."
+      },
+      {
+        "field": "body.0.paragraphs.14",
+        "before": "ধ্বনিত-প্রতিধ্বনিত হয়ে উঠে",
+        "after": "ধ্বনিত-প্রতিধ্বনিত হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite-present ওঠে/ওঠেন verb vowels; preserve names, song/book quotations and historical claims."
+      }
+    ],
+    "2021-06-20-sada-mner-ek-manush": [
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "ছাড়া বাকী সময়",
+        "after": "ছাড়া বাকি সময়",
+        "occurrences": 1,
+        "reason": "Correct বাকি spelling or truncated হিসেবে ending in narrow context; preserve confirmed names, quotations and all biographical claims."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "মুক্তিযোদ্ধা হিসেব পরিচয়",
+        "after": "মুক্তিযোদ্ধা হিসেবে পরিচয়",
+        "occurrences": 1,
+        "reason": "Correct বাকি spelling or truncated হিসেবে ending in narrow context; preserve confirmed names, quotations and all biographical claims."
+      }
+    ],
+    "2021-06-18-atirikt-atirnjn": [
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "এত হ্যাংলা হয় কী করে।",
+        "after": "এত হ্যাংলা হয় কী করে?",
+        "occurrences": 1,
+        "reason": "Correct question punctuation, ভিড়/finite ওঠে spelling, or missing/redundant noun-case endings in narrow context; preserve wording and factual assertions."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "এত লোকের ভীড়",
+        "after": "এত লোকের ভিড়",
+        "occurrences": 1,
+        "reason": "Correct question punctuation, ভিড়/finite ওঠে spelling, or missing/redundant noun-case endings in narrow context; preserve wording and factual assertions."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "জনতা কেন সহ্য করবে।",
+        "after": "জনতা কেন সহ্য করবে?",
+        "occurrences": 1,
+        "reason": "Correct question punctuation, ভিড়/finite ওঠে spelling, or missing/redundant noun-case endings in narrow context; preserve wording and factual assertions."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "উৎসবে মেতে উঠে।",
+        "after": "উৎসবে মেতে ওঠে।",
+        "occurrences": 1,
+        "reason": "Correct question punctuation, ভিড়/finite ওঠে spelling, or missing/redundant noun-case endings in narrow context; preserve wording and factual assertions."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "এমন তোয়ালে আবার মাথার",
+        "after": "এমন তোয়ালেতে আবার মাথার",
+        "occurrences": 1,
+        "reason": "Correct question punctuation, ভিড়/finite ওঠে spelling, or missing/redundant noun-case endings in narrow context; preserve wording and factual assertions."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "এই সকল ব্যক্তিদের তোষামোদ",
+        "after": "এই সকল ব্যক্তির তোষামোদ",
+        "occurrences": 1,
+        "reason": "Correct question punctuation, ভিড়/finite ওঠে spelling, or missing/redundant noun-case endings in narrow context; preserve wording and factual assertions."
+      }
+    ],
+    "2021-06-13-bajet": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "২০২০-২১ অর্থবছরে মূল বাজেটের",
+        "after": "২০২০-২১ অর্থবছরের মূল বাজেটের",
+        "occurrences": 1,
+        "reason": "Correct genitive অর্থবছরের or short-vowel বেশি in narrow context; preserve all budget figures, percentages, named people/institutions and financial assertions."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "কয়েকগুণ বেশী অর্থ",
+        "after": "কয়েকগুণ বেশি অর্থ",
+        "occurrences": 1,
+        "reason": "Correct genitive অর্থবছরের or short-vowel বেশি in narrow context; preserve all budget figures, percentages, named people/institutions and financial assertions."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "৫.১% এর বেশী হবে না",
+        "after": "৫.১% এর বেশি হবে না",
+        "occurrences": 1,
+        "reason": "Correct genitive অর্থবছরের or short-vowel বেশি in narrow context; preserve all budget figures, percentages, named people/institutions and financial assertions."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 3,
+        "reason": "Correct genitive অর্থবছরের or short-vowel বেশি in narrow context; preserve all budget figures, percentages, named people/institutions and financial assertions."
+      }
+    ],
+    "2021-06-06-israile-bhrmn-nishedhajna": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "এখন বেশী সোচ্চার",
+        "after": "এখন বেশি সোচ্চার",
+        "occurrences": 1,
+        "reason": "Correct short-vowel বেশি spelling or infinitive ওঠার; preserve country/person names, numbers, quotations and historical/geopolitical claims."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "আঁতাত গড়ে উঠার কথা",
+        "after": "আঁতাত গড়ে ওঠার কথা",
+        "occurrences": 1,
+        "reason": "Correct short-vowel বেশি spelling or infinitive ওঠার; preserve country/person names, numbers, quotations and historical/geopolitical claims."
+      }
+    ]
+  },
+  "correctedOccurrences": 24,
+  "verifiedFullLiveParagraphs": 17,
+  "liveSeoEvidence": "live-checkpoint-221.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 251,
+    "corrected": 206,
+    "reviewedParagraphs": 2269,
+    "remaining": 249,
+    "tracks": {
+      "identity": {
+        "verified": 99,
+        "remaining": 401
+      },
+      "datesAndProvenance": {
+        "verified": 95,
+        "remaining": 405
+      },
+      "sourceAvailability": {
+        "verified": 237,
+        "remaining": 263
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 8,
+    "complete": false
+  },
+  "sourceCommit": "aa93748041f488b272ad1f0e644ee4065f990570",
+  "githubCommit": "7d1d743c88e37cfa643b365a453408512c65a9f0",
+  "deploymentId": "appgdep_6b1d150ca1788191800dc465a9522051",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "b06d9c234542691620537815da34adf9ba9a82e2c77f3a0cd4c90a704eb3d8b3",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T09:35:26.152598+00:00",
+  "githubValidation": {
+    "runId": 48958254838,
+    "conclusion": "success"
+  },
+  "archive": {
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_517a62c7d1b0819196d1d0a6e73eae0a",
+    "sha256": "6529389fbfc0d478d8cf85ee83489371072b40d61ae972abe0a5349de30aea4b",
+    "sizeBytes": 176967680,
+    "files": 1338
+  },
+  "smoke": "All500 routes/images, exact catalog revision, security headers, Bengali search, feed and anonymous private endpoint denial passed. Twenty-one guarded rules / twenty-four occurrences verified in seventeen full changed live paragraphs; original paragraphs absent. Only paragraph-boundary whitespace trimmed.",
+  "validationHistory": "Pre-build scope assertions confirmed exactly six reviewed ledger rows/correction sets and three new guarded provenance reconciliations; all earlier rows/edits/reconciliations unchanged. Full66-test build, TypeScript and production gates exited0. Single save/deployment succeeded. Exact GitHub code-head CI passed. All500 live SEO pages passed with no sitemap omissions. Strict completion gate still rejects unfinished work; no requirement weakened. Full14-paragraph ignored review notes for299 saved during build for next batch; not applied to this release.",
+  "provenance": "293 full13-paragraph read imported from saved actual review after every source paragraph hash matched, not inferred from historical486 review: four rules/five occurrences দাবি, genitive সমাজবিজ্ঞানীর, two মালয়েশিয়া, ভাঙছে. Matching same-author abridged secondary repost read through author closing/contact at https://manikganj.ssbd24.com/2021/06/blog-post.html; different title and28June2021 06:12AM recorded separately, timezone unspecified. DirectHTTP200 with decoded headline/byline/distinctive body verified. Primary Sangbad27June online date remains pending; neither prior Facebook share26June nor later repost28June establishes it. 294 full18 read: three finite ওঠে/ওঠেন corrections, all quotes/names preserved including owner-confirmed brother মহিউদ্দিন আহমেদ. Full matching primary Deshkal indexed text independently read through closing bio, title/byline and26June2021 09:34 corroborate catalog date. Search crawl two months old versus separately opened last-year snapshot; directHTTP403 noted rather than claimed current primary access success. মতামত/মুক্তবচন category varies between snapshots, no section change. Secondary Sonalinews date/byline/opening found but no full secondary comparison claimed. Existing placeholder-looking2021-01-01slug retained as identity, not date evidence; displayed/structured date26June2021. 295 full13 read: বাকি and হিসেবে. Third-party index-only entry21June2021 not treated as primary20June proof. Personal names, songs, offices, years and all claims retained. 296 full11 read: six guarded rules correcting two question marks, ভিড়, ওঠে and two noun endings. Attested টাওয়াল/অনান্তরিক retained. New provenance issue: manuscript and stored Deshkal URL conflict with catalogসংবাদ; owner asked primary choice, no publisher/date changed. Direct stored legacyURL and diagnostic ID-derived route403; diagnostic route not adopted as a verified original. 297 full14 read: one genitive অর্থবছরের and five বেশি; every budget figure/rate/year/name/claim preserved. Related13June secondary index metadata not full-text/primary proof. 298 full13 read: বেশি and infinitive ওঠার. Dictionary-attested তেয়াত্তর, গোঁয়ার্তুমি, উনপঞ্চাশ and author transliterations উম্মার retained; no geographic/political/religious/legal/factual rewriting. All82 newly completed paragraphs, title/caption/headings actually read. Full goal remains incomplete with eight provenance issues.",
+  "reviewStatusCounts": {
+    "needs-owner-confirmation": 46,
+    "pending": 203,
+    "reviewed-corrected": 206,
+    "reviewed-no-change": 45
+  },
+  "warnings": [
+    "Pre-existing middleware deprecation and TypeScript experimental warnings did not fail build. GitHub action runtime metadata warning did not affect the exact-head successful validation."
+  ]
+}
