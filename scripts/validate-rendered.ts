@@ -8,6 +8,7 @@ import { legacyArticleSlugs } from '../lib/articleRedirects';
 import { publicationDateNotice, exactPublicationDate } from '../lib/publication-dates';
 import {articleDescription,articleStructuredData,socialImage} from '../lib/article-seo';
 import {editorialCovers} from '../lib/editorialCovers';
+import {articleSourceLink} from '../lib/verified-archived-sources';
 
 const directory = process.argv[process.argv.indexOf('--directory') + 1];
 assert(directory && fs.existsSync(directory), 'A real built HTML directory is required');
@@ -47,6 +48,14 @@ for (const { route, title } of routes) {
   if (route.startsWith('/articles/')) {
     assert(!html.includes(publicationDateNotice), `Repetitive article notice returned: ${route}`);
     const article = articles.find(a => route === `/articles/${a.slug}`)!;
+    const sourceAside = html.match(/<aside class="admin-card"[\s\S]*?<\/aside>/)?.[0] ?? '';
+    const sourceLink = articleSourceLink(article);
+    if (article.hideOriginalSource) {
+      assert(!sourceAside.includes('<dt>মূল উৎস</dt>'), `Owner-hidden source returned: ${route}`);
+    } else if (sourceLink && !article.sourceEditions?.length) {
+      const links = [...sourceAside.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
+      assert(links.some(link => decode(link[1]) === sourceLink.url && decode(link[2].replace(/<[^>]*>/g, '')).includes(sourceLink.label)), `Verified source link or label missing: ${route}`);
+    }
     const meta=(key:string)=>[...html.matchAll(/<meta\b[^>]*>/g)].filter(m=>m[0].includes(`name="${key}"`)||m[0].includes(`property="${key}"`)).map(m=>decode(m[0].match(/content="([^"]*)"/)?.[1]??''));
     const description=articleDescription(article),image=editorialCovers[article.slug]?.src??article.heroImage;
     const head=html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/)?.[1]??'';

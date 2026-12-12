@@ -9,6 +9,7 @@ import ArticleReadingTools from "../../../components/article-reading-tools";
 import { editorialCovers } from "../../../lib/editorialCovers";
 import { articleImages } from "../../../lib/articleImages";
 import { brokenSourceUrls } from "../../../lib/brokenSourceUrls";
+import { articleSourceLink } from "../../../lib/verified-archived-sources";
 import { articleDescription, socialImage, articleStructuredData,structuredDataJson } from "../../../lib/article-seo";
 import { exactPublicationDate } from "../../../lib/publication-dates";
 
@@ -40,8 +41,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const olderArticle = currentIndex >= 0 ? ordered[currentIndex + 1] : undefined;
   const sections = article.body.map((section, index) => ({ ...section, headingId: section.heading ? `article-section-${index}` : undefined }));
   const headings = sections.filter((section) => section.heading && section.headingId);
-  const sourceUrl = article.displayOriginalUrl || article.originalUrl;
-  const sourceUnavailable = brokenSourceUrls.has(article.originalUrl);
+  const sourceLink = articleSourceLink(article);
+  const sourceUrl = sourceLink?.url;
+  const sourceUnavailable = !sourceLink?.isArchived && brokenSourceUrls.has(article.originalUrl);
   const structuredData = articleStructuredData(article, heroImage);
 
   return <main className="site-shell">
@@ -59,7 +61,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <div className="content-columns"><div className="content-card article-body">
         {headings.length > 0 && <nav className="article-toc" aria-label="এই লেখার অংশসমূহ"><p className="eyebrow">লেখার অংশ</p><ol>{headings.map((section) => <li key={section.headingId}><a href={`#${section.headingId}`}>{section.heading}</a></li>)}</ol></nav>}
         {sections.map((section, index) => <section key={index}>{section.heading && <h2 id={section.headingId}>{section.heading}</h2>}{section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</section>)}
-      </div><aside className="admin-card" aria-label="লেখাটির পরিচিতি"><p className="eyebrow">লেখাটির পরিচিতি</p><dl><div><dt>প্রকাশনা</dt><dd>{article.publication}</dd></div><div><dt>লেখক</dt><dd>{article.author}</dd></div><div><dt>{article.publicationStatus === "unpublished" ? "পাণ্ডুলিপি প্রাপ্তির তারিখ" : "প্রকাশের তারিখ"}</dt><dd><time dateTime={article.publicationStatus === "unpublished" ? article.publishedAt : exactPublicationDate(article)}>{article.publishedDateLabel}</time></dd></div>{!article.hideOriginalSource && (sourceUrl || sourceUnavailable) && <div><dt>মূল উৎস</dt><dd>{article.sourceEditions?.length ? <div className="source-editions">{article.sourceEditions.map(edition => <a key={edition.url} href={edition.url} lang={edition.language} target="_blank" rel="noreferrer noopener" aria-label={`${edition.language === "bn" ? "বাংলা সংস্করণ" : "English edition"}: ${edition.title}`}>{edition.language === "bn" ? "বাংলা সংস্করণ" : "English edition"}</a>)}</div> : sourceUrl && <a href={sourceUrl} target="_blank" rel="noreferrer noopener" aria-label={`মূল উৎস খুলুন: ${article.title}`}>মূল পাতা <span aria-hidden="true">↗</span></a>}{sourceUnavailable && <span className="source-status source-status-broken">শেষ যাচাইয়ে মূল উৎসের লিংকটি অচল পাওয়া গেছে</span>}</dd></div>}</dl></aside></div>
+      </div><aside className="admin-card" aria-label="লেখাটির পরিচিতি"><p className="eyebrow">লেখাটির পরিচিতি</p><dl><div><dt>প্রকাশনা</dt><dd>{article.publication}</dd></div><div><dt>লেখক</dt><dd>{article.author}</dd></div><div><dt>{article.publicationStatus === "unpublished" ? "পাণ্ডুলিপি প্রাপ্তির তারিখ" : "প্রকাশের তারিখ"}</dt><dd><time dateTime={article.publicationStatus === "unpublished" ? article.publishedAt : exactPublicationDate(article)}>{article.publishedDateLabel}</time></dd></div>{!article.hideOriginalSource && (sourceUrl || sourceUnavailable) && <div><dt>মূল উৎস</dt><dd>{article.sourceEditions?.length ? <div className="source-editions">{article.sourceEditions.map(edition => <a key={edition.url} href={edition.url} lang={edition.language} target="_blank" rel="noreferrer noopener" aria-label={`${edition.language === "bn" ? "বাংলা সংস্করণ" : "English edition"}: ${edition.title}`}>{edition.language === "bn" ? "বাংলা সংস্করণ" : "English edition"}</a>)}</div> : sourceUrl && <a href={sourceUrl} target="_blank" rel="noreferrer noopener" aria-label={`${sourceLink?.label ?? "মূল পাতা"} খুলুন: ${article.title}`}>{sourceLink?.label} <span aria-hidden="true">↗</span></a>}{sourceUnavailable && <span className="source-status source-status-broken">শেষ যাচাইয়ে মূল উৎসের লিংকটি অচল পাওয়া গেছে</span>}</dd></div>}</dl></aside></div>
       {relatedArticles(article.slug).length > 0 && <section className="related-reading" aria-labelledby="related-title"><h2 id="related-title">আরও পড়তে পারেন</h2><ul>{relatedArticles(article.slug).map(a=><li key={a.slug}><Link href={`/articles/${a.slug}`}>{a.title}</Link></li>)}</ul></section>}
       <nav className="article-neighbors" aria-label="লেখা পরিবর্তন"><div>{olderArticle && <><span className="eyebrow">আগের লেখা</span><Link href={`/articles/${olderArticle.slug}`}>← {olderArticle.title}</Link></>}</div><div>{newerArticle && <><span className="eyebrow">পরের লেখা</span><Link href={`/articles/${newerArticle.slug}`}>{newerArticle.title} →</Link></>}</div></nav>
     </article>
