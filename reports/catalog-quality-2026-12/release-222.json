@@ -1,0 +1,293 @@
+{
+  "version": 222,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2021-05-30-filistin-israiler-yuddh-birti": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "ইসমাঈল (আ.) জন্ম কেনানে",
+        "after": "ইসমাঈল (আ.)-এর জন্ম কেনানে",
+        "occurrences": 1,
+        "reason": "Correct missing genitive after the named subject, দাবি/মালয়েশিয়া spelling, or finite ওঠে; preserve claims, names, quotations and author phrasing."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "দাবী",
+        "after": "দাবি",
+        "occurrences": 2,
+        "reason": "Correct missing genitive after the named subject, দাবি/মালয়েশিয়া spelling, or finite ওঠে; preserve claims, names, quotations and author phrasing."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "উঠে।",
+        "after": "ওঠে।",
+        "occurrences": 1,
+        "reason": "Correct missing genitive after the named subject, দাবি/মালয়েশিয়া spelling, or finite ওঠে; preserve claims, names, quotations and author phrasing."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "মালয়েশীয়া",
+        "after": "মালয়েশিয়া",
+        "occurrences": 1,
+        "reason": "Correct missing genitive after the named subject, দাবি/মালয়েশিয়া spelling, or finite ওঠে; preserve claims, names, quotations and author phrasing."
+      }
+    ],
+    "2021-05-23-hindu-na-ora-muslim-oi-jijnase-kon-jn": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "আরও বেশী ক্ষেপে",
+        "after": "আরও বেশি ক্ষেপে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel বেশি or finite/infinitive ওঠে/ওঠায়; preserve quotations, dialect, names and all assertions."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "একটু বেশী শুচিবায়ু",
+        "after": "একটু বেশি শুচিবায়ু",
+        "occurrences": 1,
+        "reason": "Correct short-vowel বেশি or finite/infinitive ওঠে/ওঠায়; preserve quotations, dialect, names and all assertions."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "মুখ্য হয়ে উঠায়",
+        "after": "মুখ্য হয়ে ওঠায়",
+        "occurrences": 1,
+        "reason": "Correct short-vowel বেশি or finite/infinitive ওঠে/ওঠায়; preserve quotations, dialect, names and all assertions."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "নজির খুব বেশী নেই",
+        "after": "নজির খুব বেশি নেই",
+        "occurrences": 1,
+        "reason": "Correct short-vowel বেশি or finite/infinitive ওঠে/ওঠায়; preserve quotations, dialect, names and all assertions."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "মুখ্য হয়ে উঠে তখন",
+        "after": "মুখ্য হয়ে ওঠে তখন",
+        "occurrences": 1,
+        "reason": "Correct short-vowel বেশি or finite/infinitive ওঠে/ওঠায়; preserve quotations, dialect, names and all assertions."
+      }
+    ],
+    "2021-05-09-iran-o-aprtirodhy-israil": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "পরমাণু কর্মসূচী শুধু",
+        "after": "পরমাণু কর্মসূচি শুধু",
+        "occurrences": 1,
+        "reason": "Correct short-vowel কর্মসূচি spelling or missing locative ইসরায়েলে ending; preserve nuclear/historical/geopolitical claims, names and numbers."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "কর্মসূচীকে",
+        "after": "কর্মসূচিকে",
+        "occurrences": 2,
+        "reason": "Correct short-vowel কর্মসূচি spelling or missing locative ইসরায়েলে ending; preserve nuclear/historical/geopolitical claims, names and numbers."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "অপহরণ করে ইসরায়েল ফেরত এনে",
+        "after": "অপহরণ করে ইসরায়েলে ফেরত এনে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel কর্মসূচি spelling or missing locative ইসরায়েলে ending; preserve nuclear/historical/geopolitical claims, names and numbers."
+      }
+    ],
+    "2021-05-01-srkar-ubhy-sngkte": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 4,
+        "reason": "Correct short-vowel/rickshaw/সয়লাব spelling, infinitive ওঠা, missing genitive suffix or sentence-boundary spacing; preserve historical medical/economic assertions, names and figures."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "রাস্তা সয়লাভ হয়ে গেল",
+        "after": "রাস্তা সয়লাব হয়ে গেল",
+        "occurrences": 1,
+        "reason": "Correct short-vowel/rickshaw/সয়লাব spelling, infinitive ওঠা, missing genitive suffix or sentence-boundary spacing; preserve historical medical/economic assertions, names and figures."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "তিন লাখেরও বেশী লোক",
+        "after": "তিন লাখেরও বেশি লোক",
+        "occurrences": 1,
+        "reason": "Correct short-vowel/rickshaw/সয়লাব spelling, infinitive ওঠা, missing genitive suffix or sentence-boundary spacing; preserve historical medical/economic assertions, names and figures."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 2,
+        "reason": "Correct short-vowel/rickshaw/সয়লাব spelling, infinitive ওঠা, missing genitive suffix or sentence-boundary spacing; preserve historical medical/economic assertions, names and figures."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "বাংলাদেশ ভারতের সেরামের টিকা নেয়ার পেছনে",
+        "after": "বাংলাদেশের ভারতের সেরামের টিকা নেয়ার পেছনে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel/rickshaw/সয়লাব spelling, infinitive ওঠা, missing genitive suffix or sentence-boundary spacing; preserve historical medical/economic assertions, names and figures."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "রিক্সা",
+        "after": "রিকশা",
+        "occurrences": 2,
+        "reason": "Correct short-vowel/rickshaw/সয়লাব spelling, infinitive ওঠা, missing genitive suffix or sentence-boundary spacing; preserve historical medical/economic assertions, names and figures."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "ফুটপাতে বেড়ে উঠা শিশু",
+        "after": "ফুটপাতে বেড়ে ওঠা শিশু",
+        "occurrences": 1,
+        "reason": "Correct short-vowel/rickshaw/সয়লাব spelling, infinitive ওঠা, missing genitive suffix or sentence-boundary spacing; preserve historical medical/economic assertions, names and figures."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "মজুরী",
+        "after": "মজুরি",
+        "occurrences": 2,
+        "reason": "Correct short-vowel/rickshaw/সয়লাব spelling, infinitive ওঠা, missing genitive suffix or sentence-boundary spacing; preserve historical medical/economic assertions, names and figures."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "করে না।সমাজ,",
+        "after": "করে না। সমাজ,",
+        "occurrences": 1,
+        "reason": "Correct short-vowel/rickshaw/সয়লাব spelling, infinitive ওঠা, missing genitive suffix or sentence-boundary spacing; preserve historical medical/economic assertions, names and figures."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "সরকারে পক্ষে সামাল",
+        "after": "সরকারের পক্ষে সামাল",
+        "occurrences": 1,
+        "reason": "Correct short-vowel/rickshaw/সয়লাব spelling, infinitive ওঠা, missing genitive suffix or sentence-boundary spacing; preserve historical medical/economic assertions, names and figures."
+      }
+    ],
+    "2021-04-25-pdmryadar-ldai-pulish-bnam-daktar": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "পুলিশ মালয়েশীয়ার প্রধানমন্ত্রী",
+        "after": "পুলিশ মালয়েশিয়ার প্রধানমন্ত্রী",
+        "occurrences": 1,
+        "reason": "Correct মালয়েশিয়া/বেশি spelling or mistyped দিতে verb form; preserve names, quotations, historical/medical/legal claims and author sentence structure."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "পুলিশের চেয়ে বেশী",
+        "after": "পুলিশের চেয়ে বেশি",
+        "occurrences": 1,
+        "reason": "Correct মালয়েশিয়া/বেশি spelling or mistyped দিতে verb form; preserve names, quotations, historical/medical/legal claims and author sentence structure."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 2,
+        "reason": "Correct মালয়েশিয়া/বেশি spelling or mistyped দিতে verb form; preserve names, quotations, historical/medical/legal claims and author sentence structure."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "ধৈর্যের পরিচয় দিয়ে হয়।",
+        "after": "ধৈর্যের পরিচয় দিতে হয়।",
+        "occurrences": 1,
+        "reason": "Correct মালয়েশিয়া/বেশি spelling or mistyped দিতে verb form; preserve names, quotations, historical/medical/legal claims and author sentence structure."
+      }
+    ],
+    "2021-04-18-adipatay-bipryst-hefajte-islam-ebng-byktigt-gopniyta": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "বউকে খুশী রাখার",
+        "after": "বউকে খুশি রাখার",
+        "occurrences": 1,
+        "reason": "Correct short-vowel খুশি/ডাইরি/বেশি or mistyped অফিস spelling; preserve persons, quotations, religious/legal/historical claims and original wording."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "ডাইরী",
+        "after": "ডাইরি",
+        "occurrences": 2,
+        "reason": "Correct short-vowel খুশি/ডাইরি/বেশি or mistyped অফিস spelling; preserve persons, quotations, religious/legal/historical claims and original wording."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "চেয়ে বেশী অপরাধ",
+        "after": "চেয়ে বেশি অপরাধ",
+        "occurrences": 1,
+        "reason": "Correct short-vowel খুশি/ডাইরি/বেশি or mistyped অফিস spelling; preserve persons, quotations, religious/legal/historical claims and original wording."
+      },
+      {
+        "field": "body.0.paragraphs.11",
+        "before": "ডেমোক্রেটিক পার্টি আফিসে",
+        "after": "ডেমোক্রেটিক পার্টি অফিসে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel খুশি/ডাইরি/বেশি or mistyped অফিস spelling; preserve persons, quotations, religious/legal/historical claims and original wording."
+      }
+    ]
+  },
+  "correctedOccurrences": 40,
+  "verifiedFullLiveParagraphs": 23,
+  "liveSeoEvidence": "live-checkpoint-222.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 256,
+    "corrected": 211,
+    "reviewedParagraphs": 2335,
+    "remaining": 244,
+    "tracks": {
+      "identity": {
+        "verified": 100,
+        "remaining": 400
+      },
+      "datesAndProvenance": {
+        "verified": 95,
+        "remaining": 405
+      },
+      "sourceAvailability": {
+        "verified": 243,
+        "remaining": 257
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 8,
+    "complete": false
+  },
+  "sourceCommit": "19915c63fee8db4b1e344d56100dd25c288faf7b",
+  "githubCommit": "6b23aa4274a337c22e54a09d779d2831fd80baa2",
+  "deploymentId": "appgdep_6b1d17e27bf081919ddccaa037bbc795",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "46802bd93d631998929cdc6b55dfb6c5b276b8f4057d65a1cb635a1c8445fb27",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T09:47:39.551323+00:00",
+  "githubValidation": {
+    "runId": 48959342545,
+    "conclusion": "success"
+  },
+  "archive": {
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_06e1a964cc188191a73ed1ad378416af",
+    "sha256": "c954aa8e78fb1367d5c5a65a8da78fe7d7ebf7159798949e68ab6a4a7b77cc0c",
+    "sizeBytes": 176988160,
+    "files": 1338
+  },
+  "smoke": "All500 routes/images, exact catalog revision, security headers, Bengali search, feed and anonymous private endpoint denial passed. Thirty guarded rules / forty occurrences verified in twenty-three full changed live paragraphs; original paragraphs absent. Only paragraph-boundary whitespace trimmed.",
+  "validationHistory": "Pre-build assertions confirmed exactly six ledger rows/correction sets and one new guarded provenance reconciliation; every earlier row/edit/reconciliation unchanged. Full66-test build, TypeScript and all production gates exited0. Single save/deployment succeeded. Exact GitHub code-head CI passed. All500 live SEO pages passed with no sitemap omissions. Strict completion gate rejects unfinished work; no requirement weakened. Actual full13-paragraph review notes for305 and direct originalURL diagnostic saved ignored for next batch, not applied to this release.",
+  "provenance": "299 actual full14-paragraph saved read imported only after every current source paragraph hash matched; four rules/five occurrences: missing genitive after ইসমাঈল(আ.), two দাবি, finite ওঠে and মালয়েশিয়া. Dative উচিত/সমীচীন constructions and repeated author nationality usage ফিলিস্তিন/ফিলিস্তিনরা preserved rather than recast. All religious/historical/geopolitical assertions and figures retained. No original publisherURL; fresh search unrelated, primary identity/date still pending. 300 all14 read: five rules/five occurrences, three বেশি, infinitive ওঠায় and finite ওঠে. Quoted poems/song words and semicolon-dash convention preserved. Direct matching secondary GramNagarBarta HTTP200 text independently read in two bounded chunks through closing bio/contact and সৌজন্যে দৈনিক সংবাদ credit, supporting identity/Sangbad provenance. Secondary2June2021 11:01 date recorded separately from primary23May2021; latter still independently uncertain. Dynamically current update timestamp not adopted as historical dateModified. Current guarded note adds this evidence without changing primary date/publisher/URL. A user-facing secondary citation initially had a URL typo, immediately corrected; ledger contains the correct verified URL. 301 all12 read: three কর্মসূচি and one locative ইসরায়েলে, four occurrences/three rules; all names, years, nuclear/historical/military claims preserved. No originalURL, independent primary identity/date pending. 302 all13 read: ten rules/sixteen occurrences, seven বেশি, সয়লাব, two genitive endings, two রিকশা, infinitive ওঠা, two মজুরি and one sentence-boundary space. All vaccine names/transliterations, temperatures, prices, rates, clinical/economic claims unchanged. Preserve older দিল্লী বৃটেন ধর্ণা হ্যাণ্ডশেক ঠেলাগাড়ী বাড়ী and author দরিদ্রসীমা terminology. Caption explicitly notes unusualSaturday1May publication; retained without independent primary page verification. 303 all13 read: five occurrences/four rules, মালয়েশিয়ার, three বেশি, পরিচয় দিতে হয়. Named persons/places, older forms, quoted material, police/doctor dispute, rank/legal/clinical claims and original sentence structure retained. 304 all15 read, four rules/five occurrences: খুশি, two dictionary-attested ডাইরি, বেশি, অফিস. Possible অতি ঔৎসুক্য সমাজেই to অতি উৎসুক সমাজেই left unchanged, full sentence/link asked owner; partial status, not counted complete. All persons, direct quotations, religious/legal/biographical assertions, older বৃটেন ইংল্যাণ্ড ডিফেণ্ড and correct converb উঠে preserved. Five completed reviews add66 paragraphs, bringing totals256/500 and2335 paragraphs; fifteen additionally read304paragraphs remain partial. Eight provenance issues and the full audit goal remain open.",
+  "reviewStatusCounts": {
+    "needs-owner-confirmation": 47,
+    "pending": 197,
+    "reviewed-corrected": 211,
+    "reviewed-no-change": 45
+  },
+  "warnings": [
+    "Pre-existing middleware deprecation and TypeScript experimental warnings did not fail build. Exact GitHub head validation passed; action runtime metadata warning is not a test failure."
+  ]
+}
