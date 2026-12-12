@@ -4,7 +4,7 @@
 
 উত্তরে প্রশ্নের নম্বর লিখুন, যেমন `97-1: ...`। নিশ্চিত না হলে সেটিও জানাতে পারেন।
 
-**৭৭টি কলামে ৮৮টি সম্পাদনা-প্রশ্ন; প্রকাশনার তথ্য নিয়ে আরও ১৯টি অনিষ্পন্ন বিষয়।**
+**৭৭টি কলামে ৮৮টি সম্পাদনা-প্রশ্ন; প্রকাশনার তথ্য নিয়ে আরও ২০টি অনিষ্পন্ন বিষয়।**
 
 ## 97. ভোটাধিকার পুনরুদ্ধারের সংস্কার
 
@@ -1211,5 +1211,13 @@ Confirm manuscript heading date as online publication date? Existing Facebook pr
 বর্তমান তথ্য: সংবাদ · ২০১৯ (তারিখ অনির্দিষ্ট)
 
 Confirm manuscript heading date as online publication date? Existing Facebook provenance note claims same date, but original publisherURL unavailable; do not promote placeholder or assume printed/online dates equivalent.
+
+উত্তর বা প্রমাণ: __________
+
+## P-491-1: ফেসবুকের শুভদিক
+
+[মূল কলাম খুলুন](https://zeauddinahmed.com/articles/2017-09-10-facebook-er-shuvodik)
+
+সংবাদ-এর সংরক্ষিত পেজে তারিখ ১০ সেপ্টেম্বর ২০১৭। ২৬টি মূল অনুচ্ছেদ, শেষে পদপরিচয় ও zeauddinahmed@gmail.com মেলে, কিন্তু ওপরের বাইলাইন “জিয়াউদ্দিন বিটু”। “বিটু” কি লেখকের ব্যবহৃত নাম, নাকি প্রকাশকের ভুল বাইলাইন? ক্যাটালগে “জিয়াউদ্দীন আহমেদ” অপরিবর্তিত আছে। প্রমাণ: archived-publisher-verification-054.json।
 
 উত্তর বা প্রমাণ: __________
