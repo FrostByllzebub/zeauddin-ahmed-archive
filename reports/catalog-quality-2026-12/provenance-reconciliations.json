@@ -1048,6 +1048,36 @@
         },
         "scope": "Current note reconciliation only. Exact before fields remain guarded; body, primary publication, dates and recorded source URL unchanged. See ledger for edition uncertainty and wording decisions."
       }
+    },
+    "2021-08-12-arthnitir-punrgthne-bnggbndhu": {
+      "before": {
+        "authorNote": "The সাম্প্রতিক দেশকাল publisher page confirms the title, author, publication date (১২ আগস্ট ২০২১), newspaper, and article body. The canonical publisher URL is recorded; Facebook provenance remains unresolved because the exact author post was not retrievable.",
+        "publishedAt": "2021-08-12",
+        "publication": "সাম্প্রতিক দেশকাল",
+        "section": "মতামত",
+        "originalUrl": "https://www.shampratikdeshkal.com/opinion/52916"
+      },
+      "after": {
+        "authorNote": "The full সাম্প্রতিক দেশকাল publisher text was retrieved through web search on 2026-12-12, including জিয়াউদ্দীন আহমেদ, publication date ১২ আগস্ট ২০২১ (2021-08-12) at ১২:৪৯, substantive opening/paragraph sequence/closing and the headline অর্থনীতি পুনর্গঠনে বঙ্গবন্ধু. The stored manuscript headline অর্থনীতির পুনর্গঠনে বঙ্গবন্ধু and its longer wording are retained; the publisher has edited/abridged some wording. This supports historical article identity and the unchanged primary date. The search result had a historical crawl age and a separate direct HTTP request returned403; current direct publisher availability is not certified. Original URL remains recorded and Facebook-post provenance remains unresolved."
+      },
+      "evidence": {
+        "checkedAt": "2026-12-12T08:54:01.928191+00:00",
+        "source": {
+          "checkedAt": "2026-12-12T08:54:01.928191+00:00",
+          "url": "https://www.shampratikdeshkal.com/opinion/52916",
+          "retrieval": "Web search returned the full publisher text including byline, date/time, all substantive paragraphs and author closing; result crawl age last month. Direct HTTP request returned403.",
+          "publisher": "সাম্প্রতিক দেশকাল",
+          "publisherTitle": "অর্থনীতি পুনর্গঠনে বঙ্গবন্ধু",
+          "catalogTitle": "অর্থনীতির পুনর্গঠনে বঙ্গবন্ধু",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "publisherDate": "2021-08-12",
+          "publisherTimeLabel": "১২:৪৯",
+          "articleContentVerified": true,
+          "currentDirectAccessVerified": false,
+          "notes": "Recognizable substantive opening, sequence and closing match. Publisher uses a case-ending title variant and edits/abridges some manuscript wording; retain author manuscript/title and record variant, do not import publisher typos. Historical identity/date supported independently of currently blocked direct HTTP access."
+        },
+        "scope": "Current note only. Exact source fields guarded, manuscript body/title and primary date/publication/URL unchanged by this provenance reconciliation."
+      }
     }
   }
 }
