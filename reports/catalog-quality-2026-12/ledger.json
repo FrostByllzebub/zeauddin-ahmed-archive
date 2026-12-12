@@ -54281,8 +54281,8 @@
       "url": "https://zeauddinahmed.com/articles/2018-03-11-mrityunjyi-jafr-ikbal",
       "baselineTextSha256": "a5108e878ff5f5e11cf8828b5f85a59cfcd647aee53c8f782432c00eee159d25",
       "paragraphCount": 17,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "needs-owner-confirmation",
       "seo": "verified",
@@ -54407,6 +54407,28 @@
           }
         ],
         "notes": "Actually read all17 stored paragraphs/title/caption/empty heading in three bounded outputs. Three narrow case/person/finiteverb corrections. Preserve all historical attack allegations, biographical/academic claims and names, quoted threats exactly including English casing, literary title and quoted magic incantation, dialect and old লিখা/কল্পকাহিনী/ঋণখেলাপী variants. Preserve intake/bio/email. Paragraph13 তালিকা versus তরিকা explicitly pending owner; no inferred replacement. OriginalURL absent and exact title/byline search unrelated, primary identity/date remain pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T18:09:12.873063+00:00",
+        "checkpoint": "archived-publisher-verification-049.json",
+        "notes": "All12 main catalog paragraphs3–14 correspond to publisher2–13. All non-equal spans inspected; low-ratio catalog10/source9 separately read in full. Publisher English SMS quotations are Sutonny-style mojibake while manuscript retains readable English; surrounding Bengali and both Bengali translations match. No English text reconstructed in this step. Publisher14 empty. Existing owner-dependent নামাজ পড়ার তালিকা question remains open; source occurrence does not settle intended wording. No prose/date change or new proofreading completion. Intro/title/byline/biography/email framing separated."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T18:09:12.873063+00:00",
+        "checkpoint": "archived-publisher-verification-049.json",
+        "onlineDate": "2018-03-11",
+        "publisherDateLabel": "| ঢাকা , রবিবার, ১১ মার্চ ২০১৮",
+        "printedEditionDate": null,
+        "notes": "Current catalog and manuscript day agree with historical publisher article day. Capture timestamp excluded; no separate print day inferred."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-12T18:09:12.873063+00:00",
+        "checkpoint": "archived-publisher-verification-049.json",
+        "url": "https://web.archive.org/web/20180315110718id_/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%9F%E0%A7%80+%E0%A6%9C%E0%A6%BE%E0%A6%AB%E0%A6%B0+%E0%A6%87%E0%A6%95%E0%A6%AC%E0%A6%BE%E0%A6%B2-21403/",
+        "originalPublisherUrl": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%9F%E0%A7%80+%E0%A6%9C%E0%A6%BE%E0%A6%AB%E0%A6%B0+%E0%A6%87%E0%A6%95%E0%A6%AC%E0%A6%BE%E0%A6%B2-21403/",
+        "archiveTimestamp": "20180315110718",
+        "htmlSha256": "c9e9a330d64fdf9b805fc005e9b7077a970e3b8cf5c9243e62e6db95a2679b33",
+        "scope": "Actual full historical publisher article, not title-only match."
       }
     },
     {
@@ -54678,7 +54700,7 @@
       "url": "https://zeauddinahmed.com/articles/2018-01-01-kmiuniti-pulishing",
       "baselineTextSha256": "813ed85e85607cec7f7df6d7c754aeb1bfba392bacbcf9fc31ad4395a2158c4b",
       "paragraphCount": 15,
-      "identity": "pending",
+      "identity": "verified",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
@@ -54796,6 +54818,29 @@
           "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
         ],
         "recordedAt": "2026-12-12T14:40:19.723Z"
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T18:11:52.279642+00:00",
+        "checkpoint": "archived-publisher-verification-050.json",
+        "notes": "All9 main catalog paragraphs3–11 correspond to publisher2–10; every non-equal span inspected. Headline/byline agree. Publisher article date21January2018 agrees with explicit manuscript footer14; catalog currently retains year-only placeholder2018-01-01. Exact day now recovered from actual primary article, not archive timestamp. Catalog date/precision implementation still pending and must not be counted complete until updated and live verified. Intro/title/byline/biography/email/date framing separately identified. No prose change or new proofreading completion."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T18:11:52.279642+00:00",
+        "checkpoint": "archived-publisher-verification-050.json",
+        "onlineDate": "2018-01-21",
+        "publisherDateLabel": "| ঢাকা , রবিবার, ২১ জানুয়ারী ২০১৮",
+        "printedEditionDate": null,
+        "notes": "Recovered primary publisher day21January2018 agrees with manuscript footer. Current catalog year-only placeholder must be updated through guarded metadata overlay, rebuild, publication and live verification; no owner ambiguity or separate print day inferred.",
+        "implementationStatus": "pending-catalog-update"
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-12T18:11:52.279642+00:00",
+        "checkpoint": "archived-publisher-verification-050.json",
+        "url": "https://web.archive.org/web/20190227025147id_/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%9F%E0%A6%BF+%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A6%BF%E0%A6%82-17836/",
+        "originalPublisherUrl": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%9F%E0%A6%BF+%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A6%BF%E0%A6%82-17836/",
+        "archiveTimestamp": "20190227025147",
+        "htmlSha256": "e7b9452eb9ecc04b41153f90db8f9cc76a9eb0fee215fab6be587b239b810bcf",
+        "scope": "Actual full historical publisher article, not title-only match."
       }
     },
     {
