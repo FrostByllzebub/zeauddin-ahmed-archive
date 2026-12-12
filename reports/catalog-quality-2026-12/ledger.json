@@ -2956,8 +2956,8 @@
       "url": "https://zeauddinahmed.com/articles/2026-06-06-shastir-prodorshon-noy-bichar-nishchito-hok",
       "baselineTextSha256": "029620c09a53d6fbdedbaae967501c494b2e2bc61996d5dd881b8e797636dac8",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -3028,6 +3028,25 @@
         "url": "https://sangbad.net/news/7105/",
         "method": "Direct HTTP fetch after browser-reader tool failed. HTTP 200, exact article h1, publication header ৬ জুন ২০২৬ ০৭:১৩ পিএম and matching opening subject রামিসা inspected.",
         "limitation": "This availability evidence does not independently close remaining identity/provenance review."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "notes": "All7 catalog paragraphs correspond to all7 publisher main paragraphs; differences are spelling and punctuation variants. Title/byline/publication and online date match."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "onlineDate": "2026-06-06",
+        "publisherDateLabel": "প্রকাশ: ৬ জুন ২০২৬, ০৭:১৩ পিএম",
+        "printedEditionDate": null,
+        "notes": "Article-specific publication label in checksum-verified primary PDF capture, visually reviewed. Masthead/capture date and filename not used as publication evidence. No print date inferred."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "allAssetHashesPassed": true,
+        "sourceCaptureDate": "2026-11-01T18:57:47.840Z"
       }
     },
     {
@@ -7948,8 +7967,8 @@
       "url": "https://zeauddinahmed.com/articles/2025-06-26-genghis-ar-halagu-khan-er-abirbhav",
       "baselineTextSha256": "2762533254fc61d40b5b9b3abb4e2bab1520bec2759f240e44eff5d0a4ddc4a8",
       "paragraphCount": 12,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -8069,7 +8088,43 @@
         ],
         "historicalIntakePreserved": true,
         "primaryDateUnchanged": true
-      }
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "notes": "Publisher and manuscript are extensively edited versions of the same column: all text compared in sequence, with substantial political omissions/additions explicitly retained as edition differences. Publisher category is অন্যান্য. Do not copy informational changes or silently claim exact reproduction."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "onlineDate": "2025-06-26",
+        "publisherDateLabel": "প্রকাশ: ২৬ জুন ২০২৫, ১৬:২৭",
+        "printedEditionDate": null,
+        "notes": "Article-specific publication label in checksum-verified primary PDF capture, visually reviewed. Masthead/capture date and filename not used as publication evidence. No print date inferred."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "allAssetHashesPassed": true,
+        "sourceCaptureDate": "2026-11-01T18:59:29.099Z"
+      },
+      "provenanceChanges": [
+        {
+          "number": 82,
+          "slug": "2025-06-26-genghis-ar-halagu-khan-er-abirbhav",
+          "field": "authorNote",
+          "before": "The previous intake note discussed a different article and is not evidence for this record. The catalog retains সাম্প্রতিক দেশকাল and 2025-06-26 with the recorded source URL https://www.shampratikdeshkal.com/others/168658. A direct audit request on 2026-12-11 returned HTTP 403; exact-title searching did not recover a safely attributable alternative. Historical publisher content and date remain independently unverified. The original intake note is preserved in the provenance reconciliation history.",
+          "after": "The old intake note discussed a different article and remains only in frozen history. The preserved primary Sampratik Deshkal page for https://www.shampratikdeshkal.com/others/168658 was reopened on 2026-12-12: all PDF, screenshot and visible-text checksums match. The visible headline and byline confirm this column, published 2025-06-26 at 16:27 under অন্যান্য. The publisher and supplied manuscript contain substantial editorial omissions/additions; preserve the manuscript rather than claim identical text. Earlier HTTP 403 access does not invalidate this preserved source. No printed date inferred. Evidence: preserved-publisher-verification-006.json."
+        },
+        {
+          "number": 82,
+          "slug": "2025-06-26-genghis-ar-halagu-khan-er-abirbhav",
+          "field": "section",
+          "before": "মতামত",
+          "after": "অন্যান্য",
+          "reason": "Visually verified publisher PDF category and retained /others/ source URL."
+        }
+      ]
     },
     {
       "number": 83,
@@ -15009,8 +15064,8 @@
       "url": "https://zeauddinahmed.com/articles/2023-08-26-american-rashtrduter-indemnity",
       "baselineTextSha256": "1cba760481dcb30146f0b134b93f960dafa8ca365d6a33c54986403afb736e9f",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -15144,6 +15199,25 @@
         "notes": [
           "Read title caption headings and all eight paragraphs. Corrected diplomat noun adjective confusion slow adjective finite vowel locative ending and common noun vowel. Preserved dictionary accepted চিকণ owner preserved ধর্ণা apostrophe convention quotations proper names and all political legal claims. Current publisher 403 and tool error do not prove deletion."
         ]
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "notes": "All8 manuscript paragraphs correspond to the publisher6 main blocks after combining segmentation. Full normalized-text similarity is98.76%; spelling, honorific and wording variants preserved. Same primary Dainik Bangla title/byline/date."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "onlineDate": "2023-08-26",
+        "publisherDateLabel": "প্রকাশিত\n২৬ আগস্ট, ২০২৩ ০৯:৪৪",
+        "printedEditionDate": null,
+        "notes": "Article-specific publication label in checksum-verified primary PDF capture, visually reviewed. Masthead/capture date and filename not used as publication evidence. No print date inferred."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "allAssetHashesPassed": true,
+        "sourceCaptureDate": "2026-11-01T19:00:44.930Z"
       }
     },
     {
@@ -16088,8 +16162,8 @@
       "url": "https://zeauddinahmed.com/articles/2023-06-01-banking-khater-khelapi-rin",
       "baselineTextSha256": "ca6a02197062eedb7885e3c08176ddc5d74393c9f8437cfea3441371c738f816",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "needs-owner-confirmation",
       "seo": "verified",
@@ -16130,6 +16204,34 @@
           "word": "মধ্যস্বত্ব",
           "url": "https://www.english-bangla.com/bntoen/index/মধ্যস্বত্ব",
           "finding": "Dictionary gives land tenure/subinfeudation. Does not determine whether author intended middle-interest noun or middleman in paragraph 6; preserve pending intended-word clarification."
+        }
+      ],
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "notes": "Primary publisher headline is ব্যাংকিং খাতের দুরবস্থা, while owner manuscript/catalog title remains ব্যাংকিং খাতের খেলাপি ঋণ. All8 manuscript paragraphs correspond to the publisher9 main blocks; publisher shortens several economic remarks. Both use মধ্যস্বত্বার, so pending owner lexical question remains unresolved. Preserve current title and longer manuscript."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "onlineDate": "2023-06-01",
+        "publisherDateLabel": "প্রকাশ: ০১ জুন ২০২৩, ১০:২০",
+        "printedEditionDate": null,
+        "notes": "Article-specific publication label in checksum-verified primary PDF capture, visually reviewed. Masthead/capture date and filename not used as publication evidence. No print date inferred."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "allAssetHashesPassed": true,
+        "sourceCaptureDate": "2026-11-01T19:01:31.496Z"
+      },
+      "provenanceChanges": [
+        {
+          "number": 155,
+          "slug": "2023-06-01-banking-khater-khelapi-rin",
+          "field": "authorNote",
+          "before": "Exact-title Facebook-profile search for ‘ব্যাংকিং খাতের খেলাপি ঋণ’ returned no public Zeauddin Ahmed Bitu post. Narrower searches surfaced a different Bitu column, ‘ইমেজ সংকটে ব্যাংক’, dated ২৬ May ২০১৯, and ‘বাংলাদেশের আর্থিক স্বাস্থ্য এখনো এত দুর্বল নয়’, dated ১৯ May ২০২২; neither matches this ১ June ২০২৩ record. No matching article body, publication metadata, or original URL was exposed; this record remains unresolved.",
+          "after": "Earlier Facebook searches did not recover this manuscript title; those searches remain history, not evidence of absence. The retained primary Sampratik Deshkal page https://www.shampratikdeshkal.com/opinion/113525 is preserved in a PDF, screenshot and visible-text capture whose checksums and visible header were verified on 2026-12-12. Its published headline is ব্যাংকিং খাতের দুরবস্থা, by জিয়াউদ্দীন আহমেদ, published 2023-06-01 at 10:20. The supplied manuscript/catalog title ব্যাংকিং খাতের খেলাপি ঋণ is retained; all corresponding paragraphs identify the same column with publisher editing. The publisher also prints মধ্যস্বত্বার, so its intended wording remains pending owner clarification. No print date inferred. Evidence: preserved-publisher-verification-006.json."
         }
       ]
     },
@@ -16476,8 +16578,8 @@
       "url": "https://zeauddinahmed.com/articles/2023-05-11-sudaner-grihoyuddho",
       "baselineTextSha256": "9daa5afb9f9c57515ce7d832b3a1a0bbe7ccf76e4f44752ed481cde6aa2526e8",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -16559,6 +16661,25 @@
         "notes": [
           "Read title caption headings and all eight paragraphs in two bounded outputs. Corrected one locative ending and one finite verb vowel only. Preserved all names tribal and country transliterations religious historical political numerical claims accepted older forms and stylistic wording. Current publisher retrieval blocked and historical identity date not freshly verified."
         ]
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "notes": "All8 manuscript paragraphs correspond. First paragraph splits across publisher8+9; manuscript paragraphs5+6 are merged in publisher14. The South Sudan sentence is present as moved/merged text, not a publisher omission. Preserve current paragraph structure."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "onlineDate": "2023-05-11",
+        "publisherDateLabel": "প্রকাশ: ১১ মে ২০২৩, ০৯:৪১",
+        "printedEditionDate": null,
+        "notes": "Article-specific publication label in checksum-verified primary PDF capture, visually reviewed. Masthead/capture date and filename not used as publication evidence. No print date inferred."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "allAssetHashesPassed": true,
+        "sourceCaptureDate": "2026-11-01T19:01:39.699Z"
       }
     },
     {
@@ -17503,12 +17624,49 @@
       "url": "https://zeauddinahmed.com/articles/2023-03-23-muktijuddhe-parashoktigulor-bhumika",
       "baselineTextSha256": "4d1e93148b233258a1ebb255ddbf600953e361a46fabb719301fdece24895499",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "43d93338be4e8ed270b12802157dd527af9fe544ff3d3921d78319ae14530f49"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "1ff2fe3b3911f71578f584f13bcb601d17d1ac4a1bc31bec54a9428579014ccd"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "98398badffec1b6b5a106eded088391cdae1085716b9edf4f33cbc8f756e588c"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "e60d146c9fbe7d21bce20f0bd6b8484745ac5b94ddfa2d20ededd72514f20d3b"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "de08146ece6fb42cc2831bbc26548a8507adb45ec29060779a4e0dda69ee6ed8"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "e4ccde4ff61dd21ec4a166a4a3d4886050197b401b8ef26457e2357f7fc607b6"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "cff1d9d0ffc0f1dda1e14ad08bd10b2e1fd9e3d194599d2d425d07477d8d3598"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "de43df89e1824af31c42352adc20e1fc443043595209af64ba71d238de7b4818"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "d71662b22a58f5ebd6aa7a44c4b8ecb1c6f18f7f9b3d00bf5a969004e7d24b2a"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.5",
@@ -17537,23 +17695,22 @@
           "after": "আওয়ামী লীগের বিরোধিতা করতে",
           "occurrences": 1,
           "reason": "Restore missing possessive ending."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "পাকিস্তানের বৈমাত্রীয়সুলভ আচরণকে",
+          "after": "পাকিস্তানের বৈমাত্রেয়সুলভ আচরণকে",
+          "occurrences": 1,
+          "reason": "Restore বৈমাত্রেয় vowel spelling attested in the visually checked primary publisher PDF and government dictionary; retain publisher lexical choice rather than substitute বিমাতৃসুলভ."
         }
       ],
-      "unresolved": [
-        "Paragraph 8 বৈমাত্রীয়সুলভ: owner asked whether বিমাতৃসুলভ or বৈমাত্রেয়সুলভ intended; preserve until confirmed."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-257.json",
         "sourceCommit": "75771c350ffd37354bdadc006a9f0c62a5220fc6",
         "version": 257,
         "verifiedAt": "2026-12-12T16:19:33.201852+00:00",
         "scope": "Rendered canonical/title/descriptions/social/Article schema/language/sitemap checked on every live canonical article, including exact catalog section in Article.articleSection, exactly one Open Graph article:section property and document-head placement. Routes/images/security/search/feed passed smoke-live. This certifies technical consistency with catalog values, not independent publisher category/date provenance or Search Console/field performance."
-      },
-      "partialReviewEvidence": {
-        "reviewedAt": "2026-12-11T13:12:28.133890+00:00",
-        "paragraphsRead": 9,
-        "titleAndCaptionReviewed": true,
-        "notes": "Read all nine paragraphs title caption and headings in bounded outputs. Correct clear inflection spelling or verb vowel errors only. Preserve personal-name transliterations historical dates quoted language political judgments economic figures and factual assertions. Owner-dependent wording remains unchanged."
       },
       "sourceAvailabilityEvidence": {
         "checkedAt": "2026-12-11T13:12:28.133890+00:00",
@@ -17566,6 +17723,71 @@
         {
           "url": "https://ovidhan.khichuri.net/%E0%A6%AC%E0%A7%88%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A7%9F/",
           "note": "বৈমাত্রেয় is dictionary form but intended comparison may instead be বিমাতৃসুলভ; await owner rather than infer."
+        }
+      ],
+      "resolvedEditorialIssues": [
+        {
+          "resolvedAt": "2026-12-12T16:24:05.256709+00:00",
+          "previousQuestion": "Paragraph 8 বৈমাত্রীয়সুলভ: owner asked whether বিমাতৃসুলভ or বৈমাত্রেয়সুলভ intended; preserve until confirmed.",
+          "resolution": "Same primary publisher passage reads বৈমাত্রেয় সুলভ; government dictionary attests বৈমাত্রেয়. Change vowel only and retain joined suffix.",
+          "sourceReference": "Original Source Captures/2023-03-23-muktijuddhe-parashoktigulor-bhumika",
+          "method": "Primary publisher evidence, not guessed wording or claimed owner approval."
+        }
+      ],
+      "priorPartialReviewEvidence": {
+        "reviewedAt": "2026-12-11T13:12:28.133890+00:00",
+        "paragraphsRead": 9,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all nine paragraphs title caption and headings in bounded outputs. Correct clear inflection spelling or verb vowel errors only. Preserve personal-name transliterations historical dates quoted language political judgments economic figures and factual assertions. Owner-dependent wording remains unchanged."
+      },
+      "dictionaryEvidence": [
+        {
+          "word": "বৈমাত্রেয়",
+          "url": "https://accessibledictionary.gov.bd/bengali-to-english/?q=বৈমাত্র%2C+বৈমাত্রেয়",
+          "notes": "Government dictionary attests বৈমাত্র/বৈমাত্রেয়. Primary PDF settles intended lexical choice."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T16:24:05.745Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "d17212086faee0d12a22a67f3a53a15c1cf8dc9bf4df7c5439d1b46c8ba0b8e7",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Freshly reread all9 current paragraphs/title/caption/empty heading across3 complete bounded outputs on2026-12-12. Correct only বৈমাত্রীয়সুলভ→বৈমাত্রেয়সুলভ after visually checking same primary publisher passage and government dictionary headword. Previous4 narrow edits retained. Preserve historical dates/figures, political assertions, quotations, older অনবচ্ছিন্ন/ইত্যবসরে/বাঙ্গালী/শ্লোগান variants and splitparagraph3–4. No informational or structural rewrite. Older partial row lacked paragraph hashes; this completion rests on actual fresh reread and saved current source hashes, not historical review inference."
+        ]
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "notes": "All9 manuscript paragraphs correspond, with first split and paragraphs3+4 joined by publisher. Primary PDF visibly reads বৈমাত্রেয় সুলভ in final passage; government dictionary attests বৈমাত্রেয়. One vowel correction resolves prior lexical question; all9 paragraphs freshly reread. Historical assertions and dates within prose not fact-edited."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "onlineDate": "2023-03-23",
+        "publisherDateLabel": "প্রকাশ: ২৩ মার্চ ২০২৩, ১০:১৮",
+        "printedEditionDate": null,
+        "notes": "Article-specific publication label in checksum-verified primary PDF capture, visually reviewed. Masthead/capture date and filename not used as publication evidence. No print date inferred."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+        "checkpoint": "preserved-publisher-verification-006.json",
+        "allAssetHashesPassed": true,
+        "sourceCaptureDate": "2026-11-01T19:01:49.469Z"
+      },
+      "provenanceChanges": [
+        {
+          "number": 169,
+          "slug": "2023-03-23-muktijuddhe-parashoktigulor-bhumika",
+          "field": "authorNote",
+          "before": "Exact-title Facebook-profile search for ‘মুক্তিযুদ্ধে পরাশক্তিগুলোর ভূমিকা’ returned no public Zeauddin Ahmed Bitu post. The narrower search ‘পরাশক্তিগুলোর’ also returned no attributable matching result. No matching article body, publication metadata, or original URL was exposed; this record remains unresolved.",
+          "after": "Earlier Facebook searches did not identify a matching post. The primary Sampratik Deshkal URL https://www.shampratikdeshkal.com/opinion/107149 is supported by a retained publisher PDF, screenshot and visible-text capture, reopened and checksum/visual verified on 2026-12-12. The headline মুক্তিযুদ্ধে পরাশক্তিগুলোর ভূমিকা, byline জিয়াউদ্দীন আহমেদ and online publication label 2023-03-23 at 10:18 match this record. All nine manuscript paragraphs correspond with publisher spelling and paragraph-boundary differences. The primary passage visibly uses বৈমাত্রেয় সুলভ, corroborated by the government dictionary; correct only বৈমাত্রীয়সুলভ to বৈমাত্রেয়সুলভ. Historical claims and manuscript structure remain unchanged. No print date inferred. Evidence: preserved-publisher-verification-006.json."
         }
       ]
     },

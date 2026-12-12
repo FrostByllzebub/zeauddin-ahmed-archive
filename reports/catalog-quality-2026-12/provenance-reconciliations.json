@@ -12,7 +12,8 @@
         "originalUrl": "https://www.shampratikdeshkal.com/others/168658"
       },
       "after": {
-        "authorNote": "The previous intake note discussed a different article and is not evidence for this record. The catalog retains সাম্প্রতিক দেশকাল and 2025-06-26 with the recorded source URL https://www.shampratikdeshkal.com/others/168658. A direct audit request on 2026-12-11 returned HTTP 403; exact-title searching did not recover a safely attributable alternative. Historical publisher content and date remain independently unverified. The original intake note is preserved in the provenance reconciliation history."
+        "authorNote": "The old intake note discussed a different article and remains only in frozen history. The preserved primary Sampratik Deshkal page for https://www.shampratikdeshkal.com/others/168658 was reopened on 2026-12-12: all PDF, screenshot and visible-text checksums match. The visible headline and byline confirm this column, published 2025-06-26 at 16:27 under অন্যান্য. The publisher and supplied manuscript contain substantial editorial omissions/additions; preserve the manuscript rather than claim identical text. Earlier HTTP 403 access does not invalidate this preserved source. No printed date inferred. Evidence: preserved-publisher-verification-006.json.",
+        "section": "অন্যান্য"
       },
       "evidence": {
         "ledger": "reports/catalog-quality-2026-12/ledger.json",
@@ -29,7 +30,14 @@
           "scope": "Current audit-environment access result, not deletion or permanent unavailability."
         },
         "reviewedAt": "2026-12-11T11:33:56.199912+00:00"
-      }
+      },
+      "subsequentReviews": [
+        {
+          "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+          "previousCurrentNote": "The previous intake note discussed a different article and is not evidence for this record. The catalog retains সাম্প্রতিক দেশকাল and 2025-06-26 with the recorded source URL https://www.shampratikdeshkal.com/others/168658. A direct audit request on 2026-12-11 returned HTTP 403; exact-title searching did not recover a safely attributable alternative. Historical publisher content and date remain independently unverified. The original intake note is preserved in the provenance reconciliation history.",
+          "checkpoint": "preserved-publisher-verification-006.json"
+        }
+      ]
     },
     "2025-05-09-ontorborti-shorkar-shongskare-drishtanto-sthapon-na-korle-ar-hobe-na": {
       "before": {
@@ -1427,6 +1435,58 @@
           "previousCurrentNote": "Expanded the public Facebook post dated ২৯ December ২০২২. It identifies the weekly সাম্প্রতিক দেশকাল newspaper and its complete article body matches this archive record. No original newspaper URL was exposed.",
           "checkpoint": "preserved-publisher-verification-005.json",
           "scope": "Recover preserved original publisher evidence; preserve frozen intake, article text, URLs and online dates."
+        }
+      ]
+    },
+    "2023-06-01-banking-khater-khelapi-rin": {
+      "before": {
+        "authorNote": "Exact-title Facebook-profile search for ‘ব্যাংকিং খাতের খেলাপি ঋণ’ returned no public Zeauddin Ahmed Bitu post. Narrower searches surfaced a different Bitu column, ‘ইমেজ সংকটে ব্যাংক’, dated ২৬ May ২০১৯, and ‘বাংলাদেশের আর্থিক স্বাস্থ্য এখনো এত দুর্বল নয়’, dated ১৯ May ২০২২; neither matches this ১ June ২০২৩ record. No matching article body, publication metadata, or original URL was exposed; this record remains unresolved.",
+        "publishedAt": "2023-06-01",
+        "publication": "সাম্প্রতিক দেশকাল",
+        "section": "মতামত",
+        "originalUrl": "https://www.shampratikdeshkal.com/opinion/113525"
+      },
+      "after": {
+        "authorNote": "Earlier Facebook searches did not recover this manuscript title; those searches remain history, not evidence of absence. The retained primary Sampratik Deshkal page https://www.shampratikdeshkal.com/opinion/113525 is preserved in a PDF, screenshot and visible-text capture whose checksums and visible header were verified on 2026-12-12. Its published headline is ব্যাংকিং খাতের দুরবস্থা, by জিয়াউদ্দীন আহমেদ, published 2023-06-01 at 10:20. The supplied manuscript/catalog title ব্যাংকিং খাতের খেলাপি ঋণ is retained; all corresponding paragraphs identify the same column with publisher editing. The publisher also prints মধ্যস্বত্বার, so its intended wording remains pending owner clarification. No print date inferred. Evidence: preserved-publisher-verification-006.json."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+          "checkpoint": "preserved-publisher-verification-006.json"
+        }
+      },
+      "subsequentReviews": [
+        {
+          "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+          "previousCurrentNote": "Exact-title Facebook-profile search for ‘ব্যাংকিং খাতের খেলাপি ঋণ’ returned no public Zeauddin Ahmed Bitu post. Narrower searches surfaced a different Bitu column, ‘ইমেজ সংকটে ব্যাংক’, dated ২৬ May ২০১৯, and ‘বাংলাদেশের আর্থিক স্বাস্থ্য এখনো এত দুর্বল নয়’, dated ১৯ May ২০২২; neither matches this ১ June ২০২৩ record. No matching article body, publication metadata, or original URL was exposed; this record remains unresolved.",
+          "checkpoint": "preserved-publisher-verification-006.json"
+        }
+      ]
+    },
+    "2023-03-23-muktijuddhe-parashoktigulor-bhumika": {
+      "before": {
+        "authorNote": "Exact-title Facebook-profile search for ‘মুক্তিযুদ্ধে পরাশক্তিগুলোর ভূমিকা’ returned no public Zeauddin Ahmed Bitu post. The narrower search ‘পরাশক্তিগুলোর’ also returned no attributable matching result. No matching article body, publication metadata, or original URL was exposed; this record remains unresolved.",
+        "publishedAt": "2023-03-23",
+        "publication": "সাম্প্রতিক দেশকাল",
+        "section": "মতামত",
+        "originalUrl": "https://www.shampratikdeshkal.com/opinion/107149"
+      },
+      "after": {
+        "authorNote": "Earlier Facebook searches did not identify a matching post. The primary Sampratik Deshkal URL https://www.shampratikdeshkal.com/opinion/107149 is supported by a retained publisher PDF, screenshot and visible-text capture, reopened and checksum/visual verified on 2026-12-12. The headline মুক্তিযুদ্ধে পরাশক্তিগুলোর ভূমিকা, byline জিয়াউদ্দীন আহমেদ and online publication label 2023-03-23 at 10:18 match this record. All nine manuscript paragraphs correspond with publisher spelling and paragraph-boundary differences. The primary passage visibly uses বৈমাত্রেয় সুলভ, corroborated by the government dictionary; correct only বৈমাত্রীয়সুলভ to বৈমাত্রেয়সুলভ. Historical claims and manuscript structure remain unchanged. No print date inferred. Evidence: preserved-publisher-verification-006.json."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+          "checkpoint": "preserved-publisher-verification-006.json"
+        }
+      },
+      "subsequentReviews": [
+        {
+          "checkedAt": "2026-12-12T16:29:13.771982+00:00",
+          "previousCurrentNote": "Exact-title Facebook-profile search for ‘মুক্তিযুদ্ধে পরাশক্তিগুলোর ভূমিকা’ returned no public Zeauddin Ahmed Bitu post. The narrower search ‘পরাশক্তিগুলোর’ also returned no attributable matching result. No matching article body, publication metadata, or original URL was exposed; this record remains unresolved.",
+          "checkpoint": "preserved-publisher-verification-006.json"
         }
       ]
     }
