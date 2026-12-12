@@ -1,6 +1,7 @@
 import type {ArchiveArticle} from './articles';
 import corrections from '../reports/catalog-quality-2026-12/corrections.json' with {type:'json'};
 import {applyCopyEdits} from './bengali-copy-edit';
+import {catalogSourceFieldToCurrentField} from './catalog-cleanup';
 type Edit={field:string;before:string;after:string;occurrences:number;reason:string};
 const edits=corrections as Record<string,Edit[]>;
 // Later audit corrections are separate from the frozen historical review.
@@ -13,7 +14,7 @@ export function applyCatalogCopyEdits(article:ArchiveArticle,reverse=false):Arch
   if(edit.field==='author'){
    if(edit.occurrences!==1||result.author!==before)throw Error('Catalog correction source drift '+article.slug);
    result.author=after;
-  }else result=applyCopyEdits(result,[{...edit,before,after}]);
+  }else result=applyCopyEdits(result,[{...edit,field:catalogSourceFieldToCurrentField(result,edit.field),before,after}]);
  }
  return result;
 }

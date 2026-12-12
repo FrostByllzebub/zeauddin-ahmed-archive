@@ -26939,12 +26939,41 @@
       "url": "https://zeauddinahmed.com/articles/2021-12-23-amerikake-tusht-rakha-kthin-samprotik-deshkal",
       "baselineTextSha256": "7d02c793ee0a7d28fcc086b116ae3109694caee8b09afaee98fa2dee59c90ca5",
       "paragraphCount": 7,
-      "identity": "pending",
+      "identity": "verified",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "2f83688cd6c075e4cdcde69531fa04a31d01805f4e0b60c5451ad0157e13affc"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "4a090f35876a43cd1526737f4dd0909d0ee12e6fbbaad65fff5dba4489fb590b"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "cefbac4b537889d02bc68a2f8b410dc7b0b363bb91b23fb849323522f53f71b8"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "1617ea0f25cc5414093bf5a7d968c718e7c246c76c69d78f17215e3a85fb7d0a"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "ae55b454d3d5636d905dbfd68e0641b39527ce301205581e4be7b99040562181"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "9ea3baa01dc43550b90b76cd1aa46e0b79529156d4549fd44872edaf1699d85e"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "e48893fd4d72efa468444c85d3a1291f75b4426d2bc2c04e3df25c88eee95eb4"
+        }
+      ],
       "changes": [
         {
           "category": "owner-requested-structural-cleanup",
@@ -26958,6 +26987,62 @@
           ],
           "reason": "Remove duplicated publication caption, title/byline, trailing bio and email. All seven substantive paragraphs preserved; original source retained.",
           "approvedAt": "2026-12-11"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "মাস্তানেরা বেশী নির্মূল",
+          "after": "মাস্তানেরা বেশি নির্মূল",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel, case ending or sentence-boundary spacing in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "প্রচলন শুরু হয়।কোনো বাহিনী",
+          "after": "প্রচলন শুরু হয়। কোনো বাহিনী",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel, case ending or sentence-boundary spacing in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সাধারণ মানুষকে বিনা কারণে ভীত-সন্ত্রস্ত থাকতে বাধ্য হয়েছে",
+          "after": "সাধারণ মানুষ বিনা কারণে ভীত-সন্ত্রস্ত থাকতে বাধ্য হয়েছে",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel, case ending or sentence-boundary spacing in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "এক বছরের বেশী ক্ষমতায়",
+          "after": "এক বছরের বেশি ক্ষমতায়",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel, case ending or sentence-boundary spacing in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "যত বেশী ঝুঁকবে",
+          "after": "যত বেশি ঝুঁকবে",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel, case ending or sentence-boundary spacing in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "তত বেশী নিষেধাজ্ঞার",
+          "after": "তত বেশি নিষেধাজ্ঞার",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel, case ending or sentence-boundary spacing in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "আন্তর্জাতিক শান্তিরক্ষা বাহিনী সব ক্ষেত্রে",
+          "after": "আন্তর্জাতিক শান্তিরক্ষা বাহিনীর সব ক্ষেত্রে",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel, case ending or sentence-boundary spacing in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "গুরুত্ব সহকারের বিবেচনায়",
+          "after": "গুরুত্ব সহকারে বিবেচনায়",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel, case ending or sentence-boundary spacing in narrow context; preserve meaning and claims."
         }
       ],
       "unresolved": [],
@@ -26966,6 +27051,36 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh title/author query did not recover matching primary publication. Historical Facebook note is not newly retrieved publisher evidence; primary date unchanged."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T07:35:16.745295+00:00",
+        "method": "Owner-approved canonical duplicate identity, not newly retrieved publisher proof.",
+        "decision": {
+          "decision": "Owner approved consolidation and permanent redirect; original source retained.",
+          "date": "2026-12-11"
+        },
+        "matchingOriginalBodySha256": "7d02c793ee0a7d28fcc086b116ae3109694caee8b09afaee98fa2dee59c90ca5",
+        "canonicalSlug": "2021-12-23-amerikake-tusht-rakha-kthin-samprotik-deshkal",
+        "aliasSlug": "2021-12-23-amerikake-tusht-rakha-kthin",
+        "scope": "Owner explicitly approved consolidation into Deshkal and retaining uncertain সংবাদ attribution privately. Both retained baseline body hashes match. Current consolidation mapping points alias to this canonical identity. Verify permanent redirect live after release. Dates/source availability remain separately pending or documented; no date confirmation inferred."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T07:40:08.125Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "52b8ff72ee542290b4aeeb6e62537146c286736a0f659257eaf07702033398eb",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all seven substantive paragraphs. Eight spelling/grammar/spacing corrections; all meaning, quotations and historical claims preserved. Owner-approved structural cleanup retained. Correction fields address original thirteen-paragraph source before cleanup; ledger fields address seven displayed paragraphs. Owner-approved consolidation supports identity, not fresh publisher date verification."
+        ]
       }
     },
     {
@@ -26998,17 +27113,161 @@
       "paragraphCount": 15,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "328f711e81f0d7d4b94e9bbb9fb1d96880b3dc980063743df6280b6a762cac9b"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "9722f680b3dd07e2e1fd7fe15493764649ee3ee7ef09f8175ec996b5ef266753"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "ffc099054d317f62500308f93f2b87202bf2e1e08a5817f224f9cdfec2d9b3af"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "cb0022925cec67c07e3f4357b6d5461804470de42f76ccc3701becbe9a8868a0"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "010c21d6ac8f0c9b05665212b488d7954ba63e6fa92a5e70fa1500ce835625da"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "3d77dff6798fb75ee3e110c54a8ce72fc8a5af5e54a4a1d5dbda69e9ed467012"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "f50e58e0508f1565e24e325b8945ed0d1e3a731730c500957f9f9dbd55dceb28"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "eaa53fd52f3cd0feef94f5627ccc1540837916aef6ecef33f8c818fe5d9c74cb"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "9289906f4a374fc8f09e2b97cd428503de60f75d4056d3c8c4e122ea72c48c32"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "befadf8358a4a0d23656fdeb3c00852b922b53cdb9523e12b388df06dfa4a80a"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "c4e80d37fb13b0222268c7bb46670756736598e3532009db79e74167006fc642"
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "sha256": "f202eb245270254517edb98354e90023a7725e634dbe9bf96cfea6e38eb18939"
+        },
+        {
+          "field": "body.0.paragraphs.13",
+          "sha256": "f735467b77f661babef72f05be4698415e4ce044ab2c95403fc01082358f22f4"
+        },
+        {
+          "field": "body.0.paragraphs.14",
+          "sha256": "a77aa943eef3ca26a7eef45ef62cda8732b1a204a961bcdc496b86b6b5d7eb2b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "রাষ্ট্রধর্ম করার দাবী করেনি",
+          "after": "রাষ্ট্রধর্ম করার দাবি করেনি",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel, case ending or sentence-boundary spacing in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "প্রত্যাশার চেয়ে বেশী পেয়ে",
+          "after": "প্রত্যাশার চেয়ে বেশি পেয়ে",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel, case ending or sentence-boundary spacing in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "চেয়ে খুব বেশী পরিশীলিত",
+          "after": "চেয়ে খুব বেশি পরিশীলিত",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel, case ending or sentence-boundary spacing in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "মালয়েশীয়া",
+          "after": "মালয়েশিয়া",
+          "occurrences": 4,
+          "reason": "Correct short/finite vowel, case ending or sentence-boundary spacing in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "আরও বেশী আক্রমণাত্মক",
+          "after": "আরও বেশি আক্রমণাত্মক",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel, case ending or sentence-boundary spacing in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "আক্রমণাত্মক হয়ে উঠেন",
+          "after": "আক্রমণাত্মক হয়ে ওঠেন",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel, case ending or sentence-boundary spacing in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "আইন বাতিলের দাবী করে",
+          "after": "আইন বাতিলের দাবি করে",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel, case ending or sentence-boundary spacing in narrow context; preserve meaning and claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh title/author query did not recover matching primary publication. Historical Facebook note is not newly retrieved publisher evidence; primary date unchanged."
+      },
+      "provenanceIssues": [
+        {
+          "field": "publishedAt",
+          "status": "unresolved",
+          "owner": "archive owner / editorial maintainer",
+          "issue": "Current primary date is Sunday 19 December 2021. Supplied manuscript introduction and historical source note distinguish Saturday online publication from Sunday print, suggesting 18 December as online date; actual primary publisher not recovered.",
+          "action": "Confirm original online date with owner or independent primary evidence before changing date/slug. Keep current date and frozen caption, do not silently substitute a print or share date.",
+          "evidence": {
+            "checkedAt": "2026-12-12T07:35:16.745295+00:00",
+            "scope": "Read full current manuscript, including publication introduction, and existing historical note. Calendar confirms 18 December 2021 Saturday and 19 Sunday; this verifies weekday arithmetic, not a newly retrieved publication. Fresh publisher query unrelated.",
+            "catalogDate": "2021-12-19",
+            "possibleOnlineDate": "2021-12-18"
+          }
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T07:40:08.664Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "9722f680b3dd07e2e1fd7fe15493764649ee3ee7ef09f8175ec996b5ef266753",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all fifteen stored paragraphs, including publication caption and author closing. Seven rules correct ten spelling occurrences only. Preserve quoted book title, names, claims and manuscript boilerplate. Online Saturday versus Sunday print/catalog date remains unresolved and unchanged pending owner confirmation."
+        ]
       }
     },
     {

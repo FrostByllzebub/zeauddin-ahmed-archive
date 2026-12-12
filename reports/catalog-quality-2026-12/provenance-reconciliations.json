@@ -969,6 +969,31 @@
           "relatedSlug": "2022-01-08-chele-bnam-meye-khelowar"
         }
       }
+    },
+    "2021-12-23-amerikake-tusht-rakha-kthin-samprotik-deshkal": {
+      "before": {
+        "authorNote": "Facebook public post dated ২৪ ডিসেম্বর ২০২১ carries the publication caption for ২৩ ডিসেম্বর ২০২১ and identifies সাম্প্রতিক দেশকাল as the newspaper. The expanded title and complete article text align with this record. A same-date, same-title সংবাদ record is retained separately because the Facebook evidence names সাম্প্রতিক দেশকাল; no original newspaper URL was safely exposed.",
+        "publishedAt": "2021-12-23",
+        "publication": "সাম্প্রতিক দেশকাল",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "The owner approved consolidation of the identical same-date/title/body duplicate into this Sampratik Deshkal canonical record. The former unsuffixed article URL permanently redirects here; it is not a separate public article. The unverified সংবাদ attribution and original records remain privately in source/audit history. The historical Facebook note reports a 24 December 2021 post carrying a 23 December publication caption naming সাম্প্রতিক দেশকাল, but no original newspaper URL was freshly recovered. Existing primary date, publication and source URL remain unchanged. Owner-requested removal of duplicate introduction/byline and trailing bio/contact remains in effect; all seven substantive paragraphs are retained."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-12T07:35:16.745295+00:00",
+          "scope": "Effective authorNote still said the সংবাদ record was retained separately. That public-state statement is obsolete after owner-approved consolidation. Current lib/consolidated-articles.ts and alias ledger record preserve the decision and original body identity; uncertain সংবাদ attribution remains in frozen source history. No new publisher/date proof.",
+          "canonicalSlug": "2021-12-23-amerikake-tusht-rakha-kthin-samprotik-deshkal",
+          "aliasSlug": "2021-12-23-amerikake-tusht-rakha-kthin",
+          "ownerDecision": {
+            "decision": "Owner approved consolidation and permanent redirect; original source retained.",
+            "date": "2026-12-11"
+          }
+        }
+      }
     }
   }
 }

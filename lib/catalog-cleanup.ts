@@ -17,3 +17,16 @@ export function applyCatalogCleanup(article:ArchiveArticle):ArchiveArticle{
  for(const [index,text] of Object.entries(removed))if(paragraphs[Number(index)]!==text)throw Error('Owner-requested cleanup paragraph changed '+slug+'/'+index);
  return {...article,body:[{...article.body[0],paragraphs:paragraphs.filter((_,i)=>!(i in removed))}]};
 }
+
+// Audit overlays retain source coordinates even after the approved presentation cleanup.
+export function catalogSourceFieldToCurrentField(article:ArchiveArticle,field:string):string{
+ if(article.slug!==slug)return field;
+ const match=/^body\.0\.paragraphs\.(\d+)$/.exec(field);
+ if(!match)return field;
+ const count=article.body[0]?.paragraphs.length;
+ if(article.body.length!==1||(count!==13&&count!==7))throw Error('Unknown cleanup shape '+slug);
+ if(count===13)return field;
+ const index=Number(match[1]);
+ if(index<3||index>9)throw Error('Copy edit targets removed source paragraph '+slug+'/'+index);
+ return `body.0.paragraphs.${index-3}`;
+}
