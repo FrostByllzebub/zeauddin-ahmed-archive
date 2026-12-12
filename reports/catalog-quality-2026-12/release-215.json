@@ -1,0 +1,105 @@
+{
+  "version": 215,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2021-10-24-bhonta-anubhuti-chai": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "ধর্মানুভূতি একটু বেশী প্রখর",
+        "after": "ধর্মানুভূতি একটু বেশি প্রখর",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling in narrow context; preserve author wording, meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "খেলার গুটি অনেক বেশী শক্তিশালী",
+        "after": "খেলার গুটি অনেক বেশি শক্তিশালী",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling in narrow context; preserve author wording, meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "সৌদি বাদশাহর দাবী প্রত্যাখ্যান",
+        "after": "সৌদি বাদশাহর দাবি প্রত্যাখ্যান",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling in narrow context; preserve author wording, meaning, quotations, names and factual claims."
+      }
+    ],
+    "2021-10-21-bijnapnmukt-bideshi-chyanel": [
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "যারপরনাই খুশী হয়",
+        "after": "যারপরনাই খুশি হয়",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling in narrow context; preserve author wording, meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "সংসার ভাঙার কূটনামি",
+        "after": "সংসার ভাঙার কুটনামি",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling in narrow context; preserve author wording, meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "বিজ্ঞাপন দেশী চ্যানেলগুলো",
+        "after": "বিজ্ঞাপন দেশি চ্যানেলগুলো",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling in narrow context; preserve author wording, meaning, quotations, names and factual claims."
+      }
+    ]
+  },
+  "correctedOccurrences": 6,
+  "verifiedFullLiveParagraphs": 6,
+  "liveSeoEvidence": "live-checkpoint-215.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 231,
+    "corrected": 187,
+    "reviewedParagraphs": 1994,
+    "remaining": 269,
+    "tracks": {
+      "identity": {
+        "verified": 95,
+        "remaining": 405
+      },
+      "datesAndProvenance": {
+        "verified": 93,
+        "remaining": 407
+      },
+      "sourceAvailability": {
+        "verified": 212,
+        "remaining": 288
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 5,
+    "complete": false
+  },
+  "sourceCommit": "61695d69a5f390e08e864583be5dcb41211d1327",
+  "githubCommit": "18cf080a2d2453d30a844d730bde987707db3b4e",
+  "deploymentId": "appgdep_6b1d02978fa08191a28d929ea87b7801",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "9cdd10bdbb5f26c193df2742371b863a6d2627cefe7acf5f0f8df5dcd4fb5cbb",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T08:15:43.909640+00:00",
+  "githubValidation": {
+    "runId": 48951037356,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images, exact catalog revision, security headers, Bengali search, feed and anonymous private endpoint denial passed. Six exact corrections verified in six full changed live paragraphs; old paragraphs absent. Boundary whitespace trimming only.",
+  "validationHistory": "Full 66-test build and production gates passed terminal exit0. One save call took longer than usual; waited for the same call until success, no restart. Single deployment succeeded. Exact revision and six full paragraphs matched. All 500 live SEO pages passed without sitemap omissions. Smoke exit0 and exact GitHub code-head CI success. Corrected ledger prose describing bounded-read output counts for columns266–273: four outputs for266–272, three for273; paragraph counts and hashes were already accurate.",
+  "provenance": "Column272 fully read thirteen stored paragraphs in four bounded outputs: two বেশি and one দাবি. Preserve all names/place names, quoted slogans/scriptural translations and citations, religious/historical/legal/political/social assertions, figures and dates without factual adjudication; source intro/outro and older word forms retained. Column273 fully read eleven stored paragraphs in three bounded outputs: খুশি, দেশি and কুটনামি. Government accessible dictionary q=কুট defines gossip-related কুটনি/কুটনিপনা but not the exact derivative; কুটনামি independently attested in language.gurukul.edu.bd রূপমূল ভাণ্ডার and DhakaTimes 25Sep2020 headline in the same TV-serial context. Preserve meaning and all institutions/names/quotes, older forms and all economic/legal/political/cultural/historical claims and numerical assertions without fact correction. Original URLs absent; fresh exact-title searches failed to recover matching newspaper publications; historical Facebook notes and manuscript captions alone not new independent identity/date proof. Source availability212, identity95/date93. Five provenance issues and separate owner wording questions remain, full audit incomplete.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
