@@ -1164,6 +1164,8 @@ Confirm manuscript heading date as online publication date? Existing Facebook pr
 
 উত্তর বা প্রমাণ: __________
 
+**নতুন প্রমাণ:** সংরক্ষিত প্রকাশক-পেজ এখন পাওয়া গেছে; তারিখ ২৪ ফেব্রুয়ারি ২০১৯ এবং দশটি মূল অনুচ্ছেদ মেলে। মূল অনলাইন বনাম মুদ্রিত দিনের আগের প্রশ্নটি খোলা; ক্যাটালগে বছরমাত্র তারিখ রাখা হয়েছে। প্রমাণ: archived-publisher-verification-066.json।
+
 ## P-420-1: নারী ওয়াজের আকর্ষণীয় উপজীব্য
 
 [মূল কলাম খুলুন](https://zeauddinahmed.com/articles/2019-01-01-nari-oyajer-akrshniy-upjiby)
