@@ -44722,8 +44722,8 @@
       "url": "https://zeauddinahmed.com/articles/2019-07-23-srkarer-jbabdihita",
       "baselineTextSha256": "e96c4f1fc994c23b67a2d92a0553369b5f22d0eaee39960d91914f2887dd70e6",
       "paragraphCount": 12,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -44835,6 +44835,28 @@
           "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
         ],
         "recordedAt": "2026-12-12T12:28:56.350Z"
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T17:39:38.504693+00:00",
+        "checkpoint": "archived-publisher-verification-031.json",
+        "notes": "All7mainparagraphs catalog3–9 correspond to publisher2–8. Catalog0datedmanuscriptintake/1title/2byline/10biography/11email distinguished. All non-equal spans inspected; publisher wording differs at iceberg metaphor, older spellings and author email. Preserve manuscript and prior approved spelling edits. Current catalog actual publishedAt is2019-08-11, matching both publisher and manuscript; historical slug2019-07-23 is not a publication-date source and remains stable."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T17:39:38.504693+00:00",
+        "checkpoint": "archived-publisher-verification-031.json",
+        "onlineDate": "2019-08-11",
+        "publisherDateLabel": "ঢাকা, রোববার, ১১ আগস্ট ২০১৯",
+        "printedEditionDate": null,
+        "notes": "Actual current catalog day, explicit manuscript heading and historical publisher article day agree. Old URL slug date excluded; separate print day not inferred."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-12T17:39:38.504693+00:00",
+        "checkpoint": "archived-publisher-verification-031.json",
+        "url": "https://web.archive.org/web/20190814075740id_/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0+%E0%A6%9C%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%A6%E0%A6%BF%E0%A6%B9%E0%A6%BF%E0%A6%A4%E0%A6%BE-58644/",
+        "originalPublisherUrl": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0+%E0%A6%9C%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%A6%E0%A6%BF%E0%A6%B9%E0%A6%BF%E0%A6%A4%E0%A6%BE-58644/",
+        "archiveTimestamp": "20190814075740",
+        "htmlSha256": "7b6d11a973bf59788cdb0fd2561d5c07441ab1f2c7e6d4a02031ffda4802e199",
+        "scope": "Actual historical publisher body, not title-only URL candidate."
       }
     },
     {
