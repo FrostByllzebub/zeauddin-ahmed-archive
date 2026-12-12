@@ -1,0 +1,898 @@
+{
+  "version": 255,
+  "verifiedAt": "2026-12-12T15:40:35.668456+00:00",
+  "sourceCommit": "00fc867ed437952d8695fc8ee27a368fb256adaf",
+  "githubCommit": "82bc715819c86c64474ed16f8dbd484fee47c694",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_4cb02f6b1010819188429f669a25c076",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000c75881f5bde1672872aab6c2",
+    "content_hash": "sha256:98c906436b98b7a09b1f0f37f8d1fe1c5924d6f228c2a00d4ac941f177ef3c90",
+    "size_bytes": 177182720,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d6aaa13f88191bbf04a1ae9adea15",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_4cb02f6b1010819188429f669a25c076",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T15:39:35.646261+00:00"
+  },
+  "archiveHashScope": "Normalized native TAR returned by save_site_version; separate local gzip hash below.",
+  "localGzipSha256": "eb2f49252c5c0c4575c25e646cf09a07f4152d2c9c6fb78b320f954f075aaa7c",
+  "localGzipBytes": 129100342,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48992659478,
+    "conclusion": "success",
+    "headSha": "82bc715819c86c64474ed16f8dbd484fee47c694",
+    "status": "completed"
+  },
+  "exactLiveVerification": {
+    "verifiedAt": "2026-12-12T15:39:50.565942+00:00",
+    "revision": "c25f8cc51e45cfb03d86df9ca971e4f228a80ae960c754c6264d8d2da617fcb8",
+    "paragraphs": [
+      {
+        "slug": "2017-07-19-dasanudas-o-grihkrmi",
+        "field": "body.0.paragraphs.15"
+      },
+      {
+        "slug": "2017-07-19-dasanudas-o-grihkrmi",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2017-07-19-dasanudas-o-grihkrmi",
+        "field": "body.0.paragraphs.21"
+      },
+      {
+        "slug": "2017-07-19-dasanudas-o-grihkrmi",
+        "field": "body.0.paragraphs.22"
+      },
+      {
+        "slug": "2017-07-19-dasanudas-o-grihkrmi",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2017-07-14-issue-er-ovab-nei",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2017-07-14-issue-er-ovab-nei",
+        "field": "body.0.paragraphs.18"
+      },
+      {
+        "slug": "2017-07-14-issue-er-ovab-nei",
+        "field": "body.0.paragraphs.22"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.14"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.15"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.17"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.18"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.21"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2017-06-19-prokritir-protishodh",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2017-01-01-proshno-kora-mohapap",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2017-01-01-proshno-kora-mohapap",
+        "field": "body.0.paragraphs.16"
+      }
+    ],
+    "count": 18,
+    "rules": 24,
+    "occurrences": 24,
+    "exactLiveEdits": {
+      "2017-07-19-dasanudas-o-grihkrmi": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বিষাদ হয়ে উঠে।",
+          "after": "বিষাদ হয়ে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or malformed comparative suffix only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "বিস্তৃতিতর দারিদ্র্যের কারণেই",
+          "after": "বিস্তৃততর দারিদ্র্যের কারণেই",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or malformed comparative suffix only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.15",
+          "before": "নিষ্ঠুর আচরণে অভ্যস্ত হয়ে উঠে।",
+          "after": "নিষ্ঠুর আচরণে অভ্যস্ত হয়ে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or malformed comparative suffix only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.21",
+          "before": "এরাও অত্যাচারী হয়ে উঠে।",
+          "after": "এরাও অত্যাচারী হয়ে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or malformed comparative suffix only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.21",
+          "before": "অত্যাচার যখন চরমে উঠে,",
+          "after": "অত্যাচার যখন চরমে ওঠে,",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or malformed comparative suffix only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.21",
+          "before": "আবার মারমুখী হয়ে উঠে।",
+          "after": "আবার মারমুখী হয়ে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or malformed comparative suffix only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.22",
+          "before": "প্রাণ ওষ্ঠাগত হয়ে উঠে।",
+          "after": "প্রাণ ওষ্ঠাগত হয়ে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or malformed comparative suffix only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.22",
+          "before": "মানসিক গঠন এমনভাবে গড়ে উঠে যে,",
+          "after": "মানসিক গঠন এমনভাবে গড়ে ওঠে যে,",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or malformed comparative suffix only; preserve historical narrative."
+        }
+      ],
+      "2017-07-14-issue-er-ovab-nei": [
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "ধর্মীয় সাম্প্রদায়িকতার রাজনৈতিক প্রতিষ্ঠা পায়",
+          "after": "ধর্মীয় সাম্প্রদায়িকতা রাজনৈতিক প্রতিষ্ঠা পায়",
+          "occurrences": 1,
+          "reason": "Correct malformed case/adjective or stray nasal mark; restore owner-confirmed আচার্য জগদীশ চন্দ্র বসু spelling without altering claims."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "ন্যায় সম্প্রদায় সম্প্রীতি বজায় থাকলে",
+          "after": "ন্যায় সাম্প্রদায়িক সম্প্রীতি বজায় থাকলে",
+          "occurrences": 1,
+          "reason": "Correct malformed case/adjective or stray nasal mark; restore owner-confirmed আচার্য জগদীশ চন্দ্র বসু spelling without altering claims."
+        },
+        {
+          "field": "body.0.paragraphs.18",
+          "before": "তা ঐ জীবঁটির জন্য",
+          "after": "তা ঐ জীবটির জন্য",
+          "occurrences": 1,
+          "reason": "Correct malformed case/adjective or stray nasal mark; restore owner-confirmed আচার্য জগদীশ চন্দ্র বসু spelling without altering claims."
+        },
+        {
+          "field": "body.0.paragraphs.18",
+          "before": "আশ্চর্য জগদীশ চন্দ্র বসু",
+          "after": "আচার্য জগদীশ চন্দ্র বসু",
+          "occurrences": 1,
+          "reason": "Correct malformed case/adjective or stray nasal mark; restore owner-confirmed আচার্য জগদীশ চন্দ্র বসু spelling without altering claims."
+        },
+        {
+          "field": "body.0.paragraphs.22",
+          "before": "ধর্মীয় অনুষ্ঠান আমার দেখেছি।",
+          "after": "ধর্মীয় অনুষ্ঠান আমরা দেখেছি।",
+          "occurrences": 1,
+          "reason": "Owner explicitly confirmed আমরা দেখেছি in response to the pronoun question."
+        }
+      ],
+      "2017-06-30-bishshayon-o-visa-protha": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বিদেশ-বিভূঁইয়ে",
+          "after": "বিদেশ-বিভুঁইয়ে",
+          "occurrences": 1,
+          "reason": "Correct vowel, finite/infinitive verb spelling, malformed adjective or duplicated case suffix only; retain assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "যথারীতি বিমানে উঠেন,",
+          "after": "যথারীতি বিমানে ওঠেন,",
+          "occurrences": 1,
+          "reason": "Correct vowel, finite/infinitive verb spelling, malformed adjective or duplicated case suffix only; retain assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.14",
+          "before": "বিমানে উঠার আগে",
+          "after": "বিমানে ওঠার আগে",
+          "occurrences": 1,
+          "reason": "Correct vowel, finite/infinitive verb spelling, malformed adjective or duplicated case suffix only; retain assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.15",
+          "before": "বিমানে উঠার সময়",
+          "after": "বিমানে ওঠার সময়",
+          "occurrences": 1,
+          "reason": "Correct vowel, finite/infinitive verb spelling, malformed adjective or duplicated case suffix only; retain assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.17",
+          "before": "বিষয়গুলো পরীক্ষার করার শর্তও",
+          "after": "বিষয়গুলো পরীক্ষা করার শর্তও",
+          "occurrences": 1,
+          "reason": "Correct vowel, finite/infinitive verb spelling, malformed adjective or duplicated case suffix only; retain assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.18",
+          "before": "বাকি বিশ্ব এখন আঁতকে উঠে।",
+          "after": "বাকি বিশ্ব এখন আঁতকে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct vowel, finite/infinitive verb spelling, malformed adjective or duplicated case suffix only; retain assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.21",
+          "before": "বিদ্রোহ কবি কাজী নজরুল ইসলামের",
+          "after": "বিদ্রোহী কবি কাজী নজরুল ইসলামের",
+          "occurrences": 1,
+          "reason": "Correct vowel, finite/infinitive verb spelling, malformed adjective or duplicated case suffix only; retain assertions and quotations."
+        }
+      ],
+      "2017-06-19-prokritir-protishodh": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "ঐসব দেশ জনসংখ্যা তুলনামূলক কম বলেই",
+          "after": "ঐসব দেশে জনসংখ্যা তুলনামূলক কম বলেই",
+          "occurrences": 1,
+          "reason": "Restore missing locative vowel in দেশে; preserve population and prison anecdotes and figures."
+        }
+      ],
+      "2017-01-01-proshno-kora-mohapap": [
+        {
+          "field": "body.0.paragraphs.13",
+          "before": "হাত-কলমে শিক্ষার",
+          "after": "হাতে-কলমে শিক্ষার",
+          "occurrences": 1,
+          "reason": "Restore missing case vowel in হাতে-কলমে/হিসেবে or remove erroneous plural suffix after একজন only; retain educational narrative."
+        },
+        {
+          "field": "body.0.paragraphs.16",
+          "before": "শিক্ষকতাকে পেশা হিসেব গ্রহণ করে",
+          "after": "শিক্ষকতাকে পেশা হিসেবে গ্রহণ করে",
+          "occurrences": 1,
+          "reason": "Restore missing case vowel in হাতে-কলমে/হিসেবে or remove erroneous plural suffix after একজন only; retain educational narrative."
+        },
+        {
+          "field": "body.0.paragraphs.16",
+          "before": "একজন স্কুল শিক্ষকদের বেতন কাঠামো",
+          "after": "একজন স্কুল শিক্ষকের বেতন কাঠামো",
+          "occurrences": 1,
+          "reason": "Restore missing case vowel in হাতে-কলমে/হিসেবে or remove erroneous plural suffix after একজন only; retain educational narrative."
+        }
+      ]
+    }
+  },
+  "preservedTextVerification": {
+    "verifiedAt": "2026-12-12T15:39:51.347506+00:00",
+    "unchangedParagraphs": [
+      {
+        "slug": "2017-07-19-dasanudas-o-grihkrmi",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2017-07-19-dasanudas-o-grihkrmi",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2017-07-19-dasanudas-o-grihkrmi",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2017-07-19-dasanudas-o-grihkrmi",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2017-07-19-dasanudas-o-grihkrmi",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2017-07-19-dasanudas-o-grihkrmi",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2017-07-19-dasanudas-o-grihkrmi",
+        "field": "body.0.paragraphs.14"
+      },
+      {
+        "slug": "2017-07-19-dasanudas-o-grihkrmi",
+        "field": "body.0.paragraphs.16"
+      },
+      {
+        "slug": "2017-07-19-dasanudas-o-grihkrmi",
+        "field": "body.0.paragraphs.18"
+      },
+      {
+        "slug": "2017-07-19-dasanudas-o-grihkrmi",
+        "field": "body.0.paragraphs.23"
+      },
+      {
+        "slug": "2017-07-19-dasanudas-o-grihkrmi",
+        "field": "body.0.paragraphs.24"
+      },
+      {
+        "slug": "2017-07-14-issue-er-ovab-nei",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2017-07-14-issue-er-ovab-nei",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2017-07-14-issue-er-ovab-nei",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2017-07-14-issue-er-ovab-nei",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2017-07-14-issue-er-ovab-nei",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2017-07-14-issue-er-ovab-nei",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2017-07-14-issue-er-ovab-nei",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2017-07-14-issue-er-ovab-nei",
+        "field": "body.0.paragraphs.15"
+      },
+      {
+        "slug": "2017-07-14-issue-er-ovab-nei",
+        "field": "body.0.paragraphs.16"
+      },
+      {
+        "slug": "2017-07-14-issue-er-ovab-nei",
+        "field": "body.0.paragraphs.20"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.16"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.20"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.22"
+      },
+      {
+        "slug": "2017-06-30-bishshayon-o-visa-protha",
+        "field": "body.0.paragraphs.23"
+      },
+      {
+        "slug": "2017-06-19-prokritir-protishodh",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2017-06-19-prokritir-protishodh",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2017-06-19-prokritir-protishodh",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2017-06-19-prokritir-protishodh",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2017-06-19-prokritir-protishodh",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2017-06-19-prokritir-protishodh",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2017-06-19-prokritir-protishodh",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2017-06-19-prokritir-protishodh",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2017-06-19-prokritir-protishodh",
+        "field": "body.0.paragraphs.14"
+      },
+      {
+        "slug": "2017-06-19-prokritir-protishodh",
+        "field": "body.0.paragraphs.15"
+      },
+      {
+        "slug": "2017-06-19-prokritir-protishodh",
+        "field": "body.0.paragraphs.16"
+      },
+      {
+        "slug": "2017-01-01-proshno-kora-mohapap",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2017-01-01-proshno-kora-mohapap",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2017-01-01-proshno-kora-mohapap",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2017-01-01-proshno-kora-mohapap",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2017-01-01-proshno-kora-mohapap",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2017-01-01-proshno-kora-mohapap",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2017-01-01-proshno-kora-mohapap",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2017-01-01-proshno-kora-mohapap",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2017-01-01-proshno-kora-mohapap",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2017-01-01-proshno-kora-mohapap",
+        "field": "body.0.paragraphs.14"
+      },
+      {
+        "slug": "2017-01-01-proshno-kora-mohapap",
+        "field": "body.0.paragraphs.15"
+      },
+      {
+        "slug": "2017-01-01-proshno-kora-mohapap",
+        "field": "body.0.paragraphs.17"
+      }
+    ],
+    "count": 57
+  },
+  "liveSeoEvidence": {
+    "checkpoint": "live-checkpoint-255.json",
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": []
+  },
+  "smoke": {
+    "passed": true,
+    "scope": "All500 article routes/images, revision agreement, document security headers, Bengali search, feed and anonymous private-endpoint denial."
+  },
+  "articleReviewEvidence": [
+    {
+      "number": 497,
+      "slug": "2017-07-19-dasanudas-o-grihkrmi",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T15:29:26.017087+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "3ac08a693c4456bc2fbe2fe08051a9da7e85fc9e5ba16c36c39e893ffbf10ac2",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all25 stored paragraphs/title/caption/emptyheading in four bounded outputs. Seven finiteverb ওঠে corrections and one malformedcomparative বিস্তৃততর. Preserve historical slavery/legal/religious/medical/political claims and dates, allegations and privatevictim/accusednames, religiousquotations and explicitly memorybased authorparaphrase verbatim. Retain older আযান/সেক/বন্দী/বৃটেন/চাষী/নিরবচ্ছিন্ন/বস্তী/সম্বলিত/দাবী/লিখা variants and splitparagraph4–5, no structural or factual rewrite. Internal19July2017 newspaperreport is not independentlyverified currentarticle publicationdate. OriginalURL/authorNote absent; exacttitle/bylinequery noresults; identity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T15:29:26.560Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বিষাদ হয়ে উঠে।",
+          "after": "বিষাদ হয়ে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or malformed comparative suffix only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "বিস্তৃতিতর দারিদ্র্যের কারণেই",
+          "after": "বিস্তৃততর দারিদ্র্যের কারণেই",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or malformed comparative suffix only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.15",
+          "before": "নিষ্ঠুর আচরণে অভ্যস্ত হয়ে উঠে।",
+          "after": "নিষ্ঠুর আচরণে অভ্যস্ত হয়ে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or malformed comparative suffix only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.21",
+          "before": "এরাও অত্যাচারী হয়ে উঠে।",
+          "after": "এরাও অত্যাচারী হয়ে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or malformed comparative suffix only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.21",
+          "before": "অত্যাচার যখন চরমে উঠে,",
+          "after": "অত্যাচার যখন চরমে ওঠে,",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or malformed comparative suffix only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.21",
+          "before": "আবার মারমুখী হয়ে উঠে।",
+          "after": "আবার মারমুখী হয়ে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or malformed comparative suffix only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.22",
+          "before": "প্রাণ ওষ্ঠাগত হয়ে উঠে।",
+          "after": "প্রাণ ওষ্ঠাগত হয়ে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or malformed comparative suffix only; preserve historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.22",
+          "before": "মানসিক গঠন এমনভাবে গড়ে উঠে যে,",
+          "after": "মানসিক গঠন এমনভাবে গড়ে ওঠে যে,",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or malformed comparative suffix only; preserve historical narrative."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 498,
+      "slug": "2017-07-14-issue-er-ovab-nei",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T15:35:37.703Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "7952d70a6b910ede327738f303f45e8caefd7f0bb3ce9a1b63a95c09d73df849",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all23 paragraphs/title/caption/emptyheading in three bounded outputs. Four clear spelling/morphology corrections. Preserve religious/historical/nutritional claims, statistics and dates, direct Gandhi/Vivekananda English and Bengali quotations, older অবসায়ন/বেশী/দেশী/সিপাহী/করেছিলো/রীতিমত/গাজী/যোগান spellings, and author rhetorical questions. Owner resolved lastparagraph pronoun to আমরা দেখেছি; five corrections total, no remaining wording question. OriginalURL/authorNote absent and fresh title/byline search returned unrelated results; identity/date pending."
+        ]
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "ধর্মীয় সাম্প্রদায়িকতার রাজনৈতিক প্রতিষ্ঠা পায়",
+          "after": "ধর্মীয় সাম্প্রদায়িকতা রাজনৈতিক প্রতিষ্ঠা পায়",
+          "occurrences": 1,
+          "reason": "Correct malformed case/adjective or stray nasal mark; restore owner-confirmed আচার্য জগদীশ চন্দ্র বসু spelling without altering claims."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "ন্যায় সম্প্রদায় সম্প্রীতি বজায় থাকলে",
+          "after": "ন্যায় সাম্প্রদায়িক সম্প্রীতি বজায় থাকলে",
+          "occurrences": 1,
+          "reason": "Correct malformed case/adjective or stray nasal mark; restore owner-confirmed আচার্য জগদীশ চন্দ্র বসু spelling without altering claims."
+        },
+        {
+          "field": "body.0.paragraphs.18",
+          "before": "তা ঐ জীবঁটির জন্য",
+          "after": "তা ঐ জীবটির জন্য",
+          "occurrences": 1,
+          "reason": "Correct malformed case/adjective or stray nasal mark; restore owner-confirmed আচার্য জগদীশ চন্দ্র বসু spelling without altering claims."
+        },
+        {
+          "field": "body.0.paragraphs.18",
+          "before": "আশ্চর্য জগদীশ চন্দ্র বসু",
+          "after": "আচার্য জগদীশ চন্দ্র বসু",
+          "occurrences": 1,
+          "reason": "Correct malformed case/adjective or stray nasal mark; restore owner-confirmed আচার্য জগদীশ চন্দ্র বসু spelling without altering claims."
+        },
+        {
+          "field": "body.0.paragraphs.22",
+          "before": "ধর্মীয় অনুষ্ঠান আমার দেখেছি।",
+          "after": "ধর্মীয় অনুষ্ঠান আমরা দেখেছি।",
+          "occurrences": 1,
+          "reason": "Owner explicitly confirmed আমরা দেখেছি in response to the pronoun question."
+        }
+      ],
+      "unresolved": [],
+      "ownerResolutions": [
+        {
+          "resolvedAt": "2026-12-12T15:35:37.312317+00:00",
+          "field": "body.0.paragraphs.22",
+          "before": "ধর্মীয় অনুষ্ঠান আমার দেখেছি।",
+          "after": "ধর্মীয় অনুষ্ঠান আমরা দেখেছি।",
+          "evidence": "Owner reply: আমরা দেখেছি"
+        }
+      ]
+    },
+    {
+      "number": 499,
+      "slug": "2017-06-30-bishshayon-o-visa-protha",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T15:33:48.721893+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "30be04369e23aebe75454f9695986a4230ffd0f7843b5cc4963b6be1f4f9758d",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all24 paragraphs/title/caption/emptyheading in three bounded full outputs. Seven exact spelling/morphology corrections. Preserve all EU/visa/immigration/security/historical claims and dates without fact edits, direct slogans and historical quotations, author anecdotes, older spellings including নেয়া/রফতানি/কাহিনী/কাণ্ডারী/লিখা and বর্তে যায়. Preserve author wording অবাধ চলাচল বিশ্বায়নের পথে প্রধান বাধা and নৈকট্য হওয়ার rather than infer intended information or rewrite. No originalURL or authorNote; exact title/byline search no matching primary. Independent identity/date remain pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T15:33:59.795Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বিদেশ-বিভূঁইয়ে",
+          "after": "বিদেশ-বিভুঁইয়ে",
+          "occurrences": 1,
+          "reason": "Correct vowel, finite/infinitive verb spelling, malformed adjective or duplicated case suffix only; retain assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "যথারীতি বিমানে উঠেন,",
+          "after": "যথারীতি বিমানে ওঠেন,",
+          "occurrences": 1,
+          "reason": "Correct vowel, finite/infinitive verb spelling, malformed adjective or duplicated case suffix only; retain assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.14",
+          "before": "বিমানে উঠার আগে",
+          "after": "বিমানে ওঠার আগে",
+          "occurrences": 1,
+          "reason": "Correct vowel, finite/infinitive verb spelling, malformed adjective or duplicated case suffix only; retain assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.15",
+          "before": "বিমানে উঠার সময়",
+          "after": "বিমানে ওঠার সময়",
+          "occurrences": 1,
+          "reason": "Correct vowel, finite/infinitive verb spelling, malformed adjective or duplicated case suffix only; retain assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.17",
+          "before": "বিষয়গুলো পরীক্ষার করার শর্তও",
+          "after": "বিষয়গুলো পরীক্ষা করার শর্তও",
+          "occurrences": 1,
+          "reason": "Correct vowel, finite/infinitive verb spelling, malformed adjective or duplicated case suffix only; retain assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.18",
+          "before": "বাকি বিশ্ব এখন আঁতকে উঠে।",
+          "after": "বাকি বিশ্ব এখন আঁতকে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct vowel, finite/infinitive verb spelling, malformed adjective or duplicated case suffix only; retain assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.21",
+          "before": "বিদ্রোহ কবি কাজী নজরুল ইসলামের",
+          "after": "বিদ্রোহী কবি কাজী নজরুল ইসলামের",
+          "occurrences": 1,
+          "reason": "Correct vowel, finite/infinitive verb spelling, malformed adjective or duplicated case suffix only; retain assertions and quotations."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 500,
+      "slug": "2017-06-19-prokritir-protishodh",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T15:35:50.674156+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "efbbeaeed5cf9b6053b1ea8fbcf60409e0208bc217293e987b07a4cba761749d",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all17 paragraphs/title/caption/emptyheading in two bounded outputs. One missing locative vowel দেশে. Preserve population/economic/environmental/historical claims, prison leap-year anecdote and date/statistics, direct sayings, older জঙ্গী/বাঙ্গালী/পাহাড়ী/হাল্কা/ছিলো/শুনা/সাধ্যমত spellings and বুদ্ধ্যঙ্ক. No original URL or authorNote; exacttitle/byline2017query returned unrelated pages. Do not infer online date from internal historical chronology; identity/date remain pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T15:35:51.220Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "ঐসব দেশ জনসংখ্যা তুলনামূলক কম বলেই",
+          "after": "ঐসব দেশে জনসংখ্যা তুলনামূলক কম বলেই",
+          "occurrences": 1,
+          "reason": "Restore missing locative vowel in দেশে; preserve population and prison anecdotes and figures."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 501,
+      "slug": "2017-01-01-proshno-kora-mohapap",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T15:36:35.519206+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "b5412f5ac761c6baa7a4b20d3386cac55c6308fc2428de6879a9e2fd816029c0",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all18 paragraphs/title/caption/emptyheading in three bounded outputs. Three unambiguous morphology/typing corrections. Preserve Socrates/Buddha/Tagore quotations, historical statements and named students without factual changes, older পড়ালিখা/ছিলো/দেয়া/নেয়া/কাহিনী/বুঝার/শুনার and attested historical ঊনিশ. Exacttitle/byline query no matching primary. Year2017 only; Jan1 is sorting placeholder, not verified publication date; retain unknown-date label and SEO omission.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T15:36:36.066Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.13",
+          "before": "হাত-কলমে শিক্ষার",
+          "after": "হাতে-কলমে শিক্ষার",
+          "occurrences": 1,
+          "reason": "Restore missing case vowel in হাতে-কলমে/হিসেবে or remove erroneous plural suffix after একজন only; retain educational narrative."
+        },
+        {
+          "field": "body.0.paragraphs.16",
+          "before": "শিক্ষকতাকে পেশা হিসেব গ্রহণ করে",
+          "after": "শিক্ষকতাকে পেশা হিসেবে গ্রহণ করে",
+          "occurrences": 1,
+          "reason": "Restore missing case vowel in হাতে-কলমে/হিসেবে or remove erroneous plural suffix after একজন only; retain educational narrative."
+        },
+        {
+          "field": "body.0.paragraphs.16",
+          "before": "একজন স্কুল শিক্ষকদের বেতন কাঠামো",
+          "after": "একজন স্কুল শিক্ষকের বেতন কাঠামো",
+          "occurrences": 1,
+          "reason": "Restore missing case vowel in হাতে-কলমে/হিসেবে or remove erroneous plural suffix after একজন only; retain educational narrative."
+        }
+      ],
+      "unresolved": []
+    }
+  ],
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 421,
+    "corrected": 368,
+    "reviewedParagraphs": 4407,
+    "remaining": 79,
+    "tracks": {
+      "identity": {
+        "verified": 103,
+        "remaining": 397
+      },
+      "datesAndProvenance": {
+        "verified": 97,
+        "remaining": 403
+      },
+      "sourceAvailability": {
+        "verified": 440,
+        "remaining": 60
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 16,
+    "complete": false
+  },
+  "completionGate": {
+    "passed": false,
+    "reason": "Audit has required work remaining; strict gate retained."
+  },
+  "limitations": [
+    "Full audit remains active and incomplete.",
+    "All500 canonical articles have now received an actual full paragraph read;79 retain unresolved owner-dependent wording and are excluded from full-review completion.",
+    "Independent identity and online publication date remain pending where matching primary evidence is absent. Fresh queries for these5 columns did not recover matching primary sources.",
+    "2017-01-01-proshno-kora-mohapap has year-only precision; Jan1 sorting placeholder is not certified as online publication date.",
+    "Historical claims, figures, direct quotations, dialect and attested older variants preserved without informational rewriting.",
+    "16 provenance issues and other owner-dependent editorial questions remain open.",
+    "Search Console indexing and field Core Web Vitals not certified."
+  ],
+  "buildEvidence": {
+    "log": ".sites-runtime/build-255-final.log",
+    "testsPassed": 66,
+    "canonicalRenderedRoutes": 505,
+    "protectedDocuments": 510,
+    "note": "Native saved version255 uses final archive built from the committed24 exact corrections across5 columns, including owner-confirmed আমরা দেখেছি for498."
+  }
+}
