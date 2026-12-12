@@ -1,0 +1,105 @@
+{
+  "version": 203,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-02-26-muktijuddhe-shesob-songit-shubharthi": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "মুক্তির উপলক্ষে সন্ধ্যা",
+        "after": "মুক্তি উপলক্ষে সন্ধ্যা",
+        "occurrences": 1,
+        "reason": "Correct vowel/case or grammatical person ending in narrow context; preserve meaning and claims."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "গৌরীপ্রসন্ন মজুমদার লেখা",
+        "after": "গৌরীপ্রসন্ন মজুমদারের লেখা",
+        "occurrences": 1,
+        "reason": "Correct vowel/case or grammatical person ending in narrow context; preserve meaning and claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "সহায়ক শক্তি হিসেবে ভূমিকা রেখেছিলাম তাঁদেরসহ",
+        "after": "সহায়ক শক্তি হিসেবে ভূমিকা রেখেছিলেন তাঁদেরসহ",
+        "occurrences": 1,
+        "reason": "Correct vowel/case or grammatical person ending in narrow context; preserve meaning and claims."
+      }
+    ],
+    "2022-02-24-gaser-dam-briddhir-prostab": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "সাথে উঠানামা করবে না",
+        "after": "সাথে ওঠানামা করবে না",
+        "occurrences": 1,
+        "reason": "Correct vowel/case or grammatical person ending in narrow context; preserve meaning and claims."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "নিত্যপণ্যের দাম ঊর্ধ্বগতি",
+        "after": "নিত্যপণ্যের দামের ঊর্ধ্বগতি",
+        "occurrences": 1,
+        "reason": "Correct vowel/case or grammatical person ending in narrow context; preserve meaning and claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "তা উতরিয়ে উঠার পূর্বেই",
+        "after": "তা উতরিয়ে ওঠার পূর্বেই",
+        "occurrences": 1,
+        "reason": "Correct vowel/case or grammatical person ending in narrow context; preserve meaning and claims."
+      }
+    ]
+  },
+  "correctedOccurrences": 6,
+  "verifiedFullLiveParagraphs": 6,
+  "liveSeoEvidence": "live-checkpoint-203.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 210,
+    "corrected": 166,
+    "reviewedParagraphs": 1783,
+    "remaining": 290,
+    "tracks": {
+      "identity": {
+        "verified": 91,
+        "remaining": 409
+      },
+      "datesAndProvenance": {
+        "verified": 90,
+        "remaining": 410
+      },
+      "sourceAvailability": {
+        "verified": 187,
+        "remaining": 313
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "sourceCommit": "b69d1952810f2a2efca937ea7b697eccadda0fef",
+  "githubCommit": "efe65be1382a6bc76c44ee1df8b5d62eb4cad222",
+  "deploymentId": "appgdep_6b1ceab825c4819195e1ddb0fc0fef88",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "8561e606c33f5e0ea633a2fa34998f291ecc9218ee0cf2df192cb5147d74b290",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T06:34:50.505729+00:00",
+  "githubValidation": {
+    "runId": 48942054246,
+    "conclusion": "success"
+  },
+  "smoke": "All500 routes/images revision security headers search feed private endpoint denial passed. Six guarded suffix/person/vowel corrections verified in six complete live paragraphs; originals absent; boundary whitespace trimmed only.",
+  "validationHistory": "Build65 tests passed terminal0. Exact GitHub code head CI success. Deployment succeeded. Live SEO500 zero technical failures sitemap complete. Exact live/source catalog revision matches; all six changed full paragraphs match. Smoke terminal0, no retry/redeployment.",
+  "provenance": "Columns246/247 read fully:7/8 paragraphs, titles captions headings. Three narrow case/person-ending and three vowel/case-ending corrections respectively. Owner বড়ু চণ্ডীদাস retained, all lyric titles lyrics and quotations names foreign transliteration variants biographical historical energy economic political statistical assertions figures and dates preserved without factual adjudication. First-person typo in relative clause about foreign singers corrected to third-person matching তাঁদের. Compound শ্রদ্ধার্ঘ retained based on accepted অর্ঘ, not normalized speculatively.246 empty original URL and exact query unrelated.247 complete Deshkal71468 main text lines79–86 with heading author date lines69–78 read; confirms title author24Feb202217:42 original online date. Subsequent positioned refetch inaccessible but initial full response retained/read. Publisher abridges/edits longer supplied manuscript; retain local detail and do not adopt publisher ঘটফুট/এশবার typos. Protected authorNote reconciliation replaces obsolete Facebook-search note; frozen history and primary publication/date/section/URL unchanged, print date unknown. Identity/date verification now91/90. Two earlier explicit provenance issues and owner questions unresolved.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
