@@ -1,0 +1,66 @@
+{
+  "createdAt": "2026-12-12T18:50:36.002949+00:00",
+  "number": 146,
+  "slug": "2023-09-02-prokolpo-bastobayone-dhirgoti",
+  "candidate": {
+    "number": 146,
+    "slug": "2023-09-02-prokolpo-bastobayone-dhirgoti",
+    "candidate": {
+      "score": 0.6792,
+      "timestamp": "20170822164159",
+      "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AE%E0%A7%87%E0%A6%97%E0%A6%BE+%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA+%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AC%E0%A6%BE%E0%A7%9F%E0%A6%A8+%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87+%E0%A6%95%E0%A6%A5%E0%A6%BE-284/",
+      "decodedTitle": "মেগা প্রকল্প বাস্তবায়ন নিয়ে কথা"
+    },
+    "archivedUrl": "https://web.archive.org/web/20170822164159id_/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AE%E0%A7%87%E0%A6%97%E0%A6%BE+%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA+%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AC%E0%A6%BE%E0%A7%9F%E0%A6%A8+%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87+%E0%A6%95%E0%A6%A5%E0%A6%BE-284/",
+    "requestedAt": "2026-12-12T18:50:04.433514+00:00",
+    "status": 200,
+    "bytes": 38121,
+    "htmlSha256": "65cb43aacc7621bacfc279aa5a362da35801f2ab8ca04c5473e4403c64a5f2f1"
+  },
+  "observedTitle": "মেগা প্রকল্প বাস্তবায়ন নিয়ে কথা",
+  "observedByline": "মোতাহার হোসেন",
+  "bylineLocation": "First main paragraph prefix, not standalone header p",
+  "observedDateLabel": "| ঢাকা , বুধবার, ০৪ জানুয়ারী ২০১৭",
+  "rejectedReason": "Different author মোতাহার হোসেন and January4,2017 versus catalog জিয়াউদ্দীন আহমেদ/September2,2023. Footer identifies journalist/columnist and motaherbd123@gmail.com. All7 catalog paragraph best normalized matches under0.240; shared project-implementation topic/title words insufficient.",
+  "pairwiseParagraphEvidence": [
+    {
+      "catalogParagraph": 0,
+      "sourceParagraph": 1,
+      "ratio": 0.2393
+    },
+    {
+      "catalogParagraph": 1,
+      "sourceParagraph": 1,
+      "ratio": 0.19308
+    },
+    {
+      "catalogParagraph": 2,
+      "sourceParagraph": 2,
+      "ratio": 0.18284
+    },
+    {
+      "catalogParagraph": 3,
+      "sourceParagraph": 1,
+      "ratio": 0.22563
+    },
+    {
+      "catalogParagraph": 4,
+      "sourceParagraph": 3,
+      "ratio": 0.19679
+    },
+    {
+      "catalogParagraph": 5,
+      "sourceParagraph": 2,
+      "ratio": 0.16776
+    },
+    {
+      "catalogParagraph": 6,
+      "sourceParagraph": 1,
+      "ratio": 0.20319
+    }
+  ],
+  "limitations": [
+    "No identity/date/proofreading completion or source URL change.",
+    "No quotation or factual rewrite."
+  ]
+}

@@ -15366,6 +15366,11 @@
         "outcome": "index-request-failed",
         "snapshotsListed": 0,
         "scope": "Discovery only; article identity and date not verified by index listing."
+      },
+      "rejectedSourceCandidateEvidence": {
+        "checkedAt": "2026-12-12T18:50:36.002949+00:00",
+        "checkpoint": "rejected-publisher-candidate-073.json",
+        "reason": "Different author মোতাহার হোসেন and January4,2017 versus catalog জিয়াউদ্দীন আহমেদ/September2,2023. Footer identifies journalist/columnist and motaherbd123@gmail.com. All7 catalog paragraph best normalized matches under0.240; shared project-implementation topic/title words insufficient."
       }
     },
     {
@@ -19936,6 +19941,11 @@
         "notes": [
           "Read all nine paragraphs title caption headings. Corrected ওঠে বেশি উদ্ঘাটিত owner-confirmed quoted কাউয়া and attested public name হেলাল consonant. Preserved all dates including supplied ২০১৩ historical assertion rather than fact-correcting, all numbers names colloquial forms quotations allegations and political judgments. No matching original publisher found."
         ]
+      },
+      "rejectedSourceCandidateEvidence": {
+        "checkedAt": "2026-12-12T18:50:04.300959+00:00",
+        "checkpoint": "rejected-publisher-candidate-072.json",
+        "reason": "Different author মোস্তাফা জব্বার and July16,2019 versus catalog জিয়াউদ্দীন আহমেদ/January7,2023. Publisher footer gives mustafajabbar@gmail.com and Bijoy websites; all9 current paragraph best normalized matches under0.204. Shared topic words are insufficient."
       }
     },
     {
