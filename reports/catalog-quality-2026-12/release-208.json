@@ -1,0 +1,105 @@
+{
+  "version": 208,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-01-06-manobotar-majhi-milon-khan": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "তীরে উঠা দগ্ধ",
+        "after": "তীরে ওঠা দগ্ধ",
+        "occurrences": 1,
+        "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "লাফ দিয়ে কূলে উঠে।",
+        "after": "লাফ দিয়ে কূলে ওঠে।",
+        "occurrences": 1,
+        "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "করা মুখ্য হয়ে উঠে",
+        "after": "করা মুখ্য হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+      }
+    ],
+    "2022-01-02-meyeti-sotti-kharap": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "একটি গেস্ট হাউজে উঠে এবং",
+        "after": "একটি গেস্ট হাউজে ওঠে এবং",
+        "occurrences": 1,
+        "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "পরিচালিত এই জরুরি সেবা শুধু পুলিশ নয়",
+        "after": "পরিচালিত এই জরুরি সেবায় শুধু পুলিশ নয়",
+        "occurrences": 1,
+        "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "বিমান উঠানামার রানওয়ে",
+        "after": "বিমান ওঠানামার রানওয়ে",
+        "occurrences": 1,
+        "reason": "Correct finite/infinitive vowel, compound noun spelling or missing locative case ending in narrow context; preserve meaning and claims."
+      }
+    ]
+  },
+  "correctedOccurrences": 6,
+  "verifiedFullLiveParagraphs": 6,
+  "liveSeoEvidence": "live-checkpoint-208.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 220,
+    "corrected": 176,
+    "reviewedParagraphs": 1854,
+    "remaining": 280,
+    "tracks": {
+      "identity": {
+        "verified": 94,
+        "remaining": 406
+      },
+      "datesAndProvenance": {
+        "verified": 93,
+        "remaining": 407
+      },
+      "sourceAvailability": {
+        "verified": 198,
+        "remaining": 302
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 4,
+    "complete": false
+  },
+  "sourceCommit": "d9cbb4c7fcfeaee3b80d1e81cb7e4089b5c19b51",
+  "githubCommit": "9cf1de50c242a690b52baea82249f49f3a5f891e",
+  "deploymentId": "appgdep_6b1cf5ecc6c88191840614cc132e571f",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "8ca18202664e1147a41ae9f72d1c80d2e58efd47d5bc583f6c7397dfedb70833",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T07:22:39.851527+00:00",
+  "githubValidation": {
+    "runId": 48946343541,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images, catalog revision, security headers, search, feed and anonymous private endpoint denial passed. Six guarded corrections verified in six complete live paragraphs; originals absent. Only paragraph-boundary whitespace trimmed.",
+  "validationHistory": "Build: 65 tests passed, terminal exit 0. Exact GitHub code-head CI succeeded. Deployment succeeded. Live SEO audit: 500 pages, zero technical failures, sitemap complete. Exact source/live catalog revision and all six changed full paragraphs matched. Smoke terminal exit 0; no retry or redeployment.",
+  "provenance": "Columns 257 and 258 fully read: seven and six paragraphs, titles, captions and headings, in three and two bounded outputs. Three narrow finite/infinitive corrections in 257, three finite/compound spelling and locative corrections in 258. Preserve all names, quotations, historical legal engineering/safety social medical tourism economic political allegations, numbers and dates without factual adjudication or guidance. Keep older accepted forms and valid converb উঠে usages, repeated phrase আগুনে স্বেচ্ছায় আগুনে outside spelling/punctuation scope, and sentence split across 257 paragraphs 4/5. Original URLs empty and fresh exact/shorter title/author searches unrelated, no fresh primary identity/date proof. Two newly tracked legacy-note discrepancies, not fresh contrary publisher proof:257 note says caption 6 January2021 versus catalog6January2022 and discusses December2021 event; do not infer date solely from chronology.258 note distinguishes online1January2022/print2January versus catalog2January; preserve current primary date/slug pending owner or primary confirmation. No dates URLs or historical notes changed. Four unresolved provenance issues now explicitly tracked; proofreading completion is separate from date verification. Identity/date tracks remain94/93.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
