@@ -1249,6 +1249,64 @@
         },
         "reviewedAt": "2026-12-12T09:49:59.663934+00:00"
       }
+    },
+    "2021-02-21-rashtriyo-khetab-batil": {
+      "before": {
+        "authorNote": "Public Facebook post by Zeauddin Ahmed Bitu dated ২১ ফেব্রুয়ারি ২০২১ identifies দৈনিক সংবাদ and exposes the complete column text. The expanded text matches this archive record. No original newspaper URL was exposed; none was invented.",
+        "publishedAt": "2021-02-21",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Public Facebook post by Zeauddin Ahmed Bitu dated ২১ ফেব্রুয়ারি ২০২১ identifies দৈনিক সংবাদ and exposes the complete column text. The expanded text matches this archive record. No original newspaper URL was exposed; none was invented. On2026-12-12 a matching same-author full secondary edition was read directly withHTTP200 at https://www.manikganjpress.com/2021/05/MAY002.html, under the expanded headline রাষ্ট্রীয় খেতাব বাতিল এবং একটি পর্যালোচনা, displaying29May2021. All substantive paragraphs through the closing author biography/contact were read. This corroborates text identity, but does not independently establish the primary21February2021Sangbad online date or printed date. Secondary spelling variants/typos are not imported. Main title/date/publisher/URL and all historical/legal claims remain unchanged."
+      },
+      "evidence": {
+        "source": {
+          "checkedAt": "2026-12-12T10:05:01.609563+00:00",
+          "url": "https://www.manikganjpress.com/2021/05/MAY002.html",
+          "httpStatus": 200,
+          "method": "Fresh direct HTTP200 decoded secondary text read in two bounded chunks through author closing/contact; title/byline/date and all substantive paragraphs independently compared.",
+          "secondaryTitle": "রাষ্ট্রীয় খেতাব বাতিল এবং একটি পর্যালোচনা",
+          "secondaryAuthor": "জিয়াউদ্দীন আহমেদ",
+          "secondaryDate": "2021-05-29",
+          "catalogDate": "2021-02-21",
+          "unknowns": [
+            "Primary Sangbad newspaper URL and21February2021 online date remain independently unverified.",
+            "Later secondary29May2021 date is not substituted for primary date.",
+            "Printed edition date unknown."
+          ],
+          "owner": "archive editorial maintainer"
+        },
+        "reviewedAt": "2026-12-12T10:05:01.609563+00:00"
+      }
+    },
+    "2021-02-07-uighur-muslimder-opor-niryaton": {
+      "before": {
+        "authorNote": "Public Facebook post dated ৭ ফেব্রুয়ারি ২০২১ identifies this as a Bangladesh Pratidin column and notes that a separate দৈনিক সংবাদ column was published the same day. Bangladesh Pratidin’s publisher page confirms the title, author, date, publication identity, and matching article body. Verified original URL: https://www.bd-pratidin.com/printnews/615927.",
+        "publishedAt": "2021-02-07",
+        "publication": "বাংলাদেশ প্রতিদিন",
+        "section": "মতামত",
+        "originalUrl": "https://www.bd-pratidin.com/printnews/615927"
+      },
+      "after": {
+        "authorNote": "Public Facebook post dated ৭ ফেব্রুয়ারি ২০২১ identifies this as a Bangladesh Pratidin column and notes that a separate দৈনিক সংবাদ column was published the same day. Bangladesh Pratidin’s publisher page confirms the title, author, date, publication identity, and matching article body. Verified original URL: https://www.bd-pratidin.com/printnews/615927. Current audit2026-12-12: a fresh direct request to that same sourceURL returnedHTTP403 and web retrieval failed; exact-title/ID searching did not recover the matching full primary text. The historical verification/capture described above is retained as history, not represented as a current successful fetch. Current access failure does not establish deletion or damage to an earlier preserved capture, which was not reopened in this batch. Main BangladeshPratidin attribution,7February2021date and originalURL remain unchanged; fresh independent publisher identity/date confirmation remains open."
+      },
+      "evidence": {
+        "source": {
+          "checkedAt": "2026-12-12T10:07:24.009720+00:00",
+          "url": "https://www.bd-pratidin.com/printnews/615927",
+          "httpStatus": 403,
+          "outcome": "Fresh direct audit request returnedForbidden; web retrieval also failed and exact-title/ID search recovered no matching full publisher text. Historical capture/verification is a separate earlier event, not recertified here.",
+          "unknowns": [
+            "Whether original page remains accessible through an authenticated owner browser.",
+            "Earlier preserved publisher capture not reopened during this batch.",
+            "Fresh independent publisher identity/date verification unavailable."
+          ],
+          "owner": "archive editorial maintainer"
+        },
+        "reviewedAt": "2026-12-12T10:07:24.009720+00:00"
+      }
     }
   }
 }
