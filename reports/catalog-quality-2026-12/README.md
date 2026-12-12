@@ -43,7 +43,9 @@ Changes: grapheme/word-safe Bengali descriptions; author profile URL and languag
 
 The owner approved consolidating the identical-text 2021-12-23 pair into the Deshkal identity, permanently redirecting the other URL and retaining the attribution uncertainty in private audit history. The private decision record lives in the reference-library private backup folder. The original source record remains intact for the frozen historical review. Public metadata, search, sitemap, feed, neighbors and counts use the 500 canonical entries. Saved and continue-reading slugs migrate to the canonical identity.
 
-The owner separately requested removing the canonical article's first three and last three paragraphs: repeated publication caption, title/byline, trailing author bio and email. Exact-source guards verify the six removals; all seven substantive paragraphs remain byte-identical. This is an authorized structural cleanup, not a claim that the article's fresh proofreading is complete.
+The owner separately requested removing the canonical article's first three and last three paragraphs: repeated publication caption, title/byline, trailing author bio and email. Exact-source guards verify the six removals. All seven substantive source paragraphs are retained; later proofreading corrections are separately recorded. Fresh review evidence and unresolved provenance are tracked independently in the ledger.
+
+For this article, correction overlays retain the original thirteen-paragraph source coordinates, while the presentation and review hashes use the seven retained paragraphs. `catalogSourceFieldToCurrentField` explicitly maps those coordinates for cleaned articles. Regression coverage checks round trips in both forms, confirms that reversing the later copy edits restores the frozen substantive text, rejects edits to removed paragraphs, and still rejects unexpected source wording.
 
 Seventeen entries explicitly label the publication day unknown. Their internal sorting dates must not appear as exact `datePublished`, `article:published_time`, RSS publication dates or HTML datetime values. Those values are now omitted without changing the displayed labels or internal catalog dates. Unpublished manuscript receipt dates remain visibly identified as receipt dates.
 
@@ -71,7 +73,7 @@ The working ledger reports identity, dates/provenance, source availability and t
 
 ## Resolved lexical question: কসকর
 
-Government classification chart page 58 lists institutional code 17052708 as Coscor / কসকর. A historical study identifies Consumer Supplies Corporation (COSCOR). Preserve কসকরের in both `2026-04-04-jalani-shongkoter-cheye-boro-shongkot-asthahinota` and `2021-10-17-hay-hay-kompanir-fand`; it is not an unrecognized word to substitute with টিসিবির. The latter entry still needs its full fresh paragraph-level review. References are retained with the relevant ledger rows; this lexical evidence does not certify factual claims about the institution.
+Government classification chart page 58 lists institutional code 17052708 as Coscor / কসকর. A historical study identifies Consumer Supplies Corporation (COSCOR). Preserve কসকরের in both `2026-04-04-jalani-shongkoter-cheye-boro-shongkot-asthahinota` and `2021-10-17-hay-hay-kompanir-fand`; it is not an unrecognized word to substitute with টিসিবির. The latter entry has received its full fresh paragraph-level read; the missing word after ‘দায় এবং’ and ‘ভাগানোর’ versus ‘বাগানোর’ remain owner-dependent. Its original wording is retained and its review is not counted complete until those questions are resolved. References are retained with the relevant ledger rows; this lexical evidence does not certify factual claims about the institution.
 
 The owner confirmed restoring the omitted পর in `2026-04-21-bharot-birodhitar-rajniti`. Its exact before/after wording is recorded in `corrections.json`.
 

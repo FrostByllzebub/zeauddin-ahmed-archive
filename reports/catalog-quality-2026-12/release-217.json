@@ -1,0 +1,119 @@
+{
+  "version": 217,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2021-10-03-sangbadikder-smpder-hisab": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "নাম ও পদবী উল্লেখ",
+        "after": "নাম ও পদবি উল্লেখ",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or duplicated consonant in narrow context; preserve names, quotations, author meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "আমলে আরও বেশী দুর্নীতি",
+        "after": "আমলে আরও বেশি দুর্নীতি",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or duplicated consonant in narrow context; preserve names, quotations, author meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "মালয়েশীয়ায় নির্দিষ্ট",
+        "after": "মালয়েশিয়ায় নির্দিষ্ট",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or duplicated consonant in narrow context; preserve names, quotations, author meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "অবৈধ আয়ের বেশীরভাগ",
+        "after": "অবৈধ আয়ের বেশিরভাগ",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or duplicated consonant in narrow context; preserve names, quotations, author meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "তাদের বেশীরভাগ আওয়ামী",
+        "after": "তাদের বেশিরভাগ আওয়ামী",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or duplicated consonant in narrow context; preserve names, quotations, author meaning and factual claims."
+      }
+    ],
+    "2021-09-26-bimanbndre-pisiar-lyab-sthapn-prsngg": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "আমিরাতের বাংলাদেশী প্রবাসীরা",
+        "after": "আমিরাতের বাংলাদেশি প্রবাসীরা",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or duplicated consonant in narrow context; preserve names, quotations, author meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "জন্য দাবী করে প্রবাসীদের",
+        "after": "জন্য দাবি করে প্রবাসীদের",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or duplicated consonant in narrow context; preserve names, quotations, author meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "তাদের স্স্ট্যান্ডার্ড অপারেশন",
+        "after": "তাদের স্ট্যান্ডার্ড অপারেশন",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or duplicated consonant in narrow context; preserve names, quotations, author meaning and factual claims."
+      }
+    ]
+  },
+  "correctedOccurrences": 8,
+  "verifiedFullLiveParagraphs": 6,
+  "liveSeoEvidence": "live-checkpoint-217.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 234,
+    "corrected": 190,
+    "reviewedParagraphs": 2032,
+    "remaining": 266,
+    "tracks": {
+      "identity": {
+        "verified": 95,
+        "remaining": 405
+      },
+      "datesAndProvenance": {
+        "verified": 93,
+        "remaining": 407
+      },
+      "sourceAvailability": {
+        "verified": 216,
+        "remaining": 284
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 6,
+    "complete": false
+  },
+  "sourceCommit": "cb1735c48852b02c1117acd9df87defa673cc186",
+  "githubCommit": "6b756e67972fa0806fdf40cb1e6e772121c4dc3a",
+  "deploymentId": "appgdep_6b1d055f083081919b1108668849049a",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "eb406b4a4a7ae492a13d1ec111857482eeea128c204630837a7847900a3a9c00",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T08:27:40.484884+00:00",
+  "githubValidation": {
+    "runId": 48952158683,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images, exact catalog revision, security headers, Bengali search, feed and anonymous private endpoint denial passed. Eight guarded rules/occurrences verified in six full changed live paragraphs; old paragraphs absent. Boundary whitespace trimming only.",
+  "validationHistory": "Full 66-test build and all production gates passed terminal exit0. One deployment succeeded. Exact revision and six full paragraphs matched. All 500 live SEO pages passed without sitemap omissions. Smoke exit0 and exact GitHub code-head CI success. Strict audit completion gate still rejects unfinished work; no requirement weakened. Updated README to distinguish retained substantive source paragraphs from later copy edits, document source/display coordinate mapping and regression checks, and retain owner-dependent wording in the freshly read COSCOR article. Documentation changes do not alter deployment inputs or require republishing.",
+  "provenance": "Column276 fully read thirteen stored paragraphs in four bounded outputs: পদবি বেশি মালয়েশিয়ায় and two বেশিরভাগ. Preserve all eleven journalist names, institutions, quotations, older word forms and all legal/economic/historical/political/social claims, figures and dates. Do not add Financial to organization name from external fact knowledge. Source URL absent, exact-title/author search unrelated, no new independent identity/date proof. Column277 fully read twelve stored paragraphs in four bounded outputs: বাংলাদেশি দাবি and duplicated স্ removal in স্ট্যান্ডার্ড. Keep owner-approved brother name মহিউদ্দিন আহমেদ, all other people/place/institution names, direct quotations, older forms and all medical/travel/legal/economic/historical/political assertions, costs, figures and dates. Redundant করোনা টেস্ট পরীক্ষা and variations of technical procedure labels remain outside spelling-only changes. Current publisher URL redirects to generic মতামত page; exact-title search empty. No matching public asset name found, reference library not exhaustively searched. New unresolved provenance issue: historical note records online25September2021 versus catalog/Facebook/print26September; owner asked, date/slug unchanged pending independent proof or confirmation. Source availability216, identity95/date93. Six provenance issues, forty-two wording-dependent reviews and other pending tracks remain; full goal incomplete.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
