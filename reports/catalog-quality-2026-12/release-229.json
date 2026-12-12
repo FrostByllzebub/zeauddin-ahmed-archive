@@ -1,0 +1,423 @@
+{
+  "version": 229,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2020-08-23-krona-bhyaksin-abiskar": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "প্রশ্ন উঠায় পুতিন",
+        "after": "প্রশ্ন ওঠায় পুতিন",
+        "occurrences": 1,
+        "reason": "Correct verb-noun ওঠায় and missing object consonant অর্ধেককে only; preserve historical clinical/trial claims, names and all quantities."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "বাকি অর্ধেকে দেওয়া",
+        "after": "বাকি অর্ধেককে দেওয়া",
+        "occurrences": 1,
+        "reason": "Correct verb-noun ওঠায় and missing object consonant অর্ধেককে only; preserve historical clinical/trial claims, names and all quantities."
+      }
+    ],
+    "2020-08-17-khal-o-jlabddhtar-rajniti": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "খালের রক্ষণাবেক্ষণে দায়িত্বে অবহেলার",
+        "after": "খালের রক্ষণাবেক্ষণের দায়িত্বে অবহেলার",
+        "occurrences": 1,
+        "reason": "Correct genitive/locative vowel, রিকশা spelling and converb তুলে only; preserve uncertain ঔৎসুক্য wording, owner names and historical claims."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "ঢাকা বিশ্ববিদ্যালয়ের পড়ার জন্য",
+        "after": "ঢাকা বিশ্ববিদ্যালয়ে পড়ার জন্য",
+        "occurrences": 1,
+        "reason": "Correct genitive/locative vowel, রিকশা spelling and converb তুলে only; preserve uncertain ঔৎসুক্য wording, owner names and historical claims."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "যাত্রী রিক্সা থেকে",
+        "after": "যাত্রী রিকশা থেকে",
+        "occurrences": 1,
+        "reason": "Correct genitive/locative vowel, রিকশা spelling and converb তুলে only; preserve uncertain ঔৎসুক্য wording, owner names and historical claims."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "মোবাইলে ছবি তোলে তা ফেসবুকে",
+        "after": "মোবাইলে ছবি তুলে তা ফেসবুকে",
+        "occurrences": 1,
+        "reason": "Correct genitive/locative vowel, রিকশা spelling and converb তুলে only; preserve uncertain ঔৎসুক্য wording, owner names and historical claims."
+      }
+    ],
+    "2020-08-09-pshu-prem-o-manbikta": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "একটি যুবকটিকে যতবার",
+        "after": "একজন যুবককে যতবার",
+        "occurrences": 1,
+        "reason": "Correct person classifier and duplicated definite marker; retain same single young man, narrative and all claims."
+      }
+    ],
+    "2020-07-26-kronar-bhyaksin": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "যৌবনের আগুন জ্বলে উঠে",
+        "after": "যৌবনের আগুন জ্বলে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite ওঠে/ওঠেন only; preserve historical religious/clinical assertions, proper names and all quotes/figures."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "চেঁচিয়ে উঠেন",
+        "after": "চেঁচিয়ে ওঠেন",
+        "occurrences": 1,
+        "reason": "Correct finite ওঠে/ওঠেন only; preserve historical religious/clinical assertions, proper names and all quotes/figures."
+      }
+    ],
+    "2020-07-19-shaheder-kishori-meyeo-bibrt": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "চিকিৎসা দিতে রাজী",
+        "after": "চিকিৎসা দিতে রাজি",
+        "occurrences": 1,
+        "reason": "Correct short vowel রাজি, converb তুলে and missing nominal/genitive endings সাংবাদিকতা/সরকারের; preserve reported allegations, names and figures."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "তার সাথে ছবি তোলে তৃপ্তির",
+        "after": "তার সাথে ছবি তুলে তৃপ্তির",
+        "occurrences": 1,
+        "reason": "Correct short vowel রাজি, converb তুলে and missing nominal/genitive endings সাংবাদিকতা/সরকারের; preserve reported allegations, names and figures."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "সাংবাদিক একটি সম্মানজনক পেশা",
+        "after": "সাংবাদিকতা একটি সম্মানজনক পেশা",
+        "occurrences": 1,
+        "reason": "Correct short vowel রাজি, converb তুলে and missing nominal/genitive endings সাংবাদিকতা/সরকারের; preserve reported allegations, names and figures."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "বিপক্ষ দলের সরকারে আমলে",
+        "after": "বিপক্ষ দলের সরকারের আমলে",
+        "occurrences": 1,
+        "reason": "Correct short vowel রাজি, converb তুলে and missing nominal/genitive endings সাংবাদিকতা/সরকারের; preserve reported allegations, names and figures."
+      }
+    ],
+    "2020-07-12-takay-bagher-dudh-mele": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "লোকগুলোর সাক্ষী দেওয়া",
+        "after": "লোকগুলোর সাক্ষ্য দেওয়া",
+        "occurrences": 1,
+        "reason": "Correct সাক্ষ্য noun, দেরি spelling, converb তুলে and missing genitive নেয়ার only; preserve names, dialect quotations and all reported allegations/figures."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "একটু দেরীতে গেলে",
+        "after": "একটু দেরিতে গেলে",
+        "occurrences": 1,
+        "reason": "Correct সাক্ষ্য noun, দেরি spelling, converb তুলে and missing genitive নেয়ার only; preserve names, dialect quotations and all reported allegations/figures."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "নেতাদের সাথে ছবি তোলে তা",
+        "after": "নেতাদের সাথে ছবি তুলে তা",
+        "occurrences": 1,
+        "reason": "Correct সাক্ষ্য noun, দেরি spelling, converb তুলে and missing genitive নেয়ার only; preserve names, dialect quotations and all reported allegations/figures."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "ব্যবস্থা নেয়া সুপারিশ",
+        "after": "ব্যবস্থা নেয়ার সুপারিশ",
+        "occurrences": 1,
+        "reason": "Correct সাক্ষ্য noun, দেরি spelling, converb তুলে and missing genitive নেয়ার only; preserve names, dialect quotations and all reported allegations/figures."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "প্রার্থীদের ছবি তোলে ভিডিও",
+        "after": "প্রার্থীদের ছবি তুলে ভিডিও",
+        "occurrences": 1,
+        "reason": "Correct সাক্ষ্য noun, দেরি spelling, converb তুলে and missing genitive নেয়ার only; preserve names, dialect quotations and all reported allegations/figures."
+      }
+    ]
+  },
+  "correctedOccurrences": 18,
+  "verifiedFullLiveParagraphs": 15,
+  "preservedTextVerification": {
+    "verifiedAt": "2026-12-12T11:13:56.749235+00:00",
+    "slug": "2020-08-17-khal-o-jlabddhtar-rajniti",
+    "pendingWordingPreserved": "ঔৎসুক্য মানুষ",
+    "fullChangedParagraphAlreadyVerified": "body.0.paragraphs.4",
+    "unchangedFullParagraphWithOwnerNameVerified": "body.0.paragraphs.8",
+    "ownerNamePreserved": "ওয়াহিদুজ্জমান",
+    "liveStructuredDateVerified": "2020-08-17",
+    "scope": "Owner text/date questions remain open; no unconfirmed adjective/date substitution."
+  },
+  "liveSeoEvidence": "live-checkpoint-229.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 292,
+    "corrected": 245,
+    "reviewedParagraphs": 2660,
+    "remaining": 208,
+    "tracks": {
+      "identity": {
+        "verified": 102,
+        "remaining": 398
+      },
+      "datesAndProvenance": {
+        "verified": 96,
+        "remaining": 404
+      },
+      "sourceAvailability": {
+        "verified": 285,
+        "remaining": 215
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 10,
+    "complete": false
+  },
+  "sourceCommit": "db71f6f164f10cac01a2b9ac1006595a7298ea5a",
+  "githubCommit": "fca3aa8e88398ed568207d3ff41101e41470fdfb",
+  "deploymentId": "appgdep_6b1d2c0a6efc81919a4797ecd3f4d9ac",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "1a1ded560f4e02a27cf23c2191a2c635d00d8e0211758b07a210e0555db3d10b",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T11:15:23.958390+00:00",
+  "githubValidation": {
+    "runId": 48967198057,
+    "conclusion": "success"
+  },
+  "archive": {
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_b1665f955d208191ae188821c42d97fa",
+    "sha256": "99e7b555473be1b5485e944a8b8944bcd7f8a515a996b1e47c4df25eadaa0d32",
+    "sizeBytes": 177049600,
+    "files": 1338,
+    "hashScope": "Normalized tar archive returned by save_site_version; distinct from local gzip bytes.",
+    "localGzipSha256": "ace52a95321053fa7ddf6ac9a97637ab454593bcd614ca4e305f9890021a00d1",
+    "localGzipSizeBytes": 129077083
+  },
+  "smoke": "All500 routes/images, exact catalog revision, document security headers, Bengali search, feed and anonymous private endpoint denial passed.18guarded rules/18occurrences verified in15full changed live paragraphs; old full paragraphs absent, paragraph-boundary whitespace only stripped. Owner-pending ঔৎসুক্য মানুষ preserved in342changed paragraph4; unchanged full paragraph8with owner-confirmed ওয়াহিদুজ্জমান independently verified. Live Article.datePublished remains2020-08-17 pending online/print date confirmation.",
+  "validationHistory": "Scope assertions confirmed exactly six new correction sets and six ledger rows341–346plus one new guarded provenance note342; all earlier entries unchanged. Actual saved full341–342reads imported only after all current paragraphs/title/caption/headings matched, not inferred from historical486audit. Full66-test build, TypeScript,505canonical routes/adminnoindex and510document protections passed;Worker gzip9.06MiB. Single save/version229and single deploy succeeded. Exact GitHub code-head CI success. All500liveSEO passed, no sitemap omission. Strict completion gate rejects unfinished work. Actual next full347/sevenparagraphs and348/sevenparagraphs reads saved ignored during build/CI, not applied or counted;348source lookup still pending.",
+  "provenance": "341full eight read,two corrections ওঠায় and অর্ধেককে; split paragraphs চিকিৎসা/বিজ্ঞানের preserved, all historical clinical/trial claims unchanged.342full nine read,four clear corrections রক্ষণাবেক্ষণের/বিশ্ববিদ্যালয়ে/রিকশা/ছবি তুলে; ঔৎসুক্য মানুষ remains owner-pending and review excluded from complete count. Fresh direct/web originalURL200returns opinion index canonical/opinion, no matching title/body. Old intake claims16August2020online and Monday17August2020print; catalog keeps17August pending owner confirmation. New separate provenance issue online-print-date-342and guarded history note distinguish older claim/current retrieval; no date silently changed.343full six read,one duplicated-classifier correction একটি যুবকটিকে→একজন যুবককে.344full six read,two finite ওঠে/ওঠেন.345full seven read,four corrections রাজি/ছবি তুলে/সাংবাদিকতা/সরকারের আমলে.346full eight read,five corrections সাক্ষ্য/দেরিতে/two ছবি তুলে/নেয়ার. Preserve all proper names, dialect and direct religious/literary/English quotations, all counts/dates/amounts/geopolitical/legal/clinical/historical/alleged-event claims and original paragraph boundaries; no informational correction or current health/financial advice. Five completed reviews add35paragraphs reaching292/500and2660paragraphs,245corrected/47nochange;342nineparagraph partial excluded. Source checks285with limitations; identity102/date96unchanged. Ten provenance issues and53articles awaiting owner text confirmation remain open, completefalse.",
+  "articleReviewEvidence": [
+    {
+      "number": 341,
+      "slug": "2020-08-23-krona-bhyaksin-abiskar",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:57:04.234114+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "6cb33b06db7a3ce39d8b2bcd927d5474a0d14b9048e09863149ffe90dd7d20e0",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actual full eight stored paragraphs plus title/caption/empty heading read in two bounded outputs during228build. Two clear verb/object vowel corrections ওঠায় and অর্ধেককে. Preserve paragraph4ending চিকিৎসা continuing5বিজ্ঞানের; all vaccine/trial/placebo/clinical/medical-history/religious assertions, figures/dates/names and temporal forecasts unchanged, not current medical guidance. Do not reorder clause কোন রোগ ভ্যাকসিন নেয়ার কারণে উদ্ভব হলে for style or fact correction. Preserve older ধন্বন্তরি/সম্বলিত/তাবৎ and all proper-name transliterations. Fresh exact-title/byline search returned unrelated material, original publisherURL absent; primary date/identity remain independently unverified.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T11:04:53.553Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:04:53.081033+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "provenanceIssues": [],
+      "unresolved": []
+    },
+    {
+      "number": 342,
+      "slug": "2020-08-17-khal-o-jlabddhtar-rajniti",
+      "status": "needs-owner-confirmation",
+      "evidence": {
+        "reviewedAt": "2026-12-12T11:02:43.005956+00:00",
+        "recordedAt": "2026-12-12T11:05:17.635738+00:00",
+        "paragraphsRead": 9,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ec7add1ddce237d0d1bdd28265cf1606ffa02fa3b20a6239cf7d4cac631ba483",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Actual full nine paragraphs plus title/caption/empty heading read in three bounded outputs during228packaging. Four clear narrow corrections proposed: রক্ষণাবেক্ষণের দায়িত্বে, বিশ্ববিদ্যালয়ে পড়ার, রিকশা, converb তুলে. Owner asked ঔৎসুক্য মানুষ→উৎসুক মানুষ; original retained pending confirmation. Preserve owner-confirmed ওয়াহিদুজ্জমান, doctor/private names, quoted driver dialect দেশ এর চেয়ে, all hydrology/history/government/project/legal/geographical claims and figures. Keep paragraph7ending স্থানীয় continuing8সরকার, correct converb বিটুমিন উঠে যায় and older কোন্/চারিদিক/তোড়জোড়. Date follow-up remains explicit, no online date inferred. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:04:37.038819+00:00",
+        "url": "https://sangbad.net.bd/opinion/sub-editorial/10490/",
+        "resolvedUrl": "https://sangbad.net/opinion/sub-editorial/10490/",
+        "httpStatus": 200,
+        "canonical": [
+          "https://sangbad.net/opinion/"
+        ],
+        "matchingTitlePresent": false,
+        "notes": "Fresh direct and web publisher page is generic opinion index, not matching title/body. Exact-title/byline search unrelated. Historical intake says online16August2020 and print17August2020; catalog retained latter. Owner confirmation requested separately, no date silently changed."
+      },
+      "dictionaryEvidence": [],
+      "provenanceIssues": [
+        {
+          "id": "online-print-date-342",
+          "status": "awaiting-owner-confirmation",
+          "owner": "archive owner",
+          "catalogDate": "2020-08-17",
+          "historicalOnlineDate": "2020-08-16",
+          "historicalPrintDate": "2020-08-17",
+          "sourceUrl": "https://sangbad.net.bd/opinion/sub-editorial/10490/",
+          "question": "Confirm online16August2020 and print Monday17August2020? Stored intake claims prior matching publisher date; current publisherURL is general index and cannot freshly confirm. Both dates unchanged pending owner."
+        }
+      ],
+      "unresolved": [
+        {
+          "field": "body.0.paragraphs.4",
+          "text": "ঔৎসুক্য মানুষ মোবাইলে ছবি তোলে তা ফেসবুকে দিচ্ছে।",
+          "question": "Was উৎসুক মানুষ intended? Full sentence and column link sent to owner; ঔৎসুক্য retained pending confirmation.",
+          "owner": "archive owner",
+          "status": "awaiting-owner-confirmation"
+        }
+      ]
+    },
+    {
+      "number": 343,
+      "slug": "2020-08-09-pshu-prem-o-manbikta",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T11:06:19.836038+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "58b1fc68102b1cb2c0f745d20386421983022dd5888dcee27fffce4d24e617a1",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actual full six paragraphs plus title/caption/empty heading read in two bounded outputs. One unambiguous grammatical correction to duplicated classifier/definite marking একটি যুবকটিকে→একজন যুবককে. Preserve colloquial তারে/কান্দিস/বাপধন, all quotations, historical animal/religious accounts/allegations/figures and proper names/transliteration variants including আদি গুরু/নাঈম ইবনে ইসলাম/হোলি আর্টিজান, English loan spelling variants পোস্ট-মোর্টেম/পোস্ট মোর্টেম, apostrophe ওডিসি’র and author rhetorical wording. No factual or doctrinal correction. Original publisherURL absent; fresh exact-title/byline search returned unrelated material, independent primary date/identity not recovered.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T11:06:20.432Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:06:19.975761+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "provenanceIssues": [],
+      "unresolved": []
+    },
+    {
+      "number": 344,
+      "slug": "2020-07-26-kronar-bhyaksin",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T11:07:02.390197+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "3b13cf57bf2be48d2f3751dbc60906a2eb2233caa2bfa893324c2e0a209de70d",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actual full six paragraphs plus title/caption/empty heading read in two bounded outputs. Two finite verb corrections জ্বলে ওঠে and চেঁচিয়ে ওঠেন only. Preserve নাম/রীতিভেদ নীল আর্মস্ট্রং/ওহান/সুরাইয়া and historical কাহিনী/সহি/কুদরতি/উস্কানিমূলক, dictionary-attested ইত্যবসরে, direct/indirect religious quotations and all historical medical/clinical/geographical/scientific assertions, dates/counts and rhetoric. No factual/scientific adjudication or current medical guidance supplied.25July share vs26July caption retained without independently verified primary online date; originalURL absent and source query unrelated.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T11:07:03.004Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:07:02.564112+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "provenanceIssues": [],
+      "unresolved": []
+    },
+    {
+      "number": 345,
+      "slug": "2020-07-19-shaheder-kishori-meyeo-bibrt",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T11:07:46.345577+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "347a8989ba347fefabab7b511793673c4415374db914bb26808aa932cb525d93",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all seven paragraphs plus title/caption/empty heading in two bounded outputs. Four narrow corrections রাজি, converb ছবি তুলে, profession noun সাংবাদিকতা and genitive সরকারের আমলে. Preserve names/official titles, all alleged clinical/fraud/political events and amounts/counts/dates, quotations, historical অধিদফতর/দুঃস্থ/ওয়াজী/উল্লেখিত/আবেগায়িত/উদঘাটন variants and apostrophes মা'র/বিএনপি’র. No informational or ideological rewriting.18July share vs19July caption retained without independently verified primary online date; sourceURL absent and fresh title/byline search unrelated.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T11:07:46.985Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:07:46.515210+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "provenanceIssues": [],
+      "unresolved": []
+    },
+    {
+      "number": 346,
+      "slug": "2020-07-12-takay-bagher-dudh-mele",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T11:08:33.234986+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "982494b7e1f93c034687da605aeee59add614016bf35233e12ea97996ff33968",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "All eight paragraphs plus title/caption/empty heading actually read in three bounded outputs. Five clear fixes: testimony noun সাক্ষ্য, দেরিতে, two converb তুলে, missing genitive নেয়ার. Preserve all proper names including owner son অর্ণব, শহীদ/শহিদ variants in quoted political context, older লিখা/নিরবচ্ছিন্ন/বেহেস্তে and quoted dialect কুদরত/আপনি কে, apostrophe বিএনপি’র. Retain all alleged trafficking/political/religious/banking/tax/utility events and numeric/monetary/year details; no factual correction.11July share vs12July caption retained without independent primary online date confirmation; originalURL absent, fresh exact-title/byline queries returned unrelated proverb/news/book results.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T11:08:33.852Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:08:33.410995+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "provenanceIssues": [],
+      "unresolved": []
+    }
+  ],
+  "reviewStatusCounts": {
+    "reviewed-no-change": 47,
+    "reviewed-corrected": 245,
+    "needs-owner-confirmation": 53,
+    "pending": 155
+  },
+  "warnings": [
+    "Pre-existing TypeScript experimental, middleware deprecation and action-runtime metadata warnings did not fail validation.",
+    "Full catalog proofreading, primary identity/date verification and ten provenance issues remain incomplete; Search Console/field-performance certification is not implied."
+  ]
+}
