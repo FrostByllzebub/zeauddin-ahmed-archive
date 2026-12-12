@@ -11388,7 +11388,7 @@
       "url": "https://zeauddinahmed.com/articles/2024-09-21-jatiyo-shongit-niye-bitorko",
       "baselineTextSha256": "4aafa64bde7b2c9bb982ca88163f721088baa9c2aa58f01412a12892370389e6",
       "paragraphCount": 11,
-      "identity": "pending",
+      "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
@@ -11483,7 +11483,30 @@
         "notes": [
           "Read title, caption and all eleven paragraphs during preceding continuation with durable evidence. Corrected unnecessary possessive apostrophe and stray subject suffix only. Preserved all direct quotations, song excerpts, personal-name variants and historical/political claims."
         ]
-      }
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T17:07:49.594018+00:00",
+        "checkpoint": "archived-publisher-verification-016.json",
+        "notes": "Actual historical publisher HTML, title/byline and all11 corresponding main paragraphs checked. Primary date discrepancy separately unresolved."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-12T17:07:49.594018+00:00",
+        "checkpoint": "archived-publisher-verification-016.json",
+        "url": "https://web.archive.org/web/20240925214049id_/https://sangbad.net.bd/opinion/post-editorial/2024/126091/",
+        "archiveTimestamp": "20240925214049",
+        "htmlSha256": "0a74730be2de5fbc82aa2446f7028daa10487e768e7f2cbb66ddefb9f1a6c19f",
+        "scope": "Historical primary-publisher capture, not current original-URL availability."
+      },
+      "provenanceIssues": [
+        {
+          "id": "online-publication-date-111",
+          "status": "awaiting-owner-confirmation",
+          "owner": "archive owner",
+          "catalogDate": "2024-09-21",
+          "archivedPublisherDate": "2024-09-22",
+          "question": "Was online publication21September and print22September, or is22September also online? Preserve current date until confirmed."
+        }
+      ]
     },
     {
       "number": 112,
