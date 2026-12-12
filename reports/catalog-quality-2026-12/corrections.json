@@ -8914,5 +8914,113 @@
       "occurrences": 1,
       "reason": "Remove accidentally repeated adjacent word, correct dictionary-supported যুদ্ধ বাধা and infinitive ওঠার only; no factual/geopolitical changes."
     }
+  ],
+  "2020-11-15-markin-yuktrashtrer-nirbachn": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "রেনান সেন্টার ফর জাস্টিস",
+      "after": "ব্রেনান সেন্টার ফর জাস্টিস",
+      "occurrences": 1,
+      "reason": "Restore missing initial consonant in verified public institution Brennan Center and dropped ন in honorific দিয়েছেন; no electoral-date/figure or factual changes."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "ইসরাইলের রাজধানী হিসেবে স্বীকৃতি দিয়েছে",
+      "after": "ইসরাইলের রাজধানী হিসেবে স্বীকৃতি দিয়েছেন",
+      "occurrences": 1,
+      "reason": "Restore missing initial consonant in verified public institution Brennan Center and dropped ন in honorific দিয়েছেন; no electoral-date/figure or factual changes."
+    }
+  ],
+  "2020-11-08-unmtt-jntar-unmadna": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "মসজিদ গড়ে তোলে নিয়মিত",
+      "after": "মসজিদ গড়ে তুলে নিয়মিত",
+      "occurrences": 1,
+      "reason": "Correct converb তুলে and missing genitive র in একটির; no substitution of author/religious/historical wording."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "হাদিসগ্রন্থের মধ্যে একটি অন্যতম লেখক",
+      "after": "হাদিসগ্রন্থের মধ্যে একটির অন্যতম লেখক",
+      "occurrences": 1,
+      "reason": "Correct converb তুলে and missing genitive র in একটির; no substitution of author/religious/historical wording."
+    }
+  ],
+  "2020-10-25-allahr-duniyay-jmir-abhab-nei": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "চীনকে খুশী করার",
+      "after": "চীনকে খুশি করার",
+      "occurrences": 1,
+      "reason": "Correct খুশি spelling, nonnasal দাঙ্গা বাধা and extraneous case vowel in adjectival শিকার only; preserve quotations/names and all historical claims."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "দাঙ্গা বাঁধার সম্ভাবনা",
+      "after": "দাঙ্গা বাধার সম্ভাবনা",
+      "occurrences": 1,
+      "reason": "Correct খুশি spelling, nonnasal দাঙ্গা বাধা and extraneous case vowel in adjectival শিকার only; preserve quotations/names and all historical claims."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "উন্মত্ততার শিকারে অনেকগুলো",
+      "after": "উন্মত্ততার শিকার অনেকগুলো",
+      "occurrences": 1,
+      "reason": "Correct খুশি spelling, nonnasal দাঙ্গা বাধা and extraneous case vowel in adjectival শিকার only; preserve quotations/names and all historical claims."
+    }
+  ],
+  "2020-10-18-rshid-haydar-tini-ekjni": [
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "যার যা কিছু আছে। ’",
+      "after": "যার যা কিছু আছে।’",
+      "occurrences": 1,
+      "reason": "Correct finite ওঠে/ওঠেন and extra whitespace before closing quotation only; preserve literary quotations, owner-confirmed names and historical/personal claims."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "আকলিমা বলে উঠে,",
+      "after": "আকলিমা বলে ওঠে,",
+      "occurrences": 1,
+      "reason": "Correct finite ওঠে/ওঠেন and extra whitespace before closing quotation only; preserve literary quotations, owner-confirmed names and historical/personal claims."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "অস্থির হয়ে উঠেন",
+      "after": "অস্থির হয়ে ওঠেন",
+      "occurrences": 1,
+      "reason": "Correct finite ওঠে/ওঠেন and extra whitespace before closing quotation only; preserve literary quotations, owner-confirmed names and historical/personal claims."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "বলে উঠেন",
+      "after": "বলে ওঠেন",
+      "occurrences": 2,
+      "reason": "Correct finite ওঠে/ওঠেন and extra whitespace before closing quotation only; preserve literary quotations, owner-confirmed names and historical/personal claims."
+    },
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "আমার সতীর্থ। ’",
+      "after": "আমার সতীর্থ।’",
+      "occurrences": 1,
+      "reason": "Correct finite ওঠে/ওঠেন and extra whitespace before closing quotation only; preserve literary quotations, owner-confirmed names and historical/personal claims."
+    }
+  ],
+  "2020-10-11-dhrshne-bipryst-bangladesh": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "মাদ্রাসা মাদ্রাসায় এমন",
+      "after": "মাদ্রাসায় মাদ্রাসায় এমন",
+      "occurrences": 1,
+      "reason": "Correct dropped locative vowel and finite ওঠে; preserve reported allegations, social/historical/religious wording and all names."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বেপরোয়া হয়ে উঠে",
+      "after": "বেপরোয়া হয়ে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct dropped locative vowel and finite ওঠে; preserve reported allegations, social/historical/religious wording and all names."
+    }
   ]
 }

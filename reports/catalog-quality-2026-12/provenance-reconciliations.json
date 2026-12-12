@@ -1307,6 +1307,30 @@
         },
         "reviewedAt": "2026-12-12T10:07:24.009720+00:00"
       }
+    },
+    "2020-11-01-ghrina-ghrinar-jnm-dey": {
+      "before": {
+        "authorNote": "Facebook public post timestamp is ৩১ অক্টোবর ২০২০; its caption identifies the ১ নভেম্বর ২০২০ দৈনিক সংবাদ উপসম্পাদকীয় ‘ঘৃণা ঘৃণার জন্ম দেয়’. Sangbad Online confirms the matching title, author, article body, and publisher date ৩১ October ২০২০ at https://sangbad.net.bd/opinion/post-editorial/16614/. The catalog retains ০১ November as the Facebook/print-column date convention.",
+        "publishedAt": "2020-11-01",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/16614/"
+      },
+      "after": {
+        "authorNote": "Historical intake records a Facebook post timestamp of31October2020, a caption identifying the1November2020সংবাদ column, and an earlier matching publisher page reportedly dated31October2020. The catalog retained1November under a print-column convention. Fresh audit retrieval on12December2026 returns a generic Sangbad opinion index, canonical https://sangbad.net/opinion/, not the article; earlier publisher-date evidence is not independently reverified here. Owner confirmation of online31October versus printed1November has been requested. No current publication date or sourceURL was silently changed; frozen historical note remains in reconciliation history."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-12T10:41:04.744912+00:00",
+          "url": "https://sangbad.net.bd/opinion/post-editorial/16614/",
+          "resolvedUrl": "https://sangbad.net/opinion/post-editorial/16614/",
+          "httpStatus": 200,
+          "canonical": "https://sangbad.net/opinion/",
+          "notes": "Fresh direct page is generic opinion index, no matching title/body. Web also returns index; exact-title/byline queries returned unrelated material. Historical intake claimed31October2020publisher date, catalog retained1Novemberprint convention; not freshly independently verified. Owner asked to confirm online31October/print1November; neither silently changed."
+        },
+        "reviewedAt": "2026-12-12T10:41:04.744912+00:00"
+      }
     }
   }
 }
