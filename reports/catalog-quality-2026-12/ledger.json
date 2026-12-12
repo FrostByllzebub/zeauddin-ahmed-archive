@@ -54978,7 +54978,7 @@
       "baselineTextSha256": "76542acfde3be4e9095b2648e14b1ff11ea6cfaa8fb39d5e4828a608902e85ec",
       "paragraphCount": 18,
       "identity": "verified",
-      "datesAndProvenance": "pending",
+      "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -55105,8 +55105,11 @@
         "onlineDate": "2018-01-07",
         "publisherDateLabel": "| ঢাকা , রবিবার, ০৭ জানুয়ারী ২০১৮",
         "printedEditionDate": null,
-        "notes": "Primary publisher article day7January2018 agrees with manuscript intro. Year-only catalog placeholder needs guarded metadata update, build, publication and live verification; no owner ambiguity or separate print day inferred.",
-        "implementationStatus": "pending-catalog-update"
+        "notes": "Primary publisher article day agrees with supplied manuscript date. Guarded overlay resolves year-only placeholder; stable URL and all manuscript paragraphs unchanged. Visible date, Article datePublished and revisioned search shard verified live. Capture timestamp excluded; no separate print day inferred.",
+        "implementationStatus": "published-and-live-verified",
+        "version": 263,
+        "verifiedAt": "2026-12-12T18:28:54.116730+00:00",
+        "liveCheckpoint": "release-263.json"
       },
       "archivedSourceEvidence": {
         "checkedAt": "2026-12-12T18:18:23.847295+00:00",
@@ -55655,7 +55658,7 @@
       "baselineTextSha256": "091255bdd922bf46397bb3b2fd226e936550c5753b95a4b8412d86368403beab",
       "paragraphCount": 19,
       "identity": "verified",
-      "datesAndProvenance": "pending",
+      "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -55800,8 +55803,11 @@
         "onlineDate": "2018-01-28",
         "publisherDateLabel": "| ঢাকা , রবিবার, ২৮ জানুয়ারী ২০১৮",
         "printedEditionDate": null,
-        "notes": "Primary publisher day28January2018 agrees with manuscript footer. Year-only catalog placeholder needs guarded metadata update, build, publication and live verification; no owner ambiguity or separate print day inferred.",
-        "implementationStatus": "pending-catalog-update"
+        "notes": "Primary publisher article day agrees with supplied manuscript date. Guarded overlay resolves year-only placeholder; stable URL and all manuscript paragraphs unchanged. Visible date, Article datePublished and revisioned search shard verified live. Capture timestamp excluded; no separate print day inferred.",
+        "implementationStatus": "published-and-live-verified",
+        "version": 263,
+        "verifiedAt": "2026-12-12T18:28:54.116730+00:00",
+        "liveCheckpoint": "release-263.json"
       },
       "archivedSourceEvidence": {
         "checkedAt": "2026-12-12T18:18:46.300755+00:00",

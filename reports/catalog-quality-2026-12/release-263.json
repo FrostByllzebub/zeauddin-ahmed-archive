@@ -1,0 +1,120 @@
+{
+  "version": 263,
+  "verifiedAt": "2026-12-12T18:29:18.883339+00:00",
+  "sourceCommit": "ccfc32856d08873f66cc6ccbebe0125626500a7e",
+  "githubCommit": "92ea0a64f6e39f18021abf7ec3aa4202716cf8c1",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_e07fe93b21bc8191a2481ecd193e49cc",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_0000000013a081f5872a0ca9a346c18d",
+    "content_hash": "sha256:c9ed8ebdf28a815fd721b084c8b23ff06fca2696d2a5efe0bd48ed2c29ff70f8",
+    "size_bytes": 177356800,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d922d7f948191a8ab60a549dddfb8",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_e07fe93b21bc8191a2481ecd193e49cc",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T18:28:20.880258+00:00"
+  },
+  "localGzipSha256": "ad12400e9a0db9864adf88f213d8fe1432a4e4a6a654aa0a8391463e9fd59cf3",
+  "localGzipBytes": 129153743,
+  "tests": {
+    "passed": 79,
+    "failed": 0
+  },
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49009859367,
+    "headSha": "92ea0a64f6e39f18021abf7ec3aa4202716cf8c1",
+    "status": "completed"
+  },
+  "exactLiveVerification": {
+    "verifiedAt": "2026-12-12T18:28:30.649695+00:00",
+    "results": [
+      {
+        "slug": "2018-01-01-ftoyabajir-yupkashthe-bli",
+        "date": "2018-01-07",
+        "label": "৭ জানুয়ারি ২০১৮",
+        "paragraphsUnchanged": 18,
+        "searchRecordVerified": true
+      },
+      {
+        "slug": "2018-01-01-shirchchhede-jllader-abhab",
+        "date": "2018-01-28",
+        "label": "২৮ জানুয়ারি ২০১৮",
+        "paragraphsUnchanged": 19,
+        "searchRecordVerified": true
+      }
+    ],
+    "searchShardRevision": "95528d0595aed05c",
+    "revision": "00a0d4edc3dd397cc3beb9af946cd4cb4bbfa1fd37128e469bdf9888470ed13b",
+    "catalogDiff": {
+      "catalogRecordsCompared": 500,
+      "changedFields": {
+        "2018-01-01-ftoyabajir-yupkashthe-bli": [
+          "publishedAt",
+          "publishedDateLabel"
+        ],
+        "2018-01-01-shirchchhede-jllader-abhab": [
+          "publishedAt",
+          "publishedDateLabel"
+        ]
+      },
+      "allManuscriptTextAndUrlsUnchanged": true
+    }
+  },
+  "technicalSeo": {
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "smoke": "500routes/images/security/search/feed/private endpoint denial passed.",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 423,
+    "corrected": 370,
+    "reviewedParagraphs": 4422,
+    "remaining": 77,
+    "tracks": {
+      "identity": {
+        "verified": 193,
+        "remaining": 307
+      },
+      "datesAndProvenance": {
+        "verified": 180,
+        "remaining": 320
+      },
+      "sourceAvailability": {
+        "verified": 500,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 19,
+    "complete": false
+  },
+  "limitations": [
+    "Overall audit remains incomplete; pending editorial decisions and independent provenance verification remain.",
+    "No manuscript changes or new proofreading completions.",
+    "Only two primary-evidence-supported dates and labels changed; stable URLs retained.",
+    "No new screenshot/PDF capture or fresh original publisher HTTP availability asserted.",
+    "First archive upload failed with network transport error before version save; same verified artifact retry succeeded, then deployed once."
+  ]
+}
