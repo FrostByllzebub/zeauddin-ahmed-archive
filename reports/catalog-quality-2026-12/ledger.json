@@ -57958,7 +57958,7 @@
       "url": "https://zeauddinahmed.com/articles/2017-08-27-choturtho-bishshojuddher-mohora",
       "baselineTextSha256": "71dafd0c9950c046210560844db71e7125cad51911f9af12338bfe153995d075",
       "paragraphCount": 16,
-      "identity": "pending",
+      "identity": "verified",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
@@ -58080,7 +58080,40 @@
           "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
         ],
         "recordedAt": "2026-12-12T15:18:23.920Z"
-      }
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T18:21:31.140249+00:00",
+        "checkpoint": "archived-publisher-verification-055.json",
+        "notes": "All16 main catalog paragraphs0–15 correspond to publisher2–17; every non-equal span inspected, paragraph0 separately re-read after output truncation. Headline and whole manuscript match, footer18 has matching specific institutional biography and zeauddinahmed@gmail.com. Header byline reads জিয়াউদ্দীন বিটু, like491; linked to same owner clarification, catalog author retained. Article day27August2017 agrees with catalog; archive capture year2020 is not publication year. Existing corrections retained; no new prose changes or proofreading completion."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T18:21:31.140249+00:00",
+        "checkpoint": "archived-publisher-verification-055.json",
+        "onlineDate": "2017-08-27",
+        "publisherDateLabel": "| ঢাকা , রোববার, ২৭ আগস্ট ২০১৭",
+        "printedEditionDate": null,
+        "notes": "Actual publisher article day27August2017 agrees with catalog; archive capture2020 excluded. Combined date/provenance track remains pending byline clarification; no dated manuscript framing asserted."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-12T18:21:31.140249+00:00",
+        "checkpoint": "archived-publisher-verification-055.json",
+        "url": "https://web.archive.org/web/20200529161718id_/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%9A%E0%A6%A4%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%A5%20%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0%20%E0%A6%AE%E0%A6%B9%E0%A7%9C%E0%A6%BE%21-6129",
+        "originalPublisherUrl": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%9A%E0%A6%A4%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%A5%20%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0%20%E0%A6%AE%E0%A6%B9%E0%A7%9C%E0%A6%BE!-6129",
+        "archiveTimestamp": "20200529161718",
+        "htmlSha256": "856521552811f756b3a677990d80f199c30f8f0b15f35595d96c3fbbd85ae600",
+        "scope": "Actual full historical publisher article, not title-only match."
+      },
+      "provenanceIssues": [
+        {
+          "id": "publisher-byline-493",
+          "status": "open",
+          "owner": "site owner",
+          "question": "Publisher header reads জিয়াউদ্দীন বিটু, while full16 main paragraphs and specific institutional biography/email match catalog author. Same clarification as P-491-1; do not ask duplicate question.",
+          "relatedDecision": "P-491-1",
+          "checkpoint": "archived-publisher-verification-055.json",
+          "catalogAuthorPreserved": "জিয়াউদ্দীন আহমেদ"
+        }
+      ]
     },
     {
       "number": 494,
