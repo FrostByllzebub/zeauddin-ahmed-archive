@@ -28124,17 +28124,97 @@
       "paragraphCount": 13,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "d53a50b9c0e0499e3df03395ca8cb74d6a56bf0b39ff05e1303b0279b73fd056"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "6779d7ada6177fdf696514c0e6376fa1c7076807aceb7a2cce641bbeb1e1ed3c"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "c74354d366405573539e054e28302a92f40403e3a7c6263a58e84fdfe1615bed"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "3a0118102f6beba1007750a7221b22cea65b22b7aed2159232bc6a4db0754e82"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "545eaf1c4dfb4e42a2261081f08c4cbd04031393df087e4cb007a9eb298b0656"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "8875c4c20542aca98a5006582c1f62a33a1648f53b2489041463d69f204c805b"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "33344008beea9eda61e7e3ab10ee64ebdc89e9a9850cd0a9033b8994b3f096eb"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "a28faea8f7a9753c9db835c8bf67901e67a02b7d205435c661c0dd481cd2d073"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "f5ef613beccf17f8bbab4924a0b50560a41683366ffde3b325593680e21bd5cf"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "f202eb245270254517edb98354e90023a7725e634dbe9bf96cfea6e38eb18939"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "f735467b77f661babef72f05be4698415e4ce044ab2c95403fc01082358f22f4"
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "sha256": "a77aa943eef3ca26a7eef45ef62cda8732b1a204a961bcdc496b86b6b5d7eb2b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "কয়েকগুণ বেশী মরেছে",
+          "after": "কয়েকগুণ বেশি মরেছে",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or noun-case ending in narrow context; preserve meaning, names, quotations and factual claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T08:04:35.517734+00:00",
+        "notes": "Original URL empty; fresh exact-title/author search did not recover matching newspaper source. Manuscript and historical Facebook note are not new independent publisher verification; identity/date pending and primary date unchanged."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T08:04:36.076Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "6779d7ada6177fdf696514c0e6376fa1c7076807aceb7a2cce641bbeb1e1ed3c",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all thirteen stored paragraphs, title, caption and headings in five bounded outputs. One narrow বেশি spelling correction; context excludes প্রতিবেশী. Preserve all named people/place names and prefixes, quoted slogans and reported statement/Einstein attribution, all communal/religious/historical/political/social/legal assertions, amounts, figures and dates without factual adjudication. Preserve paragraph8-to9 split sentence and original supplied publication caption plus trailing bio/contact; older শ্লোগান মোঘল নবীজী retained. Original publisher URL absent; fresh exact-title search unrelated. Historical Facebook note and internal caption alone not new independent source identity/date proof."
+        ]
       }
     },
     {
@@ -28146,17 +28226,107 @@
       "paragraphCount": 12,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "ba1ef7630efe7be466513dd89926a4d846c7fd84de960e33d9d9413b2c3049fe"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "14476ac51f7807ee51afd70ec6f9819e1fcda6f16e49ad2c2d31adc352bf11cf"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "d39f5147669a848f30638e0ca1c1b7fc93471984d0bacdd6197fda8763f1e780"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "8393376d6a0b8836717c5a863bf3e224c4494c315d6da8d04f23d6cf0877137a"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "acf194db62614eac024d4817a3b2d8e3361bf7b3ff103faeb953a872f7479d68"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "d23a3abea310949a188807169d84d3fbc977003edc08df82c2b99b0a019921fc"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "1f511608053a597243dca8e2c3911a5a6f9bbcb4830d06c9ee3f999ea7804ce8"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "8afbb8a28bc4ceaeb53503bc8728511d0d09bab6238d77e9f36ae618c65c7bb9"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "f202eb245270254517edb98354e90023a7725e634dbe9bf96cfea6e38eb18939"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "f735467b77f661babef72f05be4698415e4ce044ab2c95403fc01082358f22f4"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "a77aa943eef3ca26a7eef45ef62cda8732b1a204a961bcdc496b86b6b5d7eb2b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "ভিডিওর বেশীরভাগ ভিন্ন",
+          "after": "ভিডিওর বেশিরভাগ ভিন্ন",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or noun-case ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "দেশের বেশীরভাগ নিরক্ষর",
+          "after": "দেশের বেশিরভাগ নিরক্ষর",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or noun-case ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "কর্মসংস্থানের দাবী আজ",
+          "after": "কর্মসংস্থানের দাবি আজ",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or noun-case ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "একটি কওমি মাদ্রাসায় শিক্ষক",
+          "after": "একটি কওমি মাদ্রাসার শিক্ষক",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or noun-case ending in narrow context; preserve meaning, names, quotations and factual claims."
+        }
+      ],
+      "unresolved": [
+        "Paragraph5: আল্লাহর রাব্বুল আলামিনের কাছে has a possibly extra genitive র after আল্লাহ. Owner asked with full sentence and article link whether আল্লাহ রাব্বুল আলামিনের কাছে was intended; original retained."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T08:04:35.517734+00:00",
+        "notes": "Original URL empty; fresh exact-title/author search did not recover matching newspaper source. Manuscript and historical Facebook note are not new independent publisher verification; identity/date pending and primary date unchanged."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-12T08:04:35.517734+00:00",
+        "paragraphsRead": 12,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all twelve stored paragraphs, title, caption and headings in five bounded outputs. Four narrow corrections: two বেশিরভাগ, দাবি and noun-case মাদ্রাসার শিক্ষক. Preserve all personal/family/place/institution names, quotations, older সহি কাহিনী সম্বলিত একাউন্ট and all religious/medical/historical/political/social assertions, numbers and dates without factual adjudication. Government dictionary https://accessibledictionary.gov.bd/bengali-to-bengali.php?q=জাহান explicitly lists জাহান্নামি/জাহান্নামী, so source জাহান্নামী retained. Keep supplied publication caption and closing bio/contact. আল্লাহর রাব্বুল আলামিনের phrase owner-dependent, original preserved; partial review not counted complete. Original URL absent, exact-title/author search empty; no new identity/date proof."
       }
     },
     {
