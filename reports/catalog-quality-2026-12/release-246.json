@@ -1,0 +1,536 @@
+{
+  "version": 246,
+  "verifiedAt": "2026-12-12T14:05:24.862408+00:00",
+  "sourceCommit": "d65876a8c3cb1fe1d78689a39f39138f1b973034",
+  "githubCommit": "9b7df8a3b1d4adadd9c76b17c25b5138ee938bbd",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_96f318658dc48191b462b84454003f2c",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000dff881f5997e9de541b95a11",
+    "content_hash": "sha256:2d11050a8b6ebe94f4fbcb306f45f37a4b68b8a2ae020c7e78895148f9a85221",
+    "size_bytes": 177131520,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d5460f4388191abdf30d45723b989",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_96f318658dc48191b462b84454003f2c",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T14:04:29.375592+00:00"
+  },
+  "archiveHashScope": "Normalized native TAR returned by save_site_version; separate local gzip hash below.",
+  "localGzipSha256": "cd11a48b921e14707fca79f776cb76a14c6b60623cade4382083610a1bf3c885",
+  "localGzipBytes": 129094303,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48983120088,
+    "status": "completed",
+    "conclusion": "success",
+    "headSha": "9b7df8a3b1d4adadd9c76b17c25b5138ee938bbd"
+  },
+  "exactLiveVerification": {
+    "verifiedAt": "2026-12-12T14:04:41.086513+00:00",
+    "revision": "3ff0f5694d657c8bf22fd6c44fd896b4f5d15463530516c78986ace38752a140",
+    "paragraphs": [
+      {
+        "slug": "2018-08-19-madrasa-shikshay-sbikriti",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-08-19-madrasa-shikshay-sbikriti",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2018-08-19-madrasa-shikshay-sbikriti",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-08-12-ui-oyant-jastis",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-08-05-beproya-gadichalk",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-08-05-beproya-gadichalk",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-08-05-beproya-gadichalk",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2018-08-05-beproya-gadichalk",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-07-29-sngbad-er-bys-bchhr",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2018-07-29-sngbad-er-bys-bchhr",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-07-29-sngbad-er-bys-bchhr",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-07-22-bangladesh-machhe-sbyngmbhr",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-07-22-bangladesh-machhe-sbyngmbhr",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-07-15-grihkrmira-youndasi-ny",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2018-07-15-grihkrmira-youndasi-ny",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2018-07-15-grihkrmira-youndasi-ny",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2018-07-15-grihkrmira-youndasi-ny",
+        "field": "body.0.paragraphs.8"
+      }
+    ],
+    "count": 17,
+    "rules": 19,
+    "occurrences": 20,
+    "exactLiveEdits": {
+      "2018-08-19-madrasa-shikshay-sbikriti": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "তাদের অভিমত হচ্ছ,",
+          "after": "তাদের অভিমত হচ্ছে,",
+          "occurrences": 1,
+          "reason": "Correct missing vowel or typographic case ending only; preserve historical assertions and quoted text."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "স্কুল, কলেজের শিক্ষাব্যবস্থায় লেখাপড়া করতে ইচ্ছুক",
+          "after": "স্কুল, কলেজের শিক্ষাব্যবস্থা লেখাপড়া করতে ইচ্ছুক",
+          "occurrences": 1,
+          "reason": "Correct missing vowel or typographic case ending only; preserve historical assertions and quoted text."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "বৈশিষ্ট্যগুলো ফুটে উঠে শিক্ষা",
+          "after": "বৈশিষ্ট্যগুলো ফুটে ওঠে শিক্ষা",
+          "occurrences": 1,
+          "reason": "Correct missing vowel or typographic case ending only; preserve historical assertions and quoted text."
+        }
+      ],
+      "2018-08-12-ui-oyant-jastis": [
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "নাজেহাল হওয়ায় মধ্যে দুরভিসন্ধি",
+          "after": "নাজেহাল হওয়ার মধ্যে দুরভিসন্ধি",
+          "occurrences": 1,
+          "reason": "Correct case suffix before মধ্যে outside quoted comments; preserve allegations and quotation wording."
+        }
+      ],
+      "2018-08-05-beproya-gadichalk": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "যাত্রী উঠা-নামা করছিল",
+          "after": "যাত্রী ওঠা-নামা করছিল",
+          "occurrences": 1,
+          "reason": "Correct infinitive vowel, missing vowel or typographic consonant only; preserve names, statements and historical claims."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "দাঁড়িয়ে যাত্রী উঠানামা করাবে",
+          "after": "দাঁড়িয়ে যাত্রী ওঠানামা করাবে",
+          "occurrences": 1,
+          "reason": "Correct infinitive vowel, missing vowel or typographic consonant only; preserve names, statements and historical claims."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "আশপাশের লোক জড় হয়ে",
+          "after": "আশপাশের লোক জড়ো হয়ে",
+          "occurrences": 1,
+          "reason": "Correct infinitive vowel, missing vowel or typographic consonant only; preserve names, statements and historical claims."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "কারণ তারের রুটের আরেকটি বাস",
+          "after": "কারণ তাদের রুটের আরেকটি বাস",
+          "occurrences": 1,
+          "reason": "Correct infinitive vowel, missing vowel or typographic consonant only; preserve names, statements and historical claims."
+        }
+      ],
+      "2018-07-29-sngbad-er-bys-bchhr": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "দিতে গিয়ে নাভিশ্বাস উঠে।",
+          "after": "দিতে গিয়ে নাভিশ্বাস ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite/infinitive vowel or malformed compound spelling only; preserve statements, figures and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "তাই সত্য সত্য যাচাই করার",
+          "after": "তাই সত্যাসত্য যাচাই করার",
+          "occurrences": 1,
+          "reason": "Correct finite/infinitive vowel or malformed compound spelling only; preserve statements, figures and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "হয়ে জাতে উঠার মতো",
+          "after": "হয়ে জাতে ওঠার মতো",
+          "occurrences": 1,
+          "reason": "Correct finite/infinitive vowel or malformed compound spelling only; preserve statements, figures and historical assertions."
+        }
+      ],
+      "2018-07-22-bangladesh-machhe-sbyngmbhr": [
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "বেশি মাছ পাওয়া প্রত্যাশায়",
+          "after": "বেশি মাছ পাওয়ার প্রত্যাশায়",
+          "occurrences": 1,
+          "reason": "Correct missing possessive suffix or infinitive vowel only; preserve figures, quotations and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "প্রকৃতির নিয়মে বেড়ে উঠা মাছ",
+          "after": "প্রকৃতির নিয়মে বেড়ে ওঠা মাছ",
+          "occurrences": 1,
+          "reason": "Correct missing possessive suffix or infinitive vowel only; preserve figures, quotations and historical assertions."
+        }
+      ],
+      "2018-07-15-grihkrmira-youndasi-ny": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "শক্ত, সামর্থ্য করে",
+          "after": "শক্ত, সমর্থ করে",
+          "occurrences": 2,
+          "reason": "Correct noun/adjective, typographic case ending or finite verb vowel only; preserve quoted testimony and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "স্ত্রী, মা, বোনকে গণিমতের মাল হয়ে",
+          "after": "স্ত্রী, মা, বোন গণিমতের মাল হয়ে",
+          "occurrences": 1,
+          "reason": "Correct noun/adjective, typographic case ending or finite verb vowel only; preserve quoted testimony and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "আরাম দেওয়ার উদ্দেশ্য বিদেশ থেকে",
+          "after": "আরাম দেওয়ার উদ্দেশ্যে বিদেশ থেকে",
+          "occurrences": 1,
+          "reason": "Correct noun/adjective, typographic case ending or finite verb vowel only; preserve quoted testimony and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "জোগাড় করতে না পারায় কারণে",
+          "after": "জোগাড় করতে না পারার কারণে",
+          "occurrences": 1,
+          "reason": "Correct noun/adjective, typographic case ending or finite verb vowel only; preserve quoted testimony and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "দুঃসহনীয় হয়ে উঠে।",
+          "after": "দুঃসহনীয় হয়ে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct noun/adjective, typographic case ending or finite verb vowel only; preserve quoted testimony and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "গৃহকর্মীর আর্তনাদে আশপাশের কেউ খবর",
+          "after": "গৃহকর্মীর আর্তনাদের আশপাশের কেউ খবর",
+          "occurrences": 1,
+          "reason": "Correct noun/adjective, typographic case ending or finite verb vowel only; preserve quoted testimony and historical assertions."
+        }
+      ]
+    }
+  },
+  "preservedTextVerification": {
+    "verifiedAt": "2026-12-12T14:04:41.059181+00:00",
+    "unchangedParagraphs": [
+      {
+        "slug": "2018-08-19-madrasa-shikshay-sbikriti",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-08-19-madrasa-shikshay-sbikriti",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2018-08-12-ui-oyant-jastis",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-08-12-ui-oyant-jastis",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-08-12-ui-oyant-jastis",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-08-05-beproya-gadichalk",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-08-05-beproya-gadichalk",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2018-08-05-beproya-gadichalk",
+        "field": "body.0.paragraphs.14"
+      },
+      {
+        "slug": "2018-07-29-sngbad-er-bys-bchhr",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-07-29-sngbad-er-bys-bchhr",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2018-07-22-bangladesh-machhe-sbyngmbhr",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-07-22-bangladesh-machhe-sbyngmbhr",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2018-07-22-bangladesh-machhe-sbyngmbhr",
+        "field": "body.0.paragraphs.14"
+      },
+      {
+        "slug": "2018-07-15-grihkrmira-youndasi-ny",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-07-15-grihkrmira-youndasi-ny",
+        "field": "body.0.paragraphs.10"
+      }
+    ],
+    "count": 15
+  },
+  "liveSeoEvidence": {
+    "checkpoint": "live-checkpoint-246.json",
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": []
+  },
+  "smoke": {
+    "passed": true,
+    "scope": "All500 article routes/images, revision agreement, document security headers, Bengali search, feed and anonymous private-endpoint denial."
+  },
+  "articleReviewEvidence": [
+    {
+      "number": 443,
+      "slug": "2018-08-19-madrasa-shikshay-sbikriti",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 15,
+      "rules": 3,
+      "evidence": {
+        "reviewedAt": "2026-12-12T13:56:31.293878+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "284b6dfcee6af0d5d115c22f6056e93293208c0be0072373064f5f74930aef39",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all15 paragraphs/title/caption/emptyheading in three bounded outputs. Three narrow vowel/case corrections হচ্ছে/শিক্ষাব্যবস্থা/ওঠে. Preserve all reconstructed judgequote and explicit nonverbatimdisclaimer, quoted editorialwords, properinstitution/booknames, original historical legal/educational/political/religious claims and statistics; no factual updates or current legal advice. Keep মাদরাসা authorvariant and quotedbooktitleমাদ্রাসা, oldইতঃপূর্বে/বেহেশত/ঈমান, awkward আশ্চর্য হবে না wording unchanged as stylistic/meaning rewrite outside scope. All intake/bio/email preserved. OriginalURL/authorNote absent; exacttitle/bylinequery unrelated, primaryidentity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T13:56:31.979Z"
+      },
+      "unresolved": []
+    },
+    {
+      "number": 444,
+      "slug": "2018-08-12-ui-oyant-jastis",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 14,
+      "rules": 1,
+      "evidence": {
+        "reviewedAt": "2026-12-12T13:57:24.085786+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "a492701d65be4d9668516b912f5e8821410f93ba5029776542f8542428b9b1a8",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all14 paragraphs/title/caption/emptyheading; first combined7–10 output truncated, reread8/9 fully and10 separately before recording. One missing possessivesuffix হওয়ার correction outside quotations. Preserve all quoted readercomments verbatim including dialectদিবে/ঢুকার/বুঝা/উঠা, named public/private people, historical protest/criminal/political claims, statistics and captions. Ownerconfirmed familyspellings retained ifpresent; no names invented or normalized on weak inference. Preserve historical assertions aboutHazratbal/murders/rumours and নির্বাহীপ্রধানদক্ষওঘুষখোরনাহলে wording, no meaning/factual rewrite. Olderঅভ্যেস/দূরীভূত/কর্পোরেশন; all intake/bio/email preserved. Exacttitle/byline/year query noresults, originalURL absent; primaryidentity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T13:57:24.732Z"
+      },
+      "unresolved": []
+    },
+    {
+      "number": 445,
+      "slug": "2018-08-05-beproya-gadichalk",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 17,
+      "rules": 4,
+      "evidence": {
+        "reviewedAt": "2026-12-12T13:58:06.878544+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "070d2a48187ee526798f0a2d0f0df5a49019cfadf9a88fa20c2f69bdc7d63df6",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all17 paragraphs/title/caption/emptyheading in three bounded outputs. Four narrow corrections ওঠা-নামা/ওঠানামা/জড়ো/তাদের. Preserve validcausativeউঠানো/উঠাতেও and perfectউঠেছেন. Preserve all eyewitness anecdotes/quotations, namesincludingআইয়ুবুররহমান, historical legal/policing/criminal/medicalassertions and chronology; Mondaywritingcontext not conflictingSundaypublicationproof. Keepযুক্তিকরে potentialconspireusage, oldঅকুস্থল/বালকসুলভ, all intake/bio/email. OriginalURL/authorNote absent; fresh exacttitle/byline query unrelated, independentidentity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T13:58:07.496Z"
+      },
+      "unresolved": []
+    },
+    {
+      "number": 446,
+      "slug": "2018-07-29-sngbad-er-bys-bchhr",
+      "status": "needs-owner-confirmation",
+      "paragraphsRead": 16,
+      "rules": 3,
+      "evidence": {
+        "reviewedAt": "2026-12-12T13:59:02.131252+00:00",
+        "recordedAt": "2026-12-12T13:59:02.317290+00:00",
+        "paragraphsRead": 16,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0ca525c72b3d5609d6d2ad3d02301864feb091bade4e7a43c8650ce2c5a6c0a4",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Actually read all16 paragraphs/title/caption/emptyheading in three bounded outputs. Three narrow vowel/compound corrections নাভিশ্বাসওঠে/সত্যাসত্য/ওঠার. Two wording ambiguities asked owner, wholeparagraphs11/13 retained and fullcompletioncount excluded. Preserve all historical press-history/legal/political/economic statements and counts, quotedcomments/names/title67vsentry68 and dates unaltered. Oldহেনস্থা/লিখা/যুৎসই variants; all intake/bio/email retained. Source absent, fresh titlefragment/bylinequery unrelated;28JulyFacebookshare/29Julycaption not independent primary onlinedate. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "unresolved": [
+        "Paragraph11 নাগরিকদের মতো, ক্ষোভ, দুঃখ প্রকাশের: asked owner whether মত (opinion) intended; original preserved.",
+        "Paragraph13 আর্থিক দীনতা কেটে উঠার আশায়: asked owner whether কাটিয়ে ওঠার intended; original preserved."
+      ]
+    },
+    {
+      "number": 447,
+      "slug": "2018-07-22-bangladesh-machhe-sbyngmbhr",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 17,
+      "rules": 2,
+      "evidence": {
+        "reviewedAt": "2026-12-12T13:59:51.574290+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "bc013b2a26245e05e576fd37258753713e1f05e455255aaaa59df53dad5c0078",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all17 paragraphs/title/caption/emptyheading in three bounded outputs. Two narrow spelling corrections পাওয়ার/ওঠা. Preserve all production/rank/exports/award/demographic/nutrition/environment claims and figures as historicaltext; no factual correction. Keep species/regional namesশৈল/বাইন/বাইম/মেনি/তেলেটাকি/লইট্যা/ছুরি and oldদেশী/চাষী/ধানী/কর্পোরেশন; titleস্বয়ম্ভর unchanged. Preserve paragraph11 repeatednear-identicalsentence as authorstructure, not unauthorized removal. Directquote/intake/bio/email retained. OriginalURL/authorNote absent; fresh exacttitle/byline query noresults, independentprimaryidentity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T13:59:52.273Z"
+      },
+      "unresolved": []
+    },
+    {
+      "number": 448,
+      "slug": "2018-07-15-grihkrmira-youndasi-ny",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 15,
+      "rules": 6,
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:00:49.379387+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "1ed7963a325622081ce59196b671493579a5f26464b0d1029da197cb4637a2be",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all15 paragraphs/title/caption/emptyheading in three bounded outputs. Six narrow rules sevenoccurrences: adjectiveসমর্থ twice, nominativeবোন, উদ্দেশ্যে/পারার/আর্তনাদের suffixes and finiteওঠে. Preserve all survivorquoted dialect কামের/করমু/খামু/কইরা, names, historic social/religious/legal/migration claims and figures and authorrecommendations without currentfact/legaladviceupdates. Keep oldঅনবচ্ছিন্ন/ফিলিপিন্স/হেনস্থা/দুঃসহনীয়/কর্পোরেশন, all intake/bio/email. OriginalpublisherURL/authorNote absent; fresh exacttitle/byline query noresults, independentidentity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:00:50.042Z"
+      },
+      "unresolved": []
+    }
+  ],
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 381,
+    "corrected": 330,
+    "reviewedParagraphs": 3732,
+    "remaining": 119,
+    "tracks": {
+      "identity": {
+        "verified": 103,
+        "remaining": 397
+      },
+      "datesAndProvenance": {
+        "verified": 97,
+        "remaining": 403
+      },
+      "sourceAvailability": {
+        "verified": 387,
+        "remaining": 113
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 16,
+    "complete": false
+  },
+  "completionGate": {
+    "passed": false,
+    "reason": "Audit has required work remaining; strict gate retained."
+  },
+  "limitations": [
+    "Full audit remains active and incomplete.",
+    "Column446 paragraphs11/13 ambiguities await ownerconfirmation; both fullparagraphs unchanged and completecount excluded.",
+    "Independent primaryidentity/date verification pending where originalpublisherpages absent; thisbatch exacttitle/bylinequeries yielded no matchingprimarypage.",
+    "Historical factual/legal/religious/political claims and quotedtestimony preserved; no informational rewriting or currentguidance.",
+    "16 provenance issues and additional ownerdependent editorial questions remain open.",
+    "SearchConsole indexing and fieldCoreWebVitals not certified."
+  ]
+}
