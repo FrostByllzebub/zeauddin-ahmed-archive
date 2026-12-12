@@ -1,0 +1,133 @@
+{
+  "version": 212,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2021-11-28-khela-bnam-rajniti": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বাংলাদেশী হয়ে বাংলাদেশের",
+        "after": "বাংলাদেশি হয়ে বাংলাদেশের",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "খেলার প্রতি খুব বেশী অনুরক্ত",
+        "after": "খেলার প্রতি খুব বেশি অনুরক্ত",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "প্রতিশোধস্পৃহা জেগে উঠে",
+        "after": "প্রতিশোধস্পৃহা জেগে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "হয়ে উঠে",
+        "after": "হয়ে ওঠে",
+        "occurrences": 2,
+        "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "অস্ট্রেলিয়ায় বাংলাদেশী অভিবাসীরা",
+        "after": "অস্ট্রেলিয়ায় বাংলাদেশি অভিবাসীরা",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+      }
+    ],
+    "2021-11-25-shahrukh-khaner-putrer-madkaskti": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "২০২১: সাম্প্রতিক দেশকালে",
+        "after": "২০২১; সাম্প্রতিক দেশকালে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "আদালতে দাবী করেন যে",
+        "after": "আদালতে দাবি করেন যে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "ফারাক অনেক বেশী",
+        "after": "ফারাক অনেক বেশি",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "আরও বেশী অপরাধে",
+        "after": "আরও বেশি অপরাধে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "মাদকের প্রতি আগ্রহ বেশী",
+        "after": "মাদকের প্রতি আগ্রহ বেশি",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+      }
+    ]
+  },
+  "correctedOccurrences": 11,
+  "verifiedFullLiveParagraphs": 9,
+  "liveSeoEvidence": "live-checkpoint-212.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 226,
+    "corrected": 182,
+    "reviewedParagraphs": 1930,
+    "remaining": 274,
+    "tracks": {
+      "identity": {
+        "verified": 95,
+        "remaining": 405
+      },
+      "datesAndProvenance": {
+        "verified": 93,
+        "remaining": 407
+      },
+      "sourceAvailability": {
+        "verified": 206,
+        "remaining": 294
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 5,
+    "complete": false
+  },
+  "sourceCommit": "081109fed4eebdd97f97d6a4b2f6b7fdb41c75b5",
+  "githubCommit": "9bd414889f6003efeb8dda8ee754c55925e30534",
+  "deploymentId": "appgdep_6b1cfe35e45081918aecf48ba17414f1",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "e527b4c0cda222f4ea58975b205d55606bd2a4bc0fc92f10d55e5da5fd236886",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T07:57:06.211298+00:00",
+  "githubValidation": {
+    "runId": 48949478711,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images, exact catalog revision, security headers, Bengali search, feed and anonymous private endpoint denial passed. Ten guarded rules / eleven occurrences verified in nine complete live paragraphs; old paragraphs absent. Boundary whitespace trimming only.",
+  "validationHistory": "Full 66-test build and production gates passed with terminal exit 0. Single deployment succeeded. Exact source/live revision and all nine changed paragraphs matched. All 500 live SEO pages passed, no sitemap omissions. Smoke terminal exit0 and exact GitHub code-head CI success.",
+  "provenance": "Column266 fully read fifteen stored paragraphs, title/caption/headings: two বাংলাদেশি, one বেশি and three finite present ওঠে. Preserve converb উঠে, all quoted slogans and poet verse, personal/place names, older বাঙ্গালী শ্লোগান স্ট্যাণ্ড, all historical/legal/political/sport assertions and numerical claims; original caption/closing retained. Column267 fully read thirteen stored paragraphs: five unambiguous corrections including caption punctuation, দাবি and three বেশি. Narrow contexts preserve প্রতিবেশীরা. Keep all locations, personal names, quotes, medical/legal/criminal/historical/political claims, dates and figures. আগুনে জ্বালিয়ে remains owner-dependent, original retained; partial review not counted complete. Original newspaper URLs absent and fresh searches did not recover matching source pages. Source availability206; identity95/date93. Five unresolved provenance issues and separate owner wording questions remain; full audit incomplete.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
