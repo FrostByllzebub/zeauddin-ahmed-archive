@@ -1,19 +1,28 @@
 import type {ArchiveArticle} from './articles';
 import evidence from '../reports/catalog-quality-2026-12/archived-publisher-verification-050.json' with {type: 'json'};
+import fatwaEvidence from '../reports/catalog-quality-2026-12/archived-publisher-verification-051.json' with {type: 'json'};
+import executionEvidence from '../reports/catalog-quality-2026-12/archived-publisher-verification-052.json' with {type: 'json'};
+
+const recoveries = [
+  {slug: '2018-01-01-kmiuniti-pulishing', title: 'কমিউনিটি পুলিশিং', date: '2018-01-21', label: '২১ জানুয়ারি ২০১৮', sourceDay: '২১ জানুয়ারী ২০১৮', paragraph: 14, manuscript: 'ঢাকা, রবিবার, ২১ জানুয়ারী ২০১৮', evidence},
+  {slug: '2018-01-01-ftoyabajir-yupkashthe-bli', title: 'ফতোয়াবাজির যূপকাষ্ঠে বলি', date: '2018-01-07', label: '৭ জানুয়ারি ২০১৮', sourceDay: '০৭ জানুয়ারী ২০১৮', paragraph: 0, manuscript: 'আজ (রবিবার, ০৭ জানুয়ারী ২০১৮) দৈনিক সংবাদের উপসম্পাদকীয় বিভাগে প্রকাশিত আমার কলাম।', evidence: fatwaEvidence},
+  {slug: '2018-01-01-shirchchhede-jllader-abhab', title: 'শিরচ্ছেদে জল্লাদের অভাব', date: '2018-01-28', label: '২৮ জানুয়ারি ২০১৮', sourceDay: '২৮ জানুয়ারী ২০১৮', paragraph: 17, manuscript: 'ঢাকা, রবিবার, ২৮ জানুয়ারী ২০১৮', evidence: executionEvidence},
+];
 
 // Preserve the frozen manuscript and stable URL. The article-visible publisher
-// day agrees with the supplied manuscript footer; capture time is not a date.
+// day agrees with the supplied manuscript; capture time is not a date.
 export function applyRecoveredPublicationDate(article: ArchiveArticle): ArchiveArticle {
-  if (article.slug !== '2018-01-01-kmiuniti-pulishing') return article;
-  if (article.title !== 'কমিউনিটি পুলিশিং' || article.author !== 'জিয়াউদ্দীন আহমেদ' ||
+  const recovery = recoveries.find(entry => entry.slug === article.slug);
+  if (!recovery) return article;
+  if (article.title !== recovery.title || article.author !== 'জিয়াউদ্দীন আহমেদ' ||
       article.publication !== 'সংবাদ' || article.publishedAt !== '2018-01-01' ||
       article.publishedDateLabel !== '২০১৮ (তারিখ অনির্দিষ্ট)') {
     throw Error('Recovered publication date source drift: ' + article.slug);
   }
-  if (evidence.slug !== article.slug || evidence.publicationDate !== '2018-01-21' ||
-      !evidence.publisherDateLabel.includes('২১ জানুয়ারী ২০১৮') ||
-      article.body.at(-1)?.paragraphs.at(-1) !== 'ঢাকা, রবিবার, ২১ জানুয়ারী ২০১৮') {
+  if (recovery.evidence.slug !== article.slug || recovery.evidence.publicationDate !== recovery.date ||
+      !recovery.evidence.publisherDateLabel.includes(recovery.sourceDay) ||
+      article.body.flatMap(section => section.paragraphs)[recovery.paragraph] !== recovery.manuscript) {
     throw Error('Recovered publication date evidence drift: ' + article.slug);
   }
-  return {...article, publishedAt: '2018-01-21', publishedDateLabel: '২১ জানুয়ারি ২০১৮'};
+  return {...article, publishedAt: recovery.date, publishedDateLabel: recovery.label};
 }

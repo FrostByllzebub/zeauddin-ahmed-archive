@@ -32,11 +32,16 @@ test('all catalog dates omit edition annotations and preserve genuinely unknown 
   for (const a of articles) assert(!/অনলাইনে|মুদ্রিত সংস্করণ|Facebook post identifies/.test(a.publishedDateLabel), a.slug);
   for (const slug of dateReview.unspecified) {
     const a = articles.find(a => a.slug === slug)!;
-    if (slug === '2018-01-01-kmiuniti-pulishing') {
+    const recovered: Record<string, [string, string]> = {
+      '2018-01-01-kmiuniti-pulishing': ['2018-01-21', '২১ জানুয়ারি ২০১৮'],
+      '2018-01-01-ftoyabajir-yupkashthe-bli': ['2018-01-07', '৭ জানুয়ারি ২০১৮'],
+      '2018-01-01-shirchchhede-jllader-abhab': ['2018-01-28', '২৮ জানুয়ারি ২০১৮'],
+    };
+    if (recovered[slug]) {
       // Primary publisher evidence and the manuscript footer now resolve this
       // historical unknown; the frozen audit still records the earlier state.
-      assert.equal(a.publishedAt, '2018-01-21');
-      assert.equal(a.publishedDateLabel, '২১ জানুয়ারি ২০১৮');
+      assert.equal(a.publishedAt, recovered[slug][0]);
+      assert.equal(a.publishedDateLabel, recovered[slug][1]);
     } else assert(a.publishedDateLabel.includes('তারিখ অনির্দিষ্ট'), slug);
   }
   for (const change of dateReview.changes) {

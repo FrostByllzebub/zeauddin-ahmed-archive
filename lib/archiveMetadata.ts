@@ -3286,8 +3286,8 @@ export const archiveMetadata = [
     "slug": "2018-01-01-ftoyabajir-yupkashthe-bli",
     "title": "ফতোয়াবাজির যূপকাষ্ঠে বলি",
     "publication": "সংবাদ",
-    "publishedAt": "2018-01-01",
-    "publishedDateLabel": "২০১৮ (তারিখ অনির্দিষ্ট)"
+    "publishedAt": "2018-01-07",
+    "publishedDateLabel": "৭ জানুয়ারি ২০১৮"
   },
   {
     "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
@@ -3321,8 +3321,8 @@ export const archiveMetadata = [
     "slug": "2018-01-01-shirchchhede-jllader-abhab",
     "title": "শিরচ্ছেদে জল্লাদের অভাব",
     "publication": "সংবাদ",
-    "publishedAt": "2018-01-01",
-    "publishedDateLabel": "২০১৮ (তারিখ অনির্দিষ্ট)"
+    "publishedAt": "2018-01-28",
+    "publishedDateLabel": "২৮ জানুয়ারি ২০১৮"
   },
   {
     "slug": "2017-12-31-nobel-puroshkar",

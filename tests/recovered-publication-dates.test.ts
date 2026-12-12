@@ -4,23 +4,31 @@ import {articles, catalogSourceRecords} from '../lib/articles';
 import {applyRecoveredPublicationDate} from '../lib/recovered-publication-dates';
 import {exactPublicationDate} from '../lib/publication-dates';
 
-const slug = '2018-01-01-kmiuniti-pulishing';
-test('primary publisher day resolves year-only precision without changing manuscript or URL', () => {
+const cases = [
+  {slug: '2018-01-01-kmiuniti-pulishing', date: '2018-01-21', label: '২১ জানুয়ারি ২০১৮'},
+  {slug: '2018-01-01-ftoyabajir-yupkashthe-bli', date: '2018-01-07', label: '৭ জানুয়ারি ২০১৮'},
+  {slug: '2018-01-01-shirchchhede-jllader-abhab', date: '2018-01-28', label: '২৮ জানুয়ারি ২০১৮'},
+];
+for (const {slug, date, label} of cases) {
+test('primary publisher day preserves manuscript and URL: ' + slug, () => {
   const source = catalogSourceRecords.find(a => a.slug === slug)!;
   const frozen = structuredClone(source);
   const actual = applyRecoveredPublicationDate(source);
-  assert.deepEqual(actual, {...source, publishedAt: '2018-01-21', publishedDateLabel: '২১ জানুয়ারি ২০১৮'});
+  assert.deepEqual(actual, {...source, publishedAt: date, publishedDateLabel: label});
   assert.deepEqual(articles.find(a => a.slug === slug), actual);
   assert.deepEqual(source, frozen);
   assert.equal(exactPublicationDate(source), undefined);
-  assert.equal(exactPublicationDate(actual), '2018-01-21');
+  assert.equal(exactPublicationDate(actual), date);
 });
 
-test('recovered day rejects conflicting identity, precision and manuscript evidence', () => {
+test('recovered day rejects conflicting identity and manuscript: ' + slug, () => {
   const source = catalogSourceRecords.find(a => a.slug === slug)!;
   for (const field of ['title', 'author', 'publication', 'publishedAt', 'publishedDateLabel'] as const) {
     assert.throws(() => applyRecoveredPublicationDate({...source, [field]: 'unverified'}), /source drift/);
   }
   assert.throws(() => applyRecoveredPublicationDate({...source, body: []}), /evidence drift/);
-  for (const a of catalogSourceRecords.filter(a => a.slug !== slug)) assert.equal(applyRecoveredPublicationDate(a), a);
+});
+}
+test('articles without recovered dates retain their original precision', () => {
+  for (const a of catalogSourceRecords.filter(a => !cases.some(c => c.slug === a.slug))) assert.equal(applyRecoveredPublicationDate(a), a);
 });
