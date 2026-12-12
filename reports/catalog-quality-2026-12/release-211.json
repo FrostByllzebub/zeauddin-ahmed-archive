@@ -1,0 +1,147 @@
+{
+  "version": 211,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2021-12-12-haf-bhada-o-nirapd-sdk": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "ছাত্রদের দাবী শুধু",
+        "after": "ছাত্রদের দাবি শুধু",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "হাফ ভাড়ার দাবী ধীরে",
+        "after": "হাফ ভাড়ার দাবি ধীরে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "ছাত্র-ছাত্রীদের চেয়ে অনেক বেশী",
+        "after": "ছাত্র-ছাত্রীদের চেয়ে অনেক বেশি",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "এত ভয়ঙ্কর হয়ে উঠে যে",
+        "after": "এত ভয়ঙ্কর হয়ে ওঠে যে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "কারো দাবিই কর্তৃপক্ষের কানে উঠে না",
+        "after": "কারো দাবিই কর্তৃপক্ষের কানে ওঠে না",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "ছাত্র-ছাত্রীর সংখ্যা খুব বেশী নয়",
+        "after": "ছাত্র-ছাত্রীর সংখ্যা খুব বেশি নয়",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+      }
+    ],
+    "2021-12-05-khaleda-jiyar-bideshe-chiki-sa": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "চিকিৎসা করার দাবী জানিয়ে",
+        "after": "চিকিৎসা করার দাবি জানিয়ে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "এক নম্বর আসামী হবেন",
+        "after": "এক নম্বর আসামি হবেন",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "বেশীরভাগ ক্ষেত্রে লিভার",
+        "after": "বেশিরভাগ ক্ষেত্রে লিভার",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "নিয়ন্ত্রিত জীবনযাপন বেশী জরুরি",
+        "after": "নিয়ন্ত্রিত জীবনযাপন বেশি জরুরি",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "বারবার দাবী করছে",
+        "after": "বারবার দাবি করছে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "বিদেশে পাঠানোর দাবী করা হচ্ছে",
+        "after": "বিদেশে পাঠানোর দাবি করা হচ্ছে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+      }
+    ]
+  },
+  "correctedOccurrences": 12,
+  "verifiedFullLiveParagraphs": 8,
+  "liveSeoEvidence": "live-checkpoint-211.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 225,
+    "corrected": 181,
+    "reviewedParagraphs": 1915,
+    "remaining": 275,
+    "tracks": {
+      "identity": {
+        "verified": 95,
+        "remaining": 405
+      },
+      "datesAndProvenance": {
+        "verified": 93,
+        "remaining": 407
+      },
+      "sourceAvailability": {
+        "verified": 204,
+        "remaining": 296
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 5,
+    "complete": false
+  },
+  "sourceCommit": "110b2f732286fbd495f4e859dda3a3f92472e7ae",
+  "githubCommit": "21a22613f4e61c4b82b5fbd90f1c78b022bf040f",
+  "deploymentId": "appgdep_6b1cfcff28288191b3af2b613dfcac5c",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "368dd4f944ccd08172918cf7acb114073390d19c6eeb7605d92f57f11463bb2d",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T07:51:52.670383+00:00",
+  "githubValidation": {
+    "runId": 48949013078,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images, catalog revision, security headers, Bengali search, feed and anonymous private endpoint denial passed. Twelve narrow corrections verified in eight complete live paragraphs; original paragraphs absent. Only paragraph-boundary whitespace trimmed.",
+  "validationHistory": "Full 66-test production build passed with terminal exit 0. Single deployment succeeded. Exact source/live revision and eight changed paragraphs matched. All 500 live SEO pages passed with zero technical failures and complete sitemap. Smoke terminal exit 0, exact GitHub code-head CI success.",
+  "provenance": "Columns264 and265 fully read thirteen and fourteen stored paragraphs including titles, captions, headings and manuscript intro/outro. Six corrections each. Column264: two দাবি, two বেশি and two finite present ওঠে. Government accessible dictionary lists গাড়ি/গাড়ী and দরুদ/দরূদ; these older source forms retained, along with older টেণ্ডার কণ্ডাক্টর ধর্ণা টিকেট. Preserve named people, quotations, all transport/legal/historical/economic assertions and figures. Column265: three দাবি, আসামি, বেশিরভাগ and বেশি. All medical/legal/political/historical assertions and numerical claims untouched; proofreading is not factual verification or endorsement. Both original URLs absent; fresh title/author searches did not recover matching publisher pages; manuscript captions and historical Facebook notes alone are not fresh identity/date proof. Source availability documented with unknowns, now204; identity95/date93 remain pending for other records. Five unresolved provenance issues; full audit incomplete.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
