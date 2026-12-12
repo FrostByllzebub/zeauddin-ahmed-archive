@@ -28833,17 +28833,125 @@
       "paragraphCount": 13,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "51653dd62091056385c609d673d9dd7fc5f8e0d527908af6dc499fcb8c19fcee"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "1b683a60b64fb12272a96d25c62041c33065e466260bdb8a96de725b4ae8e2ff"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "739b7e1e5938e1424ca97895c12ced5717914ec6211eeff1d9dc1b36caa863b7"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "f35e9b898aa463e15b8667f8c5b3802e80638faef4950fa2ea05d319c9bdc3f8"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "162582a5ee1f80af9c9ff48f936e67bd254b5cd6515a0790b6abc83cf2d2c675"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "cfe44803a1e129a135f73188df5e3e18a5e368cbb9e869171c16dbfe8a7e5f27"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "9711222ba448eeb3c5a36448e4dcea1187e4307485ea1ff6fcd6a40fbbdea505"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "8bcba33967f23730ff955937e127ede3e757450e5d5343afa7a6a12e1f611f80"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "07ca4be44563e2ca44a84c943c328af90644c95bdc84ceb5fc847bb164c53055"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "f202eb245270254517edb98354e90023a7725e634dbe9bf96cfea6e38eb18939"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "f735467b77f661babef72f05be4698415e4ce044ab2c95403fc01082358f22f4"
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "sha256": "a77aa943eef3ca26a7eef45ef62cda8732b1a204a961bcdc496b86b6b5d7eb2b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "নাম ও পদবী উল্লেখ",
+          "after": "নাম ও পদবি উল্লেখ",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or duplicated consonant in narrow context; preserve names, quotations, author meaning and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "আমলে আরও বেশী দুর্নীতি",
+          "after": "আমলে আরও বেশি দুর্নীতি",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or duplicated consonant in narrow context; preserve names, quotations, author meaning and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "মালয়েশীয়ায় নির্দিষ্ট",
+          "after": "মালয়েশিয়ায় নির্দিষ্ট",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or duplicated consonant in narrow context; preserve names, quotations, author meaning and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "অবৈধ আয়ের বেশীরভাগ",
+          "after": "অবৈধ আয়ের বেশিরভাগ",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or duplicated consonant in narrow context; preserve names, quotations, author meaning and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "তাদের বেশীরভাগ আওয়ামী",
+          "after": "তাদের বেশিরভাগ আওয়ামী",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or duplicated consonant in narrow context; preserve names, quotations, author meaning and factual claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T08:23:33.528541+00:00",
+        "notes": "Original URL empty; fresh exact-title/author search unrelated. Internal manuscript and historical Facebook note alone are not new independent publisher identity/date proof; primary date unchanged."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T08:23:34.033Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "1b683a60b64fb12272a96d25c62041c33065e466260bdb8a96de725b4ae8e2ff",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all thirteen stored paragraphs, title, caption and headings in four bounded outputs. Five narrow spelling corrections: পদবি বেশি মালয়েশিয়ায় and two বেশিরভাগ. Preserve all eleven named journalist identities, organization names, quotes, legal/economic/historical/political/social assertions, dates and numeric claims; do not add missing Financial to the named intelligence organization based on facts outside proofreading scope. Preserve older সেকেণ্ড বীমা সম্বলিত চাহিদামত and source intro/outro. No factual adjudication. Original publisher URL absent; exact-title/author query unrelated, no fresh identity/date proof."
+        ]
       }
     },
     {
@@ -28855,17 +28963,126 @@
       "paragraphCount": 12,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "28dd75021a8ba86bb28c57d50c8dec8be194723c47daec0e8d00e22674f1cbd1"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "30f39d6b05954bba7270cae423702de1938656d021b9b3f7756a2824f1893b42"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "9ec671c5bbc27ab89e4b3004b44fb9ab0672bf33ca3af457ab25aa2a60652e9d"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "341c0907ecefd10a4461ed5c5a87f5713b30fd82300ff6309d6535cb44138853"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "334949e778cc6445297b453a9f234078d703521d3a97ae7a443ce51e7972e7e8"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "0b64441fe354a09a1c7c7388b4a9e712c29ef49563ca465588fee8cd1ffab8f6"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "4b5c903aaada40a2ddaddb5481ce3cfb9324785050b8219d76ff17d642fe5e6f"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "abf21c7cc4d3afa4d9f619b0f78fc69b0bc07c4e4523009f8131a192d43596a1"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "f202eb245270254517edb98354e90023a7725e634dbe9bf96cfea6e38eb18939"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "f735467b77f661babef72f05be4698415e4ce044ab2c95403fc01082358f22f4"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "a77aa943eef3ca26a7eef45ef62cda8732b1a204a961bcdc496b86b6b5d7eb2b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "আমিরাতের বাংলাদেশী প্রবাসীরা",
+          "after": "আমিরাতের বাংলাদেশি প্রবাসীরা",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or duplicated consonant in narrow context; preserve names, quotations, author meaning and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "জন্য দাবী করে প্রবাসীদের",
+          "after": "জন্য দাবি করে প্রবাসীদের",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or duplicated consonant in narrow context; preserve names, quotations, author meaning and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "তাদের স্স্ট্যান্ডার্ড অপারেশন",
+          "after": "তাদের স্ট্যান্ডার্ড অপারেশন",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or duplicated consonant in narrow context; preserve names, quotations, author meaning and factual claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T08:23:33.528541+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/45673/",
+        "finalUrl": "https://sangbad.net/opinion/post-editorial/45673/",
+        "title": "মতামত | সংবাদ",
+        "articleContentVerified": false,
+        "notes": "Fresh publisher URL opens the generic মতামত opinion index, not this article. Exact-title/author search empty. Public asset-name search found no matching slug or URL; the reference library has not been exhaustively searched for this article. HTTP success and the historical publisher-date note are not newly verified identity/date evidence."
+      },
+      "provenanceIssues": [
+        {
+          "field": "publishedAt",
+          "status": "unresolved",
+          "owner": "archive owner / editorial maintainer",
+          "issue": "Catalog shows 26 September 2021. Historical authorNote records Sangbad online date 25 September and Facebook/print 26 September, but present publisher URL is a generic opinion index, so legacy assertion cannot be independently reverified today.",
+          "action": "Owner asked to confirm 25 September online and 26 September print with article link. Preserve catalog date, slug and frozen source until confirmation or independent primary evidence.",
+          "evidence": {
+            "checkedAt": "2026-12-12T08:23:33.528541+00:00",
+            "catalogDate": "2021-09-26",
+            "possibleOnlineDate": "2021-09-25",
+            "scope": "Read all 12 current manuscript paragraphs and historical source note; fresh publisher request redirected to a generic opinion page, exact-title query empty. No current source content/date proof."
+          }
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T08:23:34.511Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "30f39d6b05954bba7270cae423702de1938656d021b9b3f7756a2824f1893b42",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all twelve stored paragraphs, title, caption and headings in four bounded outputs. Three narrow spelling corrections: বাংলাদেশি দাবি and duplicated স্ removal in স্ট্যান্ডার্ড. Preserve owner-approved brother name মহিউদ্দিন আহমেদ, other people/place/institution names, direct quotations, older বাঙ্গালী বৃটেন লণ্ডন যোগান অধিদফতর and all medical/travel/legal/economic/historical/political claims, figures, dates and costs. Keep redundant করোনা টেস্ট পরীক্ষা and variations of technical procedure labels without content rewriting; no factual adjudication. Supplied caption/closing preserved. Original publisher URL now redirects to generic মতামত index; search empty, no matching public asset name found (reference library not exhaustively searched). Historical note says online 25 September versus primary 26 September, unresolved provenance issue and owner question recorded; text review complete but date/identity tracks remain pending. Date and slug unchanged."
+        ]
       }
     },
     {
