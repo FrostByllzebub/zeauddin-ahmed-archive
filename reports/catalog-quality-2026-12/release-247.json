@@ -1,0 +1,535 @@
+{
+  "version": 247,
+  "verifiedAt": "2026-12-12T14:14:46.882806+00:00",
+  "sourceCommit": "92304449e205009819b087224a4c8a86f1159796",
+  "githubCommit": "f2d4fce7efdda402848dd0a46493f5f0c716af63",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_2840dbdbc74481919c3d7d9127913368",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000e5e081f5bc267eb55b4d6bc1",
+    "content_hash": "sha256:0d652383e3f6855ab3a58bc913293da3709fcecf1c2585c298485117bd4d3d03",
+    "size_bytes": 177141760,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d56855d7081919fd72a2a0ea8323d",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_2840dbdbc74481919c3d7d9127913368",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T14:13:38.835961+00:00"
+  },
+  "archiveHashScope": "Normalized native TAR returned by save_site_version; separate local gzip hash below.",
+  "localGzipSha256": "bc110fb483da6e5d6fa8f7075351d567dde3af468602eec72ad42a6bf2492a9a",
+  "localGzipBytes": 129089421,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48984060435,
+    "status": "completed",
+    "conclusion": "success",
+    "headSha": "f2d4fce7efdda402848dd0a46493f5f0c716af63"
+  },
+  "exactLiveVerification": {
+    "verifiedAt": "2026-12-12T14:13:55.257868+00:00",
+    "revision": "7e1d40b1e5418ef0d156946bc12408518cafa4908a5cfe55778e770b39caa984",
+    "paragraphs": [
+      {
+        "slug": "2018-07-01-hyakarder-rajtb",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-07-01-hyakarder-rajtb",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2018-07-01-hyakarder-rajtb",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-06-24-soudi-narider-ekti-bijy",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2018-06-19-bangladesher-prmila-kheloyad",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2018-06-19-bangladesher-prmila-kheloyad",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2018-06-19-bangladesher-prmila-kheloyad",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-06-19-bangladesher-prmila-kheloyad",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2018-06-10-mrnnesha-iyaba",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2018-06-03-ma-der-grbhdharn",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-06-03-ma-der-grbhdharn",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2018-06-03-ma-der-grbhdharn",
+        "field": "body.0.paragraphs.8"
+      }
+    ],
+    "count": 12,
+    "rules": 14,
+    "occurrences": 14,
+    "exactLiveEdits": {
+      "2018-07-08-ekjn-smart-krmodyogi-meyr": [],
+      "2018-07-01-hyakarder-rajtb": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "ব্যাংক অব নিউইয়র্কের রক্ষিত",
+          "after": "ব্যাংক অব নিউইয়র্কে রক্ষিত",
+          "occurrences": 1,
+          "reason": "Correct grammatical case suffix only; preserve historic factual claims and institutional names."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "বিষয়টি সত্যাসত্য উদঘাটনের",
+          "after": "বিষয়টির সত্যাসত্য উদঘাটনের",
+          "occurrences": 1,
+          "reason": "Correct grammatical case suffix only; preserve historic factual claims and institutional names."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "উত্তর কোরিয়ার নেতৃত্বের হত্যা করার",
+          "after": "উত্তর কোরিয়ার নেতৃত্বকে হত্যা করার",
+          "occurrences": 1,
+          "reason": "Correct grammatical case suffix only; preserve historic factual claims and institutional names."
+        }
+      ],
+      "2018-06-24-soudi-narider-ekti-bijy": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "কোন রেস্তোরাঁর সৌদি নারীরা খেতে",
+          "after": "কোন রেস্তোরাঁয় সৌদি নারীরা খেতে",
+          "occurrences": 1,
+          "reason": "Correct locative case ending only; preserve historical statement."
+        }
+      ],
+      "2018-06-19-bangladesher-prmila-kheloyad": [
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "চাকরি পাওয়ায় প্রত্যাশায়",
+          "after": "চাকরি পাওয়ার প্রত্যাশায়",
+          "occurrences": 1,
+          "reason": "Correct typographic case ending or finite verb vowel only; preserve dates, athlete names, historical claims and quoted words."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "সম্ভব হয়ে উঠে না।",
+          "after": "সম্ভব হয়ে ওঠে না।",
+          "occurrences": 1,
+          "reason": "Correct typographic case ending or finite verb vowel only; preserve dates, athlete names, historical claims and quoted words."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "কিশোরীদের হঠাৎ আবির্ভাব ফুটবল খেলায়",
+          "after": "কিশোরীদের হঠাৎ আবির্ভাবে ফুটবল খেলায়",
+          "occurrences": 1,
+          "reason": "Correct typographic case ending or finite verb vowel only; preserve dates, athlete names, historical claims and quoted words."
+        },
+        {
+          "field": "body.0.paragraphs.13",
+          "before": "সমঅধিকারে নিশ্চয়তা বিধান",
+          "after": "সমঅধিকারের নিশ্চয়তা বিধান",
+          "occurrences": 1,
+          "reason": "Correct typographic case ending or finite verb vowel only; preserve dates, athlete names, historical claims and quoted words."
+        }
+      ],
+      "2018-06-10-mrnnesha-iyaba": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "সব সময় সহজ হয়ে উঠে না।",
+          "after": "সব সময় সহজ হয়ে ওঠে না।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel only; preserve historical claims and quotations."
+        }
+      ],
+      "2018-06-03-ma-der-grbhdharn": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "কোন কোন ক্ষেতে মেয়েদের",
+          "after": "কোন কোন ক্ষেত্রে মেয়েদের",
+          "occurrences": 1,
+          "reason": "Correct missing consonant/case suffix or finite verb vowel only; preserve historical claims and quoted words."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "সম্মান জানানোর মহৎ উদ্দেশ্য তাদের",
+          "after": "সম্মান জানানোর মহৎ উদ্দেশ্যে তাদের",
+          "occurrences": 1,
+          "reason": "Correct missing consonant/case suffix or finite verb vowel only; preserve historical claims and quoted words."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "চিত্র মনে ভেসে উঠে।",
+          "after": "চিত্র মনে ভেসে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct missing consonant/case suffix or finite verb vowel only; preserve historical claims and quoted words."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "আদিমতায় ভরে উঠে তখন",
+          "after": "আদিমতায় ভরে ওঠে তখন",
+          "occurrences": 1,
+          "reason": "Correct missing consonant/case suffix or finite verb vowel only; preserve historical claims and quoted words."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "তাগিদ আছে সুস্থ নারীদের ঘরে আবদ্ধ রাখা।",
+          "after": "তাগিদ আছে সুস্থ নারীদের ঘরে আবদ্ধ রাখার।",
+          "occurrences": 1,
+          "reason": "Correct missing consonant/case suffix or finite verb vowel only; preserve historical claims and quoted words."
+        }
+      ]
+    }
+  },
+  "preservedTextVerification": {
+    "verifiedAt": "2026-12-12T14:13:54.812052+00:00",
+    "unchangedParagraphs": [
+      {
+        "slug": "2018-07-08-ekjn-smart-krmodyogi-meyr",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2018-07-08-ekjn-smart-krmodyogi-meyr",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2018-07-08-ekjn-smart-krmodyogi-meyr",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2018-07-08-ekjn-smart-krmodyogi-meyr",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2018-07-08-ekjn-smart-krmodyogi-meyr",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2018-07-08-ekjn-smart-krmodyogi-meyr",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2018-07-08-ekjn-smart-krmodyogi-meyr",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-07-08-ekjn-smart-krmodyogi-meyr",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-07-08-ekjn-smart-krmodyogi-meyr",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-07-08-ekjn-smart-krmodyogi-meyr",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2018-07-08-ekjn-smart-krmodyogi-meyr",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-07-08-ekjn-smart-krmodyogi-meyr",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-07-08-ekjn-smart-krmodyogi-meyr",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2018-07-08-ekjn-smart-krmodyogi-meyr",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2018-07-08-ekjn-smart-krmodyogi-meyr",
+        "field": "body.0.paragraphs.14"
+      },
+      {
+        "slug": "2018-07-01-hyakarder-rajtb",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-07-01-hyakarder-rajtb",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2018-06-24-soudi-narider-ekti-bijy",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2018-06-24-soudi-narider-ekti-bijy",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-06-24-soudi-narider-ekti-bijy",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2018-06-19-bangladesher-prmila-kheloyad",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-06-19-bangladesher-prmila-kheloyad",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-06-10-mrnnesha-iyaba",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-06-10-mrnnesha-iyaba",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-06-10-mrnnesha-iyaba",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-06-10-mrnnesha-iyaba",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2018-06-10-mrnnesha-iyaba",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2018-06-03-ma-der-grbhdharn",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-06-03-ma-der-grbhdharn",
+        "field": "body.0.paragraphs.12"
+      }
+    ],
+    "count": 29
+  },
+  "liveSeoEvidence": {
+    "checkpoint": "live-checkpoint-247.json",
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": []
+  },
+  "smoke": {
+    "passed": true,
+    "scope": "All500 article routes/images, revision agreement, document security headers, Bengali search, feed and anonymous private-endpoint denial."
+  },
+  "articleReviewEvidence": [
+    {
+      "number": 449,
+      "slug": "2018-07-08-ekjn-smart-krmodyogi-meyr",
+      "status": "needs-owner-confirmation",
+      "paragraphsRead": 15,
+      "rules": 0,
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:06:25.035201+00:00",
+        "recordedAt": "2026-12-12T14:06:25.194574+00:00",
+        "paragraphsRead": 15,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "37ef48d394f3a37b55ac622b15cf3ed3dd95ea5f9b4cd5480bdc77affebfd4e0",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Actually read all15 paragraphs/title/caption/emptyheading in three bounded outputs. No unambiguous spelling/punctuation edits. Potentialextraসময় in paragraph5 ownerasked; wholetextunchanged, fullcompletioncount excluded. Preserve all historical political/election/financial/securityclaims, counts/dates/names and privatefamily/professional anecdotes, no factupdates. Keep attested/authorvariantsটাকশাল/কর্পোরেশন/গেইট/ঢুকার/টঙ্গী/টঙ্গি/বেড়িয়ে, incompleteidiomউড়েএসেজুড়ে not rewritten. SourceURL/authorNote absent; fresh exacttitle/bylinequery noresults, primaryidentity/date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "unresolved": [
+        "Paragraph5 মনোনয়ন সময় পাওয়ার প্রত্যাশী: asked owner whether সময় accidentally inserted and should be omitted; original preserved."
+      ]
+    },
+    {
+      "number": 450,
+      "slug": "2018-07-01-hyakarder-rajtb",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 15,
+      "rules": 3,
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:07:34.473593+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "2b34f028d26a77ec6920220ee820b45b7a4cdf6e70a3defbd2d41e0cf1212f1e",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all15 stored paragraphs/title/caption/emptyheading in three bounded shelloutputs; webresult oversized/truncated not claimed fullprimarycomparison. Three narrow case suffix corrections নিউইয়র্কে/বিষয়টির/নেতৃত্বকে. Preserve all historical cyberattack/banking/financial/legal/chronological claims, numbers and sourceattributions; no factcheck/currentguidance. Keep namedMyanmarofficialtransliteration and oldদাবী/নক্সা/ইত্যবসরে/ফিলিপিন্স/একাউন্ট. All intake/bio/email retained. Discovered Channeli2022secondarypublication same title/byline and substantial sharedtext, directHTTP200/title/JSONLDdate verified; not evidence for main2018Sangbaddate. No primary2018URL invented.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:07:35.113Z"
+      },
+      "unresolved": []
+    },
+    {
+      "number": 451,
+      "slug": "2018-06-24-soudi-narider-ekti-bijy",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 16,
+      "rules": 1,
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:08:18.791560+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "2882838580cbb097888afb441c3366becb6e4a1acc31adfed45942ac465461bc",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all16 paragraphs/title/caption/emptyheading in three bounded outputs. One clear locative suffix রেস্তোরাঁয়. Preserve all direct religiousquotes, names/transliterationsincludingশাইমাজাসতানিয়া/বিনবায/বিনবাজ/উসাইমিন/আলফাওজান, international/legal/genderhistoricalclaims, dates and observations; no currentlegal/religiousguidance/factual updates. Keep paragraph11→12 sentence split, authorvariantsমালয়েশীয়ান/উলমা/উলামা/চাচাত and stylisticঅংশগ্রহণনিতে, all intake/bio/email. OriginalURL/authorNote absent; fresh exacttitle/byline query unrelated, independentidentity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:08:19.385Z"
+      },
+      "unresolved": []
+    },
+    {
+      "number": 452,
+      "slug": "2018-06-19-bangladesher-prmila-kheloyad",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 18,
+      "rules": 4,
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:09:06.763032+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "1e95f7de2e34d8aeba44473bd8cd2d212c6f9e37cabbeb27293dffa1fc2df35f",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all18 paragraphs/title/caption/emptyheading in three bounded outputs. Four narrow suffix/vowel corrections পাওয়ার/ওঠে/আবির্ভাবে/সমঅধিকারের. Preserve all historic sporting results, trophies/titles/years/athletenames and constitutional/social/religious/neurological assertions as authored; no factual correction. Keep titleপ্রমীলা, দাড়িয়াবান্ধা officialvariant, oldপড়িতো/এগুনো/গেইমস/রানী/সম্বল/এতদসত্ত্বেও/কর্পোরেশন, intake/byline/bio/email. OriginalURL/authorNote absent; fresh exacttitle/bylinequery unrelated, independentidentity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:09:07.388Z"
+      },
+      "unresolved": []
+    },
+    {
+      "number": 453,
+      "slug": "2018-06-10-mrnnesha-iyaba",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 16,
+      "rules": 1,
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:09:51.609580+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ad4b2918d7ddc5af06be0b8cf9511d02bad087912b654fb87026802e4b468148",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all16 stored paragraphs/title/caption/emptyheading in three bounded outputs. One finiteverb vowel correction ওঠে. Preserve namedindividualsincludingownerconfirmedমহিউদ্দিনআহমেদ and ministerআবদুলমতিন as supplied rather than factualsubstitution. Preserve all historical drug-health/demographic/criminal/policing/legal claims, financialnumbers, contestedextrajudicialopinions and quotations; no factcheck/currentmedical/legaladvice. Preserve দেদারছে as attestedvariant, হিরোইন drugspelling, olderহাজারে/কাহিনী/স্বর্গরাজ্য/ফিলিপিন্স, paragraphs8–10split. All intake/bio/email preserved. OriginalpublisherURL/authorNote absent; fresh exacttitle/byline query no matchingprimarysource, identity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:09:52.173Z"
+      },
+      "unresolved": []
+    },
+    {
+      "number": 454,
+      "slug": "2018-06-03-ma-der-grbhdharn",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 15,
+      "rules": 5,
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:10:39.949640+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "6107f8ae46cfa3113baad98468f63d5253047ca509c71158e94548074e3c939a",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all15 paragraphs/title/caption/emptyheading in three bounded outputs. Five narrow corrections ক্ষেত্রে/উদ্দেশ্যে/ওঠে twice/রাখার. Preserve survivor testimony, historical atrocities/medical/legal/psychological claims and figures, dates, allegations and authorcommentary; no factual updates or current advice. Preserve namesপ্রমীলাপ্যাটেন/এমএহাসান/মাদারতেরেসা, titleapostropheমা’দের, oldমায়ানমার/অত্যাসন্ন/কারাবন্দী, stylisticellipses and strange যুক্তরাষ্ট্রেরজন্যক্ষমাচেয়েছে phrase unchanged, all intake/bio/email. No sourceURL/authorNote; freshtitlevariant/bylinequeries noresults, independentidentity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:10:40.594Z"
+      },
+      "unresolved": []
+    }
+  ],
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 386,
+    "corrected": 335,
+    "reviewedParagraphs": 3812,
+    "remaining": 114,
+    "tracks": {
+      "identity": {
+        "verified": 103,
+        "remaining": 397
+      },
+      "datesAndProvenance": {
+        "verified": 97,
+        "remaining": 403
+      },
+      "sourceAvailability": {
+        "verified": 393,
+        "remaining": 107
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 16,
+    "complete": false
+  },
+  "completionGate": {
+    "passed": false,
+    "reason": "Audit has required work remaining; strict gate retained."
+  },
+  "limitations": [
+    "Full audit remains active and incomplete.",
+    "Column449 paragraph5 possible extraসময় awaits ownerconfirmation, fulltextunchanged and completioncount excluded.",
+    "Column450 newly verified ChanneliOnline2022-02-07secondarypublication, title/byline/directHTTP200/datePublishedconfirmed; sampledsharedtext only, main2018Sangbadidentity/date still independentlyunverified.",
+    "Historical factual/legal/medical/religious/political assertions and quotations preserved; no informationalrewrite/currentguidance.",
+    "16 provenance issues and additional ownerdependent editorial questions remain open.",
+    "SearchConsole indexing and fieldCoreWebVitals not certified."
+  ]
+}
