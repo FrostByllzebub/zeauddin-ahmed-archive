@@ -1,0 +1,370 @@
+{
+  "version": 234,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2020-01-12-smr-bishard-soleimani": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "পরিবার থেকে উঠা আসা",
+        "after": "পরিবার থেকে উঠে আসা",
+        "occurrences": 1,
+        "reason": "Correct unambiguous converb/case spelling only; preserve all names, meaning and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "সন্ত্রাসী কর্মকাণ্ডে চালায়।",
+        "after": "সন্ত্রাসী কর্মকাণ্ড চালায়।",
+        "occurrences": 1,
+        "reason": "Correct unambiguous converb/case spelling only; preserve all names, meaning and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "ধ্বংস হয় গেলে",
+        "after": "ধ্বংস হয়ে গেলে",
+        "occurrences": 1,
+        "reason": "Correct unambiguous converb/case spelling only; preserve all names, meaning and historical assertions."
+      }
+    ],
+    "2019-12-29-bharter-samprdayik-pdkshep": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "তামিল উদ্বাস্তুুদের ভারতে",
+        "after": "তামিল উদ্বাস্তুদের ভারতে",
+        "occurrences": 1,
+        "reason": "Correct unambiguous vowel/case/adjective/finite verb spelling only; preserve quotations and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "সংবিধানের উদ্দেশ্য পরিপন্থি।",
+        "after": "সংবিধানের উদ্দেশ্যের পরিপন্থি।",
+        "occurrences": 1,
+        "reason": "Correct unambiguous vowel/case/adjective/finite verb spelling only; preserve quotations and historical assertions."
+      }
+    ],
+    "2019-12-15-angg-prtyngg-sngyojne-ain": [
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "নাস্তিক অভিধায়ে আখ্যায়িত",
+        "after": "নাস্তিক অভিধায় আখ্যায়িত",
+        "occurrences": 1,
+        "reason": "Correct unambiguous vowel/case/adjective/finite verb spelling only; preserve quotations and historical assertions."
+      }
+    ],
+    "2019-12-08-sdk-durghtna-o-ntun-ain": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বাস ধাক্কায় দু’জন",
+        "after": "বাসের ধাক্কায় দু’জন",
+        "occurrences": 1,
+        "reason": "Correct unambiguous vowel/case/adjective/finite verb spelling only; preserve quotations and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "এত ভয়ঙ্কর হয়ে উঠে যে,",
+        "after": "এত ভয়ঙ্কর হয়ে ওঠে যে,",
+        "occurrences": 1,
+        "reason": "Correct unambiguous vowel/case/adjective/finite verb spelling only; preserve quotations and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "শক্ত, সামর্থ্য লোকদের",
+        "after": "শক্ত, সমর্থ লোকদের",
+        "occurrences": 1,
+        "reason": "Correct unambiguous vowel/case/adjective/finite verb spelling only; preserve quotations and historical assertions."
+      }
+    ]
+  },
+  "correctedOccurrences": 9,
+  "verifiedFullLiveParagraphs": 8,
+  "preservedTextVerification": [
+    {
+      "slug": "2020-01-12-smr-bishard-soleimani",
+      "fields": [
+        "body.0.paragraphs.1"
+      ],
+      "fullUnchangedParagraphsVerified": 1,
+      "pendingTermsPreserved": [
+        "সোলেইমানির সহায়তায়"
+      ]
+    },
+    {
+      "slug": "2020-01-05-deshe-deshe-nipidit-sngkhyalghu",
+      "fields": [
+        "body.0.paragraphs.0",
+        "body.0.paragraphs.1",
+        "body.0.paragraphs.2",
+        "body.0.paragraphs.3",
+        "body.0.paragraphs.4",
+        "body.0.paragraphs.5",
+        "body.0.paragraphs.6",
+        "body.0.paragraphs.7"
+      ],
+      "fullUnchangedParagraphsVerified": 8,
+      "pendingTermsPreserved": []
+    },
+    {
+      "slug": "2019-12-22-angg-prtyngg-sngyojne-dhrm",
+      "fields": [
+        "body.0.paragraphs.0",
+        "body.0.paragraphs.1",
+        "body.0.paragraphs.2",
+        "body.0.paragraphs.3",
+        "body.0.paragraphs.4",
+        "body.0.paragraphs.5",
+        "body.0.paragraphs.6",
+        "body.0.paragraphs.7",
+        "body.0.paragraphs.8",
+        "body.0.paragraphs.9",
+        "body.0.paragraphs.10",
+        "body.0.paragraphs.11",
+        "body.0.paragraphs.12"
+      ],
+      "fullUnchangedParagraphsVerified": 13,
+      "pendingTermsPreserved": [
+        "অনেক ইসলামি ধর্মতত্ত্বের"
+      ]
+    }
+  ],
+  "liveSeoEvidence": "live-checkpoint-234.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 316,
+    "corrected": 268,
+    "reviewedParagraphs": 2860,
+    "remaining": 184,
+    "tracks": {
+      "identity": {
+        "verified": 102,
+        "remaining": 398
+      },
+      "datesAndProvenance": {
+        "verified": 96,
+        "remaining": 404
+      },
+      "sourceAvailability": {
+        "verified": 315,
+        "remaining": 185
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 10,
+    "complete": false
+  },
+  "sourceCommit": "8c38ec9bf134b195142705eadc41ec7a0b2c695a",
+  "githubCommit": "5be74ec60f2cc6fffa6f97a1b97d357f7336c0bc",
+  "deploymentId": "appgdep_6b1d381b4d8481918dae2855bd7111d9",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "3c8ac1356ebdd13b08b72041bd4671e977cfeef97111f0f0f6344e5c9e1447c9",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T12:07:02.252722+00:00",
+  "archive": {
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_53fafeb27c48819191d102803a2ec386",
+    "sha256": "47596082fddc1ff45949863edd498fe11fe24f578d732326b43b5be51c25f300",
+    "sizeBytes": 177080320,
+    "files": 1338,
+    "hashScope": "Normalized tar archive returned by save_site_version; distinct from local gzip bytes.",
+    "localGzipSha256": "dde4d3f191b7f4347fae2ba1069b2626274161eb6927b014fc3b6fb64f6521f8",
+    "localGzipSizeBytes": 129078835
+  },
+  "smoke": "500 article routes/images, exact revision, document security headers, Bengali search, feed and anonymous private endpoint denial passed.9guarded rules verified in8full changed live paragraphs, old full paragraphs absent.22unchanged full live paragraphs independently verified:371pendingparagraph1,372all8nochange,374all13including pending wording.",
+  "validationHistory": "Scope assertions verified exactly four new correction sets and six ledger rows371–376; all prior entries unchanged. Actual saved full371/372reads imported only after every current paragraph/title/caption/heading hash matched. Full66-test build,types,505canonical/adminroutes and510document protections passed;Worker gzip9.07MiB. Single saved version234and single deployment succeeded. Exact GitHub code-head CI success. All500liveSEO passed, no sitemap omission. Strict completion gate rejects unfinished work. Next377full12,378full13and379full16paragraph reads saved ignored only, none applied or counted.377damagedname/378missingverb owner questions open;379lexical follow-up on ত্যাজ-এ remains internal, not yet asked.",
+  "provenance": "371full7read,three clear corrections উঠে আসা/কর্মকাণ্ড/হয়ে গেলে; সহায়তায় pending owner, partial excluded.372full8nochangecomplete.373full14,two narrow duplicated vowel উদ্বাস্তুুদের→উদ্বাস্তুদের and genitive উদ্দেশ্যের corrections.374full13read,no edits, ধর্মতত্ত্বের→ধর্মতত্ত্ববিদের owner question pending, partial excluded. Dictionary attests বিধ্বংস as noun; retain author nominal use without forced adjective replacement.375full13,one locative অভিধায় correction.376full12,three narrow বাসের/ওঠে/সমর্থ corrections. Four completed reviews add47paragraphs reaching316/500and2860paragraphs,268corrected/48nochange. Preserve all intake/byline/bio/email paragraphs, direct quotes, old valid variants, names, figures/dates and all historical informational assertions. No medical/legal/political/financial advice updates. SourceURLs absent, fresh queries unrelated, source checks315with limitations; primary identity102/date96unchanged.59owner-pending text reviews and10provenance issues remain open,completefalse.",
+  "articleReviewEvidence": [
+    {
+      "number": 371,
+      "slug": "2020-01-12-smr-bishard-soleimani",
+      "proofreading": "needs-owner-confirmation",
+      "unresolved": [
+        "Paragraph1 সোলেইমানির সহায়তায়: owner asked whether intended সোলেইমানিকে হত্যার মাধ্যমে; meaning-sensitive original remains unchanged."
+      ],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:56:54.746494+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-12T11:52:49.292582+00:00",
+        "recordedAt": "2026-12-12T11:56:54.746494+00:00",
+        "paragraphsRead": 7,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "4460614648a798f72c9a65db326c9400aa9c17a796ea1113c6a178672ab0e2a5",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Full seven paragraphs plus title/caption/empty heading actually read in two bounded outputs during233build. Three clear future spelling candidates উঠে আসা,কর্মকাণ্ড চালায়,হয়ে গেলে. Owner asked ambiguous সহায়তায় wording, no substitution or factual assessment. Preserve all military/geopolitical/war-casualty/attack/alleged-responsibility assertions, predictions, proper-name transliterations, numbers/dates and direct quotes, not current conflict reporting. Keep older মার্কিনীদের/চারিদিকে/ধর্না/প্রণালী and original rhetorical syntax. SourceURL absent, fresh exact-title/byline query returned no results;11Januaryshare/12Januarycaption not independent primary publication proof. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      }
+    },
+    {
+      "number": 372,
+      "slug": "2020-01-05-deshe-deshe-nipidit-sngkhyalghu",
+      "proofreading": "reviewed-no-change",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:56:54.934502+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T11:55:33.982072+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "3cb2ac9eb11a5c15817515a3d338b031675fb007ca626ba5e982d1b49bfaaaff",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full eight paragraphs plus title/caption/empty heading actually read in three bounded outputs during233packaging. No clear spelling or punctuation errors found. Preserve all private/public/proper names and geographic/religious group labels including original রাখাইন rather than factual substitution রোহিঙ্গা; all historical citizenship/legal/political/economic/war/criminal assertions, dates/numbers/statistics unchanged. Keep finite ভোগে and perfect গড়ে ওঠে correctly, old নবীজী/ইতোপূর্বে/খ্রিস্টান/আহমেদিয়া/শফী/Marronite transcription and author রামরাজ্য/মানবতাবিরোধী rhetoric; no informational correction or current legal/political guidance. OriginalURL absent, fresh exact-title/byline query unrelated;4Januaryshare/5Januarycaption not independent primary date confirmation.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T11:56:55.362Z"
+      }
+    },
+    {
+      "number": 373,
+      "slug": "2019-12-29-bharter-samprdayik-pdkshep",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:59:41.462987+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T11:59:41.304723+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "03674144b142b5cb1a332bf284c71cd2831111f4debac0cdb4e7f18080f71f22",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full fourteen stored paragraphs plus title/caption/empty heading actually read in three bounded outputs. Two narrow corrections duplicated vowel mark উদ্বাস্তুুদের→উদ্বাস্তুদের and missing genitive উদ্দেশ্যের. Preserve intake paragraphs0–2and closing bio/email12–13: owner structural cleanup approval applied only261, not generalized. Preserve digit29in old intake, all direct/indirect legal/political assertions, names, citizenship figures/dates and quotations; no current legal guidance or factual edits. Keep older তুর্কী/সুলতানী/শ্রেণী/অসমীয়/পার্সি, ইস্তেহার/ইশতেহার and গলদঘর্ম, no modernization. OriginalURL absent, exact-title/byline query unrelated;29December2019retained without independent primary verification.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T11:59:41.933Z"
+      }
+    },
+    {
+      "number": 374,
+      "slug": "2019-12-22-angg-prtyngg-sngyojne-dhrm",
+      "proofreading": "needs-owner-confirmation",
+      "unresolved": [
+        "Paragraph3 অনেক ইসলামি ধর্মতত্ত্বের: owner asked whether ধর্মতত্ত্ববিদের intended; original retained, no automatic addition."
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://accessibledictionary.gov.bd/inc/inc_bn_en.php?q=%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%AE",
+          "scope": "ধর্মতত্ত্ব theology vs ধর্মতত্ত্ববিদ theologian. Context question recorded, no automatic substitution."
+        },
+        {
+          "url": "https://accessibledictionary.gov.bd/inc/inc_bn_bn.php?alp=%E0%A6%AC&page=74",
+          "scope": "বিধ্বংস noun destruction attested; preserve author nominal phrase."
+        }
+      ],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:59:42.202741+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-12T11:59:41.306977+00:00",
+        "recordedAt": "2026-12-12T11:59:42.202741+00:00",
+        "paragraphsRead": 13,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "a7d6cb9e6b017ccfc30d5cd16e14bda51b189c4487bff5c99b91015510efb8c6",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Full thirteen stored paragraphs plus title/caption/empty heading actually read in three bounded outputs. No clear spelling or punctuation edit applied; owner asked whether ধর্মতত্ত্বের should be ধর্মতত্ত্ববিদের in paragraph3, preserve original until confirmed and exclude complete count. Government dictionary distinguishes theology ধর্মতত্ত্ব and theologian ধর্মতত্ত্ববিদ; not an automatic factual substitution. Dictionary attests বিধ্বংস as noun destruction, retain nominal বিমান বিধ্বংস হলে rather than forcibly replace with adjective বিধ্বস্ত. Preserve all religious/medical/legal/history claims, donor/private/public names and all figures/dates, direct scripture/English quotes, older আঙ্গুল and title/caption. Preserve intake0–2andbio/email11–12, paragraph7endingঅপরাপর continuing8অঙ্গ-প্রত্যঙ্গ; no structural cleanup or medical/religious advice. SourceURL absent, fresh title/byline query unrelated;21Decshare/22Deccaption not primary online date proof. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      }
+    },
+    {
+      "number": 375,
+      "slug": "2019-12-15-angg-prtyngg-sngyojne-ain",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:59:42.407939+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T11:59:41.307791+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "91cc47f646b6e514a43a3cb179e46064c59501b31429ed6171ab74d81c97a017",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full thirteen stored paragraphs plus title/caption/empty heading actually read in three bounded outputs. One locative spelling অভিধায়. All named donor/public/private people, direct আরজ আলী মাতুব্বর testament, all historical clinical/medical/legal/cost/donation rules and figures unchanged; no medical/legal updates or present advice. Keep সমগ্রুপের/অছিয়ত/ইতোপূর্বে/ট্র্যান্সপ্ল্যান্ট author variants, all intake0–2andbio/email11–12untouched. SourceURL absent, exact-title/byline query unrelated;14December2019share/15Decembercaption not independent primary online date proof.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T11:59:42.867Z"
+      }
+    },
+    {
+      "number": 376,
+      "slug": "2019-12-08-sdk-durghtna-o-ntun-ain",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T11:59:43.151948+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T11:59:41.308389+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "3d659fe8aa816009e0bdc2c41bbdc67756cfe2883f802341ac951c08a0431c41",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full twelve stored paragraphs plus title/caption/empty heading actually read in three bounded outputs. Three narrow genitive/finite/adjective spelling corrections বাসের/ওঠে/সমর্থ. Preserve all quoted driver/BRTA utterances and public/private names, legal penalty/traffic/fine/rule/history assertions and all amounts/dates, not current law or transport advice. Keep attested গাফলতি/গাড়ী and causatives উঠালে/উঠানো, author উঠানামা usage, rhetorical description and allintake0–2andbio/email10–11. SourceURL absent, exact-title/byline query unrelated;7Decshare/8Deccaption not independent primary date proof.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T11:59:43.613Z"
+      }
+    }
+  ],
+  "reviewStatusCounts": {
+    "reviewed-no-change": 48,
+    "reviewed-corrected": 268,
+    "needs-owner-confirmation": 59,
+    "pending": 126
+  },
+  "warnings": [
+    "Full proofreading, independent primary identity/date verification and ten provenance issues remain incomplete. Search Console and field performance not certified."
+  ],
+  "githubValidation": {
+    "runId": 48971941193,
+    "conclusion": "success",
+    "headSha": "5be74ec60f2cc6fffa6f97a1b97d357f7336c0bc",
+    "status": "completed"
+  }
+}
