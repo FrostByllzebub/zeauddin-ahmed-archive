@@ -11,6 +11,13 @@ const removed:Record<number,string>={
  12:'ahmedzeauddin0@gmail.com',
 };
 export function applyCatalogCleanup(article:ArchiveArticle):ArchiveArticle{
+ if(article.slug==='2019-08-04-gune-ny-mane-alada'){
+  const paragraphs=article.body[0]?.paragraphs;
+  const removed:Record<number,string>={0:'আজকের (রোববার, ০৪ আগস্ট ২০১৯) দৈনিক সংবাদে প্রকাশিত উপসম্পাদকীয়।',1:'গুণে নয়, মানে আলাদা',2:'জিয়াউদ্দীন আহমেদ',9:'[লেখক: বাংলাদেশ ব্যাংকের সাবেক নির্বাহী পরিচালক ও সিকিউরিটি প্রিন্টিং করপোরেশনের সাবেক ব্যবস্থাপনা পরিচালক]',10:'zeauddinahmed@gmail.com'};
+  if(article.body.length!==1||paragraphs.length!==11)throw Error('Owner-requested cleanup source changed '+article.slug);
+  for(const [index,text] of Object.entries(removed))if(paragraphs[Number(index)]!==text)throw Error('Owner-requested cleanup paragraph changed '+article.slug+'/'+index);
+  return {...article,body:[{...article.body[0],paragraphs:paragraphs.filter((_,i)=>!(i in removed))}]};
+ }
  if(article.slug!==slug)return article;
  const paragraphs=article.body[0]?.paragraphs;
  if(article.body.length!==1||paragraphs.length!==13)throw Error('Owner-requested cleanup source changed '+slug);
@@ -20,6 +27,16 @@ export function applyCatalogCleanup(article:ArchiveArticle):ArchiveArticle{
 
 // Audit overlays retain source coordinates even after the approved presentation cleanup.
 export function catalogSourceFieldToCurrentField(article:ArchiveArticle,field:string):string{
+ if(article.slug==='2019-08-04-gune-ny-mane-alada'){
+  const match=/^body\.0\.paragraphs\.(\d+)$/.exec(field);
+  if(!match)return field;
+  const count=article.body[0]?.paragraphs.length;
+  if(article.body.length!==1||(count!==11&&count!==6))throw Error('Unknown cleanup shape '+article.slug);
+  if(count===11)return field;
+  const index=Number(match[1]);
+  if(index<3||index>8)throw Error('Copy edit targets removed source paragraph '+article.slug+'/'+index);
+  return `body.0.paragraphs.${index-3}`;
+ }
  if(article.slug!==slug)return field;
  const match=/^body\.0\.paragraphs\.(\d+)$/.exec(field);
  if(!match)return field;

@@ -12028,5 +12028,101 @@
       "occurrences": 1,
       "reason": "Correct finite verb spelling or missing/erroneous case suffix only; preserve historical assertions."
     }
+  ],
+  "2017-09-10-facebook-er-shuvodik": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "সাংবাদিকরাও গ্রাম থেকেই বসেই দ্রুত",
+      "after": "সাংবাদিকরাও গ্রাম থেকে বসেই দ্রুত",
+      "occurrences": 1,
+      "reason": "Remove duplicated emphatic particle or erroneous object suffix only; preserve historical narrative."
+    },
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "টকশোর তর্কাতর্কির শোটিকে উচ্চমার্গের",
+      "after": "টকশোর তর্কাতর্কির শোটি উচ্চমার্গের",
+      "occurrences": 1,
+      "reason": "Remove duplicated emphatic particle or erroneous object suffix only; preserve historical narrative."
+    }
+  ],
+  "2017-09-05-udbastu-rohingya": [
+    {
+      "field": "body.0.paragraphs.19",
+      "before": "আরাকান রোহিঙ্গাদের সমস্যা সমাধানে",
+      "after": "আরাকানের রোহিঙ্গাদের সমস্যা সমাধানে",
+      "occurrences": 1,
+      "reason": "Restore missing possessive suffix only; preserve historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.19",
+      "before": "সৌদিদের ইফতারে উপকরণের ছবি",
+      "after": "সৌদিদের ইফতারের উপকরণের ছবি",
+      "occurrences": 1,
+      "reason": "Restore missing possessive suffix only; preserve historical assertions."
+    }
+  ],
+  "2017-08-27-choturtho-bishshojuddher-mohora": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "হুঁশিয়ারির উচ্চারিত হয়েছে",
+      "after": "হুঁশিয়ারি উচ্চারিত হয়েছে",
+      "occurrences": 1,
+      "reason": "Remove erroneous possessive suffix only; preserve historical assertions and numerical values."
+    },
+    {
+      "field": "body.0.paragraphs.10",
+      "before": "হাজার হাজার কোটির টাকার অস্ত্র",
+      "after": "হাজার হাজার কোটি টাকার অস্ত্র",
+      "occurrences": 1,
+      "reason": "Remove erroneous possessive suffix only; preserve historical assertions and numerical values."
+    },
+    {
+      "field": "body.0.paragraphs.12",
+      "before": "যুক্তরাষ্ট্রের সাবমেরিন, পারমাণবিক শক্তিসম্পন্ন",
+      "after": "যুক্তরাষ্ট্র সাবমেরিন, পারমাণবিক শক্তিসম্পন্ন",
+      "occurrences": 1,
+      "reason": "Remove erroneous possessive suffix only; preserve historical assertions and numerical values."
+    }
+  ],
+  "2017-08-20-keshto-betai-chor": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "বেঁধে রোদে ফেলা রাখা হয়।",
+      "after": "বেঁধে রোদে ফেলে রাখা হয়।",
+      "occurrences": 1,
+      "reason": "Correct converb vowel or erroneous noun suffix in adjective position only; preserve original narrative."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "মানুষের এই অসুস্থতা অভ্যাসের অবসান",
+      "after": "মানুষের এই অসুস্থ অভ্যাসের অবসান",
+      "occurrences": 1,
+      "reason": "Correct converb vowel or erroneous noun suffix in adjective position only; preserve original narrative."
+    }
+  ],
+  "2017-08-06-lobhatur-drishti": [
+    {
+      "field": "body.0.paragraphs.17",
+      "before": "যাতে প্রেমিক ধর্ষক হয়ে উঠে।",
+      "after": "যাতে প্রেমিক ধর্ষক হয়ে ওঠে।",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel only; preserve original narrative."
+    }
+  ],
+  "2017-07-29-jerusalem-o-al-aqsa-mosjid": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "অসম্মানজনক হিসেব গণ্য হচ্ছে",
+      "after": "অসম্মানজনক হিসেবে গণ্য হচ্ছে",
+      "occurrences": 1,
+      "reason": "Restore missing case/nationality suffix only; preserve historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.17",
+      "before": "পর থেকেই ফিলিস্তিনেরা উদ্বাস্তু",
+      "after": "পর থেকেই ফিলিস্তিনিরা উদ্বাস্তু",
+      "occurrences": 1,
+      "reason": "Restore missing case/nationality suffix only; preserve historical assertions."
+    }
   ]
 }
