@@ -37809,8 +37809,8 @@
       "url": "https://zeauddinahmed.com/articles/2020-11-22-armeniya-ajarbaijaner-yuddh",
       "baselineTextSha256": "c914b40954cb2b02172435c780c3d7c8edcd55128066e103f2ca26296a8ea997",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -37912,7 +37912,29 @@
           "url": "https://accessibledictionary.gov.bd/bengali-to-bengali/?alp=&page=130",
           "scope": "Dictionary explicitly attests ইত্যবসরে meaning meanwhile/in this interval; retain both original occurrences."
         }
-      ]
+      ],
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T17:20:43.383600+00:00",
+        "checkpoint": "archived-publisher-verification-024.json",
+        "notes": "All7mainparagraphs correspond to publisher2–8, all non-equal spans read after NFC normalization. Source0byline/1date and9biography/10email distinguished. Existing catalog date agrees with publisher page day; no print date inferred."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-12T17:20:43.383600+00:00",
+        "checkpoint": "archived-publisher-verification-024.json",
+        "url": "https://web.archive.org/web/20201129155731id_/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%86%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0%2B%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7-87030/",
+        "originalPublisherUrl": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%86%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0%2B%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7-87030/",
+        "archiveTimestamp": "20201129155731",
+        "htmlSha256": "33b58aa6cc4e4372172457ace940338f23edd68dcf5afef73121e4a3d60d5b24",
+        "scope": "Actual historical publisher body, not index-only candidate."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T17:20:43.383600+00:00",
+        "checkpoint": "archived-publisher-verification-024.json",
+        "onlineDate": "2020-11-22",
+        "publisherDateLabel": "ঢাকা, রোববার, ২২ নভেম্বর ২০২০",
+        "printedEditionDate": null,
+        "notes": "Existing catalog day agrees with historical publisher article date. Capture time not used; no separate print date inferred."
+      }
     },
     {
       "number": 329,
@@ -47917,7 +47939,7 @@
       "url": "https://zeauddinahmed.com/articles/2019-01-01-prkiya-shastiyogy-apradh-ny",
       "baselineTextSha256": "c9f7da3c25865f969f359883a9ba08428d09f4ad37e0cfa1e8873427f60ebb61",
       "paragraphCount": 14,
-      "identity": "pending",
+      "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
@@ -48034,9 +48056,28 @@
           "manuscriptDate": "2019-02-10",
           "sourceUrl": null,
           "question": "Confirm manuscript heading date as online publication date? Existing Facebook provenance note claims same date, but original publisherURL unavailable; do not promote placeholder or assume printed/online dates equivalent.",
-          "askedAt": "2026-12-12T13:18:20.226991+00:00"
+          "askedAt": "2026-12-12T13:18:20.226991+00:00",
+          "newPublisherEvidence": {
+            "checkpoint": "archived-publisher-verification-024.json",
+            "publisherPageDate": "2019-02-10",
+            "scope": "Historical print-subdomain article page; supports manuscript day, does not settle prior owner question on online versus print."
+          }
         }
-      ]
+      ],
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T17:20:43.383600+00:00",
+        "checkpoint": "archived-publisher-verification-024.json",
+        "notes": "All9mainparagraphs3–11 correspond to publisher2–10; catalog0intake/1title/2byline/12biography/13email distinguished. Publisher shortens manuscript and repeats পরকীয়া without প্রেম; manuscript retained. Existing unknown-online-date-421 owner question remains open; recovered print-subdomain page day agrees with manuscript10February but does not independently distinguish earlier online release."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-12T17:20:43.383600+00:00",
+        "checkpoint": "archived-publisher-verification-024.json",
+        "url": "https://web.archive.org/web/20190212023134id_/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A6%B0%E0%A6%95%E0%A7%80%E0%A7%9F%E0%A6%BE+%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF+%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A6%BE%E0%A6%A7+%E0%A6%A8%E0%A7%9F%21-46142/",
+        "originalPublisherUrl": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A6%B0%E0%A6%95%E0%A7%80%E0%A7%9F%E0%A6%BE+%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF+%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A6%BE%E0%A6%A7+%E0%A6%A8%E0%A7%9F!-46142/",
+        "archiveTimestamp": "20190212023134",
+        "htmlSha256": "0cfd9042859316885ae21d1d0f2c3f5d11ddc65116dab61c268c0368123783db",
+        "scope": "Actual historical publisher body, not index-only candidate."
+      }
     },
     {
       "number": 422,

@@ -1,0 +1,764 @@
+{
+  "createdAt": "2026-12-12T17:20:43.383600+00:00",
+  "scope": "Discover missing historical print.thesangbad.net article URLs by normalized Bengali title comparison; no automatic verification",
+  "indexRequest": {
+    "checkedAt": "2026-12-12T17:18:44.512218+00:00",
+    "url": "https://web.archive.org/cdx/search/cdx?url=print.thesangbad.net%2Fopinion%2Fpost-editorial%2F&matchType=prefix&output=json&filter=statuscode%3A200&collapse=urlkey&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype&limit=10000&from=2017&to=2023",
+    "parameters": {
+      "url": "print.thesangbad.net/opinion/post-editorial/",
+      "matchType": "prefix",
+      "output": "json",
+      "filter": "statuscode:200",
+      "collapse": "urlkey",
+      "fl": "timestamp,original,statuscode,mimetype",
+      "limit": "10000",
+      "from": "2017",
+      "to": "2023"
+    },
+    "bytes": 194684,
+    "rows": 811
+  },
+  "indexSha256": "5d8a82827be19d74d69a21a65b5bb6475761234505d04ba758bc1ad599d35220",
+  "candidateArticles": [
+    {
+      "number": 146,
+      "slug": "2023-09-02-prokolpo-bastobayone-dhirgoti",
+      "catalogTitle": "প্রকল্প বাস্তবায়নে ধীরগতি",
+      "matches": [
+        {
+          "score": 0.6792,
+          "timestamp": "20170822164159",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AE%E0%A7%87%E0%A6%97%E0%A6%BE+%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA+%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AC%E0%A6%BE%E0%A7%9F%E0%A6%A8+%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87+%E0%A6%95%E0%A6%A5%E0%A6%BE-284/",
+          "decodedTitle": "মেগা প্রকল্প বাস্তবায়ন নিয়ে কথা"
+        }
+      ]
+    },
+    {
+      "number": 185,
+      "slug": "2023-01-07-jonmot-gothone-samajik-jogajog-maddhom",
+      "catalogTitle": "জনমত গঠনে সামাজিক যোগাযোগমাধ্যম",
+      "matches": [
+        {
+          "score": 0.7407,
+          "timestamp": "20190718194546",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%95%20%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A6%AF%E0%A7%8B%E0%A6%97%20%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A7%87%E0%A6%B0%20%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A6%9F-56746",
+          "decodedTitle": "সামাজিক যোগাযোগ মাধ্যমের সংকট"
+        },
+        {
+          "score": 0.7407,
+          "timestamp": "20190725142155",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%95+%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A6%AF%E0%A7%8B%E0%A6%97+%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A7%87%E0%A6%B0+%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A6%9F-56746/",
+          "decodedTitle": "সামাজিক যোগাযোগ মাধ্যমের সংকট"
+        }
+      ]
+    },
+    {
+      "number": 298,
+      "slug": "2021-06-06-israile-bhrmn-nishedhajna",
+      "catalogTitle": "ইসরাইলে ভ্রমণ নিষেধাজ্ঞা",
+      "matches": [
+        {
+          "score": 0.913,
+          "timestamp": "20210731114948",
+          "url": "https://print.thesangbad.net/opinion/post-editorial/%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A7%87%2B%E0%A6%AD%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%A3%2B%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A7%87%E0%A6%A7%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE-97801/",
+          "decodedTitle": "ইসরায়েলে+ভ্রমণ+নিষেধাজ্ঞা"
+        }
+      ]
+    },
+    {
+      "number": 328,
+      "slug": "2020-11-22-armeniya-ajarbaijaner-yuddh",
+      "catalogTitle": "আর্মেনিয়া-আজারবাইজানের যুদ্ধ",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20201129155731",
+          "url": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%86%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0%2B%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7-87030/",
+          "decodedTitle": "আর্মেনিয়াআজারবাইজানের+যুদ্ধ"
+        }
+      ]
+    },
+    {
+      "number": 333,
+      "slug": "2020-10-18-rshid-haydar-tini-ekjni",
+      "catalogTitle": "রশীদ হায়দার—‘তিনি, একজনই’",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20201030012856",
+          "url": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%B0%E0%A6%B6%E0%A7%80%E0%A6%A6%2B%E0%A6%B9%E0%A6%BE%E0%A7%9F%E0%A6%A6%E0%A6%BE%E0%A6%B0%E2%80%98%E0%A6%A4%E0%A6%BF%E0%A6%A8%E0%A6%BF%2B%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8%E0%A6%87%E2%80%99-84638/",
+          "decodedTitle": "রশীদ+হায়দার‘তিনি+একজনই’"
+        }
+      ]
+    },
+    {
+      "number": 336,
+      "slug": "2020-09-27-khichudi-niye-matm",
+      "catalogTitle": "খিচুড়ি নিয়ে মাতম",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20210120002621",
+          "url": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%96%E0%A6%BF%E0%A6%9A%E0%A7%81%E0%A7%9C%E0%A6%BF%2B%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87%2B%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%AE%2B-83215/",
+          "decodedTitle": "খিচুড়ি+নিয়ে+মাতম+"
+        }
+      ]
+    },
+    {
+      "number": 341,
+      "slug": "2020-08-23-krona-bhyaksin-abiskar",
+      "catalogTitle": "করোনা-ভ্যাকসিন আবিষ্কার",
+      "matches": [
+        {
+          "score": 0.7429,
+          "timestamp": "20200731190058",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0+%E0%A6%AD%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%B8%E0%A6%BF%E0%A6%A8-79707/",
+          "decodedTitle": "করোনার ভ্যাকসিন"
+        }
+      ]
+    },
+    {
+      "number": 344,
+      "slug": "2020-07-26-kronar-bhyaksin",
+      "catalogTitle": "করোনার ভ্যাকসিন",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20200731190058",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0+%E0%A6%AD%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%B8%E0%A6%BF%E0%A6%A8-79707/",
+          "decodedTitle": "করোনার ভ্যাকসিন"
+        }
+      ]
+    },
+    {
+      "number": 351,
+      "slug": "2020-06-07-ndbd-lkdaun",
+      "catalogTitle": "নড়বড় লকডাউন",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20200618223915",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%A8%E0%A7%9C%E0%A6%AC%E0%A7%9C+%E0%A6%B2%E0%A6%95%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8-77054/",
+          "decodedTitle": "নড়বড় লকডাউন"
+        }
+      ]
+    },
+    {
+      "number": 356,
+      "slug": "2020-04-26-maolana-ansarir-janaja",
+      "catalogTitle": "মাওলানা আনসারীর জানাজা",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20210415101416",
+          "url": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%AE%E0%A6%BE%E0%A6%93%E0%A6%B2%E0%A6%BE%E0%A6%A8%E0%A6%BE%2B%E0%A6%86%E0%A6%A8%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%B0%2B%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%BE-75377/",
+          "decodedTitle": "মাওলানা+আনসারীর+জানাজা"
+        }
+      ]
+    },
+    {
+      "number": 359,
+      "slug": "2020-04-06-mrite-chahi-na-ami-sundr-bhubne",
+      "catalogTitle": "‘মরিতে চাহি না আমি সুন্দর ভুবনে’",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20210415120900",
+          "url": "http://print.thesangbad.net/opinion/post-editorial/%E2%80%98%E0%A6%AE%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%87%2B%E0%A6%9A%E0%A6%BE%E0%A6%B9%E0%A6%BF%2B%E0%A6%A8%E0%A6%BE%2B%E0%A6%86%E0%A6%AE%E0%A6%BF%2B%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%2B%E0%A6%AD%E0%A7%81%E0%A6%AC%E0%A6%A8%E0%A7%87%E2%80%99-74539/",
+          "decodedTitle": "‘মরিতে+চাহি+না+আমি+সুন্দর+ভুবনে’"
+        }
+      ]
+    },
+    {
+      "number": 366,
+      "slug": "2020-02-16-jngner-opr-astha-nei",
+      "catalogTitle": "জনগণের ওপর আস্থা নেই",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20200217010916",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%9C%E0%A6%A8%E0%A6%97%E0%A6%A3%E0%A7%87%E0%A6%B0+%E0%A6%93%E0%A6%AA%E0%A6%B0+%E0%A6%86%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE+%E0%A6%A8%E0%A7%87%E0%A6%87-71399/",
+          "decodedTitle": "জনগণের ওপর আস্থা নেই"
+        }
+      ]
+    },
+    {
+      "number": 368,
+      "slug": "2020-02-02-kronabhairaser-chhobl",
+      "catalogTitle": "করোনাভাইরাসের ছোবল",
+      "matches": [
+        {
+          "score": 0.6842,
+          "timestamp": "20200808081514",
+          "url": "http://print.thesangbad.net/opinion/post-editorial/%2B%E0%A6%95%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%AD%E0%A6%BE%E0%A6%87%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%87%2B%E0%A6%AE%E0%A7%81%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7-73517/",
+          "decodedTitle": "+করোনাভাইরাসে+মুজিববর্ষ"
+        }
+      ]
+    },
+    {
+      "number": 370,
+      "slug": "2020-01-19-jj-miya-mane-sajano-natk",
+      "catalogTitle": "‘জজ মিয়া’ মানে ‘সাজানো-নাটক’",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20200524152803",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%9C%E0%A6%9C%20%E0%A6%AE%E0%A6%BF%E0%A7%9F%E0%A6%BE%E2%80%99%20%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%87%20%E2%80%98%E0%A6%B8%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A6%95%E2%80%99-69499",
+          "decodedTitle": "‘জজ মিয়া’ মানে ‘সাজানোনাটক’"
+        },
+        {
+          "score": 1.0,
+          "timestamp": "20200525005119",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%9C%E0%A6%9C+%E0%A6%AE%E0%A6%BF%E0%A7%9F%E0%A6%BE%E2%80%99+%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%87+%E2%80%98%E0%A6%B8%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A6%95%E2%80%99-69499/",
+          "decodedTitle": "‘জজ মিয়া’ মানে ‘সাজানোনাটক’"
+        }
+      ]
+    },
+    {
+      "number": 381,
+      "slug": "2019-11-03-abrarer-mrityu-ebng-chhatr-rajniti-2",
+      "catalogTitle": "আবরারের মৃত্যু এবং ছাত্ররাজনীতি (2)",
+      "matches": [
+        {
+          "score": 0.6792,
+          "timestamp": "20180109083702",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81+%E0%A6%8F%E0%A6%AC%E0%A6%82+%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0+%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF-16790/",
+          "decodedTitle": "বঙ্গবন্ধু এবং ছাত্র রাজনীতি"
+        }
+      ]
+    },
+    {
+      "number": 382,
+      "slug": "2019-10-27-abrarer-mrityu-ebng-chhatr-rajniti-1",
+      "catalogTitle": "আবরারের মৃত্যু এবং ছাত্ররাজনীতি (1)",
+      "matches": [
+        {
+          "score": 0.6792,
+          "timestamp": "20180109083702",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81+%E0%A6%8F%E0%A6%AC%E0%A6%82+%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0+%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF-16790/",
+          "decodedTitle": "বঙ্গবন্ধু এবং ছাত্র রাজনীতি"
+        }
+      ]
+    },
+    {
+      "number": 387,
+      "slug": "2019-09-15-asam-kamrup-kamakhya-2",
+      "catalogTitle": "আসাম কামরূপ কামাখ্যা (2)",
+      "matches": [
+        {
+          "score": 0.9474,
+          "timestamp": "20200920103703",
+          "url": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%AE%2B%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A7%82%E0%A6%AA%2B%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A7%A8%2B-61055/",
+          "decodedTitle": "আসাম+কামরূপ+কামাখ্যা২+"
+        }
+      ]
+    },
+    {
+      "number": 388,
+      "slug": "2019-09-08-asam-kamrup-kamakhya-1",
+      "catalogTitle": "আসাম কামরূপ কামাখ্যা (1)",
+      "matches": [
+        {
+          "score": 0.9474,
+          "timestamp": "20200920103703",
+          "url": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%AE%2B%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A7%82%E0%A6%AA%2B%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A7%A8%2B-61055/",
+          "decodedTitle": "আসাম+কামরূপ+কামাখ্যা২+"
+        }
+      ]
+    },
+    {
+      "number": 392,
+      "slug": "2019-07-23-srkarer-jbabdihita",
+      "catalogTitle": "সরকারের জবাবদিহিতা",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20190814075740",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0+%E0%A6%9C%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%A6%E0%A6%BF%E0%A6%B9%E0%A6%BF%E0%A6%A4%E0%A6%BE-58644/",
+          "decodedTitle": "সরকারের জবাবদিহিতা"
+        }
+      ]
+    },
+    {
+      "number": 397,
+      "slug": "2019-07-07-kshmar-ayogy-brbrta",
+      "catalogTitle": "ক্ষমার অযোগ্য বর্বরতা",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20210725123450",
+          "url": "https://print.thesangbad.net/opinion/post-editorial/%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%BE%E0%A6%B0%2B%E0%A6%85%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF%2B%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A6%A4%E0%A6%BE-56016/",
+          "decodedTitle": "ক্ষমার+অযোগ্য+বর্বরতা"
+        }
+      ]
+    },
+    {
+      "number": 400,
+      "slug": "2019-06-16-shekh-hasina-nirbhrta",
+      "catalogTitle": "শেখ হাসিনা নির্ভরতা",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20190617153456",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B6%E0%A7%87%E0%A6%96+%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE+%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%B0%E0%A6%A4%E0%A6%BE-55031/",
+          "decodedTitle": "শেখ হাসিনা নির্ভরতা"
+        }
+      ]
+    },
+    {
+      "number": 401,
+      "slug": "2019-06-09-badti-u-padner-bidmbna",
+      "catalogTitle": "বাড়তি উৎপাদনের বিড়ম্বনা",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20190617153408",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%A4%E0%A6%BF+%E0%A6%89%E0%A7%8E%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%A8%E0%A7%87%E0%A6%B0+%E0%A6%AC%E0%A6%BF%E0%A7%9C%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%A8%E0%A6%BE-54458/",
+          "decodedTitle": "বাড়তি উৎপাদনের বিড়ম্বনা"
+        }
+      ]
+    },
+    {
+      "number": 404,
+      "slug": "2019-05-19-koutuk-abhineta-anis-bhai",
+      "catalogTitle": "কৌতুক অভিনেতা আনিস ভাই",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20190520191458",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A7%8C%E0%A6%A4%E0%A7%81%E0%A6%95+%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE+%E0%A6%86%E0%A6%A8%E0%A6%BF%E0%A6%B8+%E0%A6%AD%E0%A6%BE%E0%A6%87-53067/",
+          "decodedTitle": "কৌতুক অভিনেতা আনিস ভাই"
+        }
+      ]
+    },
+    {
+      "number": 407,
+      "slug": "2019-04-28-bidhbngsi-atmghati-boma",
+      "catalogTitle": "বিধ্বংসী আত্মঘাতী বোমা",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20190504153015",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A7%8D%E0%A6%AC%E0%A6%82%E0%A6%B8%E0%A7%80+%E0%A6%86%E0%A6%A4%E0%A7%8D%E0%A6%AE%E0%A6%98%E0%A6%BE%E0%A6%A4%E0%A7%80+%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE+-51629/",
+          "decodedTitle": "বিধ্বংসী আত্মঘাতী বোমা "
+        }
+      ]
+    },
+    {
+      "number": 408,
+      "slug": "2019-04-21-dhrshker-pkshe-michhil",
+      "catalogTitle": "ধর্ষকের পক্ষে মিছিল!",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20190425134515",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A7%87%E0%A6%B0+%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87+%E0%A6%AE%E0%A6%BF%E0%A6%9B%E0%A6%BF%E0%A6%B2!+-51199",
+          "decodedTitle": "ধর্ষকের পক্ষে মিছিল! "
+        }
+      ]
+    },
+    {
+      "number": 414,
+      "slug": "2019-03-10-jitl-imran-khan",
+      "catalogTitle": "জিতল ইমরান খান!",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20190313024944",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%9C%E0%A6%BF%E0%A6%A4%E0%A6%B2+%E0%A6%87%E0%A6%AE%E0%A6%B0%E0%A6%BE%E0%A6%A8+%E0%A6%96%E0%A6%BE%E0%A6%A8!-48134",
+          "decodedTitle": "জিতল ইমরান খান!"
+        }
+      ]
+    },
+    {
+      "number": 419,
+      "slug": "2019-01-01-nana-sngkte-pakistan",
+      "catalogTitle": "নানা সংকটে পাকিস্তান",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20190302221914",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A6%BE+%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A6%9F%E0%A7%87+%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8-47259/",
+          "decodedTitle": "নানা সংকটে পাকিস্তান"
+        }
+      ]
+    },
+    {
+      "number": 421,
+      "slug": "2019-01-01-prkiya-shastiyogy-apradh-ny",
+      "catalogTitle": "পরকীয়া শাস্তিযোগ্য অপরাধ নয়",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20190212023134",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A6%B0%E0%A6%95%E0%A7%80%E0%A7%9F%E0%A6%BE+%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF+%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A6%BE%E0%A6%A7+%E0%A6%A8%E0%A7%9F!-46142/",
+          "decodedTitle": "পরকীয়া শাস্তিযোগ্য অপরাধ নয়!"
+        }
+      ]
+    },
+    {
+      "number": 431,
+      "slug": "2018-11-18-pakistaner-asiya-bibi",
+      "catalogTitle": "পাকিস্তানের আসিয়া বিবি",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20181124011033",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0+%E0%A6%86%E0%A6%B8%E0%A6%BF%E0%A7%9F%E0%A6%BE+%E0%A6%AC%E0%A6%BF%E0%A6%AC%E0%A6%BF-39604/",
+          "decodedTitle": "পাকিস্তানের আসিয়া বিবি"
+        }
+      ]
+    },
+    {
+      "number": 435,
+      "slug": "2018-10-14-yuddher-astr-dhrshn",
+      "catalogTitle": "যুদ্ধের অস্ত্র ধর্ষণ",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20181018184430",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0+%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0+%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3-36888/",
+          "decodedTitle": "যুদ্ধের অস্ত্র ধর্ষণ"
+        }
+      ]
+    },
+    {
+      "number": 437,
+      "slug": "2018-09-30-banka-kthay-unnyn-mlin",
+      "catalogTitle": "বাঁকা কথায় উন্নয়ন মলিন",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20181002161024",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE+%E0%A6%95%E0%A6%A5%E0%A6%BE%E0%A7%9F+%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A7%9F%E0%A6%A8+%E0%A6%AE%E0%A6%B2%E0%A6%BF%E0%A6%A8-35863/",
+          "decodedTitle": "বাঁকা কথায় উন্নয়ন মলিন"
+        }
+      ]
+    },
+    {
+      "number": 440,
+      "slug": "2018-09-09-gnpribhne-youn-niryatn",
+      "catalogTitle": "গণপরিবহনে যৌন নির্যাতন",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20180910133401",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%97%E0%A6%A3%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B9%E0%A6%A8%E0%A7%87+%E0%A6%AF%E0%A7%8C%E0%A6%A8+%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A6%A8-34275/",
+          "decodedTitle": "গণপরিবহনে যৌন নির্যাতন"
+        }
+      ]
+    },
+    {
+      "number": 441,
+      "slug": "2018-09-02-grur-guntay-mrityu",
+      "catalogTitle": "গরুর গুঁতায় মৃত্যু",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20180908180758",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%97%E0%A6%B0%E0%A7%81%E0%A6%B0+%E0%A6%97%E0%A7%81%E0%A6%81%E0%A6%A4%E0%A6%BE%E0%A7%9F+%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-33676/",
+          "decodedTitle": "গরুর গুঁতায় মৃত্যু"
+        }
+      ]
+    },
+    {
+      "number": 445,
+      "slug": "2018-08-05-beproya-gadichalk",
+      "catalogTitle": "বেপরোয়া গাড়িচালক",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20190307153226",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A7%87%E0%A6%AA%E0%A6%B0%E0%A7%8B%E0%A7%9F%E0%A6%BE+%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%95-31781/",
+          "decodedTitle": "বেপরোয়া গাড়িচালক"
+        }
+      ]
+    },
+    {
+      "number": 446,
+      "slug": "2018-07-29-sngbad-er-bys-bchhr",
+      "catalogTitle": "‘সংবাদ’-এর বয়স ৬৭ বছর",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20190307112333",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%B8%E0%A6%82%E0%A6%AC%E0%A6%BE%E0%A6%A6%E2%80%99%E0%A6%8F%E0%A6%B0%20%E0%A6%AC%E0%A7%9F%E0%A6%B8%20%E0%A7%AC%E0%A7%AD%20%E0%A6%AC%E0%A6%9B%E0%A6%B0%20-31299/",
+          "decodedTitle": "‘সংবাদ’এর বয়স ৬৭ বছর "
+        }
+      ]
+    },
+    {
+      "number": 450,
+      "slug": "2018-07-01-hyakarder-rajtb",
+      "catalogTitle": "হ্যাকারদের রাজত্ব",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20180706082718",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B9%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%A6%E0%A7%87%E0%A6%B0+%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A4%E0%A7%8D%E0%A6%AC-29232",
+          "decodedTitle": "হ্যাকারদের রাজত্ব"
+        }
+      ]
+    },
+    {
+      "number": 452,
+      "slug": "2018-06-19-bangladesher-prmila-kheloyad",
+      "catalogTitle": "বাংলাদেশের প্রমীলা খেলোয়াড়",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20180627001125",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0+%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A7%80%E0%A6%B2%E0%A6%BE+%E0%A6%96%E0%A7%87%E0%A6%B2%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A7%9C-28314/",
+          "decodedTitle": "বাংলাদেশের প্রমীলা খেলোয়াড়"
+        }
+      ]
+    },
+    {
+      "number": 454,
+      "slug": "2018-06-03-ma-der-grbhdharn",
+      "catalogTitle": "মা’দের গর্ভধারণ",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20180805151957",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AE%E0%A6%BE%E2%80%99%E0%A6%A6%E0%A7%87%E0%A6%B0+%E0%A6%97%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3-27322/",
+          "decodedTitle": "মা’দের গর্ভধারণ"
+        }
+      ]
+    },
+    {
+      "number": 459,
+      "slug": "2018-04-29-prbhman-sngskriti-dbitiy-prb",
+      "catalogTitle": "প্রবহমান সংস্কৃতি, দ্বিতীয় পর্ব",
+      "matches": [
+        {
+          "score": 0.7273,
+          "timestamp": "20180501004759",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%B9%E0%A6%AE%E0%A6%BE%E0%A6%A8+%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A6%BF-24750/",
+          "decodedTitle": "প্রবহমান সংস্কৃতি"
+        }
+      ]
+    },
+    {
+      "number": 460,
+      "slug": "2018-04-22-prbahman-sngskriti-prthm-prb",
+      "catalogTitle": "প্রবাহমান সংস্কৃতি, প্রথম পর্ব",
+      "matches": [
+        {
+          "score": 0.7619,
+          "timestamp": "20180501004759",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%B9%E0%A6%AE%E0%A6%BE%E0%A6%A8+%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A6%BF-24750/",
+          "decodedTitle": "প্রবহমান সংস্কৃতি"
+        }
+      ]
+    },
+    {
+      "number": 462,
+      "slug": "2018-04-08-kauke-chhad-deya-hbe-na",
+      "catalogTitle": "কাউকে ছাড় দেয়া হবে না",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20180415193253",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A6%BE%E0%A6%89%E0%A6%95%E0%A7%87+%E0%A6%9B%E0%A6%BE%E0%A7%9C+%E0%A6%A6%E0%A7%87%E0%A7%9F%E0%A6%BE+%E0%A6%B9%E0%A6%AC%E0%A7%87+%E0%A6%A8%E0%A6%BE-23322/",
+          "decodedTitle": "কাউকে ছাড় দেয়া হবে না"
+        }
+      ]
+    },
+    {
+      "number": 463,
+      "slug": "2018-04-01-sbjatik-chiki-sa",
+      "catalogTitle": "স্বাজাতিক চিকিৎসা",
+      "matches": [
+        {
+          "score": 0.9677,
+          "timestamp": "20180406052054",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%95+%E0%A6%9A%E0%A6%BF%E0%A6%95%E0%A6%BF%E0%A7%8E%E0%A6%B8%E0%A6%BE-22839/",
+          "decodedTitle": "স্বজাতিক চিকিৎসা"
+        }
+      ]
+    },
+    {
+      "number": 465,
+      "slug": "2018-03-18-day-mukti-snd",
+      "catalogTitle": "দায়-মুক্তি সনদ",
+      "matches": [
+        {
+          "score": 0.6667,
+          "timestamp": "20210731110916",
+          "url": "https://print.thesangbad.net/opinion/post-editorial/%E0%A6%9B%E0%A7%9F%2B%E0%A6%A6%E0%A6%AB%E0%A6%BE%2B%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B0%2B%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A6%A8%E0%A6%A6%2B-97877/",
+          "decodedTitle": "ছয়+দফা+জাতির+মুক্তিসনদ+"
+        }
+      ]
+    },
+    {
+      "number": 466,
+      "slug": "2018-03-11-mrityunjyi-jafr-ikbal",
+      "catalogTitle": "মৃত্যুঞ্জয়ী জাফর ইকবাল",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20180315110718",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%9F%E0%A7%80+%E0%A6%9C%E0%A6%BE%E0%A6%AB%E0%A6%B0+%E0%A6%87%E0%A6%95%E0%A6%AC%E0%A6%BE%E0%A6%B2-21403/",
+          "decodedTitle": "মৃত্যুঞ্জয়ী জাফর ইকবাল"
+        }
+      ]
+    },
+    {
+      "number": 469,
+      "slug": "2018-01-01-kmiuniti-pulishing",
+      "catalogTitle": "কমিউনিটি পুলিশিং",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20190227025147",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%9F%E0%A6%BF+%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A6%BF%E0%A6%82-17836/",
+          "decodedTitle": "কমিউনিটি পুলিশিং"
+        }
+      ]
+    },
+    {
+      "number": 471,
+      "slug": "2018-01-01-ftoyabajir-yupkashthe-bli",
+      "catalogTitle": "ফতোয়াবাজির যূপকাষ্ঠে বলি",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20180113130317",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AB%E0%A6%A4%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%B0+%E0%A6%AF%E0%A7%82%E0%A6%AA%E0%A6%95%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A7%87+%E0%A6%AC%E0%A6%B2%E0%A6%BF-16726/",
+          "decodedTitle": "ফতোয়াবাজির যূপকাষ্ঠে বলি"
+        }
+      ]
+    },
+    {
+      "number": 476,
+      "slug": "2018-01-01-shirchchhede-jllader-abhab",
+      "catalogTitle": "শিরচ্ছেদে জল্লাদের অভাব",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20180404070602",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B6%E0%A6%BF%E0%A6%B0%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A6%E0%A7%87+%E0%A6%9C%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0+%E0%A6%85%E0%A6%AD%E0%A6%BE%E0%A6%AC-18351",
+          "decodedTitle": "শিরচ্ছেদে জল্লাদের অভাব"
+        }
+      ]
+    },
+    {
+      "number": 480,
+      "slug": "2017-12-10-ishwar-i-shorate-pare",
+      "catalogTitle": "ঈশ্বরই সরাতে পারে",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20171222045116",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%88%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A6%87+%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87+%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87%E2%80%99+-14405/",
+          "decodedTitle": "‘ঈশ্বরই সরাতে পারে’ "
+        }
+      ]
+    },
+    {
+      "number": 491,
+      "slug": "2017-09-10-facebook-er-shuvodik",
+      "catalogTitle": "ফেসবুকের শুভদিক",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20170916074129",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AB%E0%A7%87%E0%A6%B8%E0%A6%AC%E0%A7%81%E0%A6%95%E0%A7%87%E0%A6%B0+%E0%A6%B6%E0%A7%81%E0%A6%AD%E0%A6%A6%E0%A6%BF%E0%A6%95-7103/",
+          "decodedTitle": "ফেসবুকের শুভদিক"
+        }
+      ]
+    },
+    {
+      "number": 493,
+      "slug": "2017-08-27-choturtho-bishshojuddher-mohora",
+      "catalogTitle": "চতুর্থ বিশ্বযুদ্ধের মহড়া!",
+      "matches": [
+        {
+          "score": 1.0,
+          "timestamp": "20200529161718",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%9A%E0%A6%A4%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%A5%20%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0%20%E0%A6%AE%E0%A6%B9%E0%A7%9C%E0%A6%BE!-6129",
+          "decodedTitle": "চতুর্থ বিশ্বযুদ্ধের মহড়া!"
+        },
+        {
+          "score": 1.0,
+          "timestamp": "20200530014519",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%9A%E0%A6%A4%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%A5+%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0+%E0%A6%AE%E0%A6%B9%E0%A7%9C%E0%A6%BE!-6129/",
+          "decodedTitle": "চতুর্থ বিশ্বযুদ্ধের মহড়া!"
+        }
+      ]
+    },
+    {
+      "number": 494,
+      "slug": "2017-08-20-keshto-betai-chor",
+      "catalogTitle": "কেষ্ট বেটাই চোর",
+      "matches": [
+        {
+          "score": 0.963,
+          "timestamp": "20170829051258",
+          "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%95%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE+%E0%A6%AC%E0%A7%87%E0%A6%9F%E0%A6%BE%E0%A6%87+%E0%A6%9A%E0%A7%8B%E0%A6%B0%E2%80%99-5486/",
+          "decodedTitle": "‘কেষ্টা বেটাই চোর’"
+        }
+      ]
+    }
+  ],
+  "fetchAttempts": [
+    {
+      "number": 328,
+      "slug": "2020-11-22-armeniya-ajarbaijaner-yuddh",
+      "originalUrl": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%86%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0%2B%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7-87030/",
+      "archiveTimestamp": "20201129155731",
+      "archivedUrl": "https://web.archive.org/web/20201129155731id_/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%86%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0%2B%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7-87030/",
+      "candidateTitle": "আর্মেনিয়াআজারবাইজানের+যুদ্ধ",
+      "htmlBytes": 38677,
+      "htmlSha256": "33b58aa6cc4e4372172457ace940338f23edd68dcf5afef73121e4a3d60d5b24",
+      "title": "সংবাদ (আজকের পত্রিকা)",
+      "hasBody": true,
+      "bodyHeader": "আর্মেনিয়া-আজারবাইজানের যুদ্ধ জিয়াউদ্দীন আহমেদ | ঢাকা , রোববার, ২২ নভেম্বর ২০২০ নাগোর্নো-কারাবাখ অঞ্চল নিয়ে আর্মেনিয়া এবং আজারবাইজানের পুরাতন দ্বন্দ্বই গত সেপ্টেম্বরের যুদ্ধে পর্যব"
+    },
+    {
+      "number": 333,
+      "slug": "2020-10-18-rshid-haydar-tini-ekjni",
+      "originalUrl": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%B0%E0%A6%B6%E0%A7%80%E0%A6%A6%2B%E0%A6%B9%E0%A6%BE%E0%A7%9F%E0%A6%A6%E0%A6%BE%E0%A6%B0%E2%80%98%E0%A6%A4%E0%A6%BF%E0%A6%A8%E0%A6%BF%2B%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8%E0%A6%87%E2%80%99-84638/",
+      "archiveTimestamp": "20201030012856",
+      "archivedUrl": "https://web.archive.org/web/20201030012856id_/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%B0%E0%A6%B6%E0%A7%80%E0%A6%A6%2B%E0%A6%B9%E0%A6%BE%E0%A7%9F%E0%A6%A6%E0%A6%BE%E0%A6%B0%E2%80%98%E0%A6%A4%E0%A6%BF%E0%A6%A8%E0%A6%BF%2B%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8%E0%A6%87%E2%80%99-84638/",
+      "candidateTitle": "রশীদ+হায়দার‘তিনি+একজনই’",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "number": 419,
+      "slug": "2019-01-01-nana-sngkte-pakistan",
+      "originalUrl": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A6%BE+%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A6%9F%E0%A7%87+%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8-47259/",
+      "archiveTimestamp": "20190302221914",
+      "archivedUrl": "https://web.archive.org/web/20190302221914id_/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A6%BE+%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A6%9F%E0%A7%87+%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8-47259/",
+      "candidateTitle": "নানা সংকটে পাকিস্তান",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "number": 421,
+      "slug": "2019-01-01-prkiya-shastiyogy-apradh-ny",
+      "originalUrl": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A6%B0%E0%A6%95%E0%A7%80%E0%A7%9F%E0%A6%BE+%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF+%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A6%BE%E0%A6%A7+%E0%A6%A8%E0%A7%9F!-46142/",
+      "archiveTimestamp": "20190212023134",
+      "archivedUrl": "https://web.archive.org/web/20190212023134id_/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A6%B0%E0%A6%95%E0%A7%80%E0%A7%9F%E0%A6%BE+%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF+%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A6%BE%E0%A6%A7+%E0%A6%A8%E0%A7%9F%21-46142/",
+      "candidateTitle": "পরকীয়া শাস্তিযোগ্য অপরাধ নয়!",
+      "htmlBytes": 39928,
+      "htmlSha256": "0cfd9042859316885ae21d1d0f2c3f5d11ddc65116dab61c268c0368123783db",
+      "title": "সংবাদ (আজকের পত্রিকা)",
+      "hasBody": true,
+      "bodyHeader": "পরকীয়া শাস্তিযোগ্য অপরাধ নয়! জিয়াউদ্দিন আহমেদ | ঢাকা , রবিবার, ১০ ফেব্রুয়ারী ২০১৯ ফেসবুকে নিজের স্ত্রী ডা. তানজিলা হক চৌধুরী মিতুর বিরুদ্ধে বিবাহবহির্ভূত সম্পর্কের অভিযোগ এনে স্বা"
+    }
+  ],
+  "summary": {
+    "indexedPublisherUrls": 811,
+    "candidateArticles": 51,
+    "exactNormalizedTitleCandidates": 37,
+    "initialBodiesRetrieved": 2,
+    "initialHttp429": 2
+  },
+  "limitations": [
+    "Fuzzy title matching can confuse different articles and numbered installments.",
+    "No originalUrl automatically filled from candidates.",
+    "429responses not retried in this batch.",
+    "Capture timestamps never treated as publication dates."
+  ]
+}
