@@ -44182,8 +44182,8 @@
       "url": "https://zeauddinahmed.com/articles/2019-09-15-asam-kamrup-kamakhya-2",
       "baselineTextSha256": "8a2ed2ad08e30b69e62a3690355b2fd0b9559d6d180571ef934027aa5748d8e4",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -44287,6 +44287,28 @@
           "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
         ],
         "recordedAt": "2026-12-12T12:18:33.023Z"
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T18:34:44.563906+00:00",
+        "checkpoint": "archived-publisher-verification-063.json",
+        "notes": "All6 main catalog paragraphs3–8 correspond to publisher2–7; every non-equal span inspected. Publisher explicitly marks part2 and matches manuscript second-part title/date/byline. Publisher8 empty. Existing spelling/punctuation/inflection corrections retained. Article is distinct from part1/column388; do not reuse its source for first part. Intro/title/byline/biography separated. No new prose changes or proofreading completion."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T18:34:44.563906+00:00",
+        "checkpoint": "archived-publisher-verification-063.json",
+        "onlineDate": "2019-09-15",
+        "publisherDateLabel": "| ঢাকা , রোববার, ১৫ সেপ্টেম্বর ২০১৯",
+        "printedEditionDate": null,
+        "notes": "Current catalog and manuscript day agree with historical publisher article day. Capture timestamp excluded; no separate print day inferred."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-12T18:34:44.563906+00:00",
+        "checkpoint": "archived-publisher-verification-063.json",
+        "url": "https://web.archive.org/web/20200920103703id_/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%AE%2B%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A7%82%E0%A6%AA%2B%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A7%A8%2B-61055/",
+        "originalPublisherUrl": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%AE%2B%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A7%82%E0%A6%AA%2B%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A7%A8%2B-61055/",
+        "archiveTimestamp": "20200920103703",
+        "htmlSha256": "4744aefd04a8fbff8ac970509d8144da6c68d0db6f011f3a104d51a3c4aac4fa",
+        "scope": "Actual full historical publisher article, not title-only match."
       }
     },
     {
@@ -44392,6 +44414,11 @@
           "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
         ],
         "recordedAt": "2026-12-12T12:18:33.783Z"
+      },
+      "rejectedSourceCandidateEvidence": {
+        "checkedAt": "2026-12-12T18:34:44.712037+00:00",
+        "checkpoint": "archived-publisher-verification-063.json",
+        "reason": "Same series part2 primary source positively matches387, not this part1. Identity/date stay pending."
       }
     },
     {
