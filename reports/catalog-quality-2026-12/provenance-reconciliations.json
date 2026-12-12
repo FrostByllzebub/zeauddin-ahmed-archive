@@ -1078,6 +1078,36 @@
         },
         "scope": "Current note only. Exact source fields guarded, manuscript body/title and primary date/publication/URL unchanged by this provenance reconciliation."
       }
+    },
+    "2021-07-04-dhaka-bishbbidyaly-rbindrnath-ebng-birodhitar-kahini": {
+      "before": {
+        "authorNote": "Facebook public post identifies the ৪ জুলাই ২০২১ দৈনিক সংবাদ column ‘ঢাকা বিশ্ববিদ্যালয়, রবীন্দ্রনাথ এবং বিরোধিতার কাহিনী’; the complete body and publication metadata match this archive record. No safely verifiable original newspaper URL was exposed; none was invented.",
+        "publishedAt": "2021-07-04",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Facebook public post identifies the ৪ জুলাই ২০২১ দৈনিক সংবাদ column ‘ঢাকা বিশ্ববিদ্যালয়, রবীন্দ্রনাথ এবং বিরোধিতার কাহিনী’; the complete body and publication metadata match this archive record. No safely verifiable original newspaper URL was exposed; none was invented. On 2026-12-12 a full matching secondary repost was read at https://manikganj.ssbd24.com/2021/07/0239.html, under the reordered headline রবীন্দ্রনাথ বিরোধিতার কাহিনী এবং ঢাকা বিশ্ববিদ্যালয়, credited to জিয়াউদ্দীন আহমেদ and displaying 7/04/2021 08:05:00 AM (timezone unspecified). Direct HTTP 200 and decoded content markers were confirmed. This corroborates text identity and the existence of a same-day repost, but does not independently establish the primary Sangbad online date or printed edition date. Primary publisher/date/URL and the longer manuscript wording remain unchanged."
+      },
+      "evidence": {
+        "source": {
+          "checkedAt": "2026-12-12T09:16:12.779431+00:00",
+          "url": "https://manikganj.ssbd24.com/2021/07/0239.html",
+          "method": "Fresh full matching secondary repost read, including byline, displayed date/time and all substantive paragraphs through closing author bio. Direct HTTP 200 and decoded headline/byline/body markers confirmed.",
+          "secondaryTitle": "রবীন্দ্রনাথ বিরোধিতার কাহিনী এবং ঢাকা বিশ্ববিদ্যালয়",
+          "secondaryAuthor": "জিয়াউদ্দীন আহমেদ",
+          "secondaryDate": "2021-07-04",
+          "secondaryTimeLabel": "08:05:00 AM; timezone not supplied",
+          "unknowns": [
+            "Primary Sangbad newspaper URL and online date not independently verified.",
+            "Repost timestamp is not proof of primary newspaper online timing.",
+            "Printed edition date unknown."
+          ],
+          "owner": "archive editorial maintainer"
+        },
+        "reviewedAt": "2026-12-12T09:16:12.779431+00:00"
+      }
     }
   }
 }

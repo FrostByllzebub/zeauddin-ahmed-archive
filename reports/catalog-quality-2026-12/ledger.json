@@ -30470,17 +30470,122 @@
       "paragraphCount": 12,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "5ccf4c725b26b7e7546c72dee1ea43eba3664bcd02347e9ef53b93aa5a4585f2"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "8240f69f4bf34df622dc58574af05139878581e9bd8d91e28f4107346819b41c"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "3e9a145f087aca4a34cc237da5de0c0bbd91f50ddc1a1457cad92580488d9fa9"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "ab6b19ca61eb65ad016b7ada368cf80a8523baea9800acf50d9b571ad1f1597e"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "9c07e79257f42f7dffb5ba545feeb54aec199c2d807ce46a634bc345933b79bc"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "f412780e8a04b44d1c20700a5f82d97768889b4276d9a53bce0d5a77c7e5ea03"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "be77039d388f89f3d039b868811423f3dcbe5c7de450dff5f86745a4cad3d7fd"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "c5fd596c37cb2cd11734ab9798ae274ef0c103df64ab4f78ff3f1406763367ee"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "6efa9802e035fdf71c42231d80905427435eeaba16fe8099d528291cdf58c98b"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "b67facbd89c1dc361d363fe476e3263f6623c1b2df3b3670e8c21fd3e3140c1d"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "a77aa943eef3ca26a7eef45ef62cda8732b1a204a961bcdc496b86b6b5d7eb2b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "কর্মহীন মানুষেরা শহরে পাড়ি দেওয়ার",
+          "after": "কর্মহীন মানুষের শহরে পাড়ি দেওয়ার",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or genitive ending in narrow context; preserve author meaning, quotations, names and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "রাজনীতিবিদদের চেয়ে বরং বেশী",
+          "after": "রাজনীতিবিদদের চেয়ে বরং বেশি",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or genitive ending in narrow context; preserve author meaning, quotations, names and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "প্রকল্পে খুব বেশী দুর্নীতি",
+          "after": "প্রকল্পে খুব বেশি দুর্নীতি",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or genitive ending in narrow context; preserve author meaning, quotations, names and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "বালি বেশী ব্যবহার",
+          "after": "বালি বেশি ব্যবহার",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or genitive ending in narrow context; preserve author meaning, quotations, names and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "যারপরনাই খুশী হয়েছে",
+          "after": "যারপরনাই খুশি হয়েছে",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or genitive ending in narrow context; preserve author meaning, quotations, names and factual claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T09:04:34.682230+00:00",
+        "notes": "Original publisher URL absent; fresh exact-title/author query during full read unrelated. Manuscript caption and historical Facebook note alone are not new independent publisher identity/date proof. Date unchanged."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T09:00:53.225134+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "8240f69f4bf34df622dc58574af05139878581e9bd8d91e28f4107346819b41c",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all twelve stored paragraphs, title/caption/headings in four bounded outputs during the current audit; saved source paragraph hashes all matched before recording. Five narrow corrections: genitive মানুষের, three বেশি and খুশি. Preserve all figures, costs, percentages, units, dates and political/legal/economic/social/historical claims without factual adjudication. Preserve valid author words অকর্মক and figurative স্বাক্ষর without stylistic replacement, অগাস্ট/আগস্ট and এপ্রোচ transliterations, causative উঠিয়ে and converb ঘরে উঠে, supplied caption/closing. No original publisher URL and exact-title/author query unrelated; no new independent identity/date proof."
+        ],
+        "recordedAt": "2026-12-12T09:04:35.254Z"
       }
     },
     {
@@ -30492,17 +30597,100 @@
       "paragraphCount": 12,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "1f52642af3edef2df399c5f4c6f249e87e8a5820c55c1b6c7feb0e8ced4dfff4"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "0b506777e67fdd4bd367173c5db1dc5336d3a4a9731587e6671d65a9d10a53b4"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "86c925d0a711d9233f8aa017c82df5f11d60acd60d2351618dbd9592304fdcfb"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "7d75493c7df62929b1292c282adbd7d52c94ed461bdbf92d877fc5ef2372cb5b"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "3ee6c39e5f154916651fda82810ee1a440fba959c8aa95e573b6ad9902952087"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "8b4596a615d349840f63bcfa48fb4eab1bc884b0031b5812941dbb546133347f"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "b11984273e363765b59256d69e512dfd89ae063a6e96fde3e3b82205f0f1c3d2"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "6678ebebedc03518a082e57b5bb3edf98d81e401c16b2f3499c3baad5a2e21fa"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "f5e7ed1bf549ef1d5bde08b26bd1f9a9e4c67dad1f8cc915560290064b24d6c2"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "b67facbd89c1dc361d363fe476e3263f6623c1b2df3b3670e8c21fd3e3140c1d"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "a77aa943eef3ca26a7eef45ef62cda8732b1a204a961bcdc496b86b6b5d7eb2b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "নৌঘাঁটি গড়ে তুলেছ;",
+          "after": "নৌঘাঁটি গড়ে তুলেছে;",
+          "occurrences": 1,
+          "reason": "Correct truncated তুলেছে verb or short-vowel দাবি spelling in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "কিউবা দাবী করেছে",
+          "after": "কিউবা দাবি করেছে",
+          "occurrences": 1,
+          "reason": "Correct truncated তুলেছে verb or short-vowel দাবি spelling in narrow context; preserve meaning, names, quotations and factual claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T09:06:06.545975+00:00",
+        "notes": "Original publisher URL absent; fresh exact-title/author query unrelated. Supplied manuscript caption and historical Facebook note alone are not new independent publisher identity/date proof. Date unchanged."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T09:06:07.105Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0b506777e67fdd4bd367173c5db1dc5336d3a4a9731587e6671d65a9d10a53b4",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all twelve stored paragraphs, title/caption/headings in four bounded outputs. Two narrow corrections: truncated তুলেছে and দাবি. Preserve all quoted words, people/place/vaccine names, foreign transliteration variants including ক্যাস্ত্রো/ক্যাস্ট্রো and অ্যামেরিকা/আমেরিকা, older খৃষ্টান বন্দী and all economic/geographic/political/historical/legal/medical/vaccine assertions, monetary amounts, figures, efficacy percentages and dates without factual adjudication or endorsement. Preserve source caption and closing. Original publisher URL absent; exact-title/author query unrelated; no new independent identity/date verification."
+        ]
       }
     },
     {
@@ -30514,10 +30702,59 @@
       "paragraphCount": 12,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-no-change",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "6b3fd4cc3ea90962f2d8f1ce6c15cf04a6fc68550e7b8954200b5dacc071428e"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "02bb151200e062a115294e62c3837f46732febaf55f93250e46aa60a06819184"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "43e0acb7d99c986b081f5b20011045fb743c99fc2fefe451cf837faba5a3f8f5"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "af5aab9a133638620fa610b5c19869d882baf15a774d498a481891229acaec0f"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "455c6ea1ff26ea62df2bfb9b0848002a91bb63907e183129fd9aab2628476c9d"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "1fc6f25d4558c476212da8e29b7d8a3e6ce2152685ffd4001e8bbae3cd610a3f"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "94c3837ab7027e357e2fd99c9a9362c905eb83b0b32ce50bcd6c8f77c9baad2f"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "d479a43d0bdee43ff927ab4ce628965a31d71ad8213ab3905668583106036e9c"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "f5817cd3580670d7da1665a621ec65385bc92ffea2f565153fe3b31be7cc91b7"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "b67facbd89c1dc361d363fe476e3263f6623c1b2df3b3670e8c21fd3e3140c1d"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "a77aa943eef3ca26a7eef45ef62cda8732b1a204a961bcdc496b86b6b5d7eb2b"
+        }
+      ],
       "changes": [],
       "unresolved": [],
       "seoEvidence": {
@@ -30525,6 +30762,25 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T09:07:57.132207+00:00",
+        "notes": "Original publisher URL absent; fresh exact-title/author query unrelated. Internal caption and historical Facebook note alone not new independent publisher identity/date proof. Date unchanged."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T09:07:57.720Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "02bb151200e062a115294e62c3837f46732febaf55f93250e46aa60a06819184",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all twelve stored paragraphs, title/caption/headings in four bounded outputs. No unambiguous new spelling or punctuation correction needed. Preserve dictionary-attested বাড়ি/বাড়ী (https://accessibledictionary.gov.bd/bengali-to-bengali.php?alp=ব&page=40), previously verified গাড়ি/গাড়ী and নকশা/নক্সা variants; no stylistic normalization. Keep company/proper-name/foreign-term variants, quoted wording, source intro/outro, and all construction/fire-safety/legal/political/historical/social claims, figures, timings and dates without factual adjudication or endorsement. Do not negate the deliberate ironic claim that inspections themselves enable irregularities. Original URL absent and exact-title/author query unrelated; no new publisher identity/date proof."
+        ]
       }
     },
     {
@@ -30536,17 +30792,141 @@
       "paragraphCount": 12,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "bf00545967be27aa1fe75e4e7a57679d1d7a54da9338ae4e4feb4f117dddef60"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "c7b18f8ab3af453eaa7c593a68c1f79dea31dcc3ddd35bad6a29b11f0c35d74f"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "7e3885782fef910804ac667934bab50239859730205404a6f9ce35f4d28adc4e"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "0ccef9e3a13658cb94c9fb6f94a8d4d6f52d385ccf3bc8c23dc7dd752e0124c8"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "ea14783fbdf38284e7d308b950195c061c988572d50a0c0797351fe41a63ca07"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "7a1d2792539c5a1b642778fee48ca1e52ae1fb48649013bc177457225dff4836"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "5750b031c96987961c41d145928170458e16fd5425b4b770d3383c870fa485a1"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "bf719f85073439f1fce40e81735982ce8ed5a8bfc44d3c1181722a917e49cbe0"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "f202eb245270254517edb98354e90023a7725e634dbe9bf96cfea6e38eb18939"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "f735467b77f661babef72f05be4698415e4ce044ab2c95403fc01082358f22f4"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "a77aa943eef3ca26a7eef45ef62cda8732b1a204a961bcdc496b86b6b5d7eb2b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "অস্থির হয়ে উঠে বলে",
+          "after": "অস্থির হয়ে ওঠে বলে",
+          "occurrences": 1,
+          "reason": "Correct finite/infinitive vowel, emphatic যখনই, দাবি/বেশিক্ষণ/রিকশা spelling, or the mistyped adjective সমর্থ; preserve historical claims and original wording otherwise."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "সরকার যখনি তাদের",
+          "after": "সরকার যখনই তাদের",
+          "occurrences": 1,
+          "reason": "Correct finite/infinitive vowel, emphatic যখনই, দাবি/বেশিক্ষণ/রিকশা spelling, or the mistyped adjective সমর্থ; preserve historical claims and original wording otherwise."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "মানবতা জেগে উঠে,",
+          "after": "মানবতা জেগে ওঠে,",
+          "occurrences": 1,
+          "reason": "Correct finite/infinitive vowel, emphatic যখনই, দাবি/বেশিক্ষণ/রিকশা spelling, or the mistyped adjective সমর্থ; preserve historical claims and original wording otherwise."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "তাদের দাবী হচ্ছে",
+          "after": "তাদের দাবি হচ্ছে",
+          "occurrences": 1,
+          "reason": "Correct finite/infinitive vowel, emphatic যখনই, দাবি/বেশিক্ষণ/রিকশা spelling, or the mistyped adjective সমর্থ; preserve historical claims and original wording otherwise."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "শক্ত, সামর্থ্য কিছু লোক",
+          "after": "শক্ত, সমর্থ কিছু লোক",
+          "occurrences": 1,
+          "reason": "Correct finite/infinitive vowel, emphatic যখনই, দাবি/বেশিক্ষণ/রিকশা spelling, or the mistyped adjective সমর্থ; preserve historical claims and original wording otherwise."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "বেশীক্ষণ",
+          "after": "বেশিক্ষণ",
+          "occurrences": 1,
+          "reason": "Correct finite/infinitive vowel, emphatic যখনই, দাবি/বেশিক্ষণ/রিকশা spelling, or the mistyped adjective সমর্থ; preserve historical claims and original wording otherwise."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "রিক্সা বা ভ্যান",
+          "after": "রিকশা বা ভ্যান",
+          "occurrences": 1,
+          "reason": "Correct finite/infinitive vowel, emphatic যখনই, দাবি/বেশিক্ষণ/রিকশা spelling, or the mistyped adjective সমর্থ; preserve historical claims and original wording otherwise."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "রিক্সা-ভ্যান চালকদের",
+          "after": "রিকশা-ভ্যান চালকদের",
+          "occurrences": 1,
+          "reason": "Correct finite/infinitive vowel, emphatic যখনই, দাবি/বেশিক্ষণ/রিকশা spelling, or the mistyped adjective সমর্থ; preserve historical claims and original wording otherwise."
+        }
+      ],
+      "unresolved": [
+        {
+          "field": "body.0.paragraphs.7",
+          "text": "দেশের এমন অবস্থার সৃষ্টি হয়নি, কানাডা বা আমেরিকার মতো দীর্ঘদিন কর্মহীন লোকদের বসিয়ে বসিয়ে খাওয়ানো সম্ভব।",
+          "question": "Restore apparently missing যে after সৃষ্টি হয়নি? Full sentence and article link sent to owner.",
+          "owner": "archive owner",
+          "status": "awaiting-owner-confirmation"
+        }
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-12T09:15:39.316706+00:00",
+        "paragraphsRead": 12,
+        "titleAndCaptionReviewed": true,
+        "notes": "All twelve stored paragraphs plus title, caption and headings read in bounded outputs across the current review. Eight word-level spelling/verb-form corrections in eight exact replacement rules; possible missing যে left unchanged pending owner. Preserved vaccine/clinical assertions, figures, dates, names, ইংল্যাণ্ড, একাউন্ট, সবজী (government dictionary attests সবজি/সবজী), টুকরি, অনবচ্ছিন্ন and original author bio/contact. This is proofreading of a historical column, not validation of its medical claims."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T09:15:39.316706+00:00",
+        "notes": "Original publisher URL absent. Fresh exact-title/author searches did not recover an attributable original publisher page. Facebook share timestamp 10 July is not treated as proof of an online newspaper date; manuscript identifies 11 July. Identity and primary date remain pending."
       }
     },
     {
@@ -30556,19 +30936,179 @@
       "url": "https://zeauddinahmed.com/articles/2021-07-04-dhaka-bishbbidyaly-rbindrnath-ebng-birodhitar-kahini",
       "baselineTextSha256": "244cdfb44f5e8dba4088b9d7b2ae6cea518aace30bb2d31f5ced98d77e56a14f",
       "paragraphCount": 13,
-      "identity": "pending",
+      "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "363f8b1ef10a9ad6e305bb8134c28239f3bb0a6a6f923ef1ed8fb55d43a28e18"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "f6449e846ac0dbb191164cd61359066616c57471c47050552954c08f5f5c602c"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "03f5e933a86de89d77f630f97ac7646bcd991735f18b669a32df7858ae74b123"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "08b579ce51a697716a8c30b0a29ce2a0ed3b8a0078e814bc731300220b2986c3"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "46ddb953cb786b2d5fe9f2ef252264a070aeee6b4cf1d9665af093246d71b270"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "daf16e19698aebdb07d24c5bbed033800c239b0441f95b8d1dcfa1fbe6bbfdce"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "ccdb814905502fbbc6c2ca3ba03d5374e2783bc1502e8ea1689e23454ca54b95"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "75cbcb2a70bad53b509f2e21cd9cf8ddb3e35b547c8dc40bfdbf20c353e09ba9"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "76a8fc25a8855d6a820d61010ee5bcd18d8c967a9f05c5672b63d86812f9865f"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "3651403b0bda6bda13c42996b850b8a81c0265cf4fa3b8fd2ac32577d7040fcf"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "53fa942c150a0b0875e09046c76af095f70ff7f2336f34ab8e1203c23f0966b7"
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "sha256": "a77aa943eef3ca26a7eef45ef62cda8732b1a204a961bcdc496b86b6b5d7eb2b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সাথে বেশী থাকায়",
+          "after": "সাথে বেশি থাকায়",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, infinitive ওঠায়, or missing locative/genitive inflection in narrow context; preserve names, book/song titles, historical assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "জনপ্রিয় হয়ে উঠায়",
+          "after": "জনপ্রিয় হয়ে ওঠায়",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, infinitive ওঠায়, or missing locative/genitive inflection in narrow context; preserve names, book/song titles, historical assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "আলী নিয়ামতের একটি লেখাও",
+          "after": "আলী নিয়ামতের একটি লেখায়ও",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, infinitive ওঠায়, or missing locative/genitive inflection in narrow context; preserve names, book/song titles, historical assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "তাঁর বিলেত যাওয়া কর্মসূচী",
+          "after": "তাঁর বিলেত যাওয়ার কর্মসূচি",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, infinitive ওঠায়, or missing locative/genitive inflection in narrow context; preserve names, book/song titles, historical assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠাতাদের",
+          "after": "ঢাকা বিশ্ববিদ্যালয়ের প্রতিষ্ঠাতাদের",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, infinitive ওঠায়, or missing locative/genitive inflection in narrow context; preserve names, book/song titles, historical assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "সবচেয়ে বেশী দৃষ্টিকটু",
+          "after": "সবচেয়ে বেশি দৃষ্টিকটু",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, infinitive ওঠায়, or missing locative/genitive inflection in narrow context; preserve names, book/song titles, historical assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "প্রতিষ্ঠার দাবী",
+          "after": "প্রতিষ্ঠার দাবি",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, infinitive ওঠায়, or missing locative/genitive inflection in narrow context; preserve names, book/song titles, historical assertions and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "বেশী",
+          "after": "বেশি",
+          "occurrences": 2,
+          "reason": "Correct short-vowel spelling, infinitive ওঠায়, or missing locative/genitive inflection in narrow context; preserve names, book/song titles, historical assertions and quotations."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "provenanceEvidence": {
+        "checkedAt": "2026-12-12T09:16:12.779431+00:00",
+        "url": "https://manikganj.ssbd24.com/2021/07/0239.html",
+        "method": "Fresh full matching secondary repost read, including byline, displayed date/time and all substantive paragraphs through closing author bio. Direct HTTP 200 and decoded headline/byline/body markers confirmed.",
+        "secondaryTitle": "রবীন্দ্রনাথ বিরোধিতার কাহিনী এবং ঢাকা বিশ্ববিদ্যালয়",
+        "secondaryAuthor": "জিয়াউদ্দীন আহমেদ",
+        "secondaryDate": "2021-07-04",
+        "secondaryTimeLabel": "08:05:00 AM; timezone not supplied",
+        "unknowns": [
+          "Primary Sangbad newspaper URL and online date not independently verified.",
+          "Repost timestamp is not proof of primary newspaper online timing.",
+          "Printed edition date unknown."
+        ],
+        "owner": "archive editorial maintainer"
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-12T09:16:12.779431+00:00",
+        "url": "https://manikganj.ssbd24.com/2021/07/0239.html",
+        "method": "Fresh full matching secondary repost read, including byline, displayed date/time and all substantive paragraphs through closing author bio. Direct HTTP 200 and decoded headline/byline/body markers confirmed.",
+        "secondaryTitle": "রবীন্দ্রনাথ বিরোধিতার কাহিনী এবং ঢাকা বিশ্ববিদ্যালয়",
+        "secondaryAuthor": "জিয়াউদ্দীন আহমেদ",
+        "secondaryDate": "2021-07-04",
+        "secondaryTimeLabel": "08:05:00 AM; timezone not supplied",
+        "unknowns": [
+          "Primary Sangbad newspaper URL and online date not independently verified.",
+          "Repost timestamp is not proof of primary newspaper online timing.",
+          "Printed edition date unknown."
+        ],
+        "owner": "archive editorial maintainer",
+        "outcome": "Matching secondary full text available; primary newspaper URL absent."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T09:16:12.779431+00:00",
+        "notes": "Verified same-author full secondary repost; retain main Sangbad attribution and date pending independent primary evidence. Secondary contains its own typos, which are not imported."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T09:16:13.379Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "f6449e846ac0dbb191164cd61359066616c57471c47050552954c08f5f5c602c",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all thirteen stored paragraphs plus title/caption/headings in four bounded outputs. Corrected vowel spelling and clear locative/genitive inflections only; preserved quotations, names, source book/song titles, historical claims and all numeric dates. Kept dictionary-attested সম্বর্ধনা/সম্বলিত, historical বাঙলা/কাহিনী/ঠাকুরবাড়ী and original author bio/contact. Read full matching secondary repost separately; original Sangbad identity/date remains independently uncertain."
+        ]
       }
     },
     {
