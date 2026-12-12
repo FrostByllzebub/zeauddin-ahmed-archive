@@ -9804,5 +9804,76 @@
       "occurrences": 1,
       "reason": "Correct narrow case/verb spelling, accidental repeated word or redundant punctuation only; preserve direct quotations and historical assertions."
     }
+  ],
+  "2020-01-12-smr-bishard-soleimani": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "পরিবার থেকে উঠা আসা",
+      "after": "পরিবার থেকে উঠে আসা",
+      "occurrences": 1,
+      "reason": "Correct unambiguous converb/case spelling only; preserve all names, meaning and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "সন্ত্রাসী কর্মকাণ্ডে চালায়।",
+      "after": "সন্ত্রাসী কর্মকাণ্ড চালায়।",
+      "occurrences": 1,
+      "reason": "Correct unambiguous converb/case spelling only; preserve all names, meaning and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "ধ্বংস হয় গেলে",
+      "after": "ধ্বংস হয়ে গেলে",
+      "occurrences": 1,
+      "reason": "Correct unambiguous converb/case spelling only; preserve all names, meaning and historical assertions."
+    }
+  ],
+  "2019-12-29-bharter-samprdayik-pdkshep": [
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "তামিল উদ্বাস্তুুদের ভারতে",
+      "after": "তামিল উদ্বাস্তুদের ভারতে",
+      "occurrences": 1,
+      "reason": "Correct unambiguous vowel/case/adjective/finite verb spelling only; preserve quotations and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "সংবিধানের উদ্দেশ্য পরিপন্থি।",
+      "after": "সংবিধানের উদ্দেশ্যের পরিপন্থি।",
+      "occurrences": 1,
+      "reason": "Correct unambiguous vowel/case/adjective/finite verb spelling only; preserve quotations and historical assertions."
+    }
+  ],
+  "2019-12-15-angg-prtyngg-sngyojne-ain": [
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "নাস্তিক অভিধায়ে আখ্যায়িত",
+      "after": "নাস্তিক অভিধায় আখ্যায়িত",
+      "occurrences": 1,
+      "reason": "Correct unambiguous vowel/case/adjective/finite verb spelling only; preserve quotations and historical assertions."
+    }
+  ],
+  "2019-12-08-sdk-durghtna-o-ntun-ain": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বাস ধাক্কায় দু’জন",
+      "after": "বাসের ধাক্কায় দু’জন",
+      "occurrences": 1,
+      "reason": "Correct unambiguous vowel/case/adjective/finite verb spelling only; preserve quotations and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "এত ভয়ঙ্কর হয়ে উঠে যে,",
+      "after": "এত ভয়ঙ্কর হয়ে ওঠে যে,",
+      "occurrences": 1,
+      "reason": "Correct unambiguous vowel/case/adjective/finite verb spelling only; preserve quotations and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "শক্ত, সামর্থ্য লোকদের",
+      "after": "শক্ত, সমর্থ লোকদের",
+      "occurrences": 1,
+      "reason": "Correct unambiguous vowel/case/adjective/finite verb spelling only; preserve quotations and historical assertions."
+    }
   ]
 }
