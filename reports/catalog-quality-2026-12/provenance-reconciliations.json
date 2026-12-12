@@ -879,6 +879,53 @@
           "scope": "Read complete main publisher text lines 57–64 through author bio line 65, with title/author/online date lines 52–56. Ignore repeated pull quote line 63. Same seven-paragraph manuscript with minor publisher wording/spelling variations. No print date inferred."
         }
       }
+    },
+    "2022-02-03-lutera-rukho-swodesh-bachao": {
+      "before": {
+        "authorNote": "Targeted Facebook-profile searches for the catalog title ‘লুটেরা রুখো, স্বদেশ বাঁচাও’ and the shorter phrase ‘লুটেরা রুখো’ returned no public Zeauddin Ahmed Bitu post. No Facebook article-body, date, newspaper, or URL claim was inferred; the existing record remains unresolved from Facebook.",
+        "publishedAt": "2022-02-03",
+        "publication": "সাম্প্রতিক দেশকাল",
+        "section": "মতামত",
+        "originalUrl": "https://www.shampratikdeshkal.com/opinion/69916"
+      },
+      "after": {
+        "authorNote": "Fresh audit visually inspected the preserved original publisher PDF/image captures because both live URLs are currently inaccessible. Sampratik Deshkal displays রুখো লুটেরা, বাঁচাও স্বদেশ, credits জিয়াউদ্দীন আহমেদ and dates the article 3 February 2022 at 14:48. Substantial opening and closing passages match this manuscript. Newsbangla24 displays ‘বেগমপাড়া’ বন্ধ হবে কীভাবে, the same author and 6 February 2022 at 18:52, with matching opening text. Per the owner’s explicit instruction, retain ‘লুটেরা রুখো, স্বদেশ বাঁচাও’ as the main archive title and the existing Newsbangla republication notice. Existing primary date, publication and source URL remain unchanged. PDF creation/capture timestamps are not publication dates; printed-edition date is unknown. Earlier Facebook-search note remains in frozen history."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-12T06:49:26.878171+00:00",
+          "url": "https://www.shampratikdeshkal.com/opinion/69916",
+          "title": "রুখো লুটেরা, বাঁচাও স্বদেশ",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "displayDate": "০৩ ফেব্রুয়ারি ২০২২, ১৪:৪৮",
+          "scope": "Fresh visual inspection of preserved original publisher captures. Both PDFs are image-only, one tall page each: pdftotext produced no text, so no inferred textual verification. Rendered Deshkal whole page and high-resolution header/closing body, visually matched title/byline/date and substantial opening/closing manuscript passages. Newsbangla header and opening body inspected: ‘বেগমপাড়া’ বন্ধ হবে কীভাবে, ৬ ফেব্রুয়ারি ২০২২ ১৮:৫২, same author and matching opening text. Existing primary archive title retained as explicitly owner directed; publication headline variant recorded privately. Both live URLs currently inaccessible via web tool. Dates from article headers, not capture creation dates or site navigation dates. No print date inferred.",
+          "preservedAssets": [
+            {
+              "path": "public/articles/2022-02-03-lutera-rukho-swodesh-bachao-deshkal-source.pdf",
+              "sha256": "a74ff2f4b18ca7ac0312e4a35fe6c8cd49da14356bc8c94f906029972630ab3c"
+            },
+            {
+              "path": "public/articles/2022-02-03-lutera-rukho-swodesh-bachao-deshkal-source.png",
+              "sha256": "61f6b1dc7ba74525440c4307bd08761b8736f95c0f074d660e53eda212242b52"
+            },
+            {
+              "path": "public/articles/2022-02-03-lutera-rukho-swodesh-bachao-newsbangla-source.pdf",
+              "sha256": "f5525b6b717a06c2269c852ad5af25a7376819e7149a327647ab03d6f114ba48"
+            },
+            {
+              "path": "public/articles/2022-02-03-lutera-rukho-swodesh-bachao-newsbangla-source.png",
+              "sha256": "26dffcfce275e8c375147e7ecb9de86bd0190746aa90063e83db17f61f23fecb"
+            }
+          ],
+          "alternateEdition": {
+            "url": "https://www.newsbangla24.com/column/178402/How-will-Begampara-be-closed",
+            "title": "‘বেগমপাড়া’ বন্ধ হবে কীভাবে",
+            "displayDate": "৬ ফেব্রুয়ারি ২০২২ ১৮:৫২",
+            "publication": "newsbangla24"
+          }
+        }
+      }
     }
   }
 }

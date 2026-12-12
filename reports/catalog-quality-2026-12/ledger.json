@@ -25929,19 +25929,170 @@
       "url": "https://zeauddinahmed.com/articles/2022-02-03-lutera-rukho-swodesh-bachao",
       "baselineTextSha256": "f333102d747df61e4b2fdfba8070ff5db11d27047a5952a41b00895f410e5d4a",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "d917e1cfe8adf86f80f4daed55af56399b847090f38e778717ff32d34b470167"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "84df831253054414335b11207d07ff5156ad6e8c41b77121ac113c8f7e22fbee"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e5b22670b0afa0ca6171a93fc3aac41928ba9ed69519ecb16b32107fad10f47b"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "25edc0d77e8b65f688a0a2d9704045af90de17a47b0d509dfd2d2bbbd5480a8b"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "6077b18d8b54926f7bc097fabff9d848b0e7307f27a4924052e94cf3e80ce2f5"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "f4044ec6290d1c1a92261cfaa55bc3132546523b886996bcf99ee62358401903"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "d61913fefd41ba07f893da0db4ee211134fd1e6e50eef9c5a7d3baf9617201cd"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "বাংলাদেশী",
+          "after": "বাংলাদেশি",
+          "occurrences": 2,
+          "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "বাংলাদেশী",
+          "after": "বাংলাদেশি",
+          "occurrences": 1,
+          "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বাংলাদেশী",
+          "after": "বাংলাদেশি",
+          "occurrences": 1,
+          "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বাংলাদেশী",
+          "after": "বাংলাদেশি",
+          "occurrences": 1,
+          "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "সাংবাদিকদের সংগঠন আইসিজেএস",
+          "after": "সাংবাদিকদের সংগঠন আইসিআইজে",
+          "occurrences": 1,
+          "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "পথ দিয়ে বিমানে উঠেন",
+          "after": "পথ দিয়ে বিমানে ওঠেন",
+          "occurrences": 1,
+          "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T06:49:26.878171+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/69916",
+        "title": "রুখো লুটেরা, বাঁচাও স্বদেশ",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "০৩ ফেব্রুয়ারি ২০২২, ১৪:৪৮",
+        "scope": "Fresh visual inspection of preserved original publisher captures. Both PDFs are image-only, one tall page each: pdftotext produced no text, so no inferred textual verification. Rendered Deshkal whole page and high-resolution header/closing body, visually matched title/byline/date and substantial opening/closing manuscript passages. Newsbangla header and opening body inspected: ‘বেগমপাড়া’ বন্ধ হবে কীভাবে, ৬ ফেব্রুয়ারি ২০২২ ১৮:৫২, same author and matching opening text. Existing primary archive title retained as explicitly owner directed; publication headline variant recorded privately. Both live URLs currently inaccessible via web tool. Dates from article headers, not capture creation dates or site navigation dates. No print date inferred.",
+        "preservedAssets": [
+          {
+            "path": "public/articles/2022-02-03-lutera-rukho-swodesh-bachao-deshkal-source.pdf",
+            "sha256": "a74ff2f4b18ca7ac0312e4a35fe6c8cd49da14356bc8c94f906029972630ab3c"
+          },
+          {
+            "path": "public/articles/2022-02-03-lutera-rukho-swodesh-bachao-deshkal-source.png",
+            "sha256": "61f6b1dc7ba74525440c4307bd08761b8736f95c0f074d660e53eda212242b52"
+          },
+          {
+            "path": "public/articles/2022-02-03-lutera-rukho-swodesh-bachao-newsbangla-source.pdf",
+            "sha256": "f5525b6b717a06c2269c852ad5af25a7376819e7149a327647ab03d6f114ba48"
+          },
+          {
+            "path": "public/articles/2022-02-03-lutera-rukho-swodesh-bachao-newsbangla-source.png",
+            "sha256": "26dffcfce275e8c375147e7ecb9de86bd0190746aa90063e83db17f61f23fecb"
+          }
+        ],
+        "alternateEdition": {
+          "url": "https://www.newsbangla24.com/column/178402/How-will-Begampara-be-closed",
+          "title": "‘বেগমপাড়া’ বন্ধ হবে কীভাবে",
+          "displayDate": "৬ ফেব্রুয়ারি ২০২২ ১৮:৫২",
+          "publication": "newsbangla24"
+        }
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T06:49:26.878171+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/69916",
+        "title": "রুখো লুটেরা, বাঁচাও স্বদেশ",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "০৩ ফেব্রুয়ারি ২০২২, ১৪:৪৮",
+        "scope": "Fresh visual inspection of preserved original publisher captures. Both PDFs are image-only, one tall page each: pdftotext produced no text, so no inferred textual verification. Rendered Deshkal whole page and high-resolution header/closing body, visually matched title/byline/date and substantial opening/closing manuscript passages. Newsbangla header and opening body inspected: ‘বেগমপাড়া’ বন্ধ হবে কীভাবে, ৬ ফেব্রুয়ারি ২০২২ ১৮:৫২, same author and matching opening text. Existing primary archive title retained as explicitly owner directed; publication headline variant recorded privately. Both live URLs currently inaccessible via web tool. Dates from article headers, not capture creation dates or site navigation dates. No print date inferred.",
+        "preservedAssets": [
+          {
+            "path": "public/articles/2022-02-03-lutera-rukho-swodesh-bachao-deshkal-source.pdf",
+            "sha256": "a74ff2f4b18ca7ac0312e4a35fe6c8cd49da14356bc8c94f906029972630ab3c"
+          },
+          {
+            "path": "public/articles/2022-02-03-lutera-rukho-swodesh-bachao-deshkal-source.png",
+            "sha256": "61f6b1dc7ba74525440c4307bd08761b8736f95c0f074d660e53eda212242b52"
+          },
+          {
+            "path": "public/articles/2022-02-03-lutera-rukho-swodesh-bachao-newsbangla-source.pdf",
+            "sha256": "f5525b6b717a06c2269c852ad5af25a7376819e7149a327647ab03d6f114ba48"
+          },
+          {
+            "path": "public/articles/2022-02-03-lutera-rukho-swodesh-bachao-newsbangla-source.png",
+            "sha256": "26dffcfce275e8c375147e7ecb9de86bd0190746aa90063e83db17f61f23fecb"
+          }
+        ],
+        "alternateEdition": {
+          "url": "https://www.newsbangla24.com/column/178402/How-will-Begampara-be-closed",
+          "title": "‘বেগমপাড়া’ বন্ধ হবে কীভাবে",
+          "displayDate": "৬ ফেব্রুয়ারি ২০২২ ১৮:৫২",
+          "publication": "newsbangla24"
+        }
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T06:49:27.413Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "723f2f3f28e5b7c742520d885cb13debe96d9e152fb4425a603b0ad6db280321",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all seven paragraphs, title, caption and headings fully. Seven spelling occurrences in six guarded rules: five বাংলাদেশি vowels, present finite ওঠেন, same organization acronym আইসিআইজে corroborated by https://www.icij.org/investigations/panama-papers/. Preserve every financial legal historical political claim and figure without adjudication; older কর্মসূচী ভিরমি পাউণ্ড আণ্ডার ইণ্ডেন্টিং and foreign names retained. Owner main title and existing republication notice unchanged. Fresh visual archived-publisher identity/date evidence documented with four asset SHA256 hashes; live originals inaccessible. Image-only PDFs rendered for inspection, no fabricated text extraction."
+        ]
       }
     },
     {
@@ -25953,17 +26104,79 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "a442027d4c491e169dd3c7bb41306f48496e68eaa8474fe94abbd0c84f087a4a"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "69a4ee78b9582ada49bdf8fa104336ea4ce3a77e60e28b4060d95417f7212cb0"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "43a64f5c704e6c98b6e9b3f458d5bfb54359cc934e41297be16f6b0f03786632"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "f43a42cfec17d5d7d01dafdc183394969194abc4bbf01bc75d374baa4fa4fda1"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "c71e2685c42b2e3f0b1ecd2228af6c563a30808f60517db03d235105d2138ef0"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "446476c376c33e9ec3689c2f17ec858b8761ffff0c8fd9d4586f238e44d7a7f6"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "d8bbf5e21d9cecdf8a2211e71b161afe5f3704244653148b8b1d029c7e3195b2"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "পুলিশ-শিক্ষার্থী সংঘাত বেধে যায়",
+          "after": "পুলিশ-শিক্ষার্থী সংঘাত বেঁধে যায়",
+          "occurrences": 1,
+          "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "ফরিদ উদ্দিন আহমদের পদত্যাগের দাবিতে রূপ নেয়",
+          "after": "ফরিদ উদ্দিন আহমেদের পদত্যাগের দাবিতে রূপ নেয়",
+          "occurrences": 1,
+          "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; fresh exact-title/author search returned unrelated sources. Historical Facebook note retained; no fresh identity/date proof."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T06:49:27.957Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ed4bf18922a8622fc591463e295ef84a3e68486c7744ca54cc8c96737cc1bc37",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all seven paragraphs, title, caption and headings fully in bounded outputs; reread metadata and paragraphs 0–2 after first mixed command output truncation. Two narrow corrections: nasal বেঁধে and one surname আহমেদের for the same explicitly named VC, matching another existing mention and contemporary Jamuna313386. Preserve all other names including professor আব্দুল মতিন চৌধুরী, quotes and historical legal political medical/psychological assertions, allegations and numerical dates without factual adjudication. Retain accepted older ভাঙ্গালেন টেণ্ডার যোগান ছিলো নেয়া আঙ্গিনা, attested তোষামোদী and author ellipsis আওয়ামী চাচ্ছে; no stylistic rewrite. Source URL absent, no fresh primary identity/date proof."
+        ]
       }
     },
     {
