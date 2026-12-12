@@ -1,0 +1,592 @@
+{
+  "version": 250,
+  "verifiedAt": "2026-12-12T14:46:51.711687+00:00",
+  "sourceCommit": "3dea5d18aee786c896251cccd527970678683fcc",
+  "githubCommit": "748a8d854ffdb1e191c0e98db8b9dac426b7734a",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_25d319f407648191a1580d0e9ebdd2f8",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_000000009e0481f5a439d3b98d379f49",
+    "content_hash": "sha256:b60bb086c362d41c62e29e7d3da09c4f2f613db1587772659b1452184940cffd",
+    "size_bytes": 177152000,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d5e0f1ef081918d2ac600902cc6a7",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_25d319f407648191a1580d0e9ebdd2f8",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T14:45:48.175004+00:00"
+  },
+  "archiveHashScope": "Normalized native TAR returned by save_site_version; separate local gzip hash below.",
+  "localGzipSha256": "b19a15d602065d8817820658429d99e26b90bfd517a5abcb03101496dfc05411",
+  "localGzipBytes": 129096489,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48987213876,
+    "conclusion": "success",
+    "headSha": "748a8d854ffdb1e191c0e98db8b9dac426b7734a",
+    "status": "completed"
+  },
+  "exactLiveVerification": {
+    "verifiedAt": "2026-12-12T14:46:14.574078+00:00",
+    "revision": "17c0d6456f055d23717cbd77875aae5ed529b42f64dce3f0cf95aea2f17940c7",
+    "paragraphs": [
+      {
+        "slug": "2018-03-04-biman-atke-dil-msha",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2018-01-01-feik-niuj-ayaoyard",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-01-01-kmiuniti-pulishing",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-01-01-kmiuniti-pulishing",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2018-01-01-gultir-jny-mrityudnd",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2018-01-01-gultir-jny-mrityudnd",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-01-01-ftoyabajir-yupkashthe-bli",
+        "field": "body.0.paragraphs.4"
+      }
+    ],
+    "count": 7,
+    "rules": 8,
+    "occurrences": 8,
+    "exactLiveEdits": {
+      "2018-03-04-biman-atke-dil-msha": [
+        {
+          "field": "body.0.paragraphs.13",
+          "before": "তাই শত চেষ্টাও সিটি করপোরেশন",
+          "after": "তাই শত চেষ্টায়ও সিটি করপোরেশন",
+          "occurrences": 1,
+          "reason": "Restore locative case suffix only; preserve the original assertion."
+        }
+      ],
+      "2018-01-01-feik-niuj-ayaoyard": [
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "বারবার ক্ষমা চাওয়ায় কারণে",
+          "after": "বারবার ক্ষমা চাওয়ার কারণে",
+          "occurrences": 1,
+          "reason": "Correct possessive suffix only; preserve the original allegation."
+        }
+      ],
+      "2018-01-01-kmiuniti-pulishing": [
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "প্রশাসনিক ব্যবস্থার নেয়ার হুমকি",
+          "after": "প্রশাসনিক ব্যবস্থা নেয়ার হুমকি",
+          "occurrences": 1,
+          "reason": "Correct erroneous suffix, missing infinitive vowel or infinitive verb spelling only; preserve the original narrative."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "যখন ছেড়েই দিত হবে",
+          "after": "যখন ছেড়েই দিতে হবে",
+          "occurrences": 1,
+          "reason": "Correct erroneous suffix, missing infinitive vowel or infinitive verb spelling only; preserve the original narrative."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "গজিয়ে উঠা জঙ্গিদের",
+          "after": "গজিয়ে ওঠা জঙ্গিদের",
+          "occurrences": 1,
+          "reason": "Correct erroneous suffix, missing infinitive vowel or infinitive verb spelling only; preserve the original narrative."
+        }
+      ],
+      "2018-01-01-gultir-jny-mrityudnd": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "তাদের মধ্য সদ্ভাব কখনোই",
+          "after": "তাদের মধ্যে সদ্ভাব কখনোই",
+          "occurrences": 1,
+          "reason": "Restore missing case or nationality suffix only; preserve original historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "হাজার হাজার ফিলিস্তিন যাদের হাতে",
+          "after": "হাজার হাজার ফিলিস্তিনি যাদের হাতে",
+          "occurrences": 1,
+          "reason": "Restore missing case or nationality suffix only; preserve original historical assertions."
+        }
+      ],
+      "2018-01-01-ftoyabajir-yupkashthe-bli": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "ফতোয়া দিয়ে ১০১ দোররা মারার ঘটনা আমাদের এলাকায় কখনো দেখেনি।",
+          "after": "ফতোয়া দিয়ে ১০১ দোররা মারার ঘটনা আমাদের এলাকায় কখনো দেখিনি।",
+          "occurrences": 1,
+          "reason": "Correct first-person verb vowel to match narrator আমি; preserve original narrative."
+        }
+      ],
+      "2018-01-01-bidyu-sbhytar-mapkathi": []
+    }
+  },
+  "preservedTextVerification": {
+    "verifiedAt": "2026-12-12T14:46:14.313752+00:00",
+    "unchangedParagraphs": [
+      {
+        "slug": "2018-03-04-biman-atke-dil-msha",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2018-03-04-biman-atke-dil-msha",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-03-04-biman-atke-dil-msha",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-03-04-biman-atke-dil-msha",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-03-04-biman-atke-dil-msha",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2018-01-01-feik-niuj-ayaoyard",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2018-01-01-feik-niuj-ayaoyard",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2018-01-01-feik-niuj-ayaoyard",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-01-01-feik-niuj-ayaoyard",
+        "field": "body.0.paragraphs.14"
+      },
+      {
+        "slug": "2018-01-01-feik-niuj-ayaoyard",
+        "field": "body.0.paragraphs.15"
+      },
+      {
+        "slug": "2018-01-01-kmiuniti-pulishing",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2018-01-01-kmiuniti-pulishing",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-01-01-kmiuniti-pulishing",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-01-01-kmiuniti-pulishing",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-01-01-gultir-jny-mrityudnd",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2018-01-01-gultir-jny-mrityudnd",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2018-01-01-gultir-jny-mrityudnd",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-01-01-gultir-jny-mrityudnd",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-01-01-gultir-jny-mrityudnd",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-01-01-ftoyabajir-yupkashthe-bli",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2018-01-01-ftoyabajir-yupkashthe-bli",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2018-01-01-ftoyabajir-yupkashthe-bli",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-01-01-ftoyabajir-yupkashthe-bli",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-01-01-ftoyabajir-yupkashthe-bli",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2018-01-01-ftoyabajir-yupkashthe-bli",
+        "field": "body.0.paragraphs.14"
+      },
+      {
+        "slug": "2018-01-01-ftoyabajir-yupkashthe-bli",
+        "field": "body.0.paragraphs.15"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.0"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.1"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.2"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.14"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.15"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.16"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.17"
+      },
+      {
+        "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+        "field": "body.0.paragraphs.18"
+      }
+    ],
+    "count": 45
+  },
+  "liveSeoEvidence": {
+    "checkpoint": "live-checkpoint-250.json",
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": []
+  },
+  "smoke": {
+    "passed": true,
+    "scope": "All500 article routes/images, revision agreement, document security headers, Bengali search, feed and anonymous private-endpoint denial."
+  },
+  "articleReviewEvidence": [
+    {
+      "number": 467,
+      "slug": "2018-03-04-biman-atke-dil-msha",
+      "status": "needs-owner-confirmation",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:38:52.014889+00:00",
+        "recordedAt": "2026-12-12T14:38:52.158857+00:00",
+        "paragraphsRead": 18,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0f28261e3aabe39da559517f475cafdf9c436668ba25387a1ce56582c322a037",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Actually read all18 stored paragraphs/title/caption/empty heading in three bounded outputs. One clear suffix correction শত চেষ্টায়ও. Preserve all historical aviation, mosquito biology, health, pesticide, environmental and political claims including 47 teeth, sex roles, counts and DDT restrictions; no informational correction or current medical guidance. Keep airline transliteration variants, এক্তিয়ার/সময়মত/নেবানো/নারিকেল/ভিজা and quotations, proper names অর্ণব/জিতু/আনিসুল হক, intake/bio/email. Repeated মশার phrase explicitly owner pending. Exact title/byline search unrelated; no primary identity/date verification. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.13",
+          "before": "তাই শত চেষ্টাও সিটি করপোরেশন",
+          "after": "তাই শত চেষ্টায়ও সিটি করপোরেশন",
+          "occurrences": 1,
+          "reason": "Restore locative case suffix only; preserve the original assertion."
+        }
+      ],
+      "unresolved": [
+        "Paragraph5 এসব জলাশয়ে মশার বংশবিস্তার করে মশা: owner asked whether extra মশার should be removed; original retained."
+      ]
+    },
+    {
+      "number": 468,
+      "slug": "2018-01-01-feik-niuj-ayaoyard",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:39:34.984770+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "00fba7fef064ff5932491b413078b9354637f161e4e001b397d21336c878dc79",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all21 stored paragraphs/title/caption/emptyheading in three bounded outputs. One clear possessive suffix চাওয়ার কারণে. Preserve split paragraph3/4 sentence rather than unauthorized restructuring, proper-name transliterations including রিপাবলিকন/নীল আর্মস্ট্রং, old ফেব্রুয়ারী/পাগলামী/হাল্কা, all political/media/economic statistics, rumors and factual assertions as historical author text without factual updates; intake/bio/email retained. Manuscript heading claims11February2018 but catalog year-only precision remains unchanged pending online-date evidence. Search returned other later author articles discussing same phrase, not this primary publication.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:39:35.538Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "বারবার ক্ষমা চাওয়ায় কারণে",
+          "after": "বারবার ক্ষমা চাওয়ার কারণে",
+          "occurrences": 1,
+          "reason": "Correct possessive suffix only; preserve the original allegation."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 469,
+      "slug": "2018-01-01-kmiuniti-pulishing",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:40:19.163959+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "868b0eb5b8a28f0a4a52a0bad2316eedc63fd1aa6f2f1dfee74fbc1566ccb760",
+        "captionSha256": "b7a6e636e0c2126cbe797e668abcd294994e8913ff4630dd8c9ca08021dbeee8",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all15 stored paragraphs/title/caption/emptyheading in three bounded outputs. Three clear spelling/suffix corrections: ব্যবস্থা নেয়ার, দিতে হবে, গজিয়ে ওঠা. Preserve all historical political/policing allegations and anecdotal claims including minister মতিন সাহেব, direct quotations and dialect, narrator relative anonymity, older হেনস্থা/ধর্ণা/গুণ্ডা/নেয়া/জানুয়ারী variants, all intake/bio/email. No factual or structural changes. Manuscript footer claims21January2018, not independently verified online date; year-only catalog retained. Exact-title/byline/year search no results.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:40:19.723Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "প্রশাসনিক ব্যবস্থার নেয়ার হুমকি",
+          "after": "প্রশাসনিক ব্যবস্থা নেয়ার হুমকি",
+          "occurrences": 1,
+          "reason": "Correct erroneous suffix, missing infinitive vowel or infinitive verb spelling only; preserve the original narrative."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "যখন ছেড়েই দিত হবে",
+          "after": "যখন ছেড়েই দিতে হবে",
+          "occurrences": 1,
+          "reason": "Correct erroneous suffix, missing infinitive vowel or infinitive verb spelling only; preserve the original narrative."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "গজিয়ে উঠা জঙ্গিদের",
+          "after": "গজিয়ে ওঠা জঙ্গিদের",
+          "occurrences": 1,
+          "reason": "Correct erroneous suffix, missing infinitive vowel or infinitive verb spelling only; preserve the original narrative."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 470,
+      "slug": "2018-01-01-gultir-jny-mrityudnd",
+      "status": "needs-owner-confirmation",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:41:12.099038+00:00",
+        "recordedAt": "2026-12-12T14:41:12.266187+00:00",
+        "paragraphsRead": 16,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "b6bc6f57de98608fcbacdfa069c9bd5c9e4a029d76c615f1e418de57644e8409",
+        "captionSha256": "b7a6e636e0c2126cbe797e668abcd294994e8913ff4630dd8c9ca08021dbeee8",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Actually read all16 stored paragraphs/title/caption/emptyheading in three bounded outputs. Two clear suffix corrections মধ্যে and ফিলিস্তিনি for people. Preserve all historical political, legal and international-relations assertions, historical dates, geography, names, quoted legislation, old জানুয়ারী/ইসরাইলী/দিল্লী/বৃটেন/ছিলো variants and authorbio/email. No factual corrections. Paragraph3 potential missing negative explicitly owner pending. Footer claims14January2018; do not promote unknown online date from manuscript. Exact-title/byline search noresults; primary identity/date unverified. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "তাদের মধ্য সদ্ভাব কখনোই",
+          "after": "তাদের মধ্যে সদ্ভাব কখনোই",
+          "occurrences": 1,
+          "reason": "Restore missing case or nationality suffix only; preserve original historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "হাজার হাজার ফিলিস্তিন যাদের হাতে",
+          "after": "হাজার হাজার ফিলিস্তিনি যাদের হাতে",
+          "occurrences": 1,
+          "reason": "Restore missing case or nationality suffix only; preserve original historical assertions."
+        }
+      ],
+      "unresolved": [
+        "Paragraph3 সাধারণ পরিষদের কোন সিদ্ধান্ত পালনে সদস্য দেশগুলো বাধ্য হয়: owner asked whether বাধ্য নয় intended; original retained because polarity changes claim."
+      ]
+    },
+    {
+      "number": 471,
+      "slug": "2018-01-01-ftoyabajir-yupkashthe-bli",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:41:55.964748+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "5af770df18efacb4006943d2d03244e448374dae964bd00db16b8fa89392cf31",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all18 stored paragraphs/title/caption/emptyheading in three bounded outputs. One clear firstpersonverb correction দেখিনি. Preserve all religious/legal/historical allegations, court provision numbers and dates, institutional rulings, names and firsthand family narrative; no factual corrections. Preserve quoted regional speech and Nazrul/religious quotations verbatim, approved খতিব আল বাগদাদী, older সাহাবী/মোঘল/জানুয়ারী/এমিকাস কিউরি variants and all intake/bio/email. Split paragraphs13–15 preserved, no unauthorized structural rewrite. Manuscript7January2018 not independently verified online date; year-only precision retained. Exact-title query noresults.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:42:04.041Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "ফতোয়া দিয়ে ১০১ দোররা মারার ঘটনা আমাদের এলাকায় কখনো দেখেনি।",
+          "after": "ফতোয়া দিয়ে ১০১ দোররা মারার ঘটনা আমাদের এলাকায় কখনো দেখিনি।",
+          "occurrences": 1,
+          "reason": "Correct first-person verb vowel to match narrator আমি; preserve original narrative."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 472,
+      "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+      "status": "reviewed-no-change",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:42:47.499699+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "210a693678d66dc558b72429588e7bb5e04ea95d7c1f2f4dc8251a3748135b2c",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all19 stored paragraphs/title/caption/emptyheading in three bounded outputs. No unambiguous spelling or punctuation correction warranted. Preserve all historical energy/economic/engineering/environmental claims and statistics, project timelines and reactor safety assertions without factual updates, dates and propernames including কেরানীগঞ্জ/চেরনোবিল/মেঘনাঘাট. Keep attested নিরবচ্ছিন্ন, old ফেব্রুয়ারী and author style, all intake/bio/email. Manuscript heading18February2018 not independently verified online publication date; year-only date retained. Exact-title/byline search returned unrelated books, no attributable primary publication.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:42:48.057Z"
+      },
+      "changes": [],
+      "unresolved": []
+    }
+  ],
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 400,
+    "corrected": 347,
+    "reviewedParagraphs": 4047,
+    "remaining": 100,
+    "tracks": {
+      "identity": {
+        "verified": 103,
+        "remaining": 397
+      },
+      "datesAndProvenance": {
+        "verified": 97,
+        "remaining": 403
+      },
+      "sourceAvailability": {
+        "verified": 411,
+        "remaining": 89
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 16,
+    "complete": false
+  },
+  "completionGate": {
+    "passed": false,
+    "reason": "Audit has required work remaining; strict gate retained."
+  },
+  "limitations": [
+    "Full audit remains active and incomplete.",
+    "Column467 repeated মশার phrase and column470 বাধ্য হয় versus বাধ্য নয় await owner clarification; original passages retained and verified live, excluded from full-review count.",
+    "Independent primary identity/date verification remains pending: original publisher URLs absent and fresh queries did not identify matching primary publications.",
+    "Historical claims, figures, quotations and names preserved; no informational rewrites.",
+    "16 provenance issues and additional owner-dependent questions remain open.",
+    "Search Console indexing and field Core Web Vitals not certified."
+  ]
+}
