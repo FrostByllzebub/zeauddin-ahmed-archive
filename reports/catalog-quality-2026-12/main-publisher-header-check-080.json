@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-12-12T19:02:37.721095+00:00",
+  "indexCheckpoint": "publisher-main-source-discovery-078.json",
+  "startNumericIndex": 0,
+  "requestedMaximum": 6,
+  "results": [
+    {
+      "publisherId": "24984",
+      "originalUrl": "http://thesangbad.net/opinion/post-editorial/24984/",
+      "archiveTimestamp": "20210117103349",
+      "archivedUrl": "https://web.archive.org/web/20210117103349id_/http://thesangbad.net/opinion/post-editorial/24984/",
+      "requestedAt": "2026-12-12T19:02:33.851164+00:00",
+      "status": 200,
+      "bytes": 39163,
+      "htmlSha256": "5622f978f26938fa25cbb96bc9baae264c4e9e905ba66f675c5c2130515685ce",
+      "title": "উৎপাদনের ভরা মৌসুমে পেঁয়াজ আমদানি বন্ধ রাখা উচিত",
+      "byline": "নিতাই চন্দ্র রায়",
+      "dateLabel": "নিউজ আপলোড : ঢাকা , মঙ্গলবার, ১২ জানুয়ারী ২০২১",
+      "container": ".news-details",
+      "scope": "Header extraction only; full text not compared yet."
+    },
+    {
+      "publisherId": "24985",
+      "originalUrl": "http://thesangbad.net/opinion/post-editorial/24985/",
+      "archiveTimestamp": "20210117102542",
+      "archivedUrl": "https://web.archive.org/web/20210117102542id_/http://thesangbad.net/opinion/post-editorial/24985/",
+      "requestedAt": "2026-12-12T19:02:36.503829+00:00",
+      "error": "HTTP Error 429: Too Many Requests",
+      "status": 429,
+      "retryAfter": null
+    }
+  ],
+  "limitations": [
+    "Header extraction only, not article identity/date verification.",
+    "HTTP429 stops batch immediately; no retry.",
+    "Upload date not automatically treated as first online publication."
+  ],
+  "nextNumericIndex": 1,
+  "resumeReason": "First numeric capture inspected; second hit HTTP429 and remains pending. Resume that same index after rate limit, not a live job handle."
+}
