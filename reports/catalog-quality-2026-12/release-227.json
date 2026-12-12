@@ -1,0 +1,384 @@
+{
+  "version": 227,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2020-11-15-markin-yuktrashtrer-nirbachn": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "রেনান সেন্টার ফর জাস্টিস",
+        "after": "ব্রেনান সেন্টার ফর জাস্টিস",
+        "occurrences": 1,
+        "reason": "Restore missing initial consonant in verified public institution Brennan Center and dropped ন in honorific দিয়েছেন; no electoral-date/figure or factual changes."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "ইসরাইলের রাজধানী হিসেবে স্বীকৃতি দিয়েছে",
+        "after": "ইসরাইলের রাজধানী হিসেবে স্বীকৃতি দিয়েছেন",
+        "occurrences": 1,
+        "reason": "Restore missing initial consonant in verified public institution Brennan Center and dropped ন in honorific দিয়েছেন; no electoral-date/figure or factual changes."
+      }
+    ],
+    "2020-11-08-unmtt-jntar-unmadna": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "মসজিদ গড়ে তোলে নিয়মিত",
+        "after": "মসজিদ গড়ে তুলে নিয়মিত",
+        "occurrences": 1,
+        "reason": "Correct converb তুলে and missing genitive র in একটির; no substitution of author/religious/historical wording."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "হাদিসগ্রন্থের মধ্যে একটি অন্যতম লেখক",
+        "after": "হাদিসগ্রন্থের মধ্যে একটির অন্যতম লেখক",
+        "occurrences": 1,
+        "reason": "Correct converb তুলে and missing genitive র in একটির; no substitution of author/religious/historical wording."
+      }
+    ],
+    "2020-10-25-allahr-duniyay-jmir-abhab-nei": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "চীনকে খুশী করার",
+        "after": "চীনকে খুশি করার",
+        "occurrences": 1,
+        "reason": "Correct খুশি spelling, nonnasal দাঙ্গা বাধা and extraneous case vowel in adjectival শিকার only; preserve quotations/names and all historical claims."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "দাঙ্গা বাঁধার সম্ভাবনা",
+        "after": "দাঙ্গা বাধার সম্ভাবনা",
+        "occurrences": 1,
+        "reason": "Correct খুশি spelling, nonnasal দাঙ্গা বাধা and extraneous case vowel in adjectival শিকার only; preserve quotations/names and all historical claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "উন্মত্ততার শিকারে অনেকগুলো",
+        "after": "উন্মত্ততার শিকার অনেকগুলো",
+        "occurrences": 1,
+        "reason": "Correct খুশি spelling, nonnasal দাঙ্গা বাধা and extraneous case vowel in adjectival শিকার only; preserve quotations/names and all historical claims."
+      }
+    ],
+    "2020-10-18-rshid-haydar-tini-ekjni": [
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "যার যা কিছু আছে। ’",
+        "after": "যার যা কিছু আছে।’",
+        "occurrences": 1,
+        "reason": "Correct finite ওঠে/ওঠেন and extra whitespace before closing quotation only; preserve literary quotations, owner-confirmed names and historical/personal claims."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "আকলিমা বলে উঠে,",
+        "after": "আকলিমা বলে ওঠে,",
+        "occurrences": 1,
+        "reason": "Correct finite ওঠে/ওঠেন and extra whitespace before closing quotation only; preserve literary quotations, owner-confirmed names and historical/personal claims."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "অস্থির হয়ে উঠেন",
+        "after": "অস্থির হয়ে ওঠেন",
+        "occurrences": 1,
+        "reason": "Correct finite ওঠে/ওঠেন and extra whitespace before closing quotation only; preserve literary quotations, owner-confirmed names and historical/personal claims."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "বলে উঠেন",
+        "after": "বলে ওঠেন",
+        "occurrences": 2,
+        "reason": "Correct finite ওঠে/ওঠেন and extra whitespace before closing quotation only; preserve literary quotations, owner-confirmed names and historical/personal claims."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "আমার সতীর্থ। ’",
+        "after": "আমার সতীর্থ।’",
+        "occurrences": 1,
+        "reason": "Correct finite ওঠে/ওঠেন and extra whitespace before closing quotation only; preserve literary quotations, owner-confirmed names and historical/personal claims."
+      }
+    ],
+    "2020-10-11-dhrshne-bipryst-bangladesh": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "মাদ্রাসা মাদ্রাসায় এমন",
+        "after": "মাদ্রাসায় মাদ্রাসায় এমন",
+        "occurrences": 1,
+        "reason": "Correct dropped locative vowel and finite ওঠে; preserve reported allegations, social/historical/religious wording and all names."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বেপরোয়া হয়ে উঠে",
+        "after": "বেপরোয়া হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct dropped locative vowel and finite ওঠে; preserve reported allegations, social/historical/religious wording and all names."
+      }
+    ]
+  },
+  "correctedOccurrences": 15,
+  "verifiedFullLiveParagraphs": 12,
+  "unchangedArticleVerification": {
+    "verifiedAt": "2026-12-12T10:48:32.327879+00:00",
+    "slug": "2020-11-01-ghrina-ghrinar-jnm-dey",
+    "fullUnchangedParagraphs": 6,
+    "oldDateRetained": "2020-11-01",
+    "scope": "Every unchanged body paragraph matches frozen export, whitespace at paragraph boundaries only stripped. Source/date conflict remains open, no semantic or date change.",
+    "liveStructuredDateVerified": "2020-11-01"
+  },
+  "liveSeoEvidence": "live-checkpoint-227.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 283,
+    "corrected": 237,
+    "reviewedParagraphs": 2599,
+    "remaining": 217,
+    "tracks": {
+      "identity": {
+        "verified": 102,
+        "remaining": 398
+      },
+      "datesAndProvenance": {
+        "verified": 96,
+        "remaining": 404
+      },
+      "sourceAvailability": {
+        "verified": 273,
+        "remaining": 227
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 9,
+    "complete": false
+  },
+  "sourceCommit": "4cb8dc95517024e375f018154246be12f6cc930a",
+  "githubCommit": "9d97d55d7b69aeec2bdc843311fc60ecfb931612",
+  "deploymentId": "appgdep_6b1d264c26788191bd61e3b21f7a38ce",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "0df58d527c5c05d8af803ec116989a02a1862907bf9bf50b44ec2caff29577a7",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T10:50:14.022653+00:00",
+  "githubValidation": {
+    "runId": 48964974332,
+    "conclusion": "success"
+  },
+  "archive": {
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_b7f7f4c7eadc8191875ee7d2f30a50a3",
+    "sha256": "32aff5c3867b588d57915f3edc54f54fde20fd00f9adef326be63d00bfb807eb",
+    "sizeBytes": 177039360,
+    "files": 1338,
+    "hashScope": "Normalized tar archive returned by save_site_version; distinct from local gzip bytes.",
+    "localGzipSha256": "52ba36ab754bf9643d24ecf8f820d418474c9ce42ad6cbc3f8b4923e07c13170",
+    "localGzipSizeBytes": 129076785
+  },
+  "smoke": "All500 routes/images, exact catalog revision, document security headers, Bengali search, feed and anonymous private endpoint denial passed.14guarded rules/15occurrences verified in12full changed live paragraphs; old full paragraphs absent, paragraph-boundary whitespace only stripped. All six unchanged331body paragraphs separately verified; its live Article.datePublished remains2020-11-01 pending owner date confirmation.",
+  "validationHistory": "Scope assertions confirmed exactly five new correction sets, six reviewed ledger rows329–334 and one new guarded provenance note331, with all earlier entries unchanged. Actual saved full329–330reads imported only after every current paragraph/title/caption/heading matched. Full66-test build, TypeScript,505canonical routes/adminnoindex and510document protections passed;Worker gzip9.06MiB. One saved227version/deployment succeeded; exact GitHub code-head CI success. All500liveSEO passed with no sitemap omissions. Strict completion gate rejects unfinished work. Full seven-paragraph next335read saved ignored during build, with four clear case/finite/vowel corrections plus dictionary-supported অসূর্যস্পশ্যা follow-up; owner question হয়/যায় remains open, nothing from335applied or counted in227.",
+  "provenance": "All six current reviews complete:43paragraphs added,283/500freshlyproofread,2599paragraphs,237corrected and46reviewed-no-change.329two:verified public institution ব্রেনান and honorific দিয়েছেন.330two:converb তুলে and genitive একটির; owner-approved আবদুল গণি মুহুরী preserved.331sixparagraphs read, no unambiguous spelling/punctuation errors found. Fresh originalURLHTTP200 is generic index canonical/opinion, not matching article; exact-title/byline queries unrelated. Historical note claims31October2020online while catalog kept1Novemberprint convention. Separate owner question and provenance issue online-print-date-331added; guarded note distinguishes older intake from current retrieval, neither date silently changed.332three:খুশি,দাঙ্গা বাধার,adjectival শিকার.333sixoccurrences/fiverules:fourfinite ওঠে/ওঠেন and two closing-quote spaces, original split paragraphs/fiction/dedication/owner আনিসা আখতার/মহিউদ্দিন আহমেদ/আব্দুল মতিন retained.334two:মাদ্রাসায় মাদ্রাসায় and finite ওঠে. All original proper names/transliteration variants, literary/religious quotations, numeric/historical/geopolitical/clinical/alleged-event claims and structures preserved; no informational correction. Source checks273with documented limitations; primary identity/date counts unchanged. Nine provenance issues and50articles awaiting owner text confirmation remain open, completefalse.",
+  "articleReviewEvidence": [
+    {
+      "number": 329,
+      "slug": "2020-11-15-markin-yuktrashtrer-nirbachn",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:35:20.992176+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "c67cf6fbeb2912de71bbcc986a92510a7e8a0aebe7d50712bde5d2e15894cb6e",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actual full six paragraphs plus title/caption/empty heading read in two bounded outputs during226build. Preserve all electoral dates, vote totals, historical assertions, shortened দল labels, transliterations and quotations; no factual correction. Official Brennan Center2017analysis independently reproduces exact0.0009percent report context, identifies institution and supports missing initial consonant correction রেনান→ব্রেনান only, not adopting/revising statistical claim. Present-perfect দিয়েছেন after তিনি corrected from দিয়েছে. Historical14November share vs15November caption retained without independently verified primary date.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T10:39:36.607Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:39:36.191468+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [
+        {
+          "url": "https://www.brennancenter.org/our-work/analysis-opinion/fact-checking-trumps-first-week-crime-and-voting",
+          "scope": "Official28January2017analysis names Brennan Center study and exact0.0009percent context, supporting public institution identification/missing initial consonant only."
+        }
+      ],
+      "provenanceIssues": [],
+      "unresolved": []
+    },
+    {
+      "number": 330,
+      "slug": "2020-11-08-unmtt-jntar-unmadna",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:38:02.741347+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "8584df0cf4d6cb898143fc89ebd7b5ef285691fe3aef8ffaaa5a292080f1c814",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full seven paragraphs plus title/caption/empty heading actually read in two bounded outputs during226CI. Correct converb গড়ে তুলে and missing genitive একটির before অন্যতম লেখক, no noun substitution. Preserve owner-approved আবদুল গণি মুহুরী, other personal names and যোবায়ের/যুবায়ের transliteration variants; older নামাজী/ডাইনী/শরীফ/আছর and all religious/historical/scientific descriptions and alleged events/timing. No factual chronology, evolutionary claim, quotation or source reference rewritten.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T10:39:42.575Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:39:42.132968+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "provenanceIssues": [],
+      "unresolved": []
+    },
+    {
+      "number": 331,
+      "slug": "2020-11-01-ghrina-ghrinar-jnm-dey",
+      "status": "reviewed-no-change",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:41:05.197Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "66684eebcadecc833ca6e684c7826780e16c237f022c418edeaadef64b804b9d",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all six paragraphs plus title/caption/empty heading in two bounded outputs. No unambiguous spelling or punctuation correction needed. Preserve older নবীজী, হযরত, শার্লি/শার্লে transliteration variants, names, mixed quotation conventions and author historical/religious/political statements, percentages and dates. Date discrepancy is a separate provenance issue, not unresolved text. New guarded note distinguishes generic current source index from historical intake claim."
+        ]
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:41:04.744912+00:00",
+        "url": "https://sangbad.net.bd/opinion/post-editorial/16614/",
+        "resolvedUrl": "https://sangbad.net/opinion/post-editorial/16614/",
+        "httpStatus": 200,
+        "canonical": "https://sangbad.net/opinion/",
+        "notes": "Fresh direct page is generic opinion index, no matching title/body. Web also returns index; exact-title/byline queries returned unrelated material. Historical intake claimed31October2020publisher date, catalog retained1Novemberprint convention; not freshly independently verified. Owner asked to confirm online31October/print1November; neither silently changed."
+      },
+      "dictionaryEvidence": [],
+      "provenanceIssues": [
+        {
+          "id": "online-print-date-331",
+          "status": "awaiting-owner-confirmation",
+          "owner": "archive owner",
+          "catalogDate": "2020-11-01",
+          "historicalPublisherDate": "2020-10-31",
+          "sourceUrl": "https://sangbad.net.bd/opinion/post-editorial/16614/",
+          "question": "Confirm historical online31October2020 and print1November2020? Current primaryURL is index and cannot freshly corroborate older note; catalog date preserved."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 332,
+      "slug": "2020-10-25-allahr-duniyay-jmir-abhab-nei",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:42:02.155189+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "735c0ddf5ee73840f6188e66e866d1eaf55e4869f10f499d2debb6d0efc6a0be",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actual full eight paragraphs plus title/caption/empty heading read in two bounded outputs; first output paragraph text fully visible despite unrelated web-response truncation. Three narrow spelling/case corrections খুশি, nonnasal দাঙ্গা বাধার, adjectival শিকার before অনেকগুলো. Preserve pronoun এর after subject আতাতুর্ক (not name genitive), quoted/paraphrased Humaayun Azad ভাঙ্গতে/ভাঙ্গেও, attested অবসায়ন/সম্বলিত/দেশী/বিদেশী and all names/transliterations, historical dates/counts/areas, scripture/source citations and religious/geopolitical claims. No factual correction to archaeology, court decisions, chronology or religion assignment. Historical24October share vs25October caption not promoted to independently verified primary date.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T10:42:02.790Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:42:02.335381+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "provenanceIssues": [],
+      "unresolved": []
+    },
+    {
+      "number": 333,
+      "slug": "2020-10-18-rshid-haydar-tini-ekjni",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:42:59.826158+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "e1facef9decea5e281dd5570a08a187177915a50ad5b9cf8fabf1a183d7a50d6",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "All ten stored paragraphs plus title/caption/empty heading actually read in three bounded outputs. Six occurrences in five rules: four finite ওঠে/ওঠেন and two spaces before quotation closure. Preserve correct converb উঠে যায়, quoted fiction/dialect/poetry, owner-approved আনিসা আখতার/মহিউদ্দিন আহমেদ/আব্দুল মতিন, other personal names and institutional/book/story titles. Preserve original paragraph0ending সত্তরটির continuing1, dialogue boundaries, স্মৃতিকথা’র/মা’কে apostrophe convention, quoted বাড়ী/হারামী/জাহান্নামী, original historical/biographical/religious/numeric assertions and fictional supernatural narrative. No factual correction, semantic rewrite or source-book wording substitution. Primary column URL absent; matching bookseller/publisher book result not treated as column publication/date evidence.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T10:43:00.441Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:42:59.987362+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "provenanceIssues": [],
+      "unresolved": []
+    },
+    {
+      "number": 334,
+      "slug": "2020-10-11-dhrshne-bipryst-bangladesh",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:43:39.542452+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "897ab85c689c070063b0b69f1c515ad0fe85678a5278074940e9d7c464dd8f4f",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all six paragraphs plus title/caption/empty heading in two bounded outputs. Correct missing first locative in মাদ্রাসায় মাদ্রাসায় and finite ওঠে only. Preserve rhetorical লাম্পট্যপনা/ক্ষুধাবৃত্তি/সহি/যিনা/তাওবাহ, apostrophe মা’র, all individual/institution names, dates/ages/counts, original accounts/allegations and author social/religious/historical views. No informational or ideological rewriting. Historical10October share versus11October caption retained without independent primary date verification; exact-title/byline source searches returned unrelated articles/indexes, no matching publisher page.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T10:43:40.201Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:43:39.710278+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "provenanceIssues": [],
+      "unresolved": []
+    }
+  ],
+  "reviewStatusCounts": {
+    "reviewed-no-change": 46,
+    "reviewed-corrected": 237,
+    "needs-owner-confirmation": 50,
+    "pending": 167
+  },
+  "warnings": [
+    "Pre-existing TypeScript experimental, middleware deprecation and action-runtime metadata warnings did not fail validation.",
+    "Full catalog proofreading, primary identity/date verification and nine provenance issues remain incomplete; Search Console/field-performance certification is not implied."
+  ]
+}
