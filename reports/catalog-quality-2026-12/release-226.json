@@ -1,0 +1,420 @@
+{
+  "version": 226,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2020-12-27-bagha-jotiner-bhaskorjo": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "জাতীয়তাবোধ উজ্জীবিত",
+        "after": "জাতীয়তাবোধে উজ্জীবিত",
+        "occurrences": 1,
+        "reason": "Correct missing case vowel, finite ওঠেন, ভিখারি genitive and ভেঙেছে spelling; preserve quoted/historical wording and names."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "অনুরাগী হয়ে উঠেন",
+        "after": "অনুরাগী হয়ে ওঠেন",
+        "occurrences": 1,
+        "reason": "Correct missing case vowel, finite ওঠেন, ভিখারি genitive and ভেঙেছে spelling; preserve quoted/historical wording and names."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "ভিখারীর ছদ্মবেশে",
+        "after": "ভিখারির ছদ্মবেশে",
+        "occurrences": 1,
+        "reason": "Correct missing case vowel, finite ওঠেন, ভিখারি genitive and ভেঙেছে spelling; preserve quoted/historical wording and names."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "ভাস্কর্য ভেঙ্গেছে",
+        "after": "ভাস্কর্য ভেঙেছে",
+        "occurrences": 1,
+        "reason": "Correct missing case vowel, finite ওঠেন, ভিখারি genitive and ভেঙেছে spelling; preserve quoted/historical wording and names."
+      }
+    ],
+    "2020-12-20-chor-dhoreo-chor-hoye-jachchi": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "আপসহীন হয়ে উঠেন",
+        "after": "আপসহীন হয়ে ওঠেন",
+        "occurrences": 1,
+        "reason": "Correct finite ওঠেন/ওঠে and redundant genitive vowel before নিয়ে; preserve political wording, personal memories and all reported claims."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "অপ্রতিরোধ্য হয়ে উঠে",
+        "after": "অপ্রতিরোধ্য হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite ওঠেন/ওঠে and redundant genitive vowel before নিয়ে; preserve political wording, personal memories and all reported claims."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "দুর্বিনীত হয়ে উঠে",
+        "after": "দুর্বিনীত হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct finite ওঠেন/ওঠে and redundant genitive vowel before নিয়ে; preserve political wording, personal memories and all reported claims."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "স্বাস্থ্যখাতের দুর্নীতির নিয়ে",
+        "after": "স্বাস্থ্যখাতের দুর্নীতি নিয়ে",
+        "occurrences": 1,
+        "reason": "Correct finite ওঠেন/ওঠে and redundant genitive vowel before নিয়ে; preserve political wording, personal memories and all reported claims."
+      }
+    ],
+    "2020-12-13-murti-bnam-bhaskry": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "ভিআইপি লাউঞ্জে জুড়ে",
+        "after": "ভিআইপি লাউঞ্জজুড়ে",
+        "occurrences": 1,
+        "reason": "Correct locative suffix before জুড়ে and dropped ন in honorific করেননি; preserve owner-approved names, historical quotations and religious assertions."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "খেলতে নিষেধ করেনি",
+        "after": "খেলতে নিষেধ করেননি",
+        "occurrences": 1,
+        "reason": "Correct locative suffix before জুড়ে and dropped ন in honorific করেননি; preserve owner-approved names, historical quotations and religious assertions."
+      }
+    ],
+    "2020-12-06-sakiber-kshma-prarthna": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "কাটিমু। ’",
+        "after": "কাটিমু।’",
+        "occurrences": 1,
+        "reason": "Correct missing genitive/finite verb vowel or excess closing-quote space only; preserve dialect and reported religious/political wording."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "না করা প্রতিশ্রুতিও",
+        "after": "না করার প্রতিশ্রুতিও",
+        "occurrences": 1,
+        "reason": "Correct missing genitive/finite verb vowel or excess closing-quote space only; preserve dialect and reported religious/political wording."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "পতাকা আমাদের ছাদে উড়ে",
+        "after": "পতাকা আমাদের ছাদে ওড়ে",
+        "occurrences": 1,
+        "reason": "Correct missing genitive/finite verb vowel or excess closing-quote space only; preserve dialect and reported religious/political wording."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "গণভবন আনন্দে মেতে উঠে",
+        "after": "গণভবন আনন্দে মেতে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct missing genitive/finite verb vowel or excess closing-quote space only; preserve dialect and reported religious/political wording."
+      }
+    ],
+    "2020-11-29-munirujjman-asamprdayik-chetnar-prtibhu": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "নটরডেম কলেজ ভর্তি",
+        "after": "নটরডেম কলেজে ভর্তি",
+        "occurrences": 1,
+        "reason": "Correct missing locative vowel and infinitive/finite ওঠা/ওঠেন/ওঠে only; preserve names, quotations and all biographical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "গড়ে উঠা লড়াইয়ে",
+        "after": "গড়ে ওঠা লড়াইয়ে",
+        "occurrences": 1,
+        "reason": "Correct missing locative vowel and infinitive/finite ওঠা/ওঠেন/ওঠে only; preserve names, quotations and all biographical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "প্রিয় নেতা হয়ে উঠেন",
+        "after": "প্রিয় নেতা হয়ে ওঠেন",
+        "occurrences": 1,
+        "reason": "Correct missing locative vowel and infinitive/finite ওঠা/ওঠেন/ওঠে only; preserve names, quotations and all biographical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "মুখপাত্র হয়ে উঠে",
+        "after": "মুখপাত্র হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct missing locative vowel and infinitive/finite ওঠা/ওঠেন/ওঠে only; preserve names, quotations and all biographical assertions."
+      }
+    ],
+    "2020-11-22-armeniya-ajarbaijaner-yuddh": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "আর্মেনীয়দের হত্যা হত্যা করে",
+        "after": "আর্মেনীয়দের হত্যা করে",
+        "occurrences": 1,
+        "reason": "Remove accidentally repeated adjacent word, correct dictionary-supported যুদ্ধ বাধা and infinitive ওঠার only; no factual/geopolitical changes."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বিচ্ছিন্নতাবাদীদের মধ্যে যুদ্ধ বাঁধে",
+        "after": "বিচ্ছিন্নতাবাদীদের মধ্যে যুদ্ধ বাধে",
+        "occurrences": 1,
+        "reason": "Remove accidentally repeated adjacent word, correct dictionary-supported যুদ্ধ বাধা and infinitive ওঠার only; no factual/geopolitical changes."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "ব্যাপক যুদ্ধ আর বাঁধেনি",
+        "after": "ব্যাপক যুদ্ধ আর বাধেনি",
+        "occurrences": 1,
+        "reason": "Remove accidentally repeated adjacent word, correct dictionary-supported যুদ্ধ বাধা and infinitive ওঠার only; no factual/geopolitical changes."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "দৃষ্টিগ্রাহ্য হয়ে উঠার",
+        "after": "দৃষ্টিগ্রাহ্য হয়ে ওঠার",
+        "occurrences": 1,
+        "reason": "Remove accidentally repeated adjacent word, correct dictionary-supported যুদ্ধ বাধা and infinitive ওঠার only; no factual/geopolitical changes."
+      }
+    ]
+  },
+  "correctedOccurrences": 22,
+  "verifiedFullLiveParagraphs": 18,
+  "liveSeoEvidence": "live-checkpoint-226.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 277,
+    "corrected": 232,
+    "reviewedParagraphs": 2556,
+    "remaining": 223,
+    "tracks": {
+      "identity": {
+        "verified": 102,
+        "remaining": 398
+      },
+      "datesAndProvenance": {
+        "verified": 96,
+        "remaining": 404
+      },
+      "sourceAvailability": {
+        "verified": 267,
+        "remaining": 233
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 8,
+    "complete": false
+  },
+  "sourceCommit": "b5e592cbf122cf2715bcbc2c8a148ef6f80b1436",
+  "githubCommit": "a0998f44f7f4e367ea1253b581a49f2819c630ed",
+  "deploymentId": "appgdep_6b1d23b3632481918b18ca93954152cf",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "73f3c93e5b5c495a203a86f02afdcfd044d231f5619be910deafd22c90de3b94",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T10:38:48.483974+00:00",
+  "githubValidation": {
+    "runId": 48963987906,
+    "conclusion": "success"
+  },
+  "archive": {
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_f2051df2ec2881918efb8a15ae164a0a",
+    "sha256": "e43eca0d4ecadf3c0c58fd5cd1e7b2567d190c225d91844f69ebe12e2386492f",
+    "sizeBytes": 177029120,
+    "files": 1338,
+    "hashScope": "Normalized tar archive returned by save_site_version; distinct from local gzip bytes.",
+    "localGzipSha256": "0e5a27accdda512bc54e9f62378c3765a40008d15089a12a4e89007325baaa65",
+    "localGzipSizeBytes": 129074524
+  },
+  "smoke": "All500 routes/images, exact catalog revision, document security headers, Bengali search, feed and anonymous private endpoint denial passed.22guarded rules/22occurrences verified in18full changed live paragraphs; original full paragraphs absent, paragraph-boundary whitespace only trimmed.",
+  "validationHistory": "Scope assertions confirmed exactly six new correction sets and six ledger rows323–328; every earlier entry unchanged. Saved actual reads323–325 imported only after every current paragraph/title/caption/heading matched, not inferred from historical486audit.326truncated paragraph2explicitly re-read in full. Final full66-test build, TypeScript,505canonical routes/adminnoindex and510document protections passed;9.06MiBWorker gzip. One saved226version/deployment succeeded; exact GitHub code-head CI success. All500liveSEO passed with no sitemap omissions. Strict completion gate correctly rejects unfinished work. Actual full next reads329–330 saved ignored during build/CI, not applied or counted in226.",
+  "provenance": "All six reviews complete:37paragraphs added,277/500freshlyproofread,2556paragraphs,232corrected.323four corrections:genitive জাতীয়তাবোধে,finite ওঠেন,ভিখারির and ভেঙেছে.324four corrections:finite ওঠেন/two ওঠে and genitive দুর্নীতি নিয়ে.325two:লাউঞ্জজুড়ে and honorific করেননি; owner-approved আচার্য জগদীশ চন্দ্র বসু retained.326four:closingquote whitespace,genitive করার,two finite ওড়ে/ওঠে; quoted dialect unchanged.327four:কলেজে,infinitive ওঠা,two finite ওঠেন/ওঠে; owner-approved মহিউদ্দিন আহমেদ preserved.328four:adjacent accidental হত্যা repetition,two dictionary-supported nonnasal যুদ্ধ বাধা forms,infinitive ওঠার. Government dictionary confirms ইত্যবসরে valid; retained. All quotations/proper names/older attested forms and historical/religious/political/clinical claims, numeric data and original structures preserved, no informational corrections. Exact-title/byline searches did not recover matching attributable primary pages for these six entries, originalURLs absent; source availability267checked with limitations. Primary identity/date remain pending, not inferred from Facebook posting vs caption dates or unrelated search results. Eight provenance issues and50articles awaiting owner confirmation remain open; completefalse.",
+  "articleReviewEvidence": [
+    {
+      "number": 323,
+      "slug": "2020-12-27-bagha-jotiner-bhaskorjo",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:25:05.911999+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "256456c488e612a8d1573182063d15ff2cb928ccf03ce2284a3d64127d415d47",
+        "captionSha256": "aabf94dc9fe17506e3f625f48fee8237ffcb17c1e32428946731947c997c9176",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actual full six paragraphs plus title/caption/empty heading read in two bounded outputs during225build. Preserve historical quotations and সব names including রিষখালী/বারীণ/রাণী/শিমুল; preserve সংঘটিত as conduct/events, not impose সংগঠিত wording; no factual changes to dates/war allegations/quoted autobiography/personal reminiscence.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T10:31:10.072Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:31:09.633395+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "unresolved": []
+    },
+    {
+      "number": 324,
+      "slug": "2020-12-20-chor-dhoreo-chor-hoye-jachchi",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:27:40.227875+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "362406b45835672d7ff5702b5ceb698f9e9458c5c0ddccfa6a6bb71cbd0d3fed",
+        "captionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actual full seven paragraphs plus title/emptycaption/emptyheading read in two bounded outputs while225packaging. Four finite/case spelling fixes proposed; preserve all quotes, party/institutional and individual names, historical claims/allegations and personal reminiscences. Do not reconcile quoted headline ধরে vs editorial ধরেও; preserve older সম্বলিত পরিবহণ বন্দী/এড্রেস and brand সোনালী ব্যাংক.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T10:31:16.064Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:31:15.574389+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "unresolved": []
+    },
+    {
+      "number": 325,
+      "slug": "2020-12-13-murti-bnam-bhaskry",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:28:37.492300+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "3e981aab555aeeab8d36d6be5136fd44ca88beddba45e9333254ee38ecbc7867",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full six paragraphs plus title/caption/empty heading actually read in two bounded outputs during225CI. Preserve owner-approved আচার্য জগদীশ চন্দ্র বসু, historical নবীজী আমীর গ্রীক বুখারী সাহাবী spellings and all proper names, direct scriptural quotations, source-reference wording including repeated ইবনে, reported religious/scientific/historical assertions, figures and geographical claims. Citation factual accuracy outside spelling/punctuation scope; no source substitution or theological correction.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T10:31:22.422Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:31:21.969055+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "unresolved": []
+    },
+    {
+      "number": 326,
+      "slug": "2020-12-06-sakiber-kshma-prarthna",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:31:58.481106+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "fa8c030a8de2ce4ab8374f6f9eced7a8fea14f25688895c73825ed6d5bafcfd3",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "All five paragraphs plus title/caption/empty heading actually read; truncated paragraph2 explicitly re-read in full along with4. Correct genitive করার, finite ওড়ে/ওঠে and trailing space inside quotation only. Preserve dialect quote হুনিয়া রাখইন/কইরাম/ফাইলে/কাটিমু, older চাকুরী/এতদসত্ত্বেও, names, alleged threats and religious/medical/political statements and figures; no factual/name normalization.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T10:31:59.145Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:31:58.651844+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "unresolved": []
+    },
+    {
+      "number": 327,
+      "slug": "2020-11-29-munirujjman-asamprdayik-chetnar-prtibhu",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:32:34.048046+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "08c0c4eda1b8a372aec432ac30a05046b2736b3a5ebd3732c0c7cfe105a570cd",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "All six paragraphs plus title/caption/empty heading actually read in two bounded outputs. Correct missing কলেজে case, infinitive ওঠা and finite ওঠেন/ওঠে only. Preserve মুনির/মুনীর familiar-name variants, খন্দকার, brother owner-approved মহিউদ্দিন আহমেদ, all other personal names, book/column titles, quoted opinions and chronology, medical/historical claims. Keep বুদ্ধিভিত্তিক as author wording rather than impose বুদ্ধিবৃত্তিক; no semantic rewrite. Historical28November share vs29November caption remains recorded without independently certifying primary online date.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T10:32:34.682Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:32:34.233338+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [],
+      "unresolved": []
+    },
+    {
+      "number": 328,
+      "slug": "2020-11-22-armeniya-ajarbaijaner-yuddh",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T10:33:26.602075+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "22d768f7212d178c927a8b01fe721fb8b0f3e6e598130bbb43f92aed62255e25",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "All seven paragraphs plus title/caption/empty heading actually read in two bounded outputs. Correct accidental adjacent হত্যা repetition, two যুদ্ধ বাধা spellings without nasal and infinitive ওঠার. Government dictionary confirms বাধা as outbreak of war and ইত্যবসরে as valid meanwhile; latter retained. Preserve Nagorno/Nagorno/Nagarno transliteration variants, all proper names, geopolitical/history/religious statements, areas/units/numbers and chronological claims; not reconciling factual differences. Historical21November share vs22November caption retained without primary date certification.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T10:33:27.213Z"
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T10:33:26.773455+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "dictionaryEvidence": [
+        {
+          "url": "https://accessibledictionary.gov.bd/bengali-to-english/?q=%E0%A6%AC%E0%A6%BE%E0%A6%A7",
+          "scope": "Dictionary defines বাধা as break out/start suddenly, explicitly যুদ্ধ/ঝগড়া; supports removing nasal from যুদ্ধ বাঁধে/বাঁধেনি."
+        },
+        {
+          "url": "https://accessibledictionary.gov.bd/bengali-to-bengali/?alp=&page=130",
+          "scope": "Dictionary explicitly attests ইত্যবসরে meaning meanwhile/in this interval; retain both original occurrences."
+        }
+      ],
+      "unresolved": []
+    }
+  ],
+  "reviewStatusCounts": {
+    "reviewed-no-change": 45,
+    "reviewed-corrected": 232,
+    "needs-owner-confirmation": 50,
+    "pending": 173
+  },
+  "warnings": [
+    "Pre-existing TypeScript experimental, middleware deprecation and action-runtime metadata warnings did not fail validation.",
+    "Full catalog proofreading, primary identity/date verification and eight provenance issues remain incomplete; Search Console/field-performance certification is not implied."
+  ]
+}
