@@ -1222,6 +1222,33 @@
         },
         "reviewedAt": "2026-12-12T09:38:08.183233+00:00"
       }
+    },
+    "2021-04-11-hefajt-snggitanggn-grnthagar-ebng-agun": {
+      "before": {
+        "authorNote": "Public Facebook post by Zeauddin Ahmed Bitu dated ১১ এপ্রিল ২০২১ identifies দৈনিক সংবাদ and exposes the complete column text. The title, publication date, newspaper, and full article body match this archive record. No original newspaper URL was exposed; no URL was invented.",
+        "publishedAt": "2021-04-11",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/32483/"
+      },
+      "after": {
+        "authorNote": "Current catalog retains the originalURL https://sangbad.net.bd/opinion/post-editorial/32483/. An audit direct request on2026-12-12 redirected to https://sangbad.net/opinion/post-editorial/32483/ and returnedHTTP200, but its title মতামত|সংবাদ and canonical https://sangbad.net/opinion/ identify a generic opinion index, not the historical column. The earlier Facebook-source note that no URL was exposed does not mean the current catalog has no sourceURL. Historical manuscript/Facebook records identify11April2021সংবাদ; independent primary full publisher text/date remain unverified. Original date, publisher, URL and all claims unchanged."
+      },
+      "evidence": {
+        "source": {
+          "url": "https://sangbad.net.bd/opinion/post-editorial/32483/",
+          "checkedAt": "2026-12-12T09:45:08.084881+00:00",
+          "status": 200,
+          "finalUrl": "https://sangbad.net/opinion/post-editorial/32483/",
+          "title": "মতামত | সংবাদ",
+          "canonical": [
+            "https://sangbad.net/opinion/"
+          ],
+          "outcome": "Stored publisherURL returnsHTTP200 generic opinion index, title মতামত|সংবাদ and canonical /opinion/, not matching article. Earlier note that Facebook exposed no URL is not evidence of current catalog URL absence. Exact-title/byline search did not recover original full text; primary identity/date pending.",
+          "owner": "archive editorial maintainer"
+        },
+        "reviewedAt": "2026-12-12T09:49:59.663934+00:00"
+      }
     }
   }
 }
