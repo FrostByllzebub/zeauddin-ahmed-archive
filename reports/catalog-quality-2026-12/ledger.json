@@ -27557,17 +27557,133 @@
       "paragraphCount": 15,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "3cdfe4aa3be1e59c4c5f8f00c2b474f470dfe2d64f40bea0779225ed0212af44"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "7535bb743c8aa5d564b44e6053535d04fdb510d67a3e2e7ae0c92be960612d34"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "8a3452337d19c474b70339f9308d9ab7b19eb6487c9fdbe83ea825a97ad4ad0e"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "1e3b8a86e907a16f1f9bd5f985c0dedd9defff840296ccbabe2a52ea6c7a627d"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "d95d4d43d6a8df3506659d738d9cdb8605f1dd27b36edba5bd893ba96b173f81"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "d56a458c0e731270649945fa784930151f3629b9f269c4f2cd0e04918aacb0ad"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "2e234b200502515f1e1b9783d095b807160346b9f9912ce1658d6d2a59604934"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "b5cbcb26fde76c532ccab524e1b11425bc1839ea69c59b845dbd723ac0236c8b"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "18f7134981e6d16d31d1c5bb068dc79e97f4b1cbf79e9df751af05c0fee687c3"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "b9c09156e96782461c1563b736b75781aa88011655ef98748dfecfadac49eae7"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "f156c055337a899f250ccbd56f7a2c5ce93014be860c062c6da56f80e747976a"
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "sha256": "afbc81d92979dd26b5531c6d195d2b18359f0b4891d7cbe091256199faf9480a"
+        },
+        {
+          "field": "body.0.paragraphs.13",
+          "sha256": "b67facbd89c1dc361d363fe476e3263f6623c1b2df3b3670e8c21fd3e3140c1d"
+        },
+        {
+          "field": "body.0.paragraphs.14",
+          "sha256": "a77aa943eef3ca26a7eef45ef62cda8732b1a204a961bcdc496b86b6b5d7eb2b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বাংলাদেশী হয়ে বাংলাদেশের",
+          "after": "বাংলাদেশি হয়ে বাংলাদেশের",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "খেলার প্রতি খুব বেশী অনুরক্ত",
+          "after": "খেলার প্রতি খুব বেশি অনুরক্ত",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "প্রতিশোধস্পৃহা জেগে উঠে",
+          "after": "প্রতিশোধস্পৃহা জেগে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "হয়ে উঠে",
+          "after": "হয়ে ওঠে",
+          "occurrences": 2,
+          "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "অস্ট্রেলিয়ায় বাংলাদেশী অভিবাসীরা",
+          "after": "অস্ট্রেলিয়ায় বাংলাদেশি অভিবাসীরা",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T07:53:22.001014+00:00",
+        "notes": "Original URL empty; fresh exact-title search did not recover matching primary publication. Internal manuscript and historical Facebook note are not newly verified publisher evidence. Identity and date pending; primary date unchanged."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T07:53:22.513Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "7535bb743c8aa5d564b44e6053535d04fdb510d67a3e2e7ae0c92be960612d34",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all fifteen stored paragraphs, title, caption and headings in five bounded outputs. Five narrow rules / six occurrences: two বাংলাদেশি, one বেশি, three finite present ওঠে. Preserve converb উঠে in রাজনীতির ঊর্ধ্বে উঠে. Keep older বাঙ্গালী শ্লোগান স্ট্যাণ্ড, all quoted slogans and poet verse verbatim, personal and foreign place names, dates, numerical claims and all sports/political/historical/legal assertions. No factual substitutions; publication caption and closing retained. Original URL absent; exact-title/author search found no matching source; identity/date remain pending."
+        ]
       }
     },
     {
@@ -27579,17 +27695,118 @@
       "paragraphCount": 13,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "c0bd8fdafd62d5949e3a840ddbdc6ec28fe7ebf980a7ddb65b872f2bcd94d37e"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "8ed2cd5ed947273279fedb4d176db418dbeb7187cec887822847ad08c444ec7e"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "a11b0e9c2e8e1d5cf9b2774bfe88fddf689223e92de968a2206ec75cc8dd108a"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "bacb4e0d1f0143d92db028ec49d3573a22471b57e09c95778a0cc4e2d0b30805"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "5596fb55fc446394d258f84a3706103764d1eb0796c725c6c8b990768e9053b2"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "08e8d2e1f0abb34342d74c99dbc94b44800a9c8e437dddd2ab2773bdba55bef9"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "f3a0bac8256b2ba0a29052c5aba4137594eaaec60a46b998d10b862268d82352"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "718d5d6c077543672696c580c719b3985264e4fa8a1e06225c87feca30c2493e"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "3f6ba0cd8932d385b8b24db544bbc66b5848c14a46d3aa3bc46280b2d999e272"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "f202eb245270254517edb98354e90023a7725e634dbe9bf96cfea6e38eb18939"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "f735467b77f661babef72f05be4698415e4ce044ab2c95403fc01082358f22f4"
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "sha256": "a77aa943eef3ca26a7eef45ef62cda8732b1a204a961bcdc496b86b6b5d7eb2b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "২০২১: সাম্প্রতিক দেশকালে",
+          "after": "২০২১; সাম্প্রতিক দেশকালে",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "আদালতে দাবী করেন যে",
+          "after": "আদালতে দাবি করেন যে",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "ফারাক অনেক বেশী",
+          "after": "ফারাক অনেক বেশি",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "আরও বেশী অপরাধে",
+          "after": "আরও বেশি অপরাধে",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "মাদকের প্রতি আগ্রহ বেশী",
+          "after": "মাদকের প্রতি আগ্রহ বেশি",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+        }
+      ],
+      "unresolved": [
+        "Paragraph7: শহরে সর্বত্র আগুনে জ্বালিয়ে দেওয়া may intend আগুন জ্বালিয়ে দেওয়া. Owner asked with full sentence and article link; original preserved. No location/person/factual substitution."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T07:53:22.001014+00:00",
+        "notes": "Original URL empty; fresh exact-title search did not recover matching primary publication. Internal manuscript and historical Facebook note are not newly verified publisher evidence. Identity and date pending; primary date unchanged."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-12T07:53:22.001014+00:00",
+        "paragraphsRead": 13,
+        "titleAndCaptionReviewed": true,
+        "notes": "Read all thirteen stored paragraphs, title, caption and headings in five bounded outputs. Five narrow corrections: publication-caption semicolon, দাবি and three বেশি. Context-bound replacements preserve প্রতিবেশীরা. Preserve all personal and location names, quotations, historical/medical/legal/criminal/political assertions, numerical claims and dates, older বন্দী গরীব ব্যাণ্ড বাণ্ডিল forms; no fact adjudication. Retain apparent redundant ZWJ shaping in অন‍্যায় rather than rewriting Unicode gratuitously. Supplied publication intro and trailing bio/contact retained. Paragraph7 আগুনে জ্বালিয়ে unclear; owner asked, original retained. Original URL absent, fresh search unrelated. Partial review is not counted complete."
       }
     },
     {
