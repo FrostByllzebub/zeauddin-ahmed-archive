@@ -1,0 +1,112 @@
+{
+  "version": 206,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-01-22-amader-jibon-amader-shontan": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "আমেরিকার এক মা সন্তান বিক্রির বিজ্ঞপ্তি",
+        "after": "আমেরিকার এক মাকে সন্তান বিক্রির বিজ্ঞপ্তি",
+        "occurrences": 1,
+        "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "৪৫ হাজার টাকায় বিনিময়ে",
+        "after": "৪৫ হাজার টাকার বিনিময়ে",
+        "occurrences": 1,
+        "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+      }
+    ],
+    "2022-01-20-kawali-ganer-onushthan-pond": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "সুফী সাধকগণ",
+        "after": "সুফি সাধকগণ",
+        "occurrences": 1,
+        "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "ভারত এবং পাকিস্তান এই সঙ্গীতের",
+        "after": "ভারত এবং পাকিস্তানে এই সঙ্গীতের",
+        "occurrences": 1,
+        "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "ভারত উপমহাদেশে ইসলামের গ্রহণযোগ্যতা পেয়েছিলো",
+        "after": "ভারত উপমহাদেশে ইসলাম গ্রহণযোগ্যতা পেয়েছিলো",
+        "occurrences": 1,
+        "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বাংলাদেশী বংশোদ্ভূত",
+        "after": "বাংলাদেশি বংশোদ্ভূত",
+        "occurrences": 1,
+        "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "সবাই আগ্রহ নিয়ে শুনেন",
+        "after": "সবাই আগ্রহ নিয়ে শোনেন",
+        "occurrences": 1,
+        "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+      }
+    ]
+  },
+  "correctedOccurrences": 7,
+  "verifiedFullLiveParagraphs": 4,
+  "liveSeoEvidence": "live-checkpoint-206.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 216,
+    "corrected": 172,
+    "reviewedParagraphs": 1828,
+    "remaining": 284,
+    "tracks": {
+      "identity": {
+        "verified": 94,
+        "remaining": 406
+      },
+      "datesAndProvenance": {
+        "verified": 93,
+        "remaining": 407
+      },
+      "sourceAvailability": {
+        "verified": 194,
+        "remaining": 306
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "sourceCommit": "1bb6666a2326c3aa39db212e329aa86277d3c71a",
+  "githubCommit": "25654fddc99667a36475ffd3d2f29b7a36ee2946",
+  "deploymentId": "appgdep_6b1cf12444a081918c4bc59f889c924d",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "490f01e496f983cb09a7c5cc961b14550b6130a7b76cb0ca1d137925c3a6211a",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T07:02:10.944749+00:00",
+  "githubValidation": {
+    "runId": 48944472737,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images, catalog revision, security headers, search, feed and anonymous private endpoint denial passed. Seven guarded corrections verified in four complete live paragraphs; originals absent. Only paragraph-boundary whitespace trimmed.",
+  "validationHistory": "Build: 65 tests passed, terminal exit 0. Exact GitHub code-head CI succeeded. Deployment succeeded. Live SEO audit: 500 pages, zero technical failures, sitemap complete. Exact source/live catalog revision and all four changed full paragraphs matched. Smoke terminal exit 0, no retry or redeployment.",
+  "provenance": "Columns 253 and 254 fully read: nine and six paragraphs, titles, captions and headings, in three and two bounded outputs. Two noun-case corrections in 253. Preserve all named people, quotes, historical religious medical legal political and social assertions, dates and figures without factual adjudication or guidance. Dictionary-attested colloquial খিধা retained; repeated paragraph 6 wording and complex author ellipsis retained outside spelling/punctuation scope. Source URL absent, query unrelated; no fresh identity/date proof. Column 254: five narrow vowel/case corrections, including grammatical subject ইসলাম without erroneous possessive ending, same intended meaning. Complete main Deshkal68805 source lines 13–25 and bio 27–29 read, metadata lines 1–7 confirms title, author and original online date 20 January 2022 at 13:08. Retain longer supplied manuscript and all named people including publisher-repeated শফিউল আলম, lyric transliterations, quotations, historical musical religious political biographical assertions and counts, without factual/name substitution. Older ব্যাণ্ড রেসপণ্ড ধরণ অবসায়ন ছিলো and repeated phrase স্পষ্ট ঘোষণা করে ঘোষণা দিয়েছেন preserved. Protected provenance-note update leaves primary publication/date/section/URL unchanged; print unknown. Fresh identity/date tracks now 94/93. Two earlier provenance conflicts and pending owner questions remain unresolved.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
