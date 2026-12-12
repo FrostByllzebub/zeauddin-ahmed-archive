@@ -11583,5 +11583,71 @@
       "occurrences": 1,
       "reason": "Correct case suffix, verb person or finite verb spelling only; preserve original claims and quotations."
     }
+  ],
+  "2018-03-04-biman-atke-dil-msha": [
+    {
+      "field": "body.0.paragraphs.13",
+      "before": "তাই শত চেষ্টাও সিটি করপোরেশন",
+      "after": "তাই শত চেষ্টায়ও সিটি করপোরেশন",
+      "occurrences": 1,
+      "reason": "Restore locative case suffix only; preserve the original assertion."
+    }
+  ],
+  "2018-01-01-feik-niuj-ayaoyard": [
+    {
+      "field": "body.0.paragraphs.10",
+      "before": "বারবার ক্ষমা চাওয়ায় কারণে",
+      "after": "বারবার ক্ষমা চাওয়ার কারণে",
+      "occurrences": 1,
+      "reason": "Correct possessive suffix only; preserve the original allegation."
+    }
+  ],
+  "2018-01-01-kmiuniti-pulishing": [
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "প্রশাসনিক ব্যবস্থার নেয়ার হুমকি",
+      "after": "প্রশাসনিক ব্যবস্থা নেয়ার হুমকি",
+      "occurrences": 1,
+      "reason": "Correct erroneous suffix, missing infinitive vowel or infinitive verb spelling only; preserve the original narrative."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "যখন ছেড়েই দিত হবে",
+      "after": "যখন ছেড়েই দিতে হবে",
+      "occurrences": 1,
+      "reason": "Correct erroneous suffix, missing infinitive vowel or infinitive verb spelling only; preserve the original narrative."
+    },
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "গজিয়ে উঠা জঙ্গিদের",
+      "after": "গজিয়ে ওঠা জঙ্গিদের",
+      "occurrences": 1,
+      "reason": "Correct erroneous suffix, missing infinitive vowel or infinitive verb spelling only; preserve the original narrative."
+    }
+  ],
+  "2018-01-01-gultir-jny-mrityudnd": [
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "তাদের মধ্য সদ্ভাব কখনোই",
+      "after": "তাদের মধ্যে সদ্ভাব কখনোই",
+      "occurrences": 1,
+      "reason": "Restore missing case or nationality suffix only; preserve original historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.12",
+      "before": "হাজার হাজার ফিলিস্তিন যাদের হাতে",
+      "after": "হাজার হাজার ফিলিস্তিনি যাদের হাতে",
+      "occurrences": 1,
+      "reason": "Restore missing case or nationality suffix only; preserve original historical assertions."
+    }
+  ],
+  "2018-01-01-ftoyabajir-yupkashthe-bli": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "ফতোয়া দিয়ে ১০১ দোররা মারার ঘটনা আমাদের এলাকায় কখনো দেখেনি।",
+      "after": "ফতোয়া দিয়ে ১০১ দোররা মারার ঘটনা আমাদের এলাকায় কখনো দেখিনি।",
+      "occurrences": 1,
+      "reason": "Correct first-person verb vowel to match narrator আমি; preserve original narrative."
+    }
   ]
 }
