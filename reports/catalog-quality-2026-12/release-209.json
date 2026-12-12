@@ -1,0 +1,112 @@
+{
+  "version": 209,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-narir-poshak-porar-shadhinota": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "এক তরুণীকে হেনস্তার করায়",
+        "after": "এক তরুণীকে হেনস্তা করায়",
+        "occurrences": 1,
+        "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "রাজপথ প্রকম্পিত হয়ে উঠে",
+        "after": "রাজপথ প্রকম্পিত হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "ধরণী কেঁপে উঠে",
+        "after": "ধরণী কেঁপে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "কামাসক্ত হয়ে উঠে কেন",
+        "after": "কামাসক্ত হয়ে ওঠে কেন",
+        "occurrences": 1,
+        "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "পশু-পাখীর কোন পোশাক",
+        "after": "পশু-পাখির কোন পোশাক",
+        "occurrences": 1,
+        "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+      }
+    ],
+    "2021-12-25-rohinggader-shibire-htyakand": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "মর্যাদা আদায়ের দাবী নিয়ে",
+        "after": "মর্যাদা আদায়ের দাবি নিয়ে",
+        "occurrences": 1,
+        "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "অংশ হিসেবে দাবী করছে",
+        "after": "অংশ হিসেবে দাবি করছে",
+        "occurrences": 1,
+        "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+      }
+    ]
+  },
+  "correctedOccurrences": 7,
+  "verifiedFullLiveParagraphs": 6,
+  "liveSeoEvidence": "live-checkpoint-209.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 221,
+    "corrected": 177,
+    "reviewedParagraphs": 1866,
+    "remaining": 279,
+    "tracks": {
+      "identity": {
+        "verified": 94,
+        "remaining": 406
+      },
+      "datesAndProvenance": {
+        "verified": 93,
+        "remaining": 407
+      },
+      "sourceAvailability": {
+        "verified": 200,
+        "remaining": 300
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 4,
+    "complete": false
+  },
+  "sourceCommit": "827660c0895810ae5475adc58c5216aa687bbb77",
+  "githubCommit": "aa0324d803556bf0aaf7e4892d41639bfdeb42af",
+  "deploymentId": "appgdep_6b1cf7ae5a688191b595f5886088b5c9",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "d8d87e5d412744537d6390dd12d240936970af7ca0593b63d63203f8c1190359",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T07:30:39.925277+00:00",
+  "githubValidation": {
+    "runId": 48946998667,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images, catalog revision, security headers, search, feed and anonymous private endpoint denial passed. Seven guarded corrections verified in six complete live paragraphs; originals absent. Only paragraph-boundary whitespace trimmed. Column 259 year-only label remains visible and Article JSON-LD omits datePublished rather than exposing the internal January 1 sorting placeholder as an exact date.",
+  "validationHistory": "Build: 65 tests passed, terminal exit 0. Exact GitHub code-head CI succeeded. Deployment succeeded; waited for the same publishing call when it yielded, no duplicate attempt. Live SEO audit: 500 pages, zero technical failures, sitemap complete. Exact source/live revision, all six changed paragraphs and year-only precision matched. Smoke terminal exit 0; no retry or redeployment.",
+  "provenance": "Columns 259 and 260 fully read: nine and twelve stored paragraphs, titles, captions and headings, in three and four bounded outputs. Five narrow case/finite-vowel/পাখির corrections in 259. Government dictionary explicitly attests হেনস্তা, হেনস্থা, হেনেস্তা and হেনেস্থা; do not normalize variants. Possible missing শিকার in paragraph 0 হেনেস্তার তরুণী remains owner-dependent, original retained, partial review not counted complete. Keep all named people, quotes, literal অনাবৃত historical claim and other religious legal medical political social assertions without factual adjudication. Preserve unknown-day publication precision, year-only label and existing sort placeholder; live structured data explicitly verified without exact datePublished. Column260: two narrow দাবি spelling corrections. All twelve stored paragraphs read including supplied publication intro/title/byline and trailing bio/contact; boilerplate retained outside spelling/punctuation scope. Preserve personal/foreign name variants মুহিবুল্লাহ/মহিবুল্লাহ, organization acronyms, quotations, all historical military social geopolitical legal statistical assertions, amounts and dates; no factual or name-identity substitutions. Older বাঙ্গালী নক্সা এক্ষুণি and author locative phrasing retained. Original URLs absent, fresh title/author searches unrelated; internal manuscript metadata and historical Facebook notes are not new independent publisher proof. Source availability now 200 with documented unknowns; identity/date tracks unchanged 94/93. Four unresolved provenance issues and owner wording questions remain open.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
