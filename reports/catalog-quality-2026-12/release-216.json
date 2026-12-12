@@ -1,0 +1,140 @@
+{
+  "version": 216,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2021-10-17-hay-hay-kompanir-fand": [
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "কম-বেশী রয়েছে",
+        "after": "কম-বেশি রয়েছে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or noun-case ending in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "এত বেশী প্রলুব্ধ",
+        "after": "এত বেশি প্রলুব্ধ",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or noun-case ending in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "বিষয়টি বেশী জরুরি",
+        "after": "বিষয়টি বেশি জরুরি",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or noun-case ending in narrow context; preserve author meaning, quotations, names and factual claims."
+      }
+    ],
+    "2021-10-10-rbindrnather-chulo-lmba-chhilo": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "পদত্যাগ দাবী করে",
+        "after": "পদত্যাগ দাবি করে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or noun-case ending in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "পরীক্ষার সময়সূচী নিয়ে",
+        "after": "পরীক্ষার সময়সূচি নিয়ে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or noun-case ending in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "চুল কেটে দেওয়া বেশী অপমানজনক",
+        "after": "চুল কেটে দেওয়া বেশি অপমানজনক",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or noun-case ending in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "তাদের পরীক্ষায় খাতা ঠিকমতো",
+        "after": "তাদের পরীক্ষার খাতা ঠিকমতো",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or noun-case ending in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "অন্তরাত্মা কেঁপে উঠে",
+        "after": "অন্তরাত্মা কেঁপে ওঠে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or noun-case ending in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "বেশীরভাগ",
+        "after": "বেশিরভাগ",
+        "occurrences": 2,
+        "reason": "Correct short-vowel spelling, finite present verb or noun-case ending in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "চুল, দাড়ির ইত্যাদির মতো",
+        "after": "চুল, দাড়ি ইত্যাদির মতো",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or noun-case ending in narrow context; preserve author meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "রবীন্দ্রনাথ ঠাকুরে নিজের",
+        "after": "রবীন্দ্রনাথ ঠাকুরের নিজের",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or noun-case ending in narrow context; preserve author meaning, quotations, names and factual claims."
+      }
+    ]
+  },
+  "correctedOccurrences": 12,
+  "verifiedFullLiveParagraphs": 7,
+  "liveSeoEvidence": "live-checkpoint-216.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 232,
+    "corrected": 188,
+    "reviewedParagraphs": 2007,
+    "remaining": 268,
+    "tracks": {
+      "identity": {
+        "verified": 95,
+        "remaining": 405
+      },
+      "datesAndProvenance": {
+        "verified": 93,
+        "remaining": 407
+      },
+      "sourceAvailability": {
+        "verified": 214,
+        "remaining": 286
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 5,
+    "complete": false
+  },
+  "sourceCommit": "bd76ce88010fc986f010810ec73e1957f1b08c6d",
+  "githubCommit": "5b18b3243da5a874676902b3f7a1449a7b42d4ff",
+  "deploymentId": "appgdep_6b1d03f54424819196dd49449e61b14e",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "3f5caf5352e1b7ab043d3fc37e6be0dbd5c951bfccd93f5a4d9e857ca4fa57a1",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T08:21:39.977149+00:00",
+  "githubValidation": {
+    "runId": 48951593766,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images, exact catalog revision, security headers, Bengali search, feed and anonymous private endpoint denial passed. Eleven guarded rules/twelve occurrences verified in seven full changed live paragraphs; old paragraphs absent. Boundary whitespace trimming only.",
+  "validationHistory": "Full 66-test build and production gates passed terminal exit0. Waited same save call to completion, no restart. Single deployment succeeded. Exact revision and seven full paragraphs matched. All 500 live SEO pages passed without sitemap omissions. Smoke exit0 and exact GitHub code-head CI success.",
+  "provenance": "Column274 fully read fourteen stored paragraphs in four bounded outputs: three বেশি corrections. Preserve previously investigated কসকর/COSCOR, institutional brand names/variants, quotations, older অবসায়ন চাকুরী, all financial/economic/legal/historical/political claims, figures and dates. বিজ্ঞপ্তি retained as a valid author word rather than substituting an inferred alternative. Missing word after দায় এবং and ভাগানোর versus বাগানোর remain owner-dependent, originals retained; partial review not counted complete. Column275 fully read thirteen stored paragraphs in four bounded outputs: দাবি সময়সূচি বেশি genitive পরীক্ষার finite present ওঠে two বেশিরভাগ redundant genitive in দাড়ির ইত্যাদির and genitive ঠাকুরের. Family/personal names including তানভীর আহমেদ অর্ণব, institutions/place names, quoted words, all social/political/historical/legal assertions, figures and dates preserved. Keep converb উঠে আসা, older source forms and valid পড়ার দক্ষতা instead of guessing পড়ানোর. Intro/outro retained. Both original URLs absent; fresh exact-title queries did not recover matching sources; no new independent identity/date proof. Source availability214, identity95/date93. Five provenance issues and separate owner wording questions; full audit incomplete.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
