@@ -3272,8 +3272,8 @@ export const archiveMetadata = [
     "slug": "2018-01-01-kmiuniti-pulishing",
     "title": "কমিউনিটি পুলিশিং",
     "publication": "সংবাদ",
-    "publishedAt": "2018-01-01",
-    "publishedDateLabel": "২০১৮ (তারিখ অনির্দিষ্ট)"
+    "publishedAt": "2018-01-21",
+    "publishedDateLabel": "২১ জানুয়ারি ২০১৮"
   },
   {
     "slug": "2018-01-01-gultir-jny-mrityudnd",
