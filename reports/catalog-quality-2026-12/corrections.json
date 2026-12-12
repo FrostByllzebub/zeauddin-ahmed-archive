@@ -9452,6 +9452,13 @@
       "after": "ক্যান্সারে ভুগে মৃত্যুর",
       "occurrences": 1,
       "reason": "Correct clear case/subject/verb vowel, দাবি/রিকশা spelling or missing sentence spacing only; preserve uncertain ঔৎসুক্য and all historical claims."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "আবিষ্কার করেছে ঔৎসুক্য আত্মীয়-স্বজন।",
+      "after": "আবিষ্কার করেছে উৎসুক আত্মীয়-স্বজন।",
+      "occurrences": 1,
+      "reason": "Restore exact উৎসুক adjective from recovered primary publisher passage; government dictionary distinguishes adjective উৎসুক from noun ঔৎসুক্য. No semantic rewrite."
     }
   ],
   "2020-05-31-pshu-pakhi-htya": [
