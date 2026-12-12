@@ -12,7 +12,7 @@
       "paragraphCount": 8,
       "identity": "verified",
       "datesAndProvenance": "verified-with-documented-unknowns",
-      "sourceAvailability": "pending",
+      "sourceAvailability": "verified",
       "proofreading": "reviewed-no-change",
       "seo": "verified",
       "reviewedParagraphs": [
@@ -77,6 +77,13 @@
           "Printed edition date not verified or inferred."
         ],
         "scope": "Online identity and publication day; owner manuscript may differ from publisher editing."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T15:45:07.889967+00:00",
+        "url": "https://sangbad.net/news/24734/",
+        "httpStatus": 200,
+        "checkpoint": "publisher-verification-001.json",
+        "notes": "Availability recheck only: direct HTTP200 primary page with matching title/byline and substantial visible article text. Prior identity/date review retained; no fresh full-text equivalence or proofreading claimed."
       }
     },
     {
@@ -88,7 +95,7 @@
       "paragraphCount": 7,
       "identity": "verified",
       "datesAndProvenance": "verified-with-documented-unknowns",
-      "sourceAvailability": "pending",
+      "sourceAvailability": "verified",
       "proofreading": "reviewed-no-change",
       "seo": "verified",
       "reviewedParagraphs": [
@@ -149,6 +156,13 @@
           "Printed edition date not verified or inferred."
         ],
         "scope": "Online identity and publication day; owner manuscript may differ from publisher editing."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T15:45:07.863775+00:00",
+        "url": "https://sangbad.net/news/24275/",
+        "httpStatus": 200,
+        "checkpoint": "publisher-verification-001.json",
+        "notes": "Availability recheck only: direct HTTP200 primary page with matching title/byline and substantial visible article text. Prior identity/date review retained; no fresh full-text equivalence or proofreading claimed."
       }
     },
     {
@@ -160,7 +174,7 @@
       "paragraphCount": 7,
       "identity": "verified",
       "datesAndProvenance": "verified-with-documented-unknowns",
-      "sourceAvailability": "pending",
+      "sourceAvailability": "verified",
       "proofreading": "reviewed-no-change",
       "seo": "verified",
       "reviewedParagraphs": [
@@ -221,6 +235,13 @@
           "Printed edition date not verified or inferred."
         ],
         "scope": "Online identity and publication day; owner manuscript may differ from publisher editing."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T15:45:07.594329+00:00",
+        "url": "https://www.chaarcha.com/thoughts/chusvaun55wx",
+        "httpStatus": 200,
+        "checkpoint": "publisher-verification-001.json",
+        "notes": "Availability recheck only: direct HTTP200 primary page with matching title/byline and substantial visible article text. Prior identity/date review retained; no fresh full-text equivalence or proofreading claimed."
       }
     },
     {
@@ -232,7 +253,7 @@
       "paragraphCount": 7,
       "identity": "verified",
       "datesAndProvenance": "verified-with-documented-unknowns",
-      "sourceAvailability": "pending",
+      "sourceAvailability": "verified",
       "proofreading": "reviewed-no-change",
       "seo": "verified",
       "reviewedParagraphs": [
@@ -293,6 +314,13 @@
           "Printed edition date not verified or inferred."
         ],
         "scope": "Online identity and publication day; owner manuscript may differ from publisher editing."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T15:45:07.872618+00:00",
+        "url": "https://sangbad.net/news/23846/",
+        "httpStatus": 200,
+        "checkpoint": "publisher-verification-001.json",
+        "notes": "Availability recheck only: direct HTTP200 primary page with matching title/byline and substantial visible article text. Prior identity/date review retained; no fresh full-text equivalence or proofreading claimed."
       }
     },
     {
@@ -302,9 +330,9 @@
       "url": "https://zeauddinahmed.com/articles/2026-11-15-unnoyoner-rol-model-ekhon-sthobirotar-fande",
       "baselineTextSha256": "b47fa2f1a32383f3db049d1e1542e96a7077851d4a849d72b5499c87b5eb3d9c",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
       "proofreading": "reviewed-no-change",
       "seo": "verified",
       "reviewedParagraphs": [
@@ -355,6 +383,26 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T15:44:23.367381+00:00",
+        "url": "https://sangbad.net/news/23343/",
+        "httpStatus": 200,
+        "checkpoint": "publisher-verification-001.json",
+        "notes": "Fresh direct HTTP200 primary page, title/byline/date and complete publisher article read. Publisher substantially edits the opening political chronology, number formatting and later wording; all8 corresponding paragraphs retain matching subject sequence and distinctive figures. Preserve supplied manuscript as existing archive text; do not claim byte-identical reproduction."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T15:44:23.367381+00:00",
+        "checkpoint": "publisher-verification-001.json",
+        "notes": "Title/byline and all corresponding paragraphs establish same column; editorial version differences explicitly retained."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T15:44:23.367381+00:00",
+        "checkpoint": "publisher-verification-001.json",
+        "onlineDate": "2026-11-15",
+        "publisherDateLabel": "প্রকাশ: ১৫ নভেম্বর ২০২৬, ০৭:৫১ এএম",
+        "printedEditionDate": null,
+        "notes": "Existing catalog online day confirmed by article-specific publisher date. Printed-edition date remains unknown; no date invented."
       }
     },
     {
@@ -366,7 +414,7 @@
       "paragraphCount": 7,
       "identity": "verified",
       "datesAndProvenance": "verified-with-documented-unknowns",
-      "sourceAvailability": "pending",
+      "sourceAvailability": "verified",
       "proofreading": "reviewed-no-change",
       "seo": "verified",
       "reviewedParagraphs": [
@@ -427,6 +475,13 @@
           "Printed edition date not verified or inferred."
         ],
         "scope": "Online identity and publication day; owner manuscript may differ from publisher editing."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T15:45:08.841963+00:00",
+        "url": "https://www.chaarcha.com/thoughts/chlallri80ii",
+        "httpStatus": 200,
+        "checkpoint": "publisher-verification-001.json",
+        "notes": "Availability recheck only: direct HTTP200 primary page with matching title/byline and substantial visible article text. Prior identity/date review retained; no fresh full-text equivalence or proofreading claimed."
       }
     },
     {
@@ -438,7 +493,7 @@
       "paragraphCount": 8,
       "identity": "verified",
       "datesAndProvenance": "verified-with-documented-unknowns",
-      "sourceAvailability": "pending",
+      "sourceAvailability": "verified",
       "proofreading": "reviewed-no-change",
       "seo": "verified",
       "reviewedParagraphs": [
@@ -507,6 +562,13 @@
           "Printed edition date not verified or inferred."
         ],
         "scope": "Online identity and publication day; owner manuscript may differ from publisher editing."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T15:45:09.759678+00:00",
+        "url": "https://sangbad.net/news/22791/",
+        "httpStatus": 200,
+        "checkpoint": "publisher-verification-001.json",
+        "notes": "Availability recheck only: direct HTTP200 primary page with matching title/byline and substantial visible article text. Prior identity/date review retained; no fresh full-text equivalence or proofreading claimed."
       }
     },
     {
@@ -516,9 +578,9 @@
       "url": "https://zeauddinahmed.com/articles/2026-11-01-dhormer-name-mob-bicharer-name-borborota",
       "baselineTextSha256": "333df4e370bfff47d586d21e791198c9b9d099741a7fc871a16fd5dea806cef8",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
       "proofreading": "reviewed-no-change",
       "seo": "verified",
       "reviewedParagraphs": [
@@ -565,6 +627,26 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T15:44:23.367381+00:00",
+        "url": "https://sangbad.net/news/22250/",
+        "httpStatus": 200,
+        "checkpoint": "publisher-verification-001.json",
+        "notes": "Fresh direct HTTP200 primary page, title/byline/date and complete publisher article read. Seven corresponding paragraphs show publisher editing and spelling/punctuation differences; matching distinctive incident sequence and ending. Preserve manuscript wording and confirmed names."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T15:44:23.367381+00:00",
+        "checkpoint": "publisher-verification-001.json",
+        "notes": "Title/byline and all corresponding paragraphs establish same column; editorial version differences explicitly retained."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T15:44:23.367381+00:00",
+        "checkpoint": "publisher-verification-001.json",
+        "onlineDate": "2026-11-01",
+        "publisherDateLabel": "প্রকাশ: ১ নভেম্বর ২০২৬, ০৯:১২ এএম",
+        "printedEditionDate": null,
+        "notes": "Existing catalog online day confirmed by article-specific publisher date. Printed-edition date remains unknown; no date invented."
       }
     },
     {
@@ -574,9 +656,9 @@
       "url": "https://zeauddinahmed.com/articles/2026-10-28-ekjon-manik-poshari-o-ajker-bangladesh",
       "baselineTextSha256": "d781ce30b6c02fc4c722c7cd307ce5d3faae669afd733c3cfd65a6eb6be72825",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
       "proofreading": "reviewed-no-change",
       "seo": "verified",
       "reviewedParagraphs": [
@@ -623,6 +705,26 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T15:44:23.367381+00:00",
+        "url": "https://www.chaarcha.com/thoughts/chcsrk62xwxp",
+        "httpStatus": 200,
+        "checkpoint": "publisher-verification-001.json",
+        "notes": "Fresh direct HTTP200 primary page, title/byline/date and complete publisher article read. Publisher headline and body use পশারী while catalog manuscript title uses পশারি. Seven corresponding paragraphs include editorial additions/omissions, e.g. মুজিব বাহিনীর নেত্রী and shortened political discussion. Retain manuscript title/text; do not silently replace it with the publisher edition."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T15:44:23.367381+00:00",
+        "checkpoint": "publisher-verification-001.json",
+        "notes": "Title/byline and all corresponding paragraphs establish same column; editorial version differences explicitly retained."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T15:44:23.367381+00:00",
+        "checkpoint": "publisher-verification-001.json",
+        "onlineDate": "2026-10-28",
+        "publisherDateLabel": "প্রকাশ: ২৮ অক্টোবর ২০২৬, ১৩:১৭",
+        "printedEditionDate": null,
+        "notes": "Existing catalog online day confirmed by article-specific publisher date. Printed-edition date remains unknown; no date invented."
       }
     },
     {
@@ -632,9 +734,9 @@
       "url": "https://zeauddinahmed.com/articles/2026-10-24-saudi-arbe-dui-bangladeshir-mrityudondo-rastrer-kutnoitik-byarthota",
       "baselineTextSha256": "6af9dd6dae4f665a22bae5a0e4ecadd4ae20515c39d12eb793a8f8118ce50991",
       "paragraphCount": 7,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
+      "sourceAvailability": "verified",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
@@ -689,6 +791,26 @@
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T15:44:23.367381+00:00",
+        "url": "https://sangbad.net/news/21644/",
+        "httpStatus": 200,
+        "checkpoint": "publisher-verification-001.json",
+        "notes": "Fresh direct HTTP200 primary page, title/byline/date and complete publisher article read. Seven corresponding paragraphs contain editorial expansions/qualifiers and name variants, including publisher মহিউদ্দিন আহমদ. Preserve current manuscript and owner-approved name spellings; publisher is evidence of article identity/date, not authority to rewrite information."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T15:44:23.367381+00:00",
+        "checkpoint": "publisher-verification-001.json",
+        "notes": "Title/byline and all corresponding paragraphs establish same column; editorial version differences explicitly retained."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T15:44:23.367381+00:00",
+        "checkpoint": "publisher-verification-001.json",
+        "onlineDate": "2026-10-24",
+        "publisherDateLabel": "প্রকাশ: ২৪ অক্টোবর ২০২৬, ০৯:৫৩ পিএম",
+        "printedEditionDate": null,
+        "notes": "Existing catalog online day confirmed by article-specific publisher date. Printed-edition date remains unknown; no date invented."
       }
     },
     {
