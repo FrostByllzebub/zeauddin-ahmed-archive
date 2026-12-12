@@ -10887,5 +10887,78 @@
       "occurrences": 1,
       "reason": "Correct noun-list punctuation or narrow case suffix only; preserve historical assertions, names and all figures."
     }
+  ],
+  "2018-11-18-pakistaner-asiya-bibi": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "রাস্তায় জড় হয়ে তীব্র বিক্ষোভ",
+      "after": "রাস্তায় জড়ো হয়ে তীব্র বিক্ষোভ",
+      "occurrences": 1,
+      "reason": "Correct missing vowel/possessive suffix only; preserve all historical assertions, names, quotations and figures."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "পান করার পর জড় হওয়া সব",
+      "after": "পান করার পর জড়ো হওয়া সব",
+      "occurrences": 1,
+      "reason": "Correct missing vowel/possessive suffix only; preserve all historical assertions, names, quotations and figures."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "আদালতে প্রমাণিত না হওয়ায় পরও",
+      "after": "আদালতে প্রমাণিত না হওয়ার পরও",
+      "occurrences": 1,
+      "reason": "Correct missing vowel/possessive suffix only; preserve all historical assertions, names, quotations and figures."
+    }
+  ],
+  "2018-11-04-bhu-bibaher-pkshe-okalti": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "অনুমতি না দেয়ায় প্রধান কারণ",
+      "after": "অনুমতি না দেয়ার প্রধান কারণ",
+      "occurrences": 1,
+      "reason": "Restore missing possessive suffix only; preserve quoted wording and all historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "বহুবিবাহ অনেক মুসলিম দেশে প্রচলন থাকলেও",
+      "after": "বহুবিবাহের অনেক মুসলিম দেশে প্রচলন থাকলেও",
+      "occurrences": 1,
+      "reason": "Restore missing possessive suffix only; preserve quoted wording and all historical assertions."
+    }
+  ],
+  "2018-10-28-chritrhin": [
+    {
+      "field": "body.0.paragraphs.10",
+      "before": "হঠাৎ গড়ে উঠা তার সমর্থক গোষ্ঠীর",
+      "after": "হঠাৎ গড়ে ওঠা তার সমর্থক গোষ্ঠীর",
+      "occurrences": 1,
+      "reason": "Correct standalone infinitive ওঠা after গড়ে; preserve the rest of the sentence."
+    }
+  ],
+  "2018-10-21-soudider-hambda-bhab": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "ঘোর বিরোধী হয়ে উঠেন",
+      "after": "ঘোর বিরোধী হয়ে ওঠেন",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel or missing possessive suffix only; preserve all historical assertions and quotations."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "সম্পর্ক উন্নয়নে ব্যাপারে",
+      "after": "সম্পর্ক উন্নয়নের ব্যাপারে",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel or missing possessive suffix only; preserve all historical assertions and quotations."
+    }
+  ],
+  "2018-10-07-abhishpt-meye-sntan": [
+    {
+      "field": "body.0.paragraphs.10",
+      "before": "নারীর জীবন হয়ে উঠে দুর্বিষহ",
+      "after": "নারীর জীবন হয়ে ওঠে দুর্বিষহ",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel only; preserve historical assertions and quotations."
+    }
   ]
 }
