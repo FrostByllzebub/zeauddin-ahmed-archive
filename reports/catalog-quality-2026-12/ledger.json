@@ -22903,7 +22903,7 @@
       "url": "https://zeauddinahmed.com/articles/2022-09-17-sheikh-hasina-bharat-theke-ki-ki-enechen",
       "baselineTextSha256": "918b3083d77bd3f3bb3b2997a5682469a01722b1c1c516e93f928ef30c504d3b",
       "paragraphCount": 8,
-      "identity": "pending",
+      "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
@@ -22991,7 +22991,32 @@
         "notes": [
           "Read title caption headings and all eight paragraphs fully in bounded chunks; compared all eight publisher paragraphs and bio. Three narrow vowel/case-ending spelling corrections. Preserve all historical political numerical claims forecasts names quotations older variants and primary publication/date; secondary publisher date is not proof of primary date."
         ]
-      }
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T16:58:19.560175+00:00",
+        "checkpoint": "alternate-publisher-verification-014.json",
+        "notes": "Same manuscript independently identified through full8-paragraph Dainik Bangla alternate publication. Primary Sangbad attribution and17Septemberdate remain unresolved; no date promotion."
+      },
+      "alternatePublicationEvidence": {
+        "checkedAt": "2026-12-12T16:58:19.560175+00:00",
+        "checkpoint": "alternate-publisher-verification-014.json",
+        "title": "ভারতের সঙ্গে সম্পর্ক কেন জরুরি",
+        "publication": "দৈনিক বাংলা",
+        "publishedAt": "2022-09-18",
+        "url": "https://www.dainikbangla.com.bd/opinion/1977/ভারতের-সঙ্গে-সম্পর্ক-কেন-জরুরি"
+      },
+      "provenanceIssues": [
+        {
+          "id": "primary-publication-211",
+          "status": "awaiting-owner-confirmation",
+          "owner": "archive owner",
+          "catalogPublication": "সংবাদ",
+          "catalogDate": "2022-09-17",
+          "verifiedAlternatePublication": "দৈনিক বাংলা",
+          "verifiedAlternateDate": "2022-09-18",
+          "question": "Keep Sangbad17September as primary with verified alternate edition, or select Dainik Bangla18September? Correct archive URL is ledger url."
+        }
+      ]
     },
     {
       "number": 212,
