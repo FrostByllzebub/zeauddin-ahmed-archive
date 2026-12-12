@@ -1,0 +1,91 @@
+{
+  "version": 207,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-01-15-koronay-srishto-monojogoter-bichchhinnota": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "তা কাটিয়ে উঠার জন্য",
+        "after": "তা কাটিয়ে ওঠার জন্য",
+        "occurrences": 1,
+        "reason": "Correct infinitive vowel or possessive-case ending in narrow context without changing meaning or factual claims."
+      }
+    ],
+    "2022-01-08-chele-bnam-meye-khelowar": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "অপরাজিত চ্যাম্পিয়ন হওয়ায় গৌরব",
+        "after": "অপরাজিত চ্যাম্পিয়ন হওয়ার গৌরব",
+        "occurrences": 1,
+        "reason": "Correct infinitive vowel or possessive-case ending in narrow context without changing meaning or factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "মূল পর্বে উঠা ১১ জনের",
+        "after": "মূল পর্বে ওঠা ১১ জনের",
+        "occurrences": 1,
+        "reason": "Correct infinitive vowel or possessive-case ending in narrow context without changing meaning or factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "একটি চাকরি পাওয়ায় আশায়",
+        "after": "একটি চাকরি পাওয়ার আশায়",
+        "occurrences": 1,
+        "reason": "Correct infinitive vowel or possessive-case ending in narrow context without changing meaning or factual claims."
+      }
+    ]
+  },
+  "correctedOccurrences": 4,
+  "verifiedFullLiveParagraphs": 4,
+  "liveSeoEvidence": "live-checkpoint-207.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 218,
+    "corrected": 174,
+    "reviewedParagraphs": 1841,
+    "remaining": 282,
+    "tracks": {
+      "identity": {
+        "verified": 94,
+        "remaining": 406
+      },
+      "datesAndProvenance": {
+        "verified": 93,
+        "remaining": 407
+      },
+      "sourceAvailability": {
+        "verified": 196,
+        "remaining": 304
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "sourceCommit": "203981649aed7b973b9ecc70f05c42da7b4c42a8",
+  "githubCommit": "be1eeda69b03f5d8cef52de518db12f5ccb34a79",
+  "deploymentId": "appgdep_6b1cf42bb8988191acbdaa121fa127c1",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "0c22943e23840979cb8f537163d538db0b5c1d58d81b81e4971712cd54868646",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T07:15:18.842260+00:00",
+  "githubValidation": {
+    "runId": 48945643247,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images, catalog revision, security headers, search, feed and anonymous private endpoint denial passed. Four guarded corrections verified in four complete live paragraphs; originals absent. Only paragraph-boundary whitespace trimmed.",
+  "validationHistory": "Build: 65 tests passed, terminal exit 0. Exact GitHub code-head CI succeeded. Deployment succeeded. Live SEO audit: 500 pages, zero technical failures, sitemap complete. Exact source/live catalog revision and all four changed full paragraphs matched. Smoke terminal exit 0; no retry or redeployment.",
+  "provenance": "Columns 255 and 256 fully read: six and seven paragraphs, titles, captions and headings, in two and three bounded outputs. One infinitive vowel correction in 255, three narrow case/infinitive corrections in 256. Preserve owner-confirmed colleague খসরুজ্জমান, all other personal and foreign player names, quotations, historical medical mental-health economic political religious social and sporting assertions, numerical dates, salaries, results and forecasts without factual adjudication or guidance. Keep government-dictionary-attested টাকশাল and নক্সা; reject Assamese-only Wiktionary as Bengali evidence, independently corroborate নক্সা in Bengali government dictionary. Preserve literary-attested নৈঃসঙ্গতা rather than speculative noun replacement. Other accepted older forms retained. Column255 prior authorNote explicitly described separate football article256, with 8 January online/9 January print. Protected provenance reconciliation removes that misattached evidence from effective note, preserves frozen history and original 15 January primary metadata; no new same-article date conflict or publication date inferred from internal manuscript dates. Empty original URLs and no matching title/author query results, so no fresh identity/date proof for either. Identity/date tracks remain 94/93. Two earlier provenance conflicts and pending owner questions remain unresolved.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
