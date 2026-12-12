@@ -1,0 +1,600 @@
+{
+  "version": 249,
+  "verifiedAt": "2026-12-12T14:37:40.595411+00:00",
+  "sourceCommit": "7d980f6f1d338b293f7fb19e2ff8904c7870037c",
+  "githubCommit": "ac6678ed2a3c40bad97ebb2d6038ece029ce8030",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_9575b6c89f988191a6b5290ffa47b73f",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000f78481f58e64aee744e1b4ac",
+    "content_hash": "sha256:a0ebf2f65ecbcbe0ac514e295a595a1efc972cd8f2ac29084187e36a103946ce",
+    "size_bytes": 177152000,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d5be5371c81918ce0dbb2d1b733e1",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_9575b6c89f988191a6b5290ffa47b73f",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T14:36:34.041410+00:00"
+  },
+  "archiveHashScope": "Normalized native TAR returned by save_site_version; separate local gzip hash below.",
+  "localGzipSha256": "621c27b0187443bb5c886e79289afab15e370712f161e7c18f4feda281e8c643",
+  "localGzipBytes": 129094407,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48986308107,
+    "conclusion": "success",
+    "headSha": "ac6678ed2a3c40bad97ebb2d6038ece029ce8030",
+    "status": "completed"
+  },
+  "exactLiveVerification": {
+    "verifiedAt": "2026-12-12T14:36:58.618138+00:00",
+    "revision": "f1f00666f161df0838bf318f6ef40a10d89f4c129b0fdd8cc6e0e3ec953a44bf",
+    "paragraphs": [
+      {
+        "slug": "2018-04-16-kotar-mundupat",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2018-04-16-kotar-mundupat",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2018-04-08-kauke-chhad-deya-hbe-na",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-04-01-sbjatik-chiki-sa",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2018-04-01-sbjatik-chiki-sa",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2018-03-25-bharte-kttrpnthider-jyjykar",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-03-18-day-mukti-snd",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2018-03-18-day-mukti-snd",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-03-11-mrityunjyi-jafr-ikbal",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2018-03-11-mrityunjyi-jafr-ikbal",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2018-03-11-mrityunjyi-jafr-ikbal",
+        "field": "body.0.paragraphs.3"
+      }
+    ],
+    "count": 11,
+    "rules": 13,
+    "occurrences": 13,
+    "exactLiveEdits": {
+      "2018-04-16-kotar-mundupat": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "থাকলেও পরবর্তী সরকারি-বেসরকারি",
+          "after": "থাকলেও পরবর্তীতে সরকারি-বেসরকারি",
+          "occurrences": 1,
+          "reason": "Correct adverbial/converb ending or adjective spelling only; preserve anecdote, quotation meaning and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "শিশুটি দৌড়তে চেয়ারে বসে পড়ল",
+          "after": "শিশুটি দৌড়ে চেয়ারে বসে পড়ল",
+          "occurrences": 1,
+          "reason": "Correct adverbial/converb ending or adjective spelling only; preserve anecdote, quotation meaning and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "উনি একজন শক্ত সামর্থ্য লোক",
+          "after": "উনি একজন শক্তসমর্থ লোক",
+          "occurrences": 1,
+          "reason": "Correct adverbial/converb ending or adjective spelling only; preserve anecdote, quotation meaning and historical assertions."
+        }
+      ],
+      "2018-04-08-kauke-chhad-deya-hbe-na": [
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "অনেক বিশেষজ্ঞ মতো দেখি।",
+          "after": "অনেক বিশেষজ্ঞের মত দেখি।",
+          "occurrences": 1,
+          "reason": "Correct possessive suffix and noun মত spelling only; preserve author assertion."
+        }
+      ],
+      "2018-04-01-sbjatik-chiki-sa": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "চিকিৎসা আয় থেকে জীবনধারণ",
+          "after": "চিকিৎসার আয় থেকে জীবনধারণ",
+          "occurrences": 1,
+          "reason": "Correct missing case suffix only; preserve named clinicians, anecdotes and historical claims."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "সঠিক সময় যথাযথ স্বাস্থ্যসেবা",
+          "after": "সঠিক সময়ে যথাযথ স্বাস্থ্যসেবা",
+          "occurrences": 1,
+          "reason": "Correct missing case suffix only; preserve named clinicians, anecdotes and historical claims."
+        }
+      ],
+      "2018-03-25-bharte-kttrpnthider-jyjykar": [
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "ধর্মের লোভনীয় প্রাপ্তি আশ্বাসে",
+          "after": "ধর্মের লোভনীয় প্রাপ্তির আশ্বাসে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive suffix only; preserve historical political assertion."
+        }
+      ],
+      "2018-03-18-day-mukti-snd": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সোহরাওয়ার্দীর উদ্যানে",
+          "after": "সোহরাওয়ার্দী উদ্যানে",
+          "occurrences": 1,
+          "reason": "Correct erroneous case suffix or duplicated grammatical marker only; preserve meaning and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "মেয়েকে হেনস্তার করার জোশে",
+          "after": "মেয়েকে হেনস্তা করার জোশে",
+          "occurrences": 1,
+          "reason": "Correct erroneous case suffix or duplicated grammatical marker only; preserve meaning and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "কিছু শব্দ উচ্চারণই করাই লজ্জাজনক ছিল",
+          "after": "কিছু শব্দ উচ্চারণ করাই লজ্জাজনক ছিল",
+          "occurrences": 1,
+          "reason": "Correct erroneous case suffix or duplicated grammatical marker only; preserve meaning and historical assertions."
+        }
+      ],
+      "2018-03-11-mrityunjyi-jafr-ikbal": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বহু পুরস্কারের তিনি ভূষিত হয়েছেন",
+          "after": "বহু পুরস্কারে তিনি ভূষিত হয়েছেন",
+          "occurrences": 1,
+          "reason": "Correct case suffix, verb person or finite verb spelling only; preserve original claims and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "বইটি ফয়জুর পড়েছি কি না সন্দেহ",
+          "after": "বইটি ফয়জুর পড়েছে কি না সন্দেহ",
+          "occurrences": 1,
+          "reason": "Correct case suffix, verb person or finite verb spelling only; preserve original claims and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.13",
+          "before": "ধর্ম অবমাননায় ক্ষেপে উঠে।",
+          "after": "ধর্ম অবমাননায় ক্ষেপে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct case suffix, verb person or finite verb spelling only; preserve original claims and quotations."
+        }
+      ]
+    }
+  },
+  "preservedTextVerification": {
+    "verifiedAt": "2026-12-12T14:37:14.898395+00:00",
+    "unchangedParagraphs": [
+      {
+        "slug": "2018-04-16-kotar-mundupat",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2018-04-16-kotar-mundupat",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-04-16-kotar-mundupat",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-04-16-kotar-mundupat",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-04-08-kauke-chhad-deya-hbe-na",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2018-04-08-kauke-chhad-deya-hbe-na",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2018-04-08-kauke-chhad-deya-hbe-na",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-04-08-kauke-chhad-deya-hbe-na",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2018-04-01-sbjatik-chiki-sa",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2018-04-01-sbjatik-chiki-sa",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-04-01-sbjatik-chiki-sa",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2018-04-01-sbjatik-chiki-sa",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-03-25-bharte-kttrpnthider-jyjykar",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2018-03-25-bharte-kttrpnthider-jyjykar",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-03-25-bharte-kttrpnthider-jyjykar",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-03-18-day-mukti-snd",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2018-03-18-day-mukti-snd",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2018-03-18-day-mukti-snd",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2018-03-18-day-mukti-snd",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-03-18-day-mukti-snd",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-03-11-mrityunjyi-jafr-ikbal",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2018-03-11-mrityunjyi-jafr-ikbal",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-03-11-mrityunjyi-jafr-ikbal",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-03-11-mrityunjyi-jafr-ikbal",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-03-11-mrityunjyi-jafr-ikbal",
+        "field": "body.0.paragraphs.14"
+      }
+    ],
+    "count": 25
+  },
+  "liveSeoEvidence": {
+    "checkpoint": "live-checkpoint-249.json",
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": []
+  },
+  "smoke": {
+    "passed": true,
+    "scope": "All500 article routes/images, revision agreement, document security headers, Bengali search, feed and anonymous private-endpoint denial."
+  },
+  "articleReviewEvidence": [
+    {
+      "number": 461,
+      "slug": "2018-04-16-kotar-mundupat",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:26:05.060686+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "21e225ce02db5d62f42f6c8140fad7b628a393ac2ed257bd344f8cb33e921edc",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all14 paragraphs/title/caption/emptyheading in three bounded outputs. Three narrow spelling corrections পরবর্তীতে/দৌড়ে/শক্তসমর্থ. Preserve all quoted dialogue/prime ministerstatement and original quota/constitutional/legal/political/statistical claims and figures, no currentlawupdates or factualcorrection. Namesincludingসুভাষবসু/মতিয়াচৌধুরী, oldশ্রেণী/কসভো/কর্পোরেশন intact, all intake/bio/email. OriginalURL/authorNote absent; fresh exacttitle/bylinequery noresults, independentidentity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:26:05.733Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "থাকলেও পরবর্তী সরকারি-বেসরকারি",
+          "after": "থাকলেও পরবর্তীতে সরকারি-বেসরকারি",
+          "occurrences": 1,
+          "reason": "Correct adverbial/converb ending or adjective spelling only; preserve anecdote, quotation meaning and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "শিশুটি দৌড়তে চেয়ারে বসে পড়ল",
+          "after": "শিশুটি দৌড়ে চেয়ারে বসে পড়ল",
+          "occurrences": 1,
+          "reason": "Correct adverbial/converb ending or adjective spelling only; preserve anecdote, quotation meaning and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "উনি একজন শক্ত সামর্থ্য লোক",
+          "after": "উনি একজন শক্তসমর্থ লোক",
+          "occurrences": 1,
+          "reason": "Correct adverbial/converb ending or adjective spelling only; preserve anecdote, quotation meaning and historical assertions."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 462,
+      "slug": "2018-04-08-kauke-chhad-deya-hbe-na",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:26:54.409497+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "1fb7bdded9b66405fa19d0463f5f37c50ec10e9ddb476ec66b66ac225ca535b3",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all15 stored paragraphs/title/caption/emptyheading in three bounded outputs. One narrow phrase correction বিশেষজ্ঞেরমত. Preserve titleদেয়া vs bodyদেওয়া validvariants, অঘা colloquial, তিয়াত্তর/পড়াশুনা/যুৎসই/উচ্চবাচ্য/ফোঁড়/টাকশাল. Preserve all historical educational/legal/political/statistical assertions and figures/quotes, negativeফাঁসহয়নি in11 and ellipsisবইয়েরপ্রথমপাতাশেষপাতাঅবধি; no semantic/factualrewrite or addedconnectives. Namesসুভাষ?none notinvented, নুরুলইসলামনাহিদ/জাফরইকবাল retained, intake/bio/email unchanged. SourceURL/authorNote absent; title/byline/yearquery unrelated, primaryidentity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:26:55.062Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "অনেক বিশেষজ্ঞ মতো দেখি।",
+          "after": "অনেক বিশেষজ্ঞের মত দেখি।",
+          "occurrences": 1,
+          "reason": "Correct possessive suffix and noun মত spelling only; preserve author assertion."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 463,
+      "slug": "2018-04-01-sbjatik-chiki-sa",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:27:45.899943+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "61024945094431f6214e928f367e3cb0b0ab6f2df0d1315da0149b8e2d31ce55",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all15 stored paragraphs/title/caption/emptyheading in three bounded outputs. Two narrow casecorrections চিকিৎসার/সময়ে. Titleস্বাজাতিক attestedgovernmentdictionary relatingtoowncountrymen; preserve unusualvalidword rather than normalize. স্বজাত selfbegotten/native alsoattested, preserve selforiginating দায়িত্ববোধ metaphor rather than assumeসহজাত. Preserve all namedprivatepeople (জহিরউদ্দিনআহমেদ/স্বপনচৌধুরী/এমএনআলম/হরিনারায়ণমজুমদার/মাহবুবুলইসলাম), exactquotedtestimonials, historicalmedical/treatment/dosage/socialclaims: no currentmedicalguidance or factualrepair. Oldহোমিওপ্যাথ/বিদেশমুখিন/বিরুদ্ধকথা/কর্পোরেশন, intake/bio/email preserved. OriginalURL/authorNote absent; exacttitle/bylinequery no matchingprimarysource, independentidentity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:27:46.554Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "চিকিৎসা আয় থেকে জীবনধারণ",
+          "after": "চিকিৎসার আয় থেকে জীবনধারণ",
+          "occurrences": 1,
+          "reason": "Correct missing case suffix only; preserve named clinicians, anecdotes and historical claims."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "সঠিক সময় যথাযথ স্বাস্থ্যসেবা",
+          "after": "সঠিক সময়ে যথাযথ স্বাস্থ্যসেবা",
+          "occurrences": 1,
+          "reason": "Correct missing case suffix only; preserve named clinicians, anecdotes and historical claims."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 464,
+      "slug": "2018-03-25-bharte-kttrpnthider-jyjykar",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:28:30.858566+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "522a0c12b0d39dde5d51f6f5f6c6054294620b4f82b798d8402dd554440d9efe",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all16 stored paragraphs/title/caption/emptyheading in three bounded outputs. One missingpossessiveপ্রাপ্তির correction. Preserve all original electiondates/results/counts/demographics/violenceclaims, propernamesincludingমানিকলালসরকার/পাঞ্চালি/নথুরামগডসে/বিপ্লবকুমারদেব and directquotes; no factualrepair of apparent electionchronology or leadersdates. Preserve repeatedparagraph3verbatimprefixof8 and ethnopoliticalcommentary rather than unauthorizedstructuralrewrite. Keep oldকট্টরপন্থী/সঙ্ঘ/অহঙ্কারী/কর্পোরেশন, intake/bio/email. Source absent, exacttitle/bylinequery noresults; primaryidentity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:28:31.412Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "ধর্মের লোভনীয় প্রাপ্তি আশ্বাসে",
+          "after": "ধর্মের লোভনীয় প্রাপ্তির আশ্বাসে",
+          "occurrences": 1,
+          "reason": "Restore missing possessive suffix only; preserve historical political assertion."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 465,
+      "slug": "2018-03-18-day-mukti-snd",
+      "status": "reviewed-corrected",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:32:33.757927+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "9a6b72784a347d7c6c85b8498d188edfef67091594745ff976219ce01fffb6bc",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all15 stored paragraphs, title/caption and empty heading in bounded outputs. Three narrow corrections: Suhrawardy Udyan case suffix, হেনস্তা করার and duplicated উচ্চারণই করাই. Preserve all historical political/legal/criminal/gender assertions, names including মতিন সাহেব, quotations, dialect and older variants. Preserve intake, biography and email. No factual or structural changes. Original URL absent; exact-title/byline search returned unrelated material, independent identity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:32:34.331Z"
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সোহরাওয়ার্দীর উদ্যানে",
+          "after": "সোহরাওয়ার্দী উদ্যানে",
+          "occurrences": 1,
+          "reason": "Correct erroneous case suffix or duplicated grammatical marker only; preserve meaning and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "মেয়েকে হেনস্তার করার জোশে",
+          "after": "মেয়েকে হেনস্তা করার জোশে",
+          "occurrences": 1,
+          "reason": "Correct erroneous case suffix or duplicated grammatical marker only; preserve meaning and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "কিছু শব্দ উচ্চারণই করাই লজ্জাজনক ছিল",
+          "after": "কিছু শব্দ উচ্চারণ করাই লজ্জাজনক ছিল",
+          "occurrences": 1,
+          "reason": "Correct erroneous case suffix or duplicated grammatical marker only; preserve meaning and historical assertions."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "number": 466,
+      "slug": "2018-03-11-mrityunjyi-jafr-ikbal",
+      "status": "needs-owner-confirmation",
+      "evidence": {
+        "reviewedAt": "2026-12-12T14:33:21.957677+00:00",
+        "recordedAt": "2026-12-12T14:33:22.109308+00:00",
+        "paragraphsRead": 17,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "2945c2029505ff8c94fddbc4eff967d3015ed8d699acdfde1a534b0abbe04406",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Actually read all17 stored paragraphs/title/caption/empty heading in three bounded outputs. Three narrow case/person/finiteverb corrections. Preserve all historical attack allegations, biographical/academic claims and names, quoted threats exactly including English casing, literary title and quoted magic incantation, dialect and old লিখা/কল্পকাহিনী/ঋণখেলাপী variants. Preserve intake/bio/email. Paragraph13 তালিকা versus তরিকা explicitly pending owner; no inferred replacement. OriginalURL absent and exact title/byline search unrelated, primary identity/date remain pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বহু পুরস্কারের তিনি ভূষিত হয়েছেন",
+          "after": "বহু পুরস্কারে তিনি ভূষিত হয়েছেন",
+          "occurrences": 1,
+          "reason": "Correct case suffix, verb person or finite verb spelling only; preserve original claims and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "বইটি ফয়জুর পড়েছি কি না সন্দেহ",
+          "after": "বইটি ফয়জুর পড়েছে কি না সন্দেহ",
+          "occurrences": 1,
+          "reason": "Correct case suffix, verb person or finite verb spelling only; preserve original claims and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.13",
+          "before": "ধর্ম অবমাননায় ক্ষেপে উঠে।",
+          "after": "ধর্ম অবমাননায় ক্ষেপে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct case suffix, verb person or finite verb spelling only; preserve original claims and quotations."
+        }
+      ],
+      "unresolved": [
+        "Paragraph13 নামাজ পড়ার তালিকা: owner asked whether তরিকা intended; original retained pending confirmation."
+      ]
+    }
+  ],
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 396,
+    "corrected": 344,
+    "reviewedParagraphs": 3974,
+    "remaining": 104,
+    "tracks": {
+      "identity": {
+        "verified": 103,
+        "remaining": 397
+      },
+      "datesAndProvenance": {
+        "verified": 97,
+        "remaining": 403
+      },
+      "sourceAvailability": {
+        "verified": 405,
+        "remaining": 95
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 16,
+    "complete": false
+  },
+  "completionGate": {
+    "passed": false,
+    "reason": "Audit has required work remaining; strict gate retained."
+  },
+  "limitations": [
+    "Full audit remains active and incomplete.",
+    "Column466 paragraph13 নামাজ পড়ার তালিকা versus তরিকা awaits owner confirmation; original phrase retained within exact-verified changed paragraph; excluded from full-review count.",
+    "Independent primary identity/date verification remains pending for this batch: publisher URLs absent and fresh exact-title/byline searches yielded unrelated material.",
+    "Historical factual, biographical, legal, medical and political claims, quotations and names preserved; no informational rewrites.",
+    "16 provenance issues and other owner-dependent editorial questions remain open.",
+    "Search Console indexing and field Core Web Vitals not certified."
+  ]
+}
