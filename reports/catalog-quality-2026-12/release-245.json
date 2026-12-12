@@ -1,0 +1,518 @@
+{
+  "version": 245,
+  "verifiedAt": "2026-12-12T13:55:30.920726+00:00",
+  "sourceCommit": "723eaf6a22db3967c8ba491e19b3819e1dc36ec5",
+  "githubCommit": "f23c80bdf3af3eab8d6b5e329607f9ef0818f11c",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_b0f04c8f8d408191a6971cedc1226e41",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000c0c081f5b88f9ad90a046f12",
+    "content_hash": "sha256:fe5cc707ef79abdcd87fd1a4603506a726bbd849c3dde7793f2e6678aa5d3fc4",
+    "size_bytes": 177121280,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d51eb18e48191b8660876df58cf2d",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_b0f04c8f8d408191a6971cedc1226e41",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T13:53:58.525604+00:00"
+  },
+  "archiveHashScope": "Normalized native TAR returned by save_site_version; separate local gzip hash below.",
+  "localGzipSha256": "169b0e677d31ed00faece51d17eb6af780129acdd7a2e40484e9b9bd26947adf",
+  "localGzipBytes": 129084719,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "githubValidation": {
+    "runId": 48982152625,
+    "status": "completed",
+    "conclusion": "success",
+    "headSha": "f23c80bdf3af3eab8d6b5e329607f9ef0818f11c"
+  },
+  "exactLiveVerification": {
+    "verifiedAt": "2026-12-12T13:54:12.441444+00:00",
+    "revision": "788362aa4e6f4f901057945f644b24cb39537837487b6c80f249be44a0efcf95",
+    "paragraphs": [
+      {
+        "slug": "2018-09-30-banka-kthay-unnyn-mlin",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-09-30-banka-kthay-unnyn-mlin",
+        "field": "body.0.paragraphs.5"
+      },
+      {
+        "slug": "2018-09-30-banka-kthay-unnyn-mlin",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2018-09-23-jsim-uddiner-pdbi-laibreriyan",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-09-16-kishor-mastan",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-09-16-kishor-mastan",
+        "field": "body.0.paragraphs.16"
+      },
+      {
+        "slug": "2018-09-16-kishor-mastan",
+        "field": "body.0.paragraphs.19"
+      },
+      {
+        "slug": "2018-09-16-kishor-mastan",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2018-09-09-gnpribhne-youn-niryatn",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-09-09-gnpribhne-youn-niryatn",
+        "field": "body.0.paragraphs.9"
+      },
+      {
+        "slug": "2018-09-02-grur-guntay-mrityu",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-09-02-grur-guntay-mrityu",
+        "field": "body.0.paragraphs.12"
+      },
+      {
+        "slug": "2018-09-02-grur-guntay-mrityu",
+        "field": "body.0.paragraphs.6"
+      },
+      {
+        "slug": "2018-08-26-alpdrshi-abu-jafr-shamchhuddin",
+        "field": "body.0.paragraphs.10"
+      },
+      {
+        "slug": "2018-08-26-alpdrshi-abu-jafr-shamchhuddin",
+        "field": "body.0.paragraphs.4"
+      },
+      {
+        "slug": "2018-08-26-alpdrshi-abu-jafr-shamchhuddin",
+        "field": "body.0.paragraphs.9"
+      }
+    ],
+    "count": 16,
+    "rules": 18,
+    "occurrences": 18,
+    "exactLiveEdits": {
+      "2018-09-30-banka-kthay-unnyn-mlin": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "প্রবৃদ্ধির হার ৭.৮৬ শতাংশ উন্নীত হওয়া",
+          "after": "প্রবৃদ্ধির হার ৭.৮৬ শতাংশে উন্নীত হওয়া",
+          "occurrences": 1,
+          "reason": "Correct missing case suffix, finite verb vowel or typographic consonant only; preserve figures, quotations and historical claims."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "কঠিন কথাও উপভোগ্য হয়ে উঠে।",
+          "after": "কঠিন কথাও উপভোগ্য হয়ে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct missing case suffix, finite verb vowel or typographic consonant only; preserve figures, quotations and historical claims."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "কথা বলার সুযোগ ফেলে তাকে",
+          "after": "কথা বলার সুযোগ পেলে তাকে",
+          "occurrences": 1,
+          "reason": "Correct missing case suffix, finite verb vowel or typographic consonant only; preserve figures, quotations and historical claims."
+        }
+      ],
+      "2018-09-23-jsim-uddiner-pdbi-laibreriyan": [
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "লাইব্রেরি সর্বপ্রথম গড়ে উঠে",
+          "after": "লাইব্রেরি সর্বপ্রথম গড়ে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel only; preserve historical claims."
+        }
+      ],
+      "2018-09-16-kishor-mastan": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বাহিনীর নজরে বাইরে ছিল",
+          "after": "বাহিনীর নজরের বাইরে ছিল",
+          "occurrences": 1,
+          "reason": "Correct typographic case suffix only; preserve actor identities, claims and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "অন্য পাড়ার মাস্তানের মিলে",
+          "after": "অন্য পাড়ার মাস্তান মিলে",
+          "occurrences": 1,
+          "reason": "Correct typographic case suffix only; preserve actor identities, claims and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.16",
+          "before": "শিশু-কিশোরদের বিশ্বব্যাপী ব্যবহৃত হচ্ছে",
+          "after": "শিশু-কিশোরেরা বিশ্বব্যাপী ব্যবহৃত হচ্ছে",
+          "occurrences": 1,
+          "reason": "Correct typographic case suffix only; preserve actor identities, claims and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.19",
+          "before": "কিছুদিনের মধ্য গতানুগতিক",
+          "after": "কিছুদিনের মধ্যে গতানুগতিক",
+          "occurrences": 1,
+          "reason": "Correct typographic case suffix only; preserve actor identities, claims and quotations."
+        }
+      ],
+      "2018-09-09-gnpribhne-youn-niryatn": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "কয়েকজন বলে উঠে,",
+          "after": "কয়েকজন বলে ওঠে,",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel, typographic letter or missing case suffix only; preserve factual assertions, quotations and author commentary."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "কেউ অনুসন্ধান করতে পেয়েছে বলে",
+          "after": "কেউ অনুসন্ধান করতে পেরেছে বলে",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel, typographic letter or missing case suffix only; preserve factual assertions, quotations and author commentary."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "তাদের সহকারীদের গতায়াত ছিল",
+          "after": "তাদের সহকারীদের যাতায়াত ছিল",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel, typographic letter or missing case suffix only; preserve factual assertions, quotations and author commentary."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "ধর্ষণ, খুনে একটি মুখ্য কারণ",
+          "after": "ধর্ষণ, খুনের একটি মুখ্য কারণ",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel, typographic letter or missing case suffix only; preserve factual assertions, quotations and author commentary."
+        }
+      ],
+      "2018-09-02-grur-guntay-mrityu": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "কষ্ট কত অসহনীয় হয়ে উঠে।",
+          "after": "কষ্ট কত অসহনীয় হয়ে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or clear adjectival/word spelling only; preserve authorclaims, quotations and dialect."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "শত শত লোক জড় হয়ে যায়",
+          "after": "শত শত লোক জড়ো হয়ে যায়",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or clear adjectival/word spelling only; preserve authorclaims, quotations and dialect."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "শক্ত সামর্থ্য এক যুবক",
+          "after": "শক্তসমর্থ এক যুবক",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or clear adjectival/word spelling only; preserve authorclaims, quotations and dialect."
+        }
+      ],
+      "2018-08-26-alpdrshi-abu-jafr-shamchhuddin": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "পৃথিবীর ছেড়ে চলে যান",
+          "after": "পৃথিবী ছেড়ে চলে যান",
+          "occurrences": 1,
+          "reason": "Correct typographic noun/case ending only; preserve quotations, names and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "এ অবস্থার তার এক বন্ধু",
+          "after": "এ অবস্থায় তার এক বন্ধু",
+          "occurrences": 1,
+          "reason": "Correct typographic noun/case ending only; preserve quotations, names and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "সাহিত্যের অঙ্গনায় তার পদচারণা",
+          "after": "সাহিত্যের অঙ্গনে তার পদচারণা",
+          "occurrences": 1,
+          "reason": "Correct typographic noun/case ending only; preserve quotations, names and historical assertions."
+        }
+      ]
+    }
+  },
+  "preservedTextVerification": {
+    "verifiedAt": "2026-12-12T13:54:12.328494+00:00",
+    "unchangedParagraphs": [
+      {
+        "slug": "2018-09-30-banka-kthay-unnyn-mlin",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-09-23-jsim-uddiner-pdbi-laibreriyan",
+        "field": "body.0.paragraphs.3"
+      },
+      {
+        "slug": "2018-09-23-jsim-uddiner-pdbi-laibreriyan",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-09-16-kishor-mastan",
+        "field": "body.0.paragraphs.15"
+      },
+      {
+        "slug": "2018-09-09-gnpribhne-youn-niryatn",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-09-09-gnpribhne-youn-niryatn",
+        "field": "body.0.paragraphs.11"
+      },
+      {
+        "slug": "2018-09-02-grur-guntay-mrityu",
+        "field": "body.0.paragraphs.13"
+      },
+      {
+        "slug": "2018-09-02-grur-guntay-mrityu",
+        "field": "body.0.paragraphs.14"
+      },
+      {
+        "slug": "2018-08-26-alpdrshi-abu-jafr-shamchhuddin",
+        "field": "body.0.paragraphs.7"
+      },
+      {
+        "slug": "2018-08-26-alpdrshi-abu-jafr-shamchhuddin",
+        "field": "body.0.paragraphs.8"
+      },
+      {
+        "slug": "2018-08-26-alpdrshi-abu-jafr-shamchhuddin",
+        "field": "body.0.paragraphs.12"
+      }
+    ],
+    "count": 11
+  },
+  "liveSeoEvidence": {
+    "checkpoint": "live-checkpoint-245.json",
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": []
+  },
+  "smoke": {
+    "passed": true,
+    "scope": "All500 article routes/images, revision agreement, document security headers, Bengali search, feed and anonymous private-endpoint denial.",
+    "attempts": [
+      {
+        "log": "smoke-245.log",
+        "result": "Terminal exit1 ECONNRESET networkfailure; no productfailure demonstrated."
+      },
+      {
+        "log": "smoke-245-retry.log",
+        "result": "Terminal exit0, full scope passed."
+      }
+    ]
+  },
+  "articleReviewEvidence": [
+    {
+      "number": 437,
+      "slug": "2018-09-30-banka-kthay-unnyn-mlin",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 13,
+      "rules": 3,
+      "evidence": {
+        "reviewedAt": "2026-12-12T13:46:25.060155+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "5b73667a3fa8166b9fa4d90e0ab7969ddcbb2f9567f36fbc19d3886ccc46443f",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all13 paragraphs/title/caption/emptyheading in two bounded outputs. Three narrow suffix/vowel/consonant corrections শতাংশে/ওঠে/পেলে. Preserve all reconstructed directquotes and author memory disclaimer, historical political/economic/legal assertions, chronology/figures, unusual air/audio scientific speculation and concluding বোবাদের wording: no informational correction. Keep oldvariantsবুঝা/রফতানি/সময়মত/মিলমহব্বত, propernames, all intake/bio/email. OriginalURL absent. Fresh exacttitle/byline query unrelated; no matching primarysource recovered, identity/date remain pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T13:46:25.635Z"
+      },
+      "unresolved": []
+    },
+    {
+      "number": 438,
+      "slug": "2018-09-23-jsim-uddiner-pdbi-laibreriyan",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 20,
+      "rules": 1,
+      "evidence": {
+        "reviewedAt": "2026-12-12T13:47:08.430188+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0277121de2c729d2eed56cbf34bf55709ef934fedd79f6ecdd50642502ce4faf",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all20 stored paragraphs/title/caption/emptyheading in three bounded outputs. One finiteverb vowel correction উঠে→ওঠে; preserve perfectformsউঠেছিল. Preserve all directquotations, specific private-family names, mixed propernameজসিম/জসীম variants rather than assume identities, ownerconfirmedমহিউদ্দিনআহমেদ. Keep historical library histories/figures/claims and parental textbook placement as supplied: no informational correction. Preserve paragraph10→11 sentence split and short13/14 paragraphs rather than unauthorized structural cleanup. Older বাড়ী/লিখা/কর্পোরেশন/সমুজ্জ্বল validvariants; all intake/bio/email retained. Exacttitlewebquery noresults, no originalURL/authorNote; primaryidentity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T13:47:09.037Z"
+      },
+      "unresolved": []
+    },
+    {
+      "number": 439,
+      "slug": "2018-09-16-kishor-mastan",
+      "status": "needs-owner-confirmation",
+      "paragraphsRead": 22,
+      "rules": 4,
+      "evidence": {
+        "reviewedAt": "2026-12-12T13:48:00.421237+00:00",
+        "recordedAt": "2026-12-12T13:48:00.606703+00:00",
+        "paragraphsRead": 22,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "2b561025a0228d4524efe5d9d96511bf47e9ab5e2b20ec0172967ecdcf8fa991",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Actually read all22 stored paragraphs/title/caption/emptyheading in three bounded outputs. Four narrow case-suffix corrections. Paragraph15 missing connector potentially দেখে asked owner, completecount excluded. Preserve direct quoted dialect খুনিগো/কইরা, duplicated gangnames and আবার, historical policing/criminal/armedconflict allegations, minor testimony and facts/figures. Keep সংগঠিতসন্ত্রাস as potentially organizedterror rather than assume সংঘটিত; old variantsঘুপচি/কারো/গ্রেফতার and exact emailidentifier eauddinahmed not guessed repair. OriginalURL/authorNote absent; fresh exacttitle/byline query unrelated, primaryverification pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "unresolved": [
+        "Paragraph15 অপরাধ করার পর বড় ভাইদের অবাধ চলাফেরা শিশু-কিশোরদের অপরাধোত্তর শাস্তির ভীতি থাকে না: owner asked whether missing দেখে after চলাফেরা; original preserved."
+      ]
+    },
+    {
+      "number": 440,
+      "slug": "2018-09-09-gnpribhne-youn-niryatn",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 14,
+      "rules": 4,
+      "evidence": {
+        "reviewedAt": "2026-12-12T13:48:44.381555+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "a37f2744526afce67a6d83e30a3067c1539d30ebcf1fdba179310b1b03e393f5",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all14 paragraphs/title/caption/emptyheading in three bounded outputs. Four narrow spelling/suffix corrections. Preserve ownerconfirmedমহিউদ্দিনআহমেদ, named survivor quotations and quoted dialect মাইয়াটারে, oldযাত্রীবেশী/হেনস্থা/ট্রাংক, lakhনিনাদ metaphor, সব factual/historical legal claims and author causal speculation about brothels/demographics; no fact/meaning correction or current legal advice. All intake/bio/email retained. OriginalURL absent, fresh exacttitle/byline/year query unrelated;8SeptFacebookshare/9Septcaption not independent primary onlinedate proof.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T13:48:44.939Z"
+      },
+      "unresolved": []
+    },
+    {
+      "number": 441,
+      "slug": "2018-09-02-grur-guntay-mrityu",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 17,
+      "rules": 3,
+      "evidence": {
+        "reviewedAt": "2026-12-12T13:49:36.227034+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "85927005cf0b862c765372eb50bcfa84157a369db164ffa6460ea663a7b5be26",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all17 paragraphs/title/caption/emptyheading in three bounded outputs. Three narrow spelling corrections ওঠে/জড়ো/শক্তসমর্থ. Preserve ownerexplainedগড়হরিবলে exactexpression and ownerconfirmedমহিউদ্দিনআহমেদ. Preserve আধার as attestedregionalbait/feed, দাড়িয়াবান্ধা officialgazettevariant, oldগাড়ী/বাড়ী/বেশী/কোরবানী/আমদানী/সবজী/অনবচ্ছিন্ন/ডাঙ্গা. Preserve all historical political/agricultural/clinical/religious assertions and animalvideo anecdotes rather than factcorrect, all intake/bio/email. OriginalURL/authorNote absent; exacttitle/byline query noresults, identity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T13:49:36.891Z"
+      },
+      "unresolved": []
+    },
+    {
+      "number": 442,
+      "slug": "2018-08-26-alpdrshi-abu-jafr-shamchhuddin",
+      "status": "reviewed-corrected",
+      "paragraphsRead": 16,
+      "rules": 3,
+      "evidence": {
+        "reviewedAt": "2026-12-12T13:50:43.901747+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "734784f5990331c72a3a4ae00c8d567032519d67a037d4862669bb35c8e857a9",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all16 stored paragraphs/title/caption/emptyheading in three bounded outputs. Three narrow noun/case ending corrections পৃথিবী/অবস্থায়/অঙ্গনে. Preserve all quoted memoir passages includingপ্রবর্তনা, named privatepeople and historicalbooktitles/numbers/chronology/political/religious claims, oldervariantsশ্রেণী/ওয়াহাবী/ফরায়েজী/কাহিনী, all intake/bio/email. Preserve অর্থানটন olderattestation (1887ChandicharanSenbook), do not infer modernization. Existing authorNotecaptionশামছুদ্দীন variant vs consistentdisplayশামসুদ্দীন historicalprovenance retained. No publisherURL; exacttitle/byline search no matching primarysource; independentidentity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T13:50:44.599Z"
+      },
+      "unresolved": []
+    }
+  ],
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 376,
+    "corrected": 325,
+    "reviewedParagraphs": 3654,
+    "remaining": 124,
+    "tracks": {
+      "identity": {
+        "verified": 103,
+        "remaining": 397
+      },
+      "datesAndProvenance": {
+        "verified": 97,
+        "remaining": 403
+      },
+      "sourceAvailability": {
+        "verified": 381,
+        "remaining": 119
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 16,
+    "complete": false
+  },
+  "completionGate": {
+    "passed": false,
+    "reason": "Audit has required work remaining; strict gate retained."
+  },
+  "limitations": [
+    "Full audit remains active and incomplete.",
+    "Column439 paragraph15 possible missing দেখে awaits ownerconfirmation, original unchanged and fullcompletioncount excluded.",
+    "Independent primaryidentity/date verification pending for thisbatch; no matching original publisherpages recovered.",
+    "Historical factual/legal/religious/political assertions and quotations preserved, no informational rewriting.",
+    "16 provenance issues and additional ownerdependent editorial questions remain open.",
+    "SearchConsole indexing and fieldCoreWebVitals not certified."
+  ]
+}
