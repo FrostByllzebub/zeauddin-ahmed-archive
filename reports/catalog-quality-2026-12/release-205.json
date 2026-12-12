@@ -1,0 +1,119 @@
+{
+  "version": 205,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-02-03-lutera-rukho-swodesh-bachao": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "বাংলাদেশী",
+        "after": "বাংলাদেশি",
+        "occurrences": 2,
+        "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
+      },
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "বাংলাদেশী",
+        "after": "বাংলাদেশি",
+        "occurrences": 1,
+        "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "বাংলাদেশী",
+        "after": "বাংলাদেশি",
+        "occurrences": 1,
+        "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "বাংলাদেশী",
+        "after": "বাংলাদেশি",
+        "occurrences": 1,
+        "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "সাংবাদিকদের সংগঠন আইসিজেএস",
+        "after": "সাংবাদিকদের সংগঠন আইসিআইজে",
+        "occurrences": 1,
+        "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "পথ দিয়ে বিমানে উঠেন",
+        "after": "পথ দিয়ে বিমানে ওঠেন",
+        "occurrences": 1,
+        "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
+      }
+    ],
+    "2022-01-29-bisi-ase-bisi-jay": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "পুলিশ-শিক্ষার্থী সংঘাত বেধে যায়",
+        "after": "পুলিশ-শিক্ষার্থী সংঘাত বেঁধে যায়",
+        "occurrences": 1,
+        "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
+      },
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "ফরিদ উদ্দিন আহমদের পদত্যাগের দাবিতে রূপ নেয়",
+        "after": "ফরিদ উদ্দিন আহমেদের পদত্যাগের দাবিতে রূপ নেয়",
+        "occurrences": 1,
+        "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
+      }
+    ]
+  },
+  "correctedOccurrences": 9,
+  "verifiedFullLiveParagraphs": 6,
+  "liveSeoEvidence": "live-checkpoint-205.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 214,
+    "corrected": 170,
+    "reviewedParagraphs": 1813,
+    "remaining": 286,
+    "tracks": {
+      "identity": {
+        "verified": 93,
+        "remaining": 407
+      },
+      "datesAndProvenance": {
+        "verified": 92,
+        "remaining": 408
+      },
+      "sourceAvailability": {
+        "verified": 192,
+        "remaining": 308
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "sourceCommit": "eb37f23325eb9fd6fcc5e8c8843d5f6f75947b11",
+  "githubCommit": "b8cbeb5410afa4ba449a5df85bed75a90b457bac",
+  "deploymentId": "appgdep_6b1cef4225a0819189c9f83b90236cd8",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "4278ceba82fae2b89ec45841cb507b625f7c536dfa01812402442e78f3fff2f2",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T06:54:16.751149+00:00",
+  "githubValidation": {
+    "runId": 48943769367,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images, catalog revision, security headers, search, feed and anonymous private endpoint denial passed. Nine corrections in eight guarded rules verified in six complete live paragraphs; originals absent. Only boundary whitespace trimmed. Both unchanged H1 titles and existing Newsbangla republication title/date/publication notice verified live.",
+  "validationHistory": "Build: 65 tests passed, terminal exit 0. Exact GitHub code-head CI succeeded. Deployment succeeded. Live SEO audit: 500 pages, zero technical failures, sitemap complete. Exact source/live catalog revision, six changed full paragraphs, unchanged titles and existing republication notice matched. Smoke terminal exit 0; no retry or redeployment.",
+  "provenance": "Columns 251 and 252 fully read: seven paragraphs each, titles, captions and headings. Seven narrow spelling occurrences in 251: five বাংলাদেশি, present finite ওঠেন and same-organization acronym আইসিআইজে supported by official ICIJ Panama Papers page. All financial, political, historical and legal assertions and figures preserved. Both live publisher URLs inaccessible; fresh visual inspection of existing original publisher captures used instead. Image-only PDFs rendered with Poppler; pdftotext yielded no text, so no fabricated extraction or full-source-read claim. Deshkal header and substantial opening/closing text visually match, title রুখো লুটেরা, বাঁচাও স্বদেশ, author and 3 February 2022 at 14:48. Newsbangla header/opening match alternate title and 6 February 2022 at 18:52. Four existing PDF/PNG SHA256 hashes recorded in ledger. Owner main title and republication notice unchanged; publication dates distinguished from wrapper creation or navigation dates; print unknown. Protected provenance note replaces obsolete Facebook-search note, frozen history unchanged. Column 252: two narrow corrections in paragraph 0, nasal বেঁধে and same VC surname আহমেদের, matching another existing mention and contemporary Jamuna313386. All other personal names, quotes, historical/legal/political claims preserved, including accepted older forms and author ellipsis. Initial mixed output truncation followed by bounded complete reread. No source URL or fresh identity/date proof for 252. Identity/date tracks now 93/92. Two earlier provenance conflicts and pending owner wording questions remain unresolved.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
