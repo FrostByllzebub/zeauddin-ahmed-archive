@@ -1155,11 +1155,11 @@
         ]
       },
       "seoEvidence": {
-        "checkpoint": "live-checkpoint-257.json",
-        "sourceCommit": "75771c350ffd37354bdadc006a9f0c62a5220fc6",
-        "version": 257,
-        "verifiedAt": "2026-12-12T16:19:33.201852+00:00",
-        "scope": "Rendered canonical/title/descriptions/social/Article schema/language/sitemap checked on every live canonical article, including exact catalog section in Article.articleSection, exactly one Open Graph article:section property and document-head placement. Routes/images/security/search/feed passed smoke-live. This certifies technical consistency with catalog values, not independent publisher category/date provenance or Search Console/field performance."
+        "checkpoint": "live-checkpoint-259.json",
+        "sourceCommit": "eb88c531e97f8bc7a34a8aececa738d415c3a6e0",
+        "version": 259,
+        "verifiedAt": "2026-12-12T17:04:57.571286+00:00",
+        "scope": "All500livecanonical/title/description/social/schema/language/sitemap checks pass, including article section/head placement. Recovered source link visible; all8mainparagraphs/date unchanged. No Search Console/field performance assertion."
       },
       "sourceEvidence": {
         "checkedAt": "2026-12-12T15:46:26.950626+00:00",

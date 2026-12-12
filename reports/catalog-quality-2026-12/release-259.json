@@ -1,0 +1,99 @@
+{
+  "version": 259,
+  "verifiedAt": "2026-12-12T17:04:57.571286+00:00",
+  "sourceCommit": "eb88c531e97f8bc7a34a8aececa738d415c3a6e0",
+  "githubCommit": "2f08286b986147a64ba7cebd79f5fb402bc8a174",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_9c3e95bfc7508191985f40111b6402ef",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_000000007cd081f5b01e5a85bef4a32f",
+    "content_hash": "sha256:68ba281f7e20b55d45900d9aa52feebc98b470d3084c101d84774b8f28d10448",
+    "size_bytes": 177295360,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d7e6385c48191926cc842cea96ab5",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_9c3e95bfc7508191985f40111b6402ef",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T17:03:46.122088+00:00"
+  },
+  "localGzipSha256": "fa66a547033b2827000c046fb02448e1ec92cb971de0c50c92a3a3150ee52c49",
+  "localGzipBytes": 129137897,
+  "tests": {
+    "passed": 69,
+    "failed": 0,
+    "newRegressionInitiallyFailedBeforeWiring": true
+  },
+  "githubValidation": {
+    "runId": 49001271484,
+    "conclusion": "success",
+    "headSha": "2f08286b986147a64ba7cebd79f5fb402bc8a174",
+    "status": "completed"
+  },
+  "change": {
+    "article": "https://zeauddinahmed.com/articles/2026-10-04-mrityu-niye-ullasher-amanobik-shongskriti",
+    "onlyChangedField": "originalUrl",
+    "before": "",
+    "after": "https://sangbad.net/news/19510/",
+    "frozenIntakePreserved": true,
+    "allCatalogRecordsCompared": 500,
+    "mainParagraphsUnchanged": 8,
+    "onlineDateUnchanged": "2026-10-04"
+  },
+  "technicalSeo": {
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "smoke": "500routes/images, source revision, security headers, search, feed and private endpoint denial passed.",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 422,
+    "corrected": 369,
+    "reviewedParagraphs": 4416,
+    "remaining": 78,
+    "tracks": {
+      "identity": {
+        "verified": 152,
+        "remaining": 348
+      },
+      "datesAndProvenance": {
+        "verified": 145,
+        "remaining": 355
+      },
+      "sourceAvailability": {
+        "verified": 500,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 17,
+    "complete": false
+  },
+  "limitations": [
+    "Full audit remains active/incomplete.",
+    "No new proofreading completion; existing unresolved editorial decisions retained.",
+    "Recovered source screenshot/PDF not captured in this release.",
+    "Technical checks do not certify source facts, Search Console indexing or field Core Web Vitals."
+  ],
+  "evidence": [
+    "recovered-publisher-verification-015.json",
+    "live-checkpoint-259.json"
+  ]
+}
