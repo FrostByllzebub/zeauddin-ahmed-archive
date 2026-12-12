@@ -65,14 +65,20 @@
   "sourceDateType": "Explicit news-upload label, not assumed original print day",
   "dateDiscrepancy": {
     "id": "online-versus-print-date-319",
-    "status": "awaiting-owner-confirmation",
+    "status": "resolved",
     "owner": "archive owner",
     "catalogDate": "2021-01-17",
     "manuscriptDate": "2021-01-17",
     "archivedNewsUploadDay": "2021-01-16",
     "question": "Confirm online16January2021 and printed17January2021, given explicit source news-upload label and manuscript next day? Current date retained until answer.",
     "checkpoint": "archived-publisher-verification-084.json",
-    "askedAt": "2026-12-12T19:07:19.910943+00:00"
+    "askedAt": "2026-12-12T19:07:19.910943+00:00",
+    "resolution": {
+      "confirmedAt": "2026-12-12T19:08:40.158436+00:00",
+      "reply": "অনলাইন ১৬ জানুয়ারি; মুদ্রিত ১৭ জানুয়ারি",
+      "onlineDate": "2021-01-16",
+      "printedDate": "2021-01-17"
+    }
   },
   "ownerDateConfirmation": {
     "confirmedAt": "2026-12-12T19:08:40.158436+00:00",
@@ -80,5 +86,6 @@
     "onlineDate": "2021-01-16",
     "printedDate": "2021-01-17"
   },
-  "catalogDateUpdateStatus": "pending-publication"
+  "catalogDateUpdateStatus": "published-and-live-verified",
+  "releaseCheckpoint": "release-266.json"
 }

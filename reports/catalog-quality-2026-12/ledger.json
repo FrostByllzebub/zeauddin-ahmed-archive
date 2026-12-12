@@ -36908,7 +36908,7 @@
       "baselineTextSha256": "ec6f2358f7eea8c7127a8a6d6fd0b56152a9c3b946c436b1c41ed59dface9052",
       "paragraphCount": 11,
       "identity": "verified",
-      "datesAndProvenance": "pending",
+      "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -37035,13 +37035,12 @@
         "notes": "All6 main catalog paragraphs3–8 correspond to publisher2–7; every non-equal span inspected in two bounded NFC outputs after initial truncation. Same title/byline, publisher biography/email match separate manuscript9/10; publisher8 empty. Main-site label explicitly নিউজ আপলোড Saturday16January2021 differs from manuscript Sunday17January2021 and current catalog. Owner asked whether online16/printed17; date unchanged pending answer. Prior spelling/transliteration/diction retained without new facts or approval. No prose/date/URL changes or proofreading completion."
       },
       "dateEvidence": {
-        "checkedAt": "2026-12-12T19:07:19.802610+00:00",
+        "checkedAt": "2026-12-12T19:20:00.424633+00:00",
         "checkpoint": "archived-publisher-verification-084.json",
         "publisherDateLabel": "নিউজ আপলোড : ঢাকা , শনিবার, ১৬ জানুয়ারী ২০২১",
         "printedEditionDate": "2021-01-17",
-        "notes": "Owner confirmed online16January2021 and printed17January2021, matching explicit archived news-upload label. Guarded catalog overlay prepared; live verification pending.",
+        "notes": "Owner confirmed online16January2021/printed17January2021. Live sidebar, Article schema and revisioned search show online16; backend retains printed17. Stable URL and all11 manuscript paragraphs unchanged.",
         "archivedNewsUploadDay": "2021-01-16",
-        "catalogDateRetained": "2021-01-17",
         "onlineDate": "2021-01-16",
         "ownerDateConfirmation": {
           "confirmedAt": "2026-12-12T19:08:40.158436+00:00",
@@ -37049,7 +37048,9 @@
           "onlineDate": "2021-01-16",
           "printedDate": "2021-01-17"
         },
-        "implementationStatus": "pending-publication"
+        "implementationStatus": "published-and-live-verified",
+        "version": 266,
+        "releaseCheckpoint": "release-266.json"
       },
       "archivedSourceEvidence": {
         "checkedAt": "2026-12-12T19:07:19.802610+00:00",
@@ -37079,7 +37080,13 @@
           },
           "resolutionCheckpoint": "archived-publisher-verification-084.json"
         }
-      ]
+      ],
+      "sourcePresentationEvidence": {
+        "version": 266,
+        "checkpoint": "release-266.json",
+        "verifiedAt": "2026-12-12T19:20:00.424633+00:00",
+        "notes": "Actual archived publisher link visible; original URL retained in backend. All11 paragraphs unchanged."
+      }
     },
     {
       "number": 320,
