@@ -27279,17 +27279,132 @@
       "paragraphCount": 13,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "6325e928ba7e30d2bf57c0b288c5c400af72a2661027f73d9b40d1c262c56672"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "f7d934a9436b34f824342c638a2882059d50b0e62d37fe75825fac90ea823541"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "deef3e6a8ba81d808e674d3f4d8e6f6f448a15d8210e6b646ddf4199888e9af2"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "817ffbed528cc05b4afa513848db8a957626d6dd67d4b7272c7f3f08822f70b6"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "15dc3b4e6d9cd4563ec2e5d4ade107fd860b2988004b89a5b125c3cb824e6208"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "d3fa1bd6050ba7e88c5636fb5f832b09cb549a5e9f8017d7a373d69c73d4eb24"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "ed9f5b641bd28bef4ffaa73b33a4593f23400e5297d446ad562102c4e31ff569"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "e85bc11ed6f0d20079acd67cc7de37ecd43ad5ff81685aa1ffaf32dfe79f3c85"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "13aeb76cd37276038441a14db42b6c6b818b6e954ed8e155d209d4811db95a93"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "f202eb245270254517edb98354e90023a7725e634dbe9bf96cfea6e38eb18939"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "f735467b77f661babef72f05be4698415e4ce044ab2c95403fc01082358f22f4"
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "sha256": "a77aa943eef3ca26a7eef45ef62cda8732b1a204a961bcdc496b86b6b5d7eb2b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "ছাত্রদের দাবী শুধু",
+          "after": "ছাত্রদের দাবি শুধু",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "হাফ ভাড়ার দাবী ধীরে",
+          "after": "হাফ ভাড়ার দাবি ধীরে",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "ছাত্র-ছাত্রীদের চেয়ে অনেক বেশী",
+          "after": "ছাত্র-ছাত্রীদের চেয়ে অনেক বেশি",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "এত ভয়ঙ্কর হয়ে উঠে যে",
+          "after": "এত ভয়ঙ্কর হয়ে ওঠে যে",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "কারো দাবিই কর্তৃপক্ষের কানে উঠে না",
+          "after": "কারো দাবিই কর্তৃপক্ষের কানে ওঠে না",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "ছাত্র-ছাত্রীর সংখ্যা খুব বেশী নয়",
+          "after": "ছাত্র-ছাত্রীর সংখ্যা খুব বেশি নয়",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T07:47:50.570442+00:00",
+        "notes": "Original URL empty. Fresh exact-title/author search did not recover matching newspaper publication. Historical Facebook provenance and supplied manuscript caption are not new independent publisher verification; identity/date pending and primary date unchanged."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T07:47:51.100Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "f7d934a9436b34f824342c638a2882059d50b0e62d37fe75825fac90ea823541",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all thirteen stored paragraphs, title, caption and heading. Six narrow spelling/finite-verb corrections: two দাবি, two বেশি, two ওঠে. Preserve personal and place names, quoted labels, all historical/legal/economic/transport policy assertions, figures and dates. Government accessible dictionary explicitly attests গাড়ি/গাড়ী and দরুদ/দরূদ, so older গাড়ী and দরূদ retained rather than normalized. Keep older টেণ্ডার, কণ্ডাক্টর, ধর্ণা and টিকেট; no general removal of publication caption or trailing bio/contact. No ambiguous wording change or factual adjudication. Original URL absent; manuscript/historical notes alone not fresh identity/date proof."
+        ]
       }
     },
     {
@@ -27301,17 +27416,136 @@
       "paragraphCount": 14,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "fe60c24ff121190fe6d4dc5900d5571f46f6099f110a0385bd96a15b68dd58e5"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "67e76312f97bcbc30c9f0d3ec3fdfb4f02eac59f1874ce01c245ce81f990d5bd"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "ad0b8b96725a649aa481688eb2b60e2ecd5a57c659d4e267883783576cf44d32"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "890df2d2fa7b0f3ad736a8245c5307e4a6e0bbcbc30c460a28299b90c2541965"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "ad39f3c8b5791d44c2d3637d81a7fad0d3fc7dc5d23c167bb631273bb5d8fa52"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "6489c5f206616ce3ff9a24a649497f582d793172be1314b842dae5fa96ae4a9c"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "a5f7f7df1a15f8cbb04f3e839225be3999a9cafeed8b8485316cad1525a4b55b"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "f460c8b5eb323ab2190c1ae5c34a7e7042816b3eb29c29b0367529b58286b735"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "64c78dce70320e69d72d1326c19949f6d9c3fa6233100ea45b7a1cc19754e04c"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "4cc68e159533b040db7508fba620c345b6245fe287018feebda5f63fc1f671f0"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "f202eb245270254517edb98354e90023a7725e634dbe9bf96cfea6e38eb18939"
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "sha256": "f735467b77f661babef72f05be4698415e4ce044ab2c95403fc01082358f22f4"
+        },
+        {
+          "field": "body.0.paragraphs.13",
+          "sha256": "a77aa943eef3ca26a7eef45ef62cda8732b1a204a961bcdc496b86b6b5d7eb2b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "চিকিৎসা করার দাবী জানিয়ে",
+          "after": "চিকিৎসা করার দাবি জানিয়ে",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "এক নম্বর আসামী হবেন",
+          "after": "এক নম্বর আসামি হবেন",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "বেশীরভাগ ক্ষেত্রে লিভার",
+          "after": "বেশিরভাগ ক্ষেত্রে লিভার",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "নিয়ন্ত্রিত জীবনযাপন বেশী জরুরি",
+          "after": "নিয়ন্ত্রিত জীবনযাপন বেশি জরুরি",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "বারবার দাবী করছে",
+          "after": "বারবার দাবি করছে",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "বিদেশে পাঠানোর দাবী করা হচ্ছে",
+          "after": "বিদেশে পাঠানোর দাবি করা হচ্ছে",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling or finite present verb in narrow context; preserve meaning, quoted words and all factual claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T07:47:50.570489+00:00",
+        "notes": "Original URL empty. Fresh exact-title/author search did not recover matching newspaper publication. Historical Facebook provenance and supplied manuscript caption are not new independent publisher verification; identity/date pending and primary date unchanged."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T07:47:51.638Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "67e76312f97bcbc30c9f0d3ec3fdfb4f02eac59f1874ce01c245ce81f990d5bd",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all fourteen stored paragraphs, title, caption and heading. Six narrow short-vowel corrections: three দাবি, আসামি, বেশিরভাগ and বেশি. Preserve names, quotations, older foreign transliterations, all medical/legal/political/historical assertions, numerical claims, percentages, dates and manuscript intro/outro. Proofreading is not endorsement or medical/legal fact verification. No inferred new source/date, no structural cleanup outside this article request; original newspaper URL absent and exact-title/author search unrelated."
+        ]
       }
     },
     {
