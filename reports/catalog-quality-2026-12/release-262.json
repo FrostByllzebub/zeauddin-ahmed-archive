@@ -1,0 +1,107 @@
+{
+  "version": 262,
+  "verifiedAt": "2026-12-12T18:17:16.659019+00:00",
+  "sourceCommit": "2ebbcca11a6b47317c5a0e3ade443648a34028f9",
+  "githubCommit": "2d1c915147ac5aa2d3ac1ad0ba3fe9c705086f67",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_6a0fb5cdb7ac8191a9ab30d4760b605d",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_0000000053bc81f5a2b9a7bda8487e6f",
+    "content_hash": "sha256:02032f8a215a521b0a3e875c0748479eebd8724c3139658cf5a513baccaa494e",
+    "size_bytes": 177346560,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d8f5390a881918b5c8f4420386839",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_6a0fb5cdb7ac8191a9ab30d4760b605d",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T18:16:01.571350+00:00"
+  },
+  "localGzipSha256": "12b879a0f6dea2ff0eb56e2d0c8a3350b685a803bbc0977cf5179cb302438abc",
+  "localGzipBytes": 129152528,
+  "tests": {
+    "passed": 74,
+    "failed": 0
+  },
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49008728594,
+    "headSha": "2d1c915147ac5aa2d3ac1ad0ba3fe9c705086f67",
+    "status": "completed"
+  },
+  "exactLiveVerification": {
+    "verifiedAt": "2026-12-12T18:16:47.855826+00:00",
+    "liveUrl": "https://zeauddinahmed.com/articles/2018-01-01-kmiuniti-pulishing",
+    "onlineDate": "2018-01-21",
+    "dateLabel": "২১ জানুয়ারি ২০১৮",
+    "liveParagraphsUnchanged": 15,
+    "searchRecordDateVerified": true,
+    "searchShardRevision": "3954408672a8722f",
+    "initialUnversionedShardObservation": "Old date observed; actual consumer uses content revision query from lib/archive-search.ts:58 and returned corrected date",
+    "revision": "a51c2b022e68b5378f7375dcf4e759d53d978c9de55bb2aaa925bfe7a97093f1",
+    "catalogDiff": {
+      "catalogRecordsCompared": 500,
+      "changedFields": {
+        "2018-01-01-kmiuniti-pulishing": [
+          "publishedAt",
+          "publishedDateLabel"
+        ]
+      },
+      "allManuscriptTextAndUrlsUnchanged": true
+    }
+  },
+  "technicalSeo": {
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "smoke": "500routes/images/security/search/feed/private endpoint denial passed.",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 423,
+    "corrected": 370,
+    "reviewedParagraphs": 4422,
+    "remaining": 77,
+    "tracks": {
+      "identity": {
+        "verified": 188,
+        "remaining": 312
+      },
+      "datesAndProvenance": {
+        "verified": 175,
+        "remaining": 325
+      },
+      "sourceAvailability": {
+        "verified": 500,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 19,
+    "complete": false
+  },
+  "limitations": [
+    "Full audit remains incomplete: pending editorial decisions and independent source verification remain.",
+    "No new prose correction or proofreading completion in this release.",
+    "No current publisher HTTP availability or PDF/screenshot capture asserted.",
+    "Year-only sorting placeholder was replaced only for this primary-evidence-supported article; URL slug retained.",
+    "Initial unversioned search-shard request returned old cached date; actual revisioned consumer URL verified corrected.",
+    "GitHub CI succeeded with a Node20 action-runtime deprecation notice; workflow upgrade remains separate maintenance work."
+  ]
+}
