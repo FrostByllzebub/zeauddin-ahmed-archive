@@ -1,0 +1,121 @@
+{
+  "createdAt": "2026-12-12T18:57:32.274378+00:00",
+  "number": 381,
+  "slug": "2019-11-03-abrarer-mrityu-ebng-chhatr-rajniti-2",
+  "candidate": {
+    "number": 381,
+    "slug": "2019-11-03-abrarer-mrityu-ebng-chhatr-rajniti-2",
+    "candidate": {
+      "score": 0.6792,
+      "timestamp": "20180109083702",
+      "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81+%E0%A6%8F%E0%A6%AC%E0%A6%82+%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0+%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF-16790/",
+      "decodedTitle": "বঙ্গবন্ধু এবং ছাত্র রাজনীতি"
+    },
+    "archivedUrl": "https://web.archive.org/web/20180109083702id_/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81+%E0%A6%8F%E0%A6%AC%E0%A6%82+%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0+%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF-16790/",
+    "requestedAt": "2026-12-12T18:56:49.701595+00:00",
+    "status": 200,
+    "bytes": 45346,
+    "htmlSha256": "4cfb98b4bbee2c9b3ccc6a8500ffdb57a3a53fda3b8fd7f63ffcf7b9b111a46d"
+  },
+  "observedTitle": "বঙ্গবন্ধু এবং ছাত্র রাজনীতি",
+  "observedByline": "অধ্যাপক ডা. কামরুল হাসান খান",
+  "observedDateLabel": "| ঢাকা , সোমবার, ০৮ জানুয়ারী ২০১৮",
+  "rejectedReason": "Different author অধ্যাপক ডা. কামরুল হাসান খান and January8,2018 versus catalog2019 Abrar series. Publisher footer identifies BSMMU vice-chancellor, not Bangladesh Bank biography; main subject/text differ. Not either catalog381 or382.",
+  "pairwiseParagraphEvidence": [
+    {
+      "catalogParagraph": 0,
+      "sourceParagraph": 1,
+      "ratio": 0.2623
+    },
+    {
+      "catalogParagraph": 1,
+      "sourceParagraph": 1,
+      "ratio": 0.45455
+    },
+    {
+      "catalogParagraph": 2,
+      "sourceParagraph": 13,
+      "ratio": 0.2381
+    },
+    {
+      "catalogParagraph": 3,
+      "sourceParagraph": 1,
+      "ratio": 0.2439
+    },
+    {
+      "catalogParagraph": 4,
+      "sourceParagraph": 0,
+      "ratio": 0.22857
+    },
+    {
+      "catalogParagraph": 5,
+      "sourceParagraph": 4,
+      "ratio": 0.22121
+    },
+    {
+      "catalogParagraph": 6,
+      "sourceParagraph": 10,
+      "ratio": 0.15391
+    },
+    {
+      "catalogParagraph": 7,
+      "sourceParagraph": 11,
+      "ratio": 0.21496
+    },
+    {
+      "catalogParagraph": 8,
+      "sourceParagraph": 11,
+      "ratio": 0.1922
+    },
+    {
+      "catalogParagraph": 9,
+      "sourceParagraph": 5,
+      "ratio": 0.19104
+    },
+    {
+      "catalogParagraph": 10,
+      "sourceParagraph": 11,
+      "ratio": 0.24402
+    },
+    {
+      "catalogParagraph": 11,
+      "sourceParagraph": 10,
+      "ratio": 0.17365
+    },
+    {
+      "catalogParagraph": 12,
+      "sourceParagraph": 9,
+      "ratio": 0.28244
+    },
+    {
+      "catalogParagraph": 13,
+      "sourceParagraph": 13,
+      "ratio": 0.0
+    }
+  ],
+  "limitations": [
+    "No identity/date/proofreading completion or source URL change.",
+    "Shared topic/title words are not primary article identity evidence."
+  ],
+  "alsoRejectedFor": {
+    "number": 382,
+    "slug": "2019-10-27-abrarer-mrityu-ebng-chhatr-rajniti-1",
+    "catalogTitle": "আবরারের মৃত্যু এবং ছাত্ররাজনীতি (1)",
+    "paragraphBestNormalizedRatios": [
+      0.19742,
+      0.13131,
+      0.04848,
+      0.07821,
+      0.15528,
+      0.19462,
+      0.16951,
+      0.17021,
+      0.21069,
+      0.22847,
+      0.25307,
+      0.28244,
+      0.0
+    ],
+    "reason": "Same other-author candidate, not first Abrar-series article."
+  }
+}
