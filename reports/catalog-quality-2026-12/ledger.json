@@ -16618,8 +16618,8 @@
       "url": "https://zeauddinahmed.com/articles/2023-05-27-dutabaser-baroti-nirapotta-prtyahar",
       "baselineTextSha256": "e3410c0ac2606119531cd7e5bccfd0b1718f3892fa259cb7f1e1155304392e4b",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -16715,6 +16715,28 @@
         "notes": [
           "Read all eight paragraphs title caption and headings. Corrected consonant cluster one possessive ending finite verb vowel and খুশি vowel only. Preserved all diplomatic legal political factual claims trade amounts currencies names quotes accepted variants and apostrophe convention. No safe primary publisher match found."
         ]
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T19:41:15.103039+00:00",
+        "checkpoint": "archived-publisher-verification-104.json",
+        "notes": "All8 catalog paragraphs correspond to publisher0–3,5–8. Publisher4 repeats part of8;9empty;10/11splitbiography. All full paragraphs/title/caption/heading read in bounded outputs. Preserve manuscript উচ্চকিত vs publisherউচ্ছ্বসিত, ইসরাইল vsইসরায়েল, formal inflections and every political/economic claim. Primary27May matches manuscript/catalog. No separateprintdayinferred."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T19:41:15.103039+00:00",
+        "checkpoint": "archived-publisher-verification-104.json",
+        "publisherDate": "2023-05-27",
+        "publisherDateLabel": "শনিবার, ২৭ মে ২০২৩",
+        "catalogDate": "2023-05-27",
+        "notes": "All8 catalog paragraphs correspond to publisher0–3,5–8. Publisher4 repeats part of8;9empty;10/11splitbiography. All full paragraphs/title/caption/heading read in bounded outputs. Preserve manuscript উচ্চকিত vs publisherউচ্ছ্বসিত, ইসরাইল vsইসরায়েল, formal inflections and every political/economic claim. Primary27May matches manuscript/catalog. No separateprintdayinferred."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-12T19:41:15.103039+00:00",
+        "checkpoint": "archived-publisher-verification-104.json",
+        "url": "https://web.archive.org/web/20230604171510id_/https://sangbad.net.bd/opinion/post-editorial/96082/",
+        "originalPublisherUrl": "https://sangbad.net.bd/opinion/post-editorial/96082/",
+        "archiveTimestamp": "20230604171510",
+        "htmlSha256": "a28196fa62845da12612f232b298e3f7576b556299ddf52a1442459f5bebef6a",
+        "scope": "Actual full historical primary publisher article compared with current manuscript."
       }
     },
     {
@@ -17979,7 +18001,7 @@
       "url": "https://zeauddinahmed.com/articles/2023-03-25-orokkhito-non-dr-muhammad-yunus",
       "baselineTextSha256": "14a6ac90e08d321e0d8a9209ccf134b733b946bf387b3209d00d62685671ec4f",
       "paragraphCount": 9,
-      "identity": "pending",
+      "identity": "verified",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "needs-owner-confirmation",
@@ -18028,6 +18050,40 @@
           "text": "আইজ্যাক রবিন",
           "url": "https://teachers.gov.bd/content/details/969097",
           "note": "Attested Bengali transliteration; do not replace with another transliteration as a spelling correction."
+        }
+      ],
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T19:41:15.103039+00:00",
+        "checkpoint": "archived-publisher-verification-102.json",
+        "notes": "All9 catalog paragraphs correspond to publisher1–8,10–13 with joins: catalog0=publisher1+2, catalog4=6+7, catalog6=10+11. Publisher0imagecaption;9repeats13opening;14empty;15biography. All full paragraphs/title/caption/heading read in bounded outputs. Publisher8also says সমর্থনযোগ্য হয়, existing polarityquestion remains open. Preserve manuscript name spellings, inflections, historicalclaims and final repetition. Primary24March differs from manuscript25March; owner asked online24/print25, dateunchanged."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T19:41:15.103039+00:00",
+        "checkpoint": "archived-publisher-verification-102.json",
+        "publisherDate": "2023-03-24",
+        "publisherDateLabel": "শুক্রবার, ২৪ মার্চ ২০২৩",
+        "catalogDate": "2023-03-25",
+        "notes": "All9 catalog paragraphs correspond to publisher1–8,10–13 with joins: catalog0=publisher1+2, catalog4=6+7, catalog6=10+11. Publisher0imagecaption;9repeats13opening;14empty;15biography. All full paragraphs/title/caption/heading read in bounded outputs. Publisher8also says সমর্থনযোগ্য হয়, existing polarityquestion remains open. Preserve manuscript name spellings, inflections, historicalclaims and final repetition. Primary24March differs from manuscript25March; owner asked online24/print25, dateunchanged."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-12T19:41:15.103039+00:00",
+        "checkpoint": "archived-publisher-verification-102.json",
+        "url": "https://web.archive.org/web/20230608014118id_/https://sangbad.net.bd/opinion/post-editorial/91030/",
+        "originalPublisherUrl": "https://sangbad.net.bd/opinion/post-editorial/91030/",
+        "archiveTimestamp": "20230608014118",
+        "htmlSha256": "d2d17c5a31f8e8ce00dcc45a9ab0e595f9783cfbd8394cdfb05f74c864ebda09",
+        "scope": "Actual full historical primary publisher article compared with current manuscript."
+      },
+      "provenanceIssues": [
+        {
+          "id": "online-versus-print-date-168",
+          "status": "awaiting-owner-confirmation",
+          "owner": "archive owner",
+          "catalogDate": "2023-03-25",
+          "primaryPublisherDate": "2023-03-24",
+          "checkpoint": "archived-publisher-verification-102.json",
+          "askedAt": "2026-12-12T19:41:15.103039+00:00",
+          "question": "Confirm online24March2023/printed25March2023, or retain discrepancy as uncertain? PrimaryFriday24March vs manuscriptSaturday25March. Date unchanged."
         }
       ]
     },
