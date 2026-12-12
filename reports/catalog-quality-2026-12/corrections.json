@@ -11766,5 +11766,143 @@
       "occurrences": 1,
       "reason": "Correct noun form or missing case suffix only; preserve original historical assertion."
     }
+  ],
+  "2017-12-17-arab-er-lolona-sofia": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "বিজ্ঞানে অজস্র অবদান ব্যবহারে",
+      "after": "বিজ্ঞানের অজস্র অবদান ব্যবহারে",
+      "occurrences": 1,
+      "reason": "Correct missing possessive suffix or transposed pronoun vowel only; preserve original historical narrative."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "অবদান ব্যবহারে আমার অভ্যস্ত।",
+      "after": "অবদান ব্যবহারে আমরা অভ্যস্ত।",
+      "occurrences": 1,
+      "reason": "Correct missing possessive suffix or transposed pronoun vowel only; preserve original historical narrative."
+    }
+  ],
+  "2017-12-10-ishwar-i-shorate-pare": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "কৃষ্ণাঙ্গদের সংগ্রামকে বিশ্বের",
+      "after": "কৃষ্ণাঙ্গদের সংগ্রাম বিশ্বের",
+      "occurrences": 1,
+      "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "করায় সেনাবাহিনী ক্ষেপে উঠে।",
+      "after": "করায় সেনাবাহিনী ক্ষেপে ওঠে।",
+      "occurrences": 1,
+      "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "জিম্বাবুয়ে উৎপাদনের বিপর্যয়কর অবস্থাও",
+      "after": "জিম্বাবুয়ের উৎপাদনের বিপর্যয়কর অবস্থাও",
+      "occurrences": 1,
+      "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "যা এখন ৭% উন্নীত হয়েছে।",
+      "after": "যা এখন ৭%-এ উন্নীত হয়েছে।",
+      "occurrences": 1,
+      "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.11",
+      "before": "জিম্বাবুয়ে দুর্নীতির জন্য মুগাবেকে",
+      "after": "জিম্বাবুয়ের দুর্নীতির জন্য মুগাবেকে",
+      "occurrences": 1,
+      "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+    }
+  ],
+  "2017-12-04-shopnodroshta-anisul-hoq": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "আবার হাসপাতালের নেয়া হয়।",
+      "after": "আবার হাসপাতালে নেয়া হয়।",
+      "occurrences": 1,
+      "reason": "Correct case suffix or possessive pronoun form only; preserve original historical narrative."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "তিনি দেখা স্বপ্নে ঢাকাবাসীকে",
+      "after": "তার দেখা স্বপ্নে ঢাকাবাসীকে",
+      "occurrences": 1,
+      "reason": "Correct case suffix or possessive pronoun form only; preserve original historical narrative."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "সিটি করপোরেশনে জন্য সুষ্ঠু প্রশাসন",
+      "after": "সিটি করপোরেশনের জন্য সুষ্ঠু প্রশাসন",
+      "occurrences": 1,
+      "reason": "Correct case suffix or possessive pronoun form only; preserve original historical narrative."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "নিজের অফিসে সুশাসন প্রতিষ্ঠার দুজন",
+      "after": "নিজের অফিসে সুশাসন প্রতিষ্ঠায় দুজন",
+      "occurrences": 1,
+      "reason": "Correct case suffix or possessive pronoun form only; preserve original historical narrative."
+    }
+  ],
+  "2017-11-26-shomproday-priti-noy-criminal-offense": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "ঘটনা তো এত সকাল বিস্মৃতির অতলে",
+      "after": "ঘটনা তো এত সকালে বিস্মৃতির অতলে",
+      "occurrences": 1,
+      "reason": "Restore missing case suffix or correct finite verb vowel only; preserve historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "অপ্রতিদ্বন্দ্বী উপভোগ্য হয়ে উঠে।",
+      "after": "অপ্রতিদ্বন্দ্বী উপভোগ্য হয়ে ওঠে।",
+      "occurrences": 1,
+      "reason": "Restore missing case suffix or correct finite verb vowel only; preserve historical assertions."
+    }
+  ],
+  "2017-11-19-shoronarthi-rohingya-kukur": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "শেষ আদর করে নৌকায় উঠে।",
+      "after": "শেষ আদর করে নৌকায় ওঠে।",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel or participle spelling only; preserve original assertions."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "‘সামায়্যাল’ নামে এখনও",
+      "after": "‘সামায়্যেল’ নামে এখনও",
+      "occurrences": 1,
+      "reason": "Apply owner-confirmed exact spelling সামায়্যেল to same family dog identified in rescue anecdote."
+    },
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "একটি সমঝোতা চুক্তিও স্বাক্ষর হয়েছে।",
+      "after": "একটি সমঝোতা চুক্তিও স্বাক্ষরিত হয়েছে।",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel or participle spelling only; preserve original assertions."
+    }
+  ],
+  "2017-11-12-hingsro-manush-o-probhubhokto-kukur-2": [
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "কারো জ্বালাতন না করে উচ্ছিষ্ট খেয়ে",
+      "after": "কাউকে জ্বালাতন না করে উচ্ছিষ্ট খেয়ে",
+      "occurrences": 1,
+      "reason": "Correct erroneous grammatical case suffix only; preserve original narrative and names."
+    },
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "শেখ সাদীর তাঁর কবিতায় উল্লেখ করেছেন",
+      "after": "শেখ সাদী তাঁর কবিতায় উল্লেখ করেছেন",
+      "occurrences": 1,
+      "reason": "Correct erroneous grammatical case suffix only; preserve original narrative and names."
+    }
   ]
 }

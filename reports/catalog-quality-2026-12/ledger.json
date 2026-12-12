@@ -52947,17 +52947,102 @@
       "paragraphCount": 12,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "45d15536d16d6015974f3d62e65b4334286c53c08b44e0ebf1331fae2491871b"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "7537a3ed278e8973db6bc21b49cc0a29a976d437b8a69f419eabf92354346a3c"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "daf48fa9797e814cdf340f419dbcf7426d86772882d4bfa606e4b8570f7b5d5a"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "11c473ebf8d3bd55d3b7c3086be186ff8d4b99f6b2fd527048eebaf26e5ff02b"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "da29eb2b6d52243a86743ad0488815c719fe90a0dfd8da587d58ebd1f23fd39e"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "dae31a1d304d621e35c14f1792e3357a85996a635338b76db8d7d66bdfae0c13"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "93e2a5f18951144e8c38379117b38b6b5cba0ed586701ac7a1e7f24a5eb6a568"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "e93e5928f6326c042b2390b78723f2f070a34fa13b7f2d6bcfc1cc67b52b76db"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "b35c820980facea2eaaaf97740c83183a5115c2f1d779ac9fb65365fc9c9d9e0"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "a0979f06cbf68fd10c013f44ca80d5ff7bd3680835fa7ab65e7c2e14adea908d"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "edacdb9c8754c7939251996610b5f178c0ded8c4ef894d74013572f4fde96761"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "a9eab76acbde6894814719c6c8d0a903a226b9f691c54205148806b53eb08277"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বিজ্ঞানে অজস্র অবদান ব্যবহারে",
+          "after": "বিজ্ঞানের অজস্র অবদান ব্যবহারে",
+          "occurrences": 1,
+          "reason": "Correct missing possessive suffix or transposed pronoun vowel only; preserve original historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "অবদান ব্যবহারে আমার অভ্যস্ত।",
+          "after": "অবদান ব্যবহারে আমরা অভ্যস্ত।",
+          "occurrences": 1,
+          "reason": "Correct missing possessive suffix or transposed pronoun vowel only; preserve original historical narrative."
+        }
+      ],
+      "unresolved": [
+        "Paragraph4 বোধশক্তির জাগরুক মনে করা হলে: owner asked whether জাগরণ intended; original retained."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T14:57:02.882943+00:00",
+        "notes": "Original publisherURL/authorNote absent. Exacttitle/byline search noresults. No independent primary publication/date verified; catalog date retained."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-12T14:57:02.882943+00:00",
+        "recordedAt": "2026-12-12T14:57:03.059063+00:00",
+        "paragraphsRead": 12,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "03e416b499bf049bd0496971ca007baf91224e2918c5ea17c4da2c5279950b87",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Actually read all12 stored paragraphs/title/caption/emptyheading in two bounded outputs. Two narrow suffix/pronoun corrections বিজ্ঞানের/আমরা. Preserve all technology, historical/religious/biographical/legal claims, names including author MartinLutherKing conflation and Hypatia narrative without factual repair, dates and quotations, family names আবদুর রশীদ মাস্টার/মুনির উদ্দিন আহমেদ, theatrical titles and older কোম্পানী/ডাইনী/শাড়ী/আপোষ/অনবচ্ছিন্ন variants. No structural rewrite. Ambiguous জাগরুক explicitly owner pending. PrimaryURL/authorNote absent, exacttitle/bylinequery noresults; independent identity/date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
       }
     },
     {
@@ -52969,17 +53054,127 @@
       "paragraphCount": 13,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "a147d27bd924067d83f37200bb1b0a323b27448ef014cd34fe16f3a6f7c956d1"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "2f0f75b307a367ea58b324f066b63d39338338cf15ebdfbfa3ef6c74ea70cf01"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "84fe8ec2cc950e3763fd41c3866901a6245f34aacf3ee0bd56a414e2eb291f43"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "f4ae3cc9b848beaebe20569b978ea8f2cb57b0ebdc3f2d4a87fbbcc370c32f6e"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "698f5ed5ffaa1e260230ac5de0121aa0e6b14bacf670abb78baa08b65b13c99e"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "bad0e5ab98a9fed9267d8c4df87b95f5a607874e1c78998b9e0e1efe911e1b55"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "36d02827ebd87a0d7b735252844f4ac6892256f6c1596c7c94eece07968e99a6"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "0dee3e1cead1a332e938c382e1973e2ff978473e00c34835592f83619cfb2685"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "3ce026673551cee9afd57aff9a14b1668e6f18a09dd9a9dd92ad539c2635608d"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "e8ad98ef82e1c9c005bf70601bfdb4230bde4e06bcd695bc1c516b88e7b8826e"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "2f778fb1738e94c74bb6bfdc0407f0ccb3ab13472cfc0f4b918b8f4f6ad0231e"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "38b3b89a41a24219ff0941d27269a3e0447e1decc5d22c2d5727273cfa0b80bb"
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "sha256": "af7574f3d309007d7e2e8eaff6ca0ed4cb596b97f2d19850d5dcef406853ebea"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "কৃষ্ণাঙ্গদের সংগ্রামকে বিশ্বের",
+          "after": "কৃষ্ণাঙ্গদের সংগ্রাম বিশ্বের",
+          "occurrences": 1,
+          "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "করায় সেনাবাহিনী ক্ষেপে উঠে।",
+          "after": "করায় সেনাবাহিনী ক্ষেপে ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "জিম্বাবুয়ে উৎপাদনের বিপর্যয়কর অবস্থাও",
+          "after": "জিম্বাবুয়ের উৎপাদনের বিপর্যয়কর অবস্থাও",
+          "occurrences": 1,
+          "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "যা এখন ৭% উন্নীত হয়েছে।",
+          "after": "যা এখন ৭%-এ উন্নীত হয়েছে।",
+          "occurrences": 1,
+          "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "জিম্বাবুয়ে দুর্নীতির জন্য মুগাবেকে",
+          "after": "জিম্বাবুয়ের দুর্নীতির জন্য মুগাবেকে",
+          "occurrences": 1,
+          "reason": "Correct missing/erroneous case suffix or finite verb spelling only; preserve all original figures and historical assertions."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T14:57:47.126399+00:00",
+        "notes": "Original publisherURL/authorNote absent. Exacttitle/byline search noresults. No independent primary source or online date verified; catalog date retained."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T14:57:47.126399+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "17d517995e94f65e0202090264d050748d73921d5bc028f147a76bcc841df21b",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all13 stored paragraphs/title/caption/emptyheading in two bounded outputs. Five narrow case/finiteverb corrections সংগ্রাম/ওঠে/জিম্বাবুয়ের(two)/৭%-এ. Preserve all historical biographies, economic statistics, exchange rates, numerical strings including11,0000percent and alleged political/corruption claims without factual updates or numeric reinterpretation; propername transliterations, quoted ঈশ্বর declaration, older বন্দী/ভাগীদার/রশিদ author variants intact. No structural cleanup. OriginalURL/authorNote absent and no explicit dated intake; exacttitle/byline query noresults; independent identity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:57:47.679Z"
       }
     },
     {
@@ -52991,17 +53186,108 @@
       "paragraphCount": 10,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "82a9aa36cec2f70284f61adb70a68043e2a7f3836907b5dc21e52fee30e0e9bc"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "7a7afea2d62c7ef1e2da47193792fd6a84f09ddf4b8cdf1a689021e59a7105a4"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "ba77847314395a9860546487e0b47f5b312cdd411b121a7d23189cb36a12fa58"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "6310cf5f648362fb85c6796805cf4ecea6a1e1cfd5c0e7963eecf27c2f1f96fb"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "ba60718aebaed5920b63633f3436bb8312296552399f373263a0609b8b202998"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "178c1179395d1da067cf65251b7deca58248ef68f349adaa811d7f6bb8c01e09"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "2c5b6b61836b07eb840af50f1b97ecfb5d09ae3ab2917bfb9492c69dfdea5f0c"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "4a4190bce56b18d08ff894c4b9b723eb5abf3e99c334bdbb6d0579f93f6e2e94"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "5d4ac7749b455a1f5d8ac4d215cb59ad886810a4864185ccc07a0287dd5e9584"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "0dc6db51ef7793ec5ea326bebeac64a5beedd55d0f611ad7eba2c417fb2c8cef"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "আবার হাসপাতালের নেয়া হয়।",
+          "after": "আবার হাসপাতালে নেয়া হয়।",
+          "occurrences": 1,
+          "reason": "Correct case suffix or possessive pronoun form only; preserve original historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "তিনি দেখা স্বপ্নে ঢাকাবাসীকে",
+          "after": "তার দেখা স্বপ্নে ঢাকাবাসীকে",
+          "occurrences": 1,
+          "reason": "Correct case suffix or possessive pronoun form only; preserve original historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "সিটি করপোরেশনে জন্য সুষ্ঠু প্রশাসন",
+          "after": "সিটি করপোরেশনের জন্য সুষ্ঠু প্রশাসন",
+          "occurrences": 1,
+          "reason": "Correct case suffix or possessive pronoun form only; preserve original historical narrative."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "নিজের অফিসে সুশাসন প্রতিষ্ঠার দুজন",
+          "after": "নিজের অফিসে সুশাসন প্রতিষ্ঠায় দুজন",
+          "occurrences": 1,
+          "reason": "Correct case suffix or possessive pronoun form only; preserve original historical narrative."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T14:58:28.530606+00:00",
+        "notes": "Original publisherURL/authorNote absent. Exacttitle/byline search noresults. No independent primary online date or identity verified; catalog date retained."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T14:58:28.530606+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "fadc2444b770c20d31dde4048f26b778826295c5e616820550f8a70779596932",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all10 stored paragraphs/title/caption/emptyheading in two bounded outputs. Four narrow case/pronoun corrections হাসপাতালে/তার দেখা/করপোরেশনের/প্রতিষ্ঠায়. Preserve all biographical, political, medical and urban-development claims, reported counts, historical statements about Nobel and MLK without factual correction; every quoted Facebook tribute/convocation statement retained verbatim. Preserve repeatedparagraph1asparagraph9prefix and author variants রক্তনালী/কাহিনী/নেয়া/বাসোপযোগী, no structural cleanup. OriginalURL/authorNote absent, exacttitle/bylinequery noresults, no independently verified online publication date/identity.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T14:58:29.107Z"
       }
     },
     {
@@ -53013,17 +53299,122 @@
       "paragraphCount": 17,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "needs-owner-confirmation",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "edc1c583e08723d4374a8e1c6294ec1eef0bdc3c1dae5a0b8e8db42fcf472306"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "35b1625325d128dfe6fef24156e80906cfb09a013341d4708fb2764167049a3d"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "2fe4be54656e5573fadc52ef3ab8c5fa2070a5a57dfd261db19da160ce83810c"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "84777aefa6709ceb5b2abcb8966c7771cca0c0b70c82d275a8e8a2aba7161e26"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "9ba8d8434f67c5b9765e105387c77ea4800705335bc0e03e45e22c7516115a78"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "3198f473b8fa2a2b461420e368b725fd3fd9d61541c3220490cdf7f0e8950efa"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "87b9a26300e8701d178848c8ae6ee7bf55c1f1a8f132524c1c9674b8f74efeaf"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "fd77d9c93e2021882e9bf5b2de1630b34a821d249a076b4f7b71b2d7b9053f27"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "a5d69eec234f3f598ba3c6b4d2979ec78de2af1d90a937ddedfc75f1ed6f97e1"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "ae5b3fb53077f324d61e3df6b158bbfb3a3aacf6a84986997ff78cd33611982a"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "ba41bcbf1865ca3038a9a86811acc3cbaa3b5c54424a2bb4b5342e34d9dfa6cd"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "8aa490d699832e80699dad51d3db95d109ee0485e5295d67957412056ee5cbc8"
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "sha256": "a32f1a6cb8d36568368b2606244e14a96d28d00e378b6d1ada56242f0596f17d"
+        },
+        {
+          "field": "body.0.paragraphs.13",
+          "sha256": "d9ce18bd3069c83b7b051852922cee44ae4533043ffe34cb9477f4e262d74121"
+        },
+        {
+          "field": "body.0.paragraphs.14",
+          "sha256": "5afc6e99f7ffbbce463045c139480a265112b5c4015892133f24d04cac55d78d"
+        },
+        {
+          "field": "body.0.paragraphs.15",
+          "sha256": "fba3861265381c7cabc801c31213e864a4acd1ed9734e674ec93320b9517c9ed"
+        },
+        {
+          "field": "body.0.paragraphs.16",
+          "sha256": "7a962e33b5a244603bf385d7fda3e0f7e5185797d6fc0ec3ec464e6c27da66c8"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "ঘটনা তো এত সকাল বিস্মৃতির অতলে",
+          "after": "ঘটনা তো এত সকালে বিস্মৃতির অতলে",
+          "occurrences": 1,
+          "reason": "Restore missing case suffix or correct finite verb vowel only; preserve historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "অপ্রতিদ্বন্দ্বী উপভোগ্য হয়ে উঠে।",
+          "after": "অপ্রতিদ্বন্দ্বী উপভোগ্য হয়ে ওঠে।",
+          "occurrences": 1,
+          "reason": "Restore missing case suffix or correct finite verb vowel only; preserve historical assertions."
+        }
+      ],
+      "unresolved": [
+        "Paragraph15 পুড়বে দুর্বৃত্তরা গড়বে সরকার: owner asked whether পোড়াবে intended; original retained."
+      ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T14:59:22.635377+00:00",
+        "notes": "OriginalURL/authorNote absent. Exacttitle/byline query no matching primary source, only unrelated and distinct later material. Independent identity/online date pending; catalog date retained."
+      },
+      "partialReviewEvidence": {
+        "reviewedAt": "2026-12-12T14:59:22.635377+00:00",
+        "recordedAt": "2026-12-12T14:59:22.787950+00:00",
+        "paragraphsRead": 17,
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "1b012ae2f4fc7111cf4d33c4b1540ec11c1bb084cc72ae3ab871d838e7eee203",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": "Actually read all17 stored paragraphs/title/caption/emptyheading in three bounded outputs. Two narrow case/verb corrections সকালে/ওঠে. Preserve historical violence allegations and identified persons, quoted posts and religious quotations, all censusdates/percentages, political and international claims without factual repair; older হাল্কা/ছিলো/হামিদী and authorstyle retained. Ambiguous transitiveverb পুড়বে versus পোড়াবে explicitly ownerpending. No publisherURL/authorNote or datedintake; exacttitle/byline query returned distinct later authorarticle and unrelated books, not matching primarypublication. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
       }
     },
     {
@@ -53035,17 +53426,109 @@
       "paragraphCount": 12,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "ddd6b5d98c015119d14bce2a348132b05614e61da6d2616f2999d99e8b5d58aa"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "1e6b53fa8ebd2d6594cef61f2fef59e4eee39a2fe0947f15eaaccd3f219b8fd3"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "bbc943693943f5930fbd02673eeb573dac41da2c887089c6ea4621d6c40e2021"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "8d4d731e00486426108a367fe7d38ded740ba2838cb761ad0987dce9570737c8"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "a990188e5cf07ba445e30777f19f64b91d01ddc5e9ac88dfcd5655eb9f4951ac"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "86b74537c61b307f1f1e1bf2870b3f13c29b05ef4be95d17bce989c8d4787561"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "0558b61a85c587cc4b0a6e6729ad8a0d086e10e0800319a7db843c27fc844b58"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "6f8518876df7813af13095f2a5c2a21661816fceaea4794b1147b1c9e4c921c5"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "2a30a733751bb0b28c904f6b7b6dc07e69ded620138dd690f6a0dec66543547d"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "aa2152a8d0a7dcb76a1db19969b97e5e3eebfeb9d456df83faf9066f86d7da9b"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "219c36d1420aaff8c7875a93ecf3a5f6f34d912089c681fd5edaacd562c094a5"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "288126502be0d57e0a56f4303178f8e3d6d904dd50ad8fa568fe34584eb22146"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "শেষ আদর করে নৌকায় উঠে।",
+          "after": "শেষ আদর করে নৌকায় ওঠে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or participle spelling only; preserve original assertions."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "‘সামায়্যাল’ নামে এখনও",
+          "after": "‘সামায়্যেল’ নামে এখনও",
+          "occurrences": 1,
+          "reason": "Apply owner-confirmed exact spelling সামায়্যেল to same family dog identified in rescue anecdote."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "একটি সমঝোতা চুক্তিও স্বাক্ষর হয়েছে।",
+          "after": "একটি সমঝোতা চুক্তিও স্বাক্ষরিত হয়েছে।",
+          "occurrences": 1,
+          "reason": "Correct finite verb vowel or participle spelling only; preserve original assertions."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T15:00:06.563697+00:00",
+        "notes": "Original publisherURL/authorNote absent. Exacttitle/byline query unrelated results. Independent primary publication/online date remain pending; catalog date retained."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T15:00:06.563697+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "9f7fd744d2233072e72ac43b28596317784dad9d7464507e776c55354eeb29b7",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all12 stored paragraphs/title/caption/emptyheading in two bounded outputs. Three narrow corrections ওঠে, same familydog ownerconfirmed সামায়্যেল and স্বাক্ষরিত. Preserve all historical legal/animalbiology/medical claims, alleged cruelty, numbers and original quotations including English AtiurRahman statement verbatim. Ownerconfirmed brother মহিউদ্দিন আহমেদ alreadycorrect. Preserve private names নারগাল/সাগরাদ/আদিবা মেহরাজ শ্রাবণী/সোমেন/কালিয়া, no unsupported name substitution. Preserve paragraph0 repeated in10; no structural or factual rewrite. OriginalURL/authorNote absent, exacttitle/byline search unrelated; independent identity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T15:00:07.168Z"
       }
     },
     {
@@ -53057,17 +53540,110 @@
       "paragraphCount": 14,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "2dc2c8214f9d94176be4ecab58d14ccbc3fbc0fcb12981d006f527ef13303f4e"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "7f5bbb77ee371bcd747d6f779f8eeeb8772f179cdcaebc1677dfc59fa1a4a7d3"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "71c5cdd4a6e9a2563ca0aae6804cddeaa6f07ab617fa65be125f67feb349659a"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "8f71e210a100b26b36da1f113a966ca32ab590c225476a401a980e5036feff2e"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "d0953936c682e478ade187222b373911b4d12d01bfc4260fdea19cd739f6edeb"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "9d4a80f562f9a9580235f66d964c1e205041e2928c4b5d9f5960ffefbaa837d5"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "99fbbc1f916b28a28155cbf6d7f8525bc85ac40ea0478bc04fb25988142a2e4c"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "735220743f04edbfbdb9d0a39dee4a401ffc87672bab65858170b0cf8c4c5070"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "c1f3676743f707371eb26458bc0d883a52f77227fc09fbaedd5e22c02ac1c60a"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "ad31258f8de609db39dee774cb8cc4febba3924e4982a7f6b449a66fa9694ddf"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "8b6cebc0d8e86de852813e38eeb59cf473fe264beb2834b6678ae5ed3ebb03bc"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "694e2aa2ac398f0993258953ecf402535420decaff9187ae7976940c61fcbda6"
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "sha256": "1ada802e5cae543f441e688269941e4168d87cc86a7ee366283c34f0ae8c5374"
+        },
+        {
+          "field": "body.0.paragraphs.13",
+          "sha256": "edebc2417379fd9817ebdb63a4db5d373870fe2db15a3d41b4c1c2654d6b39ac"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "কারো জ্বালাতন না করে উচ্ছিষ্ট খেয়ে",
+          "after": "কাউকে জ্বালাতন না করে উচ্ছিষ্ট খেয়ে",
+          "occurrences": 1,
+          "reason": "Correct erroneous grammatical case suffix only; preserve original narrative and names."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "শেখ সাদীর তাঁর কবিতায় উল্লেখ করেছেন",
+          "after": "শেখ সাদী তাঁর কবিতায় উল্লেখ করেছেন",
+          "occurrences": 1,
+          "reason": "Correct erroneous grammatical case suffix only; preserve original narrative and names."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T15:00:52.150340+00:00",
+        "notes": "Original publisherURL/authorNote absent. Exacttitle/byline search noresults. Independent primary publication/online date not verified; catalog date retained."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T15:00:52.150340+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "f42689a450eb4015212cc55a3461971414cdae1a62590d0b084a359a09d013c4",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Actually read all14 stored paragraphs/title/caption/emptyheading in two bounded outputs. Two narrow case corrections কাউকে/শেখ সাদী. Preserve religious quotations and author paraphrases, historical medical/behavioral claims including hormone and allserialkiller assertions without factual repair or current guidance, propernames and privatefamily names, approved brother মহিউদ্দিন আহমেদ, regional fish শৈল, older কাহিনী/উল্লেখিত variants and quoted dialect. Preserve paragraph13 author own factualcorrection and filmnames exactly, no structural rewrite. OriginalURL/authorNote absent, exacttitle/bylinequery noresults; independent primaryidentity/date pending.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T15:00:52.798Z"
       }
     },
     {
