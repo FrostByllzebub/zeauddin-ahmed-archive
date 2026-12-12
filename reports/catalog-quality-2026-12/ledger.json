@@ -45845,8 +45845,8 @@
       "url": "https://zeauddinahmed.com/articles/2019-06-09-badti-u-padner-bidmbna",
       "baselineTextSha256": "70891690b1550ef0b58c5386fa7c80c26171f69f05a1476269cf4448bf345d77",
       "paragraphCount": 12,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -45951,6 +45951,28 @@
           "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
         ],
         "recordedAt": "2026-12-12T12:46:45.114Z"
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T17:43:53.143154+00:00",
+        "checkpoint": "archived-publisher-verification-034.json",
+        "notes": "All7 main paragraphs catalog3–9 correspond to publisher2–8. Catalog0datedintake/1title/2byline/10biography/11email separately identified. All non-equal spans inspected after NFC normalization; only previous spelling, punctuation, compound/inflection differences. Existing institution-name transliteration and email retained without guessing."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T17:43:53.143154+00:00",
+        "checkpoint": "archived-publisher-verification-034.json",
+        "onlineDate": "2019-06-09",
+        "publisherDateLabel": "ঢাকা, রোববার, ০৯ জুন ২০১৯",
+        "printedEditionDate": null,
+        "notes": "Current catalog and explicit dated manuscript heading agree with historical publisher article day. Archive timestamp excluded, separate print day not inferred."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-12T17:43:53.143154+00:00",
+        "checkpoint": "archived-publisher-verification-034.json",
+        "url": "https://web.archive.org/web/20190617153408id_/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%A4%E0%A6%BF+%E0%A6%89%E0%A7%8E%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%A8%E0%A7%87%E0%A6%B0+%E0%A6%AC%E0%A6%BF%E0%A7%9C%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%A8%E0%A6%BE-54458/",
+        "originalPublisherUrl": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%A4%E0%A6%BF+%E0%A6%89%E0%A7%8E%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%A8%E0%A7%87%E0%A6%B0+%E0%A6%AC%E0%A6%BF%E0%A7%9C%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%A8%E0%A6%BE-54458/",
+        "archiveTimestamp": "20190617153408",
+        "htmlSha256": "2ea818ee400cd79b38e8194a9efaebc5593429b682643d7e9560a8212ab9ed72",
+        "scope": "Actual primary historical publisher body, not title-only candidate."
       }
     },
     {
