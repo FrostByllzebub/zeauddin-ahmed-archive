@@ -1,0 +1,111 @@
+{
+  "version": 264,
+  "verifiedAt": "2026-12-12T18:48:52.180192+00:00",
+  "sourceCommit": "74b6e2d4012c62ff86ccc40d75a3792a66311b00",
+  "githubCommit": "30af6a716d27a45397fcd788b78646873a841120",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_7f59a7376ee481918acf1654f1fcf156",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000f47481f59b92cde27818f395",
+    "content_hash": "sha256:c0f98c3d01fdd382ba7965bb258ef6803c8674035ea08beb11a42fb14de08c16",
+    "size_bytes": 177346560,
+    "file_count": 1338
+  },
+  "deployment": {
+    "id": "appgdep_6b1d96defdbc8191b4cdf62ce94fcc9f",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_7f59a7376ee481918acf1654f1fcf156",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-12T18:48:12.952553+00:00"
+  },
+  "localGzipSha256": "6f7b68cd2042e8e799583c1d9f928874779af8b2d16cf6da526e0628c5cd2120",
+  "localGzipBytes": 129152204,
+  "tests": {
+    "passed": 79,
+    "failed": 0
+  },
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49011921938,
+    "headSha": "30af6a716d27a45397fcd788b78646873a841120",
+    "status": "completed"
+  },
+  "exactLiveVerification": {
+    "verifiedAt": "2026-12-12T18:48:23.003460+00:00",
+    "catalogRecordsCompared": 500,
+    "onlyChangedFields": {
+      "2020-08-17-khal-o-jlabddhtar-rajniti": [
+        "body"
+      ]
+    },
+    "liveUrl": "https://zeauddinahmed.com/articles/2020-08-17-khal-o-jlabddhtar-rajniti",
+    "liveParagraphsVerified": 9,
+    "unchangedParagraphs": 8,
+    "correctedParagraphs": 1,
+    "onlineDateUnchanged": "2020-08-17",
+    "exactCorrection": {
+      "before": "ঔৎসুক্য মানুষ",
+      "after": "উৎসুক মানুষ",
+      "occurrences": 1
+    },
+    "revision": "274fe44959e88afb3cd76f8f729975c1ebf5b0e7a31b1df8aabc731eb20883b9",
+    "correctedSearch": {
+      "query": "উৎসুক মানুষ",
+      "year": "2020",
+      "expectedArticleFound": true,
+      "requestContext": "Browser-style UA, JSON Accept, same-origin archive Referer"
+    }
+  },
+  "technicalSeo": {
+    "articles": 500,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 424,
+    "corrected": 371,
+    "reviewedParagraphs": 4431,
+    "remaining": 76,
+    "tracks": {
+      "identity": {
+        "verified": 202,
+        "remaining": 298
+      },
+      "datesAndProvenance": {
+        "verified": 188,
+        "remaining": 312
+      },
+      "sourceAvailability": {
+        "verified": 500,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 19,
+    "complete": false
+  },
+  "resolutionEvidence": "dictionary-wordform-resolution-071.json",
+  "limitations": [
+    "Full audit remains incomplete;76 editorial partial articles and19 provenance issues remain.",
+    "Correction based on government dictionary and complete context; not owner approval or a recovered primary publisher article.",
+    "No date/URL/name/claim changes or new source capture asserted.",
+    "One archive upload failed before save; same validated artifact retry succeeded and version deployed once."
+  ],
+  "smoke": "500routes/images/security/search/feed/private endpoint denial passed."
+}
