@@ -1,0 +1,114 @@
+{
+  "version": 204,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-02-19-hijab-niye-bitorko": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "চাদরের কিয়দাংশ নিজেদের",
+        "after": "চাদরের কিয়দংশ নিজেদের",
+        "occurrences": 1,
+        "reason": "Correct vowel, consonant or missing case ending in narrow context; preserve meaning and claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "গুরগাঁওয়ের লোকদের মধ্য কোন",
+        "after": "গুরগাঁওয়ের লোকদের মধ্যে কোন",
+        "occurrences": 1,
+        "reason": "Correct vowel, consonant or missing case ending in narrow context; preserve meaning and claims."
+      }
+    ],
+    "2022-02-12-nissongo-jibon-o-attnohottaya": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "মা-বাবার খুশীর সীমা",
+        "after": "মা-বাবার খুশির সীমা",
+        "occurrences": 1,
+        "reason": "Correct vowel, consonant or missing case ending in narrow context; preserve meaning and claims."
+      },
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "পোশাক পরে খুশী থাকেন",
+        "after": "পোশাক পরে খুশি থাকেন",
+        "occurrences": 1,
+        "reason": "Correct vowel, consonant or missing case ending in narrow context; preserve meaning and claims."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "রিক্সার টুংটাং",
+        "after": "রিকশার টুংটাং",
+        "occurrences": 1,
+        "reason": "Correct vowel, consonant or missing case ending in narrow context; preserve meaning and claims."
+      }
+    ],
+    "2022-02-05-ukraine-rashiar-morjadar-lorai": [
+      {
+        "field": "body.0.paragraphs.1",
+        "before": "ঠেকানোর জন্য গড়ে উঠা",
+        "after": "ঠেকানোর জন্য গড়ে ওঠা",
+        "occurrences": 1,
+        "reason": "Correct vowel, consonant or missing case ending in narrow context; preserve meaning and claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "একই নাতি অব্যাহত রেখেছেন",
+        "after": "একই নীতি অব্যাহত রেখেছেন",
+        "occurrences": 1,
+        "reason": "Correct vowel, consonant or missing case ending in narrow context; preserve meaning and claims."
+      }
+    ]
+  },
+  "correctedOccurrences": 7,
+  "verifiedFullLiveParagraphs": 7,
+  "liveSeoEvidence": "live-checkpoint-204.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 212,
+    "corrected": 168,
+    "reviewedParagraphs": 1799,
+    "remaining": 288,
+    "tracks": {
+      "identity": {
+        "verified": 92,
+        "remaining": 408
+      },
+      "datesAndProvenance": {
+        "verified": 91,
+        "remaining": 409
+      },
+      "sourceAvailability": {
+        "verified": 190,
+        "remaining": 310
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "sourceCommit": "fbad1e4277875fd00f3b44aea9d5337cf2382a71",
+  "githubCommit": "13a80b58ec5237cdf08cd1420e723c21cfaf9568",
+  "deploymentId": "appgdep_6b1ced07eaa88191aa01bd1970c41364",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "3bc7ae77b64cda19f30c1af01a80a52e4420e7363e680203d7cb8940f26c25da",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T06:44:36.435083+00:00",
+  "githubValidation": {
+    "runId": 48942948777,
+    "conclusion": "success"
+  },
+  "smoke": "All 500 routes/images, catalog revision, security headers, search, feed and anonymous private endpoint denial passed. Seven guarded corrections verified in seven complete live paragraphs; originals absent. Only paragraph-boundary whitespace trimmed.",
+  "validationHistory": "Build: 65 tests passed, terminal exit 0. Exact GitHub code-head CI succeeded. Deployment succeeded. Live SEO audit: 500 pages, zero technical failures, sitemap complete. Exact live/source catalog revision and all seven changed full paragraphs match. Smoke passed, terminal exit 0; no retry or redeployment.",
+  "provenance": "Columns 248, 249 and 250 fully read: seven, nine and seven paragraphs, with titles, captions and headings. Two, three and two narrow spelling/case corrections respectively. Column 248: full Sangbad article lines 57–64 through bio 65 and metadata 52–56 read; matching title, author and original online date 19 February 2022. Preserve supplied manuscript and all religious, political, legal and demographic assertions without adjudication. Correct quoted কিয়দাংশ spelling to publisher-confirmed কিয়দংশ, also corroborated spelling table. Protected note reconciliation retains primary date/publication/section/URL; no print date inferred. Column 249: all historical, medical, mental-health, religious, legal and social assertions preserved without adjudication or guidance. Keep dictionary-attested অপসৃয়মাণ (Subhash Bhattacharya writer/editor dictionary hosted by agcbosecollege.org and government spelling table) and উঠাবসা (Bengali idiom dictionary); do not normalize accepted variants speculatively. Column 250: retain ambiguous অ্যাম্পিয়ারিং মেম্বার pending owner confirmation; government context https://www.kmu.gov.ua/en/news/250593535 uses Aspirant country but cannot prove exact intended manuscript wording. Partial review not counted complete. Empty URLs for 249/250 and no matching original query result; no fresh identity/date claims. Identity/date verification now 92/91. Two earlier provenance conflicts and owner questions remain unresolved.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
