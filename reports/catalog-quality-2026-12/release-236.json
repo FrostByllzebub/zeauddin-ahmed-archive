@@ -1,0 +1,371 @@
+{
+  "version": 236,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2019-10-14-juyar-asr-kyasino-2": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "সংগঠনের পর সংগঠন গড়ে উঠে।",
+        "after": "সংগঠনের পর সংগঠন গড়ে ওঠে।",
+        "occurrences": 1,
+        "reason": "Correct finite ওঠে only; preserve all names, quoted words and historical assertions."
+      }
+    ],
+    "2019-10-06-juyar-asr-kyasino-1": [
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "হার্দিক সম্পর্ক গড়ে উঠে বিধায়",
+        "after": "হার্দিক সম্পর্ক গড়ে ওঠে বিধায়",
+        "occurrences": 1,
+        "reason": "Correct finite ওঠে only; preserve proper names, quotations, numbers and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "অনুমোদিত ক্যাসিনো গড়ে উঠে।",
+        "after": "অনুমোদিত ক্যাসিনো গড়ে ওঠে।",
+        "occurrences": 1,
+        "reason": "Correct finite ওঠে only; preserve proper names, quotations, numbers and historical assertions."
+      }
+    ],
+    "2019-09-29-tajiya-michhile-pddln-2": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "জনরোষ জেগে উঠার আশঙ্কায়",
+        "after": "জনরোষ জেগে ওঠার আশঙ্কায়",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/verb spelling, missing vowel or duplicated possessive/attached emphasis only; preserve quoted wording, proper-name identity and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "নবীর (সা.)-এর নাতি",
+        "after": "নবী (সা.)-এর নাতি",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/verb spelling, missing vowel or duplicated possessive/attached emphasis only; preserve quoted wording, proper-name identity and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "চিৎকার করে কথার বলার",
+        "after": "চিৎকার করে কথা বলার",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/verb spelling, missing vowel or duplicated possessive/attached emphasis only; preserve quoted wording, proper-name identity and historical assertions."
+      }
+    ],
+    "2019-09-22-tajiya-michhile-pddln-1": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "শাপলা চত্বরে মহাসম্মেলনও;",
+        "after": "শাপলা চত্বরে মহাসম্মেলনেও;",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/verb spelling, missing vowel or duplicated possessive/attached emphasis only; preserve quoted wording, proper-name identity and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "নবী (সা.) মৃত্যুর পর",
+        "after": "নবী (সা.)-এর মৃত্যুর পর",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/verb spelling, missing vowel or duplicated possessive/attached emphasis only; preserve quoted wording, proper-name identity and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "মুয়াবিয়া (রা.) ও বেহেস্তের",
+        "after": "মুয়াবিয়া (রা.)-ও বেহেস্তের",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/verb spelling, missing vowel or duplicated possessive/attached emphasis only; preserve quoted wording, proper-name identity and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "উসমান ইবনে আফফানের (রা.)-এর আমলে",
+        "after": "উসমান ইবনে আফফান (রা.)-এর আমলে",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/verb spelling, missing vowel or duplicated possessive/attached emphasis only; preserve quoted wording, proper-name identity and historical assertions."
+      }
+    ],
+    "2019-09-15-asam-kamrup-kamakhya-2": [
+      {
+        "field": "body.0.paragraphs.0",
+        "before": "দৈনিক সংবাদের প্রকাশিত",
+        "after": "দৈনিক সংবাদে প্রকাশিত",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/verb spelling, missing vowel or duplicated possessive/attached emphasis only; preserve quoted wording, proper-name identity and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.4",
+        "before": "বিস্তর অভিযোগ রয়েছ।",
+        "after": "বিস্তর অভিযোগ রয়েছে।",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/verb spelling, missing vowel or duplicated possessive/attached emphasis only; preserve quoted wording, proper-name identity and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "সহাবস্থান অসম্ভব হয়ে উঠে।",
+        "after": "সহাবস্থান অসম্ভব হয়ে ওঠে।",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/verb spelling, missing vowel or duplicated possessive/attached emphasis only; preserve quoted wording, proper-name identity and historical assertions."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "সামাজিক পরিমণ্ডলের হেয়প্রতিপন্ন",
+        "after": "সামাজিক পরিমণ্ডলে হেয়প্রতিপন্ন",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/verb spelling, missing vowel or duplicated possessive/attached emphasis only; preserve quoted wording, proper-name identity and historical assertions."
+      }
+    ],
+    "2019-09-08-asam-kamrup-kamakhya-1": [
+      {
+        "field": "body.0.paragraphs.9",
+        "before": "রাষ্ট্রবিহীন উদ্বাস্তু হওয়ায় আশঙ্কায়",
+        "after": "রাষ্ট্রবিহীন উদ্বাস্তু হওয়ার আশঙ্কায়",
+        "occurrences": 1,
+        "reason": "Correct unambiguous case/verb spelling, missing vowel or duplicated possessive/attached emphasis only; preserve quoted wording, proper-name identity and historical assertions."
+      }
+    ]
+  },
+  "correctedOccurrences": 15,
+  "verifiedFullLiveParagraphs": 15,
+  "preservedTextVerification": [
+    {
+      "slug": "2019-10-06-juyar-asr-kyasino-1",
+      "field": "body.0.paragraphs.10",
+      "fullUnchangedParagraphVerified": true,
+      "scope": "Full paragraph containing quoted historical statute preserved verbatim."
+    },
+    {
+      "slug": "2019-10-14-juyar-asr-kyasino-2",
+      "field": "body.0.paragraphs.14",
+      "fullUnchangedParagraphVerified": true,
+      "scope": "Full author delayed-publication scheduling note preserved verbatim."
+    }
+  ],
+  "liveSeoEvidence": "live-checkpoint-236.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 326,
+    "corrected": 278,
+    "reviewedParagraphs": 2994,
+    "remaining": 174,
+    "tracks": {
+      "identity": {
+        "verified": 102,
+        "remaining": 398
+      },
+      "datesAndProvenance": {
+        "verified": 96,
+        "remaining": 404
+      },
+      "sourceAvailability": {
+        "verified": 327,
+        "remaining": 173
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 10,
+    "complete": false
+  },
+  "sourceCommit": "8ec472b00b8ecc43f895c28d5bbbb6ab34080ba6",
+  "githubCommit": "9b357b92488c2aca0f5c0bfd72286799c7ef6949",
+  "deploymentId": "appgdep_6b1d3c60a8d88191a920e5591829f6db",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "d25b19c7152c1d01240a703ad1cede94c480e9c0c97d51aa1c3a7d3ae0eb263e",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T12:25:20.645222+00:00",
+  "archive": {
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_23bfae75f510819182cd719c1c472f22",
+    "sha256": "d1aacef72e8de903723884773e88dd7f4e73e197014b93f63c911457fbee6b37",
+    "sizeBytes": 177090560,
+    "files": 1338,
+    "hashScope": "Normalized tar archive returned by save_site_version; distinct from local gzip bytes.",
+    "localGzipSha256": "b899fa23d9aec7807b16523d40bb37809f90e9f9eb198eb9be16c27d5c299524",
+    "localGzipSizeBytes": 129081248
+  },
+  "smoke": "500 article routes/images, exact revision, document security headers, Bengali search, feed and anonymous private endpoint denial passed.15guarded rules verified in15full changed live paragraphs, old full paragraphs absent.384full unchanged paragraph10with quoted historical statute and383author delayed-publication scheduling note14separately verified verbatim.",
+  "validationHistory": "Scope assertions verified exactly six new correction sets and six ledger rows383–388; all prior entries unchanged. Actual saved full383/384reads imported only after every current paragraph/title/caption/heading hash matched. Full66-test build,types,505canonical/adminroutes and510document protections passed;Worker gzip9.07MiB. Single saved version236and single deployment succeeded. Exact GitHub code-head CI success. All500liveSEO passed, no sitemap omission. Strict completion gate rejects unfinished work. Next389full12,390full13and391full16paragraph reads saved ignored only, none applied/counted;391serving-word owner question open.",
+  "provenance": "383full15,one finite ওঠে correction; final author delayed Sunday/Monday/social scheduling note retained, date14October2019not independently recertified.384full13,two finite ওঠে corrections; full quoted historical statute preserved.385full14,three narrow ওঠার/নবী (সা.)-এর/কথা বলার corrections, all doctrinal/historical statements and names unchanged.386full12,four narrow মহাসম্মেলনেও/নবী (সা.)-এর/মুয়াবিয়া (রা.)-ও/আফফান (রা.)-এর case/enclitic corrections, quoted hadith unchanged.387full10,four narrow সংবাদে/রয়েছে/ওঠে/পরিমণ্ডলে corrections.388full13,one verbal-noun genitive হওয়ার correction. Six completed reviews add77paragraphs reaching326/500and2994paragraphs,278corrected/48nochange. All dates/amounts/names/quotes/dialect/intake/bio/email and historical informational assertions preserved; no factual/current law/religious adjudication changes. SourceURLs absent, fresh title/byline queries no results, source checks327with limitations; independent identity102/date96unchanged.61owner-pending text reviews and10provenance issues remain open,completefalse.",
+  "articleReviewEvidence": [
+    {
+      "number": 383,
+      "slug": "2019-10-14-juyar-asr-kyasino-2",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T12:15:51.958344+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T12:11:42.430029+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "26d6cb30fc3863778cbf949d801be8cc975eb1f6d89e9c968f8a9c3bcd7a3c49",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full fifteen stored paragraphs plus title/caption/empty heading actually read in four bounded outputs during235build. One finite ওঠে spelling candidate. Preserve all names including আবদুল্লাহ আবু সায়ীদ/শফিক রেহমান, all literary/political quotes, reported criminal/legal/gambling/financial/historical assertions and amounts/dates unchanged, not current legal/financial advice. Keep attested অনবচ্ছিন্ন/ঠেঙ্গানো/উছিলা/তোফা/নূরানী/ভাগীদার and all intake0–3/bio/email12–13. Preserve final author scheduling note14and catalog14October2019 date; delayed Sunday publication14Monday and20Octsocialpost distinguish intent/scheduling from independent primary online evidence. OriginalURL absent, fresh title/byline query unrelated; no fresh identity/date certification.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T12:15:52.447Z"
+      }
+    },
+    {
+      "number": 384,
+      "slug": "2019-10-06-juyar-asr-kyasino-1",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T12:15:52.711300+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T12:14:51.467290+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "22e75ef1637901f8f5996341b8742ee783d86d45c0851f0435dddc5de322df0c",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full thirteen stored paragraphs plus title/caption/empty heading actually read in three bounded outputs during235packaging/live checks. Two finite ওঠে candidates only; correct perfect গড়ে উঠেছিল/উঠেছে retained. Preserve full quoted historical statute, all personal/place/organization/literary names, historic travel/legal/criminal/financial/religious/mythological/sexual-violence allegations and amounts/dates, no factual/country-law updates or gambling/travel/legal recommendations. Keep তুরস্কের মরিয়ম,গ্যান্টিং হাইল্যান্ড,মাজেদ বিন আবদুল্লাহ...,দ্রৌপদী,নির্মলেন্দু গুণ and all other names; no factual verification or attribution substitution. Preserve intake0–3andbio/email11–12, author variants হার্দিক/হাউজি/দুয়েকজন/ফিলিপিন্স/কাহিনী and reported customs. Empty originalURL, fresh exact-title/byline/date query returned no results;5Octshare/6Octcaption not independent primary date certification.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T12:15:53.122Z"
+      }
+    },
+    {
+      "number": 385,
+      "slug": "2019-09-29-tajiya-michhile-pddln-2",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T12:18:31.098817+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T12:18:30.938352+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "05baad50a647313003875cc273b737269b5695336d15fcb258a1286dbf7ac72f",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full fourteen paragraphs plus title/caption/empty heading actually read in three bounded outputs. Three narrow infinitive/genitive/case spelling corrections ওঠার,নবী (সা.)-এর,কথা বলার. Preserve all names/transliterations including religious figures and all scripture/book titles/direct quotations, doctrinal/historical/religious/war/numeric/date assertions without factual or religious adjudication. Keep older পুরাপুরি/গাজ্জালী/জ্বীন/সম্বলিত/ফেরেস্তা/কাহিনী/সহীফা variants, paragraph10one-sentence and all intake0–3/bio/email12–13. Preserve rhetorical/awkward সমর্থিত বা প্রত্যায়িত ছাড়া information clause rather than reword for style or meaning. OriginalURL absent, fresh exact-title/byline query no results;28Septshare/29Septcaption not independent primary date proof.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T12:18:31.566Z"
+      }
+    },
+    {
+      "number": 386,
+      "slug": "2019-09-22-tajiya-michhile-pddln-1",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T12:18:31.838371+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T12:18:30.939315+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "2afeeae9484bb4e82e99f7879409d538c214cbeac8868c0b5375d0e595dcfc87",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full twelve stored paragraphs plus title/caption/empty heading actually read in three bounded outputs. Four narrow case/attached-emphasis corrections মহাসম্মেলনেও,নবী (সা.)-এর,মুয়াবিয়া (রা.)-ও,and remove duplicated genitive in আফফানের (রা.)-এর. Preserve all full quoted hadith/book/literary wording and names, all reported death/dates/figures/doctrinal/historical/religious claims without adjudication or factual corrections. Keep old হাজী/সাহাবী/ইয়াজীদ/আমীর/নাঙ্গা/কসুর/কাহিনী variants and all intake0–2/continuation9/bio/email10–11. SourceURL absent, fresh shared title/byline query no results;21Septshare/22Septcaption not independent primary date proof.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T12:18:32.276Z"
+      }
+    },
+    {
+      "number": 387,
+      "slug": "2019-09-15-asam-kamrup-kamakhya-2",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T12:18:32.544036+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T12:18:30.939967+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "a9b8b45fa833e36d67a1c0564f457635aa33e69d8f59a3825386c287e43679bb",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full ten paragraphs plus title/caption/empty heading actually read in two bounded outputs. Four narrow spelling corrections সংবাদে,রয়েছে,ওঠে,পরিমণ্ডলে. Preserve all quoted slogans/private/public/geographic/transliterated names and historical citizenship/legal/economic/immigration/detention assertions and numbers/dates, not current law or immigration advice. Keep ধর্ণা/হেনস্থা/অসমীয়া/অসমিয়া/গলদঘর্ম/মুল্লুক/সুপ্রিমকোর্ট and all intake0–2/bio9. SourceURL absent, fresh shared title/byline query no results;14Septshare/15Septcaption not independently verified primary date.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T12:18:33.023Z"
+      }
+    },
+    {
+      "number": 388,
+      "slug": "2019-09-08-asam-kamrup-kamakhya-1",
+      "proofreading": "reviewed-corrected",
+      "unresolved": [],
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T12:18:33.290050+00:00",
+        "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material rather than a matching attributable primary page. Retained catalog/manuscript date and publication; independent identity/date remain pending. No source URL invented."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T12:18:30.940535+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "8d655d7b0b6a8f6d83307ed3c4ddb7157c143019a3a5efd6ca5c333cbb6b4365",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Full thirteen paragraphs plus title/caption/empty heading actually read in three bounded outputs. One genitive verbal-noun spelling হওয়ার আশঙ্কায়. Preserve all folklore as author-reported folklore, historical citizenship/legal/political/economic/clinical claims, dates/figures and proper names/place variants including অহম/অসমীয়া/বাঙ্গাল/ধুবড়ী/গৌহাটি/বিলোনিয়া/সাদুল্লাহ and all quoted slogans. No factual geography/history correction or current immigration/health guidance. Keep historical অকর্ম পুরুষ metaphor and apostrophe13শ’ orthography, all intake0–3andbio/email11–12. SourceURL absent, shared exact-title/byline query no results;7Septshare/8Septcaption not independent primary online date proof.",
+          "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
+        ],
+        "recordedAt": "2026-12-12T12:18:33.783Z"
+      }
+    }
+  ],
+  "reviewStatusCounts": {
+    "reviewed-no-change": 48,
+    "reviewed-corrected": 278,
+    "needs-owner-confirmation": 61,
+    "pending": 114
+  },
+  "warnings": [
+    "Full proofreading, independent primary identity/date verification and ten provenance issues remain incomplete. Search Console and field performance not certified."
+  ],
+  "githubValidation": {
+    "runId": 48973624689,
+    "conclusion": "success",
+    "headSha": "9b357b92488c2aca0f5c0bfd72286799c7ef6949",
+    "status": "completed"
+  }
+}
