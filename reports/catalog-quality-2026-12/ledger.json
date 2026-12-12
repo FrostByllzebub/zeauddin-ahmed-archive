@@ -27818,17 +27818,157 @@
       "paragraphCount": 14,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "8bc5d3f6d4749a14c8929d7fde54430f4fad176afcb047fc6f94c07fffe39a2a"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "6346fce0a2764fa9a4454ab2219c7eda37c2e38e182118b951f599c97fe07cfa"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "ab0dc2a54e122a875f9c868fd75b026c4e5f16537d1c737141d3a41be8f3487b"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "af2ca1f6644aac1c82e9662d061641ac2ae0ed6512f8d73b69cdb90ed94b6bd8"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "f889304edfdd1086fe95d1044dc601942ab75bfa60ad48c564f3c43ba7c37a1e"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "a0a6b4df978ce80257bf2e4b57aa4c6f990a0a1c6e753a832c39eb786249906a"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "eb0c7555f68cceb235d5b749f73b0bfe821f5131f26087894c138e2e6da494c2"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "1bd85824455dcd3e0892c0bed236be59a757f9d60658821b50e77d0b554bd01d"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "110ddfa3a6741e46021234fe39342fe035719b83cc9f19bcd5781b3a76078b97"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "79898b1bbd82528756887bbc799d8c08ade710d21f201455e3053a1c65e1bf8a"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "f202eb245270254517edb98354e90023a7725e634dbe9bf96cfea6e38eb18939"
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "sha256": "f735467b77f661babef72f05be4698415e4ce044ab2c95403fc01082358f22f4"
+        },
+        {
+          "field": "body.0.paragraphs.13",
+          "sha256": "a77aa943eef3ca26a7eef45ef62cda8732b1a204a961bcdc496b86b6b5d7eb2b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "মামলার কোন আসামী দোষী",
+          "after": "মামলার কোন আসামি দোষী",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, a truncated verb, finite/infinitive vowel or missing genitive ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "আসামী",
+          "after": "আসামি",
+          "occurrences": 3,
+          "reason": "Correct short-vowel spelling, a truncated verb, finite/infinitive vowel or missing genitive ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "আসামীর বিরুদ্ধে আনীত",
+          "after": "আসামির বিরুদ্ধে আনীত",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, a truncated verb, finite/infinitive vowel or missing genitive ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "কিছুটা দায়ী করা হয়েছ।",
+          "after": "কিছুটা দায়ী করা হয়েছে।",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, a truncated verb, finite/infinitive vowel or missing genitive ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "মানসিকতা পরিস্ফুট হয়ে উঠে",
+          "after": "মানসিকতা পরিস্ফুট হয়ে ওঠে",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, a truncated verb, finite/infinitive vowel or missing genitive ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "স্পর্শকাতরতা একটু বেশী",
+          "after": "স্পর্শকাতরতা একটু বেশি",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, a truncated verb, finite/infinitive vowel or missing genitive ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "আদালতে আসামী পক্ষের",
+          "after": "আদালতে আসামি পক্ষের",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, a truncated verb, finite/infinitive vowel or missing genitive ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "প্রতি আরও বেশী আগ্রহী",
+          "after": "প্রতি আরও বেশি আগ্রহী",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, a truncated verb, finite/infinitive vowel or missing genitive ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "অবস্থা, আসামীর স্বীকারোক্তি",
+          "after": "অবস্থা, আসামির স্বীকারোক্তি",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, a truncated verb, finite/infinitive vowel or missing genitive ending in narrow context; preserve meaning, names, quotations and factual claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T07:58:34.862619+00:00",
+        "notes": "Original URL empty. Fresh exact-title/author search did not recover matching newspaper source. Internal manuscript and historical Facebook notes are not new independent publisher evidence; identity/date pending and primary date unchanged."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T07:58:35.412Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "6346fce0a2764fa9a4454ab2219c7eda37c2e38e182118b951f599c97fe07cfa",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all fourteen stored paragraphs, title, caption and headings in five bounded outputs. Nine narrow rules / eleven occurrences: seven আসামি forms, two বেশি, truncated হয়েছে and finite present ওঠে. Preserve all names/prefix variants, quoted judicial terminology, all legal/medical/historical/religious/social assertions, numeric claims and dates; no factual adjudication or endorsement. Preserve source paragraph8-to9 split sentence and original caption/bio/contact, older চাকুরী. No ambiguous new wording introduced. Original source URL absent; fresh title/author query unrelated, historical note and supplied caption alone not new independent identity/date proof."
+        ]
       }
     },
     {
@@ -27840,17 +27980,139 @@
       "paragraphCount": 13,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "66ea5bb9281fd277d95d366526ee0b148302fa3814ded9f8e8e10d3cda383fb1"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "1f8e4fcb40aca93e606bf5421b5695c7ae16a27330e579fd76e6e48ad942bedc"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "385de73112222c70541e1b3d726aeefb298b21872765a71d6beb16692b3f9593"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "7b14f33dff90e79dd8dc651ba92ba5e2d0cdea67bae7f4ab31fd6c502cbaffdd"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "fd31499ff37607cc7c4bd67061f423cc1155928047a6a229b2ae5ed7886b8d9a"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "eb83af556aab4fdef45353be16aedcc7209bb7b73df976540e27926497aef657"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "3881fc88b3e6919edbdc1e829460286d63538bafb659478d6dc4b39c7acc675b"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "afece061b16f3363d66c10401c98d2fdc75221be8eef21c2b097df0866a39deb"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "37fd8ed747b722215840a73b8149eca97c1caf495b3748066eb75ffa2693c1a2"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "f202eb245270254517edb98354e90023a7725e634dbe9bf96cfea6e38eb18939"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "f735467b77f661babef72f05be4698415e4ce044ab2c95403fc01082358f22f4"
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "sha256": "a77aa943eef3ca26a7eef45ef62cda8732b1a204a961bcdc496b86b6b5d7eb2b"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বাসে উঠার জন্য সবাই",
+          "after": "বাসে ওঠার জন্য সবাই",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, a truncated verb, finite/infinitive vowel or missing genitive ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "তাদের দাবী অন্যায্য নয়",
+          "after": "তাদের দাবি অন্যায্য নয়",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, a truncated verb, finite/infinitive vowel or missing genitive ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "দেশ ভারতে বেশী দামে",
+          "after": "দেশ ভারতে বেশি দামে",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, a truncated verb, finite/infinitive vowel or missing genitive ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "কর ফাঁকি বেশী বলেই",
+          "after": "কর ফাঁকি বেশি বলেই",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, a truncated verb, finite/infinitive vowel or missing genitive ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "শুল্ক কমালে সরকারে রাজস্ব",
+          "after": "শুল্ক কমালে সরকারের রাজস্ব",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, a truncated verb, finite/infinitive vowel or missing genitive ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "১৫ টাকা বৃদ্ধি অনেক বেশী",
+          "after": "১৫ টাকা বৃদ্ধি অনেক বেশি",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, a truncated verb, finite/infinitive vowel or missing genitive ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "দর খুব বেশী বাড়ার",
+          "after": "দর খুব বেশি বাড়ার",
+          "occurrences": 1,
+          "reason": "Correct short-vowel spelling, a truncated verb, finite/infinitive vowel or missing genitive ending in narrow context; preserve meaning, names, quotations and factual claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T07:58:34.862619+00:00",
+        "notes": "Original URL empty. Fresh exact-title/author search did not recover matching newspaper source. Internal manuscript and historical Facebook notes are not new independent publisher evidence; identity/date pending and primary date unchanged."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T07:58:35.977Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "1f8e4fcb40aca93e606bf5421b5695c7ae16a27330e579fd76e6e48ad942bedc",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all thirteen stored paragraphs, title, caption and headings in five bounded outputs. Seven narrow corrections: infinitive ওঠার, দাবি, four বেশি, genitive সরকারের. Preserve converb উঠেও, প্রতিবেশী unaffected by context-specific বেশি rule, quoted labels, older স্ট্যাণ্ড উছিলা আণ্ডার চাকুরী, all personal/place names and all fuel/economic/policy/historical assertions, dates, amounts, percentages, arithmetic and numerical claims without factual correction. Preserve paragraph6-to7 split organization name and supplied publication caption/trailing bio/contact. Original URL absent; fresh exact-title/author search returned no results; internal/historical metadata alone not fresh publisher identity/date proof."
+        ]
       }
     },
     {
