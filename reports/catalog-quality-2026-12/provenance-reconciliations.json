@@ -1331,6 +1331,33 @@
         },
         "reviewedAt": "2026-12-12T10:41:04.744912+00:00"
       }
+    },
+    "2020-08-17-khal-o-jlabddhtar-rajniti": {
+      "before": {
+        "authorNote": "Facebook public post timestamp is ১৬ আগস্ট ২০২০; the author explains that the দৈনিক সংবাদ উপসম্পাদকীয় could not be printed on Sunday for a special reason and was published on Monday, ১৭ আগস্ট ২০২০. Sangbad Online confirms the matching title, author, article body, and publisher date ১৬ August ২০২০ at https://sangbad.net.bd/opinion/sub-editorial/10490/. The catalog retains ১৭ August as the print-column date convention.",
+        "publishedAt": "2020-08-17",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": "https://sangbad.net.bd/opinion/sub-editorial/10490/"
+      },
+      "after": {
+        "authorNote": "Historical intake records a Facebook post on16August2020 explaining that the সংবাদ column was printed on Monday17August2020 instead of Sunday, and an earlier matching online publisher page reportedly dated16August2020. The catalog retained17August under a print-column convention. Fresh audit retrieval on12December2026 returns a generic Sangbad opinion index canonical https://sangbad.net/opinion/, not the article. The earlier online-date claim is not independently reverified here; owner confirmation of online16August and printed17August is pending. No current date or sourceURL was silently changed; original intake note remains in the guarded reconciliation history."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-12T11:04:37.038819+00:00",
+          "url": "https://sangbad.net.bd/opinion/sub-editorial/10490/",
+          "resolvedUrl": "https://sangbad.net/opinion/sub-editorial/10490/",
+          "httpStatus": 200,
+          "canonical": [
+            "https://sangbad.net/opinion/"
+          ],
+          "matchingTitlePresent": false,
+          "notes": "Fresh direct and web publisher page is generic opinion index, not matching title/body. Exact-title/byline search unrelated. Historical intake says online16August2020 and print17August2020; catalog retained latter. Owner confirmation requested separately, no date silently changed."
+        },
+        "reviewedAt": "2026-12-12T11:05:17.837307+00:00"
+      }
     }
   }
 }

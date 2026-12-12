@@ -9165,5 +9165,143 @@
       "occurrences": 1,
       "reason": "Restore final vowel in verified public institution name and correct locative/finite vowel only; preserve uncertain agricultural phrase and all historical claims."
     }
+  ],
+  "2020-08-23-krona-bhyaksin-abiskar": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "প্রশ্ন উঠায় পুতিন",
+      "after": "প্রশ্ন ওঠায় পুতিন",
+      "occurrences": 1,
+      "reason": "Correct verb-noun ওঠায় and missing object consonant অর্ধেককে only; preserve historical clinical/trial claims, names and all quantities."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "বাকি অর্ধেকে দেওয়া",
+      "after": "বাকি অর্ধেককে দেওয়া",
+      "occurrences": 1,
+      "reason": "Correct verb-noun ওঠায় and missing object consonant অর্ধেককে only; preserve historical clinical/trial claims, names and all quantities."
+    }
+  ],
+  "2020-08-17-khal-o-jlabddhtar-rajniti": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "খালের রক্ষণাবেক্ষণে দায়িত্বে অবহেলার",
+      "after": "খালের রক্ষণাবেক্ষণের দায়িত্বে অবহেলার",
+      "occurrences": 1,
+      "reason": "Correct genitive/locative vowel, রিকশা spelling and converb তুলে only; preserve uncertain ঔৎসুক্য wording, owner names and historical claims."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "ঢাকা বিশ্ববিদ্যালয়ের পড়ার জন্য",
+      "after": "ঢাকা বিশ্ববিদ্যালয়ে পড়ার জন্য",
+      "occurrences": 1,
+      "reason": "Correct genitive/locative vowel, রিকশা spelling and converb তুলে only; preserve uncertain ঔৎসুক্য wording, owner names and historical claims."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "যাত্রী রিক্সা থেকে",
+      "after": "যাত্রী রিকশা থেকে",
+      "occurrences": 1,
+      "reason": "Correct genitive/locative vowel, রিকশা spelling and converb তুলে only; preserve uncertain ঔৎসুক্য wording, owner names and historical claims."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "মোবাইলে ছবি তোলে তা ফেসবুকে",
+      "after": "মোবাইলে ছবি তুলে তা ফেসবুকে",
+      "occurrences": 1,
+      "reason": "Correct genitive/locative vowel, রিকশা spelling and converb তুলে only; preserve uncertain ঔৎসুক্য wording, owner names and historical claims."
+    }
+  ],
+  "2020-08-09-pshu-prem-o-manbikta": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "একটি যুবকটিকে যতবার",
+      "after": "একজন যুবককে যতবার",
+      "occurrences": 1,
+      "reason": "Correct person classifier and duplicated definite marker; retain same single young man, narrative and all claims."
+    }
+  ],
+  "2020-07-26-kronar-bhyaksin": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "যৌবনের আগুন জ্বলে উঠে",
+      "after": "যৌবনের আগুন জ্বলে ওঠে",
+      "occurrences": 1,
+      "reason": "Correct finite ওঠে/ওঠেন only; preserve historical religious/clinical assertions, proper names and all quotes/figures."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "চেঁচিয়ে উঠেন",
+      "after": "চেঁচিয়ে ওঠেন",
+      "occurrences": 1,
+      "reason": "Correct finite ওঠে/ওঠেন only; preserve historical religious/clinical assertions, proper names and all quotes/figures."
+    }
+  ],
+  "2020-07-19-shaheder-kishori-meyeo-bibrt": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "চিকিৎসা দিতে রাজী",
+      "after": "চিকিৎসা দিতে রাজি",
+      "occurrences": 1,
+      "reason": "Correct short vowel রাজি, converb তুলে and missing nominal/genitive endings সাংবাদিকতা/সরকারের; preserve reported allegations, names and figures."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "তার সাথে ছবি তোলে তৃপ্তির",
+      "after": "তার সাথে ছবি তুলে তৃপ্তির",
+      "occurrences": 1,
+      "reason": "Correct short vowel রাজি, converb তুলে and missing nominal/genitive endings সাংবাদিকতা/সরকারের; preserve reported allegations, names and figures."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "সাংবাদিক একটি সম্মানজনক পেশা",
+      "after": "সাংবাদিকতা একটি সম্মানজনক পেশা",
+      "occurrences": 1,
+      "reason": "Correct short vowel রাজি, converb তুলে and missing nominal/genitive endings সাংবাদিকতা/সরকারের; preserve reported allegations, names and figures."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "বিপক্ষ দলের সরকারে আমলে",
+      "after": "বিপক্ষ দলের সরকারের আমলে",
+      "occurrences": 1,
+      "reason": "Correct short vowel রাজি, converb তুলে and missing nominal/genitive endings সাংবাদিকতা/সরকারের; preserve reported allegations, names and figures."
+    }
+  ],
+  "2020-07-12-takay-bagher-dudh-mele": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "লোকগুলোর সাক্ষী দেওয়া",
+      "after": "লোকগুলোর সাক্ষ্য দেওয়া",
+      "occurrences": 1,
+      "reason": "Correct সাক্ষ্য noun, দেরি spelling, converb তুলে and missing genitive নেয়ার only; preserve names, dialect quotations and all reported allegations/figures."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "একটু দেরীতে গেলে",
+      "after": "একটু দেরিতে গেলে",
+      "occurrences": 1,
+      "reason": "Correct সাক্ষ্য noun, দেরি spelling, converb তুলে and missing genitive নেয়ার only; preserve names, dialect quotations and all reported allegations/figures."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "নেতাদের সাথে ছবি তোলে তা",
+      "after": "নেতাদের সাথে ছবি তুলে তা",
+      "occurrences": 1,
+      "reason": "Correct সাক্ষ্য noun, দেরি spelling, converb তুলে and missing genitive নেয়ার only; preserve names, dialect quotations and all reported allegations/figures."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "ব্যবস্থা নেয়া সুপারিশ",
+      "after": "ব্যবস্থা নেয়ার সুপারিশ",
+      "occurrences": 1,
+      "reason": "Correct সাক্ষ্য noun, দেরি spelling, converb তুলে and missing genitive নেয়ার only; preserve names, dialect quotations and all reported allegations/figures."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "প্রার্থীদের ছবি তোলে ভিডিও",
+      "after": "প্রার্থীদের ছবি তুলে ভিডিও",
+      "occurrences": 1,
+      "reason": "Correct সাক্ষ্য noun, দেরি spelling, converb তুলে and missing genitive নেয়ার only; preserve names, dialect quotations and all reported allegations/figures."
+    }
   ]
 }
