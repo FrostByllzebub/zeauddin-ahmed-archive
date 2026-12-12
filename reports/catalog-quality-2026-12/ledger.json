@@ -1098,8 +1098,8 @@
       "url": "https://zeauddinahmed.com/articles/2026-10-04-mrityu-niye-ullasher-amanobik-shongskriti",
       "baselineTextSha256": "5741fe7359df6f920f75037d079dc0392315c1981e233721999685399ce0aaf4",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-no-change",
       "seo": "verified",
@@ -1167,6 +1167,27 @@
         "checkpoint": "publisher-availability-002.json",
         "outcome": "no-retained-publisher-url",
         "notes": "Current catalog originalUrl is empty. Availability cannot be tested against an identified publisher page. This is an inventory-confirmed unknown, not a claim that no publisher page exists online. Existing manuscript/social provenance retained; identity/date review remains independent."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T17:00:42.207525+00:00",
+        "checkpoint": "recovered-publisher-verification-015.json",
+        "notes": "Primary publisher headline/byline and all8 main paragraphs correspond. Manuscript/source wording differences documented without rewrite."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T17:00:42.207525+00:00",
+        "checkpoint": "recovered-publisher-verification-015.json",
+        "onlineDate": "2026-10-04",
+        "publisherDateLabel": "প্রকাশ: ৪ অক্টোবর ২০২৬, ১১:১৮ এএম",
+        "printedEditionDate": null,
+        "notes": "Fresh primary publisher visible label and NewsArticle datePublished agree."
+      },
+      "sourceAvailabilityEvidence": {
+        "checkedAt": "2026-12-12T17:00:42.207525+00:00",
+        "checkpoint": "recovered-publisher-verification-015.json",
+        "url": "https://sangbad.net/news/19510/",
+        "httpStatus": 200,
+        "outcome": "Recovered matching primary article, not category page.",
+        "scope": "Fresh direct retrieval and full paragraph correspondence. No PDF or screenshot claimed."
       }
     },
     {
