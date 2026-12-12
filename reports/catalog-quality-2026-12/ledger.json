@@ -26394,17 +26394,69 @@
       "paragraphCount": 6,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "6a19f3d9020cdb02e07185cdef696c2cc4ac9e0d899f02b3a14f7a2e3b4f3494"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "1fb481f108e72e59e7a424955104e36d7a6b1a307e172e7c82bc26d199590bd8"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e28381cb0ba4b7e70f60f6a2b17f6528769aae24b07d12e4eeede90e0efc353e"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "37f96ee480ee0342f494d905dd3170668042e427a665ac5b1d7cee688129c042"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "b0332762aa026e1c96a1e2ee9e4a1ca7ca1f7c4b37d545d954ea4a1ea68466bc"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "5364122e6262d081e92e44af7e2cd4858e60c228e7198691d6d4623d1aaa1314"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "তা কাটিয়ে উঠার জন্য",
+          "after": "তা কাটিয়ে ওঠার জন্য",
+          "occurrences": 1,
+          "reason": "Correct infinitive vowel or possessive-case ending in narrow context without changing meaning or factual claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty, exact query returned no results. Misattached Facebook note concerns separate football article and was reconciled; it supplies no date or identity proof for this record. Existing primary metadata retained, no new explicit same-article date conflict inferred."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T07:04:17.750Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "1fc5b08d8ae12197a333eab367be85141471d04250848e390319b15ba1810cec",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all six paragraphs, title, caption and headings fully in two bounded outputs. One infinitive vowel correction only. Preserve owner-confirmed colleague খসরুজ্জমান, all personal family names, quotes, numerical dates and historical medical mental-health epidemiological economic political social assertions without factual adjudication or guidance. Keep government-dictionary-attested টাকশাল, dictionary-attested নক্সা alternative, literary-attested নৈঃসঙ্গতা rather than substituting a different noun, and older ছিলো নেয়া পরতো. Wrong prior provenance note refers explicitly to the separate football article; protected reconciliation preserves frozen history and primary date/publication/URL, no fresh identity/date inference.",
+          "Spelling references: Bengali government dictionary lists টাঁকশাল/টাকশাল (https://accessibledictionary.gov.bd/bengali-to-bengali/?q=টাকশাল) and নকশা/নকসা/নক্সা (https://www.accessibledictionary.gov.bd/bengali-to-bengali/?alp=ন&page=2). Literary use of নৈঃসঙ্গতা is visible in the book description https://www.rokomari.com/book/442302; do not claim a dictionary entry for that noun. An Assamese-only Wiktionary result was rejected as Bengali evidence."
+        ]
       }
     },
     {
@@ -26416,17 +26468,86 @@
       "paragraphCount": 7,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "b5c949b4b4570121dea36240d1bd3603cb5f73ca793904359a83a469a5432483"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "303a338206641b65014ec52574589f54c8aaa6deeea773e616336b895d89d9ec"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e66797a847c760d615972e377666faba4068f37507fbd783c49b7d3f0fe8e7c8"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "ee480cd8d46b9aecee633db91cabec296fcee5ca9798bad4d9fa738e086684c4"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "e945ba1b16611f60647da61d9887b1546b633b6ee60984f84a74980389f11571"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "1d285702adaba32d100cfd2151456831cdb0a14146296e8bde5241623ddd7615"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "d449f97985bb59033f72ea508d61aba3aec083654005039ca2906ad5afaa5f45"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "অপরাজিত চ্যাম্পিয়ন হওয়ায় গৌরব",
+          "after": "অপরাজিত চ্যাম্পিয়ন হওয়ার গৌরব",
+          "occurrences": 1,
+          "reason": "Correct infinitive vowel or possessive-case ending in narrow context without changing meaning or factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "মূল পর্বে উঠা ১১ জনের",
+          "after": "মূল পর্বে ওঠা ১১ জনের",
+          "occurrences": 1,
+          "reason": "Correct infinitive vowel or possessive-case ending in narrow context without changing meaning or factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "একটি চাকরি পাওয়ায় আশায়",
+          "after": "একটি চাকরি পাওয়ার আশায়",
+          "occurrences": 1,
+          "reason": "Correct infinitive vowel or possessive-case ending in narrow context without changing meaning or factual claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty. Fresh exact-title/author searches did not recover matching primary publication. Historical note is not fresh identity/date proof."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T07:04:18.276Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "c2963505c9e399dcb1b3a1e96b6ad171d62fa6b8d5805c8a280058f464b3feb6",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all seven paragraphs, title, caption and headings fully in three bounded outputs. Three narrow possessive/infinitive vowel corrections. Preserve all player names, foreign transliteration variants, quotes, scores results statistics amounts salary claims historical political social religious and sports allegations, dates and forecasts without factual adjudication. Keep accepted older নিউজিল্যাণ্ড ছিলো কাহিনী ফিরার নস্যি and converb উঠে এসেছে. Empty source URL; exact-title/author search no matching primary publication. Historical note remains, not fresh identity/date evidence; do not infer publication date from match dates."
+        ]
       }
     },
     {

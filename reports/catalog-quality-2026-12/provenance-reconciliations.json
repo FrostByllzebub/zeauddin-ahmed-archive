@@ -949,6 +949,26 @@
           "scope": "Read complete main publisher text lines 13–25 through author bio 27–29, with title/author/date lines 1–7. Ignore repeated article rendering from line 32 onward. Matching title, author and primary online date. Preserve longer supplied six-paragraph manuscript, quotation/lyric transliterations and named people; do not import publisher copy edits or omissions. No print date inferred."
         }
       }
+    },
+    "2022-01-15-koronay-srishto-monojogoter-bichchhinnota": {
+      "before": {
+        "authorNote": "Facebook post dated ৮ জানুয়ারি ২০২২ identifies দৈনিক সংবাদ, states that the online column appeared that day and the printed column on ৯ January, and exposes the complete article text for ‘ছেলে বনাম মেয়ে খেলোয়াড়’; the body matches this archive record, but the original newspaper URL was not exposed.",
+        "publishedAt": "2022-01-15",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "The previous Facebook note was misattached: it explicitly described ছেলে বনাম মেয়ে খেলোয়াড়, online 8 January 2022 and print 9 January, which is a separate existing catalog entry. It is not evidence for this pandemic article. The mistaken note remains in frozen audit history. Fresh exact-title/author search did not recover a matching primary publication. Existing 15 January 2022 online date, সংবাদ attribution and empty original URL are retained pending independent provenance verification. No publication or print date is inferred from dates mentioned in the manuscript."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-12T07:04:17.199833+00:00",
+          "scope": "The old authorNote explicitly names ছেলে বনাম মেয়ে খেলোয়াড়, 8 January 2022 online and 9 January print. That is a different existing catalog article, not this pandemic article. Remove misattached claim from effective provenance while preserving frozen history. No fresh source proof for this article; retain existing 15 January 2022 primary date, সংবাদ attribution and empty source URL. Internal manuscript dates are not publication-date proof.",
+          "relatedSlug": "2022-01-08-chele-bnam-meye-khelowar"
+        }
+      }
     }
   }
 }

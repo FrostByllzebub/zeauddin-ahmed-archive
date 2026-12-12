@@ -6488,5 +6488,37 @@
       "occurrences": 1,
       "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
     }
+  ],
+  "2022-01-15-koronay-srishto-monojogoter-bichchhinnota": [
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "তা কাটিয়ে উঠার জন্য",
+      "after": "তা কাটিয়ে ওঠার জন্য",
+      "occurrences": 1,
+      "reason": "Correct infinitive vowel or possessive-case ending in narrow context without changing meaning or factual claims."
+    }
+  ],
+  "2022-01-08-chele-bnam-meye-khelowar": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "অপরাজিত চ্যাম্পিয়ন হওয়ায় গৌরব",
+      "after": "অপরাজিত চ্যাম্পিয়ন হওয়ার গৌরব",
+      "occurrences": 1,
+      "reason": "Correct infinitive vowel or possessive-case ending in narrow context without changing meaning or factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "মূল পর্বে উঠা ১১ জনের",
+      "after": "মূল পর্বে ওঠা ১১ জনের",
+      "occurrences": 1,
+      "reason": "Correct infinitive vowel or possessive-case ending in narrow context without changing meaning or factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "একটি চাকরি পাওয়ায় আশায়",
+      "after": "একটি চাকরি পাওয়ার আশায়",
+      "occurrences": 1,
+      "reason": "Correct infinitive vowel or possessive-case ending in narrow context without changing meaning or factual claims."
+    }
   ]
 }
