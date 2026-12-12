@@ -10151,5 +10151,164 @@
       "occurrences": 1,
       "reason": "Correct unambiguous case/verb spelling, missing vowel or duplicated possessive/attached emphasis only; preserve quoted wording, proper-name identity and historical assertions."
     }
+  ],
+  "2019-09-01-bhusbrg-khyat-kashmir-2": [
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "সাম্রাজ্যবাদ আমেরিকাকে ছাড়তে",
+      "after": "সাম্রাজ্যবাদী আমেরিকাকে ছাড়তে",
+      "occurrences": 1,
+      "reason": "Correct missing adjective vowel and extra nominal syllable only; preserve rhetoric, political assertions, proper names and all figures."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "রামরাজত্ব প্রতিষ্ঠাতায় বদ্ধপরিকর",
+      "after": "রামরাজত্ব প্রতিষ্ঠায় বদ্ধপরিকর",
+      "occurrences": 1,
+      "reason": "Correct missing adjective vowel and extra nominal syllable only; preserve rhetoric, political assertions, proper names and all figures."
+    }
+  ],
+  "2019-08-25-bhusbrg-khyat-kashmir-1": [
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "এই তিনটি রাজ্যে ছিল ভারতবেষ্টিত",
+      "after": "এই তিনটি রাজ্য ছিল ভারতবেষ্টিত",
+      "occurrences": 1,
+      "reason": "Correct unambiguous subject/locative ending only; preserve named entities, historical assertions and all dates/figures."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "ব্রিটিশদের কাছে থেকে",
+      "after": "ব্রিটিশদের কাছ থেকে",
+      "occurrences": 1,
+      "reason": "Correct unambiguous subject/locative ending only; preserve named entities, historical assertions and all dates/figures."
+    }
+  ],
+  "2019-08-18-atngke-achhi": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "দৈনিক সংবাদের প্রকাশিত",
+      "after": "দৈনিক সংবাদে প্রকাশিত",
+      "occurrences": 1,
+      "reason": "Correct narrow vowel/case/finite spelling only; preserve all historical clinical/political claims and quoted wording."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "জায়গাটি ফুলে উঠে,",
+      "after": "জায়গাটি ফুলে ওঠে,",
+      "occurrences": 1,
+      "reason": "Correct narrow vowel/case/finite spelling only; preserve all historical clinical/political claims and quoted wording."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "চাষের সুপারিশ করা হয়েছ;",
+      "after": "চাষের সুপারিশ করা হয়েছে;",
+      "occurrences": 1,
+      "reason": "Correct narrow vowel/case/finite spelling only; preserve all historical clinical/political claims and quoted wording."
+    },
+    {
+      "field": "body.0.paragraphs.11",
+      "before": "অন্ধকার পরিবেশ থাকতে",
+      "after": "অন্ধকার পরিবেশে থাকতে",
+      "occurrences": 1,
+      "reason": "Correct narrow vowel/case/finite spelling only; preserve all historical clinical/political claims and quoted wording."
+    },
+    {
+      "field": "body.0.paragraphs.11",
+      "before": "পানি নাগাল পেয়ে",
+      "after": "পানির নাগাল পেয়ে",
+      "occurrences": 1,
+      "reason": "Correct narrow vowel/case/finite spelling only; preserve all historical clinical/political claims and quoted wording."
+    },
+    {
+      "field": "body.0.paragraphs.12",
+      "before": "যত উপকারিতারই থাকুক",
+      "after": "যত উপকারিতাই থাকুক",
+      "occurrences": 1,
+      "reason": "Correct narrow vowel/case/finite spelling only; preserve all historical clinical/political claims and quoted wording."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "তাও এক পোলাও খাদ্য তুলে দেন",
+      "after": "তাও এক পলা খাদ্য তুলে দেন",
+      "occurrences": 1,
+      "reason": "Owner explicitly confirmed এক পলা in annotation9e4f6138-587f-4fbe-a8fe-42999cbd2322; correct serving-word typo only."
+    }
+  ],
+  "2019-07-23-srkarer-jbabdihita": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "টুকরো টুকরো করে হত্যার করার",
+      "after": "টুকরো টুকরো করে হত্যা করার",
+      "occurrences": 1,
+      "reason": "Correct narrow case/verb/vowel/compound spelling or question punctuation only; preserve quoted words, proper names and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "তারা আরেকটি রাষ্ট্র’।",
+      "after": "তারা আরেকটি রাষ্ট্র?’",
+      "occurrences": 1,
+      "reason": "Correct narrow case/verb/vowel/compound spelling or question punctuation only; preserve quoted words, proper names and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "কমিটি জানতে চেয়েছ।",
+      "after": "কমিটি জানতে চেয়েছে।",
+      "occurrences": 1,
+      "reason": "Correct narrow case/verb/vowel/compound spelling or question punctuation only; preserve quoted words, proper names and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "সরকার জিরো টলারেন্সে নীতি",
+      "after": "সরকার জিরো টলারেন্স নীতি",
+      "occurrences": 1,
+      "reason": "Correct narrow case/verb/vowel/compound spelling or question punctuation only; preserve quoted words, proper names and historical assertions."
+    }
+  ],
+  "2019-08-04-gune-ny-mane-alada": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "তৎপর হয়ে উঠেন;",
+      "after": "তৎপর হয়ে ওঠেন;",
+      "occurrences": 1,
+      "reason": "Correct narrow case/verb/vowel/compound spelling or question punctuation only; preserve quoted words, proper names and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "আরও অসহনীয় হয়ে উঠে।",
+      "after": "আরও অসহনীয় হয়ে ওঠে।",
+      "occurrences": 1,
+      "reason": "Correct narrow case/verb/vowel/compound spelling or question punctuation only; preserve quoted words, proper names and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "মূলে রয়েছে প্রয়োজন অতিরিক্ত মানুষ।",
+      "after": "মূলে রয়েছে প্রয়োজনাতিরিক্ত মানুষ।",
+      "occurrences": 1,
+      "reason": "Correct narrow case/verb/vowel/compound spelling or question punctuation only; preserve quoted words, proper names and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "অভিবাসন দীর্ঘায়িত",
+      "after": "অভিভাষণ দীর্ঘায়িত",
+      "occurrences": 1,
+      "reason": "Owner explicitly confirmed অভিভাষণ in reply to clarification; preserve the rest of the sentence."
+    }
+  ],
+  "2019-07-28-priya-sahar-hyandshek": [
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "দৈনিক সংবাদের প্রকাশিত",
+      "after": "দৈনিক সংবাদে প্রকাশিত",
+      "occurrences": 1,
+      "reason": "Correct narrow case/verb/vowel/compound spelling or question punctuation only; preserve quoted words, proper names and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "ফেসবুকে সরব হয়ে উঠেন।",
+      "after": "ফেসবুকে সরব হয়ে ওঠেন।",
+      "occurrences": 1,
+      "reason": "Correct narrow case/verb/vowel/compound spelling or question punctuation only; preserve quoted words, proper names and historical assertions."
+    }
   ]
 }
