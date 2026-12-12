@@ -1,0 +1,35 @@
+{
+  "createdAt": "2026-12-12T18:33:07.609249+00:00",
+  "number": 52,
+  "scope": "Alternative historical publisher URL structures; no title-only match promoted.",
+  "results": [
+    {
+      "url": "https://sangbad.net.bd/opinion/post-editorial/176232/",
+      "status": 200,
+      "finalUrl": "https://sangbad.net/opinion/post-editorial/176232/",
+      "title": "মতামত | সংবাদ",
+      "expectedTitlePresent": false,
+      "bytes": 64099,
+      "htmlSha256": "15ef0f9fa3e958baeb9880148ef6ade09193c3230e99ae94c3f95eb09742e2f3"
+    },
+    {
+      "url": "https://sangbad.net/opinion/post-editorial/176232/",
+      "status": 200,
+      "finalUrl": "https://sangbad.net/opinion/post-editorial/176232/",
+      "title": "মতামত | সংবাদ",
+      "expectedTitlePresent": false,
+      "bytes": 64099,
+      "htmlSha256": "67b070a1e939c21fd041242a6c412410e1b31d55a53ca8c5afeb5cdf54db5237"
+    },
+    {
+      "url": "https://www.sangbad.net.bd/opinion/post-editorial/176232/",
+      "status": 200,
+      "finalUrl": "https://sangbad.net/opinion/post-editorial/176232/",
+      "title": "মতামত | সংবাদ",
+      "expectedTitlePresent": false,
+      "bytes": 64099,
+      "htmlSha256": "15ef0f9fa3e958baeb9880148ef6ade09193c3230e99ae94c3f95eb09742e2f3"
+    }
+  ],
+  "conclusion": "All three alias forms serve generic opinion category; no article text/title. Retain primary original URL; do not promote these aliases or HTTP200 as source verification."
+}
