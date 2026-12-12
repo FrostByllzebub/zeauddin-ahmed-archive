@@ -11649,5 +11649,122 @@
       "occurrences": 1,
       "reason": "Correct first-person verb vowel to match narrator আমি; preserve original narrative."
     }
+  ],
+  "2018-01-01-medhar-chakuri": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "সেগুলোর কমানোর সুযোগ খুবই কম",
+      "after": "সেগুলো কমানোর সুযোগ খুবই কম",
+      "occurrences": 1,
+      "reason": "Remove erroneous possessive suffix from direct object only; preserve original claim."
+    }
+  ],
+  "2018-01-01-ye-deshe-amuslim-bhotar-ny": [
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "এদেশের সংস্কৃতি সঙ্গে",
+      "after": "এদেশের সংস্কৃতির সঙ্গে",
+      "occurrences": 1,
+      "reason": "Correct missing or erroneous case suffix only; preserve historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "মালদ্বীপের ভাষার ব্যবহৃত লিপি",
+      "after": "মালদ্বীপের ভাষায় ব্যবহৃত লিপি",
+      "occurrences": 1,
+      "reason": "Correct missing or erroneous case suffix only; preserve historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.11",
+      "before": "সুপ্রিম কোর্ট নির্দেশে দিয়েছে।",
+      "after": "সুপ্রিম কোর্ট নির্দেশ দিয়েছে।",
+      "occurrences": 1,
+      "reason": "Correct missing or erroneous case suffix only; preserve historical assertions."
+    }
+  ],
+  "2018-01-01-lasher-jimmi-nishiddh": [
+    {
+      "field": "body.0.paragraphs.10",
+      "before": "ব্যবসায়িক প্রতিষ্ঠান অভিধায় অবহিত করা",
+      "after": "ব্যবসায়িক প্রতিষ্ঠান অভিধায় অভিহিত করা",
+      "occurrences": 1,
+      "reason": "Correct word spelling or finite/infinitive verb vowel only; preserve original historical narrative."
+    },
+    {
+      "field": "body.0.paragraphs.11",
+      "before": "অনিয়ম, অনাচার কখনো ভেসে উঠে না",
+      "after": "অনিয়ম, অনাচার কখনো ভেসে ওঠে না",
+      "occurrences": 1,
+      "reason": "Correct word spelling or finite/infinitive verb vowel only; preserve original historical narrative."
+    },
+    {
+      "field": "body.0.paragraphs.14",
+      "before": "বিরাট এলাকাব্যাপী গড়ে উঠা নতুন",
+      "after": "বিরাট এলাকাব্যাপী গড়ে ওঠা নতুন",
+      "occurrences": 1,
+      "reason": "Correct word spelling or finite/infinitive verb vowel only; preserve original historical narrative."
+    }
+  ],
+  "2018-01-01-shirchchhede-jllader-abhab": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "শিরশ্ছেদ দেখার আনন্দ",
+      "after": "শিরচ্ছেদ দেখার আনন্দ",
+      "occurrences": 1,
+      "reason": "Correct erroneous consonant cluster in শিরচ্ছেদ only; preserve narrative."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "শিরশ্ছেদের সময় দর্শকরা",
+      "after": "শিরচ্ছেদের সময় দর্শকরা",
+      "occurrences": 1,
+      "reason": "Correct erroneous consonant cluster in শিরচ্ছেদ only; preserve narrative."
+    },
+    {
+      "field": "body.0.paragraphs.11",
+      "before": "বর্তমানে দুর্নীতি দমন নামে",
+      "after": "বর্তমানে দুর্নীতি দমনের নামে",
+      "occurrences": 1,
+      "reason": "Restore missing possessive suffix only; preserve original allegation."
+    }
+  ],
+  "2017-12-31-nobel-puroshkar": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "আলফ্রেড নোবেল শঙ্কিত হয়ে উঠেন।",
+      "after": "আলফ্রেড নোবেল শঙ্কিত হয়ে ওঠেন।",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel only; preserve historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "দেওয়া হলে বিতর্কের ঝড় উঠে।",
+      "after": "দেওয়া হলে বিতর্কের ঝড় ওঠে।",
+      "occurrences": 1,
+      "reason": "Correct finite verb vowel only; preserve historical assertions."
+    }
+  ],
+  "2017-12-24-attohonone-bangali": [
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "বাংলাদেশি অভিবাসীরা এমনিতেই উদ্বিগ্নের মধ্যে",
+      "after": "বাংলাদেশি অভিবাসীরা এমনিতেই উদ্বেগের মধ্যে",
+      "occurrences": 1,
+      "reason": "Correct noun form or missing case suffix only; preserve original historical assertion."
+    },
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "যারা মুসলমান পোশাক-পরিচ্ছদ দেখলেই",
+      "after": "যারা মুসলমানের পোশাক-পরিচ্ছদ দেখলেই",
+      "occurrences": 1,
+      "reason": "Correct noun form or missing case suffix only; preserve original historical assertion."
+    },
+    {
+      "field": "body.0.paragraphs.12",
+      "before": "আকায়েদের ঘটনা অবহিত হয়েই",
+      "after": "আকায়েদের ঘটনায় অবহিত হয়েই",
+      "occurrences": 1,
+      "reason": "Correct noun form or missing case suffix only; preserve original historical assertion."
+    }
   ]
 }
