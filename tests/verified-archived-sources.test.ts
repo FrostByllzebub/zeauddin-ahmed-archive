@@ -6,11 +6,12 @@ import {applyCatalogCleanup} from '../lib/catalog-cleanup';
 import {applyCatalogProvenance} from '../lib/catalog-provenance';
 import {applyRecoveredPublisherSource} from '../lib/recovered-publisher-sources';
 import {exactPublicationDate} from '../lib/publication-dates';
+import {applyRecoveredPublicationDate} from '../lib/recovered-publication-dates';
 import {applyVerifiedArchivedSource, articleSourceLink} from '../lib/verified-archived-sources';
 import verified from '../reports/catalog-quality-2026-12/verified-archived-source-links.json' with {type: 'json'};
 
 test('verified replay links preserve every field except source URLs and preserve frozen intake', () => {
-  assert.equal(verified.entries.length, 17);
+  assert.equal(verified.entries.length, 46);
   for (const entry of verified.entries) {
     const frozen = catalogSourceRecords.find(a => a.slug === entry.slug)!;
     const snapshot = structuredClone(frozen);
@@ -18,7 +19,7 @@ test('verified replay links preserve every field except source URLs and preserve
     const actual = applyVerifiedArchivedSource(base);
     assert.deepEqual(Object.keys(entry.after).sort(), ['displayOriginalUrl', 'originalUrl']);
     assert.deepEqual(actual, {...base, ...entry.after});
-    assert.deepEqual(articles.find(a => a.slug === entry.slug), actual);
+    assert.deepEqual(articles.find(a => a.slug === entry.slug), applyRecoveredPublicationDate(actual));
     assert.deepEqual(frozen, snapshot);
     if (base.originalUrl) assert.equal(actual.originalUrl, base.originalUrl);
     const report = JSON.parse(fs.readFileSync('reports/catalog-quality-2026-12/' + entry.evidence.checkpoint, 'utf8'));

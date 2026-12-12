@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {articles, catalogSourceRecords} from '../lib/articles';
 import {applyRecoveredPublicationDate} from '../lib/recovered-publication-dates';
 import {exactPublicationDate} from '../lib/publication-dates';
+import {applyVerifiedArchivedSource} from '../lib/verified-archived-sources';
 
 const cases = [
   {slug: '2018-01-01-kmiuniti-pulishing', date: '2018-01-21', label: '২১ জানুয়ারি ২০১৮'},
@@ -15,7 +16,7 @@ test('primary publisher day preserves manuscript and URL: ' + slug, () => {
   const frozen = structuredClone(source);
   const actual = applyRecoveredPublicationDate(source);
   assert.deepEqual(actual, {...source, publishedAt: date, publishedDateLabel: label});
-  assert.deepEqual(articles.find(a => a.slug === slug), actual);
+  assert.deepEqual(articles.find(a => a.slug === slug), applyRecoveredPublicationDate(applyVerifiedArchivedSource(source)));
   assert.deepEqual(source, frozen);
   assert.equal(exactPublicationDate(source), undefined);
   assert.equal(exactPublicationDate(actual), date);
