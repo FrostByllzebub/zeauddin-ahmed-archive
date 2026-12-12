@@ -1,0 +1,114 @@
+{
+  "version": 202,
+  "tests": {
+    "passed": 65,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2022-03-19-dhormiyo-mulyobod-o-noitikotar-songe-dhorshoner-shomporko-ki": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "এই ব্যভিচার বাদশাহ-সম্রাট",
+        "after": "এই ব্যভিচারী বাদশাহ-সম্রাট",
+        "occurrences": 1,
+        "reason": "Correct missing suffix/vowel or finite/infinitive spelling in narrow context without changing meaning."
+      }
+    ],
+    "2022-03-12-sorok-mohasoroke-durghotnar-mohamari": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "অনেকই স্ত্রী ও সন্তানদের",
+        "after": "অনেকেই স্ত্রী ও সন্তানদের",
+        "occurrences": 1,
+        "reason": "Correct missing suffix/vowel or finite/infinitive spelling in narrow context without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "দুর্ঘটনাসংশ্লিষ্ট মামলাগুলোর দ্রুত নিষ্পন্ন",
+        "after": "দুর্ঘটনাসংশ্লিষ্ট মামলাগুলো দ্রুত নিষ্পন্ন",
+        "occurrences": 1,
+        "reason": "Correct missing suffix/vowel or finite/infinitive spelling in narrow context without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "হত্যা করার উদ্দেশ্য বেপরোয়া",
+        "after": "হত্যা করার উদ্দেশ্যে বেপরোয়া",
+        "occurrences": 1,
+        "reason": "Correct missing suffix/vowel or finite/infinitive spelling in narrow context without changing meaning."
+      }
+    ],
+    "2022-03-05-kotha-diyeo-keu-pashe-nei": [
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "অস্থির হয়ে উঠেন",
+        "after": "অস্থির হয়ে ওঠেন",
+        "occurrences": 1,
+        "reason": "Correct missing suffix/vowel or finite/infinitive spelling in narrow context without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.2",
+        "before": "১৯৪৯ সনে গড়ে উঠা",
+        "after": "১৯৪৯ সনে গড়ে ওঠা",
+        "occurrences": 1,
+        "reason": "Correct missing suffix/vowel or finite/infinitive spelling in narrow context without changing meaning."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "এই মর্মেও হুঁশিয়ার উচ্চারণ",
+        "after": "এই মর্মেও হুঁশিয়ারি উচ্চারণ",
+        "occurrences": 1,
+        "reason": "Correct missing suffix/vowel or finite/infinitive spelling in narrow context without changing meaning."
+      }
+    ]
+  },
+  "correctedOccurrences": 7,
+  "verifiedFullLiveParagraphs": 6,
+  "liveSeoEvidence": "live-checkpoint-202.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 208,
+    "corrected": 164,
+    "reviewedParagraphs": 1768,
+    "remaining": 292,
+    "tracks": {
+      "identity": {
+        "verified": 90,
+        "remaining": 410
+      },
+      "datesAndProvenance": {
+        "verified": 89,
+        "remaining": 411
+      },
+      "sourceAvailability": {
+        "verified": 185,
+        "remaining": 315
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 2,
+    "complete": false
+  },
+  "sourceCommit": "a94c63aa6a9cfaf3b0ff1a6f8255135676862142",
+  "githubCommit": "419e8d4c525a1ab1175edb38575792e5f083698c",
+  "deploymentId": "appgdep_6b1c2fa7a8008191b2b008ec4a27395b",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "03aec1e65623dd75ee136dc1d525de90a884b240c4e49e98859ca52a4eb3d821",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T06:28:03.247534+00:00",
+  "githubValidation": {
+    "runId": 48833922942,
+    "conclusion": "success"
+  },
+  "smoke": "All500 routes/images revision security headers search feed private endpoint denial passed. Seven guarded spelling/suffix corrections verified in six complete live paragraphs; originals absent; boundary whitespace trimmed only.",
+  "validationHistory": "Build65 tests passed terminal0. Deployment tool response lost in transport failure. Reconciled exact saved version and existing deployment; succeeded, no repeat publication. GitHub exact code head CI success. Live SEO500 zero failures sitemap complete; exact source/live revision and all six changed paragraphs match; smoke terminal0.",
+  "provenance": "Columns243/244/245 read fully:7/7/8 paragraphs, titles captions headings. One adjective ending, three narrow case/vowel endings, three verb/noun endings corrected respectively. Initial combined244 read output truncated; reread all paragraphs in three bounded chunks. All quotations personal names foreign transliterations figures historical geopolitical religious legal social allegations/statistics/opinions preserved without factual adjudication. Repeated full sentence244 paragraph5 retained outside spelling/punctuation scope.243/244 source URLs empty and exact-title queries unrelated.245 publisher60514 redirects to generic opinion listing not matching article; historical evidence retained, no new identity/date claims. Two prior explicit provenance issues and owner questions remain unresolved.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
