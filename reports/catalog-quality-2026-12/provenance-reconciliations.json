@@ -1,7 +1,7 @@
 {
   "format": 1,
   "owner": "archive editorial maintainer",
-  "scope": "Guarded current provenance notes and one verified publisher category; preserve frozen intake, article text, identity, primary dates and source URLs.",
+  "scope": "Guarded current provenance notes and verified publisher categories; preserve frozen intake, article text, identity, primary dates and source URLs.",
   "entries": {
     "2025-06-26-genghis-ar-halagu-khan-er-abirbhav": {
       "before": {
@@ -734,7 +734,7 @@
         "originalUrl": "https://www.shampratikdeshkal.com/opinion/94069"
       },
       "after": {
-        "authorNote": "The fresh audit read the complete eight-paragraph manuscript ইভিএম নিয়ে যত প্রশ্ন and retained its catalog date, publication and original URL without claiming independent verification. The previous note described Facebook searches for the unrelated আহসানউল্লাহ মাস্টার article and was attached to this EVM record in error; that note remains in frozen intake history and is not evidence for this article. The retained Deshkal publisher URL could not be opened during the fresh audit, so the publisher identity, online date and full source text remain unverified. No printed-edition date is known."
+        "authorNote": "The earlier intake note discussed an unrelated আহসানউল্লাহ মাস্টার article and is preserved only in frozen history. The correct primary Deshkal URL https://www.shampratikdeshkal.com/opinion/94069 is backed by a checksum-verified preserved publisher PDF, screenshot and visible text, reviewed on2026-12-12. They visibly confirm ইভিএম নিয়ে যত প্রশ্ন by জিয়াউদ্দীন আহমেদ, published2022-11-03 at14:47. The eight-paragraph supplied manuscript corresponds to the publisher edition with paragraph splits, merged passages and editorial omissions; retain the manuscript and owner-approved EVM terminology. Current live access remains blocked and does not negate the preserved source. No printed-edition date is known. Evidence: preserved-publisher-verification-005.json."
       },
       "evidence": {
         "ledger": "reports/catalog-quality-2026-12/ledger.json",
@@ -743,7 +743,15 @@
           "url": "https://www.shampratikdeshkal.com/opinion/94069",
           "scope": "Metadata misattachment established by comparing this exact EVM title and full body with old note naming unrelated Bhawal/Ahsanullah searches. Correction is limited to misleading provenance note. Publisher retrieval failed; do not verify date or identity or change primary date publication URL."
         }
-      }
+      },
+      "subsequentReviews": [
+        {
+          "checkedAt": "2026-12-12T16:06:00.029572+00:00",
+          "previousCurrentNote": "The fresh audit read the complete eight-paragraph manuscript ইভিএম নিয়ে যত প্রশ্ন and retained its catalog date, publication and original URL without claiming independent verification. The previous note described Facebook searches for the unrelated আহসানউল্লাহ মাস্টার article and was attached to this EVM record in error; that note remains in frozen intake history and is not evidence for this article. The retained Deshkal publisher URL could not be opened during the fresh audit, so the publisher identity, online date and full source text remain unverified. No printed-edition date is known.",
+          "checkpoint": "preserved-publisher-verification-005.json",
+          "scope": "Recover preserved original publisher evidence; preserve frozen intake, article text, URLs and online dates."
+        }
+      ]
     },
     "2022-10-26-tista-bandh-niye-mahaporikolpona": {
       "before": {
@@ -1290,7 +1298,7 @@
         "originalUrl": "https://www.bd-pratidin.com/printnews/615927"
       },
       "after": {
-        "authorNote": "Public Facebook post dated ৭ ফেব্রুয়ারি ২০২১ identifies this as a Bangladesh Pratidin column and notes that a separate দৈনিক সংবাদ column was published the same day. Bangladesh Pratidin’s publisher page confirms the title, author, date, publication identity, and matching article body. Verified original URL: https://www.bd-pratidin.com/printnews/615927. Current audit2026-12-12: a fresh direct request to that same sourceURL returnedHTTP403 and web retrieval failed; exact-title/ID searching did not recover the matching full primary text. The historical verification/capture described above is retained as history, not represented as a current successful fetch. Current access failure does not establish deletion or damage to an earlier preserved capture, which was not reopened in this batch. Main BangladeshPratidin attribution,7February2021date and originalURL remain unchanged; fresh independent publisher identity/date confirmation remains open."
+        "authorNote": "The supplied author intake identifies the7February2021 Bangladesh Pratidin column and a separate Sangbad column on the same day. On2026-12-12 the preserved primary publisher print-page PDF, screenshot and visible-text assets were reopened, checksums verified, and headline/byline and corresponding article text checked. The publisher date label is আপডেট: ০৭ ফেব্রুয়ারি ২০২১00:00, not explicitly first publication. The owner separately confirmed2021-02-07 as the original online publication date on2026-12-12; retain the existing date. Current HTTP403 access does not negate this preserved original. Publisher edition differences, intake and biography remain documented without changing the manuscript. No print-edition date inferred. Evidence: preserved-publisher-verification-005.json."
       },
       "evidence": {
         "source": {
@@ -1306,7 +1314,15 @@
           "owner": "archive editorial maintainer"
         },
         "reviewedAt": "2026-12-12T10:07:24.009720+00:00"
-      }
+      },
+      "subsequentReviews": [
+        {
+          "checkedAt": "2026-12-12T16:06:00.029572+00:00",
+          "previousCurrentNote": "Public Facebook post dated ৭ ফেব্রুয়ারি ২০২১ identifies this as a Bangladesh Pratidin column and notes that a separate দৈনিক সংবাদ column was published the same day. Bangladesh Pratidin’s publisher page confirms the title, author, date, publication identity, and matching article body. Verified original URL: https://www.bd-pratidin.com/printnews/615927. Current audit2026-12-12: a fresh direct request to that same sourceURL returnedHTTP403 and web retrieval failed; exact-title/ID searching did not recover the matching full primary text. The historical verification/capture described above is retained as history, not represented as a current successful fetch. Current access failure does not establish deletion or damage to an earlier preserved capture, which was not reopened in this batch. Main BangladeshPratidin attribution,7February2021date and originalURL remain unchanged; fresh independent publisher identity/date confirmation remains open.",
+          "checkpoint": "preserved-publisher-verification-005.json",
+          "scope": "Recover preserved original publisher evidence; preserve frozen intake, article text, URLs and online dates."
+        }
+      ]
     },
     "2020-11-01-ghrina-ghrinar-jnm-dey": {
       "before": {
@@ -1358,6 +1374,61 @@
         },
         "reviewedAt": "2026-12-12T11:05:17.837307+00:00"
       }
+    },
+    "2025-09-18-shongshode-anupatik-protinidhitto": {
+      "before": {
+        "authorNote": "",
+        "publishedAt": "2025-09-18",
+        "publication": "সাম্প্রতিক দেশকাল",
+        "section": "মতামত",
+        "originalUrl": "https://www.shampratikdeshkal.com/others/169079"
+      },
+      "after": {
+        "authorNote": "Checksum-verified primary Sampratik Deshkal publisher capture confirms সংসদে আনুপাতিক প্রতিনিধিত্ব by জিয়াউদ্দীন আহমেদ, online 2025-09-18 at10:47, under অন্যান্য. The PDF, screenshot and visible-text assets were revalidated and the PDF header visually reviewed on2026-12-12. All nine manuscript paragraphs correspond, with publisher paragraph splits and editorial omissions; the supplied manuscript remains unchanged. Current live access is a separate observation. No printed-edition date is known. Evidence: preserved-publisher-verification-005.json.",
+        "section": "অন্যান্য"
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-12T16:06:00.029572+00:00",
+          "checkpoint": "preserved-publisher-verification-005.json"
+        }
+      },
+      "subsequentReviews": [
+        {
+          "checkedAt": "2026-12-12T16:06:00.029572+00:00",
+          "previousCurrentNote": "",
+          "checkpoint": "preserved-publisher-verification-005.json",
+          "scope": "Recover preserved original publisher evidence; preserve frozen intake, article text, URLs and online dates."
+        }
+      ]
+    },
+    "2022-12-29-kutniti-sima-porisima": {
+      "before": {
+        "authorNote": "Expanded the public Facebook post dated ২৯ December ২০২২. It identifies the weekly সাম্প্রতিক দেশকাল newspaper and its complete article body matches this archive record. No original newspaper URL was exposed.",
+        "publishedAt": "2022-12-29",
+        "publication": "সাম্প্রতিক দেশকাল",
+        "section": "মতামত",
+        "originalUrl": "https://www.shampratikdeshkal.com/opinion/99360"
+      },
+      "after": {
+        "authorNote": "Earlier Facebook reconciliation identified the29December2022 Sampratik Deshkal column but exposed no original URL in that post. The retained publisher URL https://www.shampratikdeshkal.com/opinion/99360 is independently supported by a preserved original publisher page: title কূটনীতি : সীমা-পরিসীমা, byline জিয়াউদ্দীন আহমেদ and publication label2022-12-29 at12:39. PDF, screenshot and visible-text checksums were revalidated and the PDF header visually reviewed on2026-12-12. All eight manuscript paragraphs correspond with publisher editing; manuscript wording is retained. A current HTTP403 response is not deletion of this preserved evidence. No print date inferred. Evidence: preserved-publisher-verification-005.json."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-12T16:06:00.029572+00:00",
+          "checkpoint": "preserved-publisher-verification-005.json"
+        }
+      },
+      "subsequentReviews": [
+        {
+          "checkedAt": "2026-12-12T16:06:00.029572+00:00",
+          "previousCurrentNote": "Expanded the public Facebook post dated ২৯ December ২০২২. It identifies the weekly সাম্প্রতিক দেশকাল newspaper and its complete article body matches this archive record. No original newspaper URL was exposed.",
+          "checkpoint": "preserved-publisher-verification-005.json",
+          "scope": "Recover preserved original publisher evidence; preserve frozen intake, article text, URLs and online dates."
+        }
+      ]
     }
   }
 }

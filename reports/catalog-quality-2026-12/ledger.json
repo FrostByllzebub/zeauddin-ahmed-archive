@@ -6779,8 +6779,8 @@
       "url": "https://zeauddinahmed.com/articles/2025-09-18-shongshode-anupatik-protinidhitto",
       "baselineTextSha256": "7d624042efbb90c591e13fc0fbaaf4ee06f387238bae382698cfa3e2f4b52519",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -6878,7 +6878,44 @@
         ],
         "owner": "archive editorial maintainer",
         "scope": "Access result from current audit environment only; no claim of deletion or permanent unavailability."
-      }
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T16:03:20.873726+00:00",
+        "checkpoint": "preserved-publisher-verification-005.json",
+        "notes": "All9 main paragraphs correspond to retained publisher text, with first paragraph split and a later sentence moved across the paragraph5/6 boundary. Publisher omits manuscript reference to women reform commission and has normal copy edits; preserve manuscript. Article title/byline/publication/date are visible in checksum-verified publisher PDF, not taken from the current masthead date."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-12T16:03:20.873726+00:00",
+        "checkpoint": "preserved-publisher-verification-005.json",
+        "allAssetHashesPassed": true,
+        "sourceCaptureDate": "2026-11-01T18:59:05.350Z",
+        "notes": "Checksum-verified preserved primary publisher page is available for review even when live publisher access fails. This does not claim current live URL success."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T16:03:20.873726+00:00",
+        "checkpoint": "preserved-publisher-verification-005.json",
+        "onlineDate": "2025-09-18",
+        "publisherDateLabel": "প্রকাশ: ১৮ সেপ্টেম্বর ২০২৫, ১০:৪৭",
+        "printedEditionDate": null,
+        "notes": "Article-specific publication date visually verified in retained original publisher capture; not inferred from filename, capture date or live access. Print date unknown."
+      },
+      "provenanceChanges": [
+        {
+          "number": 73,
+          "slug": "2025-09-18-shongshode-anupatik-protinidhitto",
+          "field": "authorNote",
+          "before": "",
+          "after": "Checksum-verified primary Sampratik Deshkal publisher capture confirms সংসদে আনুপাতিক প্রতিনিধিত্ব by জিয়াউদ্দীন আহমেদ, online 2025-09-18 at10:47, under অন্যান্য. The PDF, screenshot and visible-text assets were revalidated and the PDF header visually reviewed on2026-12-12. All nine manuscript paragraphs correspond, with publisher paragraph splits and editorial omissions; the supplied manuscript remains unchanged. Current live access is a separate observation. No printed-edition date is known. Evidence: preserved-publisher-verification-005.json."
+        },
+        {
+          "number": 73,
+          "slug": "2025-09-18-shongshode-anupatik-protinidhitto",
+          "field": "section",
+          "before": "মতামত",
+          "after": "অন্যান্য",
+          "reason": "Preserved original publisher PDF visibly identifies অন্যান্য and source URL uses/others/."
+        }
+      ]
     },
     {
       "number": 74,
@@ -19307,8 +19344,8 @@
       "url": "https://zeauddinahmed.com/articles/2022-12-29-kutniti-sima-porisima",
       "baselineTextSha256": "5565b3e232a4e994cc2fbf1e533c714dbd1252889a5c5178d338889daf7460ed",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -19433,7 +19470,36 @@
         "outcome": "http-error",
         "notes": "Direct publisher request received HTTP403. Access blocked in this audit environment; not evidence article was removed. OriginalURL and all prior evidence retained.",
         "httpStatus": 403
-      }
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T16:03:20.873726+00:00",
+        "checkpoint": "preserved-publisher-verification-005.json",
+        "notes": "All8 main paragraphs correspond; publisher shortens diplomatic definitions and political remarks and normalizes wording. Preserve longer manuscript. Publisher PDF visibly identifies Sampratik Deshkal, title/byline and29December2022 publication date."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-12T16:03:20.873726+00:00",
+        "checkpoint": "preserved-publisher-verification-005.json",
+        "allAssetHashesPassed": true,
+        "sourceCaptureDate": "2026-11-01T19:02:28.079Z",
+        "notes": "Checksum-verified preserved primary publisher page is available for review even when live publisher access fails. This does not claim current live URL success."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T16:03:20.873726+00:00",
+        "checkpoint": "preserved-publisher-verification-005.json",
+        "onlineDate": "2022-12-29",
+        "publisherDateLabel": "প্রকাশ: ২৯ ডিসেম্বর ২০২২, ১২:৩৯",
+        "printedEditionDate": null,
+        "notes": "Article-specific publication date visually verified in retained original publisher capture; not inferred from filename, capture date or live access. Print date unknown."
+      },
+      "provenanceChanges": [
+        {
+          "number": 188,
+          "slug": "2022-12-29-kutniti-sima-porisima",
+          "field": "authorNote",
+          "before": "Expanded the public Facebook post dated ২৯ December ২০২২. It identifies the weekly সাম্প্রতিক দেশকাল newspaper and its complete article body matches this archive record. No original newspaper URL was exposed.",
+          "after": "Earlier Facebook reconciliation identified the29December2022 Sampratik Deshkal column but exposed no original URL in that post. The retained publisher URL https://www.shampratikdeshkal.com/opinion/99360 is independently supported by a preserved original publisher page: title কূটনীতি : সীমা-পরিসীমা, byline জিয়াউদ্দীন আহমেদ and publication label2022-12-29 at12:39. PDF, screenshot and visible-text checksums were revalidated and the PDF header visually reviewed on2026-12-12. All eight manuscript paragraphs correspond with publisher editing; manuscript wording is retained. A current HTTP403 response is not deletion of this preserved evidence. No print date inferred. Evidence: preserved-publisher-verification-005.json."
+        }
+      ]
     },
     {
       "number": 189,
@@ -20861,8 +20927,8 @@
       "url": "https://zeauddinahmed.com/articles/2022-11-03-evm-niye-joto-proshno",
       "baselineTextSha256": "012a650f8c6f8d586dad99220dc948dd7104e2b7ab47472420b69889a84f884c",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -20973,7 +21039,36 @@
         "outcome": "http-error",
         "notes": "Direct publisher request received HTTP403. Access blocked in this audit environment; not evidence article was removed. OriginalURL and all prior evidence retained.",
         "httpStatus": 403
-      }
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T16:03:20.873726+00:00",
+        "checkpoint": "preserved-publisher-verification-005.json",
+        "notes": "Eight manuscript paragraphs map to publisher9 main paragraphs, including splits0→8+9,4→13+14 and merged5+6→15 in retained visible-text blocks. Publisher omits the button-use example, per-machine price calculation and several rhetorical remarks. Preserve supplied manuscript and owner-approved EVM terminology."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-12T16:03:20.873726+00:00",
+        "checkpoint": "preserved-publisher-verification-005.json",
+        "allAssetHashesPassed": true,
+        "sourceCaptureDate": "2026-11-01T19:02:40.373Z",
+        "notes": "Checksum-verified preserved primary publisher page is available for review even when live publisher access fails. This does not claim current live URL success."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T16:03:20.873726+00:00",
+        "checkpoint": "preserved-publisher-verification-005.json",
+        "onlineDate": "2022-11-03",
+        "publisherDateLabel": "প্রকাশ: ০৩ নভেম্বর ২০২২, ১৪:৪৭",
+        "printedEditionDate": null,
+        "notes": "Article-specific publication date visually verified in retained original publisher capture; not inferred from filename, capture date or live access. Print date unknown."
+      },
+      "provenanceChanges": [
+        {
+          "number": 200,
+          "slug": "2022-11-03-evm-niye-joto-proshno",
+          "field": "authorNote",
+          "before": "The fresh audit read the complete eight-paragraph manuscript ইভিএম নিয়ে যত প্রশ্ন and retained its catalog date, publication and original URL without claiming independent verification. The previous note described Facebook searches for the unrelated আহসানউল্লাহ মাস্টার article and was attached to this EVM record in error; that note remains in frozen intake history and is not evidence for this article. The retained Deshkal publisher URL could not be opened during the fresh audit, so the publisher identity, online date and full source text remain unverified. No printed-edition date is known.",
+          "after": "The earlier intake note discussed an unrelated আহসানউল্লাহ মাস্টার article and is preserved only in frozen history. The correct primary Deshkal URL https://www.shampratikdeshkal.com/opinion/94069 is backed by a checksum-verified preserved publisher PDF, screenshot and visible text, reviewed on2026-12-12. They visibly confirm ইভিএম নিয়ে যত প্রশ্ন by জিয়াউদ্দীন আহমেদ, published2022-11-03 at14:47. The eight-paragraph supplied manuscript corresponds to the publisher edition with paragraph splits, merged passages and editorial omissions; retain the manuscript and owner-approved EVM terminology. Current live access remains blocked and does not negate the preserved source. No printed-edition date is known. Evidence: preserved-publisher-verification-005.json."
+        }
+      ]
     },
     {
       "number": 201,
@@ -34835,8 +34930,8 @@
       "url": "https://zeauddinahmed.com/articles/2021-02-07-uighur-muslimder-opor-niryaton",
       "baselineTextSha256": "9e75bcb743f2b850fcdcb76e485cf1b9d385e510245016ff7d7a440b4e8d0711",
       "paragraphCount": 12,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -34952,7 +35047,63 @@
         "notes": [
           "Read all twelve stored paragraphs plus title/caption/headings in three bounded outputs. Four বেশি corrections in two exact rules only. Preserve author/person/place/organization names, all quotations, historical/geopolitical/religious/reproductive-health assertions, allegations, population/count/percentages and original bio/contact. No factual adjudication or unsupported name normalization. Fresh publisherHTTP403 and earlier historical capture/verification are explicitly distinguished; current date/publication/source unchanged."
         ]
-      }
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T16:03:20.873726+00:00",
+        "checkpoint": "preserved-publisher-verification-005.json",
+        "notes": "Publisher print-page PDF and retained source text confirm headline/byline and all6 main body paragraphs, with publisher merging manuscript4+5+6 and7+8. Intake0 and email11 are archive-only supplied material; title/byline1+2 and split biography9+10 are separately identified. Preserve all archive content. Displayed source date is UPDATE, not explicitly first publication; keep date pending owner confirmation."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-12T16:03:20.873726+00:00",
+        "checkpoint": "preserved-publisher-verification-005.json",
+        "allAssetHashesPassed": true,
+        "sourceCaptureDate": "2026-11-01T19:50:28.393Z",
+        "notes": "Checksum-verified preserved primary publisher page is available for review even when live publisher access fails. This does not claim current live URL success."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T16:03:20.873726+00:00",
+        "checkpoint": "preserved-publisher-verification-005.json",
+        "observedDate": "2021-02-07",
+        "publisherDateLabel": "আপডেট: ০৭ ফেব্রুয়ারি ২০২১ ০০:০০",
+        "notes": "Publisher capture labels7February2021 as UPDATE; owner explicitly confirmed the same day as original online publication date. The original label is preserved and not relabeled as first publication evidence. Printed-edition date remains unverified.",
+        "onlineDate": "2021-02-07",
+        "ownerConfirmation": {
+          "confirmedAt": "2026-12-12T16:06:00.029572+00:00",
+          "reply": "৭ ফেব্রুয়ারি ২০২১"
+        }
+      },
+      "provenanceIssues": [
+        {
+          "field": "publishedAt",
+          "id": "update-label-not-first-online-date-314",
+          "issue": "Preserved primary print page labels7February2021 as আপডেট, not explicitly first online publication. Supplied intake corroborates publication day without identifying online vs print.",
+          "owner": "archive owner",
+          "status": "resolved",
+          "action": "Owner asked to confirm7February2021 as original online publication day; retain current date until confirmed.",
+          "resolution": {
+            "resolvedAt": "2026-12-12T16:06:00.029572+00:00",
+            "ownerReply": "৭ ফেব্রুয়ারি ২০২১",
+            "scope": "Owner explicitly confirmed7February2021 as original online publication day in response to update-vs-publication question; existing catalog date retained."
+          }
+        }
+      ],
+      "ownerResolutions": [
+        {
+          "resolvedAt": "2026-12-12T16:06:00.029572+00:00",
+          "field": "publishedAt",
+          "value": "2021-02-07",
+          "evidence": "Owner replied৭ ফেব্রুয়ারি ২০২১ to explicit original-online-date question."
+        }
+      ],
+      "provenanceChanges": [
+        {
+          "number": 314,
+          "slug": "2021-02-07-uighur-muslimder-opor-niryaton",
+          "field": "authorNote",
+          "before": "Public Facebook post dated ৭ ফেব্রুয়ারি ২০২১ identifies this as a Bangladesh Pratidin column and notes that a separate দৈনিক সংবাদ column was published the same day. Bangladesh Pratidin’s publisher page confirms the title, author, date, publication identity, and matching article body. Verified original URL: https://www.bd-pratidin.com/printnews/615927. Current audit2026-12-12: a fresh direct request to that same sourceURL returnedHTTP403 and web retrieval failed; exact-title/ID searching did not recover the matching full primary text. The historical verification/capture described above is retained as history, not represented as a current successful fetch. Current access failure does not establish deletion or damage to an earlier preserved capture, which was not reopened in this batch. Main BangladeshPratidin attribution,7February2021date and originalURL remain unchanged; fresh independent publisher identity/date confirmation remains open.",
+          "after": "The supplied author intake identifies the7February2021 Bangladesh Pratidin column and a separate Sangbad column on the same day. On2026-12-12 the preserved primary publisher print-page PDF, screenshot and visible-text assets were reopened, checksums verified, and headline/byline and corresponding article text checked. The publisher date label is আপডেট: ০৭ ফেব্রুয়ারি ২০২১00:00, not explicitly first publication. The owner separately confirmed2021-02-07 as the original online publication date on2026-12-12; retain the existing date. Current HTTP403 access does not negate this preserved original. Publisher edition differences, intake and biography remain documented without changing the manuscript. No print-edition date inferred. Evidence: preserved-publisher-verification-005.json."
+        }
+      ]
     },
     {
       "number": 315,
