@@ -10310,5 +10310,101 @@
       "occurrences": 1,
       "reason": "Correct narrow case/verb/vowel/compound spelling or question punctuation only; preserve quoted words, proper names and historical assertions."
     }
+  ],
+  "2019-07-21-bhagyban-president-ershad": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "নিজেকে ভোটারদের কাজে প্রতিষ্ঠিত",
+      "after": "নিজেকে ভোটারদের কাছে প্রতিষ্ঠিত",
+      "occurrences": 1,
+      "reason": "Correct narrow spelling/inflection only; preserve names, quotations, historical assertions, dates and figures."
+    }
+  ],
+  "2019-07-14-dhrshner-jny-shytan-dayi": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "মশগুল হয়ে উঠেন।",
+      "after": "মশগুল হয়ে ওঠেন।",
+      "occurrences": 1,
+      "reason": "Correct narrow spelling/inflection only; preserve names, quotations, historical assertions, dates and figures."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "পরীক্ষায় খাতায় লিখেছি",
+      "after": "পরীক্ষার খাতায় লিখেছি",
+      "occurrences": 1,
+      "reason": "Correct narrow spelling/inflection only; preserve names, quotations, historical assertions, dates and figures."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "সরকারের শত চেষ্টাও সত্ত্বেও",
+      "after": "সরকারের শত চেষ্টা সত্ত্বেও",
+      "occurrences": 1,
+      "reason": "Correct narrow spelling/inflection only; preserve names, quotations, historical assertions, dates and figures."
+    }
+  ],
+  "2019-07-07-kshmar-ayogy-brbrta": [
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "তা, পরিষ্কারভাবে জনগণকে",
+      "after": "তা পরিষ্কারভাবে জনগণকে",
+      "occurrences": 1,
+      "reason": "Remove intrusive comma separating subject from its adverb/predicate; preserve wording."
+    }
+  ],
+  "2019-06-30-halal-nait-klab": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "অনন্ত তাদের মধ্যে যাকে",
+      "after": "অনন্তর তাদের মধ্যে যাকে",
+      "occurrences": 1,
+      "reason": "Correct missing র in directly matched translated quotation or narrow adjective suffix; no change to religious interpretation or historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "তিনি করুণাময়ী।",
+      "after": "তিনি করুণাময়।",
+      "occurrences": 1,
+      "reason": "Correct missing র in directly matched translated quotation or narrow adjective suffix; no change to religious interpretation or historical assertions."
+    }
+  ],
+  "2019-06-23-abhibasi-o-udbastu": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "আগে থেকে বসবাসকারীরা লোকগুলো",
+      "after": "আগে থেকে বসবাসকারী লোকগুলো",
+      "occurrences": 1,
+      "reason": "Correct narrow case/inflection spelling only; preserve historical assertions and wording."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "মুক্তি পাওয়ার লক্ষ্য নাইজেরিয়া",
+      "after": "মুক্তি পাওয়ার লক্ষ্যে নাইজেরিয়া",
+      "occurrences": 1,
+      "reason": "Correct narrow case/inflection spelling only; preserve historical assertions and wording."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "ইসরাইল নামক রাষ্ট্রের তৈরি করে",
+      "after": "ইসরাইল নামক রাষ্ট্র তৈরি করে",
+      "occurrences": 1,
+      "reason": "Correct narrow case/inflection spelling only; preserve historical assertions and wording."
+    }
+  ],
+  "2019-06-16-shekh-hasina-nirbhrta": [
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "শেখ হাসিনা বাংলাদেশ এসে",
+      "after": "শেখ হাসিনা বাংলাদেশে এসে",
+      "occurrences": 1,
+      "reason": "Correct narrow case/inflection spelling only; preserve historical assertions and wording."
+    },
+    {
+      "field": "body.0.paragraphs.10",
+      "before": "বাকি সমস্যাগুলোর সমাধানেরও আপনাকেই",
+      "after": "বাকি সমস্যাগুলোর সমাধানেও আপনাকেই",
+      "occurrences": 1,
+      "reason": "Correct narrow case/inflection spelling only; preserve historical assertions and wording."
+    }
   ]
 }
