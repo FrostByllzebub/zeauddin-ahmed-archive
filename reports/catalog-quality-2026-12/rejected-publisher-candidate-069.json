@@ -1,0 +1,71 @@
+{
+  "createdAt": "2026-12-12T18:40:17.531893+00:00",
+  "number": 341,
+  "slug": "2020-08-23-krona-bhyaksin-abiskar",
+  "candidate": {
+    "number": 341,
+    "slug": "2020-08-23-krona-bhyaksin-abiskar",
+    "candidate": {
+      "score": 0.7429,
+      "timestamp": "20200731190058",
+      "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0+%E0%A6%AD%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%B8%E0%A6%BF%E0%A6%A8-79707/",
+      "decodedTitle": "করোনার ভ্যাকসিন"
+    },
+    "archivedUrl": "https://web.archive.org/web/20200731190058id_/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0+%E0%A6%AD%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%B8%E0%A6%BF%E0%A6%A8-79707/",
+    "requestedAt": "2026-12-12T18:39:46.171437+00:00",
+    "status": 200,
+    "bytes": 33686,
+    "htmlSha256": "fa9076b7ceda8db864f40f8018700edb3c3b3e66fd25ce1350cd734588103f16"
+  },
+  "observedTitle": "করোনার ভ্যাকসিন",
+  "observedByline": "জিয়াউদ্দীন আহমেদ",
+  "observedDateLabel": "| ঢাকা , রোববার, ২৬ জুলাই ২০২০",
+  "rejectedReason": "Different article: source URL is exact already verified344/2020-07-26-kronar-bhyaksin in checkpoint025. Current341 dated23August2020 has different full text; all8 current paragraph best normalized matches below0.233. Shared vaccine topic/title words do not establish identity.",
+  "pairwiseParagraphEvidence": [
+    {
+      "catalogParagraph": 0,
+      "sourceParagraph": 4,
+      "ratio": 0.2044
+    },
+    {
+      "catalogParagraph": 1,
+      "sourceParagraph": 7,
+      "ratio": 0.1959
+    },
+    {
+      "catalogParagraph": 2,
+      "sourceParagraph": 5,
+      "ratio": 0.20235
+    },
+    {
+      "catalogParagraph": 3,
+      "sourceParagraph": 7,
+      "ratio": 0.22976
+    },
+    {
+      "catalogParagraph": 4,
+      "sourceParagraph": 8,
+      "ratio": 0.23288
+    },
+    {
+      "catalogParagraph": 5,
+      "sourceParagraph": 6,
+      "ratio": 0.1982
+    },
+    {
+      "catalogParagraph": 6,
+      "sourceParagraph": 7,
+      "ratio": 0.20414
+    },
+    {
+      "catalogParagraph": 7,
+      "sourceParagraph": 3,
+      "ratio": 0.16754
+    }
+  ],
+  "knownMatchCheckpoint": "archived-publisher-verification-025.json",
+  "limitations": [
+    "No catalog article identity/date promoted.",
+    "No prose, title, dates or URLs changed."
+  ]
+}

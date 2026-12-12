@@ -39297,6 +39297,11 @@
           "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
         ],
         "recordedAt": "2026-12-12T11:04:53.553Z"
+      },
+      "rejectedSourceCandidateEvidence": {
+        "checkedAt": "2026-12-12T18:40:17.531893+00:00",
+        "checkpoint": "rejected-publisher-candidate-069.json",
+        "reason": "Different article: source URL is exact already verified344/2020-07-26-kronar-bhyaksin in checkpoint025. Current341 dated23August2020 has different full text; all8 current paragraph best normalized matches below0.233. Shared vaccine topic/title words do not establish identity."
       }
     },
     {
@@ -53538,8 +53543,8 @@
       "url": "https://zeauddinahmed.com/articles/2018-04-29-prbhman-sngskriti-dbitiy-prb",
       "baselineTextSha256": "ad561d14eb3fe2fb39f1f9c9801833c1ab754de1b19c5e1d4e3127ddf7e059ea",
       "paragraphCount": 15,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-no-change",
       "seo": "verified",
@@ -53634,6 +53639,28 @@
           "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
         ],
         "recordedAt": "2026-12-12T14:19:21.453Z"
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T18:40:41.666296+00:00",
+        "checkpoint": "archived-publisher-verification-070.json",
+        "notes": "All10 main catalog paragraphs3–12 correspond to publisher3–12; every non-equal span inspected. Publisher main title is প্রবহমান সংস্কৃতি with separate explicit দ্বিতীয় পর্ব paragraph2, matching current combined title. Same byline/date and dated manuscript intro. Existing spelling/punctuation/inflection corrections retained; no new wording or facts. Not a source for first-part column460. Intro/editorial label/title/biography/email framing separated. No prose/date changes or new proofreading completion."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T18:40:41.666296+00:00",
+        "checkpoint": "archived-publisher-verification-070.json",
+        "onlineDate": "2018-04-29",
+        "publisherDateLabel": "| ঢাকা , রবিবার, ২৯ এপ্রিল ২০১৮",
+        "printedEditionDate": null,
+        "notes": "Current catalog and manuscript day agree with historical publisher article day. Capture timestamp excluded; no separate print day inferred."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-12T18:40:41.666296+00:00",
+        "checkpoint": "archived-publisher-verification-070.json",
+        "url": "https://web.archive.org/web/20180501004759id_/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%B9%E0%A6%AE%E0%A6%BE%E0%A6%A8+%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A6%BF-24750/",
+        "originalPublisherUrl": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%B9%E0%A6%AE%E0%A6%BE%E0%A6%A8+%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A6%BF-24750/",
+        "archiveTimestamp": "20180501004759",
+        "htmlSha256": "3d27306f148e0f2a08105bb64f75d144891eade5a2e9410c1bbf8fa38899bb73",
+        "scope": "Actual full historical publisher article, not title-only match."
       }
     },
     {
@@ -53788,6 +53815,11 @@
           "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
         ],
         "recordedAt": "2026-12-12T14:20:13.744Z"
+      },
+      "rejectedSourceCandidateEvidence": {
+        "checkedAt": "2026-12-12T18:40:41.835144+00:00",
+        "checkpoint": "archived-publisher-verification-070.json",
+        "reason": "Shared-title candidate is explicitly second part/April29 and verifies459, not first part. Identity/date stay pending."
       }
     },
     {
