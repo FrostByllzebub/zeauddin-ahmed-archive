@@ -1,0 +1,194 @@
+{
+  "version": 218,
+  "tests": {
+    "passed": 66,
+    "failed": 0
+  },
+  "exactLiveEdits": {
+    "2021-09-25-taleban-shasne-shriya-ain": [
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "মালয়েশীয়ায় ইসলামি",
+        "after": "মালয়েশিয়ায় ইসলামি",
+        "occurrences": 1,
+        "reason": "Correct short-vowel or same-community name spelling, or noun-case ending, in narrow context; preserve meaning, quotations, identities and all factual claims."
+      }
+    ],
+    "2021-09-18-talebander-srkar-gthn": [
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "এই সব দেশের জেহাদিরা তালেবানদের আশ্রয়-প্রশ্রয় পাওয়ার সম্ভাবনা",
+        "after": "এই সব দেশের জেহাদিদের তালেবানদের আশ্রয়-প্রশ্রয় পাওয়ার সম্ভাবনা",
+        "occurrences": 1,
+        "reason": "Correct short-vowel or same-community name spelling, or noun-case ending, in narrow context; preserve meaning, quotations, identities and all factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "সংখ্যালঘু শিয়া হাজেরাদের ওপর",
+        "after": "সংখ্যালঘু শিয়া হাজারাদের ওপর",
+        "occurrences": 1,
+        "reason": "Correct short-vowel or same-community name spelling, or noun-case ending, in narrow context; preserve meaning, quotations, identities and all factual claims."
+      }
+    ],
+    "2021-09-12-netibachk-khbrer-pradhany": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "বাংলাদেশী বংশোদ্ভূত কিশোয়ার",
+        "after": "বাংলাদেশি বংশোদ্ভূত কিশোয়ার",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or কাজ/কাছ typing error in supplier phrase; preserve quoted testimony, author meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.8",
+        "before": "সবচেয়ে বেশী প্রয়োজন",
+        "after": "সবচেয়ে বেশি প্রয়োজন",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or কাজ/কাছ typing error in supplier phrase; preserve quoted testimony, author meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "মানসপটে ভেসে উঠে,",
+        "after": "মানসপটে ভেসে ওঠে,",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or কাজ/কাছ typing error in supplier phrase; preserve quoted testimony, author meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 2,
+        "reason": "Correct short-vowel spelling, finite present verb or কাজ/কাছ typing error in supplier phrase; preserve quoted testimony, author meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.11",
+        "before": "সরকারও এদের কাজ থেকে প্রচুর টিকা",
+        "after": "সরকারও এদের কাছ থেকে প্রচুর টিকা",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling, finite present verb or কাজ/কাছ typing error in supplier phrase; preserve quoted testimony, author meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.13",
+        "before": "বেশী",
+        "after": "বেশি",
+        "occurrences": 2,
+        "reason": "Correct short-vowel spelling, finite present verb or কাজ/কাছ typing error in supplier phrase; preserve quoted testimony, author meaning and factual claims."
+      }
+    ],
+    "2021-09-05-njr-mohammd-ar-primni": [
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "সমাজ অনেক বেশী শক্তিশালী",
+        "after": "সমাজ অনেক বেশি শক্তিশালী",
+        "occurrences": 1,
+        "reason": "Correct short/infinitive vowel, locative case or stray closing-quotation space in narrow context; preserve quoted words, meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.5",
+        "before": "মাদ্রাসা গড়ে উঠায়",
+        "after": "মাদ্রাসা গড়ে ওঠায়",
+        "occurrences": 1,
+        "reason": "Correct short/infinitive vowel, locative case or stray closing-quotation space in narrow context; preserve quoted words, meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "সুরা লুকমানের বলা হয়েছে",
+        "after": "সুরা লুকমানে বলা হয়েছে",
+        "occurrences": 1,
+        "reason": "Correct short/infinitive vowel, locative case or stray closing-quotation space in narrow context; preserve quoted words, meaning and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "লাঞ্ছনাকর আজাব। ’",
+        "after": "লাঞ্ছনাকর আজাব।’",
+        "occurrences": 1,
+        "reason": "Correct short/infinitive vowel, locative case or stray closing-quotation space in narrow context; preserve quoted words, meaning and factual claims."
+      }
+    ],
+    "2021-09-04-bhyaksin-churir-ghtna": [
+      {
+        "field": "body.0.paragraphs.3",
+        "before": "গণটিকা কর্মসূচীর সময়",
+        "after": "গণটিকা কর্মসূচির সময়",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or truncated হচ্ছে verb in narrow context; preserve meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "দীর্ঘ থেকে দীর্ঘতর হচ্ছ।",
+        "after": "দীর্ঘ থেকে দীর্ঘতর হচ্ছে।",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or truncated হচ্ছে verb in narrow context; preserve meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.6",
+        "before": "যত বেশী নাগরিককে",
+        "after": "যত বেশি নাগরিককে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or truncated হচ্ছে verb in narrow context; preserve meaning, quotations, names and factual claims."
+      },
+      {
+        "field": "body.0.paragraphs.7",
+        "before": "মালয়েশীয়ার গহীন জঙ্গলে",
+        "after": "মালয়েশিয়ার গহীন জঙ্গলে",
+        "occurrences": 1,
+        "reason": "Correct short-vowel spelling or truncated হচ্ছে verb in narrow context; preserve meaning, quotations, names and factual claims."
+      }
+    ]
+  },
+  "correctedOccurrences": 19,
+  "verifiedFullLiveParagraphs": 12,
+  "liveSeoEvidence": "live-checkpoint-218.json",
+  "progress": {
+    "articles": 500,
+    "retainedBaselineRecords": 501,
+    "consolidated": 1,
+    "freshlyProofread": 238,
+    "corrected": 194,
+    "reviewedParagraphs": 2093,
+    "remaining": 262,
+    "tracks": {
+      "identity": {
+        "verified": 95,
+        "remaining": 405
+      },
+      "datesAndProvenance": {
+        "verified": 93,
+        "remaining": 407
+      },
+      "sourceAvailability": {
+        "verified": 221,
+        "remaining": 279
+      },
+      "seo": {
+        "verified": 500,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 7,
+    "complete": false
+  },
+  "sourceCommit": "398499c7f6990d33278b00f7c5192db747464760",
+  "githubCommit": "b97dc1d094c74900193ba819dcbb1224c9253fb5",
+  "deploymentId": "appgdep_6b1d094b51f88191ad781a87bd8f3d8c",
+  "deploymentStatus": "succeeded",
+  "catalogRevision": "af66204a16a3560becf38a8e4c09ca6db45c46b12759131599bc7383f977b1c4",
+  "liveArticles": 500,
+  "technicalFailures": 0,
+  "verifiedAt": "2026-12-12T08:44:27.426831+00:00",
+  "githubValidation": {
+    "runId": 48953650565,
+    "conclusion": "success"
+  },
+  "archive": {
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_5056dfa32804819187e967c2e1cad379",
+    "sha256": "2abcfe539603572bb083900e851110acb3b6345e22a07b4375bdaaf9bb4644e6",
+    "sizeBytes": 176926720,
+    "files": 1338
+  },
+  "smoke": "All 500 routes/images, exact catalog revision, security headers, Bengali search, feed and anonymous private endpoint denial passed. Seventeen guarded rules / nineteen occurrences verified in twelve full changed live paragraphs; original paragraphs absent. Boundary whitespace trimming only.",
+  "validationHistory": "First build failed an existing provenance timestamp test because the two new reconciliation records lacked evidence.source. Added actual source observations to each record; no test or guard weakened. Four targeted provenance tests passed, then full 66-test build and all production gates passed terminal exit0 after adding the completed vaccine-theft review. Single save and deployment succeeded. Exact revision and twelve changed full paragraphs matched. All 500 live SEO pages passed without sitemap omissions. Smoke exit0, exact GitHub code-head CI success, strict completion gate continues to reject unfinished work.",
+  "provenance": "Columns278,280,281,282 fully read sixteen/seventeen/twelve/sixteen stored paragraphs, titles, captions and headings; four complete text reviews. Column279 fully read thirteen stored paragraphs but remains partial pending the owner verb-agency question. Column278 one মালয়েশিয়ায় correction; full Deshkal publisher version title/byline/date and substantive lines83–94 read through web tool. Cached crawl age1.3years; separate direct request403. Matching Deshkal edition is not proof that the primary সংবাদ attribution is correct, so new unresolved publication issue and owner question recorded; primary publication/date unchanged. Guarded authorNote reconciles the obsolete unrelated Facebook note. Column279 two narrow corrections: genitive জেহাদিদের and same Afghan Shia community হাজারা spelling corroborated by ProthomAlo/Jamuna. Preserve all other names, religious variants, quotations, claims, figures and dates. Original ফাটতে remains owner-dependent; partial not counted complete. Web retrieval failed, independent direct request200 served generic মতামত index; reconciled note records current observation without claiming article/date proof. Column280 eight corrections, including কাজ→কাছ in the supplier phrase, পাঁচ বেশি, বাংলাদেশি and finite ওঠে; quoted testimony verbatim and all scientific/medical/economic/historical/numerical claims and proper-name variants preserved. No publisher URL, query unrelated. Column281 four corrections: বেশি, গড়ে ওঠায়, locative সুরা লুকমানে and stray closing-quote space; quoted words and all claims/names preserved. No publisher URL, query empty. Column282 four corrections: কর্মসূচির, truncated হচ্ছে, বেশি and মালয়েশিয়ার. Preserve names, colloquial কোত্থেকে, source intro/closing/URL, all medical/travel/economic/legal claims, numbers/dates and source splits. Publisher direct request403, web retrieval failed and search empty; no fresh identity/date proof. Source availability221 with documented unknowns, identity95/date93. Seven provenance issues, forty-three wording-dependent reviews and219 pending text reviews remain; full goal incomplete.",
+  "warnings": [
+    "Pre-existing action v4 Node20 metadata warning; exact GitHub validation passed under Node24."
+  ]
+}
