@@ -26188,17 +26188,87 @@
       "paragraphCount": 9,
       "identity": "pending",
       "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "sourceAvailability": "verified-with-documented-unknowns",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "22dea83cf3e212956e48f75f80b900a82794ad0e6b3c82cfa71957a7c3de09a3"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "20353b7e43552b068459d4d63a559ffa0732ca497c3bb6f06a6fda7c3ceffbc6"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "5b0080303dae50d7724569caa0c0c757f7daf1021c5234051739d852c6c39fdf"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "7a9fccc9e161dea840bfd834deddce838641590ca7cdf3ed4d82f0e999ccbbda"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "17c204dd0dcdbcd5beb90827f984433aed2e7693ea44724649d7d530f6927895"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "eeef63aeceec998e778b4346abb056d68206d4e333e22e26418d0405d0296745"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "9c79cb5aa39b0c1e247ad3125ccbce23e3281bbd381d37beb04de4776720927f"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "d1c01675eeb78a40d5ec30ee5fa767a4df491c4a661dbd57cc6331c621d9dd6b"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "e13bbef146c5552415dc7546bbc980fa01affce9b2d24c9596d99693d4fa8a01"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "আমেরিকার এক মা সন্তান বিক্রির বিজ্ঞপ্তি",
+          "after": "আমেরিকার এক মাকে সন্তান বিক্রির বিজ্ঞপ্তি",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "৪৫ হাজার টাকায় বিনিময়ে",
+          "after": "৪৫ হাজার টাকার বিনিময়ে",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "notes": "Original URL empty; exact-title/author query returned unrelated book listings. Historical Facebook note retained, no fresh identity/date proof."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T06:57:13.473Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "a266f4eac792d5c8d11fc9645e745919d029166c251a826c74dc909bbbe9cc53",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all nine paragraphs, title, caption and headings fully in three bounded chunks. Correct two narrow noun-case endings only. Preserve all named people, quotations, historical legal religious political social medical claims, numerical dates and amounts without factual adjudication or guidance. Keep dictionary-attested colloquial খিধা (https://bn.wiktionary.org/wiki/খিদা), accepted older ছিলো নেয়া ছুঁড়ে and author register. Keep repeated sentence/near repetition in paragraph 6 outside spelling/punctuation scope. Original URL absent, title/author search unrelated; no fresh primary date/identity evidence."
+        ]
       }
     },
     {
@@ -26208,19 +26278,111 @@
       "url": "https://zeauddinahmed.com/articles/2022-01-20-kawali-ganer-onushthan-pond",
       "baselineTextSha256": "6fe818f2cf7e2e71486a2528ab27f7d01eaa91ced5306dd10b107bf584710d6d",
       "paragraphCount": 6,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
-      "sourceAvailability": "pending",
-      "proofreading": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "2c2af36b7ef7b9e105e7719150935a71774d1193f63daadbcbb3136fc3251d49"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "a3d7337b9a86f03cb7767685e9dbecc42c03bb4c2ddb7c847be6d1e82902eb04"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "8ba5ddfc695e59a53c6c33e889aab5955ab2fcecc46b57621d37e94be74303d0"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "4c2db8d148718d68fe84aacd3b4adfdd15317c8871a278acef6fddf2429dd861"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "672ff26db26acafbb51bd5577a62c87fde39493a728472454963b25195888daa"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "72697c8420ab82e2696af6cc8b3e584129da9a6efc2d7af21edd68bbfcb64349"
+        }
+      ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "সুফী সাধকগণ",
+          "after": "সুফি সাধকগণ",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "ভারত এবং পাকিস্তান এই সঙ্গীতের",
+          "after": "ভারত এবং পাকিস্তানে এই সঙ্গীতের",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "ভারত উপমহাদেশে ইসলামের গ্রহণযোগ্যতা পেয়েছিলো",
+          "after": "ভারত উপমহাদেশে ইসলাম গ্রহণযোগ্যতা পেয়েছিলো",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বাংলাদেশী বংশোদ্ভূত",
+          "after": "বাংলাদেশি বংশোদ্ভূত",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সবাই আগ্রহ নিয়ে শুনেন",
+          "after": "সবাই আগ্রহ নিয়ে শোনেন",
+          "occurrences": 1,
+          "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-129.json",
         "sourceCommit": "0cce4f627388cd625767028159f3fa831599815b",
         "version": 129,
         "scope": "Rendered metadata, canonical, social tags, Article JSON-LD, language and sitemap checked on every live canonical article. Image existence, headers and catalog/index agreement also passed smoke-live. Search Console indexing and field performance are not certified."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-12T06:57:12.929606+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/68805",
+        "title": "কাওয়ালি গানের অনুষ্ঠান পণ্ড",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২০ জানুয়ারি ২০২২, ১৩:০৮",
+        "scope": "Read complete main publisher text lines 13–25 through author bio 27–29, with title/author/date lines 1–7. Ignore repeated article rendering from line 32 onward. Matching title, author and primary online date. Preserve longer supplied six-paragraph manuscript, quotation/lyric transliterations and named people; do not import publisher copy edits or omissions. No print date inferred."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T06:57:12.929606+00:00",
+        "url": "https://www.shampratikdeshkal.com/opinion/68805",
+        "title": "কাওয়ালি গানের অনুষ্ঠান পণ্ড",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "displayDate": "২০ জানুয়ারি ২০২২, ১৩:০৮",
+        "scope": "Read complete main publisher text lines 13–25 through author bio 27–29, with title/author/date lines 1–7. Ignore repeated article rendering from line 32 onward. Matching title, author and primary online date. Preserve longer supplied six-paragraph manuscript, quotation/lyric transliterations and named people; do not import publisher copy edits or omissions. No print date inferred."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T06:57:14.053Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "67a1fc20de5749c41565b7e4834f7dd63820a7089f2ac281a965793d146e6387",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Read all six local paragraphs, title, caption and headings fully in two bounded chunks, then complete Deshkal main text and author bio lines 13–29. Five narrow vowel/case-ending corrections, including remove erroneous possessive from grammatical subject ইসলাম, retain same meaning. Preserve all named people (including publisher-repeated শফিউল আলম), quotations and phonetic lyric transliterations, historical biographical political religious musical assertions and numbers without factual/name-identity substitution. Keep older ব্যাণ্ড রেসপণ্ড ছিলো ধরণ অবসায়ন and existing repeated phrase স্পষ্ট ঘোষণা করে ঘোষণা দিয়েছেন outside spelling/punctuation scope. Publisher headline author and original online date 20 January 2022 13:08 freshly verified; no print date inferred."
+        ]
       }
     },
     {

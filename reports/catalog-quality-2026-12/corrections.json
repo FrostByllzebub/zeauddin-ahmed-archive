@@ -6435,5 +6435,58 @@
       "occurrences": 1,
       "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
     }
+  ],
+  "2022-01-22-amader-jibon-amader-shontan": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "আমেরিকার এক মা সন্তান বিক্রির বিজ্ঞপ্তি",
+      "after": "আমেরিকার এক মাকে সন্তান বিক্রির বিজ্ঞপ্তি",
+      "occurrences": 1,
+      "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "৪৫ হাজার টাকায় বিনিময়ে",
+      "after": "৪৫ হাজার টাকার বিনিময়ে",
+      "occurrences": 1,
+      "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+    }
+  ],
+  "2022-01-20-kawali-ganer-onushthan-pond": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "সুফী সাধকগণ",
+      "after": "সুফি সাধকগণ",
+      "occurrences": 1,
+      "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "ভারত এবং পাকিস্তান এই সঙ্গীতের",
+      "after": "ভারত এবং পাকিস্তানে এই সঙ্গীতের",
+      "occurrences": 1,
+      "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "ভারত উপমহাদেশে ইসলামের গ্রহণযোগ্যতা পেয়েছিলো",
+      "after": "ভারত উপমহাদেশে ইসলাম গ্রহণযোগ্যতা পেয়েছিলো",
+      "occurrences": 1,
+      "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "বাংলাদেশী বংশোদ্ভূত",
+      "after": "বাংলাদেশি বংশোদ্ভূত",
+      "occurrences": 1,
+      "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "সবাই আগ্রহ নিয়ে শুনেন",
+      "after": "সবাই আগ্রহ নিয়ে শোনেন",
+      "occurrences": 1,
+      "reason": "Correct short/finite vowel or noun-case ending in narrow context; preserve meaning, quotations and factual claims."
+    }
   ]
 }

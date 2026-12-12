@@ -926,6 +926,29 @@
           }
         }
       }
+    },
+    "2022-01-20-kawali-ganer-onushthan-pond": {
+      "before": {
+        "authorNote": "Samprotik Deshkal source page confirms the title, author, section, and 20 January 2022 publication timestamp.",
+        "publishedAt": "2022-01-20",
+        "publication": "সাম্প্রতিক দেশকাল",
+        "section": "মতামত",
+        "originalUrl": "https://www.shampratikdeshkal.com/opinion/68805"
+      },
+      "after": {
+        "authorNote": "Fresh audit read the complete Sampratik Deshkal article through the author biography. It displays কাওয়ালি গানের অনুষ্ঠান পণ্ড, credits জিয়াউদ্দীন আহমেদ and dates online publication 20 January 2022 at 13:08. The supplied six-paragraph manuscript matches, with publisher paragraph/wording differences; retain its longer text, named people, quotations and claims. Existing primary online date, publication, section and original URL are unchanged. No printed-edition date is inferred from the page."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "source": {
+          "checkedAt": "2026-12-12T06:57:12.929606+00:00",
+          "url": "https://www.shampratikdeshkal.com/opinion/68805",
+          "title": "কাওয়ালি গানের অনুষ্ঠান পণ্ড",
+          "author": "জিয়াউদ্দীন আহমেদ",
+          "displayDate": "২০ জানুয়ারি ২০২২, ১৩:০৮",
+          "scope": "Read complete main publisher text lines 13–25 through author bio 27–29, with title/author/date lines 1–7. Ignore repeated article rendering from line 32 onward. Matching title, author and primary online date. Preserve longer supplied six-paragraph manuscript, quotation/lyric transliterations and named people; do not import publisher copy edits or omissions. No print date inferred."
+        }
+      }
     }
   }
 }
