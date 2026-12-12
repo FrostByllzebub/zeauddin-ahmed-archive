@@ -10509,5 +10509,71 @@
       "occurrences": 1,
       "reason": "Correct finite ওঠে only; preserve all names, titles, direct quotations and historical assertions."
     }
+  ],
+  "2019-04-28-bidhbngsi-atmghati-boma": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "প্রভাকরণ ও তার পরিবারে শিশুসহ",
+      "after": "প্রভাকরণ ও তার পরিবারের শিশুসহ",
+      "occurrences": 1,
+      "reason": "Correct narrow possessive/vowel/finite spelling only; preserve all historical assertions, dates, figures, names and quotations."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "বৌদ্ধরা জড় হচ্ছে",
+      "after": "বৌদ্ধরা জড়ো হচ্ছে",
+      "occurrences": 1,
+      "reason": "Correct narrow possessive/vowel/finite spelling only; preserve all historical assertions, dates, figures, names and quotations."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "অতিরিক্ত সচেষ্ট হয়ে উঠেন।",
+      "after": "অতিরিক্ত সচেষ্ট হয়ে ওঠেন।",
+      "occurrences": 1,
+      "reason": "Correct narrow possessive/vowel/finite spelling only; preserve all historical assertions, dates, figures, names and quotations."
+    }
+  ],
+  "2019-04-14-madrasar-adhyksher-kamukta": [
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "কামুক হয়ে উঠে।",
+      "after": "কামুক হয়ে ওঠে।",
+      "occurrences": 1,
+      "reason": "Correct finite ওঠে only; preserve all historical claims, quoted law, religious wording, figures and names."
+    }
+  ],
+  "2019-04-07-agun-agun": [
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "পঙ্গু সহকর্মীর আকুতি ভ্রূক্ষেপ না করে",
+      "after": "পঙ্গু সহকর্মীর আকুতিতে ভ্রূক্ষেপ না করে",
+      "occurrences": 1,
+      "reason": "Restore required locative suffix in ভ্রূক্ষেপ construction only; preserve all historical assertions."
+    }
+  ],
+  "2019-03-31-eka-ek-nari": [
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "উচ্ছ্বসিত হয়ে উঠে।",
+      "after": "উচ্ছ্বসিত হয়ে ওঠে।",
+      "occurrences": 1,
+      "reason": "Correct finite ওঠে only; preserve all dramatic/recollected details, names and direct quotations."
+    }
+  ],
+  "2019-03-24-upasnalye-jnggi-akrmn": [
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "মুমূর্ষুকে শুধু নড়ে উঠার কারণে",
+      "after": "মুমূর্ষুকে শুধু নড়ে ওঠার কারণে",
+      "occurrences": 1,
+      "reason": "Correct narrow infinitive/case spelling only; preserve all names, quotations and historical allegations/figures."
+    },
+    {
+      "field": "body.0.paragraphs.11",
+      "before": "দুটি গির্জায় বোমা হামলা ১৪ জন",
+      "after": "দুটি গির্জায় বোমা হামলায় ১৪ জন",
+      "occurrences": 1,
+      "reason": "Correct narrow infinitive/case spelling only; preserve all names, quotations and historical allegations/figures."
+    }
   ]
 }
