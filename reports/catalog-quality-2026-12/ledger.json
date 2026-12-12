@@ -11887,8 +11887,8 @@
       "url": "https://zeauddinahmed.com/articles/2024-07-31-shobai-shofolotar-bhagidar-hote-chay",
       "baselineTextSha256": "c2055fd17e88dc5025d1e386c999d48526c5d44a6b36984f455a4b2210e5809b",
       "paragraphCount": 11,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "needs-owner-confirmation",
       "seo": "verified",
@@ -11936,7 +11936,26 @@
           "url": "https://accessibledictionary.gov.bd/bengali-to-english/?alp=&page=180",
           "finding": "গলদঘর্ম is attested, so existing spelling retained rather than unnecessarily standardized."
         }
-      ]
+      ],
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T16:51:33.776537+00:00",
+        "checkpoint": "preserved-publisher-verification-010.json",
+        "notes": "All11 manuscript paragraphs correspond to10 publisher paragraphs with split/merged boundaries. Publisher moves the beginning of block9 into catalog paragraph0, while catalog paragraph1 resumes later in that block. Catalog paragraphs5–6 share sourceblock13 plus manuscript-only explanation. Publisher omits quoted slogans, changes 150 to147 in paragraph0 and abridges/rewords political assertions. Preserve all manuscript numbers, quotations and claims. The unresolved গোড়ার ডিম question remains; publisher does not retain this quote. All non-equal spans inspected; initially truncated portions4,7,8 separately re-read."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T16:51:33.776537+00:00",
+        "checkpoint": "preserved-publisher-verification-010.json",
+        "onlineDate": "2024-07-31",
+        "publisherDateLabel": "প্রকাশ: ৩১ জুলাই ২০২৪, ১৯:২৪",
+        "printedEditionDate": null,
+        "notes": "Article-specific প্রকাশ label visually inspected in preserved PDF; full corresponding prose and byline checked. Capture and masthead date excluded."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-12T16:51:33.776537+00:00",
+        "checkpoint": "preserved-publisher-verification-010.json",
+        "allAssetHashesPassed": true,
+        "sourceCaptureDate": "2026-11-01T19:00:17.692Z"
+      }
     },
     {
       "number": 118,
@@ -24140,8 +24159,8 @@
       "url": "https://zeauddinahmed.com/articles/2022-07-21-loadshedding-niye-shorgol",
       "baselineTextSha256": "6d040ff71f26c73462bd3f0a77fddda7fc68b7d24269f97f3ea832865cfbc1ec",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -24263,6 +24282,25 @@
         "notes": [
           "Read title caption headings and all eight paragraphs fully in three bounded outputs. Six বেশি short-vowel and two missing noun-case/consonant corrections. Preserve all economic political energy security technical geographic historical assertions figures production fuel prices quantities percentages dates forecasts and quotations, names and older forms including শ্রীলংকা ইংল্যাণ্ড নিরবচ্ছিন্ন তুলাধুনো. No factual adjudication or argument rewriting. Current source unavailable; no fresh identity/date verification inferred."
         ]
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-12T16:51:33.776537+00:00",
+        "checkpoint": "preserved-publisher-verification-010.json",
+        "notes": "All8 manuscript paragraphs correspond to12 publisher main paragraphs, some combined. Publisher abridges electricity-generation figures, political commentary and gas-exploration examples and rewords several clauses. Full non-equal span review completed; preserve manuscript assertions and examples without factual adjudication."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-12T16:51:33.776537+00:00",
+        "checkpoint": "preserved-publisher-verification-010.json",
+        "onlineDate": "2022-07-21",
+        "publisherDateLabel": "জিয়াউদ্দীন আহমেদ",
+        "printedEditionDate": null,
+        "notes": "Article-specific প্রকাশ label visually inspected in preserved PDF; full corresponding prose and byline checked. Capture and masthead date excluded."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-12T16:51:33.776537+00:00",
+        "checkpoint": "preserved-publisher-verification-010.json",
+        "allAssetHashesPassed": true,
+        "sourceCaptureDate": "2026-11-01T19:03:08.601Z"
       }
     },
     {
