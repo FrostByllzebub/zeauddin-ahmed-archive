@@ -3,16 +3,16 @@
   "catalogArticles": 503,
   "articlesWithoutOriginalUrl": 276,
   "knownPrimarySourceUrls": 227,
-  "checkedSourceUrls": 203,
+  "checkedSourceUrls": 227,
   "inventoriedPrimarySourceUrls": 227,
   "summary": {
-    "captured": 169,
+    "captured": 193,
     "article_not_visible": 34,
     "blocked": 0,
-    "pending_capture": 24,
+    "pending_capture": 0,
     "additionalPublicationsCaptured": 1
   },
-  "reconciledAt": "2026-12-13T15:12:38.365332+00:00",
+  "reconciledAt": "2026-12-13T15:40:23.726378+00:00",
   "captureDescription": "Source-faithful screenshots and visual PDFs of publisher pages. Article-region capture excludes unrelated infinite feeds where necessary. Not publisher-issued PDFs. Original URLs are retained even when unavailable.",
   "scope": "Canonical primary source outcomes plus separately retained verified additional publications. Pending capture is not captured or unavailable. catalogIdentity records current article metadata; historical capture fields and unchanged assets remain preserved.",
   "previousManifest": {
@@ -9695,10 +9695,8 @@
       "slug": "2019-03-10-jitl-imran-khan",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%9C%E0%A6%BF%E0%A6%A4%E0%A6%B2+%E0%A6%87%E0%A6%AE%E0%A6%B0%E0%A6%BE%E0%A6%A8+%E0%A6%96%E0%A6%BE%E0%A6%A8!-48134",
       "resolvedUrl": "https://web.archive.org/web/20190313024944/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%9C%E0%A6%BF%E0%A6%A4%E0%A6%B2+%E0%A6%87%E0%A6%AE%E0%A6%B0%E0%A6%BE%E0%A6%A8+%E0%A6%96%E0%A6%BE%E0%A6%A8%21-48134",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:26:44.451Z",
       "title": "জিতল ইমরান খান!",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9708,16 +9706,42 @@
         "onlineDate": "2019-03-10",
         "publishedDateLabel": "১০ মার্চ ২০১৯",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2019-03-10-jitl-imran-khan/source-20261213.pdf",
+      "screenshot": "preservation/originals/2019-03-10-jitl-imran-khan/source-20261213.png",
+      "rawHtml": "preservation/originals/2019-03-10-jitl-imran-khan/source-20261213.html",
+      "provenance": "preservation/originals/2019-03-10-jitl-imran-khan/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2019-03-10-jitl-imran-khan/source-20261213.pdf",
+          "bytes": 418725,
+          "sha256": "cc4f9b54bc47256a50cf52c28f9c53f9bd2af1da3785cce69ea57884ebd9c155"
+        },
+        {
+          "path": "preservation/originals/2019-03-10-jitl-imran-khan/source-20261213.png",
+          "bytes": 1514089,
+          "sha256": "c6388c348fd90d8d34cf4b3c2581e56d7b85b7f7050d312723e18433c2b5188b"
+        },
+        {
+          "path": "preservation/originals/2019-03-10-jitl-imran-khan/source-20261213.html",
+          "bytes": 44394,
+          "sha256": "6b0714f760f8e34935c27549986ed655859de11ef6d8280b5d5957ad6ac63bb4"
+        },
+        {
+          "path": "preservation/originals/2019-03-10-jitl-imran-khan/provenance-20261213.json",
+          "bytes": 5153,
+          "sha256": "d1a05c907ca2df3b5575e4544c8ac169c1557b3545871b47554af1aa7afb984e"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2019-01-01-nana-sngkte-pakistan",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A6%BE+%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A6%9F%E0%A7%87+%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8-47259/",
       "resolvedUrl": "https://web.archive.org/web/20190302221914/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A6%BE+%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A6%9F%E0%A7%87+%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8-47259/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:27:02.703Z",
       "title": "নানা সংকটে পাকিস্তান",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9727,16 +9751,42 @@
         "onlineDate": null,
         "publishedDateLabel": "২০১৯ (তারিখ অনির্দিষ্ট)",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2019-01-01-nana-sngkte-pakistan/source-20261213.pdf",
+      "screenshot": "preservation/originals/2019-01-01-nana-sngkte-pakistan/source-20261213.png",
+      "rawHtml": "preservation/originals/2019-01-01-nana-sngkte-pakistan/source-20261213.html",
+      "provenance": "preservation/originals/2019-01-01-nana-sngkte-pakistan/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2019-01-01-nana-sngkte-pakistan/source-20261213.pdf",
+          "bytes": 464708,
+          "sha256": "13311b96332ff3fc921ab1026ba23a71b7643a2dfc5ea3652c276b388b222192"
+        },
+        {
+          "path": "preservation/originals/2019-01-01-nana-sngkte-pakistan/source-20261213.png",
+          "bytes": 1316241,
+          "sha256": "41f3dea12ba3dc2a7faa32e5991304499e172ef11113e736e2d31e4483b17180"
+        },
+        {
+          "path": "preservation/originals/2019-01-01-nana-sngkte-pakistan/source-20261213.html",
+          "bytes": 40969,
+          "sha256": "5bc8839c461dadaf0531edf7a3d9613804352e51691da5ff736539654bbc5ebe"
+        },
+        {
+          "path": "preservation/originals/2019-01-01-nana-sngkte-pakistan/provenance-20261213.json",
+          "bytes": 5576,
+          "sha256": "305c35739a271b94d563d9a44288c685c0b7dc919f31d2f3ce557a95fce590dc"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2019-01-01-prkiya-shastiyogy-apradh-ny",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A6%B0%E0%A6%95%E0%A7%80%E0%A7%9F%E0%A6%BE+%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF+%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A6%BE%E0%A6%A7+%E0%A6%A8%E0%A7%9F!-46142/",
       "resolvedUrl": "https://web.archive.org/web/20190212023134/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A6%B0%E0%A6%95%E0%A7%80%E0%A7%9F%E0%A6%BE+%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF+%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A6%BE%E0%A6%A7+%E0%A6%A8%E0%A7%9F%21-46142/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:27:13.509Z",
       "title": "পরকীয়া শাস্তিযোগ্য অপরাধ নয়",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9746,16 +9796,42 @@
         "onlineDate": null,
         "publishedDateLabel": "২০১৯ (তারিখ অনির্দিষ্ট)",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2019-01-01-prkiya-shastiyogy-apradh-ny/source-20261213.pdf",
+      "screenshot": "preservation/originals/2019-01-01-prkiya-shastiyogy-apradh-ny/source-20261213.png",
+      "rawHtml": "preservation/originals/2019-01-01-prkiya-shastiyogy-apradh-ny/source-20261213.html",
+      "provenance": "preservation/originals/2019-01-01-prkiya-shastiyogy-apradh-ny/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2019-01-01-prkiya-shastiyogy-apradh-ny/source-20261213.pdf",
+          "bytes": 507555,
+          "sha256": "9b3693fed5c029fcb4a1bc4dd1f3e5bc748a508181b180a9fbcf6f6ca4412704"
+        },
+        {
+          "path": "preservation/originals/2019-01-01-prkiya-shastiyogy-apradh-ny/source-20261213.png",
+          "bytes": 1305372,
+          "sha256": "ebcbd61c9347397b28f37e00b15add43978a796bd37266c4281bed53e012ab2d"
+        },
+        {
+          "path": "preservation/originals/2019-01-01-prkiya-shastiyogy-apradh-ny/source-20261213.html",
+          "bytes": 39928,
+          "sha256": "0cfd9042859316885ae21d1d0f2c3f5d11ddc65116dab61c268c0368123783db"
+        },
+        {
+          "path": "preservation/originals/2019-01-01-prkiya-shastiyogy-apradh-ny/provenance-20261213.json",
+          "bytes": 5708,
+          "sha256": "c7d5e168d1f723b38b3f6ce394c65cbe3380807744cd03bd221e9ca55cdcee35"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2018-11-18-pakistaner-asiya-bibi",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0+%E0%A6%86%E0%A6%B8%E0%A6%BF%E0%A7%9F%E0%A6%BE+%E0%A6%AC%E0%A6%BF%E0%A6%AC%E0%A6%BF-39604/",
       "resolvedUrl": "https://web.archive.org/web/20181124011033/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0+%E0%A6%86%E0%A6%B8%E0%A6%BF%E0%A7%9F%E0%A6%BE+%E0%A6%AC%E0%A6%BF%E0%A6%AC%E0%A6%BF-39604/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:27:25.857Z",
       "title": "পাকিস্তানের আসিয়া বিবি",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9765,16 +9841,42 @@
         "onlineDate": "2018-11-18",
         "publishedDateLabel": "১৮ নভেম্বর ২০১৮",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2018-11-18-pakistaner-asiya-bibi/source-20261213.pdf",
+      "screenshot": "preservation/originals/2018-11-18-pakistaner-asiya-bibi/source-20261213.png",
+      "rawHtml": "preservation/originals/2018-11-18-pakistaner-asiya-bibi/source-20261213.html",
+      "provenance": "preservation/originals/2018-11-18-pakistaner-asiya-bibi/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2018-11-18-pakistaner-asiya-bibi/source-20261213.pdf",
+          "bytes": 513556,
+          "sha256": "2b9cbf333d838a9bc53b47d92e17faddf40bcf3b65a08dd7aa53263e6f2f1aaa"
+        },
+        {
+          "path": "preservation/originals/2018-11-18-pakistaner-asiya-bibi/source-20261213.png",
+          "bytes": 1448700,
+          "sha256": "c469c8a6dcfb239e409fd47e4b3928f11a823f8932d5ec497a53a4e295b1b6d7"
+        },
+        {
+          "path": "preservation/originals/2018-11-18-pakistaner-asiya-bibi/source-20261213.html",
+          "bytes": 42925,
+          "sha256": "2e97ced06ec1cadb03b1db320394cc66d1c02209faa0b2df0405c1add8b69812"
+        },
+        {
+          "path": "preservation/originals/2018-11-18-pakistaner-asiya-bibi/provenance-20261213.json",
+          "bytes": 5667,
+          "sha256": "9ff6bc210859ab4f2a76460e9765c0fddb13e68a7355f5cf9de5f0d2abd89ab9"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2018-10-14-yuddher-astr-dhrshn",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0+%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0+%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3-36888/",
       "resolvedUrl": "https://web.archive.org/web/20181018184430/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0+%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0+%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3-36888/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:27:42.648Z",
       "title": "যুদ্ধের অস্ত্র ধর্ষণ",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9784,16 +9886,42 @@
         "onlineDate": "2018-10-14",
         "publishedDateLabel": "১৪ অক্টোবর ২০১৮",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2018-10-14-yuddher-astr-dhrshn/source-20261213.pdf",
+      "screenshot": "preservation/originals/2018-10-14-yuddher-astr-dhrshn/source-20261213.png",
+      "rawHtml": "preservation/originals/2018-10-14-yuddher-astr-dhrshn/source-20261213.html",
+      "provenance": "preservation/originals/2018-10-14-yuddher-astr-dhrshn/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2018-10-14-yuddher-astr-dhrshn/source-20261213.pdf",
+          "bytes": 520032,
+          "sha256": "f573a2f2b73df4e15484c24660d10103d88f5daeaaae9c7c9ba1a34362b8a646"
+        },
+        {
+          "path": "preservation/originals/2018-10-14-yuddher-astr-dhrshn/source-20261213.png",
+          "bytes": 1272579,
+          "sha256": "4d0c5d485fd5ae1d77fb4caec13b0077571e057f99c12a9e7f63bb85b4168d61"
+        },
+        {
+          "path": "preservation/originals/2018-10-14-yuddher-astr-dhrshn/source-20261213.html",
+          "bytes": 38446,
+          "sha256": "d9c4a1a24822cb65cc6610f999dedb2e5323d095f241f0a74933edc8806f295d"
+        },
+        {
+          "path": "preservation/originals/2018-10-14-yuddher-astr-dhrshn/provenance-20261213.json",
+          "bytes": 5497,
+          "sha256": "c3dedd71e2b33b37a0cc8949ede7df8cb4209ec7ecc758e2a1081ea43b88d6e6"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2018-09-30-banka-kthay-unnyn-mlin",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE+%E0%A6%95%E0%A6%A5%E0%A6%BE%E0%A7%9F+%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A7%9F%E0%A6%A8+%E0%A6%AE%E0%A6%B2%E0%A6%BF%E0%A6%A8-35863/",
       "resolvedUrl": "https://web.archive.org/web/20181002161024/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE+%E0%A6%95%E0%A6%A5%E0%A6%BE%E0%A7%9F+%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A7%9F%E0%A6%A8+%E0%A6%AE%E0%A6%B2%E0%A6%BF%E0%A6%A8-35863/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:28:44.874Z",
       "title": "বাঁকা কথায় উন্নয়ন মলিন",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9803,16 +9931,42 @@
         "onlineDate": "2018-09-30",
         "publishedDateLabel": "৩০ সেপ্টেম্বর ২০১৮",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2018-09-30-banka-kthay-unnyn-mlin/source-20261213.pdf",
+      "screenshot": "preservation/originals/2018-09-30-banka-kthay-unnyn-mlin/source-20261213.png",
+      "rawHtml": "preservation/originals/2018-09-30-banka-kthay-unnyn-mlin/source-20261213.html",
+      "provenance": "preservation/originals/2018-09-30-banka-kthay-unnyn-mlin/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2018-09-30-banka-kthay-unnyn-mlin/source-20261213.pdf",
+          "bytes": 487109,
+          "sha256": "0d17bb8a1c265a59e2c50737f57a91dce9307e8d1742c09faf17c9bcd42cf143"
+        },
+        {
+          "path": "preservation/originals/2018-09-30-banka-kthay-unnyn-mlin/source-20261213.png",
+          "bytes": 1202117,
+          "sha256": "87dc8ee6098ab01861abcef831b80d09ce36593eabe68730a288855fd54a4ce6"
+        },
+        {
+          "path": "preservation/originals/2018-09-30-banka-kthay-unnyn-mlin/source-20261213.html",
+          "bytes": 35658,
+          "sha256": "048488b3051f79d1d2eef9b906ae600ccbe2e7704fc33c5a4f846eff71118b8b"
+        },
+        {
+          "path": "preservation/originals/2018-09-30-banka-kthay-unnyn-mlin/provenance-20261213.json",
+          "bytes": 5494,
+          "sha256": "c1ce9f6bdf5b30a8e6c37648421490fdec88d949835bf56fcb017b8af8ae777c"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2018-09-09-gnpribhne-youn-niryatn",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%97%E0%A6%A3%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B9%E0%A6%A8%E0%A7%87+%E0%A6%AF%E0%A7%8C%E0%A6%A8+%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A6%A8-34275/",
       "resolvedUrl": "https://web.archive.org/web/20180910133401/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%97%E0%A6%A3%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B9%E0%A6%A8%E0%A7%87+%E0%A6%AF%E0%A7%8C%E0%A6%A8+%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A6%A8-34275/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:28:59.853Z",
       "title": "গণপরিবহনে যৌন নির্যাতন",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9822,16 +9976,42 @@
         "onlineDate": "2018-09-09",
         "publishedDateLabel": "৯ সেপ্টেম্বর ২০১৮",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2018-09-09-gnpribhne-youn-niryatn/source-20261213.pdf",
+      "screenshot": "preservation/originals/2018-09-09-gnpribhne-youn-niryatn/source-20261213.png",
+      "rawHtml": "preservation/originals/2018-09-09-gnpribhne-youn-niryatn/source-20261213.html",
+      "provenance": "preservation/originals/2018-09-09-gnpribhne-youn-niryatn/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2018-09-09-gnpribhne-youn-niryatn/source-20261213.pdf",
+          "bytes": 509235,
+          "sha256": "3b4ae5116ed9e35bc68ed68d4a669566750110f852828f376a7a19bcf218a598"
+        },
+        {
+          "path": "preservation/originals/2018-09-09-gnpribhne-youn-niryatn/source-20261213.png",
+          "bytes": 1208973,
+          "sha256": "b293804b9556f114b0ce53e86227eb2407e40f847e801a0aec5df0522c6fb564"
+        },
+        {
+          "path": "preservation/originals/2018-09-09-gnpribhne-youn-niryatn/source-20261213.html",
+          "bytes": 36853,
+          "sha256": "7cb8ae16ef951d46229146a2b35cb7b98955dd8353ada82b51750ad6492284af"
+        },
+        {
+          "path": "preservation/originals/2018-09-09-gnpribhne-youn-niryatn/provenance-20261213.json",
+          "bytes": 5530,
+          "sha256": "fabd19876c9010244c6f27471f2449c7ecdeecf3dfa14619b5aa51dcd8a6012c"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2018-09-02-grur-guntay-mrityu",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%97%E0%A6%B0%E0%A7%81%E0%A6%B0+%E0%A6%97%E0%A7%81%E0%A6%81%E0%A6%A4%E0%A6%BE%E0%A7%9F+%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-33676/",
       "resolvedUrl": "https://web.archive.org/web/20180908180758/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%97%E0%A6%B0%E0%A7%81%E0%A6%B0+%E0%A6%97%E0%A7%81%E0%A6%81%E0%A6%A4%E0%A6%BE%E0%A7%9F+%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-33676/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:29:14.120Z",
       "title": "গরুর গুঁতায় মৃত্যু",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9841,16 +10021,42 @@
         "onlineDate": "2018-09-02",
         "publishedDateLabel": "২ সেপ্টেম্বর ২০১৮",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2018-09-02-grur-guntay-mrityu/source-20261213.pdf",
+      "screenshot": "preservation/originals/2018-09-02-grur-guntay-mrityu/source-20261213.png",
+      "rawHtml": "preservation/originals/2018-09-02-grur-guntay-mrityu/source-20261213.html",
+      "provenance": "preservation/originals/2018-09-02-grur-guntay-mrityu/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2018-09-02-grur-guntay-mrityu/source-20261213.pdf",
+          "bytes": 292545,
+          "sha256": "b16ed636af7695570bfbb5b9b92c7a9f3d601231675dd618c144724d337f483b"
+        },
+        {
+          "path": "preservation/originals/2018-09-02-grur-guntay-mrityu/source-20261213.png",
+          "bytes": 1922877,
+          "sha256": "d49c246c509114ecd1c8f4689d06cf4da0af9aaaf2e2be6052f2e13de2ef2b74"
+        },
+        {
+          "path": "preservation/originals/2018-09-02-grur-guntay-mrityu/source-20261213.html",
+          "bytes": 42302,
+          "sha256": "6f84f87a1419a86a03050e6e1d8d2e0d937f0f7f6fc1b14046dfa98ef7355bf4"
+        },
+        {
+          "path": "preservation/originals/2018-09-02-grur-guntay-mrityu/provenance-20261213.json",
+          "bytes": 5478,
+          "sha256": "718472d248e811e78dfb3b8ec8672381015049a49f3b5ebeea80c2541f8a73e3"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2018-08-05-beproya-gadichalk",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A7%87%E0%A6%AA%E0%A6%B0%E0%A7%8B%E0%A7%9F%E0%A6%BE+%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%95-31781/",
       "resolvedUrl": "https://web.archive.org/web/20190307153226/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A7%87%E0%A6%AA%E0%A6%B0%E0%A7%8B%E0%A7%9F%E0%A6%BE+%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%95-31781/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:29:25.580Z",
       "title": "বেপরোয়া গাড়িচালক",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9860,16 +10066,42 @@
         "onlineDate": "2018-08-05",
         "publishedDateLabel": "৫ আগস্ট ২০১৮",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2018-08-05-beproya-gadichalk/source-20261213.pdf",
+      "screenshot": "preservation/originals/2018-08-05-beproya-gadichalk/source-20261213.png",
+      "rawHtml": "preservation/originals/2018-08-05-beproya-gadichalk/source-20261213.html",
+      "provenance": "preservation/originals/2018-08-05-beproya-gadichalk/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2018-08-05-beproya-gadichalk/source-20261213.pdf",
+          "bytes": 513657,
+          "sha256": "8d633e1f10ffe8e13cd9239a5e14c5d4efd25db85d9444d4afe11115f38a1198"
+        },
+        {
+          "path": "preservation/originals/2018-08-05-beproya-gadichalk/source-20261213.png",
+          "bytes": 1626395,
+          "sha256": "bcfdf36b3d97d3a3a8479f71d56e001ff5bde8f542eeed1335e9f7b9ae5d7c63"
+        },
+        {
+          "path": "preservation/originals/2018-08-05-beproya-gadichalk/source-20261213.html",
+          "bytes": 46051,
+          "sha256": "1bf10b60433a3c31dbf8f989309aa9943d7d6a509baa19fa36ee834dbb8521b5"
+        },
+        {
+          "path": "preservation/originals/2018-08-05-beproya-gadichalk/provenance-20261213.json",
+          "bytes": 5495,
+          "sha256": "8307343511aba23733a0fc342e1885c0cbe4fe57ebdad66e62692e8eb1cee886"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2018-07-29-sngbad-er-bys-bchhr",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%B8%E0%A6%82%E0%A6%AC%E0%A6%BE%E0%A6%A6%E2%80%99%E0%A6%8F%E0%A6%B0%20%E0%A6%AC%E0%A7%9F%E0%A6%B8%20%E0%A7%AC%E0%A7%AD%20%E0%A6%AC%E0%A6%9B%E0%A6%B0%20-31299/",
       "resolvedUrl": "https://web.archive.org/web/20190307112333/http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%B8%E0%A6%82%E0%A6%AC%E0%A6%BE%E0%A6%A6%E2%80%99%E0%A6%8F%E0%A6%B0%20%E0%A6%AC%E0%A7%9F%E0%A6%B8%20%E0%A7%AC%E0%A7%AD%20%E0%A6%AC%E0%A6%9B%E0%A6%B0%20-31299/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:29:36.042Z",
       "title": "‘সংবাদ’-এর বয়স ৬৭ বছর",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9879,16 +10111,42 @@
         "onlineDate": "2018-07-29",
         "publishedDateLabel": "২৯ জুলাই ২০১৮",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2018-07-29-sngbad-er-bys-bchhr/source-20261213.pdf",
+      "screenshot": "preservation/originals/2018-07-29-sngbad-er-bys-bchhr/source-20261213.png",
+      "rawHtml": "preservation/originals/2018-07-29-sngbad-er-bys-bchhr/source-20261213.html",
+      "provenance": "preservation/originals/2018-07-29-sngbad-er-bys-bchhr/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2018-07-29-sngbad-er-bys-bchhr/source-20261213.pdf",
+          "bytes": 293764,
+          "sha256": "9d6799df0bafb159f004880cc0134f309ceda80d91e955ec2682500b72804dcc"
+        },
+        {
+          "path": "preservation/originals/2018-07-29-sngbad-er-bys-bchhr/source-20261213.png",
+          "bytes": 1818441,
+          "sha256": "003bc258604ea18c976bedbd8fbe51f1679db62a33b93de4229ca2f5377f0012"
+        },
+        {
+          "path": "preservation/originals/2018-07-29-sngbad-er-bys-bchhr/source-20261213.html",
+          "bytes": 41492,
+          "sha256": "fb0f4d62edf53176cedc6b400d76a89c2df0ff2c064a76ab2fc275b05456075b"
+        },
+        {
+          "path": "preservation/originals/2018-07-29-sngbad-er-bys-bchhr/provenance-20261213.json",
+          "bytes": 5571,
+          "sha256": "a749f0f48efea55898b00307235ce129efbb242c80555f8aeb4902fe807c49d4"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2018-07-01-hyakarder-rajtb",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B9%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%A6%E0%A7%87%E0%A6%B0+%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A4%E0%A7%8D%E0%A6%AC-29232",
-      "resolvedUrl": "https://web.archive.org/web/20180706082718/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B9%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%A6%E0%A7%87%E0%A6%B0+%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A4%E0%A7%8D%E0%A6%AC-29232",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "resolvedUrl": "https://web.archive.org/web/20180708051905/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%B9%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%A6%E0%A7%87%E0%A6%B0+%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A4%E0%A7%8D%E0%A6%AC-29232/",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:30:34.044Z",
       "title": "হ্যাকারদের রাজত্ব",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9898,16 +10156,42 @@
         "onlineDate": "2018-07-01",
         "publishedDateLabel": "১ জুলাই ২০১৮",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2018-07-01-hyakarder-rajtb/source-20261213.pdf",
+      "screenshot": "preservation/originals/2018-07-01-hyakarder-rajtb/source-20261213.png",
+      "rawHtml": "preservation/originals/2018-07-01-hyakarder-rajtb/source-20261213.html",
+      "provenance": "preservation/originals/2018-07-01-hyakarder-rajtb/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/source-20261213.pdf",
+          "bytes": 538288,
+          "sha256": "4681acdd7137de820e750a71d4c8fd9eda1c4b7db1ceb58fba400fc7b95ef68a"
+        },
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/source-20261213.png",
+          "bytes": 1689299,
+          "sha256": "d19bbc8601d5b30ae18bc261514bd4ccc5c0242f800a7f745c1a3d15ae4a10e2"
+        },
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/source-20261213.html",
+          "bytes": 46965,
+          "sha256": "9f613c54b614ee97bf7e42f2739fcd76ab6bfef6009b35ae689382a2628e836a"
+        },
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/provenance-20261213.json",
+          "bytes": 5445,
+          "sha256": "e4c58c44606d68444820a515dedc0762532093b00cf9e6f11614947ad4488a43"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2018-06-19-bangladesher-prmila-kheloyad",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0+%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A7%80%E0%A6%B2%E0%A6%BE+%E0%A6%96%E0%A7%87%E0%A6%B2%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A7%9C-28314/",
       "resolvedUrl": "https://web.archive.org/web/20180627001125/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0+%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A7%80%E0%A6%B2%E0%A6%BE+%E0%A6%96%E0%A7%87%E0%A6%B2%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A7%9C-28314/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:30:52.275Z",
       "title": "বাংলাদেশের প্রমীলা খেলোয়াড়",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9917,16 +10201,42 @@
         "onlineDate": "2018-06-19",
         "publishedDateLabel": "১৯ জুন ২০১৮",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2018-06-19-bangladesher-prmila-kheloyad/source-20261213.pdf",
+      "screenshot": "preservation/originals/2018-06-19-bangladesher-prmila-kheloyad/source-20261213.png",
+      "rawHtml": "preservation/originals/2018-06-19-bangladesher-prmila-kheloyad/source-20261213.html",
+      "provenance": "preservation/originals/2018-06-19-bangladesher-prmila-kheloyad/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2018-06-19-bangladesher-prmila-kheloyad/source-20261213.pdf",
+          "bytes": 457612,
+          "sha256": "9495faf1cd7d3d02d3ae395d7f94fff1eebeaf1be0e1feb0e8ef5e82ac15c733"
+        },
+        {
+          "path": "preservation/originals/2018-06-19-bangladesher-prmila-kheloyad/source-20261213.png",
+          "bytes": 1026873,
+          "sha256": "af3932e240050f04efbcc7eb1572d0ed6a235612773446e597021c357b762497"
+        },
+        {
+          "path": "preservation/originals/2018-06-19-bangladesher-prmila-kheloyad/source-20261213.html",
+          "bytes": 33483,
+          "sha256": "b617b57e9cfda71f2f45e25eee5c5ed1e8964091e855ec9c8f0e92ac5b17ffd1"
+        },
+        {
+          "path": "preservation/originals/2018-06-19-bangladesher-prmila-kheloyad/provenance-20261213.json",
+          "bytes": 6028,
+          "sha256": "55aac2a81c01a962209c423f6c6941793637de50f44ff9c9f976f1654b467de2"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2018-06-03-ma-der-grbhdharn",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AE%E0%A6%BE%E2%80%99%E0%A6%A6%E0%A7%87%E0%A6%B0+%E0%A6%97%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3-27322/",
       "resolvedUrl": "https://web.archive.org/web/20180805151957/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AE%E0%A6%BE%E2%80%99%E0%A6%A6%E0%A7%87%E0%A6%B0+%E0%A6%97%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3-27322/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:31:06.169Z",
       "title": "মা’দের গর্ভধারণ",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9936,16 +10246,42 @@
         "onlineDate": "2018-06-03",
         "publishedDateLabel": "৩ জুন ২০১৮",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2018-06-03-ma-der-grbhdharn/source-20261213.pdf",
+      "screenshot": "preservation/originals/2018-06-03-ma-der-grbhdharn/source-20261213.png",
+      "rawHtml": "preservation/originals/2018-06-03-ma-der-grbhdharn/source-20261213.html",
+      "provenance": "preservation/originals/2018-06-03-ma-der-grbhdharn/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2018-06-03-ma-der-grbhdharn/source-20261213.pdf",
+          "bytes": 536269,
+          "sha256": "4f39f4ab6d743f99cc192c207c52380023623b0b30fcbbfffd11832ab7d89785"
+        },
+        {
+          "path": "preservation/originals/2018-06-03-ma-der-grbhdharn/source-20261213.png",
+          "bytes": 1293198,
+          "sha256": "a1ae16b61b8daa316706d206e3b5867c8184f50f71674c6e51dc3b77f2fb0408"
+        },
+        {
+          "path": "preservation/originals/2018-06-03-ma-der-grbhdharn/source-20261213.html",
+          "bytes": 39629,
+          "sha256": "41519b2d1ce0c2f95037b1015f4cc57f677b21ee55f0517e3bdcde6977cead99"
+        },
+        {
+          "path": "preservation/originals/2018-06-03-ma-der-grbhdharn/provenance-20261213.json",
+          "bytes": 5374,
+          "sha256": "59bb8a80887ded1d0e26a9011366ddc78eacc901b7c63b8b6b81d185224f56e7"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2018-04-29-prbhman-sngskriti-dbitiy-prb",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%B9%E0%A6%AE%E0%A6%BE%E0%A6%A8+%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A6%BF-24750/",
       "resolvedUrl": "https://web.archive.org/web/20180501004759/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%B9%E0%A6%AE%E0%A6%BE%E0%A6%A8+%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A6%BF-24750/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:31:18.684Z",
       "title": "প্রবহমান সংস্কৃতি, দ্বিতীয় পর্ব",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9955,16 +10291,42 @@
         "onlineDate": "2018-04-29",
         "publishedDateLabel": "২৯ এপ্রিল ২০১৮",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2018-04-29-prbhman-sngskriti-dbitiy-prb/source-20261213.pdf",
+      "screenshot": "preservation/originals/2018-04-29-prbhman-sngskriti-dbitiy-prb/source-20261213.png",
+      "rawHtml": "preservation/originals/2018-04-29-prbhman-sngskriti-dbitiy-prb/source-20261213.html",
+      "provenance": "preservation/originals/2018-04-29-prbhman-sngskriti-dbitiy-prb/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2018-04-29-prbhman-sngskriti-dbitiy-prb/source-20261213.pdf",
+          "bytes": 539509,
+          "sha256": "e43d6bc01337809d49a32b1ca93ca1f87f73031bb3ccbd04ef2a7289977454e6"
+        },
+        {
+          "path": "preservation/originals/2018-04-29-prbhman-sngskriti-dbitiy-prb/source-20261213.png",
+          "bytes": 1294443,
+          "sha256": "2b9ef54ece7e64a11189c70bc7de7681c04dff327e6ebb095ba15654fe8c2c26"
+        },
+        {
+          "path": "preservation/originals/2018-04-29-prbhman-sngskriti-dbitiy-prb/source-20261213.html",
+          "bytes": 39228,
+          "sha256": "3d27306f148e0f2a08105bb64f75d144891eade5a2e9410c1bbf8fa38899bb73"
+        },
+        {
+          "path": "preservation/originals/2018-04-29-prbhman-sngskriti-dbitiy-prb/provenance-20261213.json",
+          "bytes": 5650,
+          "sha256": "d88eb9b5d492ce89efc922efb403b7012fe52fedb92649898f321af6eedac6d2"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2018-04-08-kauke-chhad-deya-hbe-na",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A6%BE%E0%A6%89%E0%A6%95%E0%A7%87+%E0%A6%9B%E0%A6%BE%E0%A7%9C+%E0%A6%A6%E0%A7%87%E0%A7%9F%E0%A6%BE+%E0%A6%B9%E0%A6%AC%E0%A7%87+%E0%A6%A8%E0%A6%BE-23322/",
       "resolvedUrl": "https://web.archive.org/web/20180415193253/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A6%BE%E0%A6%89%E0%A6%95%E0%A7%87+%E0%A6%9B%E0%A6%BE%E0%A7%9C+%E0%A6%A6%E0%A7%87%E0%A7%9F%E0%A6%BE+%E0%A6%B9%E0%A6%AC%E0%A7%87+%E0%A6%A8%E0%A6%BE-23322/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:31:36.887Z",
       "title": "কাউকে ছাড় দেয়া হবে না",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9974,16 +10336,42 @@
         "onlineDate": "2018-04-08",
         "publishedDateLabel": "৮ এপ্রিল ২০১৮",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2018-04-08-kauke-chhad-deya-hbe-na/source-20261213.pdf",
+      "screenshot": "preservation/originals/2018-04-08-kauke-chhad-deya-hbe-na/source-20261213.png",
+      "rawHtml": "preservation/originals/2018-04-08-kauke-chhad-deya-hbe-na/source-20261213.html",
+      "provenance": "preservation/originals/2018-04-08-kauke-chhad-deya-hbe-na/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2018-04-08-kauke-chhad-deya-hbe-na/source-20261213.pdf",
+          "bytes": 499568,
+          "sha256": "93adae8fed38465bd757ac44db9a70b83c387144ae0cfc887b79ee77dbdfac06"
+        },
+        {
+          "path": "preservation/originals/2018-04-08-kauke-chhad-deya-hbe-na/source-20261213.png",
+          "bytes": 1380101,
+          "sha256": "9817a1d4c6dd06a9c3a456f1865b9b6333ac7a9f939118f297cfdad342565d68"
+        },
+        {
+          "path": "preservation/originals/2018-04-08-kauke-chhad-deya-hbe-na/source-20261213.html",
+          "bytes": 41018,
+          "sha256": "0c9fc45f2b6d2a24f3a97d005ce2c7af072a9ca5895965b6a1c22905b6d9c357"
+        },
+        {
+          "path": "preservation/originals/2018-04-08-kauke-chhad-deya-hbe-na/provenance-20261213.json",
+          "bytes": 5567,
+          "sha256": "c454ad5a0b2ce9cee778e73af1d61eb79d7faf60db2d568f396dd0467648b80b"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2018-04-01-sbjatik-chiki-sa",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%95+%E0%A6%9A%E0%A6%BF%E0%A6%95%E0%A6%BF%E0%A7%8E%E0%A6%B8%E0%A6%BE-22839/",
       "resolvedUrl": "https://web.archive.org/web/20180406052054/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%95+%E0%A6%9A%E0%A6%BF%E0%A6%95%E0%A6%BF%E0%A7%8E%E0%A6%B8%E0%A6%BE-22839/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:33:02.316Z",
       "title": "স্বাজাতিক চিকিৎসা",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9993,16 +10381,42 @@
         "onlineDate": "2018-04-01",
         "publishedDateLabel": "১ এপ্রিল ২০১৮",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2018-04-01-sbjatik-chiki-sa/source-20261213.pdf",
+      "screenshot": "preservation/originals/2018-04-01-sbjatik-chiki-sa/source-20261213.png",
+      "rawHtml": "preservation/originals/2018-04-01-sbjatik-chiki-sa/source-20261213.html",
+      "provenance": "preservation/originals/2018-04-01-sbjatik-chiki-sa/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2018-04-01-sbjatik-chiki-sa/source-20261213.pdf",
+          "bytes": 483719,
+          "sha256": "d7349c8fd44b9004310dd36648d42684eb55808458c119746a0aba7037a6a462"
+        },
+        {
+          "path": "preservation/originals/2018-04-01-sbjatik-chiki-sa/source-20261213.png",
+          "bytes": 1124438,
+          "sha256": "7eb8e4eb191deca84ba1f9d20dde2cc191e05ecfbd99a2ac2c9ba87c3beecdf4"
+        },
+        {
+          "path": "preservation/originals/2018-04-01-sbjatik-chiki-sa/source-20261213.html",
+          "bytes": 38251,
+          "sha256": "246b0070a5fadeed56ea94c8edf5438417c04c321765c8361da52b4c4399eb6f"
+        },
+        {
+          "path": "preservation/originals/2018-04-01-sbjatik-chiki-sa/provenance-20261213.json",
+          "bytes": 5419,
+          "sha256": "71b11faa4e680a1a815a1329ae21a8d89308de6c99dbdce1c86cd01081a4aa0b"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2018-03-11-mrityunjyi-jafr-ikbal",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%9F%E0%A7%80+%E0%A6%9C%E0%A6%BE%E0%A6%AB%E0%A6%B0+%E0%A6%87%E0%A6%95%E0%A6%AC%E0%A6%BE%E0%A6%B2-21403/",
       "resolvedUrl": "https://web.archive.org/web/20180315110718/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%9F%E0%A7%80+%E0%A6%9C%E0%A6%BE%E0%A6%AB%E0%A6%B0+%E0%A6%87%E0%A6%95%E0%A6%AC%E0%A6%BE%E0%A6%B2-21403/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:33:18.412Z",
       "title": "মৃত্যুঞ্জয়ী জাফর ইকবাল",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -10012,16 +10426,42 @@
         "onlineDate": "2018-03-11",
         "publishedDateLabel": "১১ মার্চ ২০১৮",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2018-03-11-mrityunjyi-jafr-ikbal/source-20261213.pdf",
+      "screenshot": "preservation/originals/2018-03-11-mrityunjyi-jafr-ikbal/source-20261213.png",
+      "rawHtml": "preservation/originals/2018-03-11-mrityunjyi-jafr-ikbal/source-20261213.html",
+      "provenance": "preservation/originals/2018-03-11-mrityunjyi-jafr-ikbal/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2018-03-11-mrityunjyi-jafr-ikbal/source-20261213.pdf",
+          "bytes": 485619,
+          "sha256": "36aba6fce51eee2e182a55be6d672f2b41a7aba524c64beff40a258d31f43050"
+        },
+        {
+          "path": "preservation/originals/2018-03-11-mrityunjyi-jafr-ikbal/source-20261213.png",
+          "bytes": 1226725,
+          "sha256": "a378cf5fcfc0172b01b8c471587d315d5e8814a7d7c022664414e2f5bff147dc"
+        },
+        {
+          "path": "preservation/originals/2018-03-11-mrityunjyi-jafr-ikbal/source-20261213.html",
+          "bytes": 38778,
+          "sha256": "c9e9a330d64fdf9b805fc005e9b7077a970e3b8cf5c9243e62e6db95a2679b33"
+        },
+        {
+          "path": "preservation/originals/2018-03-11-mrityunjyi-jafr-ikbal/provenance-20261213.json",
+          "bytes": 5811,
+          "sha256": "88e9a837f6706f80bb4b0b86a5c32f3fe187a611b5cc0a6c099aa5d8f628dfd0"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2018-01-01-kmiuniti-pulishing",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%9F%E0%A6%BF+%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A6%BF%E0%A6%82-17836/",
       "resolvedUrl": "https://web.archive.org/web/20190227025147/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%9F%E0%A6%BF+%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A6%BF%E0%A6%82-17836/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:33:34.223Z",
       "title": "কমিউনিটি পুলিশিং",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -10031,16 +10471,42 @@
         "onlineDate": "2018-01-21",
         "publishedDateLabel": "২১ জানুয়ারি ২০১৮",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2018-01-01-kmiuniti-pulishing/source-20261213.pdf",
+      "screenshot": "preservation/originals/2018-01-01-kmiuniti-pulishing/source-20261213.png",
+      "rawHtml": "preservation/originals/2018-01-01-kmiuniti-pulishing/source-20261213.html",
+      "provenance": "preservation/originals/2018-01-01-kmiuniti-pulishing/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2018-01-01-kmiuniti-pulishing/source-20261213.pdf",
+          "bytes": 507918,
+          "sha256": "2eb2f301c8a04895ca85cd7a24ddca24235c9d4b5dd0f10c31516e98cdd65a46"
+        },
+        {
+          "path": "preservation/originals/2018-01-01-kmiuniti-pulishing/source-20261213.png",
+          "bytes": 1236553,
+          "sha256": "6fcbf4c4f2c9f1dc7be6c3a6a9d327997de6fb1e6c8fda19b086bb2d6aeea46d"
+        },
+        {
+          "path": "preservation/originals/2018-01-01-kmiuniti-pulishing/source-20261213.html",
+          "bytes": 37437,
+          "sha256": "e7b9452eb9ecc04b41153f90db8f9cc76a9eb0fee215fab6be587b239b810bcf"
+        },
+        {
+          "path": "preservation/originals/2018-01-01-kmiuniti-pulishing/provenance-20261213.json",
+          "bytes": 5358,
+          "sha256": "3664aad25d63a9b95a418edbd74a9d92c3eb35fbcea0d62fe8f4f7638a2666a6"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2018-01-01-ftoyabajir-yupkashthe-bli",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AB%E0%A6%A4%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%B0+%E0%A6%AF%E0%A7%82%E0%A6%AA%E0%A6%95%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A7%87+%E0%A6%AC%E0%A6%B2%E0%A6%BF-16726/",
       "resolvedUrl": "https://web.archive.org/web/20180113130317/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AB%E0%A6%A4%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%B0+%E0%A6%AF%E0%A7%82%E0%A6%AA%E0%A6%95%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A7%87+%E0%A6%AC%E0%A6%B2%E0%A6%BF-16726/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:33:50.978Z",
       "title": "ফতোয়াবাজির যূপকাষ্ঠে বলি",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -10050,16 +10516,42 @@
         "onlineDate": "2018-01-07",
         "publishedDateLabel": "৭ জানুয়ারি ২০১৮",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2018-01-01-ftoyabajir-yupkashthe-bli/source-20261213.pdf",
+      "screenshot": "preservation/originals/2018-01-01-ftoyabajir-yupkashthe-bli/source-20261213.png",
+      "rawHtml": "preservation/originals/2018-01-01-ftoyabajir-yupkashthe-bli/source-20261213.html",
+      "provenance": "preservation/originals/2018-01-01-ftoyabajir-yupkashthe-bli/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2018-01-01-ftoyabajir-yupkashthe-bli/source-20261213.pdf",
+          "bytes": 524559,
+          "sha256": "3880ad8244c5f9a74c93c4e622f43ba83c15fcac0f004f7cf2ab3f8cee989c1d"
+        },
+        {
+          "path": "preservation/originals/2018-01-01-ftoyabajir-yupkashthe-bli/source-20261213.png",
+          "bytes": 1298785,
+          "sha256": "ea693647a155b7c5c7ecb06f08145c1e42c0639c1fee6bd0dd8e011645e5e926"
+        },
+        {
+          "path": "preservation/originals/2018-01-01-ftoyabajir-yupkashthe-bli/source-20261213.html",
+          "bytes": 39015,
+          "sha256": "f7324aad434f5b624bc641be9ec664e003c7fe944dbb62133cd259b29783c255"
+        },
+        {
+          "path": "preservation/originals/2018-01-01-ftoyabajir-yupkashthe-bli/provenance-20261213.json",
+          "bytes": 5995,
+          "sha256": "70208fb528068436f76944d73c5ef888140494ec6f60c0f0b85d3e732573e9a4"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2018-01-01-shirchchhede-jllader-abhab",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B6%E0%A6%BF%E0%A6%B0%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A6%E0%A7%87+%E0%A6%9C%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0+%E0%A6%85%E0%A6%AD%E0%A6%BE%E0%A6%AC-18351",
       "resolvedUrl": "https://web.archive.org/web/20180404070602/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B6%E0%A6%BF%E0%A6%B0%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A6%E0%A7%87+%E0%A6%9C%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0+%E0%A6%85%E0%A6%AD%E0%A6%BE%E0%A6%AC-18351",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:34:03.474Z",
       "title": "শিরচ্ছেদে জল্লাদের অভাব",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -10069,16 +10561,42 @@
         "onlineDate": "2018-01-28",
         "publishedDateLabel": "২৮ জানুয়ারি ২০১৮",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2018-01-01-shirchchhede-jllader-abhab/source-20261213.pdf",
+      "screenshot": "preservation/originals/2018-01-01-shirchchhede-jllader-abhab/source-20261213.png",
+      "rawHtml": "preservation/originals/2018-01-01-shirchchhede-jllader-abhab/source-20261213.html",
+      "provenance": "preservation/originals/2018-01-01-shirchchhede-jllader-abhab/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2018-01-01-shirchchhede-jllader-abhab/source-20261213.pdf",
+          "bytes": 516716,
+          "sha256": "74045e29d04fc7448c96b5823c123a1cf14deaa8ce518cdc2b159221f0cf7913"
+        },
+        {
+          "path": "preservation/originals/2018-01-01-shirchchhede-jllader-abhab/source-20261213.png",
+          "bytes": 1192390,
+          "sha256": "6774286e8378315e831fe7f32f6d41511358a28f2aa082b8a0a64edd9c21fe9c"
+        },
+        {
+          "path": "preservation/originals/2018-01-01-shirchchhede-jllader-abhab/source-20261213.html",
+          "bytes": 36541,
+          "sha256": "827f67f4aab8b32c561ebd17062cf3423d87058c5c939081a5f4f90ce64ae084"
+        },
+        {
+          "path": "preservation/originals/2018-01-01-shirchchhede-jllader-abhab/provenance-20261213.json",
+          "bytes": 5956,
+          "sha256": "ec5c23eb77c1024264201f2907d54c32d27b54b22b66fbcaeba55cac7357adf2"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2017-12-10-ishwar-i-shorate-pare",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%88%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A6%87+%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87+%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87%E2%80%99+-14405/",
       "resolvedUrl": "https://web.archive.org/web/20171222045116/http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%88%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A6%87+%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87+%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87%E2%80%99+-14405/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:35:24.547Z",
       "title": "ঈশ্বরই সরাতে পারে",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -10088,16 +10606,42 @@
         "onlineDate": "2017-12-10",
         "publishedDateLabel": "১০ ডিসেম্বর ২০১৭",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2017-12-10-ishwar-i-shorate-pare/source-20261213.pdf",
+      "screenshot": "preservation/originals/2017-12-10-ishwar-i-shorate-pare/source-20261213.png",
+      "rawHtml": "preservation/originals/2017-12-10-ishwar-i-shorate-pare/source-20261213.html",
+      "provenance": "preservation/originals/2017-12-10-ishwar-i-shorate-pare/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2017-12-10-ishwar-i-shorate-pare/source-20261213.pdf",
+          "bytes": 519547,
+          "sha256": "c7e80b08bc43a54af1fcdd39f0c5092a8050c989f0d29f59f95f161c87f92706"
+        },
+        {
+          "path": "preservation/originals/2017-12-10-ishwar-i-shorate-pare/source-20261213.png",
+          "bytes": 1038783,
+          "sha256": "f6c0d62b82d863214c08243bb0f982cc37545896aa380be033da759a0fc2ff20"
+        },
+        {
+          "path": "preservation/originals/2017-12-10-ishwar-i-shorate-pare/source-20261213.html",
+          "bytes": 33530,
+          "sha256": "2532de25b0e789fd2cf281639e0f18ac8912f19cb0fed43d23e344f6e9224b86"
+        },
+        {
+          "path": "preservation/originals/2017-12-10-ishwar-i-shorate-pare/provenance-20261213.json",
+          "bytes": 5755,
+          "sha256": "845df777a988bfd624a881ec0a02b4cc4166698f97eafec1391ddd2b3688625f"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2017-09-10-facebook-er-shuvodik",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AB%E0%A7%87%E0%A6%B8%E0%A6%AC%E0%A7%81%E0%A6%95%E0%A7%87%E0%A6%B0+%E0%A6%B6%E0%A7%81%E0%A6%AD%E0%A6%A6%E0%A6%BF%E0%A6%95-7103/",
       "resolvedUrl": "https://web.archive.org/web/20170916074129/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AB%E0%A7%87%E0%A6%B8%E0%A6%AC%E0%A7%81%E0%A6%95%E0%A7%87%E0%A6%B0+%E0%A6%B6%E0%A7%81%E0%A6%AD%E0%A6%A6%E0%A6%BF%E0%A6%95-7103/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:35:42.117Z",
       "title": "ফেসবুকের শুভদিক",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -10107,16 +10651,42 @@
         "onlineDate": "2017-09-10",
         "publishedDateLabel": "১০ সেপ্টেম্বর ২০১৭",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2017-09-10-facebook-er-shuvodik/source-20261213.pdf",
+      "screenshot": "preservation/originals/2017-09-10-facebook-er-shuvodik/source-20261213.png",
+      "rawHtml": "preservation/originals/2017-09-10-facebook-er-shuvodik/source-20261213.html",
+      "provenance": "preservation/originals/2017-09-10-facebook-er-shuvodik/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2017-09-10-facebook-er-shuvodik/source-20261213.pdf",
+          "bytes": 496459,
+          "sha256": "e4e930a4ce6ee65f81ea84b5f1a72ea71bcaca05a771d518c9dec6ce954ce48c"
+        },
+        {
+          "path": "preservation/originals/2017-09-10-facebook-er-shuvodik/source-20261213.png",
+          "bytes": 1865991,
+          "sha256": "876fd7b326d5e60ab4518445d2a2bf5128f21fd89cc076c7ebe7db946fec1d88"
+        },
+        {
+          "path": "preservation/originals/2017-09-10-facebook-er-shuvodik/source-20261213.html",
+          "bytes": 51971,
+          "sha256": "fb429764f58eff966c77170fbe6fbf6fc7a5d070ebfe0b0bbfd4e55b513a5b0c"
+        },
+        {
+          "path": "preservation/originals/2017-09-10-facebook-er-shuvodik/provenance-20261213.json",
+          "bytes": 6475,
+          "sha256": "521313d947ea43db9d5234eec735c81d3c09add5d81a46b1232353cbfcf8b048"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2017-08-27-choturtho-bishshojuddher-mohora",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%9A%E0%A6%A4%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%A5%20%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0%20%E0%A6%AE%E0%A6%B9%E0%A7%9C%E0%A6%BE!-6129",
       "resolvedUrl": "https://web.archive.org/web/20200529161718/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%9A%E0%A6%A4%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%A5%20%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0%20%E0%A6%AE%E0%A6%B9%E0%A7%9C%E0%A6%BE%21-6129",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:36:00.534Z",
       "title": "চতুর্থ বিশ্বযুদ্ধের মহড়া!",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -10126,16 +10696,42 @@
         "onlineDate": "2017-08-27",
         "publishedDateLabel": "২৭ আগস্ট ২০১৭",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2017-08-27-choturtho-bishshojuddher-mohora/source-20261213.pdf",
+      "screenshot": "preservation/originals/2017-08-27-choturtho-bishshojuddher-mohora/source-20261213.png",
+      "rawHtml": "preservation/originals/2017-08-27-choturtho-bishshojuddher-mohora/source-20261213.html",
+      "provenance": "preservation/originals/2017-08-27-choturtho-bishshojuddher-mohora/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2017-08-27-choturtho-bishshojuddher-mohora/source-20261213.pdf",
+          "bytes": 392595,
+          "sha256": "457ee1802de7d8feb4b0b61a2f4336d2b249a9f99dcd5b6ee9a3baa11ed89e56"
+        },
+        {
+          "path": "preservation/originals/2017-08-27-choturtho-bishshojuddher-mohora/source-20261213.png",
+          "bytes": 1468202,
+          "sha256": "f4b5fb2c21d9c6ac2a2b4c32e04437dec93debf815be40f74fa2509e38e56883"
+        },
+        {
+          "path": "preservation/originals/2017-08-27-choturtho-bishshojuddher-mohora/source-20261213.html",
+          "bytes": 44024,
+          "sha256": "856521552811f756b3a677990d80f199c30f8f0b15f35595d96c3fbbd85ae600"
+        },
+        {
+          "path": "preservation/originals/2017-08-27-choturtho-bishshojuddher-mohora/provenance-20261213.json",
+          "bytes": 6198,
+          "sha256": "60a727e0f90640193374119598c6d8b07c7dbcd50bdb09e86617a0d4bd3bcfcd"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2017-08-20-keshto-betai-chor",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%95%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE+%E0%A6%AC%E0%A7%87%E0%A6%9F%E0%A6%BE%E0%A6%87+%E0%A6%9A%E0%A7%8B%E0%A6%B0%E2%80%99-5486/",
       "resolvedUrl": "https://web.archive.org/web/20170829051258/http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%95%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE+%E0%A6%AC%E0%A7%87%E0%A6%9F%E0%A6%BE%E0%A6%87+%E0%A6%9A%E0%A7%8B%E0%A6%B0%E2%80%99-5486/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:36:26.690Z",
       "title": "কেষ্ট বেটাই চোর",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -10145,7 +10741,35 @@
         "onlineDate": "2017-08-20",
         "publishedDateLabel": "২০ আগস্ট ২০১৭",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2017-08-20-keshto-betai-chor/source-20261213.pdf",
+      "screenshot": "preservation/originals/2017-08-20-keshto-betai-chor/source-20261213.png",
+      "rawHtml": "preservation/originals/2017-08-20-keshto-betai-chor/source-20261213.html",
+      "provenance": "preservation/originals/2017-08-20-keshto-betai-chor/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2017-08-20-keshto-betai-chor/source-20261213.pdf",
+          "bytes": 238587,
+          "sha256": "b1ebc7f46c3b739623e7b4e99de008e415e7147410a0957e3e1988dd83a8989f"
+        },
+        {
+          "path": "preservation/originals/2017-08-20-keshto-betai-chor/source-20261213.png",
+          "bytes": 2161720,
+          "sha256": "f7481d7e5f76de4f8a89ebd67feba6d72c271788ce6072ecdf4edf102df170ea"
+        },
+        {
+          "path": "preservation/originals/2017-08-20-keshto-betai-chor/source-20261213.html",
+          "bytes": 48319,
+          "sha256": "ba49f82637fdfe5eb90121ee745b0452d9807345f45eaa977c8d87966df62898"
+        },
+        {
+          "path": "preservation/originals/2017-08-20-keshto-betai-chor/provenance-20261213.json",
+          "bytes": 6032,
+          "sha256": "cfa5520365bac96187f9c88223ba1ad4a2e88aa5e35a0e2a17864b31e18d6efd"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-286.json"
     },
     {
       "slug": "2025-11-29-tottabodhayok-shorkar-bebosthar-punorjonmo",
