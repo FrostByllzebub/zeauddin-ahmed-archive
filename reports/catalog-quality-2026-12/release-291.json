@@ -1,0 +1,119 @@
+{
+  "version": 291,
+  "verifiedAt": "2026-12-13T13:03:48.715857+00:00",
+  "sourceCommit": "b76d0ef3835d0adca99be5f662f1fca3d23d7417",
+  "githubCommit": "612aed3a59c4d1c306f8c5415d1e992edb86f1f1",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_a6f0ae4368d08191b4eefede11d894b3",
+  "deployment": {
+    "id": "appgdep_6b1e96b6aa148191af2429e55b745dae",
+    "status": "succeeded",
+    "updatedAt": "2026-12-13T12:59:47.032805+00:00"
+  },
+  "archive": {
+    "sha256": "82df6bf5128ac500cabf5ac76e49328557950b514b10289d78f9df787bf426a6",
+    "bytes": 178165760,
+    "files": 1345
+  },
+  "tests": {
+    "passed": 99,
+    "failed": 0,
+    "renderedCanonicalRoutes": 508,
+    "initialFixtureFailuresResolved": "Added required nested source evidence and excluded the separately-tested new date recovery from the unchanged-date fixture set; no runtime guard weakened."
+  },
+  "liveSeo": {
+    "articles": 503,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "liveSourceRows": {
+    "articles": 503,
+    "fullBodiesMatched": 503,
+    "confirmedWrongLinksOmitted": 28,
+    "archivedLinksPreserved": 70,
+    "staleWarnings": 0
+  },
+  "liveVerification": "live-source272-search-assets-291.json",
+  "sourceVerification": "archived-publisher-verification-260.json",
+  "ownerDateConfirmation": "owner-edition-confirmation-261.json",
+  "preservation": "archived-publisher-preservation-262.json",
+  "preservationSummary": {
+    "newOriginalSources": 1,
+    "repositoryGitReferenceHashPairs": 3,
+    "allPdfPagesVisuallyInspected": 6,
+    "registryCaptured": 138,
+    "registryArticleNotVisible": 34,
+    "knownPrimaryUrls": 226,
+    "withoutPrimaryUrls": 277,
+    "scope": "Browser print of original archived newspaper page, not archive website or native newspaper-issued PDF; source media stored in repository/reference backup and deliberately omitted from runtime build."
+  },
+  "source272": {
+    "onlineDate": "2021-10-23",
+    "printedDate": "2021-10-24",
+    "ownerConfirmed": true,
+    "sourceUrlRecovered": true,
+    "readerLinkAdded": true,
+    "stableSlugPreserved": true,
+    "manuscriptUnchanged": true
+  },
+  "all503TitlesBodiesCaptionsUnchanged": true,
+  "other502FullArticleObjectsUnchanged": true,
+  "searchChecks": {
+    "browserSameOriginApiCases": 4,
+    "browserUiApiAndForcedFallbackCases": 4,
+    "bothUnicodeHeadlineFormsFound": true,
+    "yearAndPublicationFiltersVerified": true
+  },
+  "ownerProvenancePacket": {
+    "checkpoint": "owner-provenance-decision-packet-258.json",
+    "readable": "owner-provenance-decision-packet-258.md",
+    "articles": 20,
+    "questions": 20,
+    "everyIssueAndMetadataFingerprintAndLivePageVerified": true,
+    "scope": "The20previously open questions remain open. The newly asked272date question was answered and resolved separately."
+  },
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 442,
+    "corrected": 391,
+    "reviewedParagraphs": 4592,
+    "remaining": 61,
+    "tracks": {
+      "identity": {
+        "verified": 227,
+        "remaining": 276
+      },
+      "datesAndProvenance": {
+        "verified": 212,
+        "remaining": 291
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "githubValidation": {
+    "conclusion": "success",
+    "headSha": "612aed3a59c4d1c306f8c5415d1e992edb86f1f1",
+    "status": "completed",
+    "databaseId": 49112597167
+  },
+  "limitations": [
+    "Full goal remains incomplete;61articles await70wording decisions;276identity checks,291date/provenance checks and20explicit provenance decisions remain.",
+    "Search Console indexing/Google-selected canonicals and field performance are not certified.",
+    "Original publisher spelling, copyediting and layout quirks preserved in source captures; manuscript not rewritten to match those differences."
+  ]
+}

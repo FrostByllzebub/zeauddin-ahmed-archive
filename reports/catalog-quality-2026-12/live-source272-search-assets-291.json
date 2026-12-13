@@ -1,0 +1,90 @@
+{
+  "verifiedAt": "2026-12-13T13:03:17.350932+00:00",
+  "articleBrowser": {
+    "checkedAt": "2026-12-13T13:01:24.280Z",
+    "aside": "লেখাটির পরিচিতি\n\nপ্রকাশনা\nসংবাদ\nলেখক\nজিয়াউদ্দীন আহমেদ\nপ্রকাশের তারিখ\n২৩ অক্টোবর ২০২১\nমূল উৎস\nসংরক্ষিত মূল পাতা ↗",
+    "api": [
+      {
+        "q": "ভোঁতা অনুভূতি চাই",
+        "year": "2021",
+        "status": 200,
+        "body": {
+          "format": 1,
+          "slugs": [
+            "2021-10-24-bhonta-anubhuti-chai"
+          ],
+          "total": 1
+        }
+      },
+      {
+        "q": "ভোঁতা অনুভূতি চাই",
+        "year": "2020",
+        "status": 200,
+        "body": {
+          "format": 1,
+          "slugs": [],
+          "total": 0
+        }
+      },
+      {
+        "q": "ভোঁতা অনুভূতি চাই",
+        "year": "2021",
+        "status": 200,
+        "body": {
+          "format": 1,
+          "slugs": [
+            "2021-10-24-bhonta-anubhuti-chai"
+          ],
+          "total": 1
+        }
+      },
+      {
+        "q": "ভোঁতা অনুভূতি চাই",
+        "year": "2020",
+        "status": 200,
+        "body": {
+          "format": 1,
+          "slugs": [],
+          "total": 0
+        }
+      }
+    ]
+  },
+  "searchBrowser": {
+    "checkedAt": "2026-12-13T13:02:26.781Z",
+    "records": [
+      {
+        "q": "ভোঁতা অনুভূতি চাই",
+        "forcedFallback": false,
+        "links": 1,
+        "date": "২৩ অক্টোবর ২০২১"
+      },
+      {
+        "q": "ভোঁতা অনুভূতি চাই",
+        "forcedFallback": false,
+        "links": 1,
+        "date": "২৩ অক্টোবর ২০২১"
+      },
+      {
+        "q": "ভোঁতা অনুভূতি চাই",
+        "forcedFallback": true,
+        "links": 1,
+        "date": "২৩ অক্টোবর ২০২১"
+      },
+      {
+        "q": "ভোঁতা অনুভূতি চাই",
+        "forcedFallback": true,
+        "links": 1,
+        "date": "২৩ অক্টোবর ২০২১"
+      }
+    ],
+    "forcedRequests": 2,
+    "registry": {
+      "captured": 138,
+      "articleNotVisible": 34,
+      "originalUrls": 226
+    }
+  },
+  "assetsWithRepositoryGitReferenceAgreement": 3,
+  "scope": "All four API query/year cases plus four real-browser API/fallback publication/year cases passed. Preservation HTML/PDF/PNG retained in Git and reference library; media intentionally omitted from runtime deployment. A direct Python default-user-agent API request returned403; actual same-origin browser API calls all returned200. No security policy weakened."
+}
