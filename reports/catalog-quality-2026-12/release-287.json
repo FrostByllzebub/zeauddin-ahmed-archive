@@ -1,0 +1,89 @@
+{
+  "version": {
+    "id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_f934777f86108191a27055e5798a70c5",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "version_number": 287,
+    "source": {
+      "commit_sha": "21dd86ed69dcd2d7c8a6acabe96706d82c0962a4"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_0000000082ec81f59bb444ae7746925f",
+      "content_hash": "sha256:aed8cf385f1c94a3647a2ffc6bf865727dc9bae10e4bd193683b592563bfe104",
+      "size_bytes": 178135040,
+      "file_count": 1345
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "verifiedAt": "2026-12-13T11:27:53.656314+00:00",
+  "sourceCommit": "21dd86ed69dcd2d7c8a6acabe96706d82c0962a4",
+  "githubCommit": "868e42227ba9da6e02520708991f6331054a2a55",
+  "deployment": {
+    "id": "appgdep_6b1e811b89ec81918441eb4d69026b4a",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_f934777f86108191a27055e5798a70c5",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T11:27:36.152912+00:00"
+  },
+  "tests": {
+    "passed": 95,
+    "failed": 0
+  },
+  "liveSeo": {
+    "articles": 503,
+    "technicalFailures": 0
+  },
+  "liveVerification": "live-owner-sources-287.json",
+  "sourceVerification": "archived-publisher-verification-221.json",
+  "preservation": "archived-publisher-preservation-222.json",
+  "editionConfirmations": "owner-edition-confirmation-223.json",
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 442,
+    "corrected": 391,
+    "reviewedParagraphs": 4592,
+    "remaining": 61,
+    "tracks": {
+      "identity": {
+        "verified": 222,
+        "remaining": 281
+      },
+      "datesAndProvenance": {
+        "verified": 207,
+        "remaining": 296
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "scope": "Four existing catalog identities verified against full corresponding primary publisher text. Two online dates corrected and printed days retained in backend on explicit owner confirmation. Stable URLs, all503titles/bodies/captions and other499articleobjects unchanged. Twelve original publisher HTML/PDF/screenshot assets have matching reference and Git-blob hashes. Overall goal remains incomplete.",
+  "nextResearch": "Three exact-path archive candidates in publisher-source-candidates-225.json are not yet fetched/verified. No identity/date promotion from index listings.",
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49103791306,
+    "headSha": "868e42227ba9da6e02520708991f6331054a2a55",
+    "status": "completed"
+  }
+}
