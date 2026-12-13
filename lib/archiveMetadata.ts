@@ -2675,70 +2675,70 @@ export const archiveMetadata = [
   },
   {
     "slug": "2019-11-03-abrarer-mrityu-ebng-chhatr-rajniti-2",
-    "title": "আবরারের মৃত্যু এবং ছাত্ররাজনীতি (2)",
+    "title": "আবরারের মৃত্যু এবং ছাত্ররাজনীতি (২)",
     "publication": "সংবাদ",
     "publishedAt": "2019-11-03",
     "publishedDateLabel": "৩ নভেম্বর ২০১৯"
   },
   {
     "slug": "2019-10-27-abrarer-mrityu-ebng-chhatr-rajniti-1",
-    "title": "আবরারের মৃত্যু এবং ছাত্ররাজনীতি (1)",
+    "title": "আবরারের মৃত্যু এবং ছাত্ররাজনীতি (১)",
     "publication": "সংবাদ",
     "publishedAt": "2019-10-27",
     "publishedDateLabel": "২৭ অক্টোবর ২০১৯"
   },
   {
     "slug": "2019-10-14-juyar-asr-kyasino-2",
-    "title": "জুয়ার আসর ক্যাসিনো (2)",
+    "title": "জুয়ার আসর ক্যাসিনো (২)",
     "publication": "সংবাদ",
     "publishedAt": "2019-10-14",
     "publishedDateLabel": "১৪ অক্টোবর ২০১৯"
   },
   {
     "slug": "2019-10-06-juyar-asr-kyasino-1",
-    "title": "জুয়ার আসর ক্যাসিনো (1)",
+    "title": "জুয়ার আসর ক্যাসিনো (১)",
     "publication": "সংবাদ",
     "publishedAt": "2019-10-06",
     "publishedDateLabel": "৬ অক্টোবর ২০১৯"
   },
   {
     "slug": "2019-09-29-tajiya-michhile-pddln-2",
-    "title": "তাজিয়া মিছিলে পদদলন (2)",
+    "title": "তাজিয়া মিছিলে পদদলন (২)",
     "publication": "সংবাদ",
     "publishedAt": "2019-09-29",
     "publishedDateLabel": "২৯ সেপ্টেম্বর ২০১৯"
   },
   {
     "slug": "2019-09-22-tajiya-michhile-pddln-1",
-    "title": "তাজিয়া মিছিলে পদদলন (1)",
+    "title": "তাজিয়া মিছিলে পদদলন (১)",
     "publication": "সংবাদ",
     "publishedAt": "2019-09-22",
     "publishedDateLabel": "২২ সেপ্টেম্বর ২০১৯"
   },
   {
     "slug": "2019-09-15-asam-kamrup-kamakhya-2",
-    "title": "আসাম কামরূপ কামাখ্যা (2)",
+    "title": "আসাম কামরূপ কামাখ্যা (২)",
     "publication": "সংবাদ",
     "publishedAt": "2019-09-15",
     "publishedDateLabel": "১৫ সেপ্টেম্বর ২০১৯"
   },
   {
     "slug": "2019-09-08-asam-kamrup-kamakhya-1",
-    "title": "আসাম কামরূপ কামাখ্যা (1)",
+    "title": "আসাম কামরূপ কামাখ্যা (১)",
     "publication": "সংবাদ",
     "publishedAt": "2019-09-08",
     "publishedDateLabel": "৮ সেপ্টেম্বর ২০১৯"
   },
   {
     "slug": "2019-09-01-bhusbrg-khyat-kashmir-2",
-    "title": "ভূস্বর্গখ্যাত কাশ্মীর (2)",
+    "title": "ভূস্বর্গখ্যাত কাশ্মীর (২)",
     "publication": "সংবাদ",
     "publishedAt": "2019-09-01",
     "publishedDateLabel": "১ সেপ্টেম্বর ২০১৯"
   },
   {
     "slug": "2019-08-25-bhusbrg-khyat-kashmir-1",
-    "title": "ভূস্বর্গখ্যাত কাশ্মীর (1)",
+    "title": "ভূস্বর্গখ্যাত কাশ্মীর (১)",
     "publication": "সংবাদ",
     "publishedAt": "2019-08-25",
     "publishedDateLabel": "২৫ আগস্ট ২০১৯"
@@ -3221,14 +3221,14 @@ export const archiveMetadata = [
   },
   {
     "slug": "2018-04-29-prbhman-sngskriti-dbitiy-prb",
-    "title": "প্রবহমান সংস্কৃতি, দ্বিতীয় পর্ব",
+    "title": "প্রবহমান সংস্কৃতি (২)",
     "publication": "সংবাদ",
     "publishedAt": "2018-04-29",
     "publishedDateLabel": "২৯ এপ্রিল ২০১৮"
   },
   {
     "slug": "2018-04-22-prbahman-sngskriti-prthm-prb",
-    "title": "প্রবাহমান সংস্কৃতি, প্রথম পর্ব",
+    "title": "প্রবাহমান সংস্কৃতি (১)",
     "publication": "সংবাদ",
     "publishedAt": "2018-04-22",
     "publishedDateLabel": "২২ এপ্রিল ২০১৮"
@@ -3396,35 +3396,35 @@ export const archiveMetadata = [
   },
   {
     "slug": "2017-11-12-hingsro-manush-o-probhubhokto-kukur-2",
-    "title": "হিংস্র মানুষ ও প্রভুভক্ত কুকুর ২",
+    "title": "হিংস্র মানুষ ও প্রভুভক্ত কুকুর (২)",
     "publication": "সংবাদ",
     "publishedAt": "2017-11-12",
     "publishedDateLabel": "১২ নভেম্বর ২০১৭"
   },
   {
     "slug": "2017-11-05-hingsro-manush-o-probhubhokto-kukur-1",
-    "title": "হিংস্র মানুষ ও প্রভুভক্ত কুকুর ১",
+    "title": "হিংস্র মানুষ ও প্রভুভক্ত কুকুর (১)",
     "publication": "সংবাদ",
     "publishedAt": "2017-11-05",
     "publishedDateLabel": "৫ নভেম্বর ২০১৭"
   },
   {
     "slug": "2017-10-29-shasther-bideshmukhin-michil-3",
-    "title": "স্বাস্থ্যের বিদেশমুখিন মিছিল ৩",
+    "title": "স্বাস্থ্যের বিদেশমুখিন মিছিল (৩)",
     "publication": "সংবাদ",
     "publishedAt": "2017-10-29",
     "publishedDateLabel": "২৯ অক্টোবর ২০১৭"
   },
   {
     "slug": "2017-10-22-shasther-bideshmukhin-michil-2",
-    "title": "স্বাস্থ্যের বিদেশমুখিন মিছিল ২",
+    "title": "স্বাস্থ্যের বিদেশমুখিন মিছিল (২)",
     "publication": "সংবাদ",
     "publishedAt": "2017-10-22",
     "publishedDateLabel": "২২ অক্টোবর ২০১৭"
   },
   {
     "slug": "2017-10-16-shasther-bideshmukhin-michil-1",
-    "title": "স্বাস্থ্যের বিদেশমুখিন মিছিল ১",
+    "title": "স্বাস্থ্যের বিদেশমুখিন মিছিল (১)",
     "publication": "সংবাদ",
     "publishedAt": "2017-10-16",
     "publishedDateLabel": "১৬ অক্টোবর ২০১৭"

@@ -11,6 +11,7 @@ import { applyVerifiedLibrarySource } from "./verified-library-sources";
 import { applyRecoveredPublicationDate } from "./recovered-publication-dates";
 import { consolidatedArticles } from "./consolidated-articles";
 import { applyCatalogCleanup } from "./catalog-cleanup";
+import { applyArticleSeriesTitle } from "./article-series";
 
 export type ArchiveArticle = {
   slug: string;
@@ -4828,4 +4829,4 @@ export function getArticle(slug: string) {
   return articles.find((article) => article.slug === slug);
 }
 
-export const articles: ArchiveArticle[] = catalogSourceRecords.filter(article=>!consolidatedArticles[article.slug]).map(applyCatalogCleanup).map(applyCatalogProvenance).map(applyRecoveredPublisherSource).map(applyVerifiedArchivedSource).map(applyVerifiedLibrarySource).map(applyRecoveredPublicationDate);
+export const articles: ArchiveArticle[] = catalogSourceRecords.filter(article=>!consolidatedArticles[article.slug]).map(applyCatalogCleanup).map(applyCatalogProvenance).map(applyRecoveredPublisherSource).map(applyVerifiedArchivedSource).map(applyVerifiedLibrarySource).map(applyRecoveredPublicationDate).map(applyArticleSeriesTitle);

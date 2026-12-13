@@ -8,6 +8,7 @@ import {applyCatalogProvenance} from '../lib/catalog-provenance';
 import {applyRecoveredPublisherSource} from '../lib/recovered-publisher-sources';
 import {exactPublicationDate} from '../lib/publication-dates';
 import {applyRecoveredPublicationDate} from '../lib/recovered-publication-dates';
+import {applyArticleSeriesTitle} from '../lib/article-series';
 import {applyVerifiedArchivedSource, articleSourceLink} from '../lib/verified-archived-sources';
 import verified from '../reports/catalog-quality-2026-12/verified-archived-source-links.json' with {type: 'json'};
 
@@ -20,7 +21,7 @@ test('verified replay links preserve every field except source URLs and preserve
     const actual = applyVerifiedArchivedSource(base);
     assert.deepEqual(Object.keys(entry.after).sort(), ['displayOriginalUrl', 'originalUrl']);
     assert.deepEqual(actual, {...base, ...entry.after});
-    assert.deepEqual(articles.find(a => a.slug === entry.slug), applyRecoveredPublicationDate(actual));
+    assert.deepEqual(articles.find(a => a.slug === entry.slug), applyArticleSeriesTitle(applyRecoveredPublicationDate(actual)));
     assert.deepEqual(frozen, snapshot);
     if (base.originalUrl) assert.equal(actual.originalUrl, base.originalUrl);
     const report = JSON.parse(fs.readFileSync('reports/catalog-quality-2026-12/' + entry.evidence.checkpoint, 'utf8'));
