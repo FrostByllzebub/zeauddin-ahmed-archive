@@ -1,0 +1,111 @@
+{
+  "version": 285,
+  "verifiedAt": "2026-12-13T10:45:45.427575+00:00",
+  "sourceCommit": "f1791f0f9bcdcba43f2563cf199c4c0fda1a0488",
+  "githubCommit": "2d7c0271d1b01f17788cbc717e654de20b6789b8",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_b759f589d0048191b93e9ffb887481ec",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000f1d881f5ac32b5d89e61d904",
+    "content_hash": "sha256:04f4d1c03991f1c1a7da5058f5278f935f023ce3e3ae5509b6a5af298f2796b6",
+    "size_bytes": 178104320,
+    "file_count": 1345
+  },
+  "deployment": {
+    "id": "appgdep_6b1e76b8f5bc819190104547a0f38c0b",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_b759f589d0048191b93e9ffb887481ec",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T10:43:20.926126+00:00"
+  },
+  "tests": {
+    "passed": 93,
+    "failed": 0
+  },
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49099735374,
+    "headSha": "2d7c0271d1b01f17788cbc717e654de20b6789b8",
+    "status": "completed"
+  },
+  "liveSeo": {
+    "articles": 503,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "editorial": {
+    "ownerConfirmations": 3,
+    "spellingOccurrences": 2,
+    "corroboratedNameSpelling": 1,
+    "freshlyReadParagraphs": 24,
+    "checkpoint": "owner-confirmed-review-208.json",
+    "exactLiveBodiesAndUnchanged499OtherRecords": "live-library-285.json",
+    "liveSearch": "live-owner-search-285.json"
+  },
+  "institutionalSource": {
+    "number": 98,
+    "onlineDayOwnerConfirmed": "2025-02-09",
+    "printedDateUnknown": true,
+    "originalPublisherUrlUnknown": true,
+    "copyType": "Library-prepared MicrosoftWordtypesetPDF; not newspaper-issued nativePDF or original publisher webpage screenshot.",
+    "catalogParagraphsVisuallyCompared": 11,
+    "assetsPreservedAndReferenceHashesVerified": 2,
+    "checkpoints": [
+      "institutional-source-verification-204.json",
+      "owner-date-confirmation-205.json",
+      "institutional-source-dispositions-206.json"
+    ]
+  },
+  "researchScope": {
+    "annualIndexesRead": 6,
+    "indexRows": 39095,
+    "articleCategoryRows": 4002,
+    "genericTitleCandidates": 19,
+    "rejectedByDifferentByline": 17,
+    "nonexactTitleUnverified": 2,
+    "limitations": "No exhaustive absence claim. Index metadata alone does not prove full identity or online day."
+  },
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 439,
+    "corrected": 388,
+    "reviewedParagraphs": 4565,
+    "remaining": 64,
+    "tracks": {
+      "identity": {
+        "verified": 216,
+        "remaining": 287
+      },
+      "datesAndProvenance": {
+        "verified": 201,
+        "remaining": 302
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "scope": "Full goal remains incomplete:64editorialcolumns and independent identity/date/provenance research remain. New source evidence strengthens an already indexed entry rather than inflating verification counters."
+}
