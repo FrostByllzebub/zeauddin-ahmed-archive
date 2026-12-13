@@ -1,0 +1,81 @@
+{
+  "version": 272,
+  "verifiedAt": "2026-12-13T07:16:24.536383+00:00",
+  "sourceCommit": "52e13e06e1a5e4face1c63318aab7d5f73fea8fe",
+  "githubCommit": "ea1f988cf0612f962feb85323c345389c67f99be",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_7f4640c0f03c819189f5cd7413dab91d",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000ec0881f5a15bb5721d42facf",
+    "content_hash": "sha256:31625a96b6b759cf670d3255caf0dc68bdccd3e67ab5373c5e5e1d14ecf57fec",
+    "size_bytes": 177735680,
+    "file_count": 1341
+  },
+  "deployment": {
+    "id": "appgdep_6b1e45e868348191bc90b0e88e67085b",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_7f4640c0f03c819189f5cd7413dab91d",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T07:15:01.719345+00:00"
+  },
+  "localGzipSha256": "88d5a226c72c19d1b03ea8e91f2344468dd2cc32ede8fd64e0e8ff10dd8d4494",
+  "localGzipBytes": 129371616,
+  "tests": {
+    "passed": 82,
+    "failed": 0
+  },
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49080680427,
+    "headSha": "ea1f988cf0612f962feb85323c345389c67f99be",
+    "status": "completed"
+  },
+  "technicalSeo": {
+    "articles": 501,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "sourceLinkVerification": {
+    "count": 56,
+    "allArticleParagraphsPreserved": true,
+    "ownerHiddenSourceAbsent": true,
+    "unknownDatePrecisionPreserved": true,
+    "newVerifiedSource": "archived-publisher-verification-124.json"
+  },
+  "catalogDiff": {
+    "articlesCompared": 501,
+    "changed": [
+      {
+        "slug": "2024-09-07-bonyar-jonno-bharat-kototuku-dayi",
+        "fields": [
+          "authorNote",
+          "displayOriginalUrl",
+          "originalUrl"
+        ],
+        "allManuscriptParagraphsUnchanged": true,
+        "dateUnchanged": true
+      }
+    ]
+  },
+  "smoke": {
+    "passed": true,
+    "revision": "092c787e6c5411176f567f8630552b7c8f4301e5694d0e77c5bc01fd966d5d60"
+  },
+  "limitations": [
+    "Full audit incomplete;75partial proofreading/85open editorial questions,289identity and305date/provenance checks remain, plus21provenance issues.",
+    "Archived primary recovered; current live publisher availability and separate printed date not established.",
+    "Existing missing-word question in article113 remains unresolved; no prose changes.",
+    "No new preservation PDF/screenshot created in this source-link release.",
+    "Technical SEO conformance is not Search Console indexing or field performance."
+  ]
+}
