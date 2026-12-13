@@ -1,0 +1,123 @@
+{
+  "version": 297,
+  "verifiedAt": "2026-12-13T15:49:01.812732+00:00",
+  "sourceCommit": "8dbcfc211bb9f18db5e67509371305a684f6590a",
+  "githubCommit": "9ae7468cffaaaec4ea3bbd6d4b105a28c359f18d",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_a06b56d2012481919df7e09050840d53",
+  "deployment": {
+    "id": "appgdep_6b1ebe156aac81919a52f7b83f9e8d10",
+    "status": "succeeded",
+    "updatedAt": "2026-12-13T15:47:48.865127+00:00"
+  },
+  "archive": {
+    "sha256": "6d89a09d5338e77102754fe532b6120ea51df8e7d2bce8dd49d394f53c5be0dd",
+    "bytes": 178216960,
+    "files": 1345
+  },
+  "tests": {
+    "passed": 105,
+    "failed": 0,
+    "renderedCanonicalRoutes": 508
+  },
+  "publisherCaptures": {
+    "newCapturedArticles": 24,
+    "newCanonicalAssets": 96,
+    "newReferenceCopies": 96,
+    "allSourceParagraphsVerified": 370,
+    "pdfPagesVisuallyInspected": 153,
+    "allScreenshotsVisuallyInspected": true,
+    "pendingCapturesBefore": 24,
+    "pendingCapturesAfter": 0,
+    "capturedCatalogArticles": 194,
+    "primaryCaptured": 193,
+    "canonicalAssetCount": 664
+  },
+  "captureEvidence": "archived-publisher-preservation-286.json",
+  "liveBodiesAndSourceRows": {
+    "articles": 503,
+    "fullBodiesMatched": 503,
+    "confirmedWrongLinksOmitted": 28,
+    "archivedLinksPreserved": 71,
+    "staleWarnings": 0
+  },
+  "livePreservationCoverage": {
+    "articles": 503,
+    "primarySources": 227,
+    "capturedArticles": 194,
+    "pendingCaptures": 0,
+    "additionalPublications": 1
+  },
+  "liveCoverageEvidence": "live-preservation-index-297.json",
+  "liveSmoke": {
+    "all503ArticleRoutesAndImagesPassed": true,
+    "documentSecurityHeadersPassed": true,
+    "searchPassed": true,
+    "feedPassed": true,
+    "unauthenticatedPrivateEndpointsDenied": true,
+    "catalogRevision": "5609c58fc8e1ff2695ab2f17d6c6b64d45b5979d4bafa6ca4c3eeb14d683cad9"
+  },
+  "all503CompleteArticleObjectsUnchanged": true,
+  "githubValidation": {
+    "databaseId": 49129496368,
+    "headSha": "9ae7468cffaaaec4ea3bbd6d4b105a28c359f18d",
+    "status": "completed",
+    "conclusion": "success",
+    "fullPreservationGateExecuted": true,
+    "assetHashesVerified": 664
+  },
+  "seoEvidence": {
+    "mostRecentFullLiveAudit": "live-checkpoint-293.json",
+    "all503ArticleObjectsAndSeoCodeUnchanged": true,
+    "localRenderedGateAll508CanonicalRoutesPassed": true,
+    "scope": "No new full live SEO census claimed for this preservation-only release. Prior per-article SEO evidence remains valid; all route titles/canonicals checked by live smoke."
+  },
+  "immutableBaselineSha256": "062972a492ac4aa6f2b71369968bd096cbc460641975646371d6b6a65372c2b1",
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 442,
+    "corrected": 391,
+    "reviewedParagraphs": 4592,
+    "remaining": 61,
+    "tracks": {
+      "identity": {
+        "verified": 228,
+        "remaining": 275
+      },
+      "datesAndProvenance": {
+        "verified": 213,
+        "remaining": 290
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "limitations": [
+    "Full audit remains incomplete:61articles await70wording decisions;275identity and290date/provenance checks remain, including20explicit provenance questions.",
+    "The finite54-entry capture queue is complete.34primary URLs remain article-not-visible and276articles have no retained primary source URL. Capture status does not settle publication-date questions.",
+    "Older publisher stylesheets or linked images may be missing. PDFs preserve the original rendered publisher page with12mm print margins; they are not publisher-issued PDFs. No article text, original URL or date changed.",
+    "Search Console indexing, Google-selected canonical and field performance are not certified."
+  ],
+  "captureOrderEvidence": "publisher-capture-validation-287.json",
+  "all96NewReferenceBackupHashesVerified": true,
+  "all568PreviousAssetRecordsUnchanged": true,
+  "all664CanonicalGitBlobHashesVerified": true,
+  "historical54EntryCaptureQueueComplete": true,
+  "sourcePushRecovery": {
+    "failedAttempts": 2,
+    "error": "TLS bad record MAC during Git push",
+    "recovery": "Retried with HTTP/1.1; helper verified exact remote HEAD before saving version. No history rewriting or duplicate deployments."
+  }
+}
