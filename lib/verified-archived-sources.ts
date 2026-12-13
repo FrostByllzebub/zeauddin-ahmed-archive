@@ -1,4 +1,5 @@
 import type {ArchiveArticle} from './articles';
+import {brokenSourceUrls} from './brokenSourceUrls';
 import verified from '../reports/catalog-quality-2026-12/verified-archived-source-links.json' with {type: 'json'};
 
 const entries = new Map(verified.entries.map(entry => [entry.slug, entry]));
@@ -28,6 +29,7 @@ export function applyVerifiedArchivedSource(article: ArchiveArticle): ArchiveArt
 
 export function articleSourceLink(article: Pick<ArchiveArticle, 'originalUrl' | 'displayOriginalUrl' | 'hideOriginalSource'>) {
   if (article.hideOriginalSource) return undefined;
+  if (!article.displayOriginalUrl && brokenSourceUrls.has(article.originalUrl)) return undefined;
   const url = article.displayOriginalUrl || article.originalUrl;
   if (!url) return undefined;
   if (url.startsWith('https://library.parliament.gov.bd:8081/news_file/')) {

@@ -50,8 +50,11 @@ for (const { route, title } of routes) {
     const article = articles.find(a => route === `/articles/${a.slug}`)!;
     const sourceAside = html.match(/<aside class="admin-card"[\s\S]*?<\/aside>/)?.[0] ?? '';
     const sourceLink = articleSourceLink(article);
+    assert(!sourceAside.includes('source-status-broken'), `Stale source warning returned: ${route}`);
     if (article.hideOriginalSource) {
       assert(!sourceAside.includes('<dt>মূল উৎস</dt>'), `Owner-hidden source returned: ${route}`);
+    } else if (!sourceLink && !article.sourceEditions?.length) {
+      assert(!sourceAside.includes('<dt>মূল উৎস</dt>'), `Empty or misleading source row returned: ${route}`);
     } else if (sourceLink && !article.sourceEditions?.length) {
       const links = [...sourceAside.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
       assert(links.some(link => decode(link[1]) === sourceLink.url && decode(link[2].replace(/<[^>]*>/g, '')).includes(sourceLink.label)), `Verified source link or label missing: ${route}`);
