@@ -1,0 +1,127 @@
+{
+  "version": 298,
+  "verifiedAt": "2026-12-13T16:44:12.383055+00:00",
+  "sourceCommit": "8da9eb4e1b9728349ded230724fc91455597de04",
+  "githubCommit": "2f0f52de033d2fc7354848a9efc6ece4a3b1fda6",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_48c91b38ecf481919b0060f12d4912e4",
+  "deployment": {
+    "id": "appgdep_6b1ecafc16ac819195d99aa69fc829bf",
+    "status": "succeeded",
+    "updatedAt": "2026-12-13T16:42:50.128115+00:00"
+  },
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_0000000091a081f5b840dfc442d60a4c",
+    "content_hash": "sha256:bf5df08b2738d7001d32a5d0680bad7b150462113bb875481f483b431ec3b1b6",
+    "size_bytes": 178227200,
+    "file_count": 1345
+  },
+  "ownerDecisions": "owner-wording-decisions-301.json",
+  "validation": "owner-wording-validation-301.json",
+  "fullLiveSeo": {
+    "articles": 503,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "fullLiveBodiesAndSourceRows": {
+    "articles": 503,
+    "fullBodiesMatched": 503,
+    "confirmedWrongLinksOmitted": 28,
+    "archivedLinksPreserved": 71,
+    "staleWarnings": 0
+  },
+  "search": {
+    "verifiedAt": "2026-12-13T16:43:29.834Z",
+    "queries": [
+      {
+        "q": "সম্ভব হবে বলে মনে হয় না",
+        "year": "2025",
+        "expectedSlug": "2025-02-16-votadhikar-punoruddharer-shongskar",
+        "matched": true,
+        "total": 33
+      },
+      {
+        "q": "সাগরে নেমে যাওয়ার পথে",
+        "year": "2024",
+        "expectedSlug": "2024-09-07-bonyar-jonno-bharat-kototuku-dayi",
+        "matched": true,
+        "total": 1
+      },
+      {
+        "q": "টিকে থাকতে হলে",
+        "year": "2024",
+        "expectedSlug": "2024-06-22-korbanir-chamrar-hokdar",
+        "matched": true,
+        "total": 2
+      },
+      {
+        "q": "লায়লা খালেদ",
+        "year": "2024",
+        "expectedSlug": "2024-03-02-free-palestine",
+        "matched": true,
+        "total": 1
+      },
+      {
+        "q": "অবমূল্যায়ন করা হলে",
+        "year": "2024",
+        "expectedSlug": "2024-02-10-mulyosphiti-kombe-kibhabe",
+        "matched": true,
+        "total": 3
+      },
+      {
+        "q": "চীনের ধমক",
+        "year": "2023",
+        "expectedSlug": "2023-12-09-bharotbidbesh-keno-bangladesher-jatiyo-issue",
+        "matched": true,
+        "total": 1
+      },
+      {
+        "q": "সম্প্রীতি পুরস্কার",
+        "year": "2023",
+        "expectedSlug": "2023-05-20-ansmart-chikitsa-smart-bangladesh",
+        "matched": true,
+        "total": 1
+      }
+    ],
+    "all7Passed": true
+  },
+  "tests": {
+    "passed": 105,
+    "failed": 0,
+    "renderedCanonicalRoutes": 508
+  },
+  "preservation": {
+    "canonicalAssetsVerified": 664,
+    "capturedCatalogArticles": 194,
+    "pendingCapturePairs": 0,
+    "assetsUnchanged": true
+  },
+  "githubValidation": {
+    "databaseId": 49135381248,
+    "headSha": "2f0f52de033d2fc7354848a9efc6ece4a3b1fda6",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "liveSmoke": {
+    "all503RoutesAndImagesPassed": true,
+    "headersSearchFeedAndPrivateDenialPassed": true,
+    "catalogRevision": "293ef6ec40e64d1072d023d87015c37f25391cc9fb5891852937e01e75915e9a"
+  },
+  "priorQuestionPacket239Unchanged": true,
+  "newCurrentQuestionPacket": "owner-decision-packet-current.json",
+  "remaining": {
+    "wordingArticles": 52,
+    "wordingDecisions": 61,
+    "provenanceQuestions": 20,
+    "identityChecks": 275,
+    "dateChecks": 290
+  },
+  "scope": "Seven columns receive exact approved wording/name changes. Two KEEP decisions recorded. Nine earlier full reviews finalized following resolution. Lawyer name153.1unchanged pending owner confirmation; matching contemporary reports explain the suggestion. All titles/dates/URLs and other metadata unchanged.",
+  "limitations": [
+    "Full original audit is not complete.",
+    "Source and preservation unknowns remain; no new source capture or date claim.",
+    "Search Console indexing/Google-selected canonical/field metrics not certified."
+  ]
+}
