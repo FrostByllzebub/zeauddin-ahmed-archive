@@ -1,0 +1,102 @@
+{
+  "version": 284,
+  "verifiedAt": "2026-12-13T10:22:03.264981+00:00",
+  "sourceCommit": "5b40c81643971c8ec3336f36c7cfe78b65294272",
+  "githubCommit": "4f5b36ed967acb280cae89f270fdeeeb09988136",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_8b6876d9cdf48191a94064788aefc6ba",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000203881f585a99f8707f4076e",
+    "content_hash": "sha256:1225015d80fc5ab29dbb8b0023120b363c6d1e54eb0ffc95465e164da96e8261",
+    "size_bytes": 178094080,
+    "file_count": 1345
+  },
+  "deployment": {
+    "id": "appgdep_6b1e7157626481918bce8bcbd3b0f7f2",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_8b6876d9cdf48191a94064788aefc6ba",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T10:20:20.846353+00:00"
+  },
+  "tests": {
+    "passed": 90,
+    "failed": 0
+  },
+  "liveSeo": {
+    "articles": 503,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "editorial": {
+    "changedArticles": 22,
+    "spellingOccurrences": 26,
+    "ownerConfirmedCorrections": 3,
+    "localizedParagraphsReread": 24,
+    "newFullReviewParagraphs": 28,
+    "otherArticleObjectsUnchanged": 481,
+    "exactTextCheckpoint": "live-copy-284.json",
+    "spellingCheckpoint": "foreign-spelling-review-196.json",
+    "ownerCheckpoint": "owner-confirmed-review-199.json"
+  },
+  "search": {
+    "equivalencePairs": 9,
+    "unitAndLiveQueryYearCases": 90,
+    "versionedLiveShards": 10,
+    "actualBrowserCases": 8,
+    "normalAndIntentional503FallbackPassed": true,
+    "checkpoints": [
+      "foreign-spelling-search-198.json",
+      "live-search-284.json",
+      "live-browser-search-284.json"
+    ]
+  },
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 436,
+    "corrected": 385,
+    "reviewedParagraphs": 4541,
+    "remaining": 67,
+    "tracks": {
+      "identity": {
+        "verified": 216,
+        "remaining": 287
+      },
+      "datesAndProvenance": {
+        "verified": 201,
+        "remaining": 302
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "scope": "Full goal remains incomplete;67columns have unresolved wording, identity/date/provenance research remains. Source identities and dates were not promoted by an unrelated web search result.",
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49097598147,
+    "headSha": "4f5b36ed967acb280cae89f270fdeeeb09988136",
+    "status": "completed"
+  }
+}

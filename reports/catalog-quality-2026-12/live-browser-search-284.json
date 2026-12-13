@@ -1,0 +1,73 @@
+{
+  "results": [
+    {
+      "mode": "normal",
+      "q": "লণ্ডন হিথ্রো",
+      "year": "2022",
+      "publication": "সংবাদ",
+      "matches": 2,
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "q": "লন্ডন হিথ্রো",
+      "year": "2022",
+      "publication": "সংবাদ",
+      "matches": 2,
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "q": "সুইজারল্যাণ্ড",
+      "year": "2022",
+      "publication": "সংবাদ",
+      "matches": 5,
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "q": "সুইজারল্যান্ড",
+      "year": "2022",
+      "publication": "সংবাদ",
+      "matches": 5,
+      "passed": true
+    },
+    {
+      "mode": "fallback",
+      "q": "লণ্ডন হিথ্রো",
+      "year": "2022",
+      "publication": "সংবাদ",
+      "matches": 2,
+      "passed": true
+    },
+    {
+      "mode": "fallback",
+      "q": "লন্ডন হিথ্রো",
+      "year": "2022",
+      "publication": "সংবাদ",
+      "matches": 2,
+      "passed": true
+    },
+    {
+      "mode": "fallback",
+      "q": "সুইজারল্যাণ্ড",
+      "year": "2022",
+      "publication": "সংবাদ",
+      "matches": 5,
+      "passed": true
+    },
+    {
+      "mode": "fallback",
+      "q": "সুইজারল্যান্ড",
+      "year": "2022",
+      "publication": "সংবাদ",
+      "matches": 5,
+      "passed": true
+    }
+  ],
+  "apiRequests": 8,
+  "fallbackShards": 4,
+  "scope": "Actual browser searchbox/year/publication controls, normal API and intentional503fallback; exact expected result slugs compared for8cases.",
+  "verifiedAt": "2026-12-13T10:21:21.834064+00:00",
+  "consoleScope": "Two existing edge-injected inline scripts blocked by unchanged CSP; intentional503responses during fallback QA expected. First-party interaction assertions passed. No unsafe-inline relaxation."
+}
