@@ -1,0 +1,167 @@
+{
+  "version": 274,
+  "verifiedAt": "2026-12-13T07:40:44.304250+00:00",
+  "sourceCommit": "c9a9929739c478ebb29120174fc68762d204725f",
+  "githubCommit": "9fc554ea5a8ab5acb4ecd386a2ad6cc7d7a95b6e",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_bd46ce0f5b1881919aa97165b5a6d6e8",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000bf7881f5b06756953d8cd047",
+    "content_hash": "sha256:80a66a5bd83b2ce796b58cfe4b3119d3d8501560c838fb20b3e502106b4fd4fe",
+    "size_bytes": 177735680,
+    "file_count": 1341
+  },
+  "deployment": {
+    "id": "appgdep_6b1e4bb528cc8191ba542c883c57ddb0",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_bd46ce0f5b1881919aa97165b5a6d6e8",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T07:39:46.077497+00:00"
+  },
+  "localGzipSha256": "6b40657afb0897374ce20a0b1a398fec97c9c88cefece186207add38905a29ae",
+  "localGzipBytes": 129370901,
+  "tests": {
+    "passed": 83,
+    "failed": 0,
+    "newRegression": "Every current canonical full headline through actual search handler; all normalized exact-title matches lead."
+  },
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49082834128,
+    "headSha": "9fc554ea5a8ab5acb4ecd386a2ad6cc7d7a95b6e",
+    "status": "completed"
+  },
+  "technicalSeo": {
+    "articles": 501,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "copyEdits": {
+    "verifiedAt": "2026-12-13T07:39:56.018785+00:00",
+    "results": [
+      {
+        "slug": "2023-06-17-jatiyo-bajet-2023-2024",
+        "url": "https://zeauddinahmed.com/articles/2023-06-17-jatiyo-bajet-2023-2024",
+        "paragraphsVerified": 13,
+        "exactCorrectionVisible": "করযোগ্য আয় থাকবে না",
+        "oldFormAbsent": "করযোগ্য আয় না থাকবে না",
+        "unchangedTitleDateAuthorVerified": true,
+        "search": [
+          {
+            "query": "করযোগ্য আয় থাকবে না",
+            "year": "2023",
+            "articleFound": true,
+            "expected": true,
+            "passed": true
+          },
+          {
+            "query": "করযোগ্য আয় থাকবে না",
+            "year": "2017",
+            "articleFound": false,
+            "expected": false,
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "slug": "2023-01-28-pathyo-boite-darwin-er-totto",
+        "url": "https://zeauddinahmed.com/articles/2023-01-28-pathyo-boite-darwin-er-totto",
+        "paragraphsVerified": 7,
+        "exactCorrectionVisible": "সমঝোতা একেবারেই সম্ভব নয়",
+        "oldFormAbsent": "সমঝোতা একেবারেই সম্ভব হয়",
+        "unchangedTitleDateAuthorVerified": true,
+        "search": [
+          {
+            "query": "সমঝোতা একেবারেই সম্ভব নয়",
+            "year": "2023",
+            "articleFound": true,
+            "expected": true,
+            "passed": true
+          },
+          {
+            "query": "সমঝোতা একেবারেই সম্ভব নয়",
+            "year": "2017",
+            "articleFound": false,
+            "expected": false,
+            "passed": true
+          }
+        ],
+        "passed": true
+      }
+    ],
+    "catalogDiff": {
+      "articlesCompared": 501,
+      "changed": {
+        "2023-06-17-jatiyo-bajet-2023-2024": [
+          [
+            3,
+            "করযোগ্য আয় না থাকবে না",
+            "করযোগ্য আয় থাকবে না"
+          ]
+        ],
+        "2023-01-28-pathyo-boite-darwin-er-totto": [
+          [
+            5,
+            "সমঝোতা একেবারেই সম্ভব হয়",
+            "সমঝোতা একেবারেই সম্ভব নয়"
+          ]
+        ]
+      },
+      "allOtherArticleFieldsUnchanged": true
+    }
+  },
+  "ownerEvidence": "owner-editorial-resolution-142.json",
+  "rankingAudit": "headline-ranking-audit-141.json",
+  "smoke": {
+    "passed": true,
+    "revision": "152f806db49b3fc7e2ad5e70efa2e6d34e134d1b68409f33a8adfb2907204898"
+  },
+  "limitations": [
+    "Full goal remains incomplete:73partial proofreading/83open editorial questions,289identity/305date-provenance checks and21provenance issues remain.",
+    "All501headline ranking checked locally via real handler and durable regression; production search checked with real queries, not all501headlines.",
+    "Token-prefix search is not exact phrase search; obsolete wording is checked absent in article HTML, not asserted absent from token-search results.",
+    "Technical SEO is not Search Console indexing or field performance."
+  ],
+  "progress": {
+    "articles": 501,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 1,
+    "totalLedgerRecords": 502,
+    "consolidated": 1,
+    "freshlyProofread": 428,
+    "corrected": 375,
+    "reviewedParagraphs": 4473,
+    "remaining": 73,
+    "tracks": {
+      "identity": {
+        "verified": 212,
+        "remaining": 289
+      },
+      "datesAndProvenance": {
+        "verified": 196,
+        "remaining": 305
+      },
+      "sourceAvailability": {
+        "verified": 501,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 501,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 21,
+    "complete": false
+  }
+}
