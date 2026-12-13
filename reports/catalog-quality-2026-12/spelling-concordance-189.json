@@ -1,0 +1,94 @@
+{
+  "checkedAt": "2026-12-13T09:46:39.682931+00:00",
+  "scope": "Fresh full read117/125/127 (28paragraphs), titles/captions/headings; five foreign-word spelling occurrences in125 plus three explicit owner wording confirmations applied. All three now freshly reviewed-corrected.",
+  "article": {
+    "number": 125,
+    "slug": "2024-05-18-takar-obomullayon-ki-joruri-chhilo",
+    "title": "টাকার অবমূল্যায়ন কি জরুরি ছিল",
+    "url": "https://zeauddinahmed.com/articles/2024-05-18-takar-obomullayon-ki-joruri-chhilo",
+    "paragraphsRead": 8
+  },
+  "dictionaryEvidence": [
+    {
+      "word": "আন্ডার",
+      "url": "https://accessibledictionary.gov.bd/bengali-to-bengali.php?q=%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0",
+      "status": 200,
+      "htmlSha256": "7b1aaf9d9d786f8ab746daf5feb8e2545b11bc426667a619b05f0cafd024e18e",
+      "excerpt": "Search Result For আন্ডার | Bengali to Bengali Skip to main content Home Bengali to Bengali High Contrast Low Contrast A + A - Search Section Help: How to write Bengali? কি বোর্ড বেছে নিন: ফোনেটিক ইউনিজয় English Type your word Bengali Word আন্ডারলাইন Bengali definition [আন্‌ডার্‌লাইন্‌] (বিশেষণ) চিহ্নিত; নিচে রেখা টানা (মোটা পেন্সিলে আন্ডারলাইন করা হয়েছে-অচিন্ত্যকুমার সেনগুপ্ত)।\nআন্ডার-লাইনড (বিশেষ্য) নিম্নরেখাঙ্কিত।\n{(ইংরেজি) underline} Close Closing this window will clear all results and return you back to the search section Home Bengali to English English to Bengali Bengali to Bengali English to English Help Accessibility Statement Developed by YPSA and supported by Acces to Information Program (a2i) , Prime Minister Office, Bangladesh Download Dictionary (Desktop Version) Install Android mobile App from Google Play Store Download NVDA (Screen Reading Software) About this Dictionary"
+    },
+    {
+      "word": "হুন্ডি",
+      "url": "https://accessibledictionary.gov.bd/bengali-to-bengali.php?q=%E0%A6%B9%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF",
+      "status": 200,
+      "htmlSha256": "63e6124005d04178b69b9079e2597c4d8f1aa261e6e255c63ec58b3defd6e67b",
+      "excerpt": "Search Result For হুন্ডি | Bengali to Bengali Skip to main content Home Bengali to Bengali High Contrast Low Contrast A + A - Search Section Help: How to write Bengali? কি বোর্ড বেছে নিন: ফোনেটিক ইউনিজয় English Type your word Bengali Word হুন্ডি Bengali definition [হুন্‌ডি] (বিশেষ্য) ১ দুরবর্তী কারো নিকট নির্দিষ্ট পরিমাণ অর্থ প্রদানের নির্দেশ লিপি; bill of exchange (বাঙলায় রাজা শ্রেষ্ঠের হুন্ডি দেখলে বুখরার খান পর্যন্ত চোখ বন্ধ করে কাঁচা টাকা ঢেলে দিতেন-সৈয়দ মুজতবা আলী)।\n২ ঋণ-শোধের প্রতিজ্ঞাপত্র হ্যান্ডনোট।\n{(ফারসি) হুন্ডি} Close Closing this window will clear all results and return you back to the search section Home Bengali to English English to Bengali Bengali to Bengali English to English Help Accessibility Statement Developed by YPSA and supported by Acces to Information Program (a2i) , Prime Minister Office, Bangladesh Download Dictionary (Desktop Version) Install Android mobile App from Google Play Store Download NVDA (Screen Reading Software) About this Dictionary"
+    }
+  ],
+  "foreignSpellingRule": [
+    {
+      "url": "https://accessibledictionary.gov.bd/inc/bn-to-en-home.php?alp=%E0%A6%85&page=6",
+      "word": "অক্ষুণ্ণ",
+      "htmlSha256": "2ff24c66e680007a018c2bc79bb805d263b290e62749ccb8c291ff17c8d4012e",
+      "finding": "Intact/unimpaired, actual entry; initial q lookup missed this word."
+    },
+    {
+      "url": "https://www.ebookbou.edu.bd/Books/Text/OS/SSC/ssc_2651_2026.pdf#page=28",
+      "finding": "Foreign words use ন rather than Sanskrit ণ rules; applied narrowly to foreign loanwords/geographic labels.",
+      "pdfSha256": "d690dd5de59c3d2b82f635ed3304c3536105f0c9d8b4750339ca22fdf46a13a1",
+      "pageVisuallyInspected": 28,
+      "notes": "Page28 explicitly excludes foreign words from Sanskrit ণ rules."
+    },
+    {
+      "url": "https://bandarban.judiciary.gov.bd/bn/notice-details/7743",
+      "finding": "Official usage মালয়েশিয়া and থাইল্যান্ড."
+    },
+    {
+      "url": "https://sylhet.gov.bd/pages/static-pages/696cad33c4774958d7b9d046",
+      "finding": "Official geographic spelling উগান্ডা."
+    }
+  ],
+  "changes": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "হুণ্ডি",
+      "after": "হুন্ডি",
+      "occurrences": 1,
+      "reason": "Standard foreign-word spelling with dental ন before ড; accessible government dictionary হুন্ডি/আন্ডারলাইন and Bangla spelling rule evidence in dictionary-intake-169.json. Meaning unchanged."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "আণ্ডার",
+      "after": "আন্ডার",
+      "occurrences": 1,
+      "reason": "Standard foreign-word spelling with dental ন before ড; accessible government dictionary হুন্ডি/আন্ডারলাইন and Bangla spelling rule evidence in dictionary-intake-169.json. Meaning unchanged."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "হুণ্ডি",
+      "after": "হুন্ডি",
+      "occurrences": 3,
+      "reason": "Standard foreign-word spelling with dental ন before ড; accessible government dictionary হুন্ডি/আন্ডারলাইন and Bangla spelling rule evidence in dictionary-intake-169.json. Meaning unchanged."
+    }
+  ],
+  "unresolvedKept": [],
+  "reviewStatus": "reviewed-corrected",
+  "publicationStatus": "Prepared; awaiting publication and live verification.",
+  "guardedParagraphEdits": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "ক্রলিং পেগ পদ্ধতির ভালো-মন্দ এই মুহূর্তে বিচার করা সম্ভব নয়। টাকার অবমূল্যায়নে অর্থ পাচার কমে যাওয়ার কথা, তবে বাংলাদেশে কোনো নীতি-পদ্ধতিই সুফল বয়ে আনে না; কারণ নীতি-নৈতিকতাবিবর্জিত অবৈধ কর্মকাণ্ড বেশি হয় বিধায় নীতি-পদ্ধতির তোয়াক্কা কেউ করে না। যাদের প্রধান লক্ষ্য অর্থ পাচার করা, বা যারা কালোবাজারের মাধ্যমে পণ্য সংগ্রহ করে, যাদের অহর্নিশ মাদকের অর্থ অবৈধ পথে পরিশোধ করতে হয় তাদের নিকট বিনিময় হার কখনোই মুখ্য নয়, তাদের লেনদেনের একমাত্র মাধ্যম হুণ্ডি। এছাড়াও বড় বড় দুর্নীতিবাজ ও ঘুষখোরের অর্থ পরিশোধ হয় বিদেশে এবং তা হয় হুন্ডির মাধ্যমে। বিদেশে ধনী ব্যবসায়ীদের অবকাশযাপন ও বিনোদনের অর্থের যোগান হয় ওভার এবং আণ্ডার ইনভয়েসে প্রেরিত অবৈধ অর্থের মাধ্যমে। এই সকল ক্ষেত্রে ডলারের অফিসিয়াল বিনিময় মূল্যের কোনো ভূমিকাই থাকে না। তাই টাকার যত অবমূল্যায়নই হোক না কেন কার্ব মার্কেট বা কালোবাজারে আরও অধিক মূল্যে ডলার বিক্রি হবে। কার্ব বা কালোবাজারে ডলারের মূল্য বেশি থাকলে কিছু প্রবাসী হুন্ডির মাধ্যমে অর্থ প্রেরণ করবেই। তাই টাকার অবমূল্যায়নে রেমিট্যান্স খুব বেশি বাড়ার সম্ভাবনা নেই।",
+      "after": "ক্রলিং পেগ পদ্ধতির ভালো-মন্দ এই মুহূর্তে বিচার করা সম্ভব নয়। টাকার অবমূল্যায়নে অর্থ পাচার কমে যাওয়ার কথা, তবে বাংলাদেশে কোনো নীতি-পদ্ধতিই সুফল বয়ে আনে না; কারণ নীতি-নৈতিকতাবিবর্জিত অবৈধ কর্মকাণ্ড বেশি হয় বিধায় নীতি-পদ্ধতির তোয়াক্কা কেউ করে না। যাদের প্রধান লক্ষ্য অর্থ পাচার করা, বা যারা কালোবাজারের মাধ্যমে পণ্য সংগ্রহ করে, যাদের অহর্নিশ মাদকের অর্থ অবৈধ পথে পরিশোধ করতে হয় তাদের নিকট বিনিময় হার কখনোই মুখ্য নয়, তাদের লেনদেনের একমাত্র মাধ্যম হুন্ডি। এছাড়াও বড় বড় দুর্নীতিবাজ ও ঘুষখোরের অর্থ পরিশোধ হয় বিদেশে এবং তা হয় হুন্ডির মাধ্যমে। বিদেশে ধনী ব্যবসায়ীদের অবকাশযাপন ও বিনোদনের অর্থের যোগান হয় ওভার এবং আন্ডার ইনভয়েসে প্রেরিত অবৈধ অর্থের মাধ্যমে। এই সকল ক্ষেত্রে ডলারের অফিসিয়াল বিনিময় মূল্যের কোনো ভূমিকাই থাকে না। তাই টাকার যত অবমূল্যায়নই হোক না কেন কার্ব মার্কেট বা কালোবাজারে আরও অধিক মূল্যে ডলার বিক্রি হবে। কার্ব বা কালোবাজারে ডলারের মূল্য বেশি থাকলে কিছু প্রবাসী হুন্ডির মাধ্যমে অর্থ প্রেরণ করবেই। তাই টাকার অবমূল্যায়নে রেমিট্যান্স খুব বেশি বাড়ার সম্ভাবনা নেই।",
+      "occurrences": 1,
+      "reason": "Five spelling occurrences across paragraphs2and6, recorded as whole paragraph guards so the historical reverse audit cannot confuse existing correct spellings. Exact individual changes in spelling-concordance-189.json."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "টাকার বিরাট অবমূল্যায়নে রেমিট্যান্স প্রবাহ বৃদ্ধির আশা করছে সবাই। কিন্তু এই ক্ষেত্রে প্রবাসীরা কতটুকু উৎসাহিত হবে তা নিয়ে সন্দেহ আছে; কারণ হুণ্ডি ব্যবসায়ীরা আরও বেশি দরে ডলার কিনবে। হুণ্ডি ব্যবসায়ীদের মাধ্যমে অর্থ পাঠানো সহজ, হুণ্ডি ব্যবসায়ীরা বাসায় বাসায় গিয়ে অর্থ সংগ্রহ করে থাকে, ব্যাংক বা এক্সচেঞ্জ হাউজে গিয়ে প্রবাসীদের সময় নষ্ট করতে হয় না। আর যারা বিভিন্ন দেশের নাগরিকত্ব পেয়ে গেছে তারা সাধারণত কোনো অর্থ প্রেরণ করে না, বরং দেশের স্থায়ী সম্পদ বিক্রি করে হুন্ডির মাধ্যমে সব অর্থ বিদেশে পাচার করছে। যে সকল প্রবাসী সরকারের তরফ থেকে বিভিন্ন প্রকল্পে প্লট পেয়েছে তারাও প্লটগুলো বিক্রি করে হুন্ডির মাধ্যমে বিদেশে অর্থ নিয়ে যাচ্ছে। এদের অর্থ পাচারে ডলারের দর কখনো গুরুত্ব পায়নি। ডলার-সংকট কাটানোর নিমিত্তে অবমূল্যায়ন জরুরি ছিল; কিন্তু পাকিস্তানের রুপির বিরাট অবমূল্যায়ন হলেও তাদের বৈদেশিক মুদ্রার সংকট কাটছে না। প্রকৃতপক্ষে আমদানিনির্ভর দেশের জন্য স্থানীয় মুদ্রার অবমূল্যায়ন খুব বেশি কাজে আসে না। অবমূল্যায়নের পাশাপাশি অর্থ পাচার রোধ করা জরুরি। ব্যাংক থেকে গৃহীত ঋণের টাকা বিদেশে পাচার হয়ে যাচ্ছে বলেই খেলাপি ঋণ বৃদ্ধি পাচ্ছে—এই কথাটি আজকাল অহরহ উচ্চারিত হচ্ছে। বর্তমানে খেলাপি ঋণের পরিমাণ ৯ শতাংশ, কিন্তু নব্বই দশকের পরেও খেলাপি ঋণের পরিমাণ ছিল ৩৫ শতাংশ। অবশ্য ব্যালেন্সশিট ক্লিন করতে গিয়ে কী পরিমাণ মন্দ ঋণ ‘রাইট অফ’ করা হয়েছে তা জানা নেই।",
+      "after": "টাকার বিরাট অবমূল্যায়নে রেমিট্যান্স প্রবাহ বৃদ্ধির আশা করছে সবাই। কিন্তু এই ক্ষেত্রে প্রবাসীরা কতটুকু উৎসাহিত হবে তা নিয়ে সন্দেহ আছে; কারণ হুন্ডি ব্যবসায়ীরা আরও বেশি দরে ডলার কিনবে। হুন্ডি ব্যবসায়ীদের মাধ্যমে অর্থ পাঠানো সহজ, হুন্ডি ব্যবসায়ীরা বাসায় বাসায় গিয়ে অর্থ সংগ্রহ করে থাকে, ব্যাংক বা এক্সচেঞ্জ হাউজে গিয়ে প্রবাসীদের সময় নষ্ট করতে হয় না। আর যারা বিভিন্ন দেশের নাগরিকত্ব পেয়ে গেছে তারা সাধারণত কোনো অর্থ প্রেরণ করে না, বরং দেশের স্থায়ী সম্পদ বিক্রি করে হুন্ডির মাধ্যমে সব অর্থ বিদেশে পাচার করছে। যে সকল প্রবাসী সরকারের তরফ থেকে বিভিন্ন প্রকল্পে প্লট পেয়েছে তারাও প্লটগুলো বিক্রি করে হুন্ডির মাধ্যমে বিদেশে অর্থ নিয়ে যাচ্ছে। এদের অর্থ পাচারে ডলারের দর কখনো গুরুত্ব পায়নি। ডলার-সংকট কাটানোর নিমিত্তে অবমূল্যায়ন জরুরি ছিল; কিন্তু পাকিস্তানের রুপির বিরাট অবমূল্যায়ন হলেও তাদের বৈদেশিক মুদ্রার সংকট কাটছে না। প্রকৃতপক্ষে আমদানিনির্ভর দেশের জন্য স্থানীয় মুদ্রার অবমূল্যায়ন খুব বেশি কাজে আসে না। অবমূল্যায়নের পাশাপাশি অর্থ পাচার রোধ করা জরুরি। ব্যাংক থেকে গৃহীত ঋণের টাকা বিদেশে পাচার হয়ে যাচ্ছে বলেই খেলাপি ঋণ বৃদ্ধি পাচ্ছে—এই কথাটি আজকাল অহরহ উচ্চারিত হচ্ছে। বর্তমানে খেলাপি ঋণের পরিমাণ ৯ শতাংশ, কিন্তু নব্বই দশকের পরেও খেলাপি ঋণের পরিমাণ ছিল ৩৫ শতাংশ। অবশ্য ব্যালেন্সশিট ক্লিন করতে গিয়ে কী পরিমাণ মন্দ ঋণ ‘রাইট অফ’ করা হয়েছে তা জানা নেই।",
+      "occurrences": 1,
+      "reason": "Five spelling occurrences across paragraphs2and6, recorded as whole paragraph guards so the historical reverse audit cannot confuse existing correct spellings. Exact individual changes in spelling-concordance-189.json."
+    }
+  ],
+  "validationFinding": "Initial substring edits failed reverse historical review because newly corrected হুন্ডি occurred alongside pre-existing correct হুন্ডি. Switched to exact full-paragraph before/after guards; no change to the intended five spelling corrections and no audit gate weakened.",
+  "resolutionCheckpoint": "owner-editorial-followup-191.json"
+}

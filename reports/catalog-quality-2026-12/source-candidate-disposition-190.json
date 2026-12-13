@@ -1,0 +1,70 @@
+{
+  "checkedAt": "2026-12-13T09:46:39.682931+00:00",
+  "input": "parliament-title-screen-186.json",
+  "dispositions": [
+    {
+      "catalogNumber": 361,
+      "indexTitle": "মুজিব বর্ষপঞ্জি : প্রেক্ষিত ও অর্থনৈতিক সম্ভাবনা – এ কে এম কামরুল ইসলাম",
+      "disposition": "different named author; reject as source",
+      "scope": "Index title/byline screen only; no new identity or date promotion."
+    },
+    {
+      "catalogNumber": 361,
+      "indexTitle": "‘মুজিববর্ষের অঙ্গীকার ঘরে ঘরে গ্রন্থাগার’ - এমদাদ হোসেন ভূঁইয়া",
+      "disposition": "different named author; reject as source",
+      "scope": "Index title/byline screen only; no new identity or date promotion."
+    },
+    {
+      "catalogNumber": 152,
+      "indexTitle": "জাতীয় বাজেট ২০২৩-২০২৪: জিয়াউদ্দিন আহমেদ",
+      "disposition": "already verified/cataloged; corroboration only",
+      "scope": "Index title/byline screen only; no new identity or date promotion."
+    },
+    {
+      "catalogNumber": 149,
+      "indexTitle": "ছাপানো টাকায় মূল্যস্ফীতি - জিয়াউদ্দীন আহমেদ",
+      "disposition": "already verified/cataloged; corroboration only",
+      "scope": "Index title/byline screen only; no new identity or date promotion."
+    },
+    {
+      "catalogNumber": 477,
+      "indexTitle": "অর্থনীতিতে নোবেল পুরস্কার-২০২৩: ড. মহীউদ্দীন খান আলমগীর",
+      "disposition": "different named author; reject as source",
+      "scope": "Index title/byline screen only; no new identity or date promotion."
+    },
+    {
+      "catalogNumber": 504,
+      "indexTitle": "দ্বাদশ জাতীয় সংসদ নির্বাচনের একরারনামা - জিয়াউদ্দীন আহমেদ",
+      "disposition": "already verified/cataloged; corroboration only",
+      "scope": "Index title/byline screen only; no new identity or date promotion."
+    },
+    {
+      "catalogNumber": 118,
+      "indexTitle": "কোটা নিয়ে সুপ্রিম কোর্টের রায় : জিয়াউদ্দীন আহমেদ",
+      "disposition": "already verified/cataloged; corroboration only",
+      "scope": "Index title/byline screen only; no new identity or date promotion."
+    }
+  ],
+  "headerCheck": {
+    "checkpoint": "netbd-header-check-187.json",
+    "index": 215,
+    "title": "ক্যাপিটল : মার্কিনিদের গণতন্ত্রের প্রতীক",
+    "author": "শঙ্কর প্রসাদ দে",
+    "disposition": "Different author; no catalog promotion."
+  },
+  "nextHeaderCheck": {
+    "checkpoint": "netbd-header-check-188.json",
+    "index": 222,
+    "outcome": "HTTP429; stopped without retry."
+  },
+  "newPrimarySourceLead": {
+    "catalogNumber": 118,
+    "catalogTitle": "কোটা নিয়ে সুপ্রিম কোর্টের রায়",
+    "candidateUrl": "https://sangbad.net.bd/opinion/post-editorial/2024/122784/",
+    "linkedTitle": "কোটা নিয়ে সুপ্রিম কোর্টের রায়",
+    "sourceHtmlSha256": "2a2b2a1e8d770019046b063fe775ce3b99ad00fdaf319b646b4d0ab240e218d0",
+    "sourceFile": "netbd-source-215-187.html",
+    "status": "Candidate linked article only; full byline/body/header date not retrieved yet. Do not populate originalUrl until verified.",
+    "nextAction": "Use exact indexed capture for publisher122784after archive throttling clears."
+  }
+}

@@ -12267,9 +12267,54 @@
       "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "30668dd02eb379813319fdc56993a0415ce700fc2df42b3e7b2bf656d6968271"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "88754a51919b6ff38d94a1f6136cc15b86ef800fd16aaec50d9543b9ff331aac"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "4090c0a16ed8586bef200cbc005f23cbbdf8eb00a3f5bffb644c2825caf477ef"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "99f1b5bc8b182297a08136e30f2c291b8129b037ad3d2ba867f4605d03d695f1"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "873b156b8440f128a339279c3c95e0429c725b5175ea061f74379882ce3f4d36"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "b516a8033244e88d525bb153a9330f5ceb3789f9655f5bdcb1b7969c2ea8e87d"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "4773b080c8b7a958c500f40257ac2317c6ce8d51d6dc510fdd190073e01b17fa"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "eca85286dab468b2a1a847720d410db7e899f629caf53fb305a45ee98d861286"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "ad00d011ae685622f220ef172d70ff664013fa808c0032651290e483723a371c"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "590c403d5dd86a9619ee994972df7d19c271c799319adf84dfe2f4ece53e93f4"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "8887db5c458e4a7423b21773625826a429ab870c164630b80f3c7cac509b629f"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.0",
@@ -12284,23 +12329,22 @@
           "after": "শাহবাগের মোড়ে আন্দোলন গড়ে তুলে আরেকটি গ্রুপ আগে সফল হয়েছে",
           "occurrences": 1,
           "reason": "Correct conjunctive verb vowel in গড়ে তুলে before সফল হয়েছে."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "গোড়ার ডিম",
+          "after": "ঘোড়ার ডিম",
+          "occurrences": 1,
+          "reason": "Explicit owner confirmation: ঘোড়ার ডিম ব্যবহার করুন"
         }
       ],
-      "unresolved": [
-        "Paragraph 1 quoted slogan has গোড়ার/গোড়ার ডিম; asked whether ঘোড়ার ডিম was intended. Matching secondary publisher edition omits the slogan. Preserve until owner confirms."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-281.json",
         "sourceCommit": "aedfe19248510fdd07bf3b94041194e5e386aec4",
         "version": 281,
         "verifiedAt": "2026-12-13T09:36:49.669565+00:00",
         "scope": "All503live canonical article title/description/canonical/social/Article schema,section/language/sitemap checked; zero technical failures. Smoke503routes/images/security/search/feed/private denial passed. Technical consistency only; not independent primarysource/date verification, field performance or Search Console."
-      },
-      "partialReviewEvidence": {
-        "reviewedAt": "2026-12-11T11:01:50.970115+00:00",
-        "paragraphsRead": 11,
-        "titleAndCaptionReviewed": true,
-        "notes": "Read all eleven paragraphs. Two clear inflection/vowel fixes applied. Preserved quoted slogan pending confirmation, names and historical/legal claims. Preserved গলদঘর্ম after government dictionary confirmed accepted spelling."
       },
       "sourceAvailabilityEvidence": {
         "checkedAt": "2026-12-11T11:01:50.970127+00:00",
@@ -12332,6 +12376,26 @@
         "checkpoint": "preserved-publisher-verification-010.json",
         "allAssetHashesPassed": true,
         "sourceCaptureDate": "2026-11-01T19:00:17.692Z"
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T09:52:07.151172+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "64454ab8f20bd9d11010b0479faebc5474c8e3677795f471603cbefef36c027a",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Fresh complete paragraph/title/caption review recorded in this checkpoint; remaining wording resolved by explicit owner answer. All other claims, names and quotations preserved."
+        ]
+      },
+      "ownerConfirmationEvidence": {
+        "checkpoint": "owner-editorial-followup-191.json",
+        "answer": "ঘোড়ার ডিম ব্যবহার করুন",
+        "confirmedAt": "2026-12-13T09:52:07.151172+00:00"
       }
     },
     {
@@ -13232,9 +13296,42 @@
       "identity": "verified",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "2cbee743e784c45a482ca60b377c7bf2b57c40a8ba205872f35289043c3b33f7"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "422de3e7459bc5d7351d0af405fa293085b6f4735e4d5a2f74e399b8a44741e6"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "71b2d37c79fdc1360b760395a505a41a62557a592f3b07d542faee5feb850c42"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "5360f1f933362f9d739fd473cd699d2ce34c1ae871dffe23dee3df231f76a567"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "597d0d4904788ff85e85a119d17a80f27ffa0196923289fceb8eaf5ec2ff058a"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "3d4d441878b093516fafa92af79e12ed30540f119cbbc79a413a3b8d3dd2bb00"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "48f361ae75514722e46c55a08076ce1f33ee0e60a3e81554cc5751ad1ee50758"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "0796bd0a3cd69430c06a0e9303be11154c045052a70d6c7d2a019c31bfc062a4"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.7",
@@ -13242,11 +13339,30 @@
           "after": "ত্বরিত ব্যবস্থা নেওয়ার ক্ষেত্রে বাংলাদেশ ব্যাংককে",
           "occurrences": 1,
           "reason": "Restore missing locative ending before following subject."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "ক্রলিং পেগ পদ্ধতির ভালো-মন্দ এই মুহূর্তে বিচার করা সম্ভব নয়। টাকার অবমূল্যায়নে অর্থ পাচার কমে যাওয়ার কথা, তবে বাংলাদেশে কোনো নীতি-পদ্ধতিই সুফল বয়ে আনে না; কারণ নীতি-নৈতিকতাবিবর্জিত অবৈধ কর্মকাণ্ড বেশি হয় বিধায় নীতি-পদ্ধতির তোয়াক্কা কেউ করে না। যাদের প্রধান লক্ষ্য অর্থ পাচার করা, বা যারা কালোবাজারের মাধ্যমে পণ্য সংগ্রহ করে, যাদের অহর্নিশ মাদকের অর্থ অবৈধ পথে পরিশোধ করতে হয় তাদের নিকট বিনিময় হার কখনোই মুখ্য নয়, তাদের লেনদেনের একমাত্র মাধ্যম হুণ্ডি। এছাড়াও বড় বড় দুর্নীতিবাজ ও ঘুষখোরের অর্থ পরিশোধ হয় বিদেশে এবং তা হয় হুন্ডির মাধ্যমে। বিদেশে ধনী ব্যবসায়ীদের অবকাশযাপন ও বিনোদনের অর্থের যোগান হয় ওভার এবং আণ্ডার ইনভয়েসে প্রেরিত অবৈধ অর্থের মাধ্যমে। এই সকল ক্ষেত্রে ডলারের অফিসিয়াল বিনিময় মূল্যের কোনো ভূমিকাই থাকে না। তাই টাকার যত অবমূল্যায়নই হোক না কেন কার্ব মার্কেট বা কালোবাজারে আরও অধিক মূল্যে ডলার বিক্রি হবে। কার্ব বা কালোবাজারে ডলারের মূল্য বেশি থাকলে কিছু প্রবাসী হুন্ডির মাধ্যমে অর্থ প্রেরণ করবেই। তাই টাকার অবমূল্যায়নে রেমিট্যান্স খুব বেশি বাড়ার সম্ভাবনা নেই।",
+          "after": "ক্রলিং পেগ পদ্ধতির ভালো-মন্দ এই মুহূর্তে বিচার করা সম্ভব নয়। টাকার অবমূল্যায়নে অর্থ পাচার কমে যাওয়ার কথা, তবে বাংলাদেশে কোনো নীতি-পদ্ধতিই সুফল বয়ে আনে না; কারণ নীতি-নৈতিকতাবিবর্জিত অবৈধ কর্মকাণ্ড বেশি হয় বিধায় নীতি-পদ্ধতির তোয়াক্কা কেউ করে না। যাদের প্রধান লক্ষ্য অর্থ পাচার করা, বা যারা কালোবাজারের মাধ্যমে পণ্য সংগ্রহ করে, যাদের অহর্নিশ মাদকের অর্থ অবৈধ পথে পরিশোধ করতে হয় তাদের নিকট বিনিময় হার কখনোই মুখ্য নয়, তাদের লেনদেনের একমাত্র মাধ্যম হুন্ডি। এছাড়াও বড় বড় দুর্নীতিবাজ ও ঘুষখোরের অর্থ পরিশোধ হয় বিদেশে এবং তা হয় হুন্ডির মাধ্যমে। বিদেশে ধনী ব্যবসায়ীদের অবকাশযাপন ও বিনোদনের অর্থের যোগান হয় ওভার এবং আন্ডার ইনভয়েসে প্রেরিত অবৈধ অর্থের মাধ্যমে। এই সকল ক্ষেত্রে ডলারের অফিসিয়াল বিনিময় মূল্যের কোনো ভূমিকাই থাকে না। তাই টাকার যত অবমূল্যায়নই হোক না কেন কার্ব মার্কেট বা কালোবাজারে আরও অধিক মূল্যে ডলার বিক্রি হবে। কার্ব বা কালোবাজারে ডলারের মূল্য বেশি থাকলে কিছু প্রবাসী হুন্ডির মাধ্যমে অর্থ প্রেরণ করবেই। তাই টাকার অবমূল্যায়নে রেমিট্যান্স খুব বেশি বাড়ার সম্ভাবনা নেই।",
+          "occurrences": 1,
+          "reason": "Five spelling occurrences across paragraphs2and6, recorded as whole paragraph guards so the historical reverse audit cannot confuse existing correct spellings. Exact individual changes in spelling-concordance-189.json."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "টাকার বিরাট অবমূল্যায়নে রেমিট্যান্স প্রবাহ বৃদ্ধির আশা করছে সবাই। কিন্তু এই ক্ষেত্রে প্রবাসীরা কতটুকু উৎসাহিত হবে তা নিয়ে সন্দেহ আছে; কারণ হুণ্ডি ব্যবসায়ীরা আরও বেশি দরে ডলার কিনবে। হুণ্ডি ব্যবসায়ীদের মাধ্যমে অর্থ পাঠানো সহজ, হুণ্ডি ব্যবসায়ীরা বাসায় বাসায় গিয়ে অর্থ সংগ্রহ করে থাকে, ব্যাংক বা এক্সচেঞ্জ হাউজে গিয়ে প্রবাসীদের সময় নষ্ট করতে হয় না। আর যারা বিভিন্ন দেশের নাগরিকত্ব পেয়ে গেছে তারা সাধারণত কোনো অর্থ প্রেরণ করে না, বরং দেশের স্থায়ী সম্পদ বিক্রি করে হুন্ডির মাধ্যমে সব অর্থ বিদেশে পাচার করছে। যে সকল প্রবাসী সরকারের তরফ থেকে বিভিন্ন প্রকল্পে প্লট পেয়েছে তারাও প্লটগুলো বিক্রি করে হুন্ডির মাধ্যমে বিদেশে অর্থ নিয়ে যাচ্ছে। এদের অর্থ পাচারে ডলারের দর কখনো গুরুত্ব পায়নি। ডলার-সংকট কাটানোর নিমিত্তে অবমূল্যায়ন জরুরি ছিল; কিন্তু পাকিস্তানের রুপির বিরাট অবমূল্যায়ন হলেও তাদের বৈদেশিক মুদ্রার সংকট কাটছে না। প্রকৃতপক্ষে আমদানিনির্ভর দেশের জন্য স্থানীয় মুদ্রার অবমূল্যায়ন খুব বেশি কাজে আসে না। অবমূল্যায়নের পাশাপাশি অর্থ পাচার রোধ করা জরুরি। ব্যাংক থেকে গৃহীত ঋণের টাকা বিদেশে পাচার হয়ে যাচ্ছে বলেই খেলাপি ঋণ বৃদ্ধি পাচ্ছে—এই কথাটি আজকাল অহরহ উচ্চারিত হচ্ছে। বর্তমানে খেলাপি ঋণের পরিমাণ ৯ শতাংশ, কিন্তু নব্বই দশকের পরেও খেলাপি ঋণের পরিমাণ ছিল ৩৫ শতাংশ। অবশ্য ব্যালেন্সশিট ক্লিন করতে গিয়ে কী পরিমাণ মন্দ ঋণ ‘রাইট অফ’ করা হয়েছে তা জানা নেই।",
+          "after": "টাকার বিরাট অবমূল্যায়নে রেমিট্যান্স প্রবাহ বৃদ্ধির আশা করছে সবাই। কিন্তু এই ক্ষেত্রে প্রবাসীরা কতটুকু উৎসাহিত হবে তা নিয়ে সন্দেহ আছে; কারণ হুন্ডি ব্যবসায়ীরা আরও বেশি দরে ডলার কিনবে। হুন্ডি ব্যবসায়ীদের মাধ্যমে অর্থ পাঠানো সহজ, হুন্ডি ব্যবসায়ীরা বাসায় বাসায় গিয়ে অর্থ সংগ্রহ করে থাকে, ব্যাংক বা এক্সচেঞ্জ হাউজে গিয়ে প্রবাসীদের সময় নষ্ট করতে হয় না। আর যারা বিভিন্ন দেশের নাগরিকত্ব পেয়ে গেছে তারা সাধারণত কোনো অর্থ প্রেরণ করে না, বরং দেশের স্থায়ী সম্পদ বিক্রি করে হুন্ডির মাধ্যমে সব অর্থ বিদেশে পাচার করছে। যে সকল প্রবাসী সরকারের তরফ থেকে বিভিন্ন প্রকল্পে প্লট পেয়েছে তারাও প্লটগুলো বিক্রি করে হুন্ডির মাধ্যমে বিদেশে অর্থ নিয়ে যাচ্ছে। এদের অর্থ পাচারে ডলারের দর কখনো গুরুত্ব পায়নি। ডলার-সংকট কাটানোর নিমিত্তে অবমূল্যায়ন জরুরি ছিল; কিন্তু পাকিস্তানের রুপির বিরাট অবমূল্যায়ন হলেও তাদের বৈদেশিক মুদ্রার সংকট কাটছে না। প্রকৃতপক্ষে আমদানিনির্ভর দেশের জন্য স্থানীয় মুদ্রার অবমূল্যায়ন খুব বেশি কাজে আসে না। অবমূল্যায়নের পাশাপাশি অর্থ পাচার রোধ করা জরুরি। ব্যাংক থেকে গৃহীত ঋণের টাকা বিদেশে পাচার হয়ে যাচ্ছে বলেই খেলাপি ঋণ বৃদ্ধি পাচ্ছে—এই কথাটি আজকাল অহরহ উচ্চারিত হচ্ছে। বর্তমানে খেলাপি ঋণের পরিমাণ ৯ শতাংশ, কিন্তু নব্বই দশকের পরেও খেলাপি ঋণের পরিমাণ ছিল ৩৫ শতাংশ। অবশ্য ব্যালেন্সশিট ক্লিন করতে গিয়ে কী পরিমাণ মন্দ ঋণ ‘রাইট অফ’ করা হয়েছে তা জানা নেই।",
+          "occurrences": 1,
+          "reason": "Five spelling occurrences across paragraphs2and6, recorded as whole paragraph guards so the historical reverse audit cannot confuse existing correct spellings. Exact individual changes in spelling-concordance-189.json."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "কারো বা সম্পর্ক",
+          "after": "কারো সম্পর্ক",
+          "occurrences": 1,
+          "reason": "Explicit owner confirmation: বা বাদ দিন; বাকিটা রাখুন"
         }
       ],
-      "unresolved": [
-        "Paragraph 7: অনিয়ম বিচারে ব্যক্তির সাথে কারো বা সম্পর্ক বিবেচ্য হওয়া উচিত নয়। Do not remove or replace বা without confirming intended wording."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-281.json",
         "sourceCommit": "aedfe19248510fdd07bf3b94041194e5e386aec4",
@@ -13281,12 +13397,6 @@
         "scope": "Matching secondary body verified; same ambiguous কারও বা সম্পর্ক appears. Primary Sangbad 18 May remains unchanged. Historical note shorter title and 19 May UTC date need guarded reconciliation.",
         "checkedAt": "2026-12-11T11:20:27.484636+00:00"
       },
-      "partialReviewEvidence": {
-        "reviewedAt": "2026-12-11T11:16:44.413343+00:00",
-        "paragraphsRead": 8,
-        "titleAndCaptionReviewed": true,
-        "notes": "Read all eight paragraphs. Corrected one missing locative ending; preserve ambiguous কারো বা সম্পর্ক pending owner. Preserved names, numerical claims, allegations and foreign terminology."
-      },
       "provenanceIssues": [
         {
           "field": "authorNote",
@@ -13309,6 +13419,26 @@
         ],
         "historicalIntakePreserved": true,
         "primaryDateUnchanged": true
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T09:52:07.151172+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "1684e807574c96665b0a5a7b2696368d3a28ba9cb810c2bed4ce1b66c2b79308",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Fresh complete paragraph/title/caption review recorded in this checkpoint; remaining wording resolved by explicit owner answer. All other claims, names and quotations preserved."
+        ]
+      },
+      "ownerConfirmationEvidence": {
+        "checkpoint": "owner-editorial-followup-191.json",
+        "answer": "বা বাদ দিন; বাকিটা রাখুন",
+        "confirmedAt": "2026-12-13T09:52:07.151172+00:00"
       }
     },
     {
@@ -13434,9 +13564,46 @@
       "identity": "verified",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "7b2d7fe307f5574dd0114487215c3f4a3a656bf4a8b7be4dc8a1854331875c9b"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "3d70b4a8389fc2f672be48e828bf9e05d1b66ce171d6db999f51350e0b2cfb32"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "899c27f84302968c1260050f48becad338d17e1ce5ef7a77b276753ae463ed3c"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "21c5c6d9b52152b23bcfd6d1c44e7a83382194672accce72b0a029dea89ce518"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "eceb5c9fc676a69009bb65ec1906cf4fcd3122b7856b2f5382f0be1ca52486bb"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "5449d31a811346efd93237b6a6017931adf75d38e7502a7cbd2c1672c65ecd85"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "59f948b56842a4637dfef8fec202340809b6e3dacc8467614c1acb7731634553"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "5d7c50c9f7e191f8477722235eeca89f313779a2410f04142ee17c9af1e47302"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "ac292ed6c02e5534456781ad661d1f04309167598ce9f682154af647ec23d0b7"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.0",
@@ -13479,11 +13646,16 @@
           "after": "কৌতুক করে বলা হচ্ছে",
           "occurrences": 1,
           "reason": "Correct conjunctive verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "ভারতে সব",
+          "after": "ভারতের সব",
+          "occurrences": 1,
+          "reason": "Explicit owner confirmation: ভারতের সব ব্যবহার করুন"
         }
       ],
-      "unresolved": [
-        "Final paragraph ভারতে সব বর্জন করা বিএনপির পক্ষেও সম্ভব নয়: verify source, possibly ভারতের সব. Do not infer until checked."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-281.json",
         "sourceCommit": "aedfe19248510fdd07bf3b94041194e5e386aec4",
@@ -13518,12 +13690,6 @@
         "scope": "Matching secondary publisher body checked. Historical note gives different secondary headline, reconcile separately. Primary Sangbad 15 April unchanged. Same ভারতে সব phrase occurs at publisher; owner clarification still needed.",
         "checkedAt": "2026-12-11T11:26:46.170197+00:00"
       },
-      "partialReviewEvidence": {
-        "reviewedAt": "2026-12-11T11:21:36.392772+00:00",
-        "paragraphsRead": 9,
-        "titleAndCaptionReviewed": true,
-        "notes": "Read every paragraph; applied only clear spelling, inflection and punctuation fixes. Ambiguous wording/name left unchanged pending owner confirmation. Preserved claims and figures."
-      },
       "provenanceIssues": [
         {
           "field": "authorNote",
@@ -13546,6 +13712,26 @@
         ],
         "historicalIntakePreserved": true,
         "primaryDateUnchanged": true
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T09:52:07.151172+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "d139eb1e42f64cfc04bb0888d84794304017f62b96c812b4b1c661e5d12eb605",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Fresh complete paragraph/title/caption review recorded in this checkpoint; remaining wording resolved by explicit owner answer. All other claims, names and quotations preserved."
+        ]
+      },
+      "ownerConfirmationEvidence": {
+        "checkpoint": "owner-editorial-followup-191.json",
+        "answer": "ভারতের সব ব্যবহার করুন",
+        "confirmedAt": "2026-12-13T09:52:07.151172+00:00"
       }
     },
     {
