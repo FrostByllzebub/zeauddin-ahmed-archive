@@ -10310,9 +10310,50 @@
       "identity": "verified",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "1dcde1199883cee362499ff0e6620a2c2532f35a782622742db14d11406297cb"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "cc897d906784ab37a5f138f7c99d756a4aefbad7981c217a949aacdb7c724696"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "20524064d9f382d3bf23edac9b8ad586011e7e825061479172fd8c59ca2d9159"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "a19d8e9f0f3df172a68c7b35798364525f6e44fd42d432ed8a3f46770e29c5d2"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "8e5df8c3b882850231f12a67002be4f3ba99dfa0ab4f88e521b1af5f5a23ade0"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "ef55ad2adb297280ed1fb9c790ce1b47cbfe7d4136cc86e2c78394da6e5b5711"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "a473ad1f7be00012f759a7283e3aa0022d922ca2ac51f26cad334a04d6974800"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "24cfee44843b52e10e50541c746de1171670e6cfd9a9fd9a3abafdebb8c154e5"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "c6744936b429408a27b103ebaf6c207d60d75c6859a8eafc7e8918a72cf8a804"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "cf7ab91eb0488171c61b278e2d55836145c22b753512008b897252717875bf3f"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.8",
@@ -10320,17 +10361,16 @@
           "after": "তাই নির্বাচনে ইভিএম (ইলেকট্রনিক ভোটিং মেশিন) বা অনলাইন",
           "occurrences": 1,
           "reason": "Owner explicitly approved this exact term and abbreviation in annotation cb32e3b0-038c-4757-8f75-2539507bfc65."
-        }
-      ],
-      "unresolved": [
+        },
         {
           "field": "body.0.paragraphs.2",
-          "text": "সম্ভব হবে বলে হয় না",
-          "question": "Restore apparently missing মনে before হয় না?",
-          "owner": "archive owner",
-          "status": "awaiting-owner-confirmation"
+          "before": "সম্ভব হবে বলে হয় না",
+          "after": "সম্ভব হবে বলে মনে হয় না",
+          "occurrences": 1,
+          "reason": "Owner annotation1 on2026-12-13; exact approved wording. See owner-wording-decisions-301.json."
         }
       ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-293.json",
         "sourceCommit": "eec753e3ff5fbf2813ef0b490d78a661c45760d2",
@@ -10379,6 +10419,49 @@
         "checkpoint": "owner-decision-packet-239.json",
         "issueIds": [
           "97.1"
+        ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issueId": "97.1",
+          "original": {
+            "field": "body.0.paragraphs.2",
+            "text": "সম্ভব হবে বলে হয় না",
+            "question": "Restore apparently missing মনে before হয় না?",
+            "owner": "archive owner",
+            "status": "awaiting-owner-confirmation"
+          },
+          "resolution": "resolved-corrected",
+          "checkpoint": "owner-wording-decisions-301.json",
+          "resolvedAt": "2026-12-13T16:35:01.129145+00:00"
+        }
+      ],
+      "latestOwnerDecisionEvidence": {
+        "checkpoint": "owner-wording-decisions-301.json",
+        "issueId": "97.1",
+        "status": "resolved-corrected",
+        "recordedAt": "2026-12-13T16:35:01.129145+00:00"
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T16:35:46.453211+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "38d393b4323c21186b837611d393a969bd2a4662eb2ecb5e18d487692407a426",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-11T10:18:47.173293+00:00",
+          "paragraphsRead": 10,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read all ten paragraphs including first-part label. Awaiting missing-word confirmation. Preserved names, quotations and original paragraph boundaries; technical ভোটার মেশিন phrase not silently rewritten."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-301.json",
+        "notes": [
+          "Prior full paragraph/title/caption review retained. Owner resolved the remaining issue; changed context checked and untouched fields compared exactly. No new full re-read claimed for unchanged paragraphs. All current paragraph hashes recorded."
         ]
       }
     },
@@ -12372,19 +12455,52 @@
       "identity": "verified",
       "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "2f826d0ad3046afacb32980a17d8e66c1cdc2094fcb87192212004d67d687f78"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "11ed3415febc1d2c369dcd0eea92d017bb10c16b4028d29d886a6f5b53b74972"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "edd765094be3351d6ddd108dae195094d7cc176adb5c79adafc41639e77cf6b7"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "c61594e3677acf79e157da15fcdd9dfda7a6251ef4d1d3e0d062158c9a6312f0"
+        },
         {
           "field": "body.0.paragraphs.4",
-          "text": "পানি দ্রুত সাগরে নেমে পথে অন্যতম প্রতিবন্ধক",
-          "question": "Restore missing যাওয়ার after নেমে?",
-          "owner": "archive owner",
-          "status": "awaiting-owner-confirmation"
+          "sha256": "01a0fbdff690c05d25692f38a484593a3d3af1fc1b2150132ea143f817b2f8a9"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "d69efaf5211e1e5f5eac5aae527d2049dc0a9342801802db30f3fd73c88bdbf4"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "2c454468f71a530e23c714d8b87793561553a215ebf46a5c4e0fe09c0108f2a3"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "e7a7fb30b909b595f705a2e3b1cc421bc8a68047efbe497adba68359ca423a7f"
         }
       ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "সাগরে নেমে পথে",
+          "after": "সাগরে নেমে যাওয়ার পথে",
+          "occurrences": 1,
+          "reason": "Owner annotation2 on2026-12-13; exact approved wording. See owner-wording-decisions-301.json."
+        }
+      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-293.json",
         "sourceCommit": "eec753e3ff5fbf2813ef0b490d78a661c45760d2",
@@ -12444,6 +12560,49 @@
         "referenceBackupHashesVerified": true,
         "pdfPagesVisuallyInspected": 5,
         "fullPublisherParagraphsMatched": 9
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issueId": "113.1",
+          "original": {
+            "field": "body.0.paragraphs.4",
+            "text": "পানি দ্রুত সাগরে নেমে পথে অন্যতম প্রতিবন্ধক",
+            "question": "Restore missing যাওয়ার after নেমে?",
+            "owner": "archive owner",
+            "status": "awaiting-owner-confirmation"
+          },
+          "resolution": "resolved-corrected",
+          "checkpoint": "owner-wording-decisions-301.json",
+          "resolvedAt": "2026-12-13T16:35:01.129145+00:00"
+        }
+      ],
+      "latestOwnerDecisionEvidence": {
+        "checkpoint": "owner-wording-decisions-301.json",
+        "issueId": "113.1",
+        "status": "resolved-corrected",
+        "recordedAt": "2026-12-13T16:35:01.129145+00:00"
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T16:35:46.453211+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ddc572f1c206f70ba3193b0f096bd6e86dafa6502132bdce3d4670111e2b9a1b",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-11T10:52:11.179748+00:00",
+          "paragraphsRead": 8,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read title, caption and all eight paragraphs. No clear spelling/punctuation corrections applied; apparent missing word awaits owner. Preserve all geographic names, figures, hydrological/legal/political assertions and accepted variants."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-301.json",
+        "notes": [
+          "Prior full paragraph/title/caption review retained. Owner resolved the remaining issue; changed context checked and untouched fields compared exactly. No new full re-read claimed for unchanged paragraphs. All current paragraph hashes recorded."
+        ]
       }
     },
     {
@@ -13124,9 +13283,46 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "cf6dbd28b8919d76269c4b78bca2d32087c76b010b695a496a5809212a745c77"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "02c13f2fbfbf5bd135d0672f12f12dac1998c0fda2a140d290563380cc705419"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "33a146e49d82062a8c5be71a2a414c730e630b2a8caa60c79a171b96159eaa48"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "57e8c82ad8b2386cc5e2c322128d4b6617704b781e885b4450d57566dde963fb"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "0dd5959c06bf21da9ce97bb10cb4063239c9e807ca130ce1c20296805853fbc6"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "ed8e7848d2c33d55fec25dd5edb0714d476bbac6b2b38da59c1780d5fc530ff1"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "94223d6d572677e497a24ffb29d81b96d601c6ed228e1c81690e214be1309e7a"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "edd6933eda00a757d7b3c0111a90df26eeabf52f14f8d91c21f1892686b710ca"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "56c2bc5cea4c0ff63c0c07a7ad3941e822becbb21bafdc91809f36be74cf0624"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.0",
@@ -13155,11 +13351,16 @@
           "after": "বিজ্ঞান শিক্ষায় আগ্রহী হয়ে উঠছেন",
           "occurrences": 1,
           "reason": "Remove accidentally duplicated adjacent word."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "টিকে থাকতে বলে",
+          "after": "টিকে থাকতে হলে",
+          "occurrences": 1,
+          "reason": "Owner annotation3 on2026-12-13; exact approved wording. See owner-wording-decisions-301.json."
         }
       ],
-      "unresolved": [
-        "Final paragraph টিকে থাকতে বলে: asked whether টিকে থাকতে হলে was intended. Preserve until confirmed."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-293.json",
         "sourceCommit": "eec753e3ff5fbf2813ef0b490d78a661c45760d2",
@@ -13183,6 +13384,43 @@
         "checkpoint": "owner-decision-packet-239.json",
         "issueIds": [
           "119.1"
+        ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issueId": "119.1",
+          "original": "Final paragraph টিকে থাকতে বলে: asked whether টিকে থাকতে হলে was intended. Preserve until confirmed.",
+          "resolution": "resolved-corrected",
+          "checkpoint": "owner-wording-decisions-301.json",
+          "resolvedAt": "2026-12-13T16:35:01.129145+00:00"
+        }
+      ],
+      "latestOwnerDecisionEvidence": {
+        "checkpoint": "owner-wording-decisions-301.json",
+        "issueId": "119.1",
+        "status": "resolved-corrected",
+        "recordedAt": "2026-12-13T16:35:01.129145+00:00"
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T16:35:46.453211+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "579deb51aa608292c5d786d5c9d703ba809c11636bb4a136e2941b8153b3c36e",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-11T11:07:48.663377+00:00",
+          "paragraphsRead": 9,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read all nine paragraphs; corrected locative ending, two verb vowels and one accidental repetition. Retained names, quotations, religious/political assertions, figures and accepted older variants. One wording decision pending."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-301.json",
+        "notes": [
+          "Prior full paragraph/title/caption review retained. Owner resolved the remaining issue; changed context checked and untouched fields compared exactly. No new full re-read claimed for unchanged paragraphs. All current paragraph hashes recorded."
         ]
       }
     },
@@ -14515,9 +14753,50 @@
       "identity": "verified",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "8959d70015e4d1e21388aed70809d2cbafcdebdf9cae4cffe9563d042ad9e740"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "91390b6939ec0b139bde6942774a249a776c9bf7772ed22444337a7209e75d70"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "b9c82e454a09aad097955f88620d3e31935469db0a1a17c673239c66e54bcb70"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "28cb644c602c1ba467a367a098a4566b9ce02223576dfa919a1ac8181bda3a95"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "6613d35e625274efdf76b77fdb7e048cbe6badebfd146b1af115f7e61396cf23"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "a039e62364daa1c98393f90174dd99cccb1fe67bd03bb926bd83fc8fe6b58eac"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "afe9969c3cc43aeffc9444836a7f3ef04c3dc7705d835209702610c5952a69c9"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "ed0fdc0585842818a39501ae04aaba26009a2bbb0716ab5111a7b7897fe63c41"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "8b33680461cc36af10a87b4aaf40467da7b04dca1e4c1e16961d49e3039ff611"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "c313224083ee67bbc6193bb2db439f173b3324255de91863a0140b1c8f9ce909"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.1",
@@ -14546,11 +14825,23 @@
           "after": "আপনি কি অনুতপ্ত?’",
           "occurrences": 1,
           "reason": "Place question mark inside the quoted question."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "ফিলিস্তিনি তরুণী লায়লা খালেদ",
+          "after": "ফিলিস্তিনি তরুণী লায়লা খালেদ",
+          "occurrences": 1,
+          "reason": "Owner annotation4 on2026-12-13; exact approved wording. See owner-wording-decisions-301.json."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "পরিবর্তিত চেহারার লায়লা হাসান",
+          "after": "পরিবর্তিত চেহারার লায়লা খালেদ",
+          "occurrences": 1,
+          "reason": "Owner annotation4 on2026-12-13; exact approved wording. See owner-wording-decisions-301.json."
         }
       ],
-      "unresolved": [
-        "Paragraph 7 first names লায়লা খালেদ, later পরিবর্তিত চেহারার লায়লা হাসান. Preserve name until source/owner clarification; do not infer identity rewrite."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-293.json",
         "sourceCommit": "eec753e3ff5fbf2813ef0b490d78a661c45760d2",
@@ -14618,6 +14909,43 @@
         "checkpoint": "owner-decision-packet-239.json",
         "issueIds": [
           "129.1"
+        ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issueId": "129.1",
+          "original": "Paragraph 7 first names লায়লা খালেদ, later পরিবর্তিত চেহারার লায়লা হাসান. Preserve name until source/owner clarification; do not infer identity rewrite.",
+          "resolution": "resolved-corrected",
+          "checkpoint": "owner-wording-decisions-301.json",
+          "resolvedAt": "2026-12-13T16:35:01.129145+00:00"
+        }
+      ],
+      "latestOwnerDecisionEvidence": {
+        "checkpoint": "owner-wording-decisions-301.json",
+        "issueId": "129.1",
+        "status": "resolved-corrected",
+        "recordedAt": "2026-12-13T16:35:01.129145+00:00"
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T16:35:46.453211+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "8f76134baf6b7fa540ef55b6eb4d9981bdc051001eb37edf4de08fdcf722f1dc",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-11T11:25:18.864476+00:00",
+          "paragraphsRead": 10,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read every paragraph; applied only clear spelling, inflection and punctuation fixes. Ambiguous wording/name left unchanged pending owner confirmation. Preserved claims and figures."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-301.json",
+        "notes": [
+          "Prior full paragraph/title/caption review retained. Owner resolved the remaining issue; changed context checked and untouched fields compared exactly. No new full re-read claimed for unchanged paragraphs. All current paragraph hashes recorded."
         ]
       }
     },
@@ -14902,9 +15230,42 @@
       "identity": "verified",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "895a6c7e563c5fecf3bf27a840dceecb2ce3e7a06d7836de037b8f7220077e10"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "c1a32ddfd90eddb82354f07bade7605f14dc8c6dfaaa010738777e5e6cb43c85"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "edb2012aa30b484d64e2f04632df192ea149c984d581dd8854f0e7a801bace90"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "68178e851a8f4d394aafb4bd5be70145162a3de9cb77e7e0391aae38428073e5"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "24a2294d15de2f3af064bc7ae2297e2a63ff6d9a3d4e3c2fb4391a435e8f32a9"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "defc47580bb4d3951d82a1633098f2264aff0866ce85a7e340e303c0b62fd202"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "e3e747b2bbe4309f3e73a8a49f91e977ab024cd56c3e5e8d5ed14f10426a4807"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "8b6361deeba1a3ffefec2c722ce4830ea1ba4104406e91e0748c7d9dd869bd1a"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.7",
@@ -14940,11 +15301,16 @@
           "after": "আন্ডার",
           "occurrences": 1,
           "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "অবমূল্যায়ন করা মূল্যস্ফীতিও",
+          "after": "অবমূল্যায়ন করা হলে মূল্যস্ফীতিও",
+          "occurrences": 1,
+          "reason": "Owner annotation5 on2026-12-13; exact approved wording. See owner-wording-decisions-301.json."
         }
       ],
-      "unresolved": [
-        "Paragraph6 missing হলে: secondary Views also omitted it, but newly recovered primary Sangbad paragraph10 contains হলে. Owner asked with actual primary quote; preserve until confirmed."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-293.json",
         "sourceCommit": "eec753e3ff5fbf2813ef0b490d78a661c45760d2",
@@ -15087,6 +15453,87 @@
         "referenceBackupHashesVerified": true,
         "pdfPagesVisuallyInspected": 6,
         "fullPublisherParagraphsMatched": 14
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issueId": "132.1",
+          "original": "Paragraph6 missing হলে: secondary Views also omitted it, but newly recovered primary Sangbad paragraph10 contains হলে. Owner asked with actual primary quote; preserve until confirmed.",
+          "resolution": "resolved-corrected",
+          "checkpoint": "owner-wording-decisions-301.json",
+          "resolvedAt": "2026-12-13T16:35:01.129145+00:00"
+        }
+      ],
+      "latestOwnerDecisionEvidence": {
+        "checkpoint": "owner-wording-decisions-301.json",
+        "issueId": "132.1",
+        "status": "resolved-corrected",
+        "recordedAt": "2026-12-13T16:35:01.129145+00:00"
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T16:35:46.453211+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "afda8db02502c05054a63040de901eac27e2a03d354f03fa142001f82ae6b0b0",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-13T10:02:07.541466+00:00",
+          "titleAndCaptionReviewed": true,
+          "titleSha256": "afda8db02502c05054a63040de901eac27e2a03d354f03fa142001f82ae6b0b0",
+          "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+          "headings": [
+            {
+              "section": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "notes": [
+            "Fresh complete read of all paragraphs, title, caption and headings. Truncated output for226paragraphs4–5and251paragraphs1–3was separately reread in full. Preserve personal/foreign proper names, quotations, older accepted variants, numbers and claims. Only the listed foreign-word nasal spellings changed."
+          ],
+          "paragraphsRead": 8,
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.0",
+              "sha256": "895a6c7e563c5fecf3bf27a840dceecb2ce3e7a06d7836de037b8f7220077e10"
+            },
+            {
+              "field": "body.0.paragraphs.1",
+              "sha256": "c1a32ddfd90eddb82354f07bade7605f14dc8c6dfaaa010738777e5e6cb43c85"
+            },
+            {
+              "field": "body.0.paragraphs.2",
+              "sha256": "edb2012aa30b484d64e2f04632df192ea149c984d581dd8854f0e7a801bace90"
+            },
+            {
+              "field": "body.0.paragraphs.3",
+              "sha256": "68178e851a8f4d394aafb4bd5be70145162a3de9cb77e7e0391aae38428073e5"
+            },
+            {
+              "field": "body.0.paragraphs.4",
+              "sha256": "24a2294d15de2f3af064bc7ae2297e2a63ff6d9a3d4e3c2fb4391a435e8f32a9"
+            },
+            {
+              "field": "body.0.paragraphs.5",
+              "sha256": "defc47580bb4d3951d82a1633098f2264aff0866ce85a7e340e303c0b62fd202"
+            },
+            {
+              "field": "body.0.paragraphs.6",
+              "sha256": "48bd3a3400c4591c04662cd5df927abdd5038aea2a38990053385b7c5c2bf709"
+            },
+            {
+              "field": "body.0.paragraphs.7",
+              "sha256": "8b6361deeba1a3ffefec2c722ce4830ea1ba4104406e91e0748c7d9dd869bd1a"
+            }
+          ]
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-301.json",
+        "notes": [
+          "Prior full paragraph/title/caption review retained. Owner resolved the remaining issue; changed context checked and untouched fields compared exactly. No new full re-read claimed for unchanged paragraphs. All current paragraph hashes recorded."
+        ]
       }
     },
     {
@@ -15683,9 +16130,38 @@
       "identity": "verified",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "ac25019efe3762df18196ef462516b5845ba89ac069a117b2b9ec540ae550b98"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "3c2ff0a2d66a3b40c169135d99df404e4d74766e2ddc3ff5b85854ab9d6aa91d"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "c7fc0f93a17287b0c341b23638bf66d68d16a78a345071e2638f3ac0ac88d00b"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "49548fef9f62bda6167822cce04107506a6b8bc256d15a04a691032b501d9787"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "e6e2883b7d7dd73ac8bee3e63fdd9c3b9e809448ce349bab5fd2972b6c3986b4"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "a3837af9c233e65e4c0392acab2be6e5ff7202dedd60d008e1e89b4478ae30c3"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "4eb1120199047230053d4ff64ee1e4c108567a95fba99873cf575fcb88ae5812"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.3",
@@ -15693,11 +16169,16 @@
           "after": "অসংখ্য নারীর ধর্ষণের দায়ে",
           "occurrences": 1,
           "reason": "Correct action-noun form in the existing allegation; preserve the allegation without factual rewriting."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "চীন ধমক খেলে",
+          "after": "চীনের ধমক খেলে",
+          "occurrences": 1,
+          "reason": "Owner annotation6 on2026-12-13; exact approved wording. See owner-wording-decisions-301.json."
         }
       ],
-      "unresolved": [
-        "Paragraph 3 চীন ধমক খেলে: asked whether চীনের ধমক খেলে intended, as it changes the actor receiving the rebuke. Preserve until confirmed."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-293.json",
         "sourceCommit": "eec753e3ff5fbf2813ef0b490d78a661c45760d2",
@@ -15752,6 +16233,43 @@
         "checkpoint": "owner-decision-packet-239.json",
         "issueIds": [
           "138.1"
+        ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issueId": "138.1",
+          "original": "Paragraph 3 চীন ধমক খেলে: asked whether চীনের ধমক খেলে intended, as it changes the actor receiving the rebuke. Preserve until confirmed.",
+          "resolution": "resolved-corrected",
+          "checkpoint": "owner-wording-decisions-301.json",
+          "resolvedAt": "2026-12-13T16:35:01.129145+00:00"
+        }
+      ],
+      "latestOwnerDecisionEvidence": {
+        "checkpoint": "owner-wording-decisions-301.json",
+        "issueId": "138.1",
+        "status": "resolved-corrected",
+        "recordedAt": "2026-12-13T16:35:01.129145+00:00"
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T16:35:46.453211+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "62db762e86aaa0b5975d80227d175984c85ae7aa10bbea8049a7c1138f2ea791",
+        "captionSha256": "837f0be132f772f289376261cd84535281c2c9a7e0664429c6f64b0d47bb93cf",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-11T11:54:01.854197+00:00",
+          "paragraphsRead": 7,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read title, caption and all seven paragraphs. Corrected one action-noun spelling only. Directional case ambiguity pending. Preserved personal names, figures, quotations, historical assertions and the source abbreviation আইএস without inferring another organization."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-301.json",
+        "notes": [
+          "Prior full paragraph/title/caption review retained. Owner resolved the remaining issue; changed context checked and untouched fields compared exactly. No new full re-read claimed for unchanged paragraphs. All current paragraph hashes recorded."
         ]
       }
     },
@@ -18065,6 +18583,12 @@
         "issueIds": [
           "153.1"
         ]
+      },
+      "latestOwnerDecisionEvidence": {
+        "checkpoint": "owner-wording-decisions-301.json",
+        "issueId": "153.1",
+        "status": "pending-explanation",
+        "recordedAt": "2026-12-13T16:35:01.129145+00:00"
       }
     },
     {
@@ -18443,9 +18967,42 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "4d719803f861fb80a777b1a2f3ef9d282a61a4ee0aa555f07b0db88ffc0722b4"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "682d7344ebbcd0b95f9a7dbe39763001d8745d5fda0e183d3714dec047c680c2"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "26dcc60834ada18894a913dcf61169dfef1d65cf9848ebdef572c7ecb87ca62e"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "dd9c61b6abf056ef0bc376bb57937ee9e7ff9579b0d43f298ef74978c1ead28d"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "a64110ca780e45119bab551dc9de53b1a5e06d3c3af0e882f5e7a494df8c4f96"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "d059ea14739aad73f582d2ae8ee60c40ebd0fd93df7b24249133fab620af7bb8"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "d9b34fec15106182061b9da352f05afdbb84869c13f88268147b3351b1860323"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "9d87351c25646ecfa924aa941260e42bf9ab3f96340c06de0ade504c56b398a2"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.1",
@@ -18502,11 +19059,16 @@
           "after": "রোগীর হাত-পা কখনো কখনো বেঁধে রাখতে হয়",
           "occurrences": 1,
           "reason": "Remove accidental repeated conjunctive verb, preserving existing statement."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "ভারত-বাংলাদেশ সম্প্রতি পুরস্কার",
+          "after": "ভারত-বাংলাদেশ সম্প্রীতি পুরস্কার",
+          "occurrences": 1,
+          "reason": "Owner annotation8 on2026-12-13; exact approved wording. See owner-wording-decisions-301.json."
         }
       ],
-      "unresolved": [
-        "Paragraph 3 ভারত-বাংলাদেশ সম্প্রতি পুরস্কার: asked owner whether named award সম্প্রীতি পুরস্কার intended."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-293.json",
         "sourceCommit": "eec753e3ff5fbf2813ef0b490d78a661c45760d2",
@@ -18530,6 +19092,43 @@
         "checkpoint": "owner-decision-packet-239.json",
         "issueIds": [
           "157.1"
+        ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issueId": "157.1",
+          "original": "Paragraph 3 ভারত-বাংলাদেশ সম্প্রতি পুরস্কার: asked owner whether named award সম্প্রীতি পুরস্কার intended.",
+          "resolution": "resolved-corrected",
+          "checkpoint": "owner-wording-decisions-301.json",
+          "resolvedAt": "2026-12-13T16:35:01.129145+00:00"
+        }
+      ],
+      "latestOwnerDecisionEvidence": {
+        "checkpoint": "owner-wording-decisions-301.json",
+        "issueId": "157.1",
+        "status": "resolved-corrected",
+        "recordedAt": "2026-12-13T16:35:01.129145+00:00"
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T16:35:46.453211+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "2e2a1fe926503053f803ebd71976a8f01098770e7462b7e9aba78538a8e6ada8",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-11T12:37:56.111176+00:00",
+          "paragraphsRead": 8,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read all eight paragraphs title caption and headings in bounded sections. Corrected person nouns vowels repeated suffix and accidentally repeated verb only. Preserved family names all medical historical political assertions attributed allegations author questions quotations and accepted variants including ঢুকা অনবচ্ছিন্ন. Award name awaits confirmation; no factual or medical review claimed."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-301.json",
+        "notes": [
+          "Prior full paragraph/title/caption review retained. Owner resolved the remaining issue; changed context checked and untouched fields compared exactly. No new full re-read claimed for unchanged paragraphs. All current paragraph hashes recorded."
         ]
       }
     },
@@ -19368,9 +19967,50 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "4f4dc223bd47011b8b7088fbc474dc81ab86a65eee89c8ff5b6c8a3f36a7d08f"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "97dbf8a142286106669e178da8a896141457eac04da3cfe21d4a4b87f1649f6d"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "ed9542ad857e008d19974363353025e98e52663f59f6d9bb5057225883be53fc"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "80618d20e6f96a1e6837c7e56f56b67e542eb0fa53307e1a7db66b56339188ca"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "108fc3d0ab8608303c0701ece9ce5d2c26b44116c6bf234de01532f9e92a9ac8"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "e7935e2d80e7f2b890f9d3d0b6ba0cf6b090c00e4a8f72ba9201b62091c00848"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "2bdc4ef160fe5ec5b68ab889388800a1399558079a685e0cf21eff52076b1de4"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "8b3e0d59a0355b43d9622d42b42bf38649e28c225a4ba964907ec2c2db98848a"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "11de6706a3e21635e8255df1b408b15077f07afba25263a8901f39b4537b3b8a"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "3dd4b4c41a775ba36385cacdbb28bbd76e75c2127f8b417e5234e77710c126fc"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.1",
@@ -19394,9 +20034,7 @@
           "reason": "Restore missing possessive ending before verbal noun."
         }
       ],
-      "unresolved": [
-        "Title and paragraph 6 তুল্য: asked whether intended তুল্য or তুচ্ছ; preserve until owner confirms."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-293.json",
         "sourceCommit": "eec753e3ff5fbf2813ef0b490d78a661c45760d2",
@@ -19421,6 +20059,43 @@
         "issueIds": [
           "164.1"
         ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issueId": "164.1",
+          "original": "Title and paragraph 6 তুল্য: asked whether intended তুল্য or তুচ্ছ; preserve until owner confirms.",
+          "resolution": "resolved-keep",
+          "checkpoint": "owner-wording-decisions-301.json",
+          "resolvedAt": "2026-12-13T16:35:01.129145+00:00"
+        }
+      ],
+      "latestOwnerDecisionEvidence": {
+        "checkpoint": "owner-wording-decisions-301.json",
+        "issueId": "164.1",
+        "status": "resolved-keep",
+        "recordedAt": "2026-12-13T16:35:01.129145+00:00"
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T16:35:46.453211+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "48c97ba142260832b69a760c7b6cc7d9b63cb7c701ccde91204a9616e2aa7d7b",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-11T13:03:33.872777+00:00",
+          "paragraphsRead": 10,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read all ten paragraphs title caption and headings in bounded outputs. Preserve quotations dialect accepted historical spellings personal names all political historical and numerical claims. Correct only clear spelling and inflection errors; unresolved wording not inferred. Existing split paragraphs preserved."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-301.json",
+        "notes": [
+          "Prior full paragraph/title/caption review retained. Owner resolved the remaining issue; changed context checked and untouched fields compared exactly. No new full re-read claimed for unchanged paragraphs. All current paragraph hashes recorded."
+        ]
       }
     },
     {
@@ -19433,9 +20108,50 @@
       "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "f11fb3c39f8f53baa4c407ea6056efc48e4a437953e99cb34628af9225ce2fbf"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "e8e324d5c7a66ceb86dc90f0ee4db232ef9429e7963059e93067bc864665c0e6"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "6c238d30e98dd173135970c198c0b318e5f6af55c1f1171aa972e1ac65b67177"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "3d698ad68831c8f294a21310e8ba4b3fb2c79a813c04da9b296261172a41e968"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "fb4efaad9564dfbdf16ba7afdcb96863f174f1d3511978adca4d1de32c129d3a"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "d446fed7585ca807e200f1c0b4fcad5c23e20c2c00bd66f674c26c2a40d3740c"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "107590e6444bec6b003172d1de0011009792d202409b94703a98dddb697261dc"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "8fb0b559551bb1a643c735213f2a9d0c9f7b34a63d3752416635f72600ee0326"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "d70f31a9028ae76983e581e5c10858b6bd669f2375566948656db1772fdb2434"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "6918215b9912df3167a1d99173189d64280da2eda64630167aedded18a1740ac"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.2",
@@ -19466,9 +20182,7 @@
           "reason": "Correct locative ending in being in government."
         }
       ],
-      "unresolved": [
-        "Paragraph 2 বিজ্ঞপ্তির সুবিধা: asked whether বিজ্ঞাপনের সুবিধা intended; preserve until owner confirms."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-293.json",
         "sourceCommit": "eec753e3ff5fbf2813ef0b490d78a661c45760d2",
@@ -19518,6 +20232,43 @@
         "checkpoint": "owner-decision-packet-239.json",
         "issueIds": [
           "165.1"
+        ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issueId": "165.1",
+          "original": "Paragraph 2 বিজ্ঞপ্তির সুবিধা: asked whether বিজ্ঞাপনের সুবিধা intended; preserve until owner confirms.",
+          "resolution": "resolved-keep",
+          "checkpoint": "owner-wording-decisions-301.json",
+          "resolvedAt": "2026-12-13T16:35:01.129145+00:00"
+        }
+      ],
+      "latestOwnerDecisionEvidence": {
+        "checkpoint": "owner-wording-decisions-301.json",
+        "issueId": "165.1",
+        "status": "resolved-keep",
+        "recordedAt": "2026-12-13T16:35:01.129145+00:00"
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T16:35:46.453211+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "6396e58cda0ca25974dd4a00d9d457101b75e97f42413e33855db48318dfa9aa",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-11T13:03:33.872777+00:00",
+          "paragraphsRead": 10,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read all ten paragraphs title caption and headings in bounded outputs. Preserve quotations dialect accepted historical spellings personal names all political historical and numerical claims. Correct only clear spelling and inflection errors; unresolved wording not inferred. Existing split paragraphs preserved."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-301.json",
+        "notes": [
+          "Prior full paragraph/title/caption review retained. Owner resolved the remaining issue; changed context checked and untouched fields compared exactly. No new full re-read claimed for unchanged paragraphs. All current paragraph hashes recorded."
         ]
       }
     },

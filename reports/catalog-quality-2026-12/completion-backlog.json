@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-13T16:17:12.946Z",
-  "ledgerSha256": "a0d8da2a1c63d5fb7ad4f0b9be7381a1c3e318242ef2cc265549b0b3727758d1",
+  "generatedAt": "2026-12-13T16:35:47.575Z",
+  "ledgerSha256": "f1bbfbb882768cd6814a12fdd7c4a1ad98548b16d0bc475e15becaa74b5dcdbf",
   "scope": "Current actionable backlog, not an approval or a substitute for source review. Historical reports remain immutable. No review statuses, wording, dates or source URLs changed.",
   "counts": {
     "articles": 503,
     "identityPending": 275,
     "datePending": 290,
-    "wordingArticles": 61,
-    "wordingDecisions": 70,
+    "wordingArticles": 52,
+    "wordingDecisions": 61,
     "provenanceDecisions": 20,
-    "ownerQuestionContextsVerified": 71,
+    "ownerQuestionContextsVerified": 62,
     "sourceCapturesPending": 0,
     "capturedCatalogArticles": 194,
     "primarySourcesUnavailable": 34,
     "articlesWithoutPrimaryUrl": 276
   },
   "ownerPackets": {
-    "wording": "owner-decision-packet-239.md",
+    "wording": "owner-decision-packet-current.md",
     "provenance": "owner-provenance-decision-packet-258.md",
     "allCurrentQuestionContextsMatch": true
   },
@@ -364,26 +364,6 @@
       ]
     },
     {
-      "number": 97,
-      "slug": "2025-02-16-votadhikar-punoruddharer-shongskar",
-      "title": "ভোটাধিকার পুনরুদ্ধারের সংস্কার",
-      "url": "https://zeauddinahmed.com/articles/2025-02-16-votadhikar-punoruddharer-shongskar",
-      "identityPending": false,
-      "datePending": false,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "97.1"
-      ],
-      "ownerProvenanceIds": [],
-      "primarySourceUrl": "",
-      "sourceOutcome": "no-retained-primary-url",
-      "candidatePublisherUrl": null,
-      "rejectedLeadEvidence": null,
-      "nextEvidenceNeeded": [
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
-      ]
-    },
-    {
       "number": 104,
       "slug": "2024-12-08-manush-ontorborti-sorkarer-shofolota-chay",
       "title": "মানুষ অন্তর্বর্তী সরকারের সফলতা চায়",
@@ -423,26 +403,6 @@
       ]
     },
     {
-      "number": 113,
-      "slug": "2024-09-07-bonyar-jonno-bharat-kototuku-dayi",
-      "title": "বন্যার জন্য ভারত কতটুকু দায়ী",
-      "url": "https://zeauddinahmed.com/articles/2024-09-07-bonyar-jonno-bharat-kototuku-dayi",
-      "identityPending": false,
-      "datePending": false,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "113.1"
-      ],
-      "ownerProvenanceIds": [],
-      "primarySourceUrl": "https://sangbad.net.bd/opinion/post-editorial/2024/125188/",
-      "sourceOutcome": "captured",
-      "candidatePublisherUrl": null,
-      "rejectedLeadEvidence": null,
-      "nextEvidenceNeeded": [
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
-      ]
-    },
-    {
       "number": 115,
       "slug": "2024-08-24-grihokormi-nirjatoner-obshan-hok",
       "title": "গৃহকর্মী নির্যাতনের অবসান হোক",
@@ -468,10 +428,8 @@
       "url": "https://zeauddinahmed.com/articles/2024-06-22-korbanir-chamrar-hokdar",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "119.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -479,8 +437,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -503,36 +460,14 @@
       ]
     },
     {
-      "number": 129,
-      "slug": "2024-03-02-free-palestine",
-      "title": "‘ফ্রি ফিলিস্তিন’",
-      "url": "https://zeauddinahmed.com/articles/2024-03-02-free-palestine",
-      "identityPending": false,
-      "datePending": false,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "129.1"
-      ],
-      "ownerProvenanceIds": [],
-      "primarySourceUrl": "",
-      "sourceOutcome": "no-retained-primary-url",
-      "candidatePublisherUrl": null,
-      "rejectedLeadEvidence": null,
-      "nextEvidenceNeeded": [
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
-      ]
-    },
-    {
       "number": 132,
       "slug": "2024-02-10-mulyosphiti-kombe-kibhabe",
       "title": "মূল্যস্ফীতি কমবে কীভাবে",
       "url": "https://zeauddinahmed.com/articles/2024-02-10-mulyosphiti-kombe-kibhabe",
       "identityPending": false,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "132.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [
         "P132.1"
       ],
@@ -541,8 +476,7 @@
       "candidatePublisherUrl": null,
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -619,26 +553,6 @@
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
         "Explicit publication date and edition context; do not infer online date from print/snapshot date."
-      ]
-    },
-    {
-      "number": 138,
-      "slug": "2023-12-09-bharotbidbesh-keno-bangladesher-jatiyo-issue",
-      "title": "ভারতবিদ্বেষ কেন বাংলাদেশের জাতীয় ইস্যু",
-      "url": "https://zeauddinahmed.com/articles/2023-12-09-bharotbidbesh-keno-bangladesher-jatiyo-issue",
-      "identityPending": false,
-      "datePending": false,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "138.1"
-      ],
-      "ownerProvenanceIds": [],
-      "primarySourceUrl": "https://viewsbangladesh.com/bn/why-antiindia-sentiment-becomes-national-issue-in-bangladesh/",
-      "sourceOutcome": "captured",
-      "candidatePublisherUrl": null,
-      "rejectedLeadEvidence": null,
-      "nextEvidenceNeeded": [
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
       ]
     },
     {
@@ -764,10 +678,8 @@
       "url": "https://zeauddinahmed.com/articles/2023-05-20-ansmart-chikitsa-smart-bangladesh",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "157.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -775,8 +687,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -863,10 +774,8 @@
       "url": "https://zeauddinahmed.com/articles/2023-04-08-swadhinota-kon-tulya-bostu-noy",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "164.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -874,28 +783,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
-      ]
-    },
-    {
-      "number": 165,
-      "slug": "2023-04-06-manobadhikar-niye-markin-report",
-      "title": "মানবাধিকার নিয়ে মার্কিন রিপোর্ট",
-      "url": "https://zeauddinahmed.com/articles/2023-04-06-manobadhikar-niye-markin-report",
-      "identityPending": false,
-      "datePending": false,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "165.1"
-      ],
-      "ownerProvenanceIds": [],
-      "primarySourceUrl": "https://www.shampratikdeshkal.com/opinion/108439",
-      "sourceOutcome": "captured",
-      "candidatePublisherUrl": null,
-      "rejectedLeadEvidence": null,
-      "nextEvidenceNeeded": [
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {

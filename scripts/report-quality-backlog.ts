@@ -9,7 +9,7 @@ const dir='reports/catalog-quality-2026-12';
 const read=(name:string)=>JSON.parse(fs.readFileSync(`${dir}/${name}`,'utf8'));
 const hash=(value:string)=>createHash('sha256').update(value).digest('hex');
 const ledger=read('ledger.json');
-const wording=read('owner-decision-packet-239.json');
+const wording=read('owner-decision-packet-current.json');
 const provenance=read('owner-provenance-decision-packet-258.json');
 const preservation=JSON.parse(fs.readFileSync('public/source-preservation-status.json','utf8'));
 const bySlug=new Map(articles.map(a=>[a.slug,a]));
@@ -57,7 +57,7 @@ const remaining=rows.filter((r:any)=>!verified(r.identity)||!verified(r.datesAnd
 const report={generatedAt:new Date().toISOString(),ledgerSha256:hash(fs.readFileSync(`${dir}/ledger.json`,'utf8')),
  scope:'Current actionable backlog, not an approval or a substitute for source review. Historical reports remain immutable. No review statuses, wording, dates or source URLs changed.',
  counts:{articles:articles.length,identityPending:remaining.filter((r:any)=>r.identityPending).length,datePending:remaining.filter((r:any)=>r.datePending).length,wordingArticles:pendingWording.length,wordingDecisions:wording.records.reduce((n:number,r:any)=>n+r.issues.length,0),provenanceDecisions:openProvenance.length,ownerQuestionContextsVerified:contexts,sourceCapturesPending:preservation.pendingCapture,capturedCatalogArticles:preservation.preserved,primarySourcesUnavailable:preservation.records.filter((r:any)=>r.status==='article_not_visible').length,articlesWithoutPrimaryUrl:articles.filter(a=>!a.originalUrl).length},
- ownerPackets:{wording:'owner-decision-packet-239.md',provenance:'owner-provenance-decision-packet-258.md',allCurrentQuestionContextsMatch:true},
+ ownerPackets:{wording:'owner-decision-packet-current.md',provenance:'owner-provenance-decision-packet-258.md',allCurrentQuestionContextsMatch:true},
  completionProven:false,remainingRecords:remaining};
 fs.writeFileSync(`${dir}/completion-backlog.json`,JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report.counts));

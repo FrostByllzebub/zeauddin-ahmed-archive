@@ -1157,6 +1157,13 @@
       "after": "তাই নির্বাচনে ইভিএম (ইলেকট্রনিক ভোটিং মেশিন) বা অনলাইন",
       "occurrences": 1,
       "reason": "Owner explicitly approved this exact term and abbreviation in annotation cb32e3b0-038c-4757-8f75-2539507bfc65."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "সম্ভব হবে বলে হয় না",
+      "after": "সম্ভব হবে বলে মনে হয় না",
+      "occurrences": 1,
+      "reason": "Owner annotation1 on2026-12-13; exact approved wording. See owner-wording-decisions-301.json."
     }
   ],
   "2024-12-18-israelke-challenge-chhure-asader-poton": [
@@ -1539,6 +1546,13 @@
       "after": "বিজ্ঞান শিক্ষায় আগ্রহী হয়ে উঠছেন",
       "occurrences": 1,
       "reason": "Remove accidentally duplicated adjacent word."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "টিকে থাকতে বলে",
+      "after": "টিকে থাকতে হলে",
+      "occurrences": 1,
+      "reason": "Owner annotation3 on2026-12-13; exact approved wording. See owner-wording-decisions-301.json."
     }
   ],
   "2024-06-20-okutobhoy-kutnaitik-mahiuddin-ahmad": [
@@ -1804,6 +1818,20 @@
       "after": "আপনি কি অনুতপ্ত?’",
       "occurrences": 1,
       "reason": "Place question mark inside the quoted question."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "ফিলিস্তিনি তরুণী লায়লা খালেদ",
+      "after": "ফিলিস্তিনি তরুণী লায়লা খালেদ",
+      "occurrences": 1,
+      "reason": "Owner annotation4 on2026-12-13; exact approved wording. See owner-wording-decisions-301.json."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "পরিবর্তিত চেহারার লায়লা হাসান",
+      "after": "পরিবর্তিত চেহারার লায়লা খালেদ",
+      "occurrences": 1,
+      "reason": "Owner annotation4 on2026-12-13; exact approved wording. See owner-wording-decisions-301.json."
     }
   ],
   "2024-02-24-pakistane-nirdharito-foler-nirbachon": [
@@ -1887,6 +1915,13 @@
       "after": "আন্ডার",
       "occurrences": 1,
       "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "অবমূল্যায়ন করা মূল্যস্ফীতিও",
+      "after": "অবমূল্যায়ন করা হলে মূল্যস্ফীতিও",
+      "occurrences": 1,
+      "reason": "Owner annotation5 on2026-12-13; exact approved wording. See owner-wording-decisions-301.json."
     }
   ],
   "2024-02-03-transgender-niye-joto-hattgol": [
@@ -1965,6 +2000,13 @@
       "after": "অসংখ্য নারীর ধর্ষণের দায়ে",
       "occurrences": 1,
       "reason": "Correct action-noun form in the existing allegation; preserve the allegation without factual rewriting."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "চীন ধমক খেলে",
+      "after": "চীনের ধমক খেলে",
+      "occurrences": 1,
+      "reason": "Owner annotation6 on2026-12-13; exact approved wording. See owner-wording-decisions-301.json."
     }
   ],
   "2023-10-28-filistine-hamas-ki-chay": [
@@ -2639,6 +2681,13 @@
       "after": "রোগীর হাত-পা কখনো কখনো বেঁধে রাখতে হয়",
       "occurrences": 1,
       "reason": "Remove accidental repeated conjunctive verb, preserving existing statement."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "ভারত-বাংলাদেশ সম্প্রতি পুরস্কার",
+      "after": "ভারত-বাংলাদেশ সম্প্রীতি পুরস্কার",
+      "occurrences": 1,
+      "reason": "Owner annotation8 on2026-12-13; exact approved wording. See owner-wording-decisions-301.json."
     }
   ],
   "2023-05-12-prdhanmontrir-bidesh-sofor-niye-kotakkh": [
@@ -12917,6 +12966,15 @@
       "after": "আওয়ামী লীগ সূক্ষ্ম কারচুপির অভিযোগ",
       "occurrences": 1,
       "reason": "Explicit owner confirmation: লীগ যোগ করুন"
+    }
+  ],
+  "2024-09-07-bonyar-jonno-bharat-kototuku-dayi": [
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "সাগরে নেমে পথে",
+      "after": "সাগরে নেমে যাওয়ার পথে",
+      "occurrences": 1,
+      "reason": "Owner annotation2 on2026-12-13; exact approved wording. See owner-wording-decisions-301.json."
     }
   ]
 }
