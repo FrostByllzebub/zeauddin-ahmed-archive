@@ -10,6 +10,10 @@ test('Bengali normalization preserves consonants and equivalent nukta forms', ()
   assert.equal(normalizeSearchText('য় ড় ঢ়'), normalizeSearchText('য় ড় ঢ়'));
   assert.equal(normalizeSearchText('ইসরাইল'), normalizeSearchText('ইসরায়েল'));
   assert.equal(normalizeSearchText('২০২৬'), '2026');
+  for(const variant of ['বাঙালি','বাঙ্গালি','বাঙ্গালী','বাঙালী'])assert.equal(normalizeSearchText(variant),'বাঙালি');
+  assert.equal(normalizeSearchText('অবাঙ্গালীদের'),'অবাঙালিদের');
+  assert.notEqual(normalizeSearchText('বাঙাল'),normalizeSearchText('বাঙালি'));
+  assert.equal(normalizeSearchText('বাঙ্গি'),'বাঙ্গি');
   assert.deepEqual(searchTokens('বাংলাদেশ\u200d ব্যাংক'), ['বাংলাদেশ', 'ব্যাংক']);
 });
 

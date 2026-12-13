@@ -14,6 +14,7 @@ export function normalizeSearchText(value: string) {
     // Documented retrieval equivalents only; article prose remains unchanged.
     .replace(/টাঁকশাল/g, "টাকশাল")
     .replace(/কাওয়্যা/g, "কাউয়া")
+    .replace(/বাঙ্গালী|বাঙ্গালি|বাঙালী/g, "বাঙালি")
     .replace(/[০-৯]/g, (digit) => String(bengaliDigits.indexOf(digit)))
     .replace(/[^\u0980-\u09FFA-Za-z0-9]+/g, " ")
     .trim()
