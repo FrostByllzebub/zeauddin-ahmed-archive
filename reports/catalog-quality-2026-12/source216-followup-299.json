@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-12-13T16:08:54.887893+00:00",
+  "number": 216,
+  "slug": "2022-08-20-deshe-deshe-durniti-o-arth-pacharer-sworup",
+  "leadOrigin": "Historical workspace MISSING_ORIGINAL_URL_REVIEW.csv; previously mentioned in partialReviewEvidence, not treated as a newly verified source.",
+  "liveAliases": [
+    {
+      "url": "https://sangbad.net.bd/opinion/post-editorial/73589/",
+      "status": 200,
+      "resolvedUrl": "https://sangbad.net/opinion/post-editorial/73589/",
+      "htmlSha256": "77fc1f7290940eb62f3766b53e43eaf16b190abd04d81029bf2509e239d43ccf",
+      "rawHtml": "reports/source-evidence/current-publisher/source216-alias299-0.html",
+      "title": "মতামত | সংবাদ",
+      "expectedTitlePresent": false,
+      "expectedOpeningPresent": false
+    },
+    {
+      "url": "https://sangbad.net.bd/opinion/post-editorial/2022/73589/",
+      "status": 200,
+      "resolvedUrl": "https://sangbad.net/opinion/post-editorial/2022/73589/",
+      "htmlSha256": "a17474e522a154f779d53b13988fb098a97734efc95b0be5e16c9fa2e576a7df",
+      "rawHtml": "reports/source-evidence/current-publisher/source216-alias299-1.html",
+      "title": "মতামত | সংবাদ",
+      "expectedTitlePresent": false,
+      "expectedOpeningPresent": false
+    },
+    {
+      "url": "https://sangbad.net/opinion/post-editorial/2022/73589/",
+      "status": 200,
+      "resolvedUrl": "https://sangbad.net/opinion/post-editorial/2022/73589/",
+      "htmlSha256": "7e2cf1910cbc9b1cdf4c380d0edba39f5b23ccd701477ccd828ab8f9bd54e57d",
+      "rawHtml": "reports/source-evidence/current-publisher/source216-alias299-2.html",
+      "title": "মতামত | সংবাদ",
+      "expectedTitlePresent": false,
+      "expectedOpeningPresent": false
+    }
+  ],
+  "archiveAvailability": [
+    {
+      "url": "https://sangbad.net.bd/opinion/post-editorial/73589/",
+      "status": 200,
+      "response": {
+        "url": "https://sangbad.net.bd/opinion/post-editorial/73589/",
+        "archived_snapshots": {},
+        "timestamp": "20220821"
+      }
+    },
+    {
+      "url": "http://sangbad.net.bd/opinion/post-editorial/73589/",
+      "status": 200,
+      "response": {
+        "url": "http://sangbad.net.bd/opinion/post-editorial/73589/",
+        "archived_snapshots": {},
+        "timestamp": "20220821"
+      }
+    }
+  ],
+  "outcome": "All3live aliases return generic opinion category; both archive availability queries return no snapshot. Scope is these exact requests, not global absence.",
+  "decision": "Retain empty primary URL and pending identity/date/wording status. Do not add generic category to reader page or preservation-captured totals.",
+  "referenceReview": "reference-library-pdf-review-299.json",
+  "referenceInventoryBackup": "G:\\My Drive\\05 Reference Library\\Articles\\Zeauddin Ahmed's Columns\\REFERENCE_PDF_INVENTORY-20261213.json",
+  "referenceInventorySha256": "817104e56abf03700ca4753bc0ed3977c2128782348760dbd685e4deae0b2200"
+}

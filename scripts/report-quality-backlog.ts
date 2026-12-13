@@ -51,6 +51,7 @@ const remaining=rows.filter((r:any)=>!verified(r.identity)||!verified(r.datesAnd
   ownerProvenanceIds:provenance.records.filter((p:any)=>p.slug===r.slug).map((p:any)=>p.id),
   primarySourceUrl:article.originalUrl,sourceOutcome:source?.status??'no-retained-primary-url',
   candidatePublisherUrl:r.publisherAnchorCandidateEvidence?.candidateUrl??null,
+  rejectedLeadEvidence:r.rejectedSourceLeadEvidence??null,
   nextEvidenceNeeded:[...(!verified(r.identity)?['Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.']:[]),...(!verified(r.datesAndProvenance)?['Explicit publication date and edition context; do not infer online date from print/snapshot date.']:[]),...(!r.proofreading.startsWith('reviewed-')?['Owner response to the linked wording IDs; preserve current wording until resolved.']:[])]};
 });
 const report={generatedAt:new Date().toISOString(),ledgerSha256:hash(fs.readFileSync(`${dir}/ledger.json`,'utf8')),
