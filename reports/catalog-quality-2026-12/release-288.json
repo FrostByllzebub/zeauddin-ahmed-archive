@@ -1,0 +1,108 @@
+{
+  "version": {
+    "id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_83cfffa1b6f8819197413f2cea6a3e67",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "version_number": 288,
+    "source": {
+      "commit_sha": "24d346c888247c382b927df07f975c7a8251a2c0"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_0000000051e881f5919fcb479e76405c",
+      "content_hash": "sha256:5f0f7a31b35995edbaca0add2545c62d4a53a34769c779d68f34a7da19021fd0",
+      "size_bytes": 178155520,
+      "file_count": 1345
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "verifiedAt": "2026-12-13T11:46:27.165263+00:00",
+  "sourceCommit": "24d346c888247c382b927df07f975c7a8251a2c0",
+  "githubCommit": "2eff2567a95c5c0be808013127c4674236ff1504",
+  "deployment": {
+    "id": "appgdep_6b1e8562f66881919882936bb5e4f4a3",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_83cfffa1b6f8819197413f2cea6a3e67",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T11:45:58.231813+00:00"
+  },
+  "tests": {
+    "passed": 95,
+    "failed": 0
+  },
+  "liveSeo": {
+    "articles": 503,
+    "technicalFailures": 0
+  },
+  "liveVerification": "live-owner-sources-288.json",
+  "sourceVerification": "archived-publisher-verification-228.json",
+  "preservation": "archived-publisher-preservation-229.json",
+  "spellingFollowup": "country-spelling-followup-231.json",
+  "spellingReferences": "country-spelling-references-230.json",
+  "localSearch": "search-country-variant-audit-232.json",
+  "liveFallbackSearch": "live-fallback-search-288.json",
+  "liveBrowserSearch": "live-browser-search-288.json",
+  "searchCases": {
+    "localAndLiveApiQueryYear": 40,
+    "localAndLiveFallbackPublicationYear": 120,
+    "realBrowserApiAndForcedFallback": 8,
+    "failures": 0
+  },
+  "preservationSummary": {
+    "newSources": 3,
+    "newPdfAndScreenshots": 6,
+    "newRawHtml": 3,
+    "repositoryGitBlobReferenceHashPairs": 9,
+    "pdfPagesVisuallyInspected": 29,
+    "registryCaptured": 136,
+    "registryArticleNotVisible": 35,
+    "scope": "Only three records freshly retested. Historical registry totals are not a fresh test of every original publisher URL. PDFs are browser prints of original archived newspaper pages, not newspaper-issued PDFs."
+  },
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 442,
+    "corrected": 391,
+    "reviewedParagraphs": 4592,
+    "remaining": 61,
+    "tracks": {
+      "identity": {
+        "verified": 225,
+        "remaining": 278
+      },
+      "datesAndProvenance": {
+        "verified": 210,
+        "remaining": 293
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "scope": "Three existing catalog identities/dates verified from full corresponding original publisher text. Two country-spelling occurrences fixed; explicit retrieval aliases preserve old/current queries. All503titles/captions/dates/originalURLs, other501bodies and other500articleobjects unchanged. No extra completed-proofreading count. Overall goal remains incomplete.",
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49105445844,
+    "headSha": "2eff2567a95c5c0be808013127c4674236ff1504",
+    "status": "completed"
+  }
+}

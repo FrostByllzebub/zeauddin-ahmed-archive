@@ -1,0 +1,96 @@
+{
+  "verifiedAt": "2026-12-13T11:46:24.965Z",
+  "cases": 8,
+  "results": [
+    {
+      "mode": "api",
+      "query": "থাইল্যান্ড",
+      "year": "2026",
+      "publication": "সংবাদ",
+      "slugs": [
+        "2026-01-17-iran-er-dhormovittik-kortittobadi-shashonbebostha",
+        "2026-09-19-brics-shommelon-o-bangladesher-kutnoitik-hishab",
+        "2026-10-11-bishshomonche-bhashon-rajniti-orthoniti-o-bastobota"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "api",
+      "query": "থাইল্যাণ্ড",
+      "year": "2026",
+      "publication": "সংবাদ",
+      "slugs": [
+        "2026-01-17-iran-er-dhormovittik-kortittobadi-shashonbebostha",
+        "2026-09-19-brics-shommelon-o-bangladesher-kutnoitik-hishab",
+        "2026-10-11-bishshomonche-bhashon-rajniti-orthoniti-o-bastobota"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "api",
+      "query": "হন্ডুরাস",
+      "year": "2026",
+      "publication": "সংবাদ",
+      "slugs": [
+        "2026-01-10-trump-er-america-first-er-nomuna"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "api",
+      "query": "হণ্ডুরাস",
+      "year": "2026",
+      "publication": "সংবাদ",
+      "slugs": [
+        "2026-01-10-trump-er-america-first-er-nomuna"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "fallback",
+      "query": "থাইল্যান্ড",
+      "year": "2026",
+      "publication": "সংবাদ",
+      "slugs": [
+        "2026-01-17-iran-er-dhormovittik-kortittobadi-shashonbebostha",
+        "2026-09-19-brics-shommelon-o-bangladesher-kutnoitik-hishab",
+        "2026-10-11-bishshomonche-bhashon-rajniti-orthoniti-o-bastobota"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "fallback",
+      "query": "থাইল্যাণ্ড",
+      "year": "2026",
+      "publication": "সংবাদ",
+      "slugs": [
+        "2026-01-17-iran-er-dhormovittik-kortittobadi-shashonbebostha",
+        "2026-09-19-brics-shommelon-o-bangladesher-kutnoitik-hishab",
+        "2026-10-11-bishshomonche-bhashon-rajniti-orthoniti-o-bastobota"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "fallback",
+      "query": "হন্ডুরাস",
+      "year": "2026",
+      "publication": "সংবাদ",
+      "slugs": [
+        "2026-01-10-trump-er-america-first-er-nomuna"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "fallback",
+      "query": "হণ্ডুরাস",
+      "year": "2026",
+      "publication": "সংবাদ",
+      "slugs": [
+        "2026-01-10-trump-er-america-first-er-nomuna"
+      ],
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "scope": "Eight real browser query/filter cases. Four API and four forced503fallback cases; exact visible identity sets, not just counts."
+}

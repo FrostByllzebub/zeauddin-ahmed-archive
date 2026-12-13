@@ -34,5 +34,6 @@
       "scope": "Whole corresponding source/manuscript text compared; title, caption and heading checked. Existing completed full-review status retained, no inflated reviewed-column count."
     }
   ],
-  "status": "Prepared; awaiting live publication."
+  "status": "Published in release288; exact live bodies and independent API/fallback/browser country-variant cases verified.",
+  "guardRefinement": "Reversibility validation caught a collision with an already-correct Thailand occurrence in56paragraph7. The new correction record was narrowed to the unique phrase হয়ে থাইল্যাণ্ড শাসন করেছেন → হয়ে থাইল্যান্ড শাসন করেছেন; tests passed without weakening validation or altering the correct occurrence."
 }
