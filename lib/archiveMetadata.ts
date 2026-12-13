@@ -458,15 +458,15 @@ export const archiveMetadata = [
     "slug": "2025-11-16-mamdani-dekhalen-netritter-mul-porichoy-ki",
     "title": "মামদানি দেখালেন নেতৃত্বের মূল পরিচয় কী",
     "publication": "সংবাদ",
-    "publishedAt": "2025-11-16",
-    "publishedDateLabel": "১৬ নভেম্বর ২০২৫"
+    "publishedAt": "2025-11-15",
+    "publishedDateLabel": "১৫ নভেম্বর ২০২৫"
   },
   {
     "slug": "2025-11-09-juddho-biroti-gaja-bashir-jonno-oporiharjo-chilo",
     "title": "যুদ্ধবিরতি গাজাবাসীর জন্য অপরিহার্য ছিল",
     "publication": "সংবাদ",
-    "publishedAt": "2025-11-09",
-    "publishedDateLabel": "০৯ নভেম্বর ২০২৫"
+    "publishedAt": "2025-11-08",
+    "publishedDateLabel": "৮ নভেম্বর ২০২৫"
   },
   {
     "slug": "2025-11-01-ncp-chay-obinashi-july-shonod",

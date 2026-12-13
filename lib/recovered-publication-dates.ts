@@ -5,6 +5,7 @@ import evidence from '../reports/catalog-quality-2026-12/archived-publisher-veri
 import fatwaEvidence from '../reports/catalog-quality-2026-12/archived-publisher-verification-051.json' with {type: 'json'};
 import executionEvidence from '../reports/catalog-quality-2026-12/archived-publisher-verification-052.json' with {type: 'json'};
 import capitolEvidence from '../reports/catalog-quality-2026-12/archived-publisher-verification-084.json' with {type: 'json'};
+import confirmedEditions from '../reports/catalog-quality-2026-12/owner-edition-confirmation-223.json' with {type: 'json'};
 
 const recoveries = [
   {slug: '2018-01-01-kmiuniti-pulishing', title: 'কমিউনিটি পুলিশিং', date: '2018-01-21', label: '২১ জানুয়ারি ২০১৮', sourceDay: '২১ জানুয়ারী ২০১৮', paragraph: 14, manuscript: 'ঢাকা, রবিবার, ২১ জানুয়ারী ২০১৮', evidence},
@@ -15,6 +16,18 @@ const recoveries = [
 // Preserve the frozen manuscript and stable URL. The article-visible publisher
 // day agrees with the supplied manuscript; capture time is not a date.
 export function applyRecoveredPublicationDate(article: ArchiveArticle): ArchiveArticle {
+  const edition = confirmedEditions.articles.find(entry => entry.slug === article.slug);
+  if (edition) {
+    for (const field of ['title', 'author', 'publication', 'publishedAt', 'publishedDateLabel', 'originalUrl'] as const) {
+      if (article[field] !== edition.before[field]) throw Error('Owner-confirmed edition source drift: ' + article.slug + '/' + field);
+    }
+    if (article.printedPublishedAt !== undefined) throw Error('Owner-confirmed edition source drift: ' + article.slug + '/printedPublishedAt');
+    if (!edition.answer || edition.evidence.publisherDate !== edition.onlineDate ||
+        edition.printedDate !== edition.before.publishedAt || edition.onlineDate >= edition.printedDate) {
+      throw Error('Owner-confirmed edition evidence drift: ' + article.slug);
+    }
+    return {...article, publishedAt: edition.onlineDate, publishedDateLabel: edition.onlineLabel, printedPublishedAt: edition.printedDate};
+  }
   if (article.slug === '2023-08-04-chapano-takay-mulyosphiti') {
     if (article.title !== 'ছাপানো টাকায় মূল্যস্ফীতি' || article.author !== 'জিয়াউদ্দীন আহমেদ' ||
         article.publication !== 'দৈনিক বাংলা' || article.publishedAt !== '2023-08-04' ||

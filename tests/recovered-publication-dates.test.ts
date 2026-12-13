@@ -6,6 +6,7 @@ import {applyRecoveredPublicationDate} from '../lib/recovered-publication-dates'
 import {exactPublicationDate} from '../lib/publication-dates';
 import {applyVerifiedArchivedSource} from '../lib/verified-archived-sources';
 import {applyCatalogProvenance} from '../lib/catalog-provenance';
+import confirmedEditions from '../reports/catalog-quality-2026-12/owner-edition-confirmation-223.json' with {type: 'json'};
 
 const cases = [
   {slug: '2018-01-01-kmiuniti-pulishing', date: '2018-01-21', label: '২১ জানুয়ারি ২০১৮'},
@@ -33,8 +34,24 @@ test('recovered day rejects conflicting identity and manuscript: ' + slug, () =>
 });
 }
 test('articles without recovered dates retain their original precision', () => {
-  for (const a of catalogSourceRecords.filter(a => !cases.some(c => c.slug === a.slug) && a.slug !== '2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat' && a.slug !== '2024-07-27-kota-niye-supreme-court-er-ray' && a.slug !== '2023-08-04-chapano-takay-mulyosphiti')) assert.equal(applyRecoveredPublicationDate(a), a);
+  for (const a of catalogSourceRecords.filter(a => !confirmedEditions.articles.some(e => e.slug === a.slug) && !cases.some(c => c.slug === a.slug) && a.slug !== '2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat' && a.slug !== '2024-07-27-kota-niye-supreme-court-er-ray' && a.slug !== '2023-08-04-chapano-takay-mulyosphiti')) assert.equal(applyRecoveredPublicationDate(a), a);
 });
+
+for (const edition of confirmedEditions.articles) {
+  test('confirmed online and print days preserve manuscript, source links and stable slug: ' + edition.slug, () => {
+    const source = catalogSourceRecords.find(a => a.slug === edition.slug)!;
+    const snapshot = structuredClone(source);
+    const base = applyVerifiedArchivedSource(applyCatalogProvenance(source));
+    const actual = applyRecoveredPublicationDate(base);
+    assert.deepEqual(actual, {...base, publishedAt: edition.onlineDate, publishedDateLabel: edition.onlineLabel, printedPublishedAt: edition.printedDate});
+    assert.equal(exactPublicationDate(actual), edition.onlineDate);
+    assert.deepEqual(articles.find(a => a.slug === source.slug), actual);
+    assert.deepEqual(source, snapshot);
+    for (const field of ['title', 'author', 'publication', 'publishedAt', 'publishedDateLabel', 'printedPublishedAt', 'originalUrl'] as const) {
+      assert.throws(() => applyRecoveredPublicationDate({...base, [field]: 'unverified'}), /source drift/);
+    }
+  });
+}
 
 test('owner-confirmed Capitol online day retains the print day privately and stable manuscript URL', () => {
   const source = catalogSourceRecords.find(a => a.slug === '2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat')!;
