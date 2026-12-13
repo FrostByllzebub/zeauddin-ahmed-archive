@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-12-13T13:53:06.710366+00:00",
+  "tests": {
+    "passed": 105,
+    "failed": 0,
+    "newPreservationRegressionCases": 6
+  },
+  "coverage": {
+    "canonicalArticles": 503,
+    "knownPrimaryUrls": 226,
+    "trackedPrimaryOutcomes": 226,
+    "capturedPrimary": 138,
+    "articleNotVisible": 34,
+    "pendingCapture": 54,
+    "additionalCapturedPublications": 1,
+    "capturedArticles": 139
+  },
+  "fullGitHubLibrary": {
+    "assetHashesAndSignaturesPassed": 444,
+    "legacyWorkingFilesUnchanged": 390,
+    "legacyGitBlobHashesPassed": 390,
+    "fullManifestRequired": true,
+    "conditionalCheckExistsInPublicationPreparation": true,
+    "githubEnvironmentRequiresFullManifest": true
+  },
+  "integration": {
+    "requiredManifestMissingRejected": true,
+    "completeCheckoutMandatoryGatePassed": true,
+    "missingManifestLogSha256": "ae500c5ae13546ef7970da897972c08722f6e0be9374366a8ce100f86e1d1bff",
+    "fullCheckoutLogSha256": "4e26ef4cfd82c3eb0894ad867f9eb49074c9f8be41b61b67a24a8340d04c998f"
+  },
+  "limitations": [
+    "54pending captures are unfinished; counter coverage does not certify completion.",
+    "Current research candidate63is rate limited separately and is not falsely counted as a captured or blocked primary source.",
+    "All historical wording/date decisions remain open; no article text or metadata changed."
+  ]
+}

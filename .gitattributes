@@ -3,3 +3,6 @@
 # Preserve raw publisher evidence byte for byte.
 reports/source-evidence/archived-publisher/*.html binary
 reports/source-evidence/current-publisher/*.html binary
+# Preserve all original-capture checksums across Windows and Linux checkouts.
+preservation/** -text
+preservation/originals/**/*.html binary

@@ -1210,6 +1210,13 @@
         "httpStatus": 200,
         "outcome": "Recovered matching primary article, not category page.",
         "scope": "Fresh direct retrieval and full paragraph correspondence. No PDF or screenshot claimed."
+      },
+      "preservationEvidence": {
+        "checkpoint": "publisher-page-preservation-270.json",
+        "assets": 3,
+        "referenceBackupHashesVerified": true,
+        "pdfPagesVisuallyInspected": 3,
+        "scope": "Fresh publisher capture; every existing article field and manuscript unchanged."
       }
     },
     {

@@ -1,4 +1,5 @@
 import { spawnSync } from 'node:child_process';
+import fs from 'node:fs';
 
 function run(script, args = []) {
   const result = spawnSync(process.execPath, ['--import', './scripts/register-typescript.mjs', script, ...args], { stdio: 'inherit' });
@@ -7,5 +8,11 @@ function run(script, args = []) {
 }
 // Validate source before touching generated output; then verify all derived data.
 run('scripts/validate-website.ts', ['--catalog-only']);
+run('scripts/validate-preservation-index.ts');
+// The GitHub repository owns the complete binary preservation library. Sites
+// checkouts validate its lightweight index without duplicating those assets.
+if (process.env.REQUIRE_SOURCE_PRESERVATION === '1' || fs.existsSync('preservation/manifest.json')) {
+  run('scripts/validate-source-preservation.mjs');
+}
 run('scripts/generate-publication.ts');
 run('scripts/validate-website.ts');

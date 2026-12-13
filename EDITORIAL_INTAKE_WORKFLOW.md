@@ -12,6 +12,16 @@ Do not manually patch search shards, archive metadata, image dimensions, redirec
 
 For a reopened dirty checkout, preserve existing work and reconcile its catalog against the latest deployed Sites source before generating. The Sites source and GitHub histories are distinct: use a reviewed reconciliation commit for GitHub rather than resetting one history to the other.
 
+### Original-source preservation coverage
+
+Owner: archive maintainer. Updated: 2026-12-13.
+
+Every nonempty primary `originalUrl` needs one matching outcome in `public/source-preservation-status.json`. `captured`, `article_not_visible`, `blocked` and `pending_capture` have distinct meanings. A pending capture needs a concrete reason and a checked-in queue entry containing that exact slug and URL; it does not count as a completed capture. Verified additional publications remain separate when their article has a different primary publication or no known primary URL.
+
+The publication preparation step runs `scripts/validate-preservation-index.ts` before generation. The GitHub repository also owns `preservation/manifest.json` and its binary library. Its required CI environment sets `REQUIRE_SOURCE_PRESERVATION=1`, which runs `scripts/validate-source-preservation.mjs` and fails on a missing manifest, stale catalog/URL counts, mismatched public status, missing capture files or changed SHA-256 hashes. A lightweight Sites checkout validates coverage without duplicating that library. Capture files are retained in source and the Reference Library; preservation media are deliberately omitted from the runtime build.
+
+Preserve earlier captures and manifest history when reconciling publication dates or source availability. A browser print of the original newspaper webpage is not a newspaper-issued PDF. Do not replace the publisher page with a print of this archive website, and do not treat archive snapshot timestamps as publication dates.
+
 ## 1. Create an intake record
 
 ### Bengali spelling and punctuation review
