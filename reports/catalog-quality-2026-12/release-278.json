@@ -1,0 +1,112 @@
+{
+  "version": 278,
+  "verifiedAt": "2026-12-13T08:20:19.769676+00:00",
+  "sourceCommit": "2858dc8b6abf46bbcfc9057aedadec7af28cb73a",
+  "githubCommit": "54860bd88750049f4ce7e7082e0f51abdc96fd2c",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_2b630dbf85a48191a3782fefac40e662",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000ce8481f58c627539aa7dc07b",
+    "content_hash": "sha256:75c3af5145f01e670e1033f5435d2626824a8a3ced50ceac4ea4c5258e8b82c8",
+    "size_bytes": 177756160,
+    "file_count": 1341
+  },
+  "deployment": {
+    "id": "appgdep_6b1e54e8fcf48191bc1369be85bca313",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_2b630dbf85a48191a3782fefac40e662",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T08:19:12.045948+00:00"
+  },
+  "localGzipSha256": "1a4c646d1c5e0363e8678a9a552dfd3bfe1e8faf1fb8330f9bd54d9239856444",
+  "localGzipBytes": 129378364,
+  "tests": {
+    "passed": 85,
+    "failed": 0
+  },
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49086292328,
+    "headSha": "54860bd88750049f4ce7e7082e0f51abdc96fd2c",
+    "status": "completed"
+  },
+  "technicalSeo": {
+    "articles": 501,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "sourceLinkVerification": {
+    "count": 58,
+    "scope": "Own live article pages: expected archived href/label, full mapped paragraphs and metadata. Does not retest every external archive host.",
+    "allMappedArticleParagraphsVerified": true,
+    "ownerHiddenSourceAbsent": true,
+    "unknownDatePrecisionPreserved": true,
+    "newSourceEvidence": "archived-publisher-verification-157.json"
+  },
+  "catalogDiff": {
+    "articlesCompared": 501,
+    "changed": [
+      {
+        "slug": "2024-06-15-bangladesh-bank-e-sangbadikder-probesh-niye-bitorko",
+        "fields": [
+          "authorNote",
+          "displayOriginalUrl",
+          "originalUrl"
+        ],
+        "allManuscriptParagraphsUnchanged": true,
+        "dateUnchanged": true
+      }
+    ]
+  },
+  "smoke": {
+    "passed": true,
+    "revision": "3ad88730705f926c19c9352a7dfa0730d71b0eaeb2be6473b86f1ed717f804f3"
+  },
+  "limitations": [
+    "Full goal remains incomplete:73partial proofreading/83open editorial questions,287identity/303date-provenance checks and21provenance issues remain.",
+    "Verified alternative historical capture is not evidence of current live publisher availability; no separate printed date inferred.",
+    "All article prose, titles, authors, dates and image fields unchanged. No new preservation PDF/screenshot capture.",
+    "Technical SEO is not Search Console indexing or field performance."
+  ],
+  "progress": {
+    "articles": 501,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 1,
+    "totalLedgerRecords": 502,
+    "consolidated": 1,
+    "freshlyProofread": 428,
+    "corrected": 375,
+    "reviewedParagraphs": 4473,
+    "remaining": 73,
+    "tracks": {
+      "identity": {
+        "verified": 214,
+        "remaining": 287
+      },
+      "datesAndProvenance": {
+        "verified": 198,
+        "remaining": 303
+      },
+      "sourceAvailability": {
+        "verified": 501,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 501,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 21,
+    "complete": false
+  }
+}
