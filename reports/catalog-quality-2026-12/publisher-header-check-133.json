@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-13T07:25:39.209647+00:00",
+  "indexCheckpoint": "publisher-source-discovery-091.json",
+  "startIndex": 49,
+  "requestedMaximum": 6,
+  "results": [
+    {
+      "index": 49,
+      "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/2024/117514/",
+      "archiveTimestamp": "20240521071707",
+      "archivedUrl": "https://web.archive.org/web/20240521071707id_/https://sangbad.net.bd/opinion/post-editorial/2024/117514/",
+      "requestedAt": "2026-12-13T07:25:37.958250+00:00",
+      "error": "HTTP Error 429: Too Many Requests",
+      "status": 429
+    }
+  ],
+  "limitations": [
+    "Header extraction only; no independent catalog identity/date promotion.",
+    "HTTP429 stops immediately without retry."
+  ]
+}

@@ -11784,10 +11784,10 @@
         "scope": "All501 live canonical article title/description/canonical/social/Article schema and section/language/sitemap checked; zero technical failures. Smoke verified501routes/images, security, search/feed/private denial. Technical consistency only; not independent publisher date/identity, Search Console or field performance."
       },
       "partialReviewEvidence": {
-        "reviewedAt": "2026-12-11T10:51:39.544437+00:00",
+        "reviewedAt": "2026-12-13T07:26:03.630526+00:00",
         "paragraphsRead": 8,
         "titleAndCaptionReviewed": true,
-        "notes": "Read title, caption and all eight paragraphs. One missing suffix corrected; ambiguous phrase awaiting owner. Preserve family names, quotations, film title/dialect, dates and all assertions."
+        "notes": "Fresh complete reread of all8paragraphs/title/caption/emptyheading. Government dictionary confirms adjective অনুতপ্ত versus noun অনুতাপ, but not intended whole wording হত মর্যাদা শত অনুতপ্ত দিয়েও ঘুচানো যায় না. Existing owner question remains open; no correction or completed status inferred."
       },
       "sourceAvailabilityEvidence": {
         "checkedAt": "2026-12-11T10:51:39.544437+00:00",
@@ -13151,6 +13151,18 @@
         "notes": [
           "Read title, caption and all eight paragraphs. Corrected two verb vowels and one case ending only. Preserved song/poem quotations, names, religious/historical claims and figures. Dictionary confirms করিতকর্মা is accepted and was retained. No safe primary publisher source recovered."
         ]
+      },
+      "sourceResearchEvidence": {
+        "checkedAt": "2026-12-13T07:26:03.630526+00:00",
+        "checkpoints": [
+          "related-publisher-candidates-129.json",
+          "related-source-cdx-130.json",
+          "related-source-live-131.json",
+          "related-source-cdx-132.json"
+        ],
+        "candidateUrl": "https://sangbad.net.bd/opinion/post-editorial/2024/120046/",
+        "outcome": "Exact-title related link found in archived primary128. Live URL redirects to .net generic opinion page with other article headlines, not candidate full text. Exact CDX .net.bd HTML query and .net all-status query returned empty arrays. No identity/date promotion and no source URL added.",
+        "limitations": "Empty archive lookup is not proof article was never published; related-link text cannot establish full identity/date."
       }
     },
     {
