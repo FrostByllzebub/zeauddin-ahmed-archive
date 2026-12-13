@@ -1,0 +1,52 @@
+{
+  "preparedAt": "2026-12-13T10:14:06.094406+00:00",
+  "scope": "Nine explicit foreign-word spelling retrieval pairs; article prose uses independently reviewed corrections, search maps only known substrings. No general ণ-to-ন folding.",
+  "groups": [
+    [
+      "হুণ্ডি",
+      "হুন্ডি"
+    ],
+    [
+      "আণ্ডার",
+      "আন্ডার"
+    ],
+    [
+      "পাউণ্ড",
+      "পাউন্ড"
+    ],
+    [
+      "গ্রাউণ্ড",
+      "গ্রাউন্ড"
+    ],
+    [
+      "লণ্ডন",
+      "লন্ডন"
+    ],
+    [
+      "প্রপাগাণ্ডা",
+      "প্রপাগান্ডা"
+    ],
+    [
+      "ইণ্ডেন্টিং",
+      "ইন্ডেন্টিং"
+    ],
+    [
+      "সুইজারল্যাণ্ড",
+      "সুইজারল্যান্ড"
+    ],
+    [
+      "স্ট্যাণ্ড",
+      "স্ট্যান্ড"
+    ]
+  ],
+  "evidence": [
+    "dictionary-intake-169.json",
+    "foreign-spelling-review-194.json",
+    "foreign-spelling-review-196.json"
+  ],
+  "tests": [
+    "Specific equivalence pairs and negative controls for কাণ্ড,দণ্ড,বাণিজ্য,বণিক,সাদারল্যাণ্ড.",
+    "90query/yearcases match an independent manuscript spelling-union oracle and all generated fallback shards."
+  ],
+  "publicationStatus": "Prepared; live verification pending."
+}

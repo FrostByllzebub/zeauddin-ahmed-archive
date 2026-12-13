@@ -68,3 +68,20 @@ test('documented lexical variants preserve independent manuscript result unions'
   }
  }
 });
+
+test('foreign-word variants match independent catalog unions and every fallback shard',async()=>{
+ const groups=[['হুণ্ডি','হুন্ডি'],['আণ্ডার','আন্ডার'],['পাউণ্ড','পাউন্ড'],['গ্রাউণ্ড','গ্রাউন্ড'],['লণ্ডন','লন্ডন'],['প্রপাগাণ্ডা','প্রপাগান্ডা'],['ইণ্ডেন্টিং','ইন্ডেন্টিং'],['সুইজারল্যাণ্ড','সুইজারল্যান্ড'],['স্ট্যাণ্ড','স্ট্যান্ড']];
+ const shards=[...publicationArtifacts()].filter(([p])=>p.startsWith('public/search-shards/')).map(([,s])=>JSON.parse(s) as SearchShard);
+ for(const variants of groups)for(const year of ['', '2021','2022','2024','2026']){
+  const pattern=new RegExp('(?:^|[^\\u0980-\\u09ff])(?:'+variants.join('|')+')','u');
+  const expected=articles.filter(a=>(!year||a.publishedAt.startsWith(year+'-'))&&[a.title,a.author,a.publication,...a.body.flatMap(s=>[s.heading??'',...s.paragraphs])].some(text=>pattern.test(text.normalize('NFKC')))).map(a=>a.slug).sort();
+  if(!year)assert(expected.length>0,variants.join('/'));
+  for(const q of variants){
+   const params=new URLSearchParams({q});if(year)params.set('year',year);
+   const result=await handleArchiveSearch(new Request('https://zeauddinahmed.com/api/archive-search?'+params)).json() as {slugs:string[]};
+   assert.deepEqual([...result.slugs].sort(),expected,q+'/'+year);
+   const fallback=shards.flatMap(s=>matchingRecordIndexes(s,q).map(i=>s.records[i])).filter(a=>!year||a.publishedAt.startsWith(year+'-')).map(a=>a.slug).sort();
+   assert.deepEqual(fallback,expected,'fallback '+q+'/'+year);
+  }
+ }
+});

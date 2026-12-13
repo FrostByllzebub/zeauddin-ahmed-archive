@@ -1,0 +1,38 @@
+{
+  "askedAt": "2026-12-13T10:14:06.093878+00:00",
+  "scope": "All three existing wording questions resolved by explicit owner answers. For155initial owner uncertainty followed by recommendation and separate explicit confirmation.",
+  "questions": [
+    {
+      "number": 142,
+      "field": "body.0.paragraphs.4",
+      "before": "প্রায় আড়াই হাজার পূর্বে",
+      "proposed": "প্রায় আড়াই হাজার বছর পূর্বে",
+      "status": "owner-confirmed-applied",
+      "ownerAnswer": "বছর যোগ করুন",
+      "resolvedAt": "2026-12-13T10:16:13.042052+00:00"
+    },
+    {
+      "number": 146,
+      "field": "body.0.paragraphs.1",
+      "before": "তার জন্য সংকুচিত হয়ে ওঠে",
+      "proposed": "তার জন্য সময় সংকুচিত হয়ে ওঠে",
+      "status": "owner-confirmed-applied",
+      "ownerAnswer": "সময় যোগ করুন",
+      "resolvedAt": "2026-12-13T10:16:13.042052+00:00"
+    },
+    {
+      "number": 155,
+      "field": "body.0.paragraphs.6",
+      "before": "মধ্যস্বত্বার",
+      "alternatives": [
+        "মধ্যস্বত্বভোগীর",
+        "মধ্যস্বত্বের",
+        "keep original"
+      ],
+      "status": "owner-confirmed-applied",
+      "ownerAnswer": "মধ্যস্বত্বভোগীর ব্যবহার করুন",
+      "resolvedAt": "2026-12-13T10:16:13.042052+00:00",
+      "initialAnswer": "I am not sure which one suits best here? what is your recommendation?"
+    }
+  ]
+}

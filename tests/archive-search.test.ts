@@ -20,6 +20,15 @@ test('Bengali normalization preserves consonants and equivalent nukta forms', ()
   assert.deepEqual(searchTokens('বাংলাদেশ\u200d ব্যাংক'), ['বাংলাদেশ', 'ব্যাংক']);
 });
 
+test('specific foreign-word spelling equivalents preserve other nasal consonants and names',()=>{
+  for(const [old,current] of [['হুণ্ডি','হুন্ডি'],['আণ্ডার','আন্ডার'],['পাউণ্ড','পাউন্ড'],['গ্রাউণ্ড','গ্রাউন্ড'],['লণ্ডন','লন্ডন'],['প্রপাগাণ্ডা','প্রপাগান্ডা'],['ইণ্ডেন্টিং','ইন্ডেন্টিং'],['সুইজারল্যাণ্ড','সুইজারল্যান্ড'],['স্ট্যাণ্ড','স্ট্যান্ড']]){
+    assert.equal(normalizeSearchText(old),normalizeSearchText(current));
+  }
+  assert.equal(normalizeSearchText('লণ্ডনের বাসস্ট্যাণ্ডে'),'লন্ডনের বাসস্ট্যান্ডে');
+  for(const word of ['কাণ্ড','দণ্ড','বাণিজ্য','বণিক','সাদারল্যাণ্ড'])assert.equal(normalizeSearchText(word),word);
+  assert.notEqual(normalizeSearchText('বণিক'),normalizeSearchText('বনিক'));
+});
+
 test('multiword prefix search intersects postings and applies publication/year filters', () => {
   const record = (slug: string, publication: string, publishedAt: string) => ({ slug, publication, publishedAt, title: slug, excerpt: '', publishedDateLabel: '' });
   const shard = { records: [record('a', 'সংবাদ', '2026-01-01'), record('b', 'চরচা', '2025-01-01'), record('c', 'সংবাদ', '2026-02-01')], postings: { বাংলাদেশ: [0, 1], ব্যাংক: [0, 2] } };

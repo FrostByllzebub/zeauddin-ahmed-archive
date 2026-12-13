@@ -1,0 +1,424 @@
+{
+  "checkedAt": "2026-12-13T10:10:34.239965+00:00",
+  "catalogArticles": 503,
+  "scope": "Follow-up26foreign-word spelling occurrences in19columns. All affected complete paragraphs read and prior edits inspected. Not a new full read of19columns; previous full-review evidence retained. Three pending columns186/208/216keep all owner-dependent questions.",
+  "evidence": [
+    "foreign-spelling-followup-195.json",
+    "foreign-spelling-review-194.json",
+    "dictionary-intake-169.json"
+  ],
+  "reviewNotes": [
+    "Bounded output truncation in145paragraph1,201paragraphs0/4and295paragraphs4/5was separately reread in full.",
+    "Row230paragraph1alreadycontains correctly spelled লন্ডনের; a unique phrase guard around the erroneous occurrence avoids ambiguous reverse replay.",
+    "All person names, including ইয়ান সাদারল্যাণ্ড, and informational claims preserved.",
+    "No date, source attribution, heading, title, caption or numeric changes."
+  ],
+  "paragraphsReread": 24,
+  "occurrences": 26,
+  "articles": [
+    {
+      "number": 13,
+      "slug": "2026-10-10-akash-jader-jonno-chhoto-hoye-aschhe",
+      "title": "আকাশ যাদের জন্য ছোট হয়ে আসছে",
+      "url": "https://zeauddinahmed.com/articles/2026-10-10-akash-jader-jonno-chhoto-hoye-aschhe",
+      "paragraphsReread": 1,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 1,
+      "remainingQuestions": [],
+      "proofreading": "reviewed-corrected"
+    },
+    {
+      "number": 120,
+      "slug": "2024-06-20-okutobhoy-kutnaitik-mahiuddin-ahmad",
+      "title": "অকুতোভয় কূটনীতিক মহিউদ্দিন আহমেদ",
+      "url": "https://zeauddinahmed.com/articles/2024-06-20-okutobhoy-kutnaitik-mahiuddin-ahmad",
+      "paragraphsReread": 2,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 2,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 3,
+      "remainingQuestions": [],
+      "proofreading": "reviewed-corrected"
+    },
+    {
+      "number": 145,
+      "slug": "2023-09-09-amader-ki-dorjigiri-korei-jibondharon",
+      "title": "আমাদের কি দর্জিগিরি করেই জীবনধারণ করতে হবে!",
+      "url": "https://zeauddinahmed.com/articles/2023-09-09-amader-ki-dorjigiri-korei-jibondharon",
+      "paragraphsReread": 2,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "সুইজারল্যাণ্ডের",
+          "after": "সুইজারল্যান্ডের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 2,
+      "remainingQuestions": [],
+      "proofreading": "reviewed-corrected"
+    },
+    {
+      "number": 186,
+      "slug": "2023-01-05-rangpure-nirbachon-awami-liger-jonno-sotorko-sonket",
+      "title": "রংপুরে নির্বাচন আওয়ামী লীগের জন্য সতর্ক সঙ্কেত",
+      "url": "https://zeauddinahmed.com/articles/2023-01-05-rangpure-nirbachon-awami-liger-jonno-sotorko-sonket",
+      "paragraphsReread": 1,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "স্ট্যাণ্ড",
+          "after": "স্ট্যান্ড",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 1,
+      "remainingQuestions": [
+        "Paragraph 3 আমাকে শুনে versus publisher শুনিয়ে: owner asked; retain original until intended direction confirmed.",
+        "Paragraph 7 অবচ্ছিন্ন থাকুক versus possible অবিচ্ছিন্ন: publisher rewrites সবসময় থাকুক; owner asked, retain original."
+      ],
+      "proofreading": "needs-owner-confirmation"
+    },
+    {
+      "number": 194,
+      "slug": "2022-12-01-roktokkhoi-shadhinota-songram",
+      "title": "রক্তক্ষয়ী স্বাধীনতা-সংগ্রাম",
+      "url": "https://zeauddinahmed.com/articles/2022-12-01-roktokkhoi-shadhinota-songram",
+      "paragraphsReread": 1,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 1,
+      "remainingQuestions": [],
+      "proofreading": "reviewed-corrected"
+    },
+    {
+      "number": 197,
+      "slug": "2022-11-12-sorkari-kormokortar-baddhotamulok-obosor",
+      "title": "সরকারি কর্মকর্তার বাধ্যতামূলক অবসর",
+      "url": "https://zeauddinahmed.com/articles/2022-11-12-sorkari-kormokortar-baddhotamulok-obosor",
+      "paragraphsReread": 1,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 1,
+      "remainingQuestions": [],
+      "proofreading": "reviewed-corrected"
+    },
+    {
+      "number": 199,
+      "slug": "2022-11-05-bhawal-bir-shohid-ahsanullah-master",
+      "title": "ভাওয়াল বীর শহীদ আহসানউল্লাহ মাস্টার",
+      "url": "https://zeauddinahmed.com/articles/2022-11-05-bhawal-bir-shohid-ahsanullah-master",
+      "paragraphsReread": 1,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 1,
+      "remainingQuestions": [],
+      "proofreading": "reviewed-corrected"
+    },
+    {
+      "number": 201,
+      "slug": "2022-10-29-kothin-challenge-rishi-sunak",
+      "title": "কঠিন চ্যালেঞ্জ মোকাবিলা করতে হবে ঋষি সুনাককে",
+      "url": "https://zeauddinahmed.com/articles/2022-10-29-kothin-challenge-rishi-sunak",
+      "paragraphsReread": 2,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "পাউণ্ড",
+          "after": "পাউন্ড",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 2,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 3,
+      "remainingQuestions": [],
+      "proofreading": "reviewed-corrected"
+    },
+    {
+      "number": 205,
+      "slug": "2022-10-15-rajnitir-boro-ostro-tel-gas",
+      "title": "রাজনীতির বড় অস্ত্র তেল-গ্যাস",
+      "url": "https://zeauddinahmed.com/articles/2022-10-15-rajnitir-boro-ostro-tel-gas",
+      "paragraphsReread": 1,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "সুইজারল্যাণ্ডে",
+          "after": "সুইজারল্যান্ডে",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 1,
+      "remainingQuestions": [],
+      "proofreading": "reviewed-corrected"
+    },
+    {
+      "number": 206,
+      "slug": "2022-10-12-eden-college-proshonge-chhatro-rajniti",
+      "title": "ইডেন কলেজ প্রসঙ্গে ছাত্ররাজনীতি",
+      "url": "https://zeauddinahmed.com/articles/2022-10-12-eden-college-proshonge-chhatro-rajniti",
+      "paragraphsReread": 1,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "প্রপাগাণ্ডা",
+          "after": "প্রপাগান্ডা",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 1,
+      "remainingQuestions": [],
+      "proofreading": "reviewed-corrected"
+    },
+    {
+      "number": 208,
+      "slug": "2022-10-06-bangladesher-shobuj-passport",
+      "title": "বাংলাদেশের সবুজ পাসপোর্ট",
+      "url": "https://zeauddinahmed.com/articles/2022-10-06-bangladesher-shobuj-passport",
+      "paragraphsReread": 1,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 1,
+      "remainingQuestions": [
+        "Paragraph 4 বিয়ারের কোটা হাতে নিয়ে: owner asked whether container কৌটা intended; retain original until confirmed."
+      ],
+      "proofreading": "needs-owner-confirmation"
+    },
+    {
+      "number": 216,
+      "slug": "2022-08-20-deshe-deshe-durniti-o-arth-pacharer-sworup",
+      "title": "দেশে দেশে দুর্নীতি ও অর্থ পাচারের স্বরূপ",
+      "url": "https://zeauddinahmed.com/articles/2022-08-20-deshe-deshe-durniti-o-arth-pacharer-sworup",
+      "paragraphsReread": 1,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "সুইজারল্যাণ্ডের",
+          "after": "সুইজারল্যান্ডের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 1,
+      "remainingQuestions": [
+        "Paragraph 2 ভারতে নিয়ে versus ভারতে গিয়ে: owner asked; preserve original pending confirmation."
+      ],
+      "proofreading": "needs-owner-confirmation"
+    },
+    {
+      "number": 218,
+      "slug": "2022-08-06-bishwo-monday-bangladesher-shokti",
+      "title": "বিশ্বমন্দায় বাংলাদেশের শক্তি",
+      "url": "https://zeauddinahmed.com/articles/2022-08-06-bishwo-monday-bangladesher-shokti",
+      "paragraphsReread": 1,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সুইজারল্যাণ্ড",
+          "after": "সুইজারল্যান্ড",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 1,
+      "remainingQuestions": [],
+      "proofreading": "reviewed-corrected"
+    },
+    {
+      "number": 230,
+      "slug": "2022-05-28-mohumatrik-kolomjoddha",
+      "title": "বহুমাত্রিক কলমযোদ্ধা",
+      "url": "https://zeauddinahmed.com/articles/2022-05-28-mohumatrik-kolomjoddha",
+      "paragraphsReread": 2,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "তাকে লণ্ডনের গ্রোসারি",
+          "after": "তাকে লন্ডনের গ্রোসারি",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 2,
+      "remainingQuestions": [],
+      "proofreading": "reviewed-corrected"
+    },
+    {
+      "number": 266,
+      "slug": "2021-11-28-khela-bnam-rajniti",
+      "title": "খেলা বনাম রাজনীতি",
+      "url": "https://zeauddinahmed.com/articles/2021-11-28-khela-bnam-rajniti",
+      "paragraphsReread": 1,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "স্ট্যাণ্ড",
+          "after": "স্ট্যান্ড",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 1,
+      "remainingQuestions": [],
+      "proofreading": "reviewed-corrected"
+    },
+    {
+      "number": 277,
+      "slug": "2021-09-26-bimanbndre-pisiar-lyab-sthapn-prsngg",
+      "title": "বিমানবন্দরে পিসিআর ল্যাব স্থাপন প্রসঙ্গ",
+      "url": "https://zeauddinahmed.com/articles/2021-09-26-bimanbndre-pisiar-lyab-sthapn-prsngg",
+      "paragraphsReread": 1,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 1,
+      "remainingQuestions": [],
+      "proofreading": "reviewed-corrected"
+    },
+    {
+      "number": 295,
+      "slug": "2021-06-20-sada-mner-ek-manush",
+      "title": "সাদা মনের এক মানুষ",
+      "url": "https://zeauddinahmed.com/articles/2021-06-20-sada-mner-ek-manush",
+      "paragraphsReread": 2,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 2,
+      "remainingQuestions": [],
+      "proofreading": "reviewed-corrected"
+    },
+    {
+      "number": 302,
+      "slug": "2021-05-01-srkar-ubhy-sngkte",
+      "title": "সরকার উভয় সঙ্কটে",
+      "url": "https://zeauddinahmed.com/articles/2021-05-01-srkar-ubhy-sngkte",
+      "paragraphsReread": 1,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "বাসস্ট্যাণ্ড",
+          "after": "বাসস্ট্যান্ড",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 1,
+      "remainingQuestions": [],
+      "proofreading": "reviewed-corrected"
+    },
+    {
+      "number": 317,
+      "slug": "2021-01-24-monda-edar-safolye-bangladesh",
+      "title": "মন্দা এড়ানোর সাফল্যে বাংলাদেশ",
+      "url": "https://zeauddinahmed.com/articles/2021-01-24-monda-edar-safolye-bangladesh",
+      "paragraphsReread": 1,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
+      "occurrences": 1,
+      "remainingQuestions": [],
+      "proofreading": "reviewed-corrected"
+    }
+  ],
+  "publicationStatus": "Prepared; publication and live verification pending."
+}

@@ -1009,7 +1009,7 @@
       "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified",
-      "proofreading": "reviewed-no-change",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -1038,10 +1038,18 @@
         },
         {
           "field": "body.0.paragraphs.6",
-          "sha256": "12c76169b5f993d800fbf3867d839c9afe86a8df1ecb9da4771eef110cb0ab8d"
+          "sha256": "da10ad56260b0e75f9f4c66cac0aabfae33dfc2129a7ae5dcd751195765b946c"
         }
       ],
-      "changes": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        }
+      ],
       "unresolved": [],
       "proofreadingEvidence": {
         "reviewedAt": "2026-12-11T07:32:35.150Z",
@@ -1089,7 +1097,21 @@
         "publisherDateLabel": "প্রকাশ: ১০ অক্টোবর ২০২৬, ১৪:২০",
         "printedEditionDate": null,
         "notes": "Existing catalog day confirmed by article-specific visible publication date and NewsArticle datePublished where available. Masthead/current date ignored; printed edition date not inferred."
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.6",
+              "beforeSha256": "12c76169b5f993d800fbf3867d839c9afe86a8df1ecb9da4771eef110cb0ab8d",
+              "sha256": "da10ad56260b0e75f9f4c66cac0aabfae33dfc2129a7ae5dcd751195765b946c"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 14,
@@ -12660,7 +12682,7 @@
         },
         {
           "field": "body.0.paragraphs.4",
-          "sha256": "138c247a9b582a46a99ecfacb646604bfda0e41246403a2ace0f162bac1c9230"
+          "sha256": "20e2616f89df347184c625d74c40a2b1a268f72fd4686a9b18d67ef9c33ea41d"
         },
         {
           "field": "body.0.paragraphs.5",
@@ -12668,7 +12690,7 @@
         },
         {
           "field": "body.0.paragraphs.6",
-          "sha256": "939d57eacc5ae8a14443d3ae01c6fe90a08f9e61083c4e6f7964bb52cdb9ebb9"
+          "sha256": "ebeca58913a1487c23d90a0560de8b6ba7e7378f1a2da67dee9e00884d2cd29b"
         },
         {
           "field": "body.0.paragraphs.7",
@@ -12725,6 +12747,20 @@
           "after": "পৃথিবী ছেড়ে চলে যান",
           "occurrences": 1,
           "reason": "Remove stray possessive ending before ছেড়ে."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 2,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [],
@@ -12776,7 +12812,26 @@
         "notes": [
           "Read title, caption and all ten paragraphs. Corrected two verb vowels, two person-noun spellings, a stray possessive ending and quotation spacing only. Preserved all owner-confirmed family names, quotations, historical claims and allegations without factual rewriting."
         ]
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.4",
+              "beforeSha256": "138c247a9b582a46a99ecfacb646604bfda0e41246403a2ace0f162bac1c9230",
+              "sha256": "20e2616f89df347184c625d74c40a2b1a268f72fd4686a9b18d67ef9c33ea41d"
+            },
+            {
+              "field": "body.0.paragraphs.6",
+              "beforeSha256": "939d57eacc5ae8a14443d3ae01c6fe90a08f9e61083c4e6f7964bb52cdb9ebb9",
+              "sha256": "ebeca58913a1487c23d90a0560de8b6ba7e7378f1a2da67dee9e00884d2cd29b"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 121,
@@ -15260,9 +15315,62 @@
       "identity": "verified",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "ff746fc2133915475128cf81d72a23af364ffe8e614c8b3d5b64120a630bfac8"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "e782698b05bc21d313c3ab8b6d7e15d811278140a2617320c4431329a175a59b"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "39bd287be554448baab913ef14531fa459f3bb971fb31bcc88a432af208c3999"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "fb3c4862c99ee33cabe3f5f161dd19d2c2a25c168e97559a0c3d7bad61c8cca5"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "53315d8b25ce6d4b11889b76402128bc6bbe0984376a011383d4bbe3ce4a4e21"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "5326f1ab6f547968813cba66e09ddafc30684f6c45cb6d5858fea856ed6e1d83"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "0df6aaeccab42c5e906eaae5449285392f110f422a05e27c31fb3a4aa6f42bcd"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "e1e7b404646128f009dc72469f59037c775ff83451193827c940a645fdf2de81"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "0a5d59da6e37c3bcf35d31d40171a65354be0394df8c2f446a7429443e104a75"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "5135fb3576423d9e3d9a2fdf9eb5647f4c622d3e97faae0a7adcf61a82928960"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "2767f3a5a086ced4cc29c5af577752af739d432bb7764415a5e076f6e6e65ed9"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "80142c581a67a094e30486d9d48d707be5c3cd872b2d79c1fdb74b3e1be3d3f5"
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "sha256": "efc153a866fd2f0be00487efce82de39001e60e91de0ab83778e41c930ec0193"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.6",
@@ -15277,23 +15385,22 @@
           "after": "শুধু প্রাকৃতিক দিক থেকেই নয়, টাকা",
           "occurrences": 1,
           "reason": "Insert clause-separating comma."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "প্রায় আড়াই হাজার পূর্বে",
+          "after": "প্রায় আড়াই হাজার বছর পূর্বে",
+          "occurrences": 1,
+          "reason": "Explicit owner confirmation: বছর যোগ করুন; exact phrase guard preserves all other wording."
         }
       ],
-      "unresolved": [
-        "Paragraph 4 প্রায় আড়াই হাজার পূর্বে: asked owner whether missing বছর should be restored."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-283.json",
         "sourceCommit": "6d409c1bffe1ccfd2e16552f2539520ed1c5b3fb",
         "version": 283,
         "verifiedAt": "2026-12-13T10:06:50.196457+00:00",
         "scope": "All503 live canonical article metadata/schema/social/sitemap checks passed with zero technical failures. Smoke503routes/images/security/search/feed/private endpoint denial passed. Does not establish publisher identity/date, Search Console indexing or field performance."
-      },
-      "partialReviewEvidence": {
-        "reviewedAt": "2026-12-11T12:05:13.742567+00:00",
-        "paragraphsRead": 13,
-        "titleAndCaptionReviewed": true,
-        "notes": "Read all thirteen Bengali paragraphs title caption and headings. Two clause punctuation corrections; missing time-unit word pending. All dates quantities technical historical claims byline designation and accepted variants preserved."
       },
       "identityEvidence": {
         "checkedAt": "2026-12-11T12:05:13.742567+00:00",
@@ -15321,6 +15428,27 @@
         "timestamp": "2023-09-23T05:32:58.598Z",
         "bangladeshLocalDate": "2023-09-23",
         "scope": "Full thirteen-paragraph Bengali text, title, author and graphic credit match. Existing local proofreading differs from publisher typos; do not reintroduce those. Printed edition date unknown."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T10:16:13.042052+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ec21d11c30e4157b94043aabefa392bf850bcb04321e9773bccc0eb102b234e1",
+        "captionSha256": "9bcab4589eab5f4414fb360cd98e3eb8aeda32e71633383f0871b28784fc9762",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Fresh full read of all main paragraphs, title, caption and headings;146paragraph3separately reread after truncation. Only explicit owner-confirmed missing words/word correction applied; all figures, personal names, informational assertions and other wording preserved."
+        ],
+        "checkpoint": "owner-confirmed-review-199.json"
+      },
+      "ownerConfirmationEvidence": {
+        "checkpoint": "owner-editorial-followup-197.json",
+        "answer": "বছর যোগ করুন",
+        "confirmedAt": "2026-12-13T10:16:13.042052+00:00"
       }
     },
     {
@@ -15683,7 +15811,7 @@
         },
         {
           "field": "body.0.paragraphs.1",
-          "sha256": "ebee330b8cb4758126dea40f313facf8c050c60f68c4130da0c2891fb942e291"
+          "sha256": "6836dedfa885fbfdafb360fbad10f8abaef91a8075e8e4f6ad7b00e97f014b1f"
         },
         {
           "field": "body.0.paragraphs.2",
@@ -15707,7 +15835,7 @@
         },
         {
           "field": "body.0.paragraphs.7",
-          "sha256": "614af36d619a4268d296ce1d4319f34cbbd263e52152ab304d5552bd11db32b0"
+          "sha256": "098e2c879d893be77d6850302c0767eff431ae6b2fa08a0ea837d46e9a35b364"
         },
         {
           "field": "body.0.paragraphs.8",
@@ -15812,6 +15940,20 @@
           "after": "খুশি",
           "occurrences": 2,
           "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "সুইজারল্যাণ্ডের",
+          "after": "সুইজারল্যান্ডের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [],
@@ -15860,7 +16002,26 @@
         "notes": [
           "Read all nine paragraphs title caption and headings. Corrected ethnonym noun vowels case ending and missing final vowel only. Preserved quotation wording accepted আতসবাজি variant older foreign transliterations names country-list repetition factual assertions and manuscript-only sentence. Matching publisher title author online date and main body verified."
         ]
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.1",
+              "beforeSha256": "ebee330b8cb4758126dea40f313facf8c050c60f68c4130da0c2891fb942e291",
+              "sha256": "6836dedfa885fbfdafb360fbad10f8abaef91a8075e8e4f6ad7b00e97f014b1f"
+            },
+            {
+              "field": "body.0.paragraphs.7",
+              "beforeSha256": "614af36d619a4268d296ce1d4319f34cbbd263e52152ab304d5552bd11db32b0",
+              "sha256": "098e2c879d893be77d6850302c0767eff431ae6b2fa08a0ea837d46e9a35b364"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 146,
@@ -15872,25 +16033,54 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [
-        "Paragraph 1 তার জন্য সংকুচিত হয়ে ওঠে: asked owner whether missing সময় should be restored."
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "df825211f7b2f4b69590d4c9568c0e3b0cbe9a2c2ae463b94ad6c85b86355719"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "30ddd0188ac6e1e6209be836c12ea4c5bfb3cded64be950a4e14ba429d64e5b7"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "437f2109c83e2667aee8f67dedf78b7a1225f8d771d2fc431e2e465784b8c473"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "af6d99131a9001832d660209ce5e0746b8b03745c141b97b0c40cd526dc9a1da"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "82992d09c0ecab4ea563edb699b289fb2e4d115b33a41c39cfc5aa3b7ccea001"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "53dd51c2c99bb5eaa64e8c6882f981af7cb0c4abeade657b7bc066525d7a0c08"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "4ccf144f891abbf0ebbfd0a8a07d1f302ee29f6c75089ff9085864a0f0e9c4c3"
+        }
       ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "তার জন্য সংকুচিত হয়ে ওঠে",
+          "after": "তার জন্য সময় সংকুচিত হয়ে ওঠে",
+          "occurrences": 1,
+          "reason": "Explicit owner confirmation: সময় যোগ করুন; exact phrase guard preserves all other wording."
+        }
+      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-283.json",
         "sourceCommit": "6d409c1bffe1ccfd2e16552f2539520ed1c5b3fb",
         "version": 283,
         "verifiedAt": "2026-12-13T10:06:50.196457+00:00",
         "scope": "All503 live canonical article metadata/schema/social/sitemap checks passed with zero technical failures. Smoke503routes/images/security/search/feed/private endpoint denial passed. Does not establish publisher identity/date, Search Console indexing or field performance."
-      },
-      "partialReviewEvidence": {
-        "reviewedAt": "2026-12-11T12:13:33.324776+00:00",
-        "paragraphsRead": 7,
-        "titleAndCaptionReviewed": true,
-        "notes": "Read title caption headings and all seven paragraphs. No unambiguous new spelling or punctuation correction. Preserved accepted করিতকর্মা দফতর and all political financial historical claims. Missing subject/time word awaits confirmation."
       },
       "sourceAvailabilityEvidence": {
         "checkedAt": "2026-12-11T12:13:33.324776+00:00",
@@ -15910,6 +16100,27 @@
         "checkedAt": "2026-12-12T18:50:36.002949+00:00",
         "checkpoint": "rejected-publisher-candidate-073.json",
         "reason": "Different author মোতাহার হোসেন and January4,2017 versus catalog জিয়াউদ্দীন আহমেদ/September2,2023. Footer identifies journalist/columnist and motaherbd123@gmail.com. All7 catalog paragraph best normalized matches under0.240; shared project-implementation topic/title words insufficient."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T10:16:13.042052+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "9984fd7087705b71f4509948028268a2b4b3e8cfd410215c2a1fddc5d9b173ab",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Fresh full read of all main paragraphs, title, caption and headings;146paragraph3separately reread after truncation. Only explicit owner-confirmed missing words/word correction applied; all figures, personal names, informational assertions and other wording preserved."
+        ],
+        "checkpoint": "owner-confirmed-review-199.json"
+      },
+      "ownerConfirmationEvidence": {
+        "checkpoint": "owner-editorial-followup-197.json",
+        "answer": "সময় যোগ করুন",
+        "confirmedAt": "2026-12-13T10:16:13.042052+00:00"
       }
     },
     {
@@ -17140,9 +17351,42 @@
       "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "1f6af869fa30c550d1af13961941b2c68779c8d772d46bccec7a5aa3d2c5fba1"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "7ddde9fe65db5510c43b38bbececf92fd0966e7bd90f3f4cc9a961ccd47c2bfa"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "ca539dfbbf53806b8af6d5fd4bbf0068aaf2730b58e2b8eb7f8af30761d173bb"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "5153aa4c3c385ee9252a02fe90bc974c597b2a8e7c9625d8afb9e0cd4e9d35d2"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "aae339a517e2497cb9b9dcc3a460b9ae235d87cab3503be41205eb7f328749b6"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "476d43847bbaa0ca76b6a09d0af2b7d6a7157a32b263bfe738cfe98048b2a11f"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "569df6c79669598709590afe0c17f1ccb11977d79029172313a9ea79e8b1478a"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "235ce2c581b2e525f7d29416e109e89dd565b9bbbccd39f097b0b3a0b4f96df9"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.4",
@@ -17150,23 +17394,22 @@
           "after": "বিদেশ ভ্রমণ করছেন",
           "occurrences": 1,
           "reason": "Remove stray locative ending from object of করছেন."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "মধ্যস্বত্বার",
+          "after": "মধ্যস্বত্বভোগীর",
+          "occurrences": 1,
+          "reason": "Explicit owner confirmation: মধ্যস্বত্বভোগীর ব্যবহার করুন; exact phrase guard preserves all other wording."
         }
       ],
-      "unresolved": [
-        "Paragraph 6 মধ্যস্বত্বার: asked whether মধ্যস্বত্বভোগীর or মধ্যস্বত্বের intended; preserve until confirmed."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-283.json",
         "sourceCommit": "6d409c1bffe1ccfd2e16552f2539520ed1c5b3fb",
         "version": 283,
         "verifiedAt": "2026-12-13T10:06:50.196457+00:00",
         "scope": "All503 live canonical article metadata/schema/social/sitemap checks passed with zero technical failures. Smoke503routes/images/security/search/feed/private endpoint denial passed. Does not establish publisher identity/date, Search Console indexing or field performance."
-      },
-      "partialReviewEvidence": {
-        "reviewedAt": "2026-12-11T12:36:12.642831+00:00",
-        "paragraphsRead": 8,
-        "titleAndCaptionReviewed": true,
-        "notes": "Read all eight paragraphs title caption and headings in two bounded outputs. Corrected one unambiguous stray case ending. Intended noun remains pending. Preserved all financial assertions governance opinions dates names accepted variants and author argument. Source request returned 403; no independent primary identity/date verification."
       },
       "sourceAvailabilityEvidence": {
         "checkedAt": "2026-12-11T12:34:57.807453+00:00",
@@ -17208,7 +17451,28 @@
           "before": "Exact-title Facebook-profile search for ‘ব্যাংকিং খাতের খেলাপি ঋণ’ returned no public Zeauddin Ahmed Bitu post. Narrower searches surfaced a different Bitu column, ‘ইমেজ সংকটে ব্যাংক’, dated ২৬ May ২০১৯, and ‘বাংলাদেশের আর্থিক স্বাস্থ্য এখনো এত দুর্বল নয়’, dated ১৯ May ২০২২; neither matches this ১ June ২০২৩ record. No matching article body, publication metadata, or original URL was exposed; this record remains unresolved.",
           "after": "Earlier Facebook searches did not recover this manuscript title; those searches remain history, not evidence of absence. The retained primary Sampratik Deshkal page https://www.shampratikdeshkal.com/opinion/113525 is preserved in a PDF, screenshot and visible-text capture whose checksums and visible header were verified on 2026-12-12. Its published headline is ব্যাংকিং খাতের দুরবস্থা, by জিয়াউদ্দীন আহমেদ, published 2023-06-01 at 10:20. The supplied manuscript/catalog title ব্যাংকিং খাতের খেলাপি ঋণ is retained; all corresponding paragraphs identify the same column with publisher editing. The publisher also prints মধ্যস্বত্বার, so its intended wording remains pending owner clarification. No print date inferred. Evidence: preserved-publisher-verification-006.json."
         }
-      ]
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T10:16:13.042052+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "8fb9c1ec26c075196c07db6f6717da897c799d2fd7d944b7cefc4a64457819c7",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Fresh full read of all main paragraphs, title, caption and headings;146paragraph3separately reread after truncation. Only explicit owner-confirmed missing words/word correction applied; all figures, personal names, informational assertions and other wording preserved."
+        ],
+        "checkpoint": "owner-confirmed-review-199.json"
+      },
+      "ownerConfirmationEvidence": {
+        "checkpoint": "owner-editorial-followup-197.json",
+        "answer": "মধ্যস্বত্বভোগীর ব্যবহার করুন",
+        "confirmedAt": "2026-12-13T10:16:13.042052+00:00"
+      }
     },
     {
       "number": 156,
@@ -20846,6 +21110,13 @@
           "after": "খুশির আরেকটি খবর",
           "occurrences": 1,
           "reason": "Correct short vowel in খুশি."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "স্ট্যাণ্ড",
+          "after": "স্ট্যান্ড",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [
@@ -20891,7 +21162,21 @@
         "displayDate": "৫ জানুয়ারি, ২০২৩ ০৮:৫৪",
         "scope": "Read complete publisher main article through author bio matching eight manuscript paragraphs with ordinary copy editing paragraph splits and shortened title. Preserve manuscript election numbers and older forms. Publisher corroborates candidate first name মোস্তাফিজার, quoted কাউয়া and possessive দলের. Two publisher editorial rewrites do not establish original intended wording; owner clarification pending. Online date agrees, printed date unknown.",
         "directHttpStatus": 403
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.3",
+              "beforeSha256": "0fb6f41403a26933ed705fb4ae41e403277a7a3978d51bf76fa4a625f2a6fab4",
+              "sha256": "f1222db845be76532ef693baaf4eb1ca95f9ded092e8c3de12f4ba81c1d02a30"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 187,
@@ -21913,7 +22198,7 @@
         },
         {
           "field": "body.0.paragraphs.8",
-          "sha256": "e9a72dce0d87a15bb22e178e21cb75a74bf4457244771fc58409954325d58ad0"
+          "sha256": "1675f8bbd5f4f7d73ce22f4a8d7c56d624d07a33cb3e33519535573d266f2fd8"
         }
       ],
       "changes": [
@@ -21993,6 +22278,13 @@
           "after": "বঙ্গবন্ধু রাজি হননি",
           "occurrences": 1,
           "reason": "Correct short vowel in রাজি."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [],
@@ -22044,7 +22336,21 @@
         "checkpoint": "preserved-publisher-verification-009.json",
         "allAssetHashesPassed": true,
         "sourceCaptureDate": "2026-11-01T19:02:36.300Z"
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.8",
+              "beforeSha256": "e9a72dce0d87a15bb22e178e21cb75a74bf4457244771fc58409954325d58ad0",
+              "sha256": "1675f8bbd5f4f7d73ce22f4a8d7c56d624d07a33cb3e33519535573d266f2fd8"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 195,
@@ -22292,7 +22598,7 @@
         },
         {
           "field": "body.0.paragraphs.1",
-          "sha256": "d70cc0e2c2c5e09c66c4ac4938447d9b1a7ce249d9c797102bd17982e518e363"
+          "sha256": "5569792439027d5a51bfc34b1a4eef28610f9f15e33839419e44b7c42a3c1e9d"
         },
         {
           "field": "body.0.paragraphs.2",
@@ -22350,6 +22656,13 @@
           "after": "জনগণ খুশি হবে",
           "occurrences": 1,
           "reason": "Correct short vowel in খুশি."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [],
@@ -22381,7 +22694,21 @@
         "checkpoint": "publisher-availability-002.json",
         "outcome": "no-retained-publisher-url",
         "notes": "Current catalog originalUrl is empty. Availability cannot be tested against an identified publisher page. This is an inventory-confirmed unknown, not a claim that no publisher page exists online. Existing manuscript/social provenance retained; identity/date review remains independent."
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.1",
+              "beforeSha256": "d70cc0e2c2c5e09c66c4ac4938447d9b1a7ce249d9c797102bd17982e518e363",
+              "sha256": "5569792439027d5a51bfc34b1a4eef28610f9f15e33839419e44b7c42a3c1e9d"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 198,
@@ -22583,7 +22910,7 @@
         },
         {
           "field": "body.0.paragraphs.4",
-          "sha256": "2224a71e8f6d817ce4f4f32076a536ecb931ed424ce378b4ffc2f4ae4320c4e9"
+          "sha256": "20ccb769315516fb0efc18ca68d6fbc38dc8f78be0ad2db0b0570c17c8ff404e"
         },
         {
           "field": "body.0.paragraphs.5",
@@ -22644,6 +22971,13 @@
           "after": "আহসানউল্লাহ মাস্টারের স্মরণে",
           "occurrences": 1,
           "reason": "Correct possessive case ending."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [],
@@ -22675,7 +23009,21 @@
         "checkpoint": "publisher-availability-002.json",
         "outcome": "no-retained-publisher-url",
         "notes": "Current catalog originalUrl is empty. Availability cannot be tested against an identified publisher page. This is an inventory-confirmed unknown, not a claim that no publisher page exists online. Existing manuscript/social provenance retained; identity/date review remains independent."
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.4",
+              "beforeSha256": "2224a71e8f6d817ce4f4f32076a536ecb931ed424ce378b4ffc2f4ae4320c4e9",
+              "sha256": "20ccb769315516fb0efc18ca68d6fbc38dc8f78be0ad2db0b0570c17c8ff404e"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 200,
@@ -22843,7 +23191,7 @@
       "reviewedParagraphs": [
         {
           "field": "body.0.paragraphs.0",
-          "sha256": "f8f11679c76370a5defc4794dc52587083352ed03a2dd507fe0dd7225de74639"
+          "sha256": "a1b7e16b7b57f3d39e0bed8ff7dea1959a1ac5e7f58965b33d60e0d01b70d6df"
         },
         {
           "field": "body.0.paragraphs.1",
@@ -22859,7 +23207,7 @@
         },
         {
           "field": "body.0.paragraphs.4",
-          "sha256": "9c9c2c0318a2019e11191eae6d4d27b6477fb1113ddbd04f0658100e13718aee"
+          "sha256": "762d4029d3750acddb9254102b8ee1dd5f25e8a004b8d032d189dadc1f42a000"
         },
         {
           "field": "body.0.paragraphs.5",
@@ -22898,6 +23246,20 @@
           "after": "ফাঁসির রজ্জুতে",
           "occurrences": 1,
           "reason": "Correct ফাঁসি vowel."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "পাউণ্ড",
+          "after": "পাউন্ড",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 2,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [],
@@ -22929,7 +23291,26 @@
         "checkpoint": "publisher-availability-002.json",
         "outcome": "no-retained-publisher-url",
         "notes": "Current catalog originalUrl is empty. Availability cannot be tested against an identified publisher page. This is an inventory-confirmed unknown, not a claim that no publisher page exists online. Existing manuscript/social provenance retained; identity/date review remains independent."
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.0",
+              "beforeSha256": "f8f11679c76370a5defc4794dc52587083352ed03a2dd507fe0dd7225de74639",
+              "sha256": "a1b7e16b7b57f3d39e0bed8ff7dea1959a1ac5e7f58965b33d60e0d01b70d6df"
+            },
+            {
+              "field": "body.0.paragraphs.4",
+              "beforeSha256": "9c9c2c0318a2019e11191eae6d4d27b6477fb1113ddbd04f0658100e13718aee",
+              "sha256": "762d4029d3750acddb9254102b8ee1dd5f25e8a004b8d032d189dadc1f42a000"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 202,
@@ -23303,7 +23684,7 @@
         },
         {
           "field": "body.0.paragraphs.6",
-          "sha256": "6d321ce04dfe3e86f98a55088d7dc336908455597937fb2835cd9f1a66d25b7d"
+          "sha256": "5aeb85333885ca82f103bcc11056b90da093efc6eba06ff40986fb82114a988e"
         },
         {
           "field": "body.0.paragraphs.7",
@@ -23401,6 +23782,13 @@
           "after": "গ্যাস ও জ্বালানি তেলের দর",
           "occurrences": 1,
           "reason": "Restore possessive ending."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "সুইজারল্যাণ্ডে",
+          "after": "সুইজারল্যান্ডে",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [],
@@ -23432,7 +23820,21 @@
         "checkpoint": "publisher-availability-002.json",
         "outcome": "no-retained-publisher-url",
         "notes": "Current catalog originalUrl is empty. Availability cannot be tested against an identified publisher page. This is an inventory-confirmed unknown, not a claim that no publisher page exists online. Existing manuscript/social provenance retained; identity/date review remains independent."
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.6",
+              "beforeSha256": "6d321ce04dfe3e86f98a55088d7dc336908455597937fb2835cd9f1a66d25b7d",
+              "sha256": "5aeb85333885ca82f103bcc11056b90da093efc6eba06ff40986fb82114a988e"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 206,
@@ -23473,7 +23875,7 @@
         },
         {
           "field": "body.0.paragraphs.6",
-          "sha256": "58784687a54a6528086ba236623cbb530db3527fbc281b0aa30827aed5fe4abe"
+          "sha256": "f7d68b5d3e2f1c11ff80e9dfee8a23895b5cf257727b06b7f023c454304a4e86"
         }
       ],
       "changes": [
@@ -23532,6 +23934,13 @@
           "after": "চরিত্র ও বর্ণনায় ঠাসা",
           "occurrences": 1,
           "reason": "Remove erroneous nasal sign; dictionary https://ovidhan.khichuri.net/ঠাসা/."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "প্রপাগাণ্ডা",
+          "after": "প্রপাগান্ডা",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [],
@@ -23580,7 +23989,21 @@
         "notes": [
           "Read title caption headings and all seven manuscript paragraphs fully, complete publisher main through bio in bounded filtered excerpts. Eight narrow spelling verb and case corrections only. Preserve all allegations political historical social and scientific assertions personal names vernacular রীতিমত হাউজ কই যোগান and older প্রপাগাণ্ডা, broader sentence structure and manuscript longer final paragraph. Dictionary confirms ঠাসা. Publisher abridges last paragraph; guarded provenance reconciliation corrects previous overly broad whole-body-match claim while preserving frozen history and primary metadata. Author title online date 12 October 2022 09:34 verified; printed date unknown. No claim of factual verification."
         ]
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.6",
+              "beforeSha256": "58784687a54a6528086ba236623cbb530db3527fbc281b0aa30827aed5fe4abe",
+              "sha256": "f7d68b5d3e2f1c11ff80e9dfee8a23895b5cf257727b06b7f023c454304a4e86"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 207,
@@ -23833,6 +24256,13 @@
           "after": "আক্রোশী",
           "occurrences": 2,
           "reason": "Correct final vowel in Sanskrit-derived adjective; retain the original word rather than substituting a synonym."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [
@@ -23877,7 +24307,21 @@
         "checkpoint": "preserved-publisher-verification-012.json",
         "allAssetHashesPassed": true,
         "sourceCaptureDate": "2026-11-01T19:02:56.174Z"
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.6",
+              "beforeSha256": "a84a1c0311eb3572da54576fb730d0d3a80100a31350588c979c5abb079500cb",
+              "sha256": "369ad5fb7669a704c4be2ec70420a78c5929169c17ca9eeda02fffc59e16da59"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 209,
@@ -24901,6 +25345,13 @@
           "after": "বাইরে লোক খুব বেশি নেই",
           "occurrences": 1,
           "reason": "Correct vowel or case ending in specific context; সাক্ষ্য denotes documentary evidence rather than a witness."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "সুইজারল্যাণ্ডের",
+          "after": "সুইজারল্যান্ডের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [
@@ -24918,7 +25369,21 @@
         "paragraphsRead": 8,
         "titleAndCaptionReviewed": true,
         "notes": "Read all eight paragraphs title caption headings fully in three bounded outputs. Eleven narrow spelling/case/evidence-noun corrections. Keep all political legal historical financial claims numbers personal names and accepted older forms including England/Thailand foreign variants. Original URL empty; historical Sangbad lead 73589 currently inaccessible to web fetch. Historical Facebook note not fresh date or identity evidence. Owner question remains; not counted complete."
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.1",
+              "beforeSha256": "8322cda7498945a27efc734280972e798e62c66b7eacbda0d594d130bf0f9127",
+              "sha256": "258a677f363b102395a95589fd69d5c986fd55aa03041e1793971baab61f6b45"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 217,
@@ -25096,7 +25561,7 @@
         },
         {
           "field": "body.0.paragraphs.3",
-          "sha256": "23cbc20c6acf7d529011b690a1aa37acba57d4e160f3299be9214f54d8fca284"
+          "sha256": "4a223ae26b5320241f86a7d657a463654a5c8d1925b8aaa33b0071df6a07ddff"
         },
         {
           "field": "body.0.paragraphs.4",
@@ -25167,6 +25632,13 @@
           "after": "কৃচ্ছ্রসাধনে",
           "occurrences": 2,
           "reason": "Correct vowel or compound spelling; কৃচ্ছ্রসাধন attested dictionary headword."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "সুইজারল্যাণ্ড",
+          "after": "সুইজারল্যান্ড",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [],
@@ -25194,7 +25666,21 @@
         "notes": [
           "Read title caption headings and all seven paragraphs fully in three bounded outputs. Nine short-vowel or compound spelling corrections. Preserve all economic forecasts financial numerical assertions historical biographical statements names quotations older variants and period opinions. No factual adjudication or hindsight rewrite. Original URL empty, fresh title/author query no results; no new identity/date verification."
         ]
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.3",
+              "beforeSha256": "23cbc20c6acf7d529011b690a1aa37acba57d4e160f3299be9214f54d8fca284",
+              "sha256": "4a223ae26b5320241f86a7d657a463654a5c8d1925b8aaa33b0071df6a07ddff"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 219,
@@ -26570,11 +27056,11 @@
       "reviewedParagraphs": [
         {
           "field": "body.0.paragraphs.0",
-          "sha256": "9e45219f2827f792cab218a6c6e6f69c91d43d639e8502b65ef4442deae8abc1"
+          "sha256": "ef6c5ab941169f24f039b173c9874bdb2a89926fd8cdda4058f6d2b2834b4984"
         },
         {
           "field": "body.0.paragraphs.1",
-          "sha256": "387f93ccf883176333379044a24eaf23aedb9d76e258ad2fafbc6a88cbbd4300"
+          "sha256": "9c084a6e16e1cb5bdd111ee97e4379ff2b698c4ed8eb9a7b473f8b9fac48829c"
         },
         {
           "field": "body.0.paragraphs.2",
@@ -26626,6 +27112,20 @@
           "after": "একটু বেশি অনুরক্ত",
           "occurrences": 1,
           "reason": "Correct short vowel in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "তাকে লণ্ডনের গ্রোসারি",
+          "after": "তাকে লন্ডনের গ্রোসারি",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [],
@@ -26653,7 +27153,26 @@
         "notes": [
           "Read title caption headings and all nine paragraphs fully in three bounded chunks. Three short-vowel corrections only. Preserve owner-confirmed মহিউদ্দিন আহমেদ, all other personal names variants, exact quoted lyrics/column names/film title পলাশী থেকে ধানমন্ডী, older forms লণ্ডন বাঙ্গালী আঙ্গিনা টাকশাল and every political biographical medical chronological historical award/numerical claim opinion and quotation. No factual adjudication. Empty original source and exact title no results; no fresh date/identity verification inferred."
         ]
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.0",
+              "beforeSha256": "9e45219f2827f792cab218a6c6e6f69c91d43d639e8502b65ef4442deae8abc1",
+              "sha256": "ef6c5ab941169f24f039b173c9874bdb2a89926fd8cdda4058f6d2b2834b4984"
+            },
+            {
+              "field": "body.0.paragraphs.1",
+              "beforeSha256": "387f93ccf883176333379044a24eaf23aedb9d76e258ad2fafbc6a88cbbd4300",
+              "sha256": "9c084a6e16e1cb5bdd111ee97e4379ff2b698c4ed8eb9a7b473f8b9fac48829c"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 231,
@@ -30528,7 +31047,7 @@
         },
         {
           "field": "body.0.paragraphs.12",
-          "sha256": "afbc81d92979dd26b5531c6d195d2b18359f0b4891d7cbe091256199faf9480a"
+          "sha256": "bdfa23f972e4a0a1c5da4c1d1998a90d56566a7b1757f767dae574695bbb0ec8"
         },
         {
           "field": "body.0.paragraphs.13",
@@ -30574,6 +31093,13 @@
           "after": "অস্ট্রেলিয়ায় বাংলাদেশি অভিবাসীরা",
           "occurrences": 1,
           "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "before": "স্ট্যাণ্ড",
+          "after": "স্ট্যান্ড",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [],
@@ -30602,7 +31128,21 @@
         "notes": [
           "Read all fifteen stored paragraphs, title, caption and headings in four bounded outputs. Five narrow rules / six occurrences: two বাংলাদেশি, one বেশি, three finite present ওঠে. Preserve converb উঠে in রাজনীতির ঊর্ধ্বে উঠে. Keep older বাঙ্গালী শ্লোগান স্ট্যাণ্ড, all quoted slogans and poet verse verbatim, personal and foreign place names, dates, numerical claims and all sports/political/historical/legal assertions. No factual substitutions; publication caption and closing retained. Original URL absent; exact-title/author search found no matching source; identity/date remain pending."
         ]
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.12",
+              "beforeSha256": "afbc81d92979dd26b5531c6d195d2b18359f0b4891d7cbe091256199faf9480a",
+              "sha256": "bdfa23f972e4a0a1c5da4c1d1998a90d56566a7b1757f767dae574695bbb0ec8"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 267,
@@ -31943,7 +32483,7 @@
         },
         {
           "field": "body.0.paragraphs.8",
-          "sha256": "abf21c7cc4d3afa4d9f619b0f78fc69b0bc07c4e4523009f8131a192d43596a1"
+          "sha256": "e9ca24a5cd6d8662d737b235841a3e6eefb9920f17961f4f5e319a240ed13622"
         },
         {
           "field": "body.0.paragraphs.9",
@@ -31979,6 +32519,13 @@
           "after": "তাদের স্ট্যান্ডার্ড অপারেশন",
           "occurrences": 1,
           "reason": "Correct short-vowel spelling or duplicated consonant in narrow context; preserve names, quotations, author meaning and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [],
@@ -32026,7 +32573,21 @@
         "notes": [
           "Read all twelve stored paragraphs, title, caption and headings in four bounded outputs. Three narrow spelling corrections: বাংলাদেশি দাবি and duplicated স্ removal in স্ট্যান্ডার্ড. Preserve owner-approved brother name মহিউদ্দিন আহমেদ, other people/place/institution names, direct quotations, older বাঙ্গালী বৃটেন লণ্ডন যোগান অধিদফতর and all medical/travel/legal/economic/historical/political claims, figures, dates and costs. Keep redundant করোনা টেস্ট পরীক্ষা and variations of technical procedure labels without content rewriting; no factual adjudication. Supplied caption/closing preserved. Original publisher URL now redirects to generic মতামত index; search empty, no matching public asset name found (reference library not exhaustively searched). Historical note says online 25 September versus primary 26 September, unresolved provenance issue and owner question recorded; text review complete but date/identity tracks remain pending. Date and slug unchanged."
         ]
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.8",
+              "beforeSha256": "abf21c7cc4d3afa4d9f619b0f78fc69b0bc07c4e4523009f8131a192d43596a1",
+              "sha256": "e9ca24a5cd6d8662d737b235841a3e6eefb9920f17961f4f5e319a240ed13622"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 278,
@@ -34476,11 +35037,11 @@
         },
         {
           "field": "body.0.paragraphs.4",
-          "sha256": "53de9be6c46bdb1c6452e5c1f2cbec26afd8c81d46e4eaf36eb3ab10d5176dd7"
+          "sha256": "e4bdd12292103f9761bc563c169c4812d32f1df5ecb882670d66122c992e8764"
         },
         {
           "field": "body.0.paragraphs.5",
-          "sha256": "75867dbcc040a7a8b6b075b9d875952a1f8a2f459ef7fa8c20a6b8251f31e63d"
+          "sha256": "2a152b86d77d71c8d4c008ff0f546da6a2f4ab7b02ea8909af6f1fa5cab9b3c1"
         },
         {
           "field": "body.0.paragraphs.6",
@@ -34525,6 +35086,20 @@
           "after": "মুক্তিযোদ্ধা হিসেবে পরিচয়",
           "occurrences": 1,
           "reason": "Correct বাকি spelling or truncated হিসেবে ending in narrow context; preserve confirmed names, quotations and all biographical claims."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [],
@@ -34553,7 +35128,26 @@
         "notes": [
           "Read all thirteen stored paragraphs, title/caption/headings in three bounded outputs. Two spelling/inflection corrections only: বাকি and হিসেবে. Preserve all personal names including owner-confirmed মহিউদ্দিন আহমেদ, abdulMatin context, close-relative names, quoted song titles/words, older চাকুরী বাড়ী বাঙ্গালী লণ্ডন দিল্লী গরীব সম্বলিত শ্রদ্ধার্ঘ, statements of office/rank/dates and numbers. No biographical information rewritten."
         ]
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.4",
+              "beforeSha256": "53de9be6c46bdb1c6452e5c1f2cbec26afd8c81d46e4eaf36eb3ab10d5176dd7",
+              "sha256": "e4bdd12292103f9761bc563c169c4812d32f1df5ecb882670d66122c992e8764"
+            },
+            {
+              "field": "body.0.paragraphs.5",
+              "beforeSha256": "75867dbcc040a7a8b6b075b9d875952a1f8a2f459ef7fa8c20a6b8251f31e63d",
+              "sha256": "2a152b86d77d71c8d4c008ff0f546da6a2f4ab7b02ea8909af6f1fa5cab9b3c1"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 296,
@@ -35458,7 +36052,7 @@
         },
         {
           "field": "body.0.paragraphs.8",
-          "sha256": "6f0a762362ee3a2b53c4dae675abc3539ef41529084feec56978d04196fd0065"
+          "sha256": "4495189e152e52034877d4571b17db5bcd386d78cc56bfc917a6eafbeacd6ecb"
         },
         {
           "field": "body.0.paragraphs.9",
@@ -35547,6 +36141,13 @@
           "after": "সরকারের পক্ষে সামাল",
           "occurrences": 1,
           "reason": "Correct short-vowel/rickshaw/সয়লাব spelling, infinitive ওঠা, missing genitive suffix or sentence-boundary spacing; preserve historical medical/economic assertions, names and figures."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "বাসস্ট্যাণ্ড",
+          "after": "বাসস্ট্যান্ড",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [],
@@ -35585,7 +36186,21 @@
         "notes": [
           "Read all thirteen stored paragraphs plus title/caption/headings in four bounded outputs. Ten guarded rules/sixteen occurrences correct seven বেশি spellings, সয়লাব, two genitives, two রিকশা forms, infinitive ওঠা, two মজুরি and one sentence-boundary space. Preserve all historical clinical assertions, vaccine names/transliteration variants, temperatures, medical/economic statistics, prices and original bio/contact. Keep old attested দিল্লী বৃটেন ধর্ণা হ্যাণ্ডশেক ঠেলাগাড়ী বাড়ী and author terminology দরিদ্রসীমা; no fact correction or current medical advice inferred."
         ]
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.8",
+              "beforeSha256": "6f0a762362ee3a2b53c4dae675abc3539ef41529084feec56978d04196fd0065",
+              "sha256": "4495189e152e52034877d4571b17db5bcd386d78cc56bfc917a6eafbeacd6ecb"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 303,
@@ -37689,7 +38304,7 @@
         },
         {
           "field": "body.0.paragraphs.6",
-          "sha256": "9950944268b39246f9774c0e70496d0fe621b30707bbb85a8f6d23b3e98cd2bf"
+          "sha256": "a2eaaf3c0976af25a4763dead8e966a4fa81d67bc72ef7cbd7cd19d62fdb0e81"
         },
         {
           "field": "body.0.paragraphs.7",
@@ -37768,6 +38383,13 @@
           "after": "বেশি",
           "occurrences": 2,
           "reason": "Correct short-vowel বেশি/খুশি/রপ্তানি/কর্মসূচি spelling or dictionary-confirmed অসচ্ছল; preserve quotations, names, forecasts and all figures/claims."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
         }
       ],
       "unresolved": [],
@@ -37803,7 +38425,21 @@
           "Actual full twelve stored paragraphs plus title/caption/headings read in three bounded outputs during224build; imported after every current source paragraph hash matched, not historical486 inference. Eight rules/ten occurrences: five বেশি, খুশিতে, two রপ্তানি, কর্মসূচির and dictionary-confirmed অসচ্ছল. Keep institution/report titles, English transliterations, older মহামারী লণ্ডন থাইল্যাণ্ড ডিঙ্গিয়ে দুঃস্থ, all economic forecasts/rankings/prices/counts/percentages/years/project specifications and medical/social assertions; no factual correction or current economic prediction adopted. Original bio/contact retained."
         ],
         "recordedAt": "2026-12-12T10:15:54.991Z"
-      }
+      },
+      "localizedReviewEvidence": [
+        {
+          "reviewedAt": "2026-12-13T10:10:34.239965+00:00",
+          "checkpoint": "foreign-spelling-review-196.json",
+          "paragraphs": [
+            {
+              "field": "body.0.paragraphs.6",
+              "beforeSha256": "9950944268b39246f9774c0e70496d0fe621b30707bbb85a8f6d23b3e98cd2bf",
+              "sha256": "a2eaaf3c0976af25a4763dead8e966a4fa81d67bc72ef7cbd7cd19d62fdb0e81"
+            }
+          ],
+          "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
+        }
+      ]
     },
     {
       "number": 318,

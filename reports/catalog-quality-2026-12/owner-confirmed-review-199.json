@@ -1,0 +1,52 @@
+{
+  "reviewedAt": "2026-12-13T10:16:13.042052+00:00",
+  "scope": "Fresh full28paragraph read of142/146/155;3owner-confirmed corrections. No date, numeric or factual changes.",
+  "articles": [
+    {
+      "number": 142,
+      "slug": "2023-09-23-karensir-udbhob-ebong-note-mudrone-bangladesh",
+      "title": "কারেন্সির উদ্ভব এবং নোট মুদ্রণে বাংলাদেশ",
+      "url": "https://zeauddinahmed.com/articles/2023-09-23-karensir-udbhob-ebong-note-mudrone-bangladesh",
+      "paragraphsRead": 13,
+      "change": {
+        "field": "body.0.paragraphs.4",
+        "before": "প্রায় আড়াই হাজার পূর্বে",
+        "after": "প্রায় আড়াই হাজার বছর পূর্বে",
+        "occurrences": 1,
+        "reason": "Explicit owner confirmation: বছর যোগ করুন; exact phrase guard preserves all other wording."
+      },
+      "ownerAnswer": "বছর যোগ করুন"
+    },
+    {
+      "number": 146,
+      "slug": "2023-09-02-prokolpo-bastobayone-dhirgoti",
+      "title": "প্রকল্প বাস্তবায়নে ধীরগতি",
+      "url": "https://zeauddinahmed.com/articles/2023-09-02-prokolpo-bastobayone-dhirgoti",
+      "paragraphsRead": 7,
+      "change": {
+        "field": "body.0.paragraphs.1",
+        "before": "তার জন্য সংকুচিত হয়ে ওঠে",
+        "after": "তার জন্য সময় সংকুচিত হয়ে ওঠে",
+        "occurrences": 1,
+        "reason": "Explicit owner confirmation: সময় যোগ করুন; exact phrase guard preserves all other wording."
+      },
+      "ownerAnswer": "সময় যোগ করুন"
+    },
+    {
+      "number": 155,
+      "slug": "2023-06-01-banking-khater-khelapi-rin",
+      "title": "ব্যাংকিং খাতের খেলাপি ঋণ",
+      "url": "https://zeauddinahmed.com/articles/2023-06-01-banking-khater-khelapi-rin",
+      "paragraphsRead": 8,
+      "change": {
+        "field": "body.0.paragraphs.6",
+        "before": "মধ্যস্বত্বার",
+        "after": "মধ্যস্বত্বভোগীর",
+        "occurrences": 1,
+        "reason": "Explicit owner confirmation: মধ্যস্বত্বভোগীর ব্যবহার করুন; exact phrase guard preserves all other wording."
+      },
+      "ownerAnswer": "মধ্যস্বত্বভোগীর ব্যবহার করুন"
+    }
+  ],
+  "sourcePublicationStatus": "Prepared; final publication/live verification pending. Earlier spelling-only archive6197bc8was prepared but not saved/deployed because these owner answers arrived before publication."
+}
