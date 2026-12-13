@@ -60375,6 +60375,93 @@
         ],
         "recordedAt": "2026-12-12T15:36:36.066Z"
       }
+    },
+    {
+      "number": 502,
+      "slug": "2026-12-13-shotto-bola-kintu-baron",
+      "title": "‘সত্য বলা কিন্তু বারণ’",
+      "url": "https://zeauddinahmed.com/articles/2026-12-13-shotto-bola-kintu-baron",
+      "addedAfterBaseline": true,
+      "addedAt": "2026-12-13T06:54:40.509787+00:00",
+      "intakeEvidence": {
+        "checkpoint": "../intake/2026-12-13-shotto-bola-kintu-baron.json",
+        "requestedSourceUrl": "https://sangbad.net/news/25297/",
+        "baselineSha256Retained": "062972a492ac4aa6f2b71369968bd096cbc460641975646371d6b6a65372c2b1"
+      },
+      "paragraphCount": 7,
+      "identity": "verified",
+      "datesAndProvenance": "verified",
+      "sourceAvailability": "verified",
+      "proofreading": "reviewed-no-change",
+      "seo": "pending",
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "b17dbd2e2f163c40921b8da38ee74d6d1aebab2eecc0dcfa1aca557befcd5f2f"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "fc220af9b8885b1600dbd2797ec8f29623acf8da9daf45be4c48c7ae79aca7f4"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "23b08ac2f4d66dce6402091caf85fc1b8f55a85e76d820bb8b0bbf94f90134ee"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "66e2b55d0d051b763623b1e442a4e8bf21ec164ae443111468e7165df6242ad6"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "5611bb903535219edf92875ebf4aa095a8dd3487f45247c986ebdb651509ccdd"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "6e58106bbefe6c932d6661a3b507060ff14378d2f04b9d2ab36eec7dcb343c3b"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "6abe7cfdf60ae7ed378716d7f10fe3047b9d3630e20368c2f82f5924186ae3e3"
+        }
+      ],
+      "changes": [],
+      "unresolved": [],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T06:54:40.509787+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "af71d057f72d3c1529fd200154047471bddc6787c8d9911ef66c9ff4cf850ad6",
+        "captionSha256": "069f78b4f7f3a44c2fa5d5574040f6d273512aa861b71ac47ab8bebb693494e4",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "All seven main paragraphs, title and original illustration reviewed for spelling/punctuation. No clear spelling or punctuation error requiring correction found. Preserve exact publisher text, proper names, quoted speech, figures, information and paragraph boundaries. Canonically equivalent decomposed Bengali vowel sequence in মার্কোস retained; search normalizes Unicode. Publisher opinion/byline footer notes retained in source evidence, not duplicated as article paragraphs."
+        ]
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-13T06:54:40.509787+00:00",
+        "checkpoint": "../intake/2026-12-13-shotto-bola-kintu-baron-publisher.json",
+        "notes": "Exact publisher headline/byline and all7mainparagraphs read; originalsourceURLHTTP200. User requested archive publication."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-13T06:54:40.509787+00:00",
+        "publisherDateLabel": "১৩ ডিসেম্বর ২০২৬, ১২:৩৯ এএম",
+        "publisherTimestamp": "2026-12-13 00:39:00",
+        "publishedAt": "2026-12-13",
+        "printedDateStatus": "Unknown; no print day inferred."
+      },
+      "sourceEvidence": {
+        "checkedAt": "2026-12-13T06:54:40.509787+00:00",
+        "url": "https://sangbad.net/news/25297/",
+        "status": 200,
+        "preservationPdf": "/articles/2026-12-13-shotto-bola-kintu-baron.pdf",
+        "preservationScreenshot": "/articles/2026-12-13-shotto-bola-kintu-baron-source-screenshot.png",
+        "notes": "Browser PDF printed directly from the original Sangbad URL using its unmodified print stylesheet;3pages visually reviewed. Not our archive page, not re-typeset, and not claimed as a publisher-issued native PDF."
+      },
+      "intakeTextSha256": "ed518536250fd5fd2062876bebe65f66b334b335fdf8eb12e53767719ccacdfc"
     }
   ]
 }

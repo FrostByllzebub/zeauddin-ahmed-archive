@@ -50,15 +50,17 @@ function usage() {
 }
 
 function readScalar(block, name) {
-  const match = block.match(new RegExp(`"${name}"\\s*:\\s*"((?:\\\\.|[^"\\\\])*)"`));
+  const match = block.match(new RegExp(`(?:"${name}"|${name})\\s*:\\s*"((?:\\\\.|[^"\\\\])*)"`));
   return match ? match[1].replaceAll('\\\\"', '"').replaceAll('\\\\n', "\\n") : "";
 }
 
 function readCatalogFile(file) {
   const source = fs.readFileSync(path.join(root, file), "utf8");
-  const pattern = /^  \{\r?\n    "slug":\s*"([^"]+)"([\s\S]*?)(?=^  \},\r?\n  \{|^  \}\r?\n\];)/gm;
-  return [...source.matchAll(pattern)].map((match) => {
-    const block = match[0];
+  // Both catalog arrays use a first-field slug, with quoted or unquoted keys.
+  // Slice at the next record rather than relying on blank-line-sensitive braces.
+  const starts = [...source.matchAll(/^[ \t]+(?:"slug"|slug):\s*"([^"\n]+)"/gm)];
+  return starts.map((match, index) => {
+    const block = source.slice(match.index, starts[index + 1]?.index ?? source.length);
     return {
       slug: match[1],
       title: readScalar(block, "title"),

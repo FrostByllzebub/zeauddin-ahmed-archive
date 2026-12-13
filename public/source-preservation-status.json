@@ -1,12 +1,23 @@
 {
   "checkedAt": "2026-12-10",
   "catalogArticles": 501,
-  "originalUrls": 169,
-  "withoutOriginalUrl": 332,
-  "preserved": 125,
+  "originalUrls": 222,
+  "withoutOriginalUrl": 279,
+  "preserved": 126,
   "articleNotVisible": 44,
   "blocked": 0,
   "records": [
+    {
+      "slug": "2026-12-13-shotto-bola-kintu-baron",
+      "url": "https://sangbad.net/news/25297/",
+      "resolvedUrl": "https://sangbad.net/news/25297/",
+      "status": "captured",
+      "checkedAt": "2026-12-13T06:55:19.541175+00:00",
+      "retriedAt": null,
+      "pdf": "/articles/2026-12-13-shotto-bola-kintu-baron.pdf",
+      "screenshot": "/articles/2026-12-13-shotto-bola-kintu-baron-source-screenshot.png",
+      "captureType": "Unmodified original publisher page browser print PDF and full-page screenshot."
+    },
     {
       "slug": "2023-12-09-bharotbidbesh-keno-bangladesher-jatiyo-issue",
       "url": "https://viewsbangladesh.com/bn/why-antiindia-sentiment-becomes-national-issue-in-bangladesh/",
@@ -1388,5 +1399,11 @@
       "checkedAt": "2026-11-01T19:03:43.785Z",
       "retriedAt": "2026-11-01T19:13:24.500Z"
     }
-  ]
+  ],
+  "lastIncrementalUpdateAt": "2026-12-13T06:55:19.541175+00:00",
+  "catalogSourceRecords": 502,
+  "inventoriedUrls": 170,
+  "currentOriginalUrlsWithPreservationEntry": 170,
+  "currentOriginalUrlsWithoutPreservationEntry": 52,
+  "inventoryScope": "Individual record dates are historical checks plus incremental captures. Newly recovered original URLs without entries are explicitly un-inventoried; no capture is inferred from a working archive replay."
 }

@@ -1,27 +1,29 @@
 {
-  "articles": 500,
+  "articles": 501,
   "retainedBaselineRecords": 501,
+  "addedAfterBaseline": 1,
+  "totalLedgerRecords": 502,
   "consolidated": 1,
-  "freshlyProofread": 425,
+  "freshlyProofread": 426,
   "corrected": 372,
-  "reviewedParagraphs": 4446,
+  "reviewedParagraphs": 4453,
   "remaining": 75,
   "tracks": {
     "identity": {
-      "verified": 210,
+      "verified": 211,
       "remaining": 290
     },
     "datesAndProvenance": {
-      "verified": 194,
+      "verified": 195,
       "remaining": 306
     },
     "sourceAvailability": {
-      "verified": 500,
+      "verified": 501,
       "remaining": 0
     },
     "seo": {
       "verified": 500,
-      "remaining": 0
+      "remaining": 1
     }
   },
   "unresolvedProvenanceIssues": 21,

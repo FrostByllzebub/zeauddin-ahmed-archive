@@ -1,5 +1,12 @@
 export const archiveMetadata = [
   {
+    "slug": "2026-12-13-shotto-bola-kintu-baron",
+    "title": "‘সত্য বলা কিন্তু বারণ’",
+    "publication": "সংবাদ",
+    "publishedAt": "2026-12-13",
+    "publishedDateLabel": "১৩ ডিসেম্বর ২০২৬"
+  },
+  {
     "slug": "2026-12-06-islamabade-dariye-itihasher-kon-path-dilen-speaker",
     "title": "ইসলামাবাদে দাঁড়িয়ে ইতিহাসের কোন পাঠ দিলেন স্পিকার?",
     "publication": "সংবাদ",
