@@ -1,0 +1,84 @@
+{
+  "version": 301,
+  "verifiedAt": "2026-12-13T17:40:09.517183+00:00",
+  "sourceCommit": "83a6670f5e5c24eb66e39051b90b12e562e2cf8a",
+  "githubCommit": "ed82b0b2beea04480e87c956ef1bb3769c87d9b8",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_5e625325ef808191a6aabd616f3b9415",
+  "deployment": {
+    "id": "appgdep_6b1ed8420aa481918cfd347f00ac344e",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_5e625325ef808191a6aabd616f3b9415",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T17:39:27.456204+00:00"
+  },
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000995c81f5b77614f025bdeab7",
+    "content_hash": "sha256:61982cd5779394a329785936e317bc5931432ec6fc73c91dce9b8aa11e1d9ffc",
+    "size_bytes": 178227200,
+    "file_count": 1345
+  },
+  "ci": {
+    "run": 49141439812,
+    "status": "success",
+    "tests": 107
+  },
+  "wordingEvidence": "owner-wording-decisions-304.json",
+  "exactChangeValidation": "owner-wording-validation-304.json",
+  "liveSeoEvidence": "live-owner-wording-seo-304.json",
+  "liveBodiesEvidence": "live-source-links-304.json",
+  "searchEvidence": "live-owner-wording-304.json",
+  "liveSmoke": {
+    "articles": 503,
+    "images": true,
+    "securityHeaders": true,
+    "search": true,
+    "feed": true,
+    "privateEndpointDenied": true,
+    "revision": "7ff06a001cdc8130bd3a3d389366a2b1bc0f2453a22e9fe73b1a83f92e33dc6b"
+  },
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 459,
+    "corrected": 408,
+    "reviewedParagraphs": 4743,
+    "remaining": 44,
+    "tracks": {
+      "identity": {
+        "verified": 228,
+        "remaining": 275
+      },
+      "datesAndProvenance": {
+        "verified": 213,
+        "remaining": 290
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "limitations": [
+    "Full original audit remains incomplete;44articles await51wording decisions, plus independent identity/date provenance gaps.",
+    "175.1 unchanged: owner requested fuller context."
+  ]
+}
