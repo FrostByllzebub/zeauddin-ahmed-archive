@@ -1,0 +1,109 @@
+{
+  "version": {
+    "id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_7d9a4f063d888191adbae828aea17dd7",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "version_number": 289,
+    "source": {
+      "commit_sha": "b411686d0ad1f33249155f05912f08da31032fa0"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000a81c81f5b6e049132a2bb97d",
+      "content_hash": "sha256:3214e53dbd4132fd8e3c5c84799846dbdfb1f8cee1365422253add450cb88b6b",
+      "size_bytes": 178155520,
+      "file_count": 1345
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "verifiedAt": "2026-12-13T12:06:17.210247+00:00",
+  "sourceCommit": "b411686d0ad1f33249155f05912f08da31032fa0",
+  "githubCommit": "66a0b3ecbb02d9c4855f7d0e90cd088e79c8e7de",
+  "deployment": {
+    "id": "appgdep_6b1e8a1a9f588191aabbbb55d5be4f96",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_7d9a4f063d888191adbae828aea17dd7",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T12:06:00.214539+00:00"
+  },
+  "tests": {
+    "passed": 95,
+    "failed": 0
+  },
+  "liveSeo": {
+    "articles": 503,
+    "technicalFailures": 0
+  },
+  "liveVerification": "live-source-owner-packet-289.json",
+  "sourceVerification": "archived-publisher-verification-237.json",
+  "preservation": "archived-publisher-preservation-238.json",
+  "ownerDecisionPacket": {
+    "readable": "owner-decision-packet-239.md",
+    "structured": "owner-decision-packet-239.json",
+    "pendingArticles": 61,
+    "pendingQuestions": 70,
+    "allLiveArticleBodiesAndExcerptHashesVerified": true,
+    "noPendingDecisionsInferred": true
+  },
+  "sourceDiscovery": {
+    "exactSourceLookups": 12,
+    "matchingCaptureRecovered": 1,
+    "noExactCaptureReturned": 11,
+    "scope": "Empty exact-path lookup is not an exhaustive absence claim. 2023year-path index returned20candidate URLs without matching the targeted IDs;2022prefix request timed out. No retries or false identity/date promotions."
+  },
+  "preservationSummary": {
+    "newSources": 1,
+    "assetsWithRepositoryGitReferenceHashAgreement": 3,
+    "pdfPagesVisuallyInspected": 6,
+    "registryCaptured": 137,
+    "registryArticleNotVisible": 34,
+    "scope": "Only one source record freshly reclassified; PDF is a browser print of the original archived newspaper webpage, not newspaper-issued PDF."
+  },
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 442,
+    "corrected": 391,
+    "reviewedParagraphs": 4592,
+    "remaining": 61,
+    "tracks": {
+      "identity": {
+        "verified": 226,
+        "remaining": 277
+      },
+      "datesAndProvenance": {
+        "verified": 211,
+        "remaining": 292
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "scope": "Primary source confirms identity/date for279 without altering any manuscript text. All503titles/bodies/dates and other502articleobjects unchanged. Existing unresolved verb question remains open. Earlier generic-index and unrelated-Facebook evidence retained in provenance history. Overall audit remains incomplete.",
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49107342556,
+    "headSha": "66a0b3ecbb02d9c4855f7d0e90cd088e79c8e7de",
+    "status": "completed"
+  }
+}
