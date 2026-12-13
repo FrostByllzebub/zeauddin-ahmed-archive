@@ -1,0 +1,117 @@
+{
+  "version": 294,
+  "verifiedAt": "2026-12-13T14:51:15.834499+00:00",
+  "sourceCommit": "a82df9a470c069025a0903e032b0f11b34662557",
+  "githubCommit": "d5668c22418329e537850e8355b4cb164fb8531d",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_4a130f55f7c081919032b020c8a8641f",
+  "deployment": {
+    "id": "appgdep_6b1eb08396a88191a2b484db3bbb759d",
+    "status": "succeeded",
+    "updatedAt": "2026-12-13T14:49:52.302908+00:00"
+  },
+  "archive": {
+    "sha256": "8c33282ca9abac15376ea5eb57a83280d7eca0e50059482fdb204ce420ab49ef",
+    "bytes": 178216960,
+    "files": 1345
+  },
+  "tests": {
+    "passed": 105,
+    "failed": 0,
+    "renderedCanonicalRoutes": 508
+  },
+  "publisherCaptures": {
+    "newCapturedArticles": 10,
+    "newCanonicalAssets": 40,
+    "newReferenceCopies": 40,
+    "allPublisherMainTextsMatchVerifiedRawHtml": true,
+    "allCalloutsVisuallyVerified": true,
+    "pdfPagesVisuallyInspected": 56,
+    "allScreenshotsVisuallyInspected": true,
+    "pendingCapturesBefore": 54,
+    "pendingCapturesAfter": 44,
+    "capturedCatalogArticles": 150,
+    "primaryCaptured": 149,
+    "canonicalAssetCount": 488
+  },
+  "captureEvidence": "archived-publisher-preservation-280.json",
+  "navigationRecoveryEvidence": "navigation-timeout-recovery-281.json",
+  "liveBodiesAndSourceRows": {
+    "articles": 503,
+    "fullBodiesMatched": 503,
+    "confirmedWrongLinksOmitted": 28,
+    "archivedLinksPreserved": 71,
+    "staleWarnings": 0
+  },
+  "livePreservationCoverage": {
+    "articles": 503,
+    "primarySources": 227,
+    "capturedArticles": 150,
+    "pendingCaptures": 44,
+    "additionalPublications": 1
+  },
+  "liveCoverageEvidence": "live-preservation-index-294.json",
+  "liveSmoke": {
+    "all503ArticleRoutesAndImagesPassed": true,
+    "documentSecurityHeadersPassed": true,
+    "searchPassed": true,
+    "feedPassed": true,
+    "unauthenticatedPrivateEndpointsDenied": true,
+    "catalogRevision": "5609c58fc8e1ff2695ab2f17d6c6b64d45b5979d4bafa6ca4c3eeb14d683cad9"
+  },
+  "all503CompleteArticleObjectsUnchanged": true,
+  "all448PreviousAssetRecordsUnchanged": true,
+  "all40NewReferenceBackupHashesVerified": true,
+  "githubValidation": {
+    "databaseId": 49123540674,
+    "headSha": "d5668c22418329e537850e8355b4cb164fb8531d",
+    "status": "completed",
+    "conclusion": "success",
+    "fullPreservationGateExecuted": true,
+    "assetHashesVerified": 488
+  },
+  "seoEvidence": {
+    "mostRecentFullLiveAudit": "live-checkpoint-293.json",
+    "all503ArticleObjectsAndSeoCodeUnchanged": true,
+    "localRenderedGateAll508CanonicalRoutesPassed": true,
+    "scope": "No new full live SEO census claimed for this preservation-only release. Prior per-article SEO evidence remains valid; all route titles/canonicals checked by live smoke."
+  },
+  "immutableBaselineSha256": "062972a492ac4aa6f2b71369968bd096cbc460641975646371d6b6a65372c2b1",
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 442,
+    "corrected": 391,
+    "reviewedParagraphs": 4592,
+    "remaining": 61,
+    "tracks": {
+      "identity": {
+        "verified": 228,
+        "remaining": 275
+      },
+      "datesAndProvenance": {
+        "verified": 213,
+        "remaining": 290
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "limitations": [
+    "Full audit remains incomplete:61articles await70wording decisions;275identity and290date/provenance checks remain, including20explicit provenance questions.",
+    "44archived source capture pairs remain pending. Capture status does not settle pending publication-date questions.",
+    "Archived publisher logos or linked images may be missing; originals were preserved without DOM, CSS or text rewriting. PDFs are browser prints of the original page, not publisher-issued PDFs.",
+    "Search Console indexing, Google-selected canonical and field performance are not certified."
+  ]
+}
