@@ -1,0 +1,100 @@
+{
+  "verifiedAt": "2026-12-13T09:14:55.733415+00:00",
+  "articles": [
+    {
+      "slug": "2024-07-27-kota-niye-supreme-court-er-ray",
+      "mainDate": "2024-07-27",
+      "paragraphs": 8,
+      "allParagraphsVerified": true,
+      "canonicalAndMainSchemaDateVerified": true,
+      "ownerMetadataAndEditionNoticeVerified": true
+    },
+    {
+      "slug": "2023-08-04-chapano-takay-mulyosphiti",
+      "mainDate": "2023-07-31",
+      "paragraphs": 9,
+      "allParagraphsVerified": true,
+      "canonicalAndMainSchemaDateVerified": true,
+      "ownerMetadataAndEditionNoticeVerified": true
+    }
+  ],
+  "search": [
+    {
+      "query": "কোটা নিয়ে সুপ্রিম কোর্টের রায়",
+      "year": "2024",
+      "apiScope": "query/year only; publication dropdown verified separately in actual browser",
+      "found": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "query": "কোটা নিয়ে সুপ্রিম কোর্টের রায়",
+      "year": "2023",
+      "apiScope": "query/year only; publication dropdown verified separately in actual browser",
+      "found": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "query": "ছাপানো টাকায় মূল্যস্ফীতি",
+      "year": "2023",
+      "apiScope": "query/year only; publication dropdown verified separately in actual browser",
+      "found": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "query": "ছাপানো টাকায় মূল্যস্ফীতি",
+      "year": "2024",
+      "apiScope": "query/year only; publication dropdown verified separately in actual browser",
+      "found": false,
+      "expected": false,
+      "passed": true
+    }
+  ],
+  "all502StoredBodiesUnchanged": true,
+  "catalogVersionAndManifestVerified": true,
+  "preservedLibraryFilesAndReferenceBackupHashesVerified": 13,
+  "sourceCopiesNotMisrepresentedAsOriginalNewspaperPDFs": true,
+  "pendingElectionIntake": "pending-recovered-column-179.json",
+  "browserPublicationChecks": {
+    "results": [
+      {
+        "mode": "normal",
+        "publication": "সংবাদ",
+        "year": "2023",
+        "query": "ছাপানো টাকায় মূল্যস্ফীতি",
+        "found": 1,
+        "date": "৩১ জুলাই ২০২৩",
+        "passed": true
+      },
+      {
+        "mode": "normal",
+        "publication": "দৈনিক বাংলা",
+        "year": "2023",
+        "query": "ছাপানো টাকায় মূল্যস্ফীতি",
+        "found": 0,
+        "passed": true
+      },
+      {
+        "mode": "fallback",
+        "publication": "সংবাদ",
+        "year": "2023",
+        "query": "ছাপানো টাকায় মূল্যস্ফীতি",
+        "found": 1,
+        "date": "৩১ জুলাই ২০২৩",
+        "passed": true
+      },
+      {
+        "mode": "fallback",
+        "publication": "দৈনিক বাংলা",
+        "year": "2023",
+        "query": "ছাপানো টাকায় মূল্যস্ফীতি",
+        "found": 0,
+        "passed": true
+      }
+    ],
+    "scope": "Actual browser publication dropdown with normal API and forced503versioned-shard fallback. Publication filters select the primary edition."
+  },
+  "verificationCorrection": "Initial verifier assumed publication was an API parameter. Inspection confirms query/year API contract and client publication filter; four actual browser dropdown cases passed in normal and forced503fallback modes. No website change required."
+}

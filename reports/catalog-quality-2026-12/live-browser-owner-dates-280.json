@@ -1,0 +1,39 @@
+{
+  "results": [
+    {
+      "mode": "normal",
+      "publication": "সংবাদ",
+      "year": "2023",
+      "query": "ছাপানো টাকায় মূল্যস্ফীতি",
+      "found": 1,
+      "date": "৩১ জুলাই ২০২৩",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "publication": "দৈনিক বাংলা",
+      "year": "2023",
+      "query": "ছাপানো টাকায় মূল্যস্ফীতি",
+      "found": 0,
+      "passed": true
+    },
+    {
+      "mode": "fallback",
+      "publication": "সংবাদ",
+      "year": "2023",
+      "query": "ছাপানো টাকায় মূল্যস্ফীতি",
+      "found": 1,
+      "date": "৩১ জুলাই ২০২৩",
+      "passed": true
+    },
+    {
+      "mode": "fallback",
+      "publication": "দৈনিক বাংলা",
+      "year": "2023",
+      "query": "ছাপানো টাকায় মূল্যস্ফীতি",
+      "found": 0,
+      "passed": true
+    }
+  ],
+  "scope": "Actual browser publication dropdown with normal API and forced503versioned-shard fallback. Publication filters select the primary edition."
+}

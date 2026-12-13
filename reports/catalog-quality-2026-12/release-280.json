@@ -1,0 +1,222 @@
+{
+  "version": 280,
+  "verifiedAt": "2026-12-13T09:15:51.434271+00:00",
+  "sourceCommit": "69c17b78ffa37d846ae74f37b59280a43569104a",
+  "githubCommit": "88da27db4c03cfcffbd74dccec7ef3dc50502486",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_8ec55ead823c8191a38bb6c7f22d050d",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000d7a881f5b0e3a388b4d71979",
+    "content_hash": "sha256:fe77a23500031453ec50331763e011cb772b675bcdb0477ccd994ac5e00b15d8",
+    "size_bytes": 177920000,
+    "file_count": 1343
+  },
+  "deployment": {
+    "id": "appgdep_6b1e61425d68819187ed256afce4c147",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_8ec55ead823c8191a38bb6c7f22d050d",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T09:11:51.793940+00:00"
+  },
+  "localGzipSha256": "eee38519c1dd3f41f7f0b4258b9db14e2a4c444aca4a749af62de50f109db310",
+  "localGzipBytes": 129414610,
+  "tests": {
+    "passed": 87,
+    "failed": 0
+  },
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49091136320,
+    "headSha": "88da27db4c03cfcffbd74dccec7ef3dc50502486",
+    "status": "completed"
+  },
+  "ownerDecisions": [
+    {
+      "number": 118,
+      "slug": "2024-07-27-kota-niye-supreme-court-er-ray",
+      "onlineDate": "2024-07-27",
+      "printedDate": "2024-07-28",
+      "checkpoint": "owner-date-confirmation-177.json",
+      "onlineDayUnchanged": true
+    },
+    {
+      "number": 149,
+      "slug": "2023-08-04-chapano-takay-mulyosphiti",
+      "primaryPublication": "সংবাদ",
+      "onlineDate": "2023-07-31",
+      "secondaryPublication": "দৈনিক বাংলা",
+      "secondaryOnlineDate": "2023-08-01",
+      "secondaryOriginalUrl": "https://www.dainikbangla.com.bd/opinion/27680/1690862305",
+      "checkpoint": "owner-edition-confirmation-178.json",
+      "old4AugustDateRetainedInFrozenHistory": true,
+      "stableArchiveUrlRetained": true
+    }
+  ],
+  "liveVerification": {
+    "verifiedAt": "2026-12-13T09:14:55.733415+00:00",
+    "articles": [
+      {
+        "slug": "2024-07-27-kota-niye-supreme-court-er-ray",
+        "mainDate": "2024-07-27",
+        "paragraphs": 8,
+        "allParagraphsVerified": true,
+        "canonicalAndMainSchemaDateVerified": true,
+        "ownerMetadataAndEditionNoticeVerified": true
+      },
+      {
+        "slug": "2023-08-04-chapano-takay-mulyosphiti",
+        "mainDate": "2023-07-31",
+        "paragraphs": 9,
+        "allParagraphsVerified": true,
+        "canonicalAndMainSchemaDateVerified": true,
+        "ownerMetadataAndEditionNoticeVerified": true
+      }
+    ],
+    "search": [
+      {
+        "query": "কোটা নিয়ে সুপ্রিম কোর্টের রায়",
+        "year": "2024",
+        "apiScope": "query/year only; publication dropdown verified separately in actual browser",
+        "found": true,
+        "expected": true,
+        "passed": true
+      },
+      {
+        "query": "কোটা নিয়ে সুপ্রিম কোর্টের রায়",
+        "year": "2023",
+        "apiScope": "query/year only; publication dropdown verified separately in actual browser",
+        "found": false,
+        "expected": false,
+        "passed": true
+      },
+      {
+        "query": "ছাপানো টাকায় মূল্যস্ফীতি",
+        "year": "2023",
+        "apiScope": "query/year only; publication dropdown verified separately in actual browser",
+        "found": true,
+        "expected": true,
+        "passed": true
+      },
+      {
+        "query": "ছাপানো টাকায় মূল্যস্ফীতি",
+        "year": "2024",
+        "apiScope": "query/year only; publication dropdown verified separately in actual browser",
+        "found": false,
+        "expected": false,
+        "passed": true
+      }
+    ],
+    "all502StoredBodiesUnchanged": true,
+    "catalogVersionAndManifestVerified": true,
+    "preservedLibraryFilesAndReferenceBackupHashesVerified": 13,
+    "sourceCopiesNotMisrepresentedAsOriginalNewspaperPDFs": true,
+    "pendingElectionIntake": "pending-recovered-column-179.json",
+    "browserPublicationChecks": {
+      "results": [
+        {
+          "mode": "normal",
+          "publication": "সংবাদ",
+          "year": "2023",
+          "query": "ছাপানো টাকায় মূল্যস্ফীতি",
+          "found": 1,
+          "date": "৩১ জুলাই ২০২৩",
+          "passed": true
+        },
+        {
+          "mode": "normal",
+          "publication": "দৈনিক বাংলা",
+          "year": "2023",
+          "query": "ছাপানো টাকায় মূল্যস্ফীতি",
+          "found": 0,
+          "passed": true
+        },
+        {
+          "mode": "fallback",
+          "publication": "সংবাদ",
+          "year": "2023",
+          "query": "ছাপানো টাকায় মূল্যস্ফীতি",
+          "found": 1,
+          "date": "৩১ জুলাই ২০২৩",
+          "passed": true
+        },
+        {
+          "mode": "fallback",
+          "publication": "দৈনিক বাংলা",
+          "year": "2023",
+          "query": "ছাপানো টাকায় মূল্যস্ফীতি",
+          "found": 0,
+          "passed": true
+        }
+      ],
+      "scope": "Actual browser publication dropdown with normal API and forced503versioned-shard fallback. Publication filters select the primary edition."
+    },
+    "verificationCorrection": "Initial verifier assumed publication was an API parameter. Inspection confirms query/year API contract and client publication filter; four actual browser dropdown cases passed in normal and forced503fallback modes. No website change required."
+  },
+  "seo": {
+    "checkpoint": "live-checkpoint-280.json",
+    "articles": 502,
+    "technicalFailures": 0
+  },
+  "institutionalPreservation": {
+    "checkpoint": "parliament-library-preservation-177.json",
+    "pdfs": 4,
+    "renderedPages": 9,
+    "repositoryAndReferenceBackupHashesVerified": 13,
+    "type": "Library-prepared typeset copies made with MicrosoftPrinttoPDF. Not native newspaper-issued PDFs or publisher-webpage screenshots.",
+    "failed2022Pdf": "HTTP404; not counted as captured."
+  },
+  "pendingIntake": {
+    "checkpoint": "pending-recovered-column-179.json",
+    "title": "দ্বাদশ জাতীয় সংসদ নির্বাচনের একরারনামা",
+    "ownerConfirmedOnlineDate": "2024-01-21",
+    "status": "awaiting-checked-transcription-and-intake",
+    "completionGate": "ledger.intakeCandidates must have no pending entries before overall complete can be true."
+  },
+  "scopeNotes": [
+    "No article prose or spelling edits in this release; all502stored body arrays unchanged,500unrelated final records unchanged.",
+    "PrimaryURLforSangbadinflationedition remains unknown; DainikBanglaURLkept in publicationhistory and visible linkedrepublication. No sourceURLinvented.",
+    "Publication filtering belongs to the browser archive interface; API accepts query/year. Initial out-of-contract assertion replaced with fouractualbrowserpublicationcases, not a weaker publication requirement.",
+    "Browser fallback503 was simulated and removed after verification. Existing blocked edge-injected inline scripts did not prevent the tested firstparty interactions; CSP not weakened.",
+    "No claim of fullsource/date completion, WCAGcompliance, fieldCoreWebVitals orSearchConsoleindexing."
+  ],
+  "goalProgress": {
+    "articles": 502,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 2,
+    "totalLedgerRecords": 503,
+    "consolidated": 1,
+    "freshlyProofread": 429,
+    "corrected": 376,
+    "reviewedParagraphs": 4483,
+    "remaining": 73,
+    "tracks": {
+      "identity": {
+        "verified": 215,
+        "remaining": 287
+      },
+      "datesAndProvenance": {
+        "verified": 200,
+        "remaining": 302
+      },
+      "sourceAvailability": {
+        "verified": 502,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 502,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 1,
+    "complete": false
+  }
+}
