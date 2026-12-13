@@ -1,0 +1,67 @@
+{
+  "version": 299,
+  "verifiedAt": "2026-12-13T16:58:30.045082+00:00",
+  "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
+  "githubCommit": "c43476f39cee8dc6515509791ccb40ac126999ec",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_52a3fb1e62e08191ac40db0ac0d477e2",
+  "deployment": {
+    "id": "appgdep_6b1ece4c16008191ad18b05e104ee2db",
+    "status": "succeeded",
+    "updatedAt": "2026-12-13T16:56:58.824380+00:00"
+  },
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000510081f5bc199521565d68d7",
+    "content_hash": "sha256:4e534d6b7e95113fca7bd0b98ad876654063b0b2b54d5f2c7a27716d08cc377f",
+    "size_bytes": 178227200,
+    "file_count": 1345
+  },
+  "formattingEvidence": "series-title-formatting-302.json",
+  "liveSeriesEvidence": "live-series-titles-302.json",
+  "series": 8,
+  "instalments": 17,
+  "allOtherArticleFieldsUnchanged": true,
+  "liveSeriesQueriesPassed": 34,
+  "affectedYearShardsVerified": [
+    "2017",
+    "2018",
+    "2019"
+  ],
+  "fullLiveSeo": {
+    "articles": 503,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "fullLiveBodiesAndSourceRows": {
+    "articles": 503,
+    "fullBodiesMatched": 503,
+    "confirmedWrongLinksOmitted": 28,
+    "archivedLinksPreserved": 71,
+    "staleWarnings": 0
+  },
+  "tests": {
+    "passed": 107,
+    "failed": 0,
+    "renderedCanonicalRoutes": 508
+  },
+  "preservation": {
+    "canonicalAssetsVerified": 664,
+    "assetBytesUnchanged": true,
+    "onlyCurrentCatalogTitleFieldsUpdated": 2
+  },
+  "githubValidation": {
+    "databaseId": 49136884586,
+    "headSha": "c43476f39cee8dc6515509791ccb40ac126999ec",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "liveSmoke": {
+    "all503RoutesAndImagesPassed": true,
+    "headersSearchFeedAndPrivateDenialPassed": true,
+    "catalogRevision": "295d5018f689c68750d94793945d6effdb8a7020e6ee6cbc6aacc58680ce527d"
+  },
+  "scope": "Owner-requested instalment formatting only; shared final title layer supplies Bengali parenthesized numerals to current and future explicit suffixes. Historical publisher titles and capture assets retained.",
+  "fullOriginalAuditComplete": false
+}
