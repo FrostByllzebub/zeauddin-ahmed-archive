@@ -1,0 +1,199 @@
+{
+  "checkedAt": "2026-12-13T07:30:20.207139+00:00",
+  "scope": "Targeted substring concordance over all501canonical article body paragraphs; contextual disposition only, not a new full paragraph-by-paragraph completion.",
+  "searchTerms": [
+    "বানিজ্য",
+    "প্রতিযোগীতা",
+    "ব্যাক্তি",
+    "স্বাক্ষ্য",
+    "স্বাক্ষী",
+    "ব্যাবহার",
+    "আত্ন",
+    "উচ্ছসিত",
+    "স্বতঃস্ফুর্ত",
+    "পুরষ্কার",
+    "আকাংখা",
+    "উর্ধ্ব",
+    "সম্মানীত",
+    "নিরব",
+    "দুরাবস্থা",
+    "সাচ্ছন্দ্য",
+    "পূণর্বাসন",
+    "পুণর্বাসন",
+    "মুহুর্ত",
+    "স্মরণীয়"
+  ],
+  "candidateCount": 19,
+  "counts": {
+    "স্মরণীয়": 8,
+    "নিরব": 11
+  },
+  "candidates": [
+    {
+      "slug": "2025-10-09-jatishongher-odhibeshone-shorbochcho-sat-jon-uposthit-thakte-paren-tahole-eto-lotbohor-keno",
+      "field": "body.0.paragraphs.7",
+      "candidate": "স্মরণীয়",
+      "context": "িটিতে ছিল দুই নেত্রীর একই সময় ঘোমটা টানার অবিস্মরণীয় দৃশ্য। দেশে এসেই খালেদা জিয়াকে বিষয়টি অবহিত করার সঙ্গে সঙ্গে মহিউদ্",
+      "disposition": "retain-valid-word",
+      "reason": "Dictionary-attested স্মরণীয়."
+    },
+    {
+      "slug": "2025-08-14-ashonno-jatiyo-nirbachone-jor-jar-mulluk-tar-nitir-oboshan-hok",
+      "field": "body.0.paragraphs.0",
+      "candidate": "স্মরণীয়",
+      "context": "বে এমন অবাধ, সুষ্ঠু ও নিরপেক্ষ যা জাতির কাছে স্মরণীয় হয়ে থাকবে। নির্বাচন নিয়ে তিনি আরও বলেছেন, মানুষের ন্যায়বিচার, সমতা",
+      "disposition": "retain-valid-word",
+      "reason": "Dictionary-attested স্মরণীয়."
+    },
+    {
+      "slug": "2024-10-12-manush-mulyosfiti-theke-rokkha-pabe-kivabe",
+      "field": "body.0.paragraphs.5",
+      "candidate": "স্মরণীয়",
+      "context": "তে ঘুষ ও দুর্নীতির যে চিত্র আঁকা হয়েছে তা অবিস্মরণীয় এবং চিরকালের। চিরকালের বলেই আওয়ামী লীগের মাঠ ছাড়ার সঙ্গে সঙ্গে বিএ",
+      "disposition": "retain-valid-word",
+      "reason": "Dictionary-attested স্মরণীয়."
+    },
+    {
+      "slug": "2024-06-20-okutobhoy-kutnaitik-mahiuddin-ahmad",
+      "field": "body.0.paragraphs.6",
+      "candidate": "স্মরণীয়",
+      "context": "ারির ৮ তারিখ মহিউদ্দিনের জীবনে একটি ঐতিহাসিক স্মরণীয় দিন; ওই দিনে তিনি পাকিস্তান কারাগার থেকে মুক্তি পাওয়া জাতির জনক বঙ্",
+      "disposition": "retain-valid-word",
+      "reason": "Dictionary-attested স্মরণীয়."
+    },
+    {
+      "slug": "2023-01-23-bharateo-bhirte-pareni-ursa-major",
+      "field": "body.0.paragraphs.3",
+      "candidate": "নিরব",
+      "context": "েল সম্পদ; শ্রীলঙ্কা, মালদ্বীপ, বাংলাদেশে চীন নিরবচ্ছিন্নভাবে বিনিয়োগ করে যাচ্ছে। এই সকল দেশের সরকারের সাথেও চীনের গভীর স",
+      "disposition": "retain-valid-word",
+      "reason": "Substring নিরব is inside dictionary-attested নিরবচ্ছিন্ন/নিরবচ্ছিন্নভাবে."
+    },
+    {
+      "slug": "2023-01-23-bharateo-bhirte-pareni-ursa-major",
+      "field": "body.0.paragraphs.6",
+      "candidate": "নিরব",
+      "context": "কাণ্ড হয়েছে, ক্রসফায়ারে লোক মারা গেছে এবং তা নিরবচ্ছিন্নভাবে চলেছে। এই সকল হত্যাকাণ্ডের বিরুদ্ধে কয়েক হাজার যুক্তি থাকলে",
+      "disposition": "retain-valid-word",
+      "reason": "Substring নিরব is inside dictionary-attested নিরবচ্ছিন্ন/নিরবচ্ছিন্নভাবে."
+    },
+    {
+      "slug": "2022-08-04-bangladeshe-bideshi-biniyog",
+      "field": "body.0.paragraphs.6",
+      "candidate": "নিরব",
+      "context": "তে পর্যাপ্ত সঞ্চালন লাইন সংস্থাপন করা না হলে নিরবচ্ছিন্ন বিদ্যুৎ সরবরাহ নিশ্চিত করা সম্ভব হবে না। এছাড়াও আমলাতান্ত্রিক ",
+      "disposition": "retain-valid-word",
+      "reason": "Substring নিরব is inside dictionary-attested নিরবচ্ছিন্ন/নিরবচ্ছিন্নভাবে."
+    },
+    {
+      "slug": "2022-07-21-loadshedding-niye-shorgol",
+      "field": "body.0.paragraphs.7",
+      "candidate": "নিরব",
+      "context": "অক্ষুণ্ণ রাখার স্বার্থে কলকারখানায় বিদ্যুতের নিরবচ্ছিন্ন সরবরাহ নিশ্চিত করতে হবে। অন্যদিকে অর্থনৈতিক কর্মকাণ্ড ব্যাহত কর",
+      "disposition": "retain-valid-word",
+      "reason": "Substring নিরব is inside dictionary-attested নিরবচ্ছিন্ন/নিরবচ্ছিন্নভাবে."
+    },
+    {
+      "slug": "2022-02-24-gaser-dam-briddhir-prostab",
+      "field": "body.0.paragraphs.7",
+      "candidate": "নিরব",
+      "context": "ি তেল এবং গ্যাসের দাম বাড়বেই। শিল্পকারখানায় নিরবচ্ছিন্ন গ্যাস সরবরাহ করতে হলে বিদেশ থেকে অধিক পরিমাণে গ্যাস আমদানি করতে",
+      "disposition": "retain-valid-word",
+      "reason": "Substring নিরব is inside dictionary-attested নিরবচ্ছিন্ন/নিরবচ্ছিন্নভাবে."
+    },
+    {
+      "slug": "2022-01-06-manobotar-majhi-milon-khan",
+      "field": "body.0.paragraphs.0",
+      "candidate": "নিরব",
+      "context": "ায় ৩০০ যাত্রীকে নদী পারাপারে তার ট্রলার দিয়ে নিরবচ্ছিন্নভাবে বিনে পয়সায় সহায়তা করেছেন। এলাকার লোকজনও তীরে ওঠা দগ্ধ, হাত-",
+      "disposition": "retain-valid-word",
+      "reason": "Substring নিরব is inside dictionary-attested নিরবচ্ছিন্ন/নিরবচ্ছিন্নভাবে."
+    },
+    {
+      "slug": "2021-08-29-chhatr-chhatrider-mansik-abstha",
+      "field": "body.0.paragraphs.6",
+      "candidate": "নিরব",
+      "context": "্যাপটপ, কম্পিউটার, টেলিভিশন ইত্যাদি ডিভাইস ও নিরবচ্ছিন্ন ইন্টারনেট সংযোগ না থাকায় ৬৮% শিক্ষার্থীর কাছে সেই সেবা পৌঁছায়",
+      "disposition": "retain-valid-word",
+      "reason": "Substring নিরব is inside dictionary-attested নিরবচ্ছিন্ন/নিরবচ্ছিন্নভাবে."
+    },
+    {
+      "slug": "2020-12-13-murti-bnam-bhaskry",
+      "field": "body.0.paragraphs.3",
+      "candidate": "স্মরণীয়",
+      "context": " হিরোদের ভাস্কর্য নির্মাণ করা হয়ে থাকে তাদের স্মরণীয় করে রাখার জন্য, পূজা করার জন্য নয়। এই বিবেচনায় প্রায় সবগুলো মুসলিম-",
+      "disposition": "retain-valid-word",
+      "reason": "Dictionary-attested স্মরণীয়."
+    },
+    {
+      "slug": "2020-08-30-manush-banche-manusher-jny",
+      "field": "body.0.paragraphs.5",
+      "candidate": "স্মরণীয়",
+      "context": "াচ্ছেন। তাদের এই মানবিকতা ও মহানুভবতা অবশ্যই স্মরণীয় হয়ে থাকবে। করোনাভাইরাসের কারণে আফ্রিকার বাসিন্দারা গোত্রীয় বিভেদ ভ",
+      "disposition": "retain-valid-word",
+      "reason": "Dictionary-attested স্মরণীয়."
+    },
+    {
+      "slug": "2020-07-12-takay-bagher-dudh-mele",
+      "field": "body.0.paragraphs.3",
+      "candidate": "নিরব",
+      "context": "কা থাকলে সমাজে মাতব্বর হওয়া যায়, রাস্তা-ঘাটে নিরবচ্ছিন্ন সালাম পাওয়া যায়। পরকালের এত লোভ-লালসা থাকা সত্ত্বেও মানুষ ইহকাল",
+      "disposition": "retain-valid-word",
+      "reason": "Substring নিরব is inside dictionary-attested নিরবচ্ছিন্ন/নিরবচ্ছিন্নভাবে."
+    },
+    {
+      "slug": "2020-02-23-bhaskr-rashar-mujibbrsh",
+      "field": "body.0.paragraphs.1",
+      "candidate": "স্মরণীয়",
+      "context": "মুজিববর্ষ বাঙালি জাতির জন্য একটি অবিস্মরণীয় বছর। বাংলাদেশ সৃষ্টি করে বঙ্গবন্ধু প্রমাণ করে দিয়েছেন যে, শোষণমুক্ত",
+      "disposition": "retain-valid-word",
+      "reason": "Dictionary-attested স্মরণীয়."
+    },
+    {
+      "slug": "2019-11-17-duhkh-prkash-o-bktby-prtyahar",
+      "field": "body.0.paragraphs.12",
+      "candidate": "স্মরণীয়",
+      "context": "গুলিতে মরেছে বলেই তো নূর হোসেন আজ জাতির কাছে স্মরণীয়, বরণীয়; তিনি তো রাঙ্গা সাহেবের প্রতিযোগী নন যে তাকে ঈর্ষা করতে হবে,",
+      "disposition": "retain-valid-word",
+      "reason": "Dictionary-attested স্মরণীয়."
+    },
+    {
+      "slug": "2018-01-01-bidyu-sbhytar-mapkathi",
+      "field": "body.0.paragraphs.7",
+      "candidate": "নিরব",
+      "context": "লতা এবং জ্বালানি গ্যাস সংকটের কারণে অনেক সময় নিরবচ্ছিন্ন বিদ্যুৎ সরবরাহ করা সম্ভব হয় না বলে মাঝে মাঝে লোডশেডিংও এখনও হচ্",
+      "disposition": "retain-valid-word",
+      "reason": "Substring নিরব is inside dictionary-attested নিরবচ্ছিন্ন/নিরবচ্ছিন্নভাবে."
+    },
+    {
+      "slug": "2018-01-01-medhar-chakuri",
+      "field": "body.0.paragraphs.9",
+      "candidate": "নিরব",
+      "context": "ই বিশেষ শ্রেণির উত্তরসূরিরা মেধার জোরে এতদিন নিরবচ্ছিন্নভাবে চাকুরী পেয়েছেন। সুবিধাভোগী এই শ্রেণির বংশধরেরাও সামাজিক, রা",
+      "disposition": "retain-valid-word",
+      "reason": "Substring নিরব is inside dictionary-attested নিরবচ্ছিন্ন/নিরবচ্ছিন্নভাবে."
+    },
+    {
+      "slug": "2017-07-19-dasanudas-o-grihkrmi",
+      "field": "body.0.paragraphs.10",
+      "candidate": "নিরব",
+      "context": "নিবেশিকবাদের উদ্ভব; অন্যদিকে কাঁচামাল সংগ্রহ নিরবচ্ছিন্ন রাখার অভিপ্রায়েও পুঁজিপতি বেনিয়াদের ভূখণ্ড দখল করা ও দখলে রাখ",
+      "disposition": "retain-valid-word",
+      "reason": "Substring নিরব is inside dictionary-attested নিরবচ্ছিন্ন/নিরবচ্ছিন্নভাবে."
+    }
+  ],
+  "dictionaryEvidence": [
+    {
+      "word": "নিরবচ্ছিন্ন",
+      "url": "https://accessibledictionary.gov.bd/bengali-to-english/?q=%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%AC%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A8",
+      "finding": "Continuous/uninterrupted; নিরবচ্ছিন্নভাবে continuously."
+    },
+    {
+      "word": "স্মরণীয়",
+      "url": "https://accessibledictionary.gov.bd/bengali-to-english/?q=%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A6%B0%E0%A6%A3%E0%A7%80%E0%A7%9F",
+      "finding": "Memorable; to be remembered."
+    }
+  ],
+  "changes": [],
+  "reviewCountUnchanged": true
+}
