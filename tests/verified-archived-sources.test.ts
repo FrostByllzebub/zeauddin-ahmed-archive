@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {createHash} from 'node:crypto';
 import {articles, catalogSourceRecords} from '../lib/articles';
 import {applyCatalogCleanup} from '../lib/catalog-cleanup';
 import {applyCatalogProvenance} from '../lib/catalog-provenance';
@@ -26,6 +27,7 @@ test('verified replay links preserve every field except source URLs and preserve
     const evidence = (report.articles ?? [report]).find((r: {slug: string}) => r.slug === entry.slug);
     assert.equal(evidence.archivedUrl, entry.evidence.archivedUrl);
     assert.equal(evidence.htmlSha256 ?? evidence.archivedHtmlSha256, entry.evidence.htmlSha256);
+    if (evidence.htmlEvidence) assert.equal(createHash('sha256').update(fs.readFileSync(evidence.htmlEvidence)).digest('hex'), entry.evidence.htmlSha256, 'Raw publisher evidence bytes changed');
   }
 });
 
