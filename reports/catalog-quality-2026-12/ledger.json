@@ -10170,13 +10170,33 @@
           "Index corroborates publication day but does not establish online versus printed day.",
           "Original publisher full-text URL not exposed."
         ],
-        "owner": "archive editorial maintainer"
+        "owner": "archive editorial maintainer",
+        "fullTextFollowup": "institutional-source-verification-204.json",
+        "ownerDateConfirmation": "owner-date-confirmation-205.json"
       },
       "sourceAvailabilityEvidence": {
-        "checkedAt": "2026-12-11T10:21:36.898833+00:00",
-        "url": "https://library.parliament.gov.bd/e-clipping-single-archive.show/2025",
-        "outcome": "Parliament index available via direct HTTP; web extraction tool error. Matching index row verified, original article URL not available.",
-        "scope": "Index record, not full publisher article."
+        "checkedAt": "2026-12-13T10:33:26.966393+00:00",
+        "checkpoint": "institutional-source-verification-204.json",
+        "url": "https://library.parliament.gov.bd:8081/news_file/53d94081bce895d4348e4a16778aab70fd75c803c509d1b2eec5e7203c55af6c.pdf",
+        "outcome": "Institutional PDFavailable and2assets preserved with matching reference backups; primary publisher webpageURLunknown.",
+        "scope": "Library-prepared newspaper-branded copy, not originalpublisherwebpagecapture."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-13T10:33:26.966393+00:00",
+        "checkpoint": "institutional-source-verification-204.json",
+        "scope": "Full visual corresponding text/byline/title verified in preserved newspaper-branded institutional copy; stronger than the prior index-only evidence. Original publisher URL unknown."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-13T10:33:26.966393+00:00",
+        "checkpoint": "owner-date-confirmation-205.json",
+        "onlineDate": "2025-02-09",
+        "printedDate": null,
+        "scope": "Online day explicitly owner-confirmed; library header corroborates calendar day but alone does not distinguish editions."
+      },
+      "preservationEvidence": {
+        "checkedAt": "2026-12-13T10:33:26.966393+00:00",
+        "checkpoint": "institutional-source-verification-204.json",
+        "allAssetHashesPassed": true
       }
     },
     {
@@ -14764,9 +14784,42 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "fde15c27ba10c1cb3ab887f39bd2c41a085b9266bb0bc943587d6e9fa3e49a0f"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "f83ec29fefa0eae3134c1005b4d52cd47c49ccd8afe66aba42cfb01742a788c1"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "96872c34f3e0a79d15a4391d10fe77a57d6f0bc8eac9245e71fa3a5d97270164"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "1efb5055f5a6b977e7bf5a1c95234a7d4c275888d42bbcadb0ffa351598f86cc"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "8d91e5f260bb132330a46f71e11f102bf03720ae1ef0c2897b7f7c60cdd5e2a4"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "539b48781a5f0ff62861e7aac56fddc5b1fba2446a0e9bcd3d113d560b9a106c"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "8e6d4ebd585c0c2325ad2d16433b15cc574dc0bc76ecfdef5bb3373448ec24fe"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "c08360dd1faafa1382b1cd8a227e1551c1f89b873a960e8d198008aa88e368ca"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.3",
@@ -14774,11 +14827,16 @@
           "after": "ব্যবসা ইত্যাদি খাতে প্রাপ্ত বেনিফিট",
           "occurrences": 1,
           "reason": "Restore missing locative ending before প্রাপ্ত."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "নির্বাচনী ইশতেহারে দিয়ে দুর্নীতি",
+          "after": "নির্বাচনী ইশতেহারে দুর্নীতি",
+          "occurrences": 1,
+          "reason": "Explicit owner confirmation: দিয়ে বাদ দিন; বাকিটা রাখুন"
         }
       ],
-      "unresolved": [
-        "Paragraph 6 নির্বাচনী ইশতেহারে দিয়ে দুর্নীতি রোধে...: removing দিয়ে or changing ইশতেহারে to ইশতেহার are alternatives; ask before deciding."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-284.json",
         "sourceCommit": "5b40c81643971c8ec3336f36c7cfe78b65294272",
@@ -14786,16 +14844,31 @@
         "verifiedAt": "2026-12-13T10:22:03.264981+00:00",
         "scope": "All503live canonical article title/description/canonical/social/schema/sitemap checks passed; zero technical failures. Smoke503routes/images/document security/search/feed/private endpoint denial passed. Does not establish primary publisher identity/date, Search Console indexing or field performance."
       },
-      "partialReviewEvidence": {
-        "reviewedAt": "2026-12-11T11:44:35.746409+00:00",
-        "paragraphsRead": 8,
-        "titleAndCaptionReviewed": true,
-        "notes": "Read all eight paragraphs. Corrected one missing locative ending only. Preserved all numerical values, names, quotations and legal/accounting assertions. Ambiguous ইশতেহারে দিয়ে left pending owner."
-      },
       "sourceAvailabilityEvidence": {
         "outcome": "Fresh targeted publisher/author/হলফনামা and exact-title fragment searches did not recover a matching publisher page. Catalog originalUrl empty.",
         "scope": "Availability search only; primary identity/date remain pending.",
         "checkedAt": "2026-12-11T11:50:24.944165+00:00"
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T10:39:01.047585+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "7e78650bdb1be71fc92a22670c72d6a12909fdde3889932730ac739402d870d0",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "checkpoint": "owner-confirmed-review-208.json",
+        "notes": [
+          "Fresh complete read of all main paragraphs, title, caption and headings in bounded outputs. Owner wording answer applied;160also corrects2উল্লিখিতand1corroborated same-person দাশ. Preserve religious transliterations/quotations, dictionary-attested গরীব, other names, historical/political/religious assertions and numbers."
+        ]
+      },
+      "ownerConfirmationEvidence": {
+        "checkpoint": "owner-editorial-followup-207.json",
+        "answer": "দিয়ে বাদ দিন; বাকিটা রাখুন",
+        "confirmedAt": "2026-12-13T10:39:01.047585+00:00"
       }
     },
     {
@@ -15249,25 +15322,62 @@
       "identity": "verified",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
-      "changes": [],
-      "unresolved": [
-        "Paragraph 2 আওয়ামী সূক্ষ্ম: owner asked whether missing লীগ should be restored; publisher also omits the word."
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "71e90cbfe1f98efd35570ff0fe7aac75f5240935ed963dc7d6aba465c9d19afb"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "37482f8bdc96fa1c5a79e7186185a98311eae4aeec025f460a64a0feeccbd28d"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "52eb93f6b1f986f92971cb7f9068df5d2a377a3335ef2378d1a8d45b01bbbe91"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "bc4e60c7beb4cd314c1f2a421f32e946a923dc6e4adc74b2671b20b519fcbd90"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "d27f724e151988d461aee533ee796aa363a0105bc24888a63f7d026903dddf19"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "b40e8dd839c3451b7b51cd02708bdcb49be46c4828b7da6fc6fa56cdaa2b0109"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "b3c4e41c37548cccd4a1f40e705e34607e60d0fdb447f284045f81c71e66c59f"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "71101b905b38643451de2f6bf2bfe0faf2b0bcff773a513c9abb413bfadfd8c3"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "0d4288df81c548045068a3e8297dc9f86336a0f824e20bcfc21b5b0a3835d4c9"
+        }
       ],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "আওয়ামী সূক্ষ্ম কারচুপির অভিযোগ",
+          "after": "আওয়ামী লীগ সূক্ষ্ম কারচুপির অভিযোগ",
+          "occurrences": 1,
+          "reason": "Explicit owner confirmation: লীগ যোগ করুন"
+        }
+      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-284.json",
         "sourceCommit": "5b40c81643971c8ec3336f36c7cfe78b65294272",
         "version": 284,
         "verifiedAt": "2026-12-13T10:22:03.264981+00:00",
         "scope": "All503live canonical article title/description/canonical/social/schema/sitemap checks passed; zero technical failures. Smoke503routes/images/document security/search/feed/private endpoint denial passed. Does not establish primary publisher identity/date, Search Console indexing or field performance."
-      },
-      "partialReviewEvidence": {
-        "reviewedAt": "2026-12-11T12:03:52.080134+00:00",
-        "paragraphsRead": 9,
-        "titleAndCaptionReviewed": true,
-        "notes": "Read all nine Bengali paragraphs, title and caption. No new unambiguous spelling/punctuation corrections. Preserve যুক্তি করে and all historical/political/numerical claims. Missing party-name word pending. English translation not copyedited or appended."
       },
       "identityEvidence": {
         "checkedAt": "2026-12-11T12:03:52.080134+00:00",
@@ -15303,6 +15413,27 @@
             "scope": "English title/author/date and complete rendered translation inspected for identity context; translation not copyedited."
           }
         ]
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T10:39:01.047585+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "cc5242c88fbb05b5516742abf9a30fb69602e908fc3d7048e92bbc4cea466214",
+        "captionSha256": "837f0be132f772f289376261cd84535281c2c9a7e0664429c6f64b0d47bb93cf",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "checkpoint": "owner-confirmed-review-208.json",
+        "notes": [
+          "Fresh complete read of all main paragraphs, title, caption and headings in bounded outputs. Owner wording answer applied;160also corrects2উল্লিখিতand1corroborated same-person দাশ. Preserve religious transliterations/quotations, dictionary-attested গরীব, other names, historical/political/religious assertions and numbers."
+        ]
+      },
+      "ownerConfirmationEvidence": {
+        "checkpoint": "owner-editorial-followup-207.json",
+        "answer": "লীগ যোগ করুন",
+        "confirmedAt": "2026-12-13T10:39:01.047585+00:00"
       }
     },
     {
@@ -17959,9 +18090,38 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "19b0ff3df545f9c6ba482dc46918f7c3272cc941aa53fee3f477f466f2ec602e"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "0fbc6e7ca503aa11e8d8c05e4deb5fb1c2319fb4754347738cb043b127c4a140"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "fb774fd189f05c23845fb0f7ca88bbaf7ce427e0ea4ff13e9ba9d33d9f1a9345"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "3b3c422c50776d7ae58f83e510b9db4835c41d357883832876f3945a8f8963c8"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "2c32bc7316e9f3c955bf152405babd49c81157b3f58bb1d90f71a504559159db"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "35193bac743a9819aff0d652910e1754967b2166bd7e69c8419cee1ada8ba210"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "10387402e3f25e9eb1b64d0eebe6df9f37bdc4776a6df90e65b548c667ab0429"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.2",
@@ -17990,23 +18150,36 @@
           "after": "এতৎসত্ত্বেও",
           "occurrences": 1,
           "reason": "Correct Sanskrit sandhi consonant spelling."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "আর্থিক বিচারে সামর্থ্য তাদের জন্য",
+          "after": "আর্থিক বিচারে সামর্থ্যবান তাদের জন্য",
+          "occurrences": 1,
+          "reason": "Explicit owner confirmation: সামর্থ্যবান ব্যবহার করুন"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "উল্লেখিত",
+          "after": "উল্লিখিত",
+          "occurrences": 2,
+          "reason": "Correct Sanskrit past-participle spelling; government dictionary evidence in spelling-references-209.json."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "কিশোর কুমার দাস মুসলমান নন",
+          "after": "কিশোর কুমার দাশ মুসলমান নন",
+          "occurrences": 1,
+          "reason": "Corroborated same-person surname spelling দাশ in named founder/organization interviews; preserve full assertion and existing correct names. References in spelling-references-209.json."
         }
       ],
-      "unresolved": [
-        "Paragraph 0 আর্থিক বিচারে সামর্থ্য: asked whether সামর্থ্যবান or সামর্থ্য আছে intended; preserve until confirmed."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-284.json",
         "sourceCommit": "5b40c81643971c8ec3336f36c7cfe78b65294272",
         "version": 284,
         "verifiedAt": "2026-12-13T10:22:03.264981+00:00",
         "scope": "All503live canonical article title/description/canonical/social/schema/sitemap checks passed; zero technical failures. Smoke503routes/images/document security/search/feed/private endpoint denial passed. Does not establish primary publisher identity/date, Search Console indexing or field performance."
-      },
-      "partialReviewEvidence": {
-        "reviewedAt": "2026-12-11T12:44:53.419184+00:00",
-        "paragraphsRead": 7,
-        "titleAndCaptionReviewed": true,
-        "notes": "Read all seven paragraphs title caption and headings in bounded sections. Corrected vowel abbreviation punctuation adjective ending and sandhi spelling only. Preserved religious argument quotations older religious transliterations personal names including দাস দাশ variants institutional names allegations statistics and accepted variants. Missing intended opening word pending."
       },
       "sourceAvailabilityEvidence": {
         "checkedAt": "2026-12-11T12:44:53.419202+00:00",
@@ -18019,7 +18192,28 @@
           "url": "https://bengaligrammar.com/কিছু-শব্দের-অশুদ্ধ-শুদ্ধ/",
           "finding": "Spelling reference distinguishes এতদ্সত্ত্বেও from corrected এতৎসত্ত্বেও; preserve meaning."
         }
-      ]
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T10:39:01.047585+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "16498665f88b4cc16d37dcdaadfcfed64f08b10988b88a89f7eb29060a29d28f",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "checkpoint": "owner-confirmed-review-208.json",
+        "notes": [
+          "Fresh complete read of all main paragraphs, title, caption and headings in bounded outputs. Owner wording answer applied;160also corrects2উল্লিখিতand1corroborated same-person দাশ. Preserve religious transliterations/quotations, dictionary-attested গরীব, other names, historical/political/religious assertions and numbers."
+        ]
+      },
+      "ownerConfirmationEvidence": {
+        "checkpoint": "owner-editorial-followup-207.json",
+        "answer": "সামর্থ্যবান ব্যবহার করুন",
+        "confirmedAt": "2026-12-13T10:39:01.047585+00:00"
+      }
     },
     {
       "number": 161,

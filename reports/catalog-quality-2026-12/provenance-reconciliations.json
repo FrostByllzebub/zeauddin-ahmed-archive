@@ -2269,6 +2269,29 @@
         },
         "reviewedAt": "2026-12-13T09:05:18.236837+00:00"
       }
+    },
+    "2025-02-09-proshongo-shongbidhan-shongskar-comission-er-shuparish": {
+      "before": {
+        "authorNote": "Bangladesh Parliament Library’s ২০২৫ e-clipping index lists this title under জিয়াউদ্দীন আহমেদ, সংবাদ, dated ০৯ February ২০২৫: https://library.parliament.gov.bd/e-clipping-single-archive.show/2025. The index corroborates the catalog title, author, publication, and date but does not expose the original Sangbad article URL; originalUrl remains empty.",
+        "publishedAt": "2025-02-09",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "A Sangbad-branded institutional PDF was recovered from Parliament Library and all corresponding text/byline checked against the catalog. The unchanged institutional PDF and exact page rendering are preserved with hash-verified reference backups; this is a library-prepared Word copy, not a native newspaper-issued PDF or original publisher webpage screenshot. The owner explicitly confirmed9February2025as the online publication date on2026-12-13. Printed edition date and original Sangbad online URL remain unknown. Evidence: institutional-source-verification-204.json and owner-date-confirmation-205.json."
+      },
+      "evidence": {
+        "checkedAt": "2026-12-13T10:33:26.966393+00:00",
+        "checkpoint": "institutional-source-verification-204.json",
+        "ownerDateConfirmation": "owner-date-confirmation-205.json",
+        "source": {
+          "url": "https://library.parliament.gov.bd:8081/news_file/53d94081bce895d4348e4a16778aab70fd75c803c509d1b2eec5e7203c55af6c.pdf",
+          "checkpoint": "institutional-source-verification-204.json",
+          "publisherDateLabel": "০৯-০২-২৫",
+          "scope": "Institutional date label only; online day separately owner-confirmed. No precise publisher timestamp inferred."
+        }
+      }
     }
   }
 }

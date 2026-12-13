@@ -1877,6 +1877,13 @@
       "after": "ব্যবসা ইত্যাদি খাতে প্রাপ্ত বেনিফিট",
       "occurrences": 1,
       "reason": "Restore missing locative ending before প্রাপ্ত."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "নির্বাচনী ইশতেহারে দিয়ে দুর্নীতি",
+      "after": "নির্বাচনী ইশতেহারে দুর্নীতি",
+      "occurrences": 1,
+      "reason": "Explicit owner confirmation: দিয়ে বাদ দিন; বাকিটা রাখুন"
     }
   ],
   "2023-12-16-transgender-o-shomajer-drishtibhongi": [
@@ -2645,6 +2652,27 @@
       "after": "এতৎসত্ত্বেও",
       "occurrences": 1,
       "reason": "Correct Sanskrit sandhi consonant spelling."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "আর্থিক বিচারে সামর্থ্য তাদের জন্য",
+      "after": "আর্থিক বিচারে সামর্থ্যবান তাদের জন্য",
+      "occurrences": 1,
+      "reason": "Explicit owner confirmation: সামর্থ্যবান ব্যবহার করুন"
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "উল্লেখিত",
+      "after": "উল্লিখিত",
+      "occurrences": 2,
+      "reason": "Correct Sanskrit past-participle spelling; government dictionary evidence in spelling-references-209.json."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "কিশোর কুমার দাস মুসলমান নন",
+      "after": "কিশোর কুমার দাশ মুসলমান নন",
+      "occurrences": 1,
+      "reason": "Corroborated same-person surname spelling দাশ in named founder/organization interviews; preserve full assertion and existing correct names. References in spelling-references-209.json."
     }
   ],
   "2023-04-29-sampratik-ognikand-durghotona-na-durbhisondhi": [
@@ -12824,6 +12852,15 @@
       "after": "তার জন্য সময় সংকুচিত হয়ে ওঠে",
       "occurrences": 1,
       "reason": "Explicit owner confirmation: সময় যোগ করুন; exact phrase guard preserves all other wording."
+    }
+  ],
+  "2023-10-02-juktorashtrer-visa-nitir-proyog-porjalochona": [
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "আওয়ামী সূক্ষ্ম কারচুপির অভিযোগ",
+      "after": "আওয়ামী লীগ সূক্ষ্ম কারচুপির অভিযোগ",
+      "occurrences": 1,
+      "reason": "Explicit owner confirmation: লীগ যোগ করুন"
     }
   ]
 }

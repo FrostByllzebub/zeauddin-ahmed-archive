@@ -1,0 +1,72 @@
+{
+  "reviewedAt": "2026-12-13T10:39:01.047585+00:00",
+  "scope": "Fresh full24paragraph/title/caption review;3explicit owner wording confirmations plus2spelling occurrences and1corroborated same-person surname correction in160. No factual,date or numeric changes.",
+  "articles": [
+    {
+      "number": 135,
+      "slug": "2024-01-06-mnda-arthnitih-smpdshali-votprarthi",
+      "title": "মন্দা অর্থনীতি: সম্পদশালী ভোটপ্রার্থী",
+      "url": "https://zeauddinahmed.com/articles/2024-01-06-mnda-arthnitih-smpdshali-votprarthi",
+      "paragraphsRead": 8,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "নির্বাচনী ইশতেহারে দিয়ে দুর্নীতি",
+          "after": "নির্বাচনী ইশতেহারে দুর্নীতি",
+          "occurrences": 1,
+          "reason": "Explicit owner confirmation: দিয়ে বাদ দিন; বাকিটা রাখুন"
+        }
+      ],
+      "ownerAnswer": "দিয়ে বাদ দিন; বাকিটা রাখুন"
+    },
+    {
+      "number": 141,
+      "slug": "2023-10-02-juktorashtrer-visa-nitir-proyog-porjalochona",
+      "title": "যুক্তরাষ্ট্রের ভিসা নীতির প্রয়োগ পর্যালোচনা",
+      "url": "https://zeauddinahmed.com/articles/2023-10-02-juktorashtrer-visa-nitir-proyog-porjalochona",
+      "paragraphsRead": 9,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "আওয়ামী সূক্ষ্ম কারচুপির অভিযোগ",
+          "after": "আওয়ামী লীগ সূক্ষ্ম কারচুপির অভিযোগ",
+          "occurrences": 1,
+          "reason": "Explicit owner confirmation: লীগ যোগ করুন"
+        }
+      ],
+      "ownerAnswer": "লীগ যোগ করুন"
+    },
+    {
+      "number": 160,
+      "slug": "2023-05-06-bidyanonder-jakat-fand",
+      "title": "বিদ্যানন্দের যাকাত ফান্ড",
+      "url": "https://zeauddinahmed.com/articles/2023-05-06-bidyanonder-jakat-fand",
+      "paragraphsRead": 7,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "আর্থিক বিচারে সামর্থ্য তাদের জন্য",
+          "after": "আর্থিক বিচারে সামর্থ্যবান তাদের জন্য",
+          "occurrences": 1,
+          "reason": "Explicit owner confirmation: সামর্থ্যবান ব্যবহার করুন"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "উল্লেখিত",
+          "after": "উল্লিখিত",
+          "occurrences": 2,
+          "reason": "Correct Sanskrit past-participle spelling; government dictionary evidence in spelling-references-209.json."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "কিশোর কুমার দাস মুসলমান নন",
+          "after": "কিশোর কুমার দাশ মুসলমান নন",
+          "occurrences": 1,
+          "reason": "Corroborated same-person surname spelling দাশ in named founder/organization interviews; preserve full assertion and existing correct names. References in spelling-references-209.json."
+        }
+      ],
+      "ownerAnswer": "সামর্থ্যবান ব্যবহার করুন"
+    }
+  ],
+  "publicationStatus": "Prepared; final publication/live verification pending."
+}

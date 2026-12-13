@@ -7,6 +7,7 @@ import { applyCatalogCopyEdits } from "./catalog-copy-edits";
 import { applyCatalogProvenance } from "./catalog-provenance";
 import { applyRecoveredPublisherSource } from "./recovered-publisher-sources";
 import { applyVerifiedArchivedSource } from "./verified-archived-sources";
+import { applyVerifiedLibrarySource } from "./verified-library-sources";
 import { applyRecoveredPublicationDate } from "./recovered-publication-dates";
 import { consolidatedArticles } from "./consolidated-articles";
 import { applyCatalogCleanup } from "./catalog-cleanup";
@@ -4827,4 +4828,4 @@ export function getArticle(slug: string) {
   return articles.find((article) => article.slug === slug);
 }
 
-export const articles: ArchiveArticle[] = catalogSourceRecords.filter(article=>!consolidatedArticles[article.slug]).map(applyCatalogCleanup).map(applyCatalogProvenance).map(applyRecoveredPublisherSource).map(applyVerifiedArchivedSource).map(applyRecoveredPublicationDate);
+export const articles: ArchiveArticle[] = catalogSourceRecords.filter(article=>!consolidatedArticles[article.slug]).map(applyCatalogCleanup).map(applyCatalogProvenance).map(applyRecoveredPublisherSource).map(applyVerifiedArchivedSource).map(applyVerifiedLibrarySource).map(applyRecoveredPublicationDate);
