@@ -1,0 +1,66 @@
+{
+  "version": 300,
+  "verifiedAt": "2026-12-13T17:10:43.798704+00:00",
+  "sourceCommit": "438585e82569d7f81d1fc959be01e7a56c15492b",
+  "githubCommit": "ca0a14e50dba7bf58b4ffed51f76c192f01cde03",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_0241d3fa000c81919894f5ef2dd1d28f",
+  "deployment": {
+    "id": "appgdep_6b1ed131130c8191b43ef802d9f21fef",
+    "status": "succeeded",
+    "updatedAt": "2026-12-13T17:09:18.879984+00:00"
+  },
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_000000007ae481f5bba79a5a94185b3a",
+    "content_hash": "sha256:f587434de9ec2d42a0361d08e4a4bec946e2c50f3a27ecd983d3abd676023945",
+    "size_bytes": 178227200,
+    "file_count": 1345
+  },
+  "nameAndPrizeEvidence": "owner-name-prize-confirmation-303.json",
+  "exactChangeValidation": "owner-name-validation-303.json",
+  "liveNameEvidence": "live-owner-name-303.json",
+  "fullLiveSeo": {
+    "articles": 503,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "liveBodyAndSourceRows": {
+    "articles": 503,
+    "fullBodiesMatched": 503,
+    "confirmedWrongLinksOmitted": 28,
+    "archivedLinksPreserved": 71,
+    "staleWarnings": 0
+  },
+  "tests": {
+    "passed": 107,
+    "failed": 0,
+    "renderedCanonicalRoutes": 508
+  },
+  "preservation": {
+    "canonicalAssetsVerified": 664,
+    "assetsUnchanged": true
+  },
+  "githubValidation": {
+    "databaseId": 49138219889,
+    "headSha": "ca0a14e50dba7bf58b4ffed51f76c192f01cde03",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "liveSmoke": {
+    "all503ArticleRoutesAndImagesPassed": true,
+    "headersSearchFeedAndPrivateDenialPassed": true,
+    "catalogRevision": "5847261eb3e044ab11ed532460de31c20aeb1ccdf470e4f2e3555a65175362b9"
+  },
+  "scope": "One column receives exact owner-approved lawyer name in2occurrences. Prize reference verified against matching contemporary event reporting; article157unchanged. All titles, dates, URLs,17series titles and other article fields unchanged.",
+  "remaining": {
+    "wordingArticles": 51,
+    "wordingDecisions": 60,
+    "provenanceQuestions": 20,
+    "identityChecks": 275,
+    "dateChecks": 290
+  },
+  "seoEvidenceScope": "Fresh full503live audit passed. Prior per-row299SEO pointers retained because all SEO identity metadata fields remain unchanged; current full evidence is live-owner-name-seo-303.json.",
+  "fullOriginalAuditComplete": false
+}
