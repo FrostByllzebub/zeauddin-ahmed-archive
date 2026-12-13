@@ -3,16 +3,16 @@
   "catalogArticles": 503,
   "articlesWithoutOriginalUrl": 276,
   "knownPrimarySourceUrls": 227,
-  "checkedSourceUrls": 183,
+  "checkedSourceUrls": 193,
   "inventoriedPrimarySourceUrls": 227,
   "summary": {
-    "captured": 149,
+    "captured": 159,
     "article_not_visible": 34,
     "blocked": 0,
-    "pending_capture": 44,
+    "pending_capture": 34,
     "additionalPublicationsCaptured": 1
   },
-  "reconciledAt": "2026-12-13T14:44:46.435926+00:00",
+  "reconciledAt": "2026-12-13T14:59:58.779442+00:00",
   "captureDescription": "Source-faithful screenshots and visual PDFs of publisher pages. Article-region capture excludes unrelated infinite feeds where necessary. Not publisher-issued PDFs. Original URLs are retained even when unavailable.",
   "scope": "Canonical primary source outcomes plus separately retained verified additional publications. Pending capture is not captured or unavailable. catalogIdentity records current article metadata; historical capture fields and unchanged assets remain preserved.",
   "previousManifest": {
@@ -8795,10 +8795,8 @@
       "slug": "2022-12-03-americar-moddhoborti-nirbachon",
       "url": "https://sangbad.net.bd/opinion/post-editorial/82220/",
       "resolvedUrl": "https://web.archive.org/web/20230201085437/https://sangbad.net.bd/opinion/post-editorial/82220/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:55:24.614Z",
       "title": "আমেরিকার মধ্যবর্তী নির্বাচন",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8808,16 +8806,42 @@
         "onlineDate": "2022-12-03",
         "publishedDateLabel": "৩ ডিসেম্বর ২০২২",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2022-12-03-americar-moddhoborti-nirbachon/source-20261213.pdf",
+      "screenshot": "preservation/originals/2022-12-03-americar-moddhoborti-nirbachon/source-20261213.png",
+      "rawHtml": "preservation/originals/2022-12-03-americar-moddhoborti-nirbachon/source-20261213.html",
+      "provenance": "preservation/originals/2022-12-03-americar-moddhoborti-nirbachon/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2022-12-03-americar-moddhoborti-nirbachon/source-20261213.pdf",
+          "bytes": 194666,
+          "sha256": "8d1d094d65ece73bd59a81512ac11651104351c4ba6215238ba8aca3e803d0bc"
+        },
+        {
+          "path": "preservation/originals/2022-12-03-americar-moddhoborti-nirbachon/source-20261213.png",
+          "bytes": 1188551,
+          "sha256": "b2b3f9026ba9e9bf815df5c991dda1ae956360767cd24e2bc371121c86def2f4"
+        },
+        {
+          "path": "preservation/originals/2022-12-03-americar-moddhoborti-nirbachon/source-20261213.html",
+          "bytes": 138187,
+          "sha256": "13753915a8ae7110daf5416cd57c95f550cecbf213b1f877b6cefba0b921a683"
+        },
+        {
+          "path": "preservation/originals/2022-12-03-americar-moddhoborti-nirbachon/provenance-20261213.json",
+          "bytes": 4569,
+          "sha256": "5f77564a23a2ee389b8f4ebf5be6c97a32caf3c34748cc29b1ad84903206aeab"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-282.json"
     },
     {
       "slug": "2021-06-06-israile-bhrmn-nishedhajna",
       "url": "https://print.thesangbad.net/opinion/post-editorial/%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A7%87%2B%E0%A6%AD%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%A3%2B%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A7%87%E0%A6%A7%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE-97801/",
       "resolvedUrl": "https://web.archive.org/web/20210731114948/https://print.thesangbad.net/opinion/post-editorial/%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A7%87%2B%E0%A6%AD%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%A3%2B%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A7%87%E0%A6%A7%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE-97801/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:55:38.147Z",
       "title": "ইসরাইলে ভ্রমণ নিষেধাজ্ঞা",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8827,16 +8851,42 @@
         "onlineDate": "2021-06-06",
         "publishedDateLabel": "৬ জুন ২০২১",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2021-06-06-israile-bhrmn-nishedhajna/source-20261213.pdf",
+      "screenshot": "preservation/originals/2021-06-06-israile-bhrmn-nishedhajna/source-20261213.png",
+      "rawHtml": "preservation/originals/2021-06-06-israile-bhrmn-nishedhajna/source-20261213.html",
+      "provenance": "preservation/originals/2021-06-06-israile-bhrmn-nishedhajna/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2021-06-06-israile-bhrmn-nishedhajna/source-20261213.pdf",
+          "bytes": 183169,
+          "sha256": "f8864b76d1f3ec0ab431d67585da5a26c916d57e3456c3841dff8d70226ee2dd"
+        },
+        {
+          "path": "preservation/originals/2021-06-06-israile-bhrmn-nishedhajna/source-20261213.png",
+          "bytes": 1409597,
+          "sha256": "b6c3040944f0ce4ff8451c973e9f8f9a3fcafc946b04641e7c25bf7848eb31da"
+        },
+        {
+          "path": "preservation/originals/2021-06-06-israile-bhrmn-nishedhajna/source-20261213.html",
+          "bytes": 37068,
+          "sha256": "683daafa60121f763b02d9ec76fe7b3264866aebe102d4ffb6d738fee36e97d3"
+        },
+        {
+          "path": "preservation/originals/2021-06-06-israile-bhrmn-nishedhajna/provenance-20261213.json",
+          "bytes": 5538,
+          "sha256": "a64ee085b3a3b72191f3e8a00b47e60915b113e1693e4cd8883a80af50d0cb21"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-282.json"
     },
     {
       "slug": "2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat",
       "url": "http://thesangbad.net/opinion/post-editorial/25519/",
       "resolvedUrl": "https://web.archive.org/web/20210226182126/http://thesangbad.net/opinion/post-editorial/25519/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:55:54.640Z",
       "title": "ক্যাপিটল হিলে হামলা: মার্কিন গণতন্ত্রের সংকট",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8846,16 +8896,42 @@
         "onlineDate": "2021-01-16",
         "publishedDateLabel": "১৬ জানুয়ারি ২০২১",
         "printedDate": "2021-01-17"
-      }
+      },
+      "pdf": "preservation/originals/2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat/source-20261213.pdf",
+      "screenshot": "preservation/originals/2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat/source-20261213.png",
+      "rawHtml": "preservation/originals/2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat/source-20261213.html",
+      "provenance": "preservation/originals/2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat/source-20261213.pdf",
+          "bytes": 156809,
+          "sha256": "75e7d5ab4631e8a38f98d3a820f0f9e02e5a907864a079ca97e09be40d609d10"
+        },
+        {
+          "path": "preservation/originals/2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat/source-20261213.png",
+          "bytes": 544597,
+          "sha256": "f97702490832cd4d10ea79c38a69d0f839e5a707040c02413326cc024575aa0b"
+        },
+        {
+          "path": "preservation/originals/2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat/source-20261213.html",
+          "bytes": 41421,
+          "sha256": "7c1dbaf41654492de1ba302edfbbc1ba0f2787595ef84158a06b3b77f6a4678b"
+        },
+        {
+          "path": "preservation/originals/2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat/provenance-20261213.json",
+          "bytes": 4803,
+          "sha256": "6c192af4dd87cad9cec7c142f7951c8c8e2d70528032c5791c7a4b345a59d9ce"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-282.json"
     },
     {
       "slug": "2020-11-22-armeniya-ajarbaijaner-yuddh",
       "url": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%86%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0%2B%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7-87030/",
       "resolvedUrl": "https://web.archive.org/web/20201129155731/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%86%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0%2B%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7-87030/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:56:02.771Z",
       "title": "আর্মেনিয়া-আজারবাইজানের যুদ্ধ",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8865,16 +8941,42 @@
         "onlineDate": "2020-11-22",
         "publishedDateLabel": "২২ নভেম্বর ২০২০",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2020-11-22-armeniya-ajarbaijaner-yuddh/source-20261213.pdf",
+      "screenshot": "preservation/originals/2020-11-22-armeniya-ajarbaijaner-yuddh/source-20261213.png",
+      "rawHtml": "preservation/originals/2020-11-22-armeniya-ajarbaijaner-yuddh/source-20261213.html",
+      "provenance": "preservation/originals/2020-11-22-armeniya-ajarbaijaner-yuddh/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2020-11-22-armeniya-ajarbaijaner-yuddh/source-20261213.pdf",
+          "bytes": 415055,
+          "sha256": "8a8d6b5acc9e8d164a1a0e86a4d305144c2a57e0549ed3d614ce450942987d35"
+        },
+        {
+          "path": "preservation/originals/2020-11-22-armeniya-ajarbaijaner-yuddh/source-20261213.png",
+          "bytes": 1223143,
+          "sha256": "0de99283d12913e1275fd9489f45eafef6fb75c3f632facd54b204100b59375f"
+        },
+        {
+          "path": "preservation/originals/2020-11-22-armeniya-ajarbaijaner-yuddh/source-20261213.html",
+          "bytes": 38677,
+          "sha256": "33b58aa6cc4e4372172457ace940338f23edd68dcf5afef73121e4a3d60d5b24"
+        },
+        {
+          "path": "preservation/originals/2020-11-22-armeniya-ajarbaijaner-yuddh/provenance-20261213.json",
+          "bytes": 5626,
+          "sha256": "760213fe479210be932ccb3d56e89c711ceaf250c12cc00d95094e0c0f3cfc16"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-282.json"
     },
     {
       "slug": "2020-10-18-rshid-haydar-tini-ekjni",
       "url": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%B0%E0%A6%B6%E0%A7%80%E0%A6%A6%2B%E0%A6%B9%E0%A6%BE%E0%A7%9F%E0%A6%A6%E0%A6%BE%E0%A6%B0%E2%80%98%E0%A6%A4%E0%A6%BF%E0%A6%A8%E0%A6%BF%2B%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8%E0%A6%87%E2%80%99-84638/",
       "resolvedUrl": "https://web.archive.org/web/20201030012856/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%B0%E0%A6%B6%E0%A7%80%E0%A6%A6%2B%E0%A6%B9%E0%A6%BE%E0%A7%9F%E0%A6%A6%E0%A6%BE%E0%A6%B0%E2%80%98%E0%A6%A4%E0%A6%BF%E0%A6%A8%E0%A6%BF%2B%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8%E0%A6%87%E2%80%99-84638/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:56:21.610Z",
       "title": "রশীদ হায়দার—‘তিনি, একজনই’",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8884,16 +8986,42 @@
         "onlineDate": "2020-10-18",
         "publishedDateLabel": "১৮ অক্টোবর ২০২০",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2020-10-18-rshid-haydar-tini-ekjni/source-20261213.pdf",
+      "screenshot": "preservation/originals/2020-10-18-rshid-haydar-tini-ekjni/source-20261213.png",
+      "rawHtml": "preservation/originals/2020-10-18-rshid-haydar-tini-ekjni/source-20261213.html",
+      "provenance": "preservation/originals/2020-10-18-rshid-haydar-tini-ekjni/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2020-10-18-rshid-haydar-tini-ekjni/source-20261213.pdf",
+          "bytes": 510008,
+          "sha256": "0d37f10f9763f1857191cc12044d4139c4ad2113d96c30c8a09ea35b02571148"
+        },
+        {
+          "path": "preservation/originals/2020-10-18-rshid-haydar-tini-ekjni/source-20261213.png",
+          "bytes": 1430246,
+          "sha256": "2fde97cd4083f6c3d18bd17702c9c284340a65a7cf7ca807e4cfc845c35a1d1b"
+        },
+        {
+          "path": "preservation/originals/2020-10-18-rshid-haydar-tini-ekjni/source-20261213.html",
+          "bytes": 42047,
+          "sha256": "cab7b04947a57dcb271007386ccb5e8da84910905ef3f2b1906e910fd00af19b"
+        },
+        {
+          "path": "preservation/originals/2020-10-18-rshid-haydar-tini-ekjni/provenance-20261213.json",
+          "bytes": 5535,
+          "sha256": "9b004a981862e57702835d535222112a0dcf1bf159f0760675cba0da5581fd4b"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-282.json"
     },
     {
       "slug": "2020-09-27-khichudi-niye-matm",
       "url": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%96%E0%A6%BF%E0%A6%9A%E0%A7%81%E0%A7%9C%E0%A6%BF%2B%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87%2B%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%AE%2B-83215/",
       "resolvedUrl": "https://web.archive.org/web/20210120002621/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%96%E0%A6%BF%E0%A6%9A%E0%A7%81%E0%A7%9C%E0%A6%BF%2B%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87%2B%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%AE%2B-83215/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:57:11.284Z",
       "title": "খিচুড়ি নিয়ে মাতম",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8903,16 +9031,42 @@
         "onlineDate": "2020-09-27",
         "publishedDateLabel": "২৭ সেপ্টেম্বর ২০২০",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2020-09-27-khichudi-niye-matm/source-20261213.pdf",
+      "screenshot": "preservation/originals/2020-09-27-khichudi-niye-matm/source-20261213.png",
+      "rawHtml": "preservation/originals/2020-09-27-khichudi-niye-matm/source-20261213.html",
+      "provenance": "preservation/originals/2020-09-27-khichudi-niye-matm/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2020-09-27-khichudi-niye-matm/source-20261213.pdf",
+          "bytes": 505447,
+          "sha256": "d559299e900ab4fd61705aa60bd28ff29b71e8de7658a5c35ccfe849423c2e8b"
+        },
+        {
+          "path": "preservation/originals/2020-09-27-khichudi-niye-matm/source-20261213.png",
+          "bytes": 1010730,
+          "sha256": "237303994c9eb838a9e96bfc2692e7064650fe90623e593eae2a8b6389f13441"
+        },
+        {
+          "path": "preservation/originals/2020-09-27-khichudi-niye-matm/source-20261213.html",
+          "bytes": 32123,
+          "sha256": "3b2f9c0c895c57381b9936c4fd2b4a0bfab8cbf42b19f9b02636137a55b88e81"
+        },
+        {
+          "path": "preservation/originals/2020-09-27-khichudi-niye-matm/provenance-20261213.json",
+          "bytes": 5008,
+          "sha256": "e6e2dd08f12b09540f0bf1d6e0b261465a83cc73656eea612ac6b173f71d8c0a"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-282.json"
     },
     {
       "slug": "2020-07-26-kronar-bhyaksin",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0+%E0%A6%AD%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%B8%E0%A6%BF%E0%A6%A8-79707/",
       "resolvedUrl": "https://web.archive.org/web/20200731190058/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0+%E0%A6%AD%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%B8%E0%A6%BF%E0%A6%A8-79707/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:57:24.028Z",
       "title": "করোনার ভ্যাকসিন",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8922,16 +9076,42 @@
         "onlineDate": "2020-07-26",
         "publishedDateLabel": "২৬ জুলাই ২০২০",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2020-07-26-kronar-bhyaksin/source-20261213.pdf",
+      "screenshot": "preservation/originals/2020-07-26-kronar-bhyaksin/source-20261213.png",
+      "rawHtml": "preservation/originals/2020-07-26-kronar-bhyaksin/source-20261213.html",
+      "provenance": "preservation/originals/2020-07-26-kronar-bhyaksin/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2020-07-26-kronar-bhyaksin/source-20261213.pdf",
+          "bytes": 496371,
+          "sha256": "229b5aa2eb5eb55811085ad8a2d46e9a507395351e29e7e90d5ea23c3f5e1bbf"
+        },
+        {
+          "path": "preservation/originals/2020-07-26-kronar-bhyaksin/source-20261213.png",
+          "bytes": 1075681,
+          "sha256": "2a6012fb5e9a1ba7ca794fa1af772519e385da17fd1f09828dfdb9d04381c202"
+        },
+        {
+          "path": "preservation/originals/2020-07-26-kronar-bhyaksin/source-20261213.html",
+          "bytes": 33686,
+          "sha256": "fa9076b7ceda8db864f40f8018700edb3c3b3e66fd25ce1350cd734588103f16"
+        },
+        {
+          "path": "preservation/originals/2020-07-26-kronar-bhyaksin/provenance-20261213.json",
+          "bytes": 4965,
+          "sha256": "8895b42b0ff51b57165348b5c33e70d53190df6b7fb0ce54fb467d4ea97d74aa"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-282.json"
     },
     {
       "slug": "2020-06-07-ndbd-lkdaun",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%A8%E0%A7%9C%E0%A6%AC%E0%A7%9C+%E0%A6%B2%E0%A6%95%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8-77054/",
       "resolvedUrl": "https://web.archive.org/web/20200618223915/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%A8%E0%A7%9C%E0%A6%AC%E0%A7%9C+%E0%A6%B2%E0%A6%95%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8-77054/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:57:39.739Z",
       "title": "নড়বড় লকডাউন",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8941,16 +9121,42 @@
         "onlineDate": "2020-06-07",
         "publishedDateLabel": "৭ জুন ২০২০",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2020-06-07-ndbd-lkdaun/source-20261213.pdf",
+      "screenshot": "preservation/originals/2020-06-07-ndbd-lkdaun/source-20261213.png",
+      "rawHtml": "preservation/originals/2020-06-07-ndbd-lkdaun/source-20261213.html",
+      "provenance": "preservation/originals/2020-06-07-ndbd-lkdaun/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2020-06-07-ndbd-lkdaun/source-20261213.pdf",
+          "bytes": 532573,
+          "sha256": "65fd2a214beea4975daa80f47090b1632e6ce81da09fb6d4112d9bfe461af6f7"
+        },
+        {
+          "path": "preservation/originals/2020-06-07-ndbd-lkdaun/source-20261213.png",
+          "bytes": 1156572,
+          "sha256": "66fb080acf0d7904020a80122e398f2434f7b61a5e8199aba69dd93d3abad7b9"
+        },
+        {
+          "path": "preservation/originals/2020-06-07-ndbd-lkdaun/source-20261213.html",
+          "bytes": 35938,
+          "sha256": "e3372bfae3be63934f0ef77c54fed0ed6ec76c43018d4c53667a7c2c1bcd27d1"
+        },
+        {
+          "path": "preservation/originals/2020-06-07-ndbd-lkdaun/provenance-20261213.json",
+          "bytes": 4775,
+          "sha256": "73ad79ec489c77fb188c8c41bcc3c9620e9769e57af883dd9d781821bf8aa70c"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-282.json"
     },
     {
       "slug": "2020-04-26-maolana-ansarir-janaja",
       "url": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%AE%E0%A6%BE%E0%A6%93%E0%A6%B2%E0%A6%BE%E0%A6%A8%E0%A6%BE%2B%E0%A6%86%E0%A6%A8%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%B0%2B%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%BE-75377/",
       "resolvedUrl": "https://web.archive.org/web/20210415101416/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%AE%E0%A6%BE%E0%A6%93%E0%A6%B2%E0%A6%BE%E0%A6%A8%E0%A6%BE%2B%E0%A6%86%E0%A6%A8%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%B0%2B%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%BE-75377/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:57:55.424Z",
       "title": "মাওলানা আনসারীর জানাজা",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8960,16 +9166,42 @@
         "onlineDate": "2020-04-26",
         "publishedDateLabel": "২৬ এপ্রিল ২০২০",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2020-04-26-maolana-ansarir-janaja/source-20261213.pdf",
+      "screenshot": "preservation/originals/2020-04-26-maolana-ansarir-janaja/source-20261213.png",
+      "rawHtml": "preservation/originals/2020-04-26-maolana-ansarir-janaja/source-20261213.html",
+      "provenance": "preservation/originals/2020-04-26-maolana-ansarir-janaja/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2020-04-26-maolana-ansarir-janaja/source-20261213.pdf",
+          "bytes": 516679,
+          "sha256": "0992b99dda4c1a619295263e3316065e089b723a2416c33702632ee16da5c186"
+        },
+        {
+          "path": "preservation/originals/2020-04-26-maolana-ansarir-janaja/source-20261213.png",
+          "bytes": 1255283,
+          "sha256": "d9cfd54984d7a0f2187c10c48221839694e6e1bfb45b29e6cb8fd688febf25df"
+        },
+        {
+          "path": "preservation/originals/2020-04-26-maolana-ansarir-janaja/source-20261213.html",
+          "bytes": 38268,
+          "sha256": "664b231113cf8f0f4df52897b749b720c388e616de2b6d8e1d34b5eebc692d62"
+        },
+        {
+          "path": "preservation/originals/2020-04-26-maolana-ansarir-janaja/provenance-20261213.json",
+          "bytes": 5276,
+          "sha256": "b3be4c046f864223c2a046008be60ff8e687cad2beb6be6c3cb378a340602812"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-282.json"
     },
     {
       "slug": "2020-04-06-mrite-chahi-na-ami-sundr-bhubne",
       "url": "http://print.thesangbad.net/opinion/post-editorial/%E2%80%98%E0%A6%AE%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%87%2B%E0%A6%9A%E0%A6%BE%E0%A6%B9%E0%A6%BF%2B%E0%A6%A8%E0%A6%BE%2B%E0%A6%86%E0%A6%AE%E0%A6%BF%2B%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%2B%E0%A6%AD%E0%A7%81%E0%A6%AC%E0%A6%A8%E0%A7%87%E2%80%99-74539/",
       "resolvedUrl": "https://web.archive.org/web/20210415120900/http://print.thesangbad.net/opinion/post-editorial/%E2%80%98%E0%A6%AE%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%87%2B%E0%A6%9A%E0%A6%BE%E0%A6%B9%E0%A6%BF%2B%E0%A6%A8%E0%A6%BE%2B%E0%A6%86%E0%A6%AE%E0%A6%BF%2B%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%2B%E0%A6%AD%E0%A7%81%E0%A6%AC%E0%A6%A8%E0%A7%87%E2%80%99-74539/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:58:10.485Z",
       "title": "‘মরিতে চাহি না আমি সুন্দর ভুবনে’",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8979,7 +9211,35 @@
         "onlineDate": "2020-04-06",
         "publishedDateLabel": "৬ এপ্রিল ২০২০",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2020-04-06-mrite-chahi-na-ami-sundr-bhubne/source-20261213.pdf",
+      "screenshot": "preservation/originals/2020-04-06-mrite-chahi-na-ami-sundr-bhubne/source-20261213.png",
+      "rawHtml": "preservation/originals/2020-04-06-mrite-chahi-na-ami-sundr-bhubne/source-20261213.html",
+      "provenance": "preservation/originals/2020-04-06-mrite-chahi-na-ami-sundr-bhubne/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2020-04-06-mrite-chahi-na-ami-sundr-bhubne/source-20261213.pdf",
+          "bytes": 507623,
+          "sha256": "e32052843f34f01ee1edba6bee18f4e15b51e116232aa118ba73acd25a1faee8"
+        },
+        {
+          "path": "preservation/originals/2020-04-06-mrite-chahi-na-ami-sundr-bhubne/source-20261213.png",
+          "bytes": 1454848,
+          "sha256": "fdbdf61dd0e16679f52a6cb5ddf45aef4ba3b9ed08b897e5214bf6344902e634"
+        },
+        {
+          "path": "preservation/originals/2020-04-06-mrite-chahi-na-ami-sundr-bhubne/source-20261213.html",
+          "bytes": 42589,
+          "sha256": "d430c3ba9372a5bfc065c3d509e2c14626c46598d0b4e6f243d958286fb56881"
+        },
+        {
+          "path": "preservation/originals/2020-04-06-mrite-chahi-na-ami-sundr-bhubne/provenance-20261213.json",
+          "bytes": 5819,
+          "sha256": "45ba45a50a3f3a677d0d67d0e6eb4de6146d0fb8be66747c5d0fb7f903c4c051"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-282.json"
     },
     {
       "slug": "2020-02-16-jngner-opr-astha-nei",
