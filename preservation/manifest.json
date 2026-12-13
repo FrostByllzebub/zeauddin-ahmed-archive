@@ -3,16 +3,16 @@
   "catalogArticles": 503,
   "articlesWithoutOriginalUrl": 276,
   "knownPrimarySourceUrls": 227,
-  "checkedSourceUrls": 193,
+  "checkedSourceUrls": 203,
   "inventoriedPrimarySourceUrls": 227,
   "summary": {
-    "captured": 159,
+    "captured": 169,
     "article_not_visible": 34,
     "blocked": 0,
-    "pending_capture": 34,
+    "pending_capture": 24,
     "additionalPublicationsCaptured": 1
   },
-  "reconciledAt": "2026-12-13T14:59:58.779442+00:00",
+  "reconciledAt": "2026-12-13T15:12:38.365332+00:00",
   "captureDescription": "Source-faithful screenshots and visual PDFs of publisher pages. Article-region capture excludes unrelated infinite feeds where necessary. Not publisher-issued PDFs. Original URLs are retained even when unavailable.",
   "scope": "Canonical primary source outcomes plus separately retained verified additional publications. Pending capture is not captured or unavailable. catalogIdentity records current article metadata; historical capture fields and unchanged assets remain preserved.",
   "previousManifest": {
@@ -9245,10 +9245,8 @@
       "slug": "2020-02-16-jngner-opr-astha-nei",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%9C%E0%A6%A8%E0%A6%97%E0%A6%A3%E0%A7%87%E0%A6%B0+%E0%A6%93%E0%A6%AA%E0%A6%B0+%E0%A6%86%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE+%E0%A6%A8%E0%A7%87%E0%A6%87-71399/",
       "resolvedUrl": "https://web.archive.org/web/20200217010916/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%9C%E0%A6%A8%E0%A6%97%E0%A6%A3%E0%A7%87%E0%A6%B0+%E0%A6%93%E0%A6%AA%E0%A6%B0+%E0%A6%86%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE+%E0%A6%A8%E0%A7%87%E0%A6%87-71399/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:08:44.163Z",
       "title": "জনগণের ওপর আস্থা নেই",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9258,16 +9256,42 @@
         "onlineDate": "2020-02-16",
         "publishedDateLabel": "১৬ ফেব্রুয়ারি ২০২০",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2020-02-16-jngner-opr-astha-nei/source-20261213.pdf",
+      "screenshot": "preservation/originals/2020-02-16-jngner-opr-astha-nei/source-20261213.png",
+      "rawHtml": "preservation/originals/2020-02-16-jngner-opr-astha-nei/source-20261213.html",
+      "provenance": "preservation/originals/2020-02-16-jngner-opr-astha-nei/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2020-02-16-jngner-opr-astha-nei/source-20261213.pdf",
+          "bytes": 410329,
+          "sha256": "ea34971fffa86aed60a5fdcf3abd624454b29e498dd74ae07e996ad59e989ce9"
+        },
+        {
+          "path": "preservation/originals/2020-02-16-jngner-opr-astha-nei/source-20261213.png",
+          "bytes": 1268182,
+          "sha256": "76d7cc5b43c421a3fb4163c9473bad3726e3a63da75931cfc6bdd41d8dc4793b"
+        },
+        {
+          "path": "preservation/originals/2020-02-16-jngner-opr-astha-nei/source-20261213.html",
+          "bytes": 38989,
+          "sha256": "a44eaeab32c7653bf19e03cc946149b15b7065ef546bfb68b4375c8803fb4788"
+        },
+        {
+          "path": "preservation/originals/2020-02-16-jngner-opr-astha-nei/provenance-20261213.json",
+          "bytes": 5468,
+          "sha256": "284466871b2fd6078998b20bb61f6a2b3915574187ba49f04a091153f74340c2"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-284.json"
     },
     {
       "slug": "2020-01-19-jj-miya-mane-sajano-natk",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%9C%E0%A6%9C%20%E0%A6%AE%E0%A6%BF%E0%A7%9F%E0%A6%BE%E2%80%99%20%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%87%20%E2%80%98%E0%A6%B8%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A6%95%E2%80%99-69499",
       "resolvedUrl": "https://web.archive.org/web/20200524152803/http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%9C%E0%A6%9C%20%E0%A6%AE%E0%A6%BF%E0%A7%9F%E0%A6%BE%E2%80%99%20%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%87%20%E2%80%98%E0%A6%B8%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A6%95%E2%80%99-69499",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:09:00.909Z",
       "title": "‘জজ মিয়া’ মানে ‘সাজানো-নাটক’",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9277,16 +9301,42 @@
         "onlineDate": "2020-01-19",
         "publishedDateLabel": "১৯ জানুয়ারি ২০২০",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2020-01-19-jj-miya-mane-sajano-natk/source-20261213.pdf",
+      "screenshot": "preservation/originals/2020-01-19-jj-miya-mane-sajano-natk/source-20261213.png",
+      "rawHtml": "preservation/originals/2020-01-19-jj-miya-mane-sajano-natk/source-20261213.html",
+      "provenance": "preservation/originals/2020-01-19-jj-miya-mane-sajano-natk/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2020-01-19-jj-miya-mane-sajano-natk/source-20261213.pdf",
+          "bytes": 376547,
+          "sha256": "5ae390507b7e2e95d38555d43f994e8f8258ca6c2c52126ba740078fb5390198"
+        },
+        {
+          "path": "preservation/originals/2020-01-19-jj-miya-mane-sajano-natk/source-20261213.png",
+          "bytes": 1519366,
+          "sha256": "6f854c216aa05cacb037dd957f3a10962b9fc04e1bb1d22f6987fa4522607b33"
+        },
+        {
+          "path": "preservation/originals/2020-01-19-jj-miya-mane-sajano-natk/source-20261213.html",
+          "bytes": 45634,
+          "sha256": "02899e94374516f332c7b4d836bc06f049a8570e134aa67e2d2ed91a9ed26485"
+        },
+        {
+          "path": "preservation/originals/2020-01-19-jj-miya-mane-sajano-natk/provenance-20261213.json",
+          "bytes": 5698,
+          "sha256": "f68827069918ae228dddda3d5ed51679deb07de2c27df885c7e92e66b154f9b5"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-284.json"
     },
     {
       "slug": "2019-09-15-asam-kamrup-kamakhya-2",
       "url": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%AE%2B%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A7%82%E0%A6%AA%2B%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A7%A8%2B-61055/",
       "resolvedUrl": "https://web.archive.org/web/20200920103703/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%AE%2B%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A7%82%E0%A6%AA%2B%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A7%A8%2B-61055/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:09:13.578Z",
       "title": "আসাম কামরূপ কামাখ্যা (2)",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9296,16 +9346,42 @@
         "onlineDate": "2019-09-15",
         "publishedDateLabel": "১৫ সেপ্টেম্বর ২০১৯",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2019-09-15-asam-kamrup-kamakhya-2/source-20261213.pdf",
+      "screenshot": "preservation/originals/2019-09-15-asam-kamrup-kamakhya-2/source-20261213.png",
+      "rawHtml": "preservation/originals/2019-09-15-asam-kamrup-kamakhya-2/source-20261213.html",
+      "provenance": "preservation/originals/2019-09-15-asam-kamrup-kamakhya-2/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2019-09-15-asam-kamrup-kamakhya-2/source-20261213.pdf",
+          "bytes": 176955,
+          "sha256": "c20f9776ce9f25b10236e6d5cba5332ef43a680b44632dd7e7467d026b8388d5"
+        },
+        {
+          "path": "preservation/originals/2019-09-15-asam-kamrup-kamakhya-2/source-20261213.png",
+          "bytes": 476116,
+          "sha256": "ff1676181763c3cf8cf305107292916c24439270d1d5bb819ce56563a327a8a8"
+        },
+        {
+          "path": "preservation/originals/2019-09-15-asam-kamrup-kamakhya-2/source-20261213.html",
+          "bytes": 34789,
+          "sha256": "4744aefd04a8fbff8ac970509d8144da6c68d0db6f011f3a104d51a3c4aac4fa"
+        },
+        {
+          "path": "preservation/originals/2019-09-15-asam-kamrup-kamakhya-2/provenance-20261213.json",
+          "bytes": 5290,
+          "sha256": "2f2430206942fe3e2be3efae40f70f4e5035efb5e980c59eb719361ab11d40b1"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-284.json"
     },
     {
       "slug": "2019-07-23-srkarer-jbabdihita",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0+%E0%A6%9C%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%A6%E0%A6%BF%E0%A6%B9%E0%A6%BF%E0%A6%A4%E0%A6%BE-58644/",
       "resolvedUrl": "https://web.archive.org/web/20190814075740/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0+%E0%A6%9C%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%A6%E0%A6%BF%E0%A6%B9%E0%A6%BF%E0%A6%A4%E0%A6%BE-58644/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:09:27.478Z",
       "title": "সরকারের জবাবদিহিতা",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9315,16 +9391,42 @@
         "onlineDate": "2019-08-11",
         "publishedDateLabel": "১১ আগস্ট ২০১৯",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2019-07-23-srkarer-jbabdihita/source-20261213.pdf",
+      "screenshot": "preservation/originals/2019-07-23-srkarer-jbabdihita/source-20261213.png",
+      "rawHtml": "preservation/originals/2019-07-23-srkarer-jbabdihita/source-20261213.html",
+      "provenance": "preservation/originals/2019-07-23-srkarer-jbabdihita/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2019-07-23-srkarer-jbabdihita/source-20261213.pdf",
+          "bytes": 492593,
+          "sha256": "8ea51d4c41d3770914207c670d54562545b0283facecfd9ad218a76e3eedfc71"
+        },
+        {
+          "path": "preservation/originals/2019-07-23-srkarer-jbabdihita/source-20261213.png",
+          "bytes": 1358042,
+          "sha256": "c085fae31a6e78ada25a91c874ebc854fd9d6ae8da09bdb55e57413fab9825b9"
+        },
+        {
+          "path": "preservation/originals/2019-07-23-srkarer-jbabdihita/source-20261213.html",
+          "bytes": 41692,
+          "sha256": "7b6d11a973bf59788cdb0fd2561d5c07441ab1f2c7e6d4a02031ffda4802e199"
+        },
+        {
+          "path": "preservation/originals/2019-07-23-srkarer-jbabdihita/provenance-20261213.json",
+          "bytes": 5184,
+          "sha256": "51d94eb6ae526fb33ed71f566778a67ced9fe61b381f191c043f8ed8deda5827"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-284.json"
     },
     {
       "slug": "2019-07-07-kshmar-ayogy-brbrta",
       "url": "https://print.thesangbad.net/opinion/post-editorial/%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%BE%E0%A6%B0%2B%E0%A6%85%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF%2B%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A6%A4%E0%A6%BE-56016/",
       "resolvedUrl": "https://web.archive.org/web/20210725123450/https://print.thesangbad.net/opinion/post-editorial/%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%BE%E0%A6%B0%2B%E0%A6%85%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF%2B%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A6%A4%E0%A6%BE-56016/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:09:44.946Z",
       "title": "ক্ষমার অযোগ্য বর্বরতা",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9334,16 +9436,42 @@
         "onlineDate": "2019-07-07",
         "publishedDateLabel": "৭ জুলাই ২০১৯",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2019-07-07-kshmar-ayogy-brbrta/source-20261213.pdf",
+      "screenshot": "preservation/originals/2019-07-07-kshmar-ayogy-brbrta/source-20261213.png",
+      "rawHtml": "preservation/originals/2019-07-07-kshmar-ayogy-brbrta/source-20261213.html",
+      "provenance": "preservation/originals/2019-07-07-kshmar-ayogy-brbrta/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2019-07-07-kshmar-ayogy-brbrta/source-20261213.pdf",
+          "bytes": 173601,
+          "sha256": "f4258c2ed32a8422fdf13452df8fb32dcdc3e64740eae6182e00ec2ab893176b"
+        },
+        {
+          "path": "preservation/originals/2019-07-07-kshmar-ayogy-brbrta/source-20261213.png",
+          "bytes": 635644,
+          "sha256": "8a4d652e8e92bd3cc84c06157e0bcb60e3c7dddd7a082315b3cd790361ba76c6"
+        },
+        {
+          "path": "preservation/originals/2019-07-07-kshmar-ayogy-brbrta/source-20261213.html",
+          "bytes": 45206,
+          "sha256": "e0bc9da44d27dd7c6b3ce7655d6d2a2ff1a81732c527e6db5027cf387c3b7132"
+        },
+        {
+          "path": "preservation/originals/2019-07-07-kshmar-ayogy-brbrta/provenance-20261213.json",
+          "bytes": 5288,
+          "sha256": "85215a83eca2486abfd3950585629c1af4c7e10391eba9c5fd92fadd0f646ecf"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-284.json"
     },
     {
       "slug": "2019-06-16-shekh-hasina-nirbhrta",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B6%E0%A7%87%E0%A6%96+%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE+%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%B0%E0%A6%A4%E0%A6%BE-55031/",
       "resolvedUrl": "https://web.archive.org/web/20190617153456/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%B6%E0%A7%87%E0%A6%96+%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE+%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%B0%E0%A6%A4%E0%A6%BE-55031/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:10:25.880Z",
       "title": "শেখ হাসিনা নির্ভরতা",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9353,16 +9481,42 @@
         "onlineDate": "2019-06-16",
         "publishedDateLabel": "১৬ জুন ২০১৯",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2019-06-16-shekh-hasina-nirbhrta/source-20261213.pdf",
+      "screenshot": "preservation/originals/2019-06-16-shekh-hasina-nirbhrta/source-20261213.png",
+      "rawHtml": "preservation/originals/2019-06-16-shekh-hasina-nirbhrta/source-20261213.html",
+      "provenance": "preservation/originals/2019-06-16-shekh-hasina-nirbhrta/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2019-06-16-shekh-hasina-nirbhrta/source-20261213.pdf",
+          "bytes": 484136,
+          "sha256": "7db129db5b0abcd0e6062d91df93d29e6707b494e0bbc2cf39883fa0a3a007ea"
+        },
+        {
+          "path": "preservation/originals/2019-06-16-shekh-hasina-nirbhrta/source-20261213.png",
+          "bytes": 1209066,
+          "sha256": "20714fe8c50e8509706b2f58e361cb20be6ea328959269434dddec9d59f89d9c"
+        },
+        {
+          "path": "preservation/originals/2019-06-16-shekh-hasina-nirbhrta/source-20261213.html",
+          "bytes": 38270,
+          "sha256": "48980fab42b6375782275507aac134d58d54b106a8dce5c80c8650392fa2bcf5"
+        },
+        {
+          "path": "preservation/originals/2019-06-16-shekh-hasina-nirbhrta/provenance-20261213.json",
+          "bytes": 5283,
+          "sha256": "982e35a5abe86e2dc747c67df3b6bbd6abae3f4dfa5661ad3a95a038becdac86"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-284.json"
     },
     {
       "slug": "2019-06-09-badti-u-padner-bidmbna",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%A4%E0%A6%BF+%E0%A6%89%E0%A7%8E%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%A8%E0%A7%87%E0%A6%B0+%E0%A6%AC%E0%A6%BF%E0%A7%9C%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%A8%E0%A6%BE-54458/",
       "resolvedUrl": "https://web.archive.org/web/20190617153408/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%A4%E0%A6%BF+%E0%A6%89%E0%A7%8E%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%A8%E0%A7%87%E0%A6%B0+%E0%A6%AC%E0%A6%BF%E0%A7%9C%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%A8%E0%A6%BE-54458/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:10:42.374Z",
       "title": "বাড়তি উৎপাদনের বিড়ম্বনা",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9372,16 +9526,42 @@
         "onlineDate": "2019-06-09",
         "publishedDateLabel": "৯ জুন ২০১৯",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2019-06-09-badti-u-padner-bidmbna/source-20261213.pdf",
+      "screenshot": "preservation/originals/2019-06-09-badti-u-padner-bidmbna/source-20261213.png",
+      "rawHtml": "preservation/originals/2019-06-09-badti-u-padner-bidmbna/source-20261213.html",
+      "provenance": "preservation/originals/2019-06-09-badti-u-padner-bidmbna/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2019-06-09-badti-u-padner-bidmbna/source-20261213.pdf",
+          "bytes": 489711,
+          "sha256": "a89f72083db0a75cac4f49f487402aefb5f06ee52f62fc43619525da858ed1e2"
+        },
+        {
+          "path": "preservation/originals/2019-06-09-badti-u-padner-bidmbna/source-20261213.png",
+          "bytes": 1231554,
+          "sha256": "36ff58b52a12c02974a220275dd7d50af3d97ca63c2b2e6a1c3c2131e30264c1"
+        },
+        {
+          "path": "preservation/originals/2019-06-09-badti-u-padner-bidmbna/source-20261213.html",
+          "bytes": 37627,
+          "sha256": "2ea818ee400cd79b38e8194a9efaebc5593429b682643d7e9560a8212ab9ed72"
+        },
+        {
+          "path": "preservation/originals/2019-06-09-badti-u-padner-bidmbna/provenance-20261213.json",
+          "bytes": 5386,
+          "sha256": "8455320e7c7127dc41f3b1136fd4cc4434d33f0f21b63bceb303c372060535ce"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-284.json"
     },
     {
       "slug": "2019-05-19-koutuk-abhineta-anis-bhai",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A7%8C%E0%A6%A4%E0%A7%81%E0%A6%95+%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE+%E0%A6%86%E0%A6%A8%E0%A6%BF%E0%A6%B8+%E0%A6%AD%E0%A6%BE%E0%A6%87-53067/",
       "resolvedUrl": "https://web.archive.org/web/20190520191458/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A7%8C%E0%A6%A4%E0%A7%81%E0%A6%95+%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE+%E0%A6%86%E0%A6%A8%E0%A6%BF%E0%A6%B8+%E0%A6%AD%E0%A6%BE%E0%A6%87-53067/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:10:55.140Z",
       "title": "কৌতুক অভিনেতা আনিস ভাই",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9391,16 +9571,42 @@
         "onlineDate": "2019-05-19",
         "publishedDateLabel": "১৯ মে ২০১৯",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2019-05-19-koutuk-abhineta-anis-bhai/source-20261213.pdf",
+      "screenshot": "preservation/originals/2019-05-19-koutuk-abhineta-anis-bhai/source-20261213.png",
+      "rawHtml": "preservation/originals/2019-05-19-koutuk-abhineta-anis-bhai/source-20261213.html",
+      "provenance": "preservation/originals/2019-05-19-koutuk-abhineta-anis-bhai/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2019-05-19-koutuk-abhineta-anis-bhai/source-20261213.pdf",
+          "bytes": 470701,
+          "sha256": "4ae6c25251954a2e6a564b487bd50c54006f808ecea47686e406bc6c2ced3111"
+        },
+        {
+          "path": "preservation/originals/2019-05-19-koutuk-abhineta-anis-bhai/source-20261213.png",
+          "bytes": 1136796,
+          "sha256": "b15a1a1c925ade0e3fc63c58e47735262a0c34dc11fc1d5bb28ca4f59245e5c1"
+        },
+        {
+          "path": "preservation/originals/2019-05-19-koutuk-abhineta-anis-bhai/source-20261213.html",
+          "bytes": 35126,
+          "sha256": "e191b358ed4809c0e330e4b7ce613dd1416fb83290ff84ac9c995b7794f7205a"
+        },
+        {
+          "path": "preservation/originals/2019-05-19-koutuk-abhineta-anis-bhai/provenance-20261213.json",
+          "bytes": 5329,
+          "sha256": "e89a30580bed6cf60e84e19a884efaf2432b614f43050763cc6da0992b20f666"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-284.json"
     },
     {
       "slug": "2019-04-28-bidhbngsi-atmghati-boma",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A7%8D%E0%A6%AC%E0%A6%82%E0%A6%B8%E0%A7%80+%E0%A6%86%E0%A6%A4%E0%A7%8D%E0%A6%AE%E0%A6%98%E0%A6%BE%E0%A6%A4%E0%A7%80+%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE+-51629/",
       "resolvedUrl": "https://web.archive.org/web/20190504153015/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A7%8D%E0%A6%AC%E0%A6%82%E0%A6%B8%E0%A7%80+%E0%A6%86%E0%A6%A4%E0%A7%8D%E0%A6%AE%E0%A6%98%E0%A6%BE%E0%A6%A4%E0%A7%80+%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE+-51629/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:11:10.885Z",
       "title": "বিধ্বংসী আত্মঘাতী বোমা",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9410,16 +9616,42 @@
         "onlineDate": "2019-04-28",
         "publishedDateLabel": "২৮ এপ্রিল ২০১৯",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2019-04-28-bidhbngsi-atmghati-boma/source-20261213.pdf",
+      "screenshot": "preservation/originals/2019-04-28-bidhbngsi-atmghati-boma/source-20261213.png",
+      "rawHtml": "preservation/originals/2019-04-28-bidhbngsi-atmghati-boma/source-20261213.html",
+      "provenance": "preservation/originals/2019-04-28-bidhbngsi-atmghati-boma/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2019-04-28-bidhbngsi-atmghati-boma/source-20261213.pdf",
+          "bytes": 499418,
+          "sha256": "b782e5e2da92cf638a869c68605efe376c2ea32c00c543a55a04c7d26549cd8e"
+        },
+        {
+          "path": "preservation/originals/2019-04-28-bidhbngsi-atmghati-boma/source-20261213.png",
+          "bytes": 1321239,
+          "sha256": "61cc0cf1535241975ff89ca7a7b49e8e32f6d3b6309fd047e33b55f82740e3de"
+        },
+        {
+          "path": "preservation/originals/2019-04-28-bidhbngsi-atmghati-boma/source-20261213.html",
+          "bytes": 39696,
+          "sha256": "4a5a6c97694c57ecd76f742d5421eb5040d8127e33bac27f15a0bfbaf04dd8cf"
+        },
+        {
+          "path": "preservation/originals/2019-04-28-bidhbngsi-atmghati-boma/provenance-20261213.json",
+          "bytes": 5541,
+          "sha256": "1c77cbfa0749d12498397ff495bb4a59d9a67efecdb0c5e9078b1d7b80539013"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-284.json"
     },
     {
       "slug": "2019-04-21-dhrshker-pkshe-michhil",
       "url": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A7%87%E0%A6%B0+%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87+%E0%A6%AE%E0%A6%BF%E0%A6%9B%E0%A6%BF%E0%A6%B2!+-51199",
       "resolvedUrl": "https://web.archive.org/web/20190425134515/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A7%87%E0%A6%B0+%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87+%E0%A6%AE%E0%A6%BF%E0%A6%9B%E0%A6%BF%E0%A6%B2%21+-51199",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T15:11:26.430Z",
       "title": "ধর্ষকের পক্ষে মিছিল!",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -9429,7 +9661,35 @@
         "onlineDate": "2019-04-21",
         "publishedDateLabel": "২১ এপ্রিল ২০১৯",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2019-04-21-dhrshker-pkshe-michhil/source-20261213.pdf",
+      "screenshot": "preservation/originals/2019-04-21-dhrshker-pkshe-michhil/source-20261213.png",
+      "rawHtml": "preservation/originals/2019-04-21-dhrshker-pkshe-michhil/source-20261213.html",
+      "provenance": "preservation/originals/2019-04-21-dhrshker-pkshe-michhil/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2019-04-21-dhrshker-pkshe-michhil/source-20261213.pdf",
+          "bytes": 515075,
+          "sha256": "ed0af94d6eab4039bec2a4145d4cdce78361237fdb41c302b374a5799561d3bb"
+        },
+        {
+          "path": "preservation/originals/2019-04-21-dhrshker-pkshe-michhil/source-20261213.png",
+          "bytes": 1347673,
+          "sha256": "0ac4333f53270683f67fb85e45541017f95790f9f605827c3b2a08a9b4645c20"
+        },
+        {
+          "path": "preservation/originals/2019-04-21-dhrshker-pkshe-michhil/source-20261213.html",
+          "bytes": 40500,
+          "sha256": "d6c105c24b2db4f4eda24a70addd45d166b3c3177503515588aeac55b01ca26d"
+        },
+        {
+          "path": "preservation/originals/2019-04-21-dhrshker-pkshe-michhil/provenance-20261213.json",
+          "bytes": 5416,
+          "sha256": "e5cfb62aac9b8f74afea2b387b6fefc4396079ebb39f35d6ae9803b42e5c6e93"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not the archive website and not a publisher-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-284.json"
     },
     {
       "slug": "2019-03-10-jitl-imran-khan",
