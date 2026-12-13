@@ -87,12 +87,13 @@
       }
     ]
   },
-  "status": "recovered-published-column-awaiting-intake",
-  "remaining": [
-    "Complete spelling/punctuation correction log with dictionary checks",
-    "Preserve original publisher PDF/screenshot and reference backup",
-    "Add explicit post-baseline ledger intake and catalog record",
-    "Run full checks, publish, verify live and push GitHub"
-  ],
-  "scope": "All10 nonempty main paragraphs read plus publisher title/byline/date/biography. Does not count as a catalog completion before intake."
+  "status": "recovered-published-catalog-entry",
+  "remaining": [],
+  "scope": "All10 nonempty main paragraphs read plus publisher title/byline/date/biography. Does not count as a catalog completion before intake.",
+  "publicationStatus": "Published and live verified in version279; exact GitHub code commit CI passed85tests.",
+  "publicationEvidence": {
+    "version": 279,
+    "checkpoint": "release-279.json",
+    "verifiedAt": "2026-12-13T08:50:10.757733+00:00"
+  }
 }

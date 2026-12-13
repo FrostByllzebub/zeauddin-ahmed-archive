@@ -431,7 +431,7 @@
       }
     ]
   },
-  "publicationStatus": "prepared-awaiting-build-and-publication",
+  "publicationStatus": "Published and live verified in version279; exact GitHub code commit CI passed85tests.",
   "referenceLibraryBackup": {
     "folder": "2024-08-17-ontorborti-shorkarer-ontohin-kaj",
     "verifiedAt": "2026-12-13T08:42:09.061185+00:00",
@@ -462,5 +462,10 @@
         "sha256": "273b03588a1caad9d9879462642ec7e002c4498c1f201cb21a6cc656aabae4bd"
       }
     ]
+  },
+  "publicationEvidence": {
+    "version": 279,
+    "checkpoint": "../catalog-quality-2026-12/release-279.json",
+    "verifiedAt": "2026-12-13T08:50:10.757733+00:00"
   }
 }
