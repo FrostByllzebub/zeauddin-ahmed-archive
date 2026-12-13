@@ -1246,6 +1246,20 @@
       "after": "প্রতিশোধমূলক হামলা চালানোর কথা বলেছেন",
       "occurrences": 1,
       "reason": "Restore missing possessive র before কথা; preserve attributed statement."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "কিছুদিন অপেক্ষা ২৬ তারিখেই",
+      "after": "কিছুদিন অপেক্ষা করে ২৬ তারিখেই",
+      "occurrences": 1,
+      "reason": "Explicit owner confirmation: দুটিই করুন: অপেক্ষা করে; কথা বলেননি"
+    },
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "পাল্টা পদক্ষেপ গ্রহণের কথা না বলেননি",
+      "after": "পাল্টা পদক্ষেপ গ্রহণের কথা বলেননি",
+      "occurrences": 1,
+      "reason": "Explicit owner confirmation: দুটিই করুন: অপেক্ষা করে; কথা বলেননি"
     }
   ],
   "2024-10-26-biday-agnikonna": [
@@ -1366,6 +1380,27 @@
       "after": "বৈষম্যবিরোধী ছাত্র আন্দোলনের সফলতার পর",
       "occurrences": 1,
       "reason": "Restore missing possessive ending before সফলতার."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "হত মর্যাদা",
+      "after": "হৃত মর্যাদা",
+      "occurrences": 1,
+      "reason": "Explicit owner confirmation: হৃত মর্যাদা ও অনুতাপ ব্যবহার করুন"
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "শত অনুতপ্ত দিয়েও",
+      "after": "শত অনুতাপ দিয়েও",
+      "occurrences": 1,
+      "reason": "Explicit owner confirmation: হৃত মর্যাদা ও অনুতাপ ব্যবহার করুন"
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "কূটনৈতিক ভাই মহিউদ্দিন আহমেদ",
+      "after": "কূটনীতিক ভাই মহিউদ্দিন আহমেদ",
+      "occurrences": 1,
+      "reason": "Use the person noun কূটনীতিক for the named diplomat brother, not diplomatic adjective কূটনৈতিক; government dictionary references in spelling-references-215.json. Identity/name/claim unchanged."
     }
   ],
   "2024-08-31-smoronkaler-bhayaboh-bonna": [
@@ -1900,6 +1935,13 @@
       "after": "ছেলের শরীর নিয়ে জন্ম নিলেও",
       "occurrences": 1,
       "reason": "Remove stray vowel from noun জন্ম before নিলেও."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "আল্লাহর রাব্বুলের গজব",
+      "after": "আল্লাহ রাব্বুল আলামিনের গজব",
+      "occurrences": 1,
+      "reason": "Explicit owner confirmation: আল্লাহ রাব্বুল আলামিনের গজব ব্যবহার করুন"
     }
   ],
   "2023-12-09-bharotbidbesh-keno-bangladesher-jatiyo-issue": [

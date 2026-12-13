@@ -7893,8 +7893,8 @@
       "url": "https://zeauddinahmed.com/articles/2025-08-02-bibhishikamoy-korun-mrittu",
       "baselineTextSha256": "28323d9a854bdc44cd4ad1d68ea929dff4ad619d41239320a0e9745c38675c20",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -8000,6 +8000,16 @@
         "outcome": "index-request-failed",
         "snapshotsListed": 0,
         "scope": "Discovery only; article identity and date not verified by index listing."
+      },
+      "primarySourceEvidence": {
+        "checkedAt": "2026-12-13T11:06:20.728417+00:00",
+        "checkpoint": "archived-publisher-verification-216.json",
+        "url": "https://web.archive.org/web/20250912012403id_/https://sangbad.net.bd/opinion/post-editorial/2025/153433/",
+        "scope": "Recovered archived Sangbad primary page is an edited/updated publication of the same work, headed বিভীষিকাময় দুর্ঘটনা ও করুণ মৃত্যু. Title core, author, online day and all eight manuscript paragraphs correspond to nine publisher paragraphs. Preserve manuscript headline and all information: manuscript reports32deaths asof30July; archived publisher says36and has expanded geopolitical, medical and rescue passages. This is not a verbatim version. Publisher header confirms 2025-08-02. Archive capture timestamp is not publication date; printed edition day and exact publication time remain unknown. Evidence: archived-publisher-verification-216.json; browser preservation: archived-publisher-preservation-217.json. Original recorded URL retained."
+      },
+      "sourcePreservationEvidence": {
+        "checkpoint": "archived-publisher-preservation-217.json",
+        "referenceHashesVerified": true
       }
     },
     {
@@ -9346,8 +9356,8 @@
       "url": "https://zeauddinahmed.com/articles/2025-04-20-durnitir-obishshashyo-khotiyan",
       "baselineTextSha256": "5150a3b7bf83425b24042c74abf113948dbf9d3697f90e402a182424ef83956f",
       "paragraphCount": 9,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -9445,6 +9455,16 @@
         "outcome": "index-request-failed",
         "snapshotsListed": 0,
         "scope": "Discovery only; article identity and date not verified by index listing."
+      },
+      "primarySourceEvidence": {
+        "checkedAt": "2026-12-13T11:06:20.728417+00:00",
+        "checkpoint": "archived-publisher-verification-216.json",
+        "url": "https://web.archive.org/web/20250519185358id_/https://sangbad.net.bd/opinion/post-editorial/2025/141863/",
+        "scope": "Recovered archived Sangbad primary page matches title, author, online day and all nine corresponding main paragraphs; all numeric sequences match. Preserve manuscript spelling/diction and exclude publisher biography. Publisher header confirms 2025-04-20. Archive capture timestamp is not publication date; printed edition day and exact publication time remain unknown. Evidence: archived-publisher-verification-216.json; browser preservation: archived-publisher-preservation-217.json. Original recorded URL retained."
+      },
+      "sourcePreservationEvidence": {
+        "checkpoint": "archived-publisher-preservation-217.json",
+        "referenceHashesVerified": true
       }
     },
     {
@@ -11143,9 +11163,50 @@
       "identity": "verified",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "e2e70bdaf73a23046903f2ce383c053fc2b0cc0e5f52dd1f6a10b292de9fc711"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "418e2cda5cf43f5a8ca0fe3a4887d0a7b1a931f59e9a738c3cd3df9213bf3408"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "dc95e8615db30a389694228b4db5900ca8e9358da7640762a1399cba1a82507a"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "02184a595c2665a772c141961160d74e0372419acea38b89c399ec5a5c394d34"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "42367449a1eddf47ac2b274dd076d63b391007f5bec0fe57c4b1bbad847f8dd8"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "94c10440fd2b21b1f2df1fc8dedaad5ab3a011c55e4236465c7bb6bed92e64ba"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "aeec8d1eaff4703e42ae8f8f0b30f2d430b832aff4e6d266f2581f163d18ca39"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "d98084bd19636b6622e636024aaa63904438fe8605c759e6b57e00076d6ef82e"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "0fa4e404db537cf2fd47695d3f6277caaaf0797ab8144597816e2db130ecb992"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "d7ae937473aef2bb091a75f9ec3b965f6cf404408275a73c8957dacec24ff43b"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.9",
@@ -11153,36 +11214,29 @@
           "after": "প্রতিশোধমূলক হামলা চালানোর কথা বলেছেন",
           "occurrences": 1,
           "reason": "Restore missing possessive র before কথা; preserve attributed statement."
-        }
-      ],
-      "unresolved": [
-        {
-          "field": "body.0.paragraphs.9",
-          "text": "পাল্টা পদক্ষেপ গ্রহণের কথা না বলেননি",
-          "question": "Was বলেননি intended without preceding না?",
-          "owner": "archive owner",
-          "status": "awaiting-owner-confirmation"
         },
         {
           "field": "body.0.paragraphs.8",
-          "text": "ইসরায়েল কিছুদিন অপেক্ষা ২৬ তারিখেই",
-          "question": "Restore missing করে after অপেক্ষা?",
-          "owner": "archive owner",
-          "status": "awaiting-owner-confirmation"
+          "before": "কিছুদিন অপেক্ষা ২৬ তারিখেই",
+          "after": "কিছুদিন অপেক্ষা করে ২৬ তারিখেই",
+          "occurrences": 1,
+          "reason": "Explicit owner confirmation: দুটিই করুন: অপেক্ষা করে; কথা বলেননি"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "পাল্টা পদক্ষেপ গ্রহণের কথা না বলেননি",
+          "after": "পাল্টা পদক্ষেপ গ্রহণের কথা বলেননি",
+          "occurrences": 1,
+          "reason": "Explicit owner confirmation: দুটিই করুন: অপেক্ষা করে; কথা বলেননি"
         }
       ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-285.json",
         "sourceCommit": "f1791f0f9bcdcba43f2563cf199c4c0fda1a0488",
         "version": 285,
         "verifiedAt": "2026-12-13T10:45:45.427575+00:00",
         "scope": "All503live canonical article title/description/canonical/social/schema/sitemap checks passed; zero technical failures. Smoke503routes/images/security/search/feed/private endpoint denial passed. Does not establish unresolved primary publisher identities/dates, Search Console indexing or field performance."
-      },
-      "partialReviewEvidence": {
-        "reviewedAt": "2026-12-11T10:39:42.348292+00:00",
-        "paragraphsRead": 10,
-        "titleAndCaptionReviewed": true,
-        "notes": "Read title, caption and all ten paragraphs. One clear suffix correction; two wording uncertainties await owner confirmation. All names, figures, quotes and military claims preserved."
       },
       "provenanceEvidence": {
         "reviewedAt": "2026-12-11T10:39:42.348292+00:00",
@@ -11203,6 +11257,27 @@
         "checkedAt": "2026-12-11T10:39:42.348292+00:00",
         "url": "https://bn.viewsbangladesh.com/attacks-on-irans-oil-facilities-could-trigger-global-economic-shock/",
         "outcome": "Full matching secondary publisher page available; primary original URL not recovered."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T10:55:50.240472+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ccfa2080278bbfd42f6bf706a59150a18aaebb1890cb9139607c19db627f4507",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "checkpoint": "owner-confirmed-review-214.json",
+        "notes": [
+          "Fresh full read of all27main paragraphs plus titles/captions/headings across107/112/137in bounded outputs. Only owner-confirmed wording and one dictionary-supported person-noun correction applied. Preserve all names, figures, quotations, historic/geopolitical/religious assertions, dialect and paragraph boundaries.137owner-hidden original source, stable slug and private print day remain unchanged."
+        ]
+      },
+      "ownerConfirmationEvidence": {
+        "checkpoint": "owner-editorial-followup-213.json",
+        "answer": "দুটিই করুন: অপেক্ষা করে; কথা বলেননি",
+        "confirmedAt": "2026-12-13T10:55:50.240472+00:00"
       }
     },
     {
@@ -11797,9 +11872,42 @@
       "identity": "verified",
       "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "3c528604f8353575218697a20b41e60a87c0d8885ca019776d815dd06f3d5731"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "0cc6032e7b6d621cb976bd096e932576325d85ea3380dedcacc7d6ffd8bd3129"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "ef52c6b5ae02e0909682f4df0bf88047981dd6f870bd2ea1a3012d88b3edec99"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "af5e70ac99e0de66f7c8d7161970b7cf1a30504e48575b3d8c8047dbf37ae76a"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "28aadb0e2f993b6587607266792c10eb3c0359133d1f1ca5db840d341aab48e6"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "de4fa9f3bd9a09bedbaf360cf9cb7808cfff4d8448d0d119e920d6205870207b"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "7f7d1497ffa27b2fee1d99d3d24726a865a44624d9674f0152adfe0884c154a7"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "2e8f25ccfec143008b37c07a807d6030fe1c590e3052cdcd534120f4ec0e3abb"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.5",
@@ -11807,29 +11915,36 @@
           "after": "বৈষম্যবিরোধী ছাত্র আন্দোলনের সফলতার পর",
           "occurrences": 1,
           "reason": "Restore missing possessive ending before সফলতার."
-        }
-      ],
-      "unresolved": [
+        },
         {
           "field": "body.0.paragraphs.5",
-          "text": "হত মর্যাদা শত অনুতপ্ত দিয়েও ঘুচানো যায় না",
-          "question": "Confirm intended words/spellings for হত মর্যাদা and অনুতপ্ত; possibly হৃত মর্যাদা and অনুতাপ, no guessed rewrite.",
-          "owner": "archive owner",
-          "status": "awaiting-owner-confirmation"
+          "before": "হত মর্যাদা",
+          "after": "হৃত মর্যাদা",
+          "occurrences": 1,
+          "reason": "Explicit owner confirmation: হৃত মর্যাদা ও অনুতাপ ব্যবহার করুন"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "শত অনুতপ্ত দিয়েও",
+          "after": "শত অনুতাপ দিয়েও",
+          "occurrences": 1,
+          "reason": "Explicit owner confirmation: হৃত মর্যাদা ও অনুতাপ ব্যবহার করুন"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "কূটনৈতিক ভাই মহিউদ্দিন আহমেদ",
+          "after": "কূটনীতিক ভাই মহিউদ্দিন আহমেদ",
+          "occurrences": 1,
+          "reason": "Use the person noun কূটনীতিক for the named diplomat brother, not diplomatic adjective কূটনৈতিক; government dictionary references in spelling-references-215.json. Identity/name/claim unchanged."
         }
       ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-285.json",
         "sourceCommit": "f1791f0f9bcdcba43f2563cf199c4c0fda1a0488",
         "version": 285,
         "verifiedAt": "2026-12-13T10:45:45.427575+00:00",
         "scope": "All503live canonical article title/description/canonical/social/schema/sitemap checks passed; zero technical failures. Smoke503routes/images/security/search/feed/private endpoint denial passed. Does not establish unresolved primary publisher identities/dates, Search Console indexing or field performance."
-      },
-      "partialReviewEvidence": {
-        "reviewedAt": "2026-12-13T07:26:03.630526+00:00",
-        "paragraphsRead": 8,
-        "titleAndCaptionReviewed": true,
-        "notes": "Fresh complete reread of all8paragraphs/title/caption/emptyheading. Government dictionary confirms adjective অনুতপ্ত versus noun অনুতাপ, but not intended whole wording হত মর্যাদা শত অনুতপ্ত দিয়েও ঘুচানো যায় না. Existing owner question remains open; no correction or completed status inferred."
       },
       "sourceAvailabilityEvidence": {
         "checkedAt": "2026-12-11T10:51:39.544437+00:00",
@@ -11864,6 +11979,27 @@
         "checkpoint": "release-267.json",
         "verifiedAt": "2026-12-12T19:36:49.378795+00:00",
         "notes": "Verified archived primary link visible; original URL retained in backend. All manuscript paragraphs and date unchanged."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T10:55:50.240472+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "a832970e58c2434cc9d704e2f94d7bc801e76e95d24bdac50b5fb255f7d5ba7d",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "checkpoint": "owner-confirmed-review-214.json",
+        "notes": [
+          "Fresh full read of all27main paragraphs plus titles/captions/headings across107/112/137in bounded outputs. Only owner-confirmed wording and one dictionary-supported person-noun correction applied. Preserve all names, figures, quotations, historic/geopolitical/religious assertions, dialect and paragraph boundaries.137owner-hidden original source, stable slug and private print day remain unchanged."
+        ]
+      },
+      "ownerConfirmationEvidence": {
+        "checkpoint": "owner-editorial-followup-213.json",
+        "answer": "হৃত মর্যাদা ও অনুতাপ ব্যবহার করুন",
+        "confirmedAt": "2026-12-13T10:55:50.240472+00:00"
       }
     },
     {
@@ -14962,9 +15098,46 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "056b1ca46b0cb2f89274d12a310ab8ab2362b674c7aa85cfe9c263a421e36e88"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "f1d2cdbe61b6024621a94744b1cca86abd534e5433fa91c750aa5fe3ba32325c"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "3c1fdc8a3f1aebfa84e61806906afa36b1f8123a6b3ee1821b02e0b4c79c331b"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "e64b9af43437764da12e281340b09d49f616a76d9910fe2df7e80ebd934eaca1"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "337d4146e607e09bb77650252649230b74e3cc83126abbf38b8165604a608eee"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "878555002cb9d8c7fc85f199a8cc50134e639c63f3c3c2e94cba21c8faf68a78"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "49afe462dad472ed368e4d1bcbbbd883d63213b8f9d4554223734f88fa4f08f6"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "b8c348e8e58e3b1434dad8cf879a418de236c3e0575b748644dc3e25352cf520"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "d67fb85c5fe47efcacbc9e71de6e0e64c1c185ebfff33d84e9618c56d74797e2"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.0",
@@ -14979,23 +15152,22 @@
           "after": "ছেলের শরীর নিয়ে জন্ম নিলেও",
           "occurrences": 1,
           "reason": "Remove stray vowel from noun জন্ম before নিলেও."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "আল্লাহর রাব্বুলের গজব",
+          "after": "আল্লাহ রাব্বুল আলামিনের গজব",
+          "occurrences": 1,
+          "reason": "Explicit owner confirmation: আল্লাহ রাব্বুল আলামিনের গজব ব্যবহার করুন"
         }
       ],
-      "unresolved": [
-        "Paragraph 1 আল্লাহর রাব্বুলের গজব: owner asked which religious wording was intended; preserve until confirmed."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-285.json",
         "sourceCommit": "f1791f0f9bcdcba43f2563cf199c4c0fda1a0488",
         "version": 285,
         "verifiedAt": "2026-12-13T10:45:45.427575+00:00",
         "scope": "All503live canonical article title/description/canonical/social/schema/sitemap checks passed; zero technical failures. Smoke503routes/images/security/search/feed/private endpoint denial passed. Does not establish unresolved primary publisher identities/dates, Search Console indexing or field performance."
-      },
-      "partialReviewEvidence": {
-        "reviewedAt": "2026-12-11T11:52:22.567704+00:00",
-        "paragraphsRead": 9,
-        "titleAndCaptionReviewed": true,
-        "notes": "Read title, caption and all nine paragraphs, with bounded reread after earlier tool output truncation. Corrected invited-object case and birth noun only. Religious phrase pending; preserved names, quotations and historical/legal/medical assertions."
       },
       "sourceAvailabilityEvidence": {
         "checkedAt": "2026-12-11T11:52:22.567723+00:00",
@@ -15018,6 +15190,27 @@
         "outcome": "index-request-failed",
         "snapshotsListed": 0,
         "scope": "Discovery only; article identity and date not verified by index listing."
+      },
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T10:55:50.240472+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "66b51981053b02d122e6d84c8933648ae67a61d7ac43cb2ce2e973105e85e897",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "checkpoint": "owner-confirmed-review-214.json",
+        "notes": [
+          "Fresh full read of all27main paragraphs plus titles/captions/headings across107/112/137in bounded outputs. Only owner-confirmed wording and one dictionary-supported person-noun correction applied. Preserve all names, figures, quotations, historic/geopolitical/religious assertions, dialect and paragraph boundaries.137owner-hidden original source, stable slug and private print day remain unchanged."
+        ]
+      },
+      "ownerConfirmationEvidence": {
+        "checkpoint": "owner-editorial-followup-213.json",
+        "answer": "আল্লাহ রাব্বুল আলামিনের গজব ব্যবহার করুন",
+        "confirmedAt": "2026-12-13T10:55:50.240472+00:00"
       }
     },
     {
