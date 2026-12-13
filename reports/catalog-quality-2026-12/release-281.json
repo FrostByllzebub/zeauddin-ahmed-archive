@@ -1,0 +1,199 @@
+{
+  "version": 281,
+  "verifiedAt": "2026-12-13T09:37:40.049405+00:00",
+  "sourceCommit": "aedfe19248510fdd07bf3b94041194e5e386aec4",
+  "githubCommit": "1419e749bb938366f832e9b5f904050534c82c9b",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_e4d35e351e908191a8ece64523049f8b",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000c7d481f5808a285a3d0daf15",
+    "content_hash": "sha256:0343d2bd10f590966dd3b84c093104f7349af69a3e45f1ba9a3a3679db35957f",
+    "size_bytes": 178073600,
+    "file_count": 1345
+  },
+  "deployment": {
+    "id": "appgdep_6b1e66a8e7448191af899d1d8571634d",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_e4d35e351e908191a8ece64523049f8b",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T09:34:44.986827+00:00"
+  },
+  "localGzipSha256": "2e5a63066812f89f97a70d2204a2da65ce252bbc2f330d708a52db9e6ff9b165",
+  "localGzipBytes": 129441528,
+  "tests": {
+    "passed": 88,
+    "failed": 0
+  },
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49093335791,
+    "headSha": "1419e749bb938366f832e9b5f904050534c82c9b",
+    "status": "completed"
+  },
+  "newArticle": {
+    "slug": "2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama",
+    "title": "দ্বাদশ জাতীয় সংসদ নির্বাচনের একরারনামা",
+    "publishedAt": "2024-01-21",
+    "publication": "সংবাদ",
+    "originalPublisherUrl": null,
+    "institutionalSourceUrl": "https://library.parliament.gov.bd:8081/news_file/8bb0606899bc31d234eede803e967af741336b4245928443eabf32ac1d94f3a0.pdf",
+    "sourcePageBlocks": 2,
+    "mainParagraphs": 2,
+    "spellingAndFontRepairOccurrences": 8,
+    "punctuationOccurrences": 1,
+    "numericSequencesVerifiedAgainstOriginalPdfText": 17,
+    "printedDate": "Unknown; not inferred from library date or PDFcreation timestamp.",
+    "sourceEvidence": "election-source-transcription-181.json",
+    "dictionaryEvidence": [
+      "election-dictionary-182.json",
+      "election-title-dictionary-185.json"
+    ],
+    "duplicateEvidence": "election-duplicate-screen-183.json",
+    "referenceBackup": {
+      "folder": "G:\\My Drive\\05 Reference Library\\Articles\\Zeauddin Ahmed's Columns\\Original Source Captures\\2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama-parliament-library",
+      "verifiedAt": "2026-12-13T09:28:53.706061+00:00",
+      "files": [
+        {
+          "file": "2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama-library-copy.pdf",
+          "bytes": 259522,
+          "sha256": "b5c4530a1a56e094a8d2ee912d2110fe606fcac68670d99d78b158046f515189"
+        },
+        {
+          "file": "2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama-library-copy-page-1.png",
+          "bytes": 335561,
+          "sha256": "96c76b52cd4483e330d8205ed02fbc9f462e246bf24e6cc55463bda3f1dd428f"
+        },
+        {
+          "file": "2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama-library-copy-page-2.png",
+          "bytes": 310693,
+          "sha256": "3d58f7c7f4ffb4315db67addf090faa13427b9c0ea410cd9de8af4ac8a845f5a"
+        },
+        {
+          "file": "2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama-transcription.txt",
+          "bytes": 21284,
+          "sha256": "b6f1145025c37ea1f357ce02c5d4737c9c4183e7faeb83322bab8d2147120923"
+        },
+        {
+          "file": "2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama-archive-text.txt",
+          "bytes": 21073,
+          "sha256": "0c2ae98590b51f7193888e5ad9b542b0ece037ab7d1cadc1659428e4b47c751e"
+        },
+        {
+          "file": "election-source-transcription-181.json",
+          "bytes": 23140,
+          "sha256": "c538048426abbba2e93b96b914653a3c759e23f87dca21c264d9edd89c5ee023"
+        },
+        {
+          "file": "election-dictionary-182.json",
+          "bytes": 6390,
+          "sha256": "0e61bf3a93704005b632ce0fa9fe221cba0a7b6dc27c65b50770211febfaca5c"
+        },
+        {
+          "file": "election-duplicate-screen-183.json",
+          "bytes": 4544,
+          "sha256": "4e39900f5259f6faa9a903a8812d1019b9c0ebab6f66a7412a2b593df590bc9d"
+        }
+      ]
+    }
+  },
+  "liveVerification": {
+    "verifiedAt": "2026-12-13T09:35:07.457334+00:00",
+    "url": "https://zeauddinahmed.com/articles/2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama",
+    "title": "দ্বাদশ জাতীয় সংসদ নির্বাচনের একরারনামা",
+    "onlineDate": "2024-01-21",
+    "allTwoMainParagraphsVerified": true,
+    "canonicalSchemaDateAndPublicationVerified": true,
+    "libraryLabelAndProvenanceNoticeVerified": true,
+    "externalLibraryPdfHashMatchesPreservedCopy": true,
+    "referenceBackupFilesVerified": 8,
+    "archiveSitemapHeroVerified": true,
+    "search": [
+      {
+        "query": "দ্বাদশ জাতীয় সংসদ নির্বাচনের একরারনামা",
+        "year": "2024",
+        "expected": true,
+        "found": true,
+        "passed": true
+      },
+      {
+        "query": "দ্বাদশ জাতীয় সংসদ নির্বাচনের একরারনামা",
+        "year": "2023",
+        "expected": false,
+        "found": false,
+        "passed": true
+      },
+      {
+        "query": "জমির উদ্দিন সরকার খুশি",
+        "year": "2024",
+        "expected": true,
+        "found": true,
+        "passed": true
+      },
+      {
+        "query": "৮৭.২৪",
+        "year": "2024",
+        "expected": true,
+        "found": true,
+        "passed": true
+      }
+    ],
+    "versioned2024FallbackShardMatchesLocalAndIncludesNewArticle": true,
+    "all502EarlierFinalRecordsUnchanged": true,
+    "numericSequencesVerifiedAgainstSourcePdf": 17,
+    "catalogArticles": 503,
+    "scope": "Live query/year API cases; publication label verified from rendered metadata. Source is a prepared institutional copy; originalpublisherURL remains unknown."
+  },
+  "seo": {
+    "checkpoint": "live-checkpoint-281.json",
+    "articles": 503,
+    "technicalFailures": 0
+  },
+  "scopeNotes": [
+    "InstitutionalPDF prepared in MicrosoftPrinttoPDF; preserved byte-for-byte and linked as গ্রন্থাগারে সংরক্ষিত কপি. No publisher-issuedPDF or original-publisherwebpage screenshot claimed.",
+    "PDFlegacyUnicode extraction was not imported blindly. Checked source transcription and exact corrected paragraphs are retained separately; source-page line wrapping/spacing normalized. All numerical sequences, person names and assertions preserved.",
+    "Only the new column and library source-label branch added. All502earlier final records strictly unchanged; no old source choice, hiddenlink, date or wording overwritten.",
+    "Pre-import gate passed against503rawrecords, with PDFSKIP because originalpublisherURLunknown. No speculative originalnewspaperPDF generated; existinglibrarycopy remains the source.",
+    "Intakecandidate179 now resolves to canonical row504. Frozen501baseline retained, three explicit later intakes and one documented consolidation.",
+    "TechnicalSEO success does not certify allremaining publisheridentities/dates, fieldperformance, accessibilitycompliance or SearchConsoleindexing."
+  ],
+  "goalProgress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 430,
+    "corrected": 377,
+    "reviewedParagraphs": 4485,
+    "remaining": 73,
+    "tracks": {
+      "identity": {
+        "verified": 216,
+        "remaining": 287
+      },
+      "datesAndProvenance": {
+        "verified": 201,
+        "remaining": 302
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  }
+}

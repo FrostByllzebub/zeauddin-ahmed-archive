@@ -210,7 +210,7 @@
       "outcome": "Different article; two short generic political phrases only, not a duplicate or alternate title."
     }
   },
-  "publicationStatus": "Imported; awaiting full build and live verification.",
+  "publicationStatus": "Published and live verified in version281; exact GitHub code commit passed88tests.",
   "sourceAssetsEvidence": "reports/catalog-quality-2026-12/parliament-library-preservation-177.json",
   "preImportGate": {
     "checkedAt": "2026-12-13T09:28:53.706061+00:00",
@@ -264,5 +264,10 @@
         "sha256": "4e39900f5259f6faa9a903a8812d1019b9c0ebab6f66a7412a2b593df590bc9d"
       }
     ]
+  },
+  "publicationEvidence": {
+    "version": 281,
+    "checkpoint": "../catalog-quality-2026-12/release-281.json",
+    "verifiedAt": "2026-12-13T09:36:49.669565+00:00"
   }
 }
