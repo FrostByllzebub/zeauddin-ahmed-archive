@@ -1,0 +1,194 @@
+{
+  "version": 273,
+  "verifiedAt": "2026-12-13T07:23:18.894036+00:00",
+  "sourceCommit": "2a409bede7217092fc86a1716236412bf22f3aa3",
+  "githubCommit": "92230ce3b196ea9b78a5bd346976ac69a8ebbacb",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_a938d67bade08191b16255ff85a760af",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000468c81f5b2f0f297d7516c98",
+    "content_hash": "sha256:b6242e4e2161141d5c6e213ed92d863ebabbc7fdd1638eeaefcaeaa957c85559",
+    "size_bytes": 177735680,
+    "file_count": 1341
+  },
+  "deployment": {
+    "id": "appgdep_6b1e47a6db888191b4c415c96ad50b4c",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_a938d67bade08191b16255ff85a760af",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T07:22:27.209971+00:00"
+  },
+  "localGzipSha256": "e1ed16511a537fa38af0214ec8e1e2c421ad2a1ea678cc4148a14cd63683ded4",
+  "localGzipBytes": 129376564,
+  "tests": {
+    "passed": 82,
+    "failed": 0
+  },
+  "technicalSeo": {
+    "articles": 501,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "copyEdits": {
+    "verifiedAt": "2026-12-13T07:22:40.012737+00:00",
+    "results": [
+      {
+        "slug": "2024-04-06-abontikader-atmohotya",
+        "url": "https://zeauddinahmed.com/articles/2024-04-06-abontikader-atmohotya",
+        "paragraphsVerified": 10,
+        "exactCorrectionVisible": "উত্ত্যক্ত করত না",
+        "oldFormAbsent": "উত্যক্ত করত না",
+        "unchangedTitleDateAuthorVerified": true,
+        "search": [
+          {
+            "query": "উত্ত্যক্ত করত না",
+            "year": "2024",
+            "articleFound": true,
+            "expected": true,
+            "passed": true
+          },
+          {
+            "query": "উত্যক্ত করত না",
+            "year": "2024",
+            "articleFound": false,
+            "expected": false,
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "slug": "2024-04-06-abontikader-atmohotya",
+        "url": "https://zeauddinahmed.com/articles/2024-04-06-abontikader-atmohotya",
+        "paragraphsVerified": 10,
+        "exactCorrectionVisible": "ঘটনার আদ্যোপান্ত",
+        "oldFormAbsent": "ঘটনার আদ্যপান্ত",
+        "unchangedTitleDateAuthorVerified": true,
+        "search": [
+          {
+            "query": "ঘটনার আদ্যোপান্ত",
+            "year": "2024",
+            "articleFound": true,
+            "expected": true,
+            "passed": true
+          },
+          {
+            "query": "ঘটনার আদ্যপান্ত",
+            "year": "2024",
+            "articleFound": false,
+            "expected": false,
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "slug": "2026-01-03-i-have-a-plan",
+        "url": "https://zeauddinahmed.com/articles/2026-01-03-i-have-a-plan",
+        "paragraphsVerified": 12,
+        "exactCorrectionVisible": "বুঝেন আদ্যোপান্ত",
+        "oldFormAbsent": "বুঝেন আদ্যপান্ত",
+        "unchangedTitleDateAuthorVerified": true,
+        "search": [
+          {
+            "query": "বুঝেন আদ্যোপান্ত",
+            "year": "2026",
+            "articleFound": true,
+            "expected": true,
+            "passed": true
+          },
+          {
+            "query": "বুঝেন আদ্যপান্ত",
+            "year": "2026",
+            "articleFound": false,
+            "expected": false,
+            "passed": true
+          }
+        ],
+        "passed": true
+      }
+    ],
+    "catalogDiff": {
+      "articlesCompared": 501,
+      "changed": {
+        "2024-04-06-abontikader-atmohotya": [
+          [
+            0,
+            "উত্যক্ত করত না",
+            "উত্ত্যক্ত করত না"
+          ],
+          [
+            1,
+            "ঘটনার আদ্যপান্ত",
+            "ঘটনার আদ্যোপান্ত"
+          ]
+        ],
+        "2026-01-03-i-have-a-plan": [
+          [
+            1,
+            "বুঝেন আদ্যপান্ত",
+            "বুঝেন আদ্যোপান্ত"
+          ]
+        ]
+      },
+      "allOtherArticleFieldsUnchanged": true
+    }
+  },
+  "smoke": {
+    "passed": true,
+    "revision": "69d48459cd1689516d65786824d101c4bbb38ac3c011e1007f90e02176074682"
+  },
+  "limitations": [
+    "Full goal remains incomplete:75partial proofreading/85open editorial questions,289identity/305date-provenance checks and21provenance issues remain.",
+    "Recovered Sangbad matching edition for128 does not replace existing Views Bangladesh primary attribution/URL.",
+    "No new source PDF/screenshot captured in this checkpoint.",
+    "Technical SEO is not Search Console indexing or field performance."
+  ],
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49081374977,
+    "headSha": "92230ce3b196ea9b78a5bd346976ac69a8ebbacb",
+    "status": "completed"
+  },
+  "progress": {
+    "articles": 501,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 1,
+    "totalLedgerRecords": 502,
+    "consolidated": 1,
+    "freshlyProofread": 426,
+    "corrected": 373,
+    "reviewedParagraphs": 4453,
+    "remaining": 75,
+    "tracks": {
+      "identity": {
+        "verified": 212,
+        "remaining": 289
+      },
+      "datesAndProvenance": {
+        "verified": 196,
+        "remaining": 305
+      },
+      "sourceAvailability": {
+        "verified": 501,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 501,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 21,
+    "complete": false
+  }
+}
