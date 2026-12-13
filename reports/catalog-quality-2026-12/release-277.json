@@ -1,0 +1,283 @@
+{
+  "version": 277,
+  "verifiedAt": "2026-12-13T08:09:37.033407+00:00",
+  "sourceCommit": "95ea374044e2b5b0ae4a5b92d0b2f398979703bf",
+  "githubCommit": "ec8d855f2416a6f0506b57fa8f27e207d60eea18",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_db6ef26de23481919f510d13a9204a8c",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_000000006d6081f5b0bf91d50dc3319f",
+    "content_hash": "sha256:987bbc8b51a573c2bd5c5c4b69d540278d6e978d1e059d2c78eb8ea883152107",
+    "size_bytes": 177745920,
+    "file_count": 1341
+  },
+  "deployment": {
+    "id": "appgdep_6b1e526b55388191a1ba2b16d3b4e651",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_db6ef26de23481919f510d13a9204a8c",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T08:08:24.838028+00:00"
+  },
+  "localGzipSha256": "077efe9f0cef26f12ce654af8b6755634e3b87cc3808441917ebe94f6b9c665c",
+  "localGzipBytes": 129377802,
+  "tests": {
+    "passed": 85,
+    "failed": 0
+  },
+  "technicalSeo": {
+    "articles": 501,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "searchVariantVerification": {
+    "verifiedAt": "2026-12-13T08:08:44.059021+00:00",
+    "results": [
+      {
+        "query": "চাকরি",
+        "year": "",
+        "total": 133,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "চাকরি",
+        "year": "2021",
+        "total": 14,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "চাকরি",
+        "year": "2022",
+        "total": 17,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "চাকুরি",
+        "year": "",
+        "total": 133,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "চাকুরি",
+        "year": "2021",
+        "total": 14,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "চাকুরি",
+        "year": "2022",
+        "total": 17,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "চাকুরী",
+        "year": "",
+        "total": 133,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "চাকুরী",
+        "year": "2021",
+        "total": 14,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "চাকুরী",
+        "year": "2022",
+        "total": 17,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "চাকরী",
+        "year": "",
+        "total": 133,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "চাকরী",
+        "year": "2021",
+        "total": 14,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "চাকরী",
+        "year": "2022",
+        "total": 17,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "দাবি",
+        "year": "",
+        "total": 155,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "দাবি",
+        "year": "2021",
+        "total": 23,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "দাবি",
+        "year": "2022",
+        "total": 24,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "দাবী",
+        "year": "",
+        "total": 155,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "দাবী",
+        "year": "2021",
+        "total": 23,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "দাবী",
+        "year": "2022",
+        "total": 24,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "বিদেশি",
+        "year": "",
+        "total": 112,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "বিদেশি",
+        "year": "2021",
+        "total": 12,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "বিদেশি",
+        "year": "2022",
+        "total": 25,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "বিদেশী",
+        "year": "",
+        "total": 112,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "বিদেশী",
+        "year": "2021",
+        "total": 12,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "বিদেশী",
+        "year": "2022",
+        "total": 25,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "খুশি",
+        "year": "",
+        "total": 68,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "খুশি",
+        "year": "2021",
+        "total": 7,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "খুশি",
+        "year": "2022",
+        "total": 8,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "খুশী",
+        "year": "",
+        "total": 68,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "খুশী",
+        "year": "2021",
+        "total": 7,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "খুশী",
+        "year": "2022",
+        "total": 8,
+        "exactRankedSlugsMatch": true
+      }
+    ],
+    "allVersionedShardsMatch": true,
+    "shards": 10,
+    "catalogDiff": {
+      "articlesCompared": 501,
+      "articleRecordsIdentical": true,
+      "manuscriptAndMetadataUnchanged": true
+    }
+  },
+  "dictionaryEvidence": "search-variant-audit-153.json",
+  "smoke": {
+    "passed": true,
+    "revision": "598154e43d3a1dc6dbf122cbcd3c2f6b205232cdd726768d27495ab9da632051"
+  },
+  "catalogRevisionUnchangedExpected": "All501article records identical. New deployment verified by changed API variant results and matching versioned search files, not catalog revision alone.",
+  "limitations": [
+    "Full goal remains incomplete:73partial proofreading/83open editorial questions,288identity/304date-provenance checks and21provenance issues remain.",
+    "Search aliases only; manuscript spellings, all article content and metadata unchanged.",
+    "Historical source121still rate-limited; no identity/date promotion.",
+    "Technical SEO conformance is not Search Console indexing or field performance."
+  ],
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49085361168,
+    "headSha": "ec8d855f2416a6f0506b57fa8f27e207d60eea18",
+    "status": "completed"
+  },
+  "progress": {
+    "articles": 501,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 1,
+    "totalLedgerRecords": 502,
+    "consolidated": 1,
+    "freshlyProofread": 428,
+    "corrected": 375,
+    "reviewedParagraphs": 4473,
+    "remaining": 73,
+    "tracks": {
+      "identity": {
+        "verified": 213,
+        "remaining": 288
+      },
+      "datesAndProvenance": {
+        "verified": 197,
+        "remaining": 304
+      },
+      "sourceAvailability": {
+        "verified": 501,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 501,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 21,
+    "complete": false
+  }
+}
