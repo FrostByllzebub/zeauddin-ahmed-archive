@@ -1,0 +1,116 @@
+{
+  "version": 293,
+  "verifiedAt": "2026-12-13T14:29:45.908289+00:00",
+  "sourceCommit": "eec753e3ff5fbf2813ef0b490d78a661c45760d2",
+  "githubCommit": "1d4c1d421859235a9853f3f368b85964f2b46497",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_4fba8d3e421881919954459b407b41c0",
+  "deployment": {
+    "id": "appgdep_6b1eab75d1908191834dd12e4c1a36d2",
+    "status": "succeeded",
+    "updatedAt": "2026-12-13T14:28:19.691991+00:00"
+  },
+  "archive": {
+    "sha256": "49f9870b7a20f1185e053620891cb88c258c3e5ee19301e07858c1a13353a77f",
+    "bytes": 178216960,
+    "files": 1345
+  },
+  "tests": {
+    "passed": 105,
+    "failed": 0,
+    "strengthenedEvidenceHashRegression": true,
+    "renderedCanonicalRoutes": 508
+  },
+  "liveSeo": {
+    "articles": 503,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 228,
+    "sourceHttpSuccess": 148
+  },
+  "liveBodiesAndSourceRows": {
+    "articles": 503,
+    "fullBodiesMatched": 503,
+    "confirmedWrongLinksOmitted": 28,
+    "archivedLinksPreserved": 71,
+    "staleWarnings": 0
+  },
+  "livePreservationCoverage": {
+    "articles": 503,
+    "primarySources": 227,
+    "capturedArticles": 140,
+    "pendingCaptures": 54,
+    "additionalPublications": 1
+  },
+  "liveCoverageEvidence": "live-preservation-index-293.json",
+  "publisherVerification": "archived-publisher-verification-278.json",
+  "originalPublisherCapture": "archived-publisher-preservation-279.json",
+  "preservation": {
+    "newPublisherCapturePairs": 1,
+    "newRawPdfScreenshotReferenceHashesMatch": true,
+    "newPdfPagesVisuallyInspected": 12,
+    "allCanonicalAssetHashesPassed": 448,
+    "primaryCaptured": 139,
+    "additionalCapturedPublication": 1,
+    "capturedCatalogArticles": 140,
+    "articleNotVisible": 34,
+    "pendingCaptures": 54,
+    "all227PrimaryUrlsHaveExplicitOutcomes": true
+  },
+  "catalogChanges": [
+    {
+      "slug": "2025-11-29-tottabodhayok-shorkar-bebosthar-punorjonmo",
+      "changedFields": [
+        "displayOriginalUrl",
+        "originalUrl"
+      ]
+    }
+  ],
+  "all503ArticleTextsAndDatesUnchanged": true,
+  "githubValidation": {
+    "databaseId": 49121264662,
+    "headSha": "1d4c1d421859235a9853f3f368b85964f2b46497",
+    "status": "completed",
+    "conclusion": "success",
+    "fullPreservationGateExecuted": true,
+    "assetHashesVerified": 448
+  },
+  "immutableBaselineSha256": "062972a492ac4aa6f2b71369968bd096cbc460641975646371d6b6a65372c2b1",
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 442,
+    "corrected": 391,
+    "reviewedParagraphs": 4592,
+    "remaining": 61,
+    "tracks": {
+      "identity": {
+        "verified": 228,
+        "remaining": 275
+      },
+      "datesAndProvenance": {
+        "verified": 213,
+        "remaining": 290
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "limitations": [
+    "Full goal remains incomplete:61articles await70wording decisions,275identity checks and290date/provenance checks remain, with20explicit provenance questions.",
+    "54archive-reader preservation pairs remain pending. Successful recovery of this source does not imply other archive snapshots are currently accessible.",
+    "Printed date for article63 remains unknown; publisher header confirms existing29November2025online date only.",
+    "Search Console indexing, Google-selected canonical and field performance are not certified."
+  ]
+}
