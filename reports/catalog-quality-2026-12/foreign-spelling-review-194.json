@@ -1,0 +1,202 @@
+{
+  "checkedAt": "2026-12-13T10:02:07.541466+00:00",
+  "catalogArticles": 503,
+  "scope": "Five columns,50paragraphs fresh full read.18foreign-word spelling occurrences. Four already reviewed columns refreshed;132keeps its existing owner-dependent missing-word question and date uncertainty. No factual/date edits.",
+  "evidence": [
+    {
+      "checkpoint": "dictionary-intake-169.json",
+      "finding": "হুন্ডি entry and আন্ডারলাইন attestation; BOU spelling rule page28 excludes foreign words from Sanskrit ণ rules."
+    },
+    {
+      "url": "https://accessibledictionary.gov.bd/bengali-to-english.php?alp=%E0%A6%AA&page=27",
+      "finding": "পাউন্ড dictionary entry, English loanword pound."
+    },
+    {
+      "url": "https://accessibledictionary.gov.bd/english-to-bengali.php?q=stand",
+      "finding": "স্ট্যান্ড্, bus-stand meaning, confirms dental ন."
+    },
+    {
+      "url": "https://moha.gov.bd/pages/officers",
+      "finding": "Official use বাংলাদেশ হাইকমিশন, লন্ডন, যুক্তরাজ্য."
+    }
+  ],
+  "contextDecisions": [
+    "গ্রাউন্ডে occurs as a quoted English loan phrase, not dialect or an uncertain personal name; only spelling is repaired.",
+    "প্রপাগান্ডা and ইন্ডেন্টিং are English loanwords in the reviewed economic prose.",
+    "সুইজারল্যান্ড is the country, not a personal name.",
+    "Personal name আয়ান সাদারল্যাণ্ড and other names preserved.",
+    "The existing imported headings, bio fragments and269paragraph6are not rewritten; content cleanup is outside this spelling-only checkpoint."
+  ],
+  "articles": [
+    {
+      "number": 132,
+      "slug": "2024-02-10-mulyosphiti-kombe-kibhabe",
+      "title": "মূল্যস্ফীতি কমবে কীভাবে",
+      "url": "https://zeauddinahmed.com/articles/2024-02-10-mulyosphiti-kombe-kibhabe",
+      "paragraphsRead": 8,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "আণ্ডার",
+          "after": "আন্ডার",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "পাউণ্ডের",
+          "after": "পাউন্ডের",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "হুণ্ডি",
+          "after": "হুন্ডি",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "আণ্ডার",
+          "after": "আন্ডার",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        }
+      ],
+      "spellingOccurrences": 4,
+      "remainingQuestions": [
+        "Paragraph6 missing হলে: secondary Views also omitted it, but newly recovered primary Sangbad paragraph10 contains হলে. Owner asked with actual primary quote; preserve until confirmed."
+      ]
+    },
+    {
+      "number": 134,
+      "slug": "2024-01-27-sorkar-notun-challenge-purono",
+      "title": "সরকার নতুন চ্যালেঞ্জ পুরানো",
+      "url": "https://zeauddinahmed.com/articles/2024-01-27-sorkar-notun-challenge-purono",
+      "paragraphsRead": 12,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "হুণ্ডি",
+          "after": "হুন্ডি",
+          "occurrences": 2,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        }
+      ],
+      "spellingOccurrences": 2,
+      "remainingQuestions": []
+    },
+    {
+      "number": 226,
+      "slug": "2022-06-25-bhoy-nei-ami-eshe-gechi",
+      "title": "‘ভয় নেই, আমি এসে গেছি’",
+      "url": "https://zeauddinahmed.com/articles/2022-06-25-bhoy-nei-ami-eshe-gechi",
+      "paragraphsRead": 10,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "আণ্ডার গ্রাউণ্ডে",
+          "after": "আন্ডার গ্রাউন্ডে",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "পাউণ্ড",
+          "after": "পাউন্ড",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        }
+      ],
+      "spellingOccurrences": 5,
+      "remainingQuestions": []
+    },
+    {
+      "number": 251,
+      "slug": "2022-02-03-lutera-rukho-swodesh-bachao",
+      "title": "‘লুটেরা রুখো, স্বদেশ বাঁচাও’",
+      "url": "https://zeauddinahmed.com/articles/2022-02-03-lutera-rukho-swodesh-bachao",
+      "paragraphsRead": 7,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "প্রপাগাণ্ডা",
+          "after": "প্রপাগান্ডা",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "সুইজারল্যাণ্ডের",
+          "after": "সুইজারল্যান্ডের",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "পাউণ্ড-ডলার",
+          "after": "পাউন্ড-ডলার",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "আণ্ডার",
+          "after": "আন্ডার",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "ইণ্ডেন্টিং",
+          "after": "ইন্ডেন্টিং",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        }
+      ],
+      "spellingOccurrences": 5,
+      "remainingQuestions": []
+    },
+    {
+      "number": 269,
+      "slug": "2021-11-14-dijeler-dam-o-dhrmght",
+      "title": "ডিজেলের দাম ও ধর্মঘট",
+      "url": "https://zeauddinahmed.com/articles/2021-11-14-dijeler-dam-o-dhrmght",
+      "paragraphsRead": 13,
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বাসস্ট্যাণ্ডে",
+          "after": "বাসস্ট্যান্ডে",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "আণ্ডার",
+          "after": "আন্ডার",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        }
+      ],
+      "spellingOccurrences": 2,
+      "remainingQuestions": []
+    }
+  ],
+  "publicationStatus": "Prepared; publication and live verification pending."
+}

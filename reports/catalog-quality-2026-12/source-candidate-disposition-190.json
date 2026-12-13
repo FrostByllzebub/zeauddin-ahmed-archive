@@ -64,7 +64,8 @@
     "linkedTitle": "কোটা নিয়ে সুপ্রিম কোর্টের রায়",
     "sourceHtmlSha256": "2a2b2a1e8d770019046b063fe775ce3b99ad00fdaf319b646b4d0ab240e218d0",
     "sourceFile": "netbd-source-215-187.html",
-    "status": "Candidate linked article only; full byline/body/header date not retrieved yet. Do not populate originalUrl until verified.",
-    "nextAction": "Use exact indexed capture for publisher122784after archive throttling clears."
+    "status": "Exact indexed replay returned HTTP404in single fresh request; no retry, no source promotion. Original publisherURL still blank.",
+    "nextAction": "Check another independently available publisher capture or preservation copy; do not equate index200with current retrievability.",
+    "followupCheckpoint": "quota-primary-193.json"
   }
 }

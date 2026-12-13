@@ -14282,6 +14282,34 @@
           "after": "২৮ শতাংশ আসে রেমিট্যান্স থেকে",
           "occurrences": 1,
           "reason": "Remove stray locative ending before থেকে."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "আণ্ডার",
+          "after": "আন্ডার",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "পাউণ্ডের",
+          "after": "পাউন্ডের",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "হুণ্ডি",
+          "after": "হুন্ডি",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "আণ্ডার",
+          "after": "আন্ডার",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
         }
       ],
       "unresolved": [
@@ -14295,10 +14323,54 @@
         "scope": "All503 live article metadata/canonical/schema/social/sitemap checks passed with zero technical failures. Smoke503routes/images/security/search/feed/private endpoint denial passed. Does not independently establish publisher identity/date or Search Console indexing."
       },
       "partialReviewEvidence": {
-        "reviewedAt": "2026-12-11T11:41:41.721744+00:00",
-        "paragraphsRead": 8,
+        "reviewedAt": "2026-12-13T10:02:07.541466+00:00",
         "titleAndCaptionReviewed": true,
-        "notes": "Read title, caption and all eight paragraphs. Corrected one stray case ending only; missing conditional word awaits owner. Preserved figures, economic assertions, names and accepted older variants including অর্থনৈতিক terms. Retained বুদ্ধিভিত্তিক as a meaningful compound rather than importing publisher wording."
+        "titleSha256": "afda8db02502c05054a63040de901eac27e2a03d354f03fa142001f82ae6b0b0",
+        "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Fresh complete read of all paragraphs, title, caption and headings. Truncated output for226paragraphs4–5and251paragraphs1–3was separately reread in full. Preserve personal/foreign proper names, quotations, older accepted variants, numbers and claims. Only the listed foreign-word nasal spellings changed."
+        ],
+        "paragraphsRead": 8,
+        "paragraphs": [
+          {
+            "field": "body.0.paragraphs.0",
+            "sha256": "895a6c7e563c5fecf3bf27a840dceecb2ce3e7a06d7836de037b8f7220077e10"
+          },
+          {
+            "field": "body.0.paragraphs.1",
+            "sha256": "c1a32ddfd90eddb82354f07bade7605f14dc8c6dfaaa010738777e5e6cb43c85"
+          },
+          {
+            "field": "body.0.paragraphs.2",
+            "sha256": "edb2012aa30b484d64e2f04632df192ea149c984d581dd8854f0e7a801bace90"
+          },
+          {
+            "field": "body.0.paragraphs.3",
+            "sha256": "68178e851a8f4d394aafb4bd5be70145162a3de9cb77e7e0391aae38428073e5"
+          },
+          {
+            "field": "body.0.paragraphs.4",
+            "sha256": "24a2294d15de2f3af064bc7ae2297e2a63ff6d9a3d4e3c2fb4391a435e8f32a9"
+          },
+          {
+            "field": "body.0.paragraphs.5",
+            "sha256": "defc47580bb4d3951d82a1633098f2264aff0866ce85a7e340e303c0b62fd202"
+          },
+          {
+            "field": "body.0.paragraphs.6",
+            "sha256": "48bd3a3400c4591c04662cd5df927abdd5038aea2a38990053385b7c5c2bf709"
+          },
+          {
+            "field": "body.0.paragraphs.7",
+            "sha256": "8b6361deeba1a3ffefec2c722ce4830ea1ba4104406e91e0748c7d9dd869bd1a"
+          }
+        ]
       },
       "identityEvidence": {
         "checkedAt": "2026-12-12T19:31:42.861856+00:00",
@@ -14526,7 +14598,7 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "reviewed-no-change",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -14571,14 +14643,22 @@
         },
         {
           "field": "body.0.paragraphs.10",
-          "sha256": "84fe0b2c5faaf26683bb533ad71910cb6cf671dbcf971b32deda13e8337fbc80"
+          "sha256": "d19b685f24478b2653637e501719923728f9aab35473f35acf1d5c7048f90f96"
         },
         {
           "field": "body.0.paragraphs.11",
           "sha256": "40992ec3d2694fa07345a30b252ef33bd990da36328e01ab39ca7cfc9400710c"
         }
       ],
-      "changes": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "হুণ্ডি",
+          "after": "হুন্ডি",
+          "occurrences": 2,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-282.json",
@@ -14596,7 +14676,7 @@
         "scope": "Fresh clipping-index search lists this headline on 21 January, not 27 January as historical note claimed. Clipping body not inspected, so this is not a verified alternate title or date for the catalog article. Primary source and catalog date remain unverified; originalUrl stays blank."
       },
       "proofreadingEvidence": {
-        "reviewedAt": "2026-12-11T11:43:18.208Z",
+        "reviewedAt": "2026-12-13T10:02:07.541466+00:00",
         "titleAndCaptionReviewed": true,
         "titleSha256": "cbb9fa1a8a7932b70333a67aab4002630b0be7ab43fc6de7cde4c22820d55348",
         "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
@@ -14607,7 +14687,7 @@
           }
         ],
         "notes": [
-          "Read title, caption and all twelve paragraphs. No unambiguous spelling or punctuation correction needed. Preserved names, accepted variants, rhetorical wording, quotations and all figures and economic/political assertions. Clipping-index lead does not certify full article identity or date."
+          "Fresh complete read of all paragraphs, title, caption and headings. Truncated output for226paragraphs4–5and251paragraphs1–3was separately reread in full. Preserve personal/foreign proper names, quotations, older accepted variants, numbers and claims. Only the listed foreign-word nasal spellings changed."
         ]
       },
       "provenanceReconciliationEvidence": {
@@ -25890,7 +25970,7 @@
       "reviewedParagraphs": [
         {
           "field": "body.0.paragraphs.0",
-          "sha256": "36fbf82749b0331c0a77e59ebe37d4cdbdb719995b0ec0d0d5038ad2a23dee24"
+          "sha256": "8fcd4ab1859c33ec13a0b5c759a44bc7eed5ddb08ba0ce23918463f94f1ace17"
         },
         {
           "field": "body.0.paragraphs.1",
@@ -25910,11 +25990,11 @@
         },
         {
           "field": "body.0.paragraphs.5",
-          "sha256": "a8b4db1204fcac437ba70662c0f667f0a35a5fa591391f4b10e232515153db61"
+          "sha256": "d66276289d3e8e9f6b8cc84cb946eaf5da02ab3cf7f5e9cdf441a3f4e3906f23"
         },
         {
           "field": "body.0.paragraphs.6",
-          "sha256": "2b0518c61bd8293c51b73f67d831f76ce68fa98b1db8549c88dfeea47ca1841d"
+          "sha256": "c5c9db349356192b99e1709c7f792c7bb316d3c0cc8882254ee06f95d0231be2"
         },
         {
           "field": "body.0.paragraphs.7",
@@ -25926,7 +26006,7 @@
         },
         {
           "field": "body.0.paragraphs.9",
-          "sha256": "217ec016f0e1e9253e016c2700ee7fe8390348c4edc376060df9eb693b522cb6"
+          "sha256": "8bb10b9dff7661c9d0398aa7d53fb8e49896d0228005864a1a5213dd307f17e3"
         }
       ],
       "changes": [
@@ -25964,6 +26044,34 @@
           "after": "যাত্রী ওঠে না",
           "occurrences": 1,
           "reason": "Correct short vowel/consonant or person-noun কূটনীতিক in narrow context."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "আণ্ডার গ্রাউণ্ডে",
+          "after": "আন্ডার গ্রাউন্ডে",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "পাউণ্ড",
+          "after": "পাউন্ড",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "before": "লণ্ডনের",
+          "after": "লন্ডনের",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
         }
       ],
       "unresolved": [],
@@ -25978,7 +26086,7 @@
         "notes": "Original URL empty; fresh exact-title author query yielded unrelated parliamentary clippings. Historical Facebook body-match and edition-date note not new publisher date or identity verification."
       },
       "proofreadingEvidence": {
-        "reviewedAt": "2026-12-11T16:12:48.577Z",
+        "reviewedAt": "2026-12-13T10:02:07.541466+00:00",
         "titleAndCaptionReviewed": true,
         "titleSha256": "9c2a7ecd0fe1b37057a2995c85677222b80c77ee1b4bbc10d694565eb65cc279",
         "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
@@ -25989,7 +26097,7 @@
           }
         ],
         "notes": [
-          "Read title caption headings and all ten paragraphs fully in four bounded outputs. Nine spelling/person-noun corrections: five রিকশা occurrences, two আসামি, one কূটনীতিক, one finite ওঠে. Preserve owner-confirmed family name মহিউদ্দিন আহমেদ and other personally known names, historical political legal medical financial assertions every number/date quotation, older forms including আণ্ডার গ্রাউণ্ড বন্দী চাকুরী বাঙ্গালী পাউণ্ড লণ্ডন আপোষহীন and past উঠল. Quoted পাকিস্তান সরকারে wording untouched. Empty source and unrelated exact-title query; no fresh identity/date verification."
+          "Fresh complete read of all paragraphs, title, caption and headings. Truncated output for226paragraphs4–5and251paragraphs1–3was separately reread in full. Preserve personal/foreign proper names, quotations, older accepted variants, numbers and claims. Only the listed foreign-word nasal spellings changed."
         ]
       }
     },
@@ -28709,15 +28817,15 @@
         },
         {
           "field": "body.0.paragraphs.3",
-          "sha256": "25edc0d77e8b65f688a0a2d9704045af90de17a47b0d509dfd2d2bbbd5480a8b"
+          "sha256": "27d93012b3f69007907ae975b47f1f4adfbb0168619b0aabb2bdad69a900e114"
         },
         {
           "field": "body.0.paragraphs.4",
-          "sha256": "6077b18d8b54926f7bc097fabff9d848b0e7307f27a4924052e94cf3e80ce2f5"
+          "sha256": "42da53dd6aa1fd04fd210f3c8415eeb62ef953efdc2d327838c0892fe3df68a7"
         },
         {
           "field": "body.0.paragraphs.5",
-          "sha256": "f4044ec6290d1c1a92261cfaa55bc3132546523b886996bcf99ee62358401903"
+          "sha256": "c362ca773e286454ee227f334514c9ce4ec55920d1f4cf5b0b10c0572424f8c6"
         },
         {
           "field": "body.0.paragraphs.6",
@@ -28766,6 +28874,41 @@
           "after": "পথ দিয়ে বিমানে ওঠেন",
           "occurrences": 1,
           "reason": "Correct short vowel, finite spelling, nasal consonant or corroborated same-person/organization spelling in narrow context; preserve claims."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "প্রপাগাণ্ডা",
+          "after": "প্রপাগান্ডা",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "সুইজারল্যাণ্ডের",
+          "after": "সুইজারল্যান্ডের",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "পাউণ্ড-ডলার",
+          "after": "পাউন্ড-ডলার",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "আণ্ডার",
+          "after": "আন্ডার",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "ইণ্ডেন্টিং",
+          "after": "ইন্ডেন্টিং",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
         }
       ],
       "unresolved": [],
@@ -28841,7 +28984,7 @@
         }
       },
       "proofreadingEvidence": {
-        "reviewedAt": "2026-12-12T06:49:27.413Z",
+        "reviewedAt": "2026-12-13T10:02:07.541466+00:00",
         "titleAndCaptionReviewed": true,
         "titleSha256": "723f2f3f28e5b7c742520d885cb13debe96d9e152fb4425a603b0ad6db280321",
         "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
@@ -28852,7 +28995,7 @@
           }
         ],
         "notes": [
-          "Read all seven paragraphs, title, caption and headings fully. Seven spelling occurrences in six guarded rules: five বাংলাদেশি vowels, present finite ওঠেন, same organization acronym আইসিআইজে corroborated by https://www.icij.org/investigations/panama-papers/. Preserve every financial legal historical political claim and figure without adjudication; older কর্মসূচী ভিরমি পাউণ্ড আণ্ডার ইণ্ডেন্টিং and foreign names retained. Owner main title and existing republication notice unchanged. Fresh visual archived-publisher identity/date evidence documented with four asset SHA256 hashes; live originals inaccessible. Image-only PDFs rendered for inspection, no fabricated text extraction."
+          "Fresh complete read of all paragraphs, title, caption and headings. Truncated output for226paragraphs4–5and251paragraphs1–3was separately reread in full. Preserve personal/foreign proper names, quotations, older accepted variants, numbers and claims. Only the listed foreign-word nasal spellings changed."
         ]
       }
     },
@@ -30775,7 +30918,7 @@
         },
         {
           "field": "body.0.paragraphs.3",
-          "sha256": "385de73112222c70541e1b3d726aeefb298b21872765a71d6beb16692b3f9593"
+          "sha256": "a243c97efc2a19af2d11c83b8e58a2b16cbbf3ce7e2969c7770efb86a8cf47a2"
         },
         {
           "field": "body.0.paragraphs.4",
@@ -30795,7 +30938,7 @@
         },
         {
           "field": "body.0.paragraphs.8",
-          "sha256": "afece061b16f3363d66c10401c98d2fdc75221be8eef21c2b097df0866a39deb"
+          "sha256": "47dfd9e2722edc3596fb603a8a81e1746ef81ca456a6d4b1248f0a4abf74e58b"
         },
         {
           "field": "body.0.paragraphs.9",
@@ -30863,6 +31006,20 @@
           "after": "দর খুব বেশি বাড়ার",
           "occurrences": 1,
           "reason": "Correct short-vowel spelling, a truncated verb, finite/infinitive vowel or missing genitive ending in narrow context; preserve meaning, names, quotations and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "বাসস্ট্যাণ্ডে",
+          "after": "বাসস্ট্যান্ডে",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "আণ্ডার",
+          "after": "আন্ডার",
+          "occurrences": 1,
+          "reason": "Foreign-word spelling uses dental ন. Dictionary/rule and context evidence: foreign-spelling-review-194.json. Spelling only; names of people, figures, claims and wording preserved."
         }
       ],
       "unresolved": [],
@@ -30878,7 +31035,7 @@
         "notes": "Original URL empty. Fresh exact-title/author search did not recover matching newspaper source. Internal manuscript and historical Facebook notes are not new independent publisher evidence; identity/date pending and primary date unchanged."
       },
       "proofreadingEvidence": {
-        "reviewedAt": "2026-12-12T07:58:35.977Z",
+        "reviewedAt": "2026-12-13T10:02:07.541466+00:00",
         "titleAndCaptionReviewed": true,
         "titleSha256": "1f8e4fcb40aca93e606bf5421b5695c7ae16a27330e579fd76e6e48ad942bedc",
         "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
@@ -30889,7 +31046,7 @@
           }
         ],
         "notes": [
-          "Read all thirteen stored paragraphs, title, caption and headings in four bounded outputs. Seven narrow corrections: infinitive ওঠার, দাবি, four বেশি, genitive সরকারের. Preserve converb উঠেও, প্রতিবেশী unaffected by context-specific বেশি rule, quoted labels, older স্ট্যাণ্ড উছিলা আণ্ডার চাকুরী, all personal/place names and all fuel/economic/policy/historical assertions, dates, amounts, percentages, arithmetic and numerical claims without factual correction. Preserve paragraph6-to7 split organization name and supplied publication caption/trailing bio/contact. Original URL absent; fresh exact-title/author search returned no results; internal/historical metadata alone not fresh publisher identity/date proof."
+          "Fresh complete read of all paragraphs, title, caption and headings. Truncated output for226paragraphs4–5and251paragraphs1–3was separately reread in full. Preserve personal/foreign proper names, quotations, older accepted variants, numbers and claims. Only the listed foreign-word nasal spellings changed."
         ]
       }
     },
