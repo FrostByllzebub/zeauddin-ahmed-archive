@@ -952,6 +952,13 @@ export const archiveMetadata = [
     "publishedDateLabel": "২৭ জানুয়ারি ২০২৪"
   },
   {
+    "slug": "2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama",
+    "title": "দ্বাদশ জাতীয় সংসদ নির্বাচনের একরারনামা",
+    "publication": "সংবাদ",
+    "publishedAt": "2024-01-21",
+    "publishedDateLabel": "২১ জানুয়ারি ২০২৪"
+  },
+  {
     "slug": "2024-01-06-mnda-arthnitih-smpdshali-votprarthi",
     "title": "মন্দা অর্থনীতি: সম্পদশালী ভোটপ্রার্থী",
     "publication": "সংবাদ",

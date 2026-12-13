@@ -1,0 +1,80 @@
+{
+  "checkedAt": "2026-12-13T09:31:13.061313+00:00",
+  "slug": "2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama",
+  "ledgerNumber": 504,
+  "intakeCheckpoint": "../intake/2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama.json",
+  "transcriptionCheckpoint": "election-source-transcription-181.json",
+  "dictionaryCheckpoints": [
+    "election-dictionary-182.json",
+    "election-title-dictionary-185.json"
+  ],
+  "duplicateCheckpoint": "election-duplicate-screen-183.json",
+  "proofreading": {
+    "sourcePageBlocks": 2,
+    "paragraphsRead": 2,
+    "spellingAndFontRepairOccurrences": 8,
+    "punctuationOccurrences": 1,
+    "numericSequencesVerifiedAgainstOriginalPdf": 17,
+    "sourceTranscriptionPreserved": true,
+    "personNamesAndAssertionsPreserved": true,
+    "paragraphBoundaries": "Two sequential PDF page text blocks; original source line wrapping/spacing normalized, no words reordered."
+  },
+  "sourceType": "Parliament Library prepared Sangbad copy. Primary newspaper webpage/author manuscript unknown; online date explicitly owner-confirmed. No publisher-issuedPDFclaim.",
+  "preImportGate": {
+    "checkedAt": "2026-12-13T09:28:53.706061+00:00",
+    "rawCatalogRecords": 503,
+    "passed": true,
+    "pdfReady": false,
+    "notes": "Original publisher URL unknown; do not generate a speculative original newspaper PDF. Existing institutional PDF and renderings are independently retained."
+  },
+  "sourceAndReferenceBackup": {
+    "folder": "G:\\My Drive\\05 Reference Library\\Articles\\Zeauddin Ahmed's Columns\\Original Source Captures\\2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama-parliament-library",
+    "verifiedAt": "2026-12-13T09:28:53.706061+00:00",
+    "files": [
+      {
+        "file": "2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama-library-copy.pdf",
+        "bytes": 259522,
+        "sha256": "b5c4530a1a56e094a8d2ee912d2110fe606fcac68670d99d78b158046f515189"
+      },
+      {
+        "file": "2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama-library-copy-page-1.png",
+        "bytes": 335561,
+        "sha256": "96c76b52cd4483e330d8205ed02fbc9f462e246bf24e6cc55463bda3f1dd428f"
+      },
+      {
+        "file": "2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama-library-copy-page-2.png",
+        "bytes": 310693,
+        "sha256": "3d58f7c7f4ffb4315db67addf090faa13427b9c0ea410cd9de8af4ac8a845f5a"
+      },
+      {
+        "file": "2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama-transcription.txt",
+        "bytes": 21284,
+        "sha256": "b6f1145025c37ea1f357ce02c5d4737c9c4183e7faeb83322bab8d2147120923"
+      },
+      {
+        "file": "2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama-archive-text.txt",
+        "bytes": 21073,
+        "sha256": "0c2ae98590b51f7193888e5ad9b542b0ece037ab7d1cadc1659428e4b47c751e"
+      },
+      {
+        "file": "election-source-transcription-181.json",
+        "bytes": 23140,
+        "sha256": "c538048426abbba2e93b96b914653a3c759e23f87dca21c264d9edd89c5ee023"
+      },
+      {
+        "file": "election-dictionary-182.json",
+        "bytes": 6390,
+        "sha256": "0e61bf3a93704005b632ce0fa9fe221cba0a7b6dc27c65b50770211febfaca5c"
+      },
+      {
+        "file": "election-duplicate-screen-183.json",
+        "bytes": 4544,
+        "sha256": "4e39900f5259f6faa9a903a8812d1019b9c0ebab6f66a7412a2b593df590bc9d"
+      }
+    ]
+  },
+  "unchangedExistingRecords": 502,
+  "libraryLabel": "গ্রন্থাগারে সংরক্ষিত কপি",
+  "intakeCandidateResolution": "added; canonical row504, no pending intake candidate remains. New row SEO/publication verification remains required.",
+  "publicationStatus": "Imported; full build and publication verification in progress."
+}

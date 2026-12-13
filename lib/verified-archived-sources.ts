@@ -30,6 +30,9 @@ export function articleSourceLink(article: Pick<ArchiveArticle, 'originalUrl' | 
   if (article.hideOriginalSource) return undefined;
   const url = article.displayOriginalUrl || article.originalUrl;
   if (!url) return undefined;
+  if (url.startsWith('https://library.parliament.gov.bd:8081/news_file/')) {
+    return {url, isArchived: false, label: 'গ্রন্থাগারে সংরক্ষিত কপি'};
+  }
   const isArchived = url.startsWith('https://web.archive.org/web/');
   return {url, isArchived, label: isArchived ? 'সংরক্ষিত মূল পাতা' : 'মূল পাতা'};
 }

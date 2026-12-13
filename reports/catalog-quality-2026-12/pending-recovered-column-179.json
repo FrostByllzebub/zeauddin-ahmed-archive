@@ -8,12 +8,12 @@
   "sourceCheckpoint": "parliament-library-preservation-177.json",
   "sourcePdfSha256": "b5c4530a1a56e094a8d2ee912d2110fe606fcac68670d99d78b158046f515189",
   "sourcePdf": "../source-evidence/parliament-library/2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama-library-copy.pdf",
-  "status": "awaiting-checked-transcription-and-intake",
+  "status": "intake-added-awaiting-publication",
   "scope": "BothPDFpages visually read. Exact headline absent from catalog; opening distinctive text absent from all502bodies. January27different column has different opening/body. Full checked transcription and full body duplicate comparison still required before intake. PDFtext extraction has broken ligature/Unicode mappings; do not import it blindly.",
   "remaining": [
-    "Recover and verify exactUnicode transcription against bothPDFpages",
-    "Complete spelling/punctuation review and exactcorrection log",
-    "Complete fullbody duplicate screen and explicitpostbaselineintake",
-    "Build/publish/liveverify and GitHubpush"
-  ]
+    "Build, publish, verify live and push GitHub"
+  ],
+  "canonicalSlug": "2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama",
+  "ledgerNumber": 504,
+  "resolutionCheckpoint": "../intake/2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama.json"
 }

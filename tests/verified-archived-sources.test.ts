@@ -55,3 +55,14 @@ test('source labels distinguish archive copies and preserve the owner-hidden sou
     url: 'https://sangbad.net/news/19510/', isArchived: false, label: 'মূল পাতা',
   });
 });
+
+test('institutional PDF copy has an explicit library label and does not invent an original publisher URL', () => {
+  const article = articles.find(a => a.slug === '2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama')!;
+  assert.equal(article.originalUrl, '');
+  assert.equal(article.publishedAt, '2024-01-21');
+  assert.deepEqual(articleSourceLink(article), {
+    url: 'https://library.parliament.gov.bd:8081/news_file/8bb0606899bc31d234eede803e967af741336b4245928443eabf32ac1d94f3a0.pdf',
+    isArchived: false, label: 'গ্রন্থাগারে সংরক্ষিত কপি',
+  });
+  assert.equal(articleSourceLink({...article, hideOriginalSource: true}), undefined);
+});
