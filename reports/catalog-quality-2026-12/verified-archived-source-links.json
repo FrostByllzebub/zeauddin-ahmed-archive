@@ -1599,6 +1599,29 @@
         "htmlSha256": "5bdc4fcbaa345dce6cf9c14a3096c1c1b0e3010ce804e479b12637ea327ff7b2",
         "scope": "All twelve manuscript paragraphs correspond to nine publisher main paragraphs. Manuscript0/1→source0;2→1;3/4→2;5→4;6→5;7→6;8/9→7;10→8;11→9. Publisher3 is a repeated pull quote;10 is disclaimer;11 biography. Numeric sequences match. Preserve manuscript Dr. honorifics, verb choices, quoted wording, split boundaries and all claims. Publisher byline prints জিয়াউদ্দীন আহমদে, a transposed surname; record that original string and preserve the owner-confirmed canonical author জিয়াউদ্দীন আহমেদ. Full corresponding text and bank-executive biography corroborate this as the same work; do not import the publisher typo."
       }
+    },
+    {
+      "number": 279,
+      "slug": "2021-09-18-talebander-srkar-gthn",
+      "before": {
+        "title": "তালেবানদের সরকার গঠন",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "publication": "সংবাদ",
+        "publishedAt": "2021-09-18",
+        "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/44970/?fbclid=IwAR1Jkmp-NzcAHf93StwRQq8RPZhQl0YumHnufGskZGbsTXqYZXnx32eMhXc",
+        "displayOriginalUrl": "",
+        "hideOriginalSource": false
+      },
+      "after": {
+        "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/44970/?fbclid=IwAR1Jkmp-NzcAHf93StwRQq8RPZhQl0YumHnufGskZGbsTXqYZXnx32eMhXc",
+        "displayOriginalUrl": "https://web.archive.org/web/20211024153332/http://sangbad.net.bd/opinion/post-editorial/44970/"
+      },
+      "evidence": {
+        "checkpoint": "archived-publisher-verification-237.json",
+        "archivedUrl": "https://web.archive.org/web/20211024153332id_/http://sangbad.net.bd/opinion/post-editorial/44970/",
+        "htmlSha256": "0bc35a2743483776330af9cf7cb8518ce7e8afe855e5d68c98d2813e902ae379",
+        "scope": "Full seven publisher main paragraphs correspond in order to catalog3–9. Publisher6 is a repeated pull quote from7; publisher8/9 are biography and email, matching catalog10/11. Preserve manuscript introductory date/title/byline paragraphs0–2 and source-URL paragraph12, all names, claims, numbers, framing and paragraph boundaries. The unresolved আইএসও আত্মঘাতী বোমা ফাটতে পারে occurs in both manuscript and primary source; do not silently change verb agency. Identity and primary online day are verified independently of that open editorial decision. Printed day is unknown. Original recorded URL, including its historical query string, is retained; the clean HTTP publisher path is inside an HTTPS archive reader link."
+      }
     }
   ]
 }

@@ -1122,21 +1122,39 @@
         "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/44970/?fbclid=IwAR1Jkmp-NzcAHf93StwRQq8RPZhQl0YumHnufGskZGbsTXqYZXnx32eMhXc"
       },
       "after": {
-        "authorNote": "The recorded Sangbad URL was checked on 2026-12-12: an independent direct HTTP request returned 200 after redirecting to sangbad.net, but the response was the generic মতামত opinion index, not this article. Web-tool retrieval of both domain variants failed. Current publisher identity and date cannot be independently reverified from these responses. The full stored manuscript has been read; one verb-meaning question is preserved separately in the audit ledger. The existing ১৮ সেপ্টেম্বর ২০২১ date and original URL are unchanged; the earlier unrelated Facebook result is not evidence for this article."
+        "authorNote": "Full seven publisher main paragraphs correspond in order to catalog3–9. Publisher6 is a repeated pull quote from7; publisher8/9 are biography and email, matching catalog10/11. Preserve manuscript introductory date/title/byline paragraphs0–2 and source-URL paragraph12, all names, claims, numbers, framing and paragraph boundaries. The unresolved আইএসও আত্মঘাতী বোমা ফাটতে পারে occurs in both manuscript and primary source; do not silently change verb agency. Identity and primary online day are verified independently of that open editorial decision. Printed day is unknown. Original recorded URL, including its historical query string, is retained; the clean HTTP publisher path is inside an HTTPS archive reader link. The earlier generic-index response and unrelated Facebook result remain in provenance history, not evidence against this archived match. Evidence: archived-publisher-verification-237.json and archived-publisher-preservation-238.json."
       },
       "evidence": {
-        "checkedAt": "2026-12-12T08:33:36.150593+00:00",
+        "checkedAt": "2026-12-13T12:01:46.266929+00:00",
+        "checkpoint": "archived-publisher-verification-237.json",
         "source": {
-          "checkedAt": "2026-12-12T08:33:36.150593+00:00",
-          "url": "https://sangbad.net.bd/opinion/post-editorial/44970/?fbclid=IwAR1Jkmp-NzcAHf93StwRQq8RPZhQl0YumHnufGskZGbsTXqYZXnx32eMhXc",
-          "status": 200,
-          "finalUrl": "https://sangbad.net/opinion/post-editorial/44970/",
-          "title": "মতামত | সংবাদ",
-          "articleContentVerified": false,
-          "notes": "Web tool failed to retrieve .net.bd and .net variants; independent direct HTTP request succeeded but served a generic opinion page. Do not label tool failure as publisher deletion/blocking or HTTP200 as article identity/date proof."
-        },
-        "scope": "Current note reconciliation only. Exact before fields remain guarded; body, primary publication, dates and recorded source URL unchanged. See ledger for edition uncertainty and wording decisions."
-      }
+          "url": "https://web.archive.org/web/20211024153332id_/http://sangbad.net.bd/opinion/post-editorial/44970/",
+          "publisherDateLabel": "জিয়াউদ্দীন আহমেদ : শনিবার, ১৮ সেপ্টেম্বর ২০২১",
+          "scope": "Full corresponding primary text, byline and visible online date. Printed day remains unknown."
+        }
+      },
+      "history": [
+        {
+          "retainedAt": "2026-12-13T12:01:46.266929+00:00",
+          "after": {
+            "authorNote": "The recorded Sangbad URL was checked on 2026-12-12: an independent direct HTTP request returned 200 after redirecting to sangbad.net, but the response was the generic মতামত opinion index, not this article. Web-tool retrieval of both domain variants failed. Current publisher identity and date cannot be independently reverified from these responses. The full stored manuscript has been read; one verb-meaning question is preserved separately in the audit ledger. The existing ১৮ সেপ্টেম্বর ২০২১ date and original URL are unchanged; the earlier unrelated Facebook result is not evidence for this article."
+          },
+          "evidence": {
+            "checkedAt": "2026-12-12T08:33:36.150593+00:00",
+            "source": {
+              "checkedAt": "2026-12-12T08:33:36.150593+00:00",
+              "url": "https://sangbad.net.bd/opinion/post-editorial/44970/?fbclid=IwAR1Jkmp-NzcAHf93StwRQq8RPZhQl0YumHnufGskZGbsTXqYZXnx32eMhXc",
+              "status": 200,
+              "finalUrl": "https://sangbad.net/opinion/post-editorial/44970/",
+              "title": "মতামত | সংবাদ",
+              "articleContentVerified": false,
+              "notes": "Web tool failed to retrieve .net.bd and .net variants; independent direct HTTP request succeeded but served a generic opinion page. Do not label tool failure as publisher deletion/blocking or HTTP200 as article identity/date proof."
+            },
+            "scope": "Current note reconciliation only. Exact before fields remain guarded; body, primary publication, dates and recorded source URL unchanged. See ledger for edition uncertainty and wording decisions."
+          },
+          "scope": "Earlier current-URL availability failure retained. New archived primary evidence resolves identity/date, not manuscript wording."
+        }
+      ]
     },
     "2021-08-12-arthnitir-punrgthne-bnggbndhu": {
       "before": {

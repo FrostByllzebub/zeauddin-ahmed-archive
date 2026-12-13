@@ -10209,7 +10209,13 @@
           "annotationId": "cb32e3b0-038c-4757-8f75-2539507bfc65",
           "confirmedAt": "2026-12-11T10:27:11.432823+00:00"
         }
-      ]
+      ],
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "97.1"
+        ]
+      }
     },
     {
       "number": 98,
@@ -12206,6 +12212,12 @@
         "checkpoint": "release-272.json",
         "verifiedAt": "2026-12-13T07:16:24.536383+00:00",
         "notes": "Verified archived primary link visible and original publisher URL retained in backend. All8 manuscript paragraphs and date unchanged."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "113.1"
+        ]
       }
     },
     {
@@ -12940,6 +12952,12 @@
         "url": null,
         "outcome": "Catalog originalUrl empty; fresh exact-title and author search returned unrelated material, no safe publisher match.",
         "scope": "Source search attempt only; identity/date pending."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "119.1"
+        ]
       }
     },
     {
@@ -14335,6 +14353,12 @@
         ],
         "historicalIntakePreserved": true,
         "primaryDateUnchanged": true
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "129.1"
+        ]
       }
     },
     {
@@ -14784,6 +14808,12 @@
         "checkpoint": "release-267.json",
         "verifiedAt": "2026-12-12T19:36:49.378795+00:00",
         "notes": "Verified archived primary link visible; original URL retained in backend. All manuscript paragraphs and date unchanged."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "132.1"
+        ]
       }
     },
     {
@@ -15346,6 +15376,14 @@
         "checkpoint": "owner-editorial-followup-213.json",
         "answer": "আল্লাহ রাব্বুল আলামিনের গজব ব্যবহার করুন",
         "confirmedAt": "2026-12-13T10:55:50.240472+00:00"
+      },
+      "legacyArchiveDiscoveryEvidence": {
+        "checkpoint": "legacy-publisher-capture-discovery-233.json",
+        "checkedAt": "2026-12-13T11:50:23.815571+00:00",
+        "exactLookupUrl": "https://sangbad.net.bd/opinion/post-editorial/111580/",
+        "captures": 0,
+        "outcome": "No capture returned for this exact lookup only; alternate host/path availability not disproved.",
+        "scope": "Discovery evidence only; no identity/date promotion for empty lookup results."
       }
     },
     {
@@ -15421,6 +15459,12 @@
             "timestamp": "2023-12-09T06:57:46.772Z",
             "scope": "English edition retrieved; metadata and matching opening/narrative checked. English translation not copyedited as part of Bengali proofreading."
           }
+        ]
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "138.1"
         ]
       }
     },
@@ -16580,6 +16624,14 @@
         "checkpoint": "owner-editorial-followup-197.json",
         "answer": "সময় যোগ করুন",
         "confirmedAt": "2026-12-13T10:16:13.042052+00:00"
+      },
+      "legacyArchiveDiscoveryEvidence": {
+        "checkpoint": "legacy-publisher-capture-discovery-233.json",
+        "checkedAt": "2026-12-13T11:50:23.815958+00:00",
+        "exactLookupUrl": "https://sangbad.net.bd/opinion/post-editorial/104077/",
+        "captures": 0,
+        "outcome": "No capture returned for this exact lookup only; alternate host/path availability not disproved.",
+        "scope": "Discovery evidence only; no identity/date promotion for empty lookup results."
       }
     },
     {
@@ -17706,7 +17758,13 @@
           "url": "https://www.presidentofindia.gov.in/former-presidents",
           "finding": "Official former-president roster identifies Dr. A.P.J. Abdul Kalam; correct আবুল to আবদুল in existing name without changing article claim."
         }
-      ]
+      ],
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "153.1"
+        ]
+      }
     },
     {
       "number": 154,
@@ -18159,6 +18217,12 @@
         "url": null,
         "outcome": "Catalog original URL empty. Fresh exact-title/author and distinctive event/award/group/person searches returned no safely attributable primary article or event record.",
         "scope": "No original URL invented. Primary identity/date stay independently unverified."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "157.1"
+        ]
       }
     },
     {
@@ -19037,6 +19101,12 @@
         "url": null,
         "outcome": "Exact-title author search found no matching source.",
         "scope": "Primary identity and publication date remain independently unverified; no invented URL or date."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "164.1"
+        ]
       }
     },
     {
@@ -19129,6 +19199,12 @@
         "checkpoint": "preserved-publisher-verification-012.json",
         "allAssetHashesPassed": true,
         "sourceCaptureDate": "2026-11-01T19:01:41.437Z"
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "165.1"
+        ]
       }
     },
     {
@@ -19482,6 +19558,12 @@
         "checkpoint": "release-268.json",
         "verifiedAt": "2026-12-12T19:45:07.297520+00:00",
         "notes": "Verified archived primary link visible and original URL retained in backend. All manuscript paragraphs and date unchanged."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "168.1"
+        ]
       }
     },
     {
@@ -20384,7 +20466,13 @@
           "url": "https://www.accessibledictionary.gov.bd/inc/inc_bn_bn.php?alp=%E0%A6%86&page=47",
           "note": "Dictionary attests আভাষণ as address/speech; preserve quoted essay title."
         }
-      ]
+      ],
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "175.1"
+        ]
+      }
     },
     {
       "number": 176,
@@ -21450,6 +21538,12 @@
         "section": "মুক্তবচন",
         "scope": "Read complete publisher main article through author bio corresponding to all nine local paragraphs. Publisher omits some manuscript clauses; retain edition differences. Both source and manuscript repeat ২০০৮০ year, pending owner. Online date agrees; printed date unknown.",
         "directHttpStatus": 403
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "184.1"
+        ]
       }
     },
     {
@@ -21698,7 +21792,14 @@
           ],
           "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
         }
-      ]
+      ],
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "186.1",
+          "186.2"
+        ]
+      }
     },
     {
       "number": 187,
@@ -22051,6 +22152,12 @@
         "checkpoint": "publisher-availability-002.json",
         "outcome": "no-retained-publisher-url",
         "notes": "Current catalog originalUrl is empty. Availability cannot be tested against an identified publisher page. This is an inventory-confirmed unknown, not a claim that no publisher page exists online. Existing manuscript/social provenance retained; identity/date review remains independent."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "189.1"
+        ]
       }
     },
     {
@@ -22969,6 +23076,12 @@
         "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/81654/",
         "displayOriginalUrl": "https://web.archive.org/web/20230201101917/https://sangbad.net.bd/opinion/post-editorial/81654/",
         "scope": "Pinned historical publisher replay; original URL preserved or recovered. Does not assert current publisher HTTP success, resolve date uncertainty, or change article text."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "195.1"
+        ]
       }
     },
     {
@@ -24843,7 +24956,13 @@
           ],
           "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
         }
-      ]
+      ],
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "208.1"
+        ]
+      }
     },
     {
       "number": 209,
@@ -24983,6 +25102,13 @@
         "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/77137/",
         "displayOriginalUrl": "https://web.archive.org/web/20221206080314/https://sangbad.net.bd/opinion/post-editorial/77137/",
         "scope": "Pinned historical publisher replay; original URL preserved or recovered. Does not assert current publisher HTTP success, resolve date uncertainty, or change article text."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "209.1",
+          "209.2"
+        ]
       }
     },
     {
@@ -25071,6 +25197,12 @@
         "checkpoint": "publisher-availability-002.json",
         "outcome": "no-retained-publisher-url",
         "notes": "Current catalog originalUrl is empty. Availability cannot be tested against an identified publisher page. This is an inventory-confirmed unknown, not a claim that no publisher page exists online. Existing manuscript/social provenance retained; identity/date review remains independent."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "210.1"
+        ]
       }
     },
     {
@@ -25905,7 +26037,13 @@
           ],
           "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
         }
-      ]
+      ],
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "216.1"
+        ]
+      }
     },
     {
       "number": 217,
@@ -26054,6 +26192,14 @@
         "notes": [
           "Read title caption headings and all seven paragraphs fully in three bounded outputs. Eleven narrow vowel spelling corrections including border-force acronym বিজিপি to বিজিবি with official spelling source; no agency identity substitution in Bangladesh border context. Preserve apostrophes older variants names quotations and all fuel prices exchange rates dates quantities costs tax medical climate economic political factual claims and forecasts. Current source redirects to generic listing, historical publisher note not counted fresh identity/date."
         ]
+      },
+      "legacyArchiveDiscoveryEvidence": {
+        "checkpoint": "legacy-publisher-capture-discovery-233.json",
+        "checkedAt": "2026-12-13T11:50:24.314913+00:00",
+        "exactLookupUrl": "https://sangbad.net.bd/opinion/post-editorial/73014/",
+        "captures": 0,
+        "outcome": "No capture returned for this exact lookup only; alternate host/path availability not disproved.",
+        "scope": "Discovery evidence only; no identity/date promotion for empty lookup results."
       }
     },
     {
@@ -26491,6 +26637,20 @@
         "paragraphsRead": 8,
         "titleAndCaptionReviewed": true,
         "notes": "Read all eight paragraphs title caption headings in three bounded outputs. Seven narrow short-vowel/consonant spelling or clause punctuation corrections. Preserve owner-confirmed family মহিউদ্দিন আহমেদ, all personal/family/doctor names quotations diagnoses test results procedures amounts historical medical political and workplace allegations, accepted older forms and foreign transliterations. Semicolon separates existing completed clauses without changing tense. No medical guidance or factual adjudication. Publisher URL inaccessible; historical matching source note not fresh identity/date evidence. Missing preposition question pending; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "221.1"
+        ]
+      },
+      "legacyArchiveDiscoveryEvidence": {
+        "checkpoint": "legacy-publisher-capture-discovery-233.json",
+        "checkedAt": "2026-12-13T11:50:24.360366+00:00",
+        "exactLookupUrl": "https://sangbad.net.bd/opinion/post-editorial/71198/",
+        "captures": 0,
+        "outcome": "No capture returned for this exact lookup only; alternate host/path availability not disproved.",
+        "scope": "Discovery evidence only; no identity/date promotion for empty lookup results."
       }
     },
     {
@@ -29026,6 +29186,12 @@
         "paragraphsRead": 7,
         "titleAndCaptionReviewed": true,
         "notes": "All seven paragraphs title caption headings read fully including split sentence across paragraphs4/5. Nine narrow spelling fixes in six rules. Preserve all names quotations historical political legal religious sexual/social claims and figures, accepted older forms থাইল্যাণ্ড কাহিনী বাঙ্গালী চাকুরি মুরব্বী. আপসোস preserved: government accessible dictionary attests alternative (https://accessibledictionary.gov.bd/bengali-to-english.php?q=আফসোস,+আপসোস). Sonagachi Bengali spelling corroborated Kolkata Anandabazar1540106, same explicitly named location; no factual relocation. Pending lexical ambiguity রাজপুত vs রাজপুত্র prevents full completion; no fresh primary source/date proof."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "241.1"
+        ]
       }
     },
     {
@@ -29381,6 +29547,14 @@
         "notes": [
           "Read title caption headings and all eight paragraphs fully. Three narrow finite/infinitive verb and noun-suffix spelling corrections. Preserve names foreign transliterations all geopolitical economic military legal historical statistical assertions forecasts allegations and numbers, quotations author opinions and accepted older forms ফিনল্যাণ্ড উছিলা ছিলো. Publisher60514 redirects to sangbad.net and renders generic opinion listing, not this article; historical matching-source note not treated as fresh identity/date evidence."
         ]
+      },
+      "legacyArchiveDiscoveryEvidence": {
+        "checkpoint": "legacy-publisher-capture-discovery-233.json",
+        "checkedAt": "2026-12-13T11:50:24.674970+00:00",
+        "exactLookupUrl": "https://sangbad.net.bd/opinion/post-editorial/60514/",
+        "captures": 0,
+        "outcome": "No capture returned for this exact lookup only; alternate host/path availability not disproved.",
+        "scope": "Discovery evidence only; no identity/date promotion for empty lookup results."
       }
     },
     {
@@ -29829,6 +30003,12 @@
         "paragraphsRead": 7,
         "titleAndCaptionReviewed": true,
         "notes": "Read all seven paragraphs, title, caption and headings fully in three bounded outputs. Two narrow finite/infinitive and নীতি spelling corrections. Preserve foreign names, all historical military geopolitical economic political legal claims and numerical forecasts without factual adjudication. Keep author wording and older variants ছিলো নেয়া. Ambiguous loan word অ্যাম্পিয়ারিং retained; contextual government source https://www.kmu.gov.ua/en/news/250593535 uses Aspirant country, not proof of exact intended word. Source URL empty; exact title/author search returned no results. Partial review is not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "250.1"
+        ]
       }
     },
     {
@@ -30779,6 +30959,12 @@
         "paragraphsRead": 9,
         "titleAndCaptionReviewed": true,
         "notes": "Read all nine paragraphs, title, caption and headings fully in three bounded outputs. Five narrow noun-case/finite-vowel/পাখির corrections. Preserve all names, quotations, historical religious legal medical political and social assertions and dates without factual adjudication, including the literal অনাবৃত wording and royal/place names. Government dictionary https://accessibledictionary.gov.bd/bengali-to-bengali/?alp=&page=1063 attests হেনস্তা/হেনস্থা/হেনেস্তা/হেনেস্থা; preserve alternate form. Keep other older/dialect/foreign spellings ওজু হিফাযত হজ্জ উছিলা কাহিনী. Possible missing word in paragraph0 unresolved; partial review not counted complete. Year-only publication label and precision must remain unknown-day; internal 2022-01-01 sort placeholder is not an actual online publication date."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "259.1"
+        ]
       }
     },
     {
@@ -31788,6 +31974,12 @@
         "paragraphsRead": 13,
         "titleAndCaptionReviewed": true,
         "notes": "Read all thirteen stored paragraphs, title, caption and headings in four bounded outputs. Five narrow corrections: publication-caption semicolon, দাবি and three বেশি. Context-bound replacements preserve প্রতিবেশীরা. Preserve all personal and location names, quotations, historical/medical/legal/criminal/political assertions, numerical claims and dates, older বন্দী গরীব ব্যাণ্ড বাণ্ডিল forms; no fact adjudication. Retain apparent redundant ZWJ shaping in অন‍্যায় rather than rewriting Unicode gratuitously. Supplied publication intro and trailing bio/contact retained. Paragraph7 আগুনে জ্বালিয়ে unclear; owner asked, original retained. Original URL absent, fresh search unrelated. Partial review is not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "267.1"
+        ]
       }
     },
     {
@@ -32326,6 +32518,12 @@
         "paragraphsRead": 12,
         "titleAndCaptionReviewed": true,
         "notes": "Read all twelve stored paragraphs, title, caption and headings in four bounded outputs. Four narrow corrections: two বেশিরভাগ, দাবি and noun-case মাদ্রাসার শিক্ষক. Preserve all personal/family/place/institution names, quotations, older সহি কাহিনী সম্বলিত একাউন্ট and all religious/medical/historical/political/social assertions, numbers and dates without factual adjudication. Government dictionary https://accessibledictionary.gov.bd/bengali-to-bengali.php?q=জাহান explicitly lists জাহান্নামি/জাহান্নামী, so source জাহান্নামী retained. Keep supplied publication caption and closing bio/contact. আল্লাহর রাব্বুল আলামিনের phrase owner-dependent, original preserved; partial review not counted complete. Original URL absent, exact-title/author search empty; no new identity/date proof."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "271.1"
+        ]
       }
     },
     {
@@ -32673,6 +32871,13 @@
         "paragraphsRead": 14,
         "titleAndCaptionReviewed": true,
         "notes": "Read all fourteen stored paragraphs, title, caption and headings in four bounded outputs. Three context-specific বেশি corrections only. Preserve owner-investigated কসকর/COSCOR reference, institution/brand names including ডেস্টিনি/ডেসটিনি variants, quotes, all economic/legal/historical/political claims, financial amounts/figures and dates without factual adjudication. Keep older অবসায়ন চাকুরী and manuscript intro/outro. বিজ্ঞপ্তি retained as a valid word rather than substituting বিজ্ঞাপন based on inferred intent. Missing word after দায় এবং and ভাগানোর/বাগানোর meaning question remain owner-dependent; original retained, partial review not counted complete. Original URL absent, fresh search unrelated; no fresh independent identity/date proof."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "274.1",
+          "274.2"
+        ]
       }
     },
     {
@@ -33109,7 +33314,15 @@
           ],
           "scope": "Only the affected complete paragraphs reread in this follow-up, including earlier corrections in those paragraphs. Original full-review evidence retained. No new full-column completion claimed; unresolved questions unchanged."
         }
-      ]
+      ],
+      "legacyArchiveDiscoveryEvidence": {
+        "checkpoint": "legacy-publisher-capture-discovery-233.json",
+        "checkedAt": "2026-12-13T11:50:24.711715+00:00",
+        "exactLookupUrl": "https://sangbad.net.bd/opinion/post-editorial/45673/",
+        "captures": 0,
+        "outcome": "No capture returned for this exact lookup only; alternate host/path availability not disproved.",
+        "scope": "Discovery evidence only; no identity/date promotion for empty lookup results."
+      }
     },
     {
       "number": 278,
@@ -33268,8 +33481,8 @@
       "url": "https://zeauddinahmed.com/articles/2021-09-18-talebander-srkar-gthn",
       "baselineTextSha256": "21a53c0fc245e0e57b4e6a5afec9892451f5cadd04bb153078e0a22f15149e06",
       "paragraphCount": 13,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "needs-owner-confirmation",
       "seo": "verified",
@@ -33367,6 +33580,30 @@
         "paragraphsRead": 13,
         "titleAndCaptionReviewed": true,
         "notes": "Read all thirteen stored paragraphs, title, caption and headings in four bounded outputs. Two narrow corrections: genitive জেহাদিদের in a gerund construction and হাজেরাদের→হাজারাদের for the already-described Afghan Shia community, not a personal name. The same ethnic-group spelling is corroborated by ProthomAlo https://www.prothomalo.com/opinion/column/তালেবান-ক্ষমতার-অংশীদার-হলে-অনেক-বিপদ and Jamuna https://www.jamuna.tv/news/562766. Preserve all other personal/foreign names, religious name variants, quotes, older সুন্নী জিহাদী and all geopolitical/economic/legal/historical/religious assertions, numerical claims including monetary amounts, and dates without factual adjudication. Keep source caption/closing/link. ফাটতে/ফাটাতে remains owner-dependent; partial review not counted complete. Direct publisher request now generic মতামত page, no new identity/date proof."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "279.1"
+        ]
+      },
+      "primarySourceEvidence": {
+        "checkedAt": "2026-12-13T12:01:46.266929+00:00",
+        "checkpoint": "archived-publisher-verification-237.json",
+        "url": "https://web.archive.org/web/20211024153332id_/http://sangbad.net.bd/opinion/post-editorial/44970/",
+        "scope": "Full seven publisher main paragraphs correspond in order to catalog3–9. Publisher6 is a repeated pull quote from7; publisher8/9 are biography and email, matching catalog10/11. Preserve manuscript introductory date/title/byline paragraphs0–2 and source-URL paragraph12, all names, claims, numbers, framing and paragraph boundaries. The unresolved আইএসও আত্মঘাতী বোমা ফাটতে পারে occurs in both manuscript and primary source; do not silently change verb agency. Identity and primary online day are verified independently of that open editorial decision. Printed day is unknown. Original recorded URL, including its historical query string, is retained; the clean HTTP publisher path is inside an HTTPS archive reader link."
+      },
+      "sourcePreservationEvidence": {
+        "checkpoint": "archived-publisher-preservation-238.json",
+        "referenceHashesVerified": true
+      },
+      "legacyArchiveDiscoveryEvidence": {
+        "checkpoint": "legacy-publisher-capture-discovery-233.json",
+        "checkedAt": "2026-12-13T11:50:25.022746+00:00",
+        "exactLookupUrl": "https://sangbad.net.bd/opinion/post-editorial/44970/",
+        "captures": 1,
+        "outcome": "Full corresponding source retrieved; see archived-publisher-verification-237.json.",
+        "scope": "Discovery evidence only; no identity/date promotion for empty lookup results."
       }
     },
     {
@@ -33952,6 +34189,12 @@
         "checkpoint": "release-270.json",
         "verifiedAt": "2026-12-13T06:43:12.790263+00:00",
         "scope": "Five exact corrections across4articles verified in live HTML; all44storedparagraphs match reviewed catalog. Eight new/old-form live search queries with year filters passed. No other text or metadata changed."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "283.1"
+        ]
       }
     },
     {
@@ -34059,6 +34302,12 @@
         "paragraphsRead": 14,
         "titleAndCaptionReviewed": true,
         "notes": "Read all fourteen stored paragraphs, title/caption/headings in four bounded outputs. Two narrow rules/three occurrences: two বিমানে ওঠার and জড়ো হওয়া in border-gathering context. Preserve all quoted words, names/place names, তালিবান/তালেবান and আল-কায়দা/আল-কায়েদা variants, older খিলজী চাকুরী নক্সাল গাদ্দাফী রীতিমত আপোষহীন, apostrophe in মা’কে and all political/legal/religious/historical/social/military/economic assertions, figures and dates without factual adjudication. Preserve correct উঠতেই and উঠিয়ে, source caption and closing. ব্যভিচারের/ব্যভিচারীর remains owner-dependent; partial review not counted complete. Publisher URL absent, fresh query empty, no new identity/date proof."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "284.1"
+        ]
       }
     },
     {
@@ -35016,6 +35265,12 @@
       "sourceEvidence": {
         "checkedAt": "2026-12-12T09:15:39.316706+00:00",
         "notes": "Original publisher URL absent. Fresh exact-title/author searches did not recover an attributable original publisher page. Facebook share timestamp 10 July is not treated as proof of an online newspaper date; manuscript identifies 11 July. Identity and primary date remain pending."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "291.1"
+        ]
       }
     },
     {
@@ -37149,7 +37404,22 @@
           "url": "https://www.dpp.gov.bd/upload_file/gazettes/12971_16365.pdf",
           "scope": "Government gazette identifies secretary ভূঁইয়া শফিকুল ইসলাম; spelling variation recorded, no role or name expansion imported."
         }
-      ]
+      ],
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "305.1",
+          "305.2"
+        ]
+      },
+      "legacyArchiveDiscoveryEvidence": {
+        "checkpoint": "legacy-publisher-capture-discovery-233.json",
+        "checkedAt": "2026-12-13T11:50:25.066762+00:00",
+        "exactLookupUrl": "https://sangbad.net.bd/opinion/post-editorial/32483/",
+        "captures": 0,
+        "outcome": "No capture returned for this exact lookup only; alternate host/path availability not disproved.",
+        "scope": "Discovery evidence only; no identity/date promotion for empty lookup results."
+      }
     },
     {
       "number": 306,
@@ -38034,7 +38304,13 @@
           "url": "https://accessibledictionary.gov.bd/bengali-to-english.php?q=%E0%A6%89%E0%A7%8E%E0%A6%B8%E0%A6%B0%E0%A7%8D%E0%A6%97",
           "scope": "Government dictionary nearby entry explicitly defines উৎসারণ as act of throwing upwards, with উৎসারিত thrown/pressed upwards; retain author poetic আলো উৎসারণের rather than infer typo."
         }
-      ]
+      ],
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "311.1"
+        ]
+      }
     },
     {
       "number": 312,
@@ -39499,6 +39775,12 @@
       "sourceEvidence": {
         "checkedAt": "2026-12-12T10:21:54.243583+00:00",
         "notes": "Original publisherURL absent. Fresh exact-title/byline search returned unrelated material, no matching primary page. Historical Facebook/manuscript3January2021সংবাদ retained; primary identity/date remain pending."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "321.1"
+        ]
       }
     },
     {
@@ -40516,6 +40798,14 @@
         "notes": [
           "Actually read all six paragraphs plus title/caption/empty heading in two bounded outputs. No unambiguous spelling or punctuation correction needed. Preserve older নবীজী, হযরত, শার্লি/শার্লে transliteration variants, names, mixed quotation conventions and author historical/religious/political statements, percentages and dates. Date discrepancy is a separate provenance issue, not unresolved text. New guarded note distinguishes generic current source index from historical intake claim."
         ]
+      },
+      "legacyArchiveDiscoveryEvidence": {
+        "checkpoint": "legacy-publisher-capture-discovery-233.json",
+        "checkedAt": "2026-12-13T11:50:25.431592+00:00",
+        "exactLookupUrl": "https://sangbad.net.bd/opinion/post-editorial/16614/",
+        "captures": 0,
+        "outcome": "No capture returned for this exact lookup only; alternate host/path availability not disproved.",
+        "scope": "Discovery evidence only; no identity/date promotion for empty lookup results."
       }
     },
     {
@@ -40978,6 +41268,12 @@
           }
         ],
         "notes": "Full seven paragraphs plus title/caption/empty heading actually read in two bounded outputs during227build. Five clear case/finite/vowel/dictionary corrections proposed; unresolved হয়/যায় retained pending owner. Government language-guidance extracted শুদ্ধ/অশুদ্ধ table and independent lexicon support অসূর্যস্পশ্যা; screenshot retrieval failed, no visual-inspection claim. Owner-dependent phrase prevents complete-review count. Preserve owner কাউয়া, individual/institution names, rape allegations and all historical/religious/social statements, counts, dates and rhetorical language. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "335.1"
+        ]
       }
     },
     {
@@ -41479,6 +41775,12 @@
           }
         ],
         "notes": "All six paragraphs plus title/caption/empty heading actually read in two bounded outputs. Three clear corrections: organization name ইসলামী (own website and contemporary burial context), locative প্রতিষ্ঠানে চাকরি, finite ওঠে. Preserve ambiguous সবজি বিপন্ন কৃষকদের pending owner. Keep নশ্বরবাসী coinage, personal names শর্মিলা/কিশোর কুমার দাশ/সালমান খান ইয়াসীন, all historical pandemic/clinical/political/religious/alleged-event statements, counts/donations/dates and quotation/dialect including গো-চোনা. No factual correction or institution service claims adopted; no current medical advice. Original publisherURL absent; fresh exact-title/byline query returned unrelated results. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "340.1"
+        ]
       }
     },
     {
@@ -41738,6 +42040,14 @@
         "notes": [
           "Freshly read all9 current paragraphs/title/caption/emptyheading in bounded outputs. One dictionary-supported lexical-form correction ঔৎসুক্য মানুষ→উৎসুক মানুষ; noun versus adjective distinction directly established by government dictionary and full sentence. No owner approval invented; question resolved by new lexical evidence. Preserve prior four narrow edits, all names including ওয়াহিদুজ্জমান, quotations, historical claims, date and stable URL. Paragraph7/8 sentence split preserved; no structural rewrite. Independent publisher identity/date remain pending."
         ]
+      },
+      "legacyArchiveDiscoveryEvidence": {
+        "checkpoint": "legacy-publisher-capture-discovery-233.json",
+        "checkedAt": "2026-12-13T11:50:25.465865+00:00",
+        "exactLookupUrl": "https://sangbad.net.bd/opinion/sub-editorial/10490/",
+        "captures": 0,
+        "outcome": "No capture returned for this exact lookup only; alternate host/path availability not disproved.",
+        "scope": "Discovery evidence only; no identity/date promotion for empty lookup results."
       }
     },
     {
@@ -43019,6 +43329,12 @@
           }
         ],
         "notes": "Full six paragraphs, title/caption/empty heading actually read in two bounded outputs. Correct only হওয়া পর্যন্ত and locative শরীরে. Owner asked missing designation in ওষুধ কোম্পানীর বড় ভাই; preserve pending confirmation and do not invent এমডি/মালিক. Government dictionary explicitly attests সনাক্ত=শনাক্ত and বালসুলভ, preserve these and older আমদানী/কোম্পানী/বেশী/এন্টিবডি variants. Preserve direct executive quotes, author brother মুনির উদ্দিন আহমেদ and all names; all historical clinical/testing/cost/political/corruption assertions and quantities remain unchanged, no current medical guidance. Fresh source search returned related reports, not attributable same column, originalURL absent. Historical9May share and10Maycaption retained without certifying online date. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "354.1"
+        ]
       }
     },
     {
@@ -43212,6 +43528,13 @@
         "originalUrl": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%AE%E0%A6%BE%E0%A6%93%E0%A6%B2%E0%A6%BE%E0%A6%A8%E0%A6%BE%2B%E0%A6%86%E0%A6%A8%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%B0%2B%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%BE-75377/",
         "displayOriginalUrl": "https://web.archive.org/web/20210415101416/http://print.thesangbad.net/opinion/post-editorial/%E0%A6%AE%E0%A6%BE%E0%A6%93%E0%A6%B2%E0%A6%BE%E0%A6%A8%E0%A6%BE%2B%E0%A6%86%E0%A6%A8%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%B0%2B%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%BE-75377/",
         "scope": "Pinned historical publisher replay; original URL preserved or recovered. Does not assert current publisher HTTP success, resolve date uncertainty, or change article text."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "356.1",
+          "356.2"
+        ]
       }
     },
     {
@@ -44311,6 +44634,12 @@
         "liveVersion": 265,
         "liveVerifiedAt": "2026-12-12T18:56:18.585085+00:00",
         "releaseCheckpoint": "release-265.json"
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "366.1"
+        ]
       }
     },
     {
@@ -44851,6 +45180,12 @@
           }
         ],
         "notes": "Full seven paragraphs plus title/caption/empty heading actually read in two bounded outputs during233build. Three clear future spelling candidates উঠে আসা,কর্মকাণ্ড চালায়,হয়ে গেলে. Owner asked ambiguous সহায়তায় wording, no substitution or factual assessment. Preserve all military/geopolitical/war-casualty/attack/alleged-responsibility assertions, predictions, proper-name transliterations, numbers/dates and direct quotes, not current conflict reporting. Keep older মার্কিনীদের/চারিদিকে/ধর্না/প্রণালী and original rhetorical syntax. SourceURL absent, fresh exact-title/byline query returned no results;11Januaryshare/12Januarycaption not independent primary publication proof. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "371.1"
+        ]
       }
     },
     {
@@ -45151,6 +45486,12 @@
           }
         ],
         "notes": "Full thirteen stored paragraphs plus title/caption/empty heading actually read in three bounded outputs. No clear spelling or punctuation edit applied; owner asked whether ধর্মতত্ত্বের should be ধর্মতত্ত্ববিদের in paragraph3, preserve original until confirmed and exclude complete count. Government dictionary distinguishes theology ধর্মতত্ত্ব and theologian ধর্মতত্ত্ববিদ; not an automatic factual substitution. Dictionary attests বিধ্বংস as noun destruction, retain nominal বিমান বিধ্বংস হলে rather than forcibly replace with adjective বিধ্বস্ত. Preserve all religious/medical/legal/history claims, donor/private/public names and all figures/dates, direct scripture/English quotes, older আঙ্গুল and title/caption. Preserve intake0–2andbio/email11–12, paragraph7endingঅপরাপর continuing8অঙ্গ-প্রত্যঙ্গ; no structural cleanup or medical/religious advice. SourceURL absent, fresh title/byline query unrelated;21Decshare/22Deccaption not primary online date proof. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "374.1"
+        ]
       }
     },
     {
@@ -45486,6 +45827,12 @@
           }
         ],
         "notes": "Full twelve stored paragraphs plus title/caption/empty heading actually read in three bounded outputs during234build. Three narrow future spelling candidates লেখেন,গানগুলোর,ওঠেন. Owner asked damaged record-drama name বড়– দাস; preserve until confirmed, no unsupported restoration. Preserve owner brother মহিউদ্দিন আহমেদ and friend মাসুদা খান ইতি, all musician/private names and all song/film/poem titles/lyrics and actor quotes verbatim. Preserve author final correction note about previous onion column লক্ষ টন, originalintake0–2andbio/email10–11. All historic biographical/political/musical/dates/counts assertions unchanged, no factual or attribution correction. Empty originalURL, fresh exact-title/byline query unrelated;1December2019retained without independent primary certification. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "377.1"
+        ]
       }
     },
     {
@@ -45618,6 +45965,12 @@
           }
         ],
         "notes": "Full thirteen paragraphs plus title/caption/empty heading actually read in three bounded outputs during234packaging. Four narrow future spelling candidates হওয়ার কারণে,না ওঠা,নাভিশ্বাস ওঠে,মসজিদে যেতে. Owner asked missing verb after পণ্য; no guessing. Preserve all historical economic/agricultural/medical/religious/asserted-policy facts/counts/date/amounts and direct hadith quote and named coworker জহুরুল ইসলাম নসু. Preserve all statistics units টন despite377author correction note লক্ষ টন; informational unit correction outside spelling-only scope, not applied. Preserve intake0–2andbio/email11–12. Dictionary confirms পিয়াজ and পেয়াজ valid variants; no blanket modernization. SourceURL absent, exact-title/byline query did not recover attributable primary;23Novshare/24Novcaption not independent online publication proof. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "378.1"
+        ]
       }
     },
     {
@@ -48932,6 +49285,13 @@
         "originalUrl": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A7%8C%E0%A6%A4%E0%A7%81%E0%A6%95+%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE+%E0%A6%86%E0%A6%A8%E0%A6%BF%E0%A6%B8+%E0%A6%AD%E0%A6%BE%E0%A6%87-53067/",
         "displayOriginalUrl": "https://web.archive.org/web/20190520191458/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A7%8C%E0%A6%A4%E0%A7%81%E0%A6%95+%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE+%E0%A6%86%E0%A6%A8%E0%A6%BF%E0%A6%B8+%E0%A6%AD%E0%A6%BE%E0%A6%87-53067/",
         "scope": "Pinned historical publisher replay; original URL preserved or recovered. Does not assert current publisher HTTP success, resolve date uncertainty, or change article text."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "404.1",
+          "404.2"
+        ]
       }
     },
     {
@@ -51364,7 +51724,13 @@
           "question": "Confirm manuscript heading date as online publication date? Existing Facebook provenance note claims same date, but original publisherURL unavailable; do not promote placeholder or assume printed/online dates equivalent.",
           "askedAt": "2026-12-12T13:18:20.227060+00:00"
         }
-      ]
+      ],
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "423.1"
+        ]
+      }
     },
     {
       "number": 424,
@@ -51594,6 +51960,13 @@
         "originalUrl": "https://print.thesangbad.net/opinion/post-editorial/গণতান্ত্রিক+নির্বাচন-42882/",
         "displayOriginalUrl": "https://web.archive.org/web/20190320094434/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%97%E0%A6%A3%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%95+%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8-42882/",
         "scope": "Pinned historical publisher replay; original URL preserved or recovered. Does not assert current publisher HTTP success, resolve date uncertainty, or change article text."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "425.1",
+          "425.2"
+        ]
       }
     },
     {
@@ -51706,6 +52079,14 @@
           "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
         ],
         "recordedAt": "2026-12-12T13:25:03.211Z"
+      },
+      "legacyArchiveDiscoveryEvidence": {
+        "checkpoint": "legacy-publisher-capture-discovery-233.json",
+        "checkedAt": "2026-12-13T11:50:25.791183+00:00",
+        "exactLookupUrl": "https://print.thesangbad.net/opinion/post-editorial/মাশরাফি+ভোট+প্রার্থী-42361/",
+        "captures": 0,
+        "outcome": "No capture returned for this exact lookup only; alternate host/path availability not disproved.",
+        "scope": "Discovery evidence only; no identity/date promotion for empty lookup results."
       }
     },
     {
@@ -53340,6 +53721,12 @@
           }
         ],
         "notes": "Actually read all22 stored paragraphs/title/caption/emptyheading in three bounded outputs. Four narrow case-suffix corrections. Paragraph15 missing connector potentially দেখে asked owner, completecount excluded. Preserve direct quoted dialect খুনিগো/কইরা, duplicated gangnames and আবার, historical policing/criminal/armedconflict allegations, minor testimony and facts/figures. Keep সংগঠিতসন্ত্রাস as potentially organizedterror rather than assume সংঘটিত; old variantsঘুপচি/কারো/গ্রেফতার and exact emailidentifier eauddinahmed not guessed repair. OriginalURL/authorNote absent; fresh exacttitle/byline query unrelated, primaryverification pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "439.1"
+        ]
       }
     },
     {
@@ -54400,6 +54787,13 @@
         "liveVersion": 265,
         "liveVerifiedAt": "2026-12-12T18:56:18.585085+00:00",
         "releaseCheckpoint": "release-265.json"
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "446.1",
+          "446.2"
+        ]
       }
     },
     {
@@ -54781,6 +55175,12 @@
           }
         ],
         "notes": "Actually read all15 paragraphs/title/caption/emptyheading in three bounded outputs. No unambiguous spelling/punctuation edits. Potentialextraসময় in paragraph5 ownerasked; wholetextunchanged, fullcompletioncount excluded. Preserve all historical political/election/financial/securityclaims, counts/dates/names and privatefamily/professional anecdotes, no factupdates. Keep attested/authorvariantsটাকশাল/কর্পোরেশন/গেইট/ঢুকার/টঙ্গী/টঙ্গি/বেড়িয়ে, incompleteidiomউড়েএসেজুড়ে not rewritten. SourceURL/authorNote absent; fresh exacttitle/bylinequery noresults, primaryidentity/date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "449.1"
+        ]
       }
     },
     {
@@ -55953,6 +56353,12 @@
           }
         ],
         "notes": "Actually read all16 paragraphs/title/caption/emptyheading in three bounded outputs. Three finiteverb corrections ওঠে outside quotedwords. ধর্মগতপ্রাণ ambiguity ownerasked, original retained and fullcompletioncount excluded. Preserve all historical atrocities/legal/political accusations and namedindividualsincludingসানজিরাম/চন্দ্রপ্রকাশগঙ্গা/লালসিং/মাহবুবামুফতি, all quotes, original title without extra comma, oldহেনেস্থা/ধরণী/খরস্রোতে. Preserve factual authorcorrectionparagraph13 তৈমুরলং/বাবর exactly and other assertions notfactrepair. All intake/bio/email retained. SourceURL/authorNote absent; exacttitle/bylinequery unrelated, independentidentity/date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "457.1"
+        ]
       }
     },
     {
@@ -57253,6 +57659,12 @@
         "liveVersion": 265,
         "liveVerifiedAt": "2026-12-12T18:56:18.585085+00:00",
         "releaseCheckpoint": "release-265.json"
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "466.1"
+        ]
       }
     },
     {
@@ -57378,6 +57790,12 @@
           }
         ],
         "notes": "Actually read all18 stored paragraphs/title/caption/empty heading in three bounded outputs. One clear suffix correction শত চেষ্টায়ও. Preserve all historical aviation, mosquito biology, health, pesticide, environmental and political claims including 47 teeth, sex roles, counts and DDT restrictions; no informational correction or current medical guidance. Keep airline transliteration variants, এক্তিয়ার/সময়মত/নেবানো/নারিকেল/ভিজা and quotations, proper names অর্ণব/জিতু/আনিসুল হক, intake/bio/email. Repeated মশার phrase explicitly owner pending. Exact title/byline search unrelated; no primary identity/date verification. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "467.1"
+        ]
       }
     },
     {
@@ -57803,6 +58221,12 @@
           }
         ],
         "notes": "Actually read all16 stored paragraphs/title/caption/emptyheading in three bounded outputs. Two clear suffix corrections মধ্যে and ফিলিস্তিনি for people. Preserve all historical political, legal and international-relations assertions, historical dates, geography, names, quoted legislation, old জানুয়ারী/ইসরাইলী/দিল্লী/বৃটেন/ছিলো variants and authorbio/email. No factual corrections. Paragraph3 potential missing negative explicitly owner pending. Footer claims14January2018; do not promote unknown online date from manuscript. Exact-title/byline search noresults; primary identity/date unverified. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "470.1"
+        ]
       }
     },
     {
@@ -58494,6 +58918,13 @@
           }
         ],
         "notes": "Actually read all19 stored paragraphs/title/caption/emptyheading in three bounded outputs. Three clear word/verb spelling corrections অভিহিত/ওঠে/ওঠা. Preserve medical/legal/insurance claims, historical statistics and allegations without factual correction or current guidance, exact quoted Facebook comment including এর ফ্রি/করছেন বলেন rather than editorializing thirdparty quotation, all clinician/official names and biography/email. Two malformed narrative passages explicitly pending owner, retained. Manuscript footer4February2018 not independent online date. Exacttitle/byline search unrelated; primary identity/date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "475.1",
+          "475.2"
+        ]
       }
     },
     {
@@ -58905,6 +59336,12 @@
           }
         ],
         "notes": "Actually read all13 stored paragraphs/title/caption/emptyheading in two bounded outputs. Three narrow noun/case corrections উদ্বেগের/মুসলমানের/ঘটনায়. Preserve all historical crime allegations, casualties, dates and legal/immigration/religious/political assertions, biographical names including আকায়েদ উল্লাহ, narrator generalizations and older খুশী/চাকুরী/ছিলো/মার্কিনীদের variants without factual correction. Paragraph9 malformed connector explicitly owner pending. No primaryURL/authorNote or dated intake; exacttitle/byline search noresults, independent identity/date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "478.1"
+        ]
       }
     },
     {
@@ -59013,6 +59450,12 @@
           }
         ],
         "notes": "Actually read all12 stored paragraphs/title/caption/emptyheading in two bounded outputs. Two narrow suffix/pronoun corrections বিজ্ঞানের/আমরা. Preserve all technology, historical/religious/biographical/legal claims, names including author MartinLutherKing conflation and Hypatia narrative without factual repair, dates and quotations, family names আবদুর রশীদ মাস্টার/মুনির উদ্দিন আহমেদ, theatrical titles and older কোম্পানী/ডাইনী/শাড়ী/আপোষ/অনবচ্ছিন্ন variants. No structural rewrite. Ambiguous জাগরুক explicitly owner pending. PrimaryURL/authorNote absent, exacttitle/bylinequery noresults; independent identity/date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "479.1"
+        ]
       }
     },
     {
@@ -59421,6 +59864,12 @@
           }
         ],
         "notes": "Actually read all17 stored paragraphs/title/caption/emptyheading in three bounded outputs. Two narrow case/verb corrections সকালে/ওঠে. Preserve historical violence allegations and identified persons, quoted posts and religious quotations, all censusdates/percentages, political and international claims without factual repair; older হাল্কা/ছিলো/হামিদী and authorstyle retained. Ambiguous transitiveverb পুড়বে versus পোড়াবে explicitly ownerpending. No publisherURL/authorNote or datedintake; exacttitle/byline query returned distinct later authorarticle and unrelated books, not matching primarypublication. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "482.1"
+        ]
       }
     },
     {
@@ -59771,6 +60220,12 @@
           }
         ],
         "notes": "Actually read all13 stored paragraphs/title/caption/emptyheading in two bounded outputs. Three narrow corrections হাসপাতালে/দিয়েছে/সংক্রামক adjective. Preserve all historical legal/medical/animalbehavior claims, numericaldetails, allegations and names, direct quoted dialect/religious/literary statements verbatim. Preserve author erroneous queen/filmclaims corrected explicitly in part2paragraph13, no factual rewriting. OriginalURL/authorNote absent, exacttitle/byline/year query noresults. Ambiguous জিঘাংসাকে explicitly ownerpending. Primary identity/date remain pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "485.1"
+        ]
       }
     },
     {
@@ -60118,6 +60573,12 @@
           }
         ],
         "notes": "Actually read all18 stored paragraphs/title/caption/emptyheading in three bounded outputs. Two narrow case/finiteverb corrections যুক্তরাজ্যকেও/ওঠে. Preserve all historical medical/clinical claims including anecdotaldiagnoses/treatments, allegations, officials and propernames, money/counts/dates, direct thirdpartyquotes verbatim (including এয়ার অ্যাম্বুলেন্স ওঠাবেন), older অধিদফতর/আঙ্গিনা/ধর্ণা/এক্ষুণি/স্বত্ববান variants. No current medical guidance, factual corrections or structural rewrite. Ambiguous শরণাপন্ন explicitly ownerpending, no guessed replacement. OriginalURL/authorNote absent; exacttitle/firstpartquery noresults; primaryidentity/online date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "488.1"
+        ]
       }
     },
     {
@@ -60277,6 +60738,14 @@
           "Imported saved actual full read only after every paragraph/title/caption/heading matched current frozen export; no historical486 inference."
         ],
         "recordedAt": "2026-12-12T15:10:10.411Z"
+      },
+      "legacyArchiveDiscoveryEvidence": {
+        "checkpoint": "legacy-publisher-capture-discovery-233.json",
+        "checkedAt": "2026-12-13T11:50:26.358090+00:00",
+        "exactLookupUrl": "https://print.thesangbad.net/opinion/post-editorial/স্বাস্থ্য+খাতের+স্বীকৃতি-9200/",
+        "captures": 0,
+        "outcome": "No capture returned for this exact lookup only; alternate host/path availability not disproved.",
+        "scope": "Discovery evidence only; no identity/date promotion for empty lookup results."
       }
     },
     {
@@ -60483,6 +60952,12 @@
           }
         ],
         "notes": "Actually read all33 stored paragraphs/title/caption/emptyheading in four bounded outputs. Four narrow finiteverb/case corrections ওঠে/ভাগাড়/মৃত্যু সংবাদ/প্রযুক্তির. Preserve all historical legal, medical, political and technology claims including selfitis/Einstein attribution and figures without factual repair or current guidance, exact friendquotes/dialect and familyanecdotes, older ফেইসবুক/পূজারী/কর্পোরেশন/ইসরাইলী/শরীফ/হ্যাকড্ variants. Preserve splitquoteparagraphs0–2 and29–30, no structural rewrite. Ambiguous সমতে explicitly ownerpending. PrimaryURL/authorNote absent, exacttitle/bylinequery noresults; identity/online date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "490.1"
+        ]
       }
     },
     {
@@ -61317,6 +61792,12 @@
           }
         ],
         "notes": "Actually read all24 stored paragraphs/title/caption/emptyheading in four bounded outputs. One narrow finiteverb correction ওঠে. Preserve all historical sexualviolence allegations, consent/legal/social assertions, literaryplot/mythology, victim and accusednames, dates/counts and biographicalclaims without informationalrewrite; every directquote/booktitle retained verbatim including প্রধানমন্ত্রীত্বের নয় মাস and regional utterances. Keep older কুরবানী/ঘটকালী/মহামারী/কাহিনী/ধর্না/পড়ালিখা variants and authorstyle. Ambiguous তার বিপদ রক্ষা explicitly ownerpending. PrimaryURL/authorNote absent; exacttitle/byline search unrelatedbooks; independent identity/date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+      },
+      "ownerDecisionReferences": {
+        "checkpoint": "owner-decision-packet-239.json",
+        "issueIds": [
+          "495.1"
+        ]
       }
     },
     {
@@ -62721,5 +63202,13 @@
       "resolutionCheckpoint": "../intake/2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama.json",
       "resolvedAt": "2026-12-13T09:28:53.706061+00:00"
     }
-  ]
+  ],
+  "ownerDecisionPacket": {
+    "checkpoint": "owner-decision-packet-239.json",
+    "readableFile": "owner-decision-packet-239.md",
+    "createdAt": "2026-12-13T11:55:33.670980+00:00",
+    "pendingArticles": 61,
+    "pendingIssues": 70,
+    "scope": "Owner-sensitive wording only. No decisions inferred; all pending excerpts remain unchanged."
+  }
 }
