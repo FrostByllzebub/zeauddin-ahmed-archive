@@ -12692,8 +12692,8 @@
       "url": "https://zeauddinahmed.com/articles/2024-06-15-bangladesh-bank-e-sangbadikder-probesh-niye-bitorko",
       "baselineTextSha256": "28ec27e4fbd9d0b1a3d3df7f8d3d720a86f1c4641d6dc8dd5a3feaafccf6760e",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -12757,10 +12757,10 @@
         "scope": "All501 live canonical article title/description/canonical/social/Article schema and section/language/sitemap checked; zero technical failures. Smoke verified501routes/images, security, search/feed/private denial. Technical consistency only; not independent publisher date/identity, Search Console or field performance."
       },
       "sourceAvailabilityEvidence": {
-        "outcome": "Fresh exact-title plus author search returned unrelated results, no safe matching publisher URL.",
-        "originalUrl": null,
-        "scope": "Search attempt only, primary identity/date not verified.",
-        "checkedAt": "2026-12-11T11:14:13.226220+00:00"
+        "checkedAt": "2026-12-13T08:13:48.170999+00:00",
+        "url": "https://web.archive.org/web/20250811112403id_/https://sangbad.net.bd/opinion/post-editorial/2024/121142/",
+        "outcome": "Distinct later indexed primary snapshot retrieved and fully compared; supersedes earlier unsuccessful searches and raw capture429.",
+        "scope": "Historical snapshot only; no current live publisher availability claim."
       },
       "proofreadingEvidence": {
         "reviewedAt": "2026-12-11T11:14:13.689Z",
@@ -12776,6 +12776,33 @@
         "notes": [
           "Read title, caption and all ten paragraphs. Removed one unnecessary possessive apostrophe only. Preserved names, quotations, banking assertions and paragraph boundaries. No safe publisher source recovered."
         ]
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-13T08:13:48.170999+00:00",
+        "checkpoint": "archived-publisher-verification-157.json",
+        "notes": "Fresh complete read of all10catalog paragraphs, title/caption/emptyheading, and16publisher paragraphs plus header/byline/date. Publisher0–12main body correspond in order with different boundaries;13empty,14biography,15empty. Same title/byline and Saturday15June2024 date. Catalog0→publisher0/1;1→1/2;2→3/4;3→4/5;4→6/7;5→7/8/9;6→9/10/11/12;7/8/9→12. Preserve manuscript diction, dates, numbers, quoted wording, names, split paragraphs and all claims. Do not import publisher malformed ক্ষুণœ, অনুগত for অনুসৃত, or registry spelling changes. Publisher omits2024after15May; manuscript year retained. No prose correction or new full-review count."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-13T08:13:48.170999+00:00",
+        "checkpoint": "archived-publisher-verification-157.json",
+        "publisherDate": "2024-06-15",
+        "publisherDateLabel": "শনিবার, ১৫ জুন ২০২৪",
+        "catalogDate": "2024-06-15",
+        "notes": "Matching primary online date; capture timestamp not used as publication date; separate printed day not inferred."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-13T08:13:48.170999+00:00",
+        "checkpoint": "archived-publisher-verification-157.json",
+        "url": "https://web.archive.org/web/20250811112403id_/https://sangbad.net.bd/opinion/post-editorial/2024/121142/",
+        "originalPublisherUrl": "https://sangbad.net.bd/opinion/post-editorial/2024/121142/",
+        "archiveTimestamp": "20250811112403",
+        "htmlSha256": "1bf203acf6ab1c9ac535d10d3b7543e1e08fcda734e8ec72dcd4c6a5a163669e",
+        "scope": "Full corresponding publisher/manuscript comparison; all manuscript text retained."
+      },
+      "sourcePresentationEvidence": {
+        "status": "pending-publication",
+        "checkpoint": "archived-publisher-verification-157.json",
+        "notes": "Verified historical primary URL and replay ready for next source-link release; no public link change claimed."
       }
     },
     {
