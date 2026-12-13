@@ -6,6 +6,7 @@ import fatwaEvidence from '../reports/catalog-quality-2026-12/archived-publisher
 import executionEvidence from '../reports/catalog-quality-2026-12/archived-publisher-verification-052.json' with {type: 'json'};
 import capitolEvidence from '../reports/catalog-quality-2026-12/archived-publisher-verification-084.json' with {type: 'json'};
 import confirmedEditions from '../reports/catalog-quality-2026-12/owner-edition-confirmation-223.json' with {type: 'json'};
+import bhontaEdition from '../reports/catalog-quality-2026-12/owner-edition-confirmation-261.json' with {type: 'json'};
 
 const recoveries = [
   {slug: '2018-01-01-kmiuniti-pulishing', title: 'কমিউনিটি পুলিশিং', date: '2018-01-21', label: '২১ জানুয়ারি ২০১৮', sourceDay: '২১ জানুয়ারী ২০১৮', paragraph: 14, manuscript: 'ঢাকা, রবিবার, ২১ জানুয়ারী ২০১৮', evidence},
@@ -16,7 +17,7 @@ const recoveries = [
 // Preserve the frozen manuscript and stable URL. The article-visible publisher
 // day agrees with the supplied manuscript; capture time is not a date.
 export function applyRecoveredPublicationDate(article: ArchiveArticle): ArchiveArticle {
-  const edition = confirmedEditions.articles.find(entry => entry.slug === article.slug);
+  const edition = [...confirmedEditions.articles, ...bhontaEdition.articles].find(entry => entry.slug === article.slug);
   if (edition) {
     for (const field of ['title', 'author', 'publication', 'publishedAt', 'publishedDateLabel', 'originalUrl'] as const) {
       if (article[field] !== edition.before[field]) throw Error('Owner-confirmed edition source drift: ' + article.slug + '/' + field);

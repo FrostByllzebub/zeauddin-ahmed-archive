@@ -12150,6 +12150,12 @@
         "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/2024/126091/",
         "displayOriginalUrl": "https://web.archive.org/web/20240925214049/https://sangbad.net.bd/opinion/post-editorial/2024/126091/",
         "scope": "Pinned historical publisher replay; original URL preserved or recovered. Does not assert current publisher HTTP success, resolve date uncertainty, or change article text."
+      },
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P111.1"
+        ]
       }
     },
     {
@@ -14975,6 +14981,12 @@
         "checkpoint": "owner-decision-packet-239.json",
         "issueIds": [
           "132.1"
+        ]
+      },
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P132.1"
         ]
       }
     },
@@ -18549,6 +18561,12 @@
         "notes": [
           "Read title caption headings all nine local paragraphs and complete main publisher article. Corrected accidental duplicate apology construction and two missing case endings. Preserved conjunction wording এবং কিন্তু as author wording rather than choosing a stylistic rewrite, all quotes names political historical financial claims and manuscript paragraph order. Publication date uncertainty tracked separately."
         ]
+      },
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P158.1"
+        ]
       }
     },
     {
@@ -19753,6 +19771,12 @@
         "checkpoint": "owner-decision-packet-239.json",
         "issueIds": [
           "168.1"
+        ]
+      },
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P168.1"
         ]
       }
     },
@@ -25522,7 +25546,13 @@
           "verifiedAlternateDate": "2022-09-18",
           "question": "Keep Sangbad17September as primary with verified alternate edition, or select Dainik Bangla18September? Correct archive URL is ledger url."
         }
-      ]
+      ],
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P211.1"
+        ]
+      }
     },
     {
       "number": 212,
@@ -31010,6 +31040,12 @@
         "notes": [
           "Read all seven paragraphs, title, caption and headings fully in three bounded outputs, including split sentence across paragraphs 4/5. Three narrow finite/infinitive vowel corrections. Preserve every person/place name, quotation, historical legal safety engineering economic political allegation and numerical date/count without factual adjudication. Retain repeated phrase আগুনে স্বেচ্ছায় আগুনে outside spelling/punctuation scope, older নিরবচ্ছিন্ন বিনে চাকুরিজীবী নক্সা ভাঙ্গেনি and valid converb উঠে usages. Historical source-year discrepancy recorded separately, does not invalidate completed spelling review. No date or slug changed; source URL empty and exact/shorter queries unrelated."
         ]
+      },
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P257.1"
+        ]
       }
     },
     {
@@ -31113,6 +31149,12 @@
         ],
         "notes": [
           "Read all six paragraphs, title, caption and headings fully in two bounded outputs. Three narrow finite/compound vowel and locative case corrections. Preserve all personal names, quotations, historical legal social political medical/statistical and tourism assertions, allegations, amounts and dates without factual adjudication or guidance. Preserve author voice and accepted older ছিলো নেয়া হাউজ মিথ্যে দুয়েকজন এগুচ্ছে and foreign names. Historical online/print date inconsistency recorded separately; current primary date/slug and original note unchanged pending owner or primary evidence. Original URL absent; exact-title query unrelated."
+        ]
+      },
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P258.1"
         ]
       }
     },
@@ -31634,6 +31676,12 @@
         ],
         "notes": [
           "Read all fifteen stored paragraphs, including publication caption and author closing. Seven rules correct ten spelling occurrences only. Preserve quoted book title, names, claims and manuscript boilerplate. Online Saturday versus Sunday print/catalog date remains unresolved and unchanged pending owner confirmation."
+        ]
+      },
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P263.1"
         ]
       }
     },
@@ -32758,8 +32806,8 @@
       "url": "https://zeauddinahmed.com/articles/2021-10-24-bhonta-anubhuti-chai",
       "baselineTextSha256": "db257cf1087a3cbec8ec246d6a65fc1cd61e27d671bc7d9318557c58d22a4532",
       "paragraphCount": 13,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -32849,8 +32897,10 @@
         "scope": "All 503 live canonical SEO checks and all 503 body/source rows passed. All routes/images, document headers, search, feed and private endpoint denial passed. Historical identity/date and owner-dependent wording remain separate."
       },
       "sourceEvidence": {
-        "checkedAt": "2026-12-12T08:10:48.366073+00:00",
-        "notes": "Original URL empty; fresh exact-title/author query did not recover matching source. Manuscript and historical Facebook note alone are not newly verified independent publisher identity/date proof; primary date unchanged."
+        "checkedAt": "2026-12-13T12:53:49.787312+00:00",
+        "checkpoint": "archived-publisher-verification-260.json",
+        "url": "https://web.archive.org/web/20211026212103id_/http://sangbad.net.bd/opinion/post-editorial/48636/",
+        "outcome": "Full historical publisher article recovered and compared; live original host availability not asserted."
       },
       "proofreadingEvidence": {
         "reviewedAt": "2026-12-12T08:10:48.892Z",
@@ -32870,8 +32920,48 @@
       "publisherAnchorCandidateEvidence": {
         "checkpoint": "cached-publisher-anchor-discovery-242.json",
         "candidateUrl": "http://sangbad.net.bd/opinion/post-editorial/48636/",
-        "status": "pending-full-text-verification",
-        "scope": "Exact anchor label found in cached publisher HTML; not proof of article body or publication date."
+        "status": "verified-full-text",
+        "scope": "Exact anchor label found in cached publisher HTML; not proof of article body or publication date.",
+        "resolvedBy": "archived-publisher-verification-260.json"
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-13T12:53:49.787312+00:00",
+        "checkpoint": "archived-publisher-verification-260.json",
+        "notes": "Seven catalog main paragraphs3–9 correspond to eight publisher main paragraphs1,2,3,4,5,6,7,9. Catalog3 joins source1+2;4→3;5→4;6→5;7→6;8→7;9→9. Source8 repeats a pull quote;10/11 are biography and12email. Preserve manuscript introductory24Octoberdate/title/byline and biography/email, all paragraph boundaries, honorifics, names, quotations and assertions. Publisher uses old-font ভোঁতা and spelling/copyediting differences; do not import its typos or remove manuscript framing. Complete corresponding text and exact author byline establish identity. Publisher23October and owner-confirmed online23/print24 settle metadata without rewriting manuscript."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-13T12:53:49.787312+00:00",
+        "checkpoint": "archived-publisher-verification-260.json",
+        "url": "https://web.archive.org/web/20211026212103id_/http://sangbad.net.bd/opinion/post-editorial/48636/",
+        "originalPublisherUrl": "http://sangbad.net.bd/opinion/post-editorial/48636/",
+        "archiveTimestamp": "20211026212103",
+        "htmlSha256": "76af0c31bdfc911e00aa1494f5f979f46775a4b40e172d5f9f94150f46aab80d"
+      },
+      "provenanceEvidence": {
+        "checkedAt": "2026-12-13T12:53:49.787312+00:00",
+        "checkpoint": "owner-edition-confirmation-261.json",
+        "onlineDate": "2021-10-23",
+        "printedDate": "2021-10-24",
+        "ownerAnswer": "অনলাইন ২৩ অক্টোবর; মুদ্রিত ২৪ অক্টোবর",
+        "scope": "Publisher header and explicit owner confirmation; manuscript wording and stable slug preserved."
+      },
+      "provenanceIssues": [
+        {
+          "id": "online-print-date-272",
+          "status": "resolved",
+          "owner": "archive owner",
+          "before": "2021-10-24",
+          "online": "2021-10-23",
+          "printed": "2021-10-24",
+          "answer": "অনলাইন ২৩ অক্টোবর; মুদ্রিত ২৪ অক্টোবর",
+          "checkpoint": "owner-edition-confirmation-261.json"
+        }
+      ],
+      "preservationEvidence": {
+        "checkpoint": "archived-publisher-preservation-262.json",
+        "assets": 3,
+        "referenceBackupHashesVerified": true,
+        "pdfPagesVisuallyInspected": 6
       }
     },
     {
@@ -33566,6 +33656,12 @@
         "outcome": "generic-opinion-index",
         "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/45673/",
         "scope": "Current response only; historical publication identity/date and capture status unchanged."
+      },
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P277.1"
+        ]
       }
     },
     {
@@ -33716,6 +33812,12 @@
         "checkpoint": "alternate-publisher-verification-020.json",
         "allAssetHashesPassed": true,
         "sourceCaptureDate": "2026-11-01T19:03:30.777Z"
+      },
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P278.1"
+        ]
       }
     },
     {
@@ -36323,6 +36425,12 @@
         "checkpoint": "alternate-publisher-verification-020.json",
         "allAssetHashesPassed": true,
         "sourceCaptureDate": "2026-11-01T19:03:36.028Z"
+      },
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P296.1"
+        ]
       }
     },
     {
@@ -40184,7 +40292,13 @@
           "verifiedPublisherDate": "2021-07-29",
           "question": "Existing owner question asks whether to select Deshkal29July2021 as primary or retain Sangbad with unknown day; no answer received."
         }
-      ]
+      ],
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P322.1"
+        ]
+      }
     },
     {
       "number": 323,
@@ -41088,6 +41202,12 @@
         "outcome": "generic-opinion-index",
         "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/16614/",
         "scope": "Current response only; historical publication identity/date and capture status unchanged."
+      },
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P331.1"
+        ]
       }
     },
     {
@@ -42337,6 +42457,12 @@
         "outcome": "generic-opinion-index",
         "originalUrl": "https://sangbad.net.bd/opinion/sub-editorial/10490/",
         "scope": "Current response only; historical publication identity/date and capture status unchanged."
+      },
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P342.1"
+        ]
       }
     },
     {
@@ -51487,6 +51613,12 @@
         "liveVersion": 265,
         "liveVerifiedAt": "2026-12-12T18:56:18.585085+00:00",
         "releaseCheckpoint": "release-265.json"
+      },
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P419.1"
+        ]
       }
     },
     {
@@ -51618,7 +51750,13 @@
           "question": "Confirm manuscript heading date as online publication date? Existing Facebook provenance note claims same date, but original publisherURL unavailable; do not promote placeholder or assume printed/online dates equivalent.",
           "askedAt": "2026-12-12T13:14:55.338810+00:00"
         }
-      ]
+      ],
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P420.1"
+        ]
+      }
     },
     {
       "number": 421,
@@ -51773,6 +51911,12 @@
         "originalUrl": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A6%B0%E0%A6%95%E0%A7%80%E0%A7%9F%E0%A6%BE+%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF+%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A6%BE%E0%A6%A7+%E0%A6%A8%E0%A7%9F!-46142/",
         "displayOriginalUrl": "https://web.archive.org/web/20190212023134/http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AA%E0%A6%B0%E0%A6%95%E0%A7%80%E0%A7%9F%E0%A6%BE+%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF+%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A6%BE%E0%A6%A7+%E0%A6%A8%E0%A7%9F%21-46142/",
         "scope": "Pinned historical publisher replay; original URL preserved or recovered. Does not assert current publisher HTTP success, resolve date uncertainty, or change article text."
+      },
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P421.1"
+        ]
       }
     },
     {
@@ -51894,7 +52038,13 @@
           "question": "Confirm manuscript heading date as online publication date? Existing Facebook provenance note claims same date, but original publisherURL unavailable; do not promote placeholder or assume printed/online dates equivalent.",
           "askedAt": "2026-12-12T13:18:20.227035+00:00"
         }
-      ]
+      ],
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P422.1"
+        ]
+      }
     },
     {
       "number": 423,
@@ -52019,6 +52169,12 @@
         "issueIds": [
           "423.1"
         ]
+      },
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P423.1"
+        ]
       }
     },
     {
@@ -52132,7 +52288,13 @@
           "question": "Confirm manuscript heading date as online publication date? Existing Facebook provenance note claims same date, but original publisherURL unavailable; do not promote placeholder or assume printed/online dates equivalent.",
           "askedAt": "2026-12-12T13:18:20.227095+00:00"
         }
-      ]
+      ],
+      "ownerProvenanceDecisionReferences": {
+        "checkpoint": "owner-provenance-decision-packet-258.json",
+        "ids": [
+          "P424.1"
+        ]
+      }
     },
     {
       "number": 425,
@@ -63513,5 +63675,12 @@
     "pendingArticles": 61,
     "pendingIssues": 70,
     "scope": "Owner-sensitive wording only. No decisions inferred; all pending excerpts remain unchanged."
+  },
+  "ownerProvenanceDecisionPacket": {
+    "checkpoint": "owner-provenance-decision-packet-258.json",
+    "readable": "owner-provenance-decision-packet-258.md",
+    "articles": 20,
+    "questions": 20,
+    "scope": "Every active unresolved provenance issue; no decision resolved automatically."
   }
 }

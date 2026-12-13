@@ -1914,8 +1914,8 @@ export const archiveMetadata = [
     "slug": "2021-10-24-bhonta-anubhuti-chai",
     "title": "ভোঁতা অনুভূতি চাই",
     "publication": "সংবাদ",
-    "publishedAt": "2021-10-24",
-    "publishedDateLabel": "২৪ অক্টোবর ২০২১"
+    "publishedAt": "2021-10-23",
+    "publishedDateLabel": "২৩ অক্টোবর ২০২১"
   },
   {
     "slug": "2021-10-21-bijnapnmukt-bideshi-chyanel",

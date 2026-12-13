@@ -2499,6 +2499,29 @@
           "scope": "Full corresponding text, byline and visible date read; no timestamp substitution."
         }
       }
+    },
+    "2021-10-24-bhonta-anubhuti-chai": {
+      "before": {
+        "authorNote": "Public Facebook post by Zeauddin Ahmed Bitu dated ২৪ অক্টোবর ২০২১ identifies দৈনিক সংবাদ and exposes the complete column text. The expanded text matches this archive record. No original newspaper URL was exposed; none was invented.",
+        "publishedAt": "2021-10-24",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": ""
+      },
+      "after": {
+        "authorNote": "Historical original Sangbad article recovered and complete corresponding text/byline verified: http://sangbad.net.bd/opinion/post-editorial/48636/; archived reader https://web.archive.org/web/20211026212103/http://sangbad.net.bd/opinion/post-editorial/48636/. Publisher page displays23October2021. Owner explicitly confirmed online23October2021 and printed24October2021 on2026-12-13. Stable existing slug and original manuscript text, including24Octoberintro, retained. Earlier Facebook discovery note is preserved in frozen intake history. Source comparison: archived-publisher-verification-260.json; owner dates: owner-edition-confirmation-261.json."
+      },
+      "evidence": {
+        "checkedAt": "2026-12-13T12:53:49.787312+00:00",
+        "checkpoint": "archived-publisher-verification-260.json",
+        "ownerConfirmation": "owner-edition-confirmation-261.json",
+        "scope": "Provenance note only; source URLs and owner dates applied through separately guarded overlays.",
+        "source": {
+          "url": "https://web.archive.org/web/20211026212103id_/http://sangbad.net.bd/opinion/post-editorial/48636/",
+          "publisherDateLabel": "শনিবার, ২৩ অক্টোবর ২০২১",
+          "scope": "Full corresponding primary text and exact author byline; online23/print24 confirmed explicitly by owner."
+        }
+      }
     }
   }
 }
