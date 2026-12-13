@@ -1,0 +1,88 @@
+{
+  "version": {
+    "id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_124b7245fe708191866ce4f49c3571b6",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "version_number": 286,
+    "source": {
+      "commit_sha": "8874b6d62549edcdd0536d7702d612af5509c986"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000b79481f5868b5255d34df3aa",
+      "content_hash": "sha256:6fa19e65ccac2266ddfa1bd9a8187ec6fb412a71db3523e7dd4df0e7fa630f00",
+      "size_bytes": 178114560,
+      "file_count": 1345
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "verifiedAt": "2026-12-13T11:12:36.772025+00:00",
+  "sourceCommit": "8874b6d62549edcdd0536d7702d612af5509c986",
+  "githubCommit": "70a2d3cb05d853737462b9790196cb48f4b24b62",
+  "deployment": {
+    "id": "appgdep_6b1e7d019f2481919f10c7390043c3ab",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_124b7245fe708191866ce4f49c3571b6",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T11:10:09.074297+00:00"
+  },
+  "tests": {
+    "passed": 93,
+    "failed": 0
+  },
+  "liveSeo": {
+    "articles": 503,
+    "technicalFailures": 0
+  },
+  "liveVerification": "live-owner-sources-286.json",
+  "sourceVerification": "archived-publisher-verification-216.json",
+  "preservation": "archived-publisher-preservation-217.json",
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 442,
+    "corrected": 391,
+    "reviewedParagraphs": 4592,
+    "remaining": 61,
+    "tracks": {
+      "identity": {
+        "verified": 218,
+        "remaining": 285
+      },
+      "datesAndProvenance": {
+        "verified": 203,
+        "remaining": 300
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "scope": "Three owner-confirmed columns,27freshlyreadparagraphs, sixexactwordingcorrections. Two recovered primary pages verify identity/date without altering their manuscripts. Six preservation files have matching reference hashes. All61remainingeditorialrows require owner decisions; overallgoal incomplete.",
+  "evidenceBytePreservation": "Raw publisher HTML contains original whitespace and mixed newline bytes. Added binary attributes to preserve exact hashes in Git; no source HTML cleanup or modification.",
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49102253417,
+    "headSha": "70a2d3cb05d853737462b9790196cb48f4b24b62",
+    "status": "completed"
+  }
+}
