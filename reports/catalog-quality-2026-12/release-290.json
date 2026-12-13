@@ -1,0 +1,98 @@
+{
+  "version": 290,
+  "verifiedAt": "2026-12-13T12:34:44.377484+00:00",
+  "sourceCommit": "ba2c1392e9a874b1322f7aa408fdd70b844c6921",
+  "githubCommit": "791d4987e15c436c309f8a0977d26acf25336160",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_07b8ffe7553c8191a7e502f64fe6f3c1",
+  "deployment": {
+    "id": "appgdep_6b1e9013939c81918f3792af8f2e079b",
+    "status": "succeeded",
+    "updatedAt": "2026-12-13T12:31:28.209469+00:00"
+  },
+  "archive": {
+    "sha256": "10edb10d792e5ea91a10f945912dff64a128af99c6cfbe88640a4326876055ad",
+    "bytes": 178155520,
+    "files": 1345
+  },
+  "tests": {
+    "passed": 98,
+    "failed": 0,
+    "renderedCanonicalRoutes": 508
+  },
+  "liveSeo": {
+    "articles": 503,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "liveSourceRows": {
+    "articles": 503,
+    "fullBodiesMatched": 503,
+    "confirmedWrongLinksOmitted": 28,
+    "archivedLinksPreserved": 69,
+    "staleWarnings": 0
+  },
+  "liveVerification": "live-source-links-290.json",
+  "browserVerification": "live-source-browser-290.json",
+  "all503FullArticleRecordsUnchanged": true,
+  "sourceAvailability": {
+    "checked": 30,
+    "confirmedGenericIndexes": 28,
+    "alreadyOwnerHidden": 1,
+    "newPublicLinksOmitted": 27,
+    "networkUncertainUnchanged": 2,
+    "rawResponseSnapshots": 20,
+    "originalArticleCaptureCountUnchanged": 137
+  },
+  "sourceDiscovery": {
+    "checkpoint": "cached-publisher-anchor-discovery-242.json",
+    "candidateUrls": 12,
+    "status": "pending-full-text-verification",
+    "rateLimit": "One archived replay returned HTTP 429; archive requests stopped without retries or alternate access."
+  },
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 442,
+    "corrected": 391,
+    "reviewedParagraphs": 4592,
+    "remaining": 61,
+    "tracks": {
+      "identity": {
+        "verified": 226,
+        "remaining": 277
+      },
+      "datesAndProvenance": {
+        "verified": 211,
+        "remaining": 292
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "githubValidation": {
+    "conclusion": "success",
+    "headSha": "791d4987e15c436c309f8a0977d26acf25336160",
+    "status": "completed",
+    "databaseId": 49109874915
+  },
+  "limitations": [
+    "Full goal remains incomplete: 61 article wording decisions, 277 identity checks, 292 date/provenance checks and 20 provenance issues remain.",
+    "Generic response snapshots are not original article captures. HTTP/index evidence does not establish historical publication dates.",
+    "Browser reported two existing inline CSP console errors; policy unchanged.",
+    "The first immediate post-deploy source check briefly observed an old source row. A subsequent complete uncached pass verified all 503 current rows. A test expectation was corrected from 68 mapped archive overrides to 69 total archived reader links (including a pre-existing link); no runtime change for that correction."
+  ]
+}
