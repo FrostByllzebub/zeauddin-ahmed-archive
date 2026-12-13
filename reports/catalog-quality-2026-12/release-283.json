@@ -1,0 +1,84 @@
+{
+  "version": 283,
+  "verifiedAt": "2026-12-13T10:06:50.196457+00:00",
+  "sourceCommit": "6d409c1bffe1ccfd2e16552f2539520ed1c5b3fb",
+  "githubCommit": "bc26ec97ef998f0376176d49b4d4eb3800560c1a",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_99dafcb91d6c8191b295a2f7426ee484",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000e5f481f5a2d12d237d20241a",
+    "content_hash": "sha256:24b79d763005a267ceaaed478ff25dfceb1f7bd27deda0ba350a11c1e12b529e",
+    "size_bytes": 178083840,
+    "file_count": 1345
+  },
+  "deployment": {
+    "id": "appgdep_6b1e6ddd22b0819190a50c0be903c3e2",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_99dafcb91d6c8191b295a2f7426ee484",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T10:05:30.799607+00:00"
+  },
+  "tests": {
+    "passed": 88,
+    "failed": 0
+  },
+  "liveSeo": {
+    "articles": 503,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "liveExactTextCheckpoint": "live-spelling-283.json",
+  "editorialEvidence": "foreign-spelling-review-194.json",
+  "sourceFollowup": "quota-primary-193.json",
+  "nextConcordance": "foreign-spelling-followup-195.json",
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 433,
+    "corrected": 381,
+    "reviewedParagraphs": 4513,
+    "remaining": 70,
+    "tracks": {
+      "identity": {
+        "verified": 216,
+        "remaining": 287
+      },
+      "datesAndProvenance": {
+        "verified": 201,
+        "remaining": 302
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "scope": "18 spelling occurrences in5columns;50paragraphs freshly re-read. Row132wording question remains open; four other columns had already completed paragraph review, so fresh completion count stays433. Total corrected columns381. Full goal remains incomplete.",
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49096231467,
+    "headSha": "bc26ec97ef998f0376176d49b4d4eb3800560c1a",
+    "status": "completed"
+  },
+  "nonBlockingCiObservation": "GitHub reports actions/checkout@v4 and actions/setup-node@v4 use deprecated Node20action runtime, forced toNode24. Validation passed; dependency/workflow upgrade not silently introduced in this editorial release."
+}
