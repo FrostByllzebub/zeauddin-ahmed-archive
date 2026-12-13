@@ -16372,9 +16372,62 @@
       "identity": "verified",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "1f1af06684fa139a9f5343ae6009050eb2e80af33eb0b841716263c90f864294"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "48af8d36d0cbd7b7bc1037c75483765d4af8da665a9129e55a040f255ab771c2"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "718a896c4eb260f571040fa111b4e725ab6be1733d8e606eb73e1549c7e3a051"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "3bdab9e4d4483b80938b259d935265d9097b4953f20be12f77d4cd955290b474"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "b475fc77ddec5fb985568ebe79b36ee68d4707c2dc095ee9b75ec077b5c09235"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "acf7fca6ee727ec7c2bd947ed3f32bd31671a38b2bc6c0a46b8c629170d7819e"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "ca6cce700b7578c24b21e80ed1e559dbb3668a2b4ea4e6dd5c31766514f6950a"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "47aaa9cd78d1bbfac06271079e7e908959f064d15bfa922e5a2afdb7daec0b3b"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "bab46a61af23066829278d8b3c95fbe8c2a7dbed66eb54ee983b583739db3deb"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "627c9fd5ba53f9dba29ee0660c80a16b38e0233a73cc38838bfa6301d8cacae8"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "57ff77facd0e940fe766ee008a4c7bece268d13196f5e37c10e4af095b7f68bb"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "1a17a4cc5ec0c4383abbfae620effce7ab144fa165fe76852b7c62a28d46b47a"
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "sha256": "6bdc521d015399857bddf87f6c3606f91f0114a65329dc05497e742d56695519"
+        }
+      ],
       "changes": [
         {
           "field": "author",
@@ -16452,11 +16505,16 @@
           "after": "সিদ্ধান্ত গ্রহণে বেশি ধীরস্থির",
           "occurrences": 1,
           "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "করযোগ্য আয় না থাকবে না",
+          "after": "করযোগ্য আয় থাকবে না",
+          "occurrences": 1,
+          "reason": "Owner explicitly confirmed intended negative wording on2026-12-13; do not infer polarity from context alone."
         }
       ],
-      "unresolved": [
-        "Paragraph 3 করযোগ্য আয় না থাকবে না: asked whether আয় থাকবে না intended; publisher contains same double negative."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-273.json",
         "sourceCommit": "2a409bede7217092fc86a1716236412bf22f3aa3",
@@ -16493,6 +16551,33 @@
         "author": "জিয়াউদ্দিন আহমেদ",
         "displayDate": "শনিবার, ১৭ জুন ২০২৩",
         "scope": "Cached publisher title author online date and main text corresponding to local paragraphs 0-8 retrieved and compared. Remaining publisher paragraphs 9-12 not freshly retrieved because follow-up tool errors; all local paragraphs still read. Current direct HTTP 200 redirects to generic Sangbad category without target title/opening. Historical publisher identity/date supported; current article URL availability unknown. Print date unknown."
+      },
+      "ownerDecisionEvidence": [
+        {
+          "confirmedAt": "2026-12-13T07:36:04.949144+00:00",
+          "checkpoint": "owner-editorial-resolution-142.json",
+          "annotationId": "c102164b-d64b-437d-a9d4-d4f74fc18e36",
+          "before": "করযোগ্য আয় না থাকবে না",
+          "after": "করযোগ্য আয় থাকবে না",
+          "resolvedQuestion": [
+            "Paragraph 3 করযোগ্য আয় না থাকবে না: asked whether আয় থাকবে না intended; publisher contains same double negative."
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T07:36:05.392Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "e2774cb489f544fb504eeb3ae8a7f4406df0bad94723d255d05b63fa1958f1a4",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Fresh complete reread of13paragraphs/title/caption/heading. Applied only owner-confirmed করযোগ্য আয় থাকবে না; retained every figure, name, date, attribution and other assertion."
+        ]
       }
     },
     {
@@ -19457,9 +19542,38 @@
       "identity": "verified",
       "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "0fce1de45216cb4046b4f8d6c26b78c529daa7e69ccc426148025e56a9d183ee"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "d8feb65fd3feb05edcedf56b72127325a9a9c6d3f5a9603e784c326d7b5fb476"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "eaaaa0b036997c8c88ffacbb5b3982da2798080a5c7cd0cedecdb8a160df00b3"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "ead86bdaaf2a59896ea1783231cb3231cfd33650776c19664cfce421a635d93f"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "0672f970f44439ec38f4fb9f2aade96fc6476386302594f58a18ca9751d030cf"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "03fc5b27ca1fd381edf007bba6cbd3396a44ee3ba2f65aa8cad655793b86815f"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "e0779106c8dd762e740cd0f23bc87126b98c7ef0919c2f9c50007ee40566db98"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.0",
@@ -19495,11 +19609,16 @@
           "after": "তারাই বেশি বেশি বিবর্তনবাদ",
           "occurrences": 1,
           "reason": "Correct two short vowels in repeated বেশি."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "সমঝোতা একেবারেই সম্ভব হয়",
+          "after": "সমঝোতা একেবারেই সম্ভব নয়",
+          "occurrences": 1,
+          "reason": "Owner explicitly confirmed intended negative wording on2026-12-13; do not infer polarity from context alone."
         }
       ],
-      "unresolved": [
-        "Paragraph 5 সমঝোতা একেবারেই সম্ভব হয়: owner asked whether নয় intended; preserve until confirmed."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-273.json",
         "sourceCommit": "2a409bede7217092fc86a1716236412bf22f3aa3",
@@ -19546,6 +19665,33 @@
         "checkpoint": "release-267.json",
         "verifiedAt": "2026-12-12T19:36:49.378795+00:00",
         "notes": "Verified archived primary link visible; original URL retained in backend. All manuscript paragraphs and date unchanged."
+      },
+      "ownerDecisionEvidence": [
+        {
+          "confirmedAt": "2026-12-13T07:36:04.949144+00:00",
+          "checkpoint": "owner-editorial-resolution-142.json",
+          "annotationId": "397e7faf-c656-43f6-a8d4-5bc646b45fa2",
+          "before": "সমঝোতা একেবারেই সম্ভব হয়",
+          "after": "সমঝোতা একেবারেই সম্ভব নয়",
+          "resolvedQuestion": [
+            "Paragraph 5 সমঝোতা একেবারেই সম্ভব হয়: owner asked whether নয় intended; preserve until confirmed."
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T07:36:05.787Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "117a6382c64bd05ec815077f892d918406a1dde83d0afbdeec003200a84105f5",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Fresh complete reread of7paragraphs/title/caption/heading. Applied only owner-confirmed সম্ভব নয়; preserved all quotations, names, theological/scientific/historical assertions and figures."
+        ]
       }
     },
     {

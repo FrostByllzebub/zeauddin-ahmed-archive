@@ -337,8 +337,10 @@
           "contextField": "body.0.paragraphs.3",
           "contextSelection": "longest exact shared text; reading aid, not editorial evidence",
           "paragraphSha256": "83b1907dcf7a96f332994c6ec0e6f22d368fcc7dc9448f8914f645daefc4dce8",
-          "status": "awaiting-owner-answer",
-          "answer": null
+          "status": "resolved-by-owner",
+          "answer": "করযোগ্য আয় থাকবে না",
+          "resolutionCheckpoint": "owner-editorial-resolution-142.json",
+          "annotationId": "c102164b-d64b-437d-a9d4-d4f74fc18e36"
         }
       ]
     },
@@ -508,8 +510,10 @@
           "contextField": "body.0.paragraphs.5",
           "contextSelection": "longest exact shared text; reading aid, not editorial evidence",
           "paragraphSha256": "29a8ab24c0d0246580f30f1efd87e63585c6d9149d08efa38e05fcfc32f48030",
-          "status": "awaiting-owner-answer",
-          "answer": null
+          "status": "resolved-by-owner",
+          "answer": "সমঝোতা একেবারেই সম্ভব নয়",
+          "resolutionCheckpoint": "owner-editorial-resolution-142.json",
+          "annotationId": "397e7faf-c656-43f6-a8d4-5bc646b45fa2"
         }
       ]
     },
@@ -1597,8 +1601,8 @@
       ]
     }
   ],
-  "articleCount": 75,
-  "questionCount": 85,
+  "articleCount": 73,
+  "questionCount": 83,
   "limitations": [
     "Context is a reading aid selected from current paragraph; follow canonical article link for whole passage.",
     "Existing unresolved wording is copied from authoritative ledger without guessing an answer.",
@@ -2127,5 +2131,5 @@
     }
   ],
   "provenanceQuestionCount": 21,
-  "updatedAt": "2026-12-12T18:43:58.294035+00:00"
+  "updatedAt": "2026-12-13T07:36:04.949144+00:00"
 }

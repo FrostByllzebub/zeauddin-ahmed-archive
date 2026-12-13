@@ -4,6 +4,18 @@ import {handleArchiveSearch} from '../server/archive-search';
 import {publicationArtifacts} from '../scripts/publication-artifacts';
 import {matchingRecordIndexes,type SearchShard} from '../lib/archive-search';
 import {articles} from '../lib/articles';
+import {normalizeSearchText} from '../lib/search-normalization';
+
+test('every full catalog headline is retrieved ahead of incidental matches',async()=>{
+ for(const article of articles){
+  const response=handleArchiveSearch(new Request('https://zeauddinahmed.com/api/archive-search?'+new URLSearchParams({q:article.title})));
+  assert.equal(response.status,200,article.slug);
+  const result=await response.json() as {slugs:string[]};
+  const exact=articles.filter(candidate=>normalizeSearchText(candidate.title)===normalizeSearchText(article.title));
+  const leading=result.slugs.slice(0,exact.length);
+  assert(exact.every(candidate=>leading.includes(candidate.slug)),article.slug+' exact headlines must lead');
+ }
+});
 
 test('lightweight public search agrees with every generated year shard for real Bengali queries',async()=>{
  const shards=[...publicationArtifacts()].filter(([p])=>p.startsWith('public/search-shards/')).map(([,s])=>JSON.parse(s) as SearchShard);
