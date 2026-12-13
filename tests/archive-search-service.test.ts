@@ -19,7 +19,7 @@ test('every full catalog headline is retrieved ahead of incidental matches',asyn
 
 test('lightweight public search agrees with every generated year shard for real Bengali queries',async()=>{
  const shards=[...publicationArtifacts()].filter(([p])=>p.startsWith('public/search-shards/')).map(([,s])=>JSON.parse(s) as SearchShard);
- const queries=['বাংলাদেশ ব্যাংক','ব্যাংক দুর্বল','ভিসা নীতি','টাঁকশাল','টাকশাল','কাওয়্যা','কাউয়া','বাঙালি','বাঙ্গালী','বাঙ্গালি','বাঙালী','ইসলামী ব্যাংক','ইসরাইল','ইসরায়েল','জিয়াউদ্দীন','২০২৬','অস্তিত্বহীনশব্দপরীক্ষা'];
+ const queries=['বাংলাদেশ ব্যাংক','ব্যাংক দুর্বল','ভিসা নীতি','টাঁকশাল','টাকশাল','কাওয়্যা','কাউয়া','বাঙালি','বাঙ্গালী','বাঙ্গালি','বাঙালী','চাকরি','চাকুরি','চাকুরী','চাকরী','দাবি','দাবী','বিদেশি','বিদেশী','খুশি','খুশী','ইসলামী ব্যাংক','ইসরাইল','ইসরায়েল','জিয়াউদ্দীন','২০২৬','অস্তিত্বহীনশব্দপরীক্ষা'];
  for(const q of queries)for(const year of ['', '2026','2023']){
   const params=new URLSearchParams({q});if(year)params.set('year',year);
   const response=handleArchiveSearch(new Request('https://zeauddinahmed.com/api/archive-search?'+params));
@@ -53,4 +53,18 @@ test('search validates method, bounds and year without accepting arbitrary filte
  const response=handleArchiveSearch(new Request(url+'?q='+encodeURIComponent('জিয়াউদ্দীন')));
  const text=await response.text();assert(Buffer.byteLength(text)<70000,'Even all-catalog results must stay small');
  assert(!text.includes('paragraphs')&&!text.includes('authorNote')&&!text.includes('email'),'Response exposes only public identities and counts');
+});
+
+test('documented lexical variants preserve independent manuscript result unions',async()=>{
+ const groups=[['চাকরি','চাকুরি','চাকুরী','চাকরী'],['দাবি','দাবী'],['বিদেশি','বিদেশী'],['খুশি','খুশী']];
+ for(const variants of groups)for(const year of ['', '2021','2022']){
+  const pattern=new RegExp('(?:^|[^\\u0980-\\u09ff])(?:'+variants.join('|')+')','u');
+  const expected=articles.filter(article=>(!year||article.publishedAt.startsWith(year+'-'))&&[article.title,article.author,article.publication,...article.body.flatMap(section=>[section.heading??'',...section.paragraphs])].some(text=>pattern.test(text.normalize('NFKC')))).map(article=>article.slug).sort();
+  assert(expected.length>0);
+  for(const q of variants){
+   const params=new URLSearchParams({q});if(year)params.set('year',year);
+   const result=await handleArchiveSearch(new Request('https://zeauddinahmed.com/api/archive-search?'+params)).json() as {slugs:string[]};
+   assert.deepEqual([...result.slugs].sort(),expected,q+'/'+year);
+  }
+ }
 });
