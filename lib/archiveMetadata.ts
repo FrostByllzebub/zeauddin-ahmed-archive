@@ -812,6 +812,13 @@ export const archiveMetadata = [
     "publishedDateLabel": "২৪ আগস্ট ২০২৪"
   },
   {
+    "slug": "2024-08-17-ontorborti-shorkarer-ontohin-kaj",
+    "title": "অন্তর্বর্তী সরকারের অন্তহীন কাজ",
+    "publication": "সংবাদ",
+    "publishedAt": "2024-08-17",
+    "publishedDateLabel": "১৭ আগস্ট ২০২৪"
+  },
+  {
     "slug": "2024-08-10-ismail-haniyer-karun-mrityu",
     "title": "ইসমাইল হানিয়ের করুণ মৃত্যু",
     "publication": "Views Bangladesh",

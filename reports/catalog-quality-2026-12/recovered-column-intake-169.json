@@ -1,0 +1,99 @@
+{
+  "checkedAt": "2026-12-13T08:45:39.271867+00:00",
+  "slug": "2024-08-17-ontorborti-shorkarer-ontohin-kaj",
+  "ledgerNumber": 503,
+  "intakeCheckpoint": "../intake/2024-08-17-ontorborti-shorkarer-ontohin-kaj.json",
+  "sourceCheckpoint": "recovered-publisher-column-168.json",
+  "dictionaryCheckpoint": "dictionary-intake-169.json",
+  "proofreading": {
+    "paragraphsRead": 10,
+    "spellingOccurrences": 18,
+    "punctuationAndSpacingOccurrences": 65,
+    "correctedParagraphs": 10,
+    "scope": "Spelling and punctuation only; numerical tokens retained. All person names/claims and dictionary-attested legacy forms preserved. Guarded exact paragraph edits are in corrections.json; individual operations in intake."
+  },
+  "preservation": {
+    "type": "Unmodified browser print of archived original publisher page;5 pages visually inspected plus full-page screenshot. Current publisher URL redirects to generic category. Not a native newspaper-issued PDF.",
+    "pdfPagesVisuallyReviewed": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "screenshotSize": [
+      1280,
+      6582
+    ],
+    "assets": [
+      {
+        "path": "/articles/2024-08-17-ontorborti-shorkarer-ontohin-kaj.pdf",
+        "bytes": 237997,
+        "sha256": "79e2817e2f498ef2d4f6e4043c0f507a093108e92942d239cd40f710d09c04b0"
+      },
+      {
+        "path": "/articles/2024-08-17-ontorborti-shorkarer-ontohin-kaj-source-screenshot.png",
+        "bytes": 1508435,
+        "sha256": "5ff948ceae6739fec546f9fb8c64a228b1da21281b7569ccbce8a3466971288e"
+      }
+    ],
+    "referenceBackup": {
+      "folder": "2024-08-17-ontorborti-shorkarer-ontohin-kaj",
+      "verifiedAt": "2026-12-13T08:42:09.061185+00:00",
+      "files": [
+        {
+          "file": "2024-08-17-ontorborti-shorkarer-ontohin-kaj.pdf",
+          "bytes": 237997,
+          "sha256": "79e2817e2f498ef2d4f6e4043c0f507a093108e92942d239cd40f710d09c04b0"
+        },
+        {
+          "file": "2024-08-17-ontorborti-shorkarer-ontohin-kaj-source-screenshot.png",
+          "bytes": 1508435,
+          "sha256": "5ff948ceae6739fec546f9fb8c64a228b1da21281b7569ccbce8a3466971288e"
+        },
+        {
+          "file": "2024-08-17-ontorborti-shorkarer-ontohin-kaj-source.txt",
+          "bytes": 23101,
+          "sha256": "3b8d71f9df4a5b785c714f3e4b3c5b9dd40a19bc54d69ab60d0a5fe82a02a9cd"
+        },
+        {
+          "file": "2024-08-17-ontorborti-shorkarer-ontohin-kaj-publisher.json",
+          "bytes": 27428,
+          "sha256": "e69f77d73092ef590275c66086bc29830dd10a361f17e3df66d3a0fc39b38277"
+        },
+        {
+          "file": "netbd-source-218-167.html",
+          "bytes": 145815,
+          "sha256": "273b03588a1caad9d9879462642ec7e002c4498c1f201cb21a6cc656aabae4bd"
+        }
+      ]
+    }
+  },
+  "preImportGate": {
+    "catalog": "Unmodified mirror before import,503rd rawrecord absent",
+    "rawRecordsCompared": 502,
+    "canonicalBodiesCompared": 501,
+    "passed": true,
+    "postImportCliDuplicate": "Expected self-match when run after source insertion; rerun on unchanged pre-import mirror passed. No duplicate gate bypass."
+  },
+  "coverFix": {
+    "problem": "Year-wide2024 override assigned nonexistent custom image to recovered entry.",
+    "change": "Explicit versioned set of35 existing cover assignments; newly recovered entry retains supplied archive default.",
+    "verification": "All501 prior complete article objects strictly deep-equal; new final record exactly matches reviewed intake, including fallback image/caption. Existing build gate checks every local hero image exists."
+  },
+  "preservationSummaryFix": {
+    "originalUrls": 226,
+    "withoutOriginalUrl": 276,
+    "preservedRecords": 127,
+    "inventoryRecords": 171,
+    "originalUrlsWithoutPreservationEntry": 55,
+    "scope": "Reconciled against502 current canonical records. Original per-record check dates not overwritten. No unperformed captures claimed."
+  },
+  "firstBuild": {
+    "testsPassed": 85,
+    "testsFailed": 0,
+    "renderedCanonicalRoutes": 507,
+    "exitCode": 0
+  },
+  "publicationStatus": "prepared-awaiting-final-build-publication-live-verification"
+}
