@@ -11,7 +11,7 @@ import {applyVerifiedArchivedSource, articleSourceLink} from '../lib/verified-ar
 import verified from '../reports/catalog-quality-2026-12/verified-archived-source-links.json' with {type: 'json'};
 
 test('verified replay links preserve every field except source URLs and preserve frozen intake', () => {
-  assert.equal(verified.entries.length, 57);
+  assert.equal(verified.entries.length, 58);
   for (const entry of verified.entries) {
     const frozen = catalogSourceRecords.find(a => a.slug === entry.slug)!;
     const snapshot = structuredClone(frozen);
