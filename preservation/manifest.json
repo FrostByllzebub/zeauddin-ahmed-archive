@@ -3,16 +3,16 @@
   "catalogArticles": 503,
   "articlesWithoutOriginalUrl": 276,
   "knownPrimarySourceUrls": 227,
-  "checkedSourceUrls": 173,
+  "checkedSourceUrls": 183,
   "inventoriedPrimarySourceUrls": 227,
   "summary": {
-    "captured": 139,
+    "captured": 149,
     "article_not_visible": 34,
     "blocked": 0,
-    "pending_capture": 54,
+    "pending_capture": 44,
     "additionalPublicationsCaptured": 1
   },
-  "reconciledAt": "2026-12-13T14:20:07.846697+00:00",
+  "reconciledAt": "2026-12-13T14:44:46.435926+00:00",
   "captureDescription": "Source-faithful screenshots and visual PDFs of publisher pages. Article-region capture excludes unrelated infinite feeds where necessary. Not publisher-issued PDFs. Original URLs are retained even when unavailable.",
   "scope": "Canonical primary source outcomes plus separately retained verified additional publications. Pending capture is not captured or unavailable. catalogIdentity records current article metadata; historical capture fields and unchanged assets remain preserved.",
   "previousManifest": {
@@ -8345,10 +8345,8 @@
       "slug": "2024-10-19-kon-pothe-jamayater-rajniti",
       "url": "https://sangbad.net.bd/opinion/post-editorial/2024/127577/",
       "resolvedUrl": "https://web.archive.org/web/20241214224401/https://sangbad.net.bd/opinion/post-editorial/2024/127577/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:31:57.763Z",
       "title": "কোন পথে জামায়াতের রাজনীতি?",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8358,16 +8356,42 @@
         "onlineDate": "2024-10-19",
         "publishedDateLabel": "১৯ অক্টোবর ২০২৪",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2024-10-19-kon-pothe-jamayater-rajniti/source-20261213.pdf",
+      "screenshot": "preservation/originals/2024-10-19-kon-pothe-jamayater-rajniti/source-20261213.png",
+      "rawHtml": "preservation/originals/2024-10-19-kon-pothe-jamayater-rajniti/source-20261213.html",
+      "provenance": "preservation/originals/2024-10-19-kon-pothe-jamayater-rajniti/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2024-10-19-kon-pothe-jamayater-rajniti/source-20261213.pdf",
+          "bytes": 199339,
+          "sha256": "13cfcd2c2933aba338856a1f3d40d05fcff090c9a153a3f4500b4e31a68c4a64"
+        },
+        {
+          "path": "preservation/originals/2024-10-19-kon-pothe-jamayater-rajniti/source-20261213.png",
+          "bytes": 1237759,
+          "sha256": "4bc7c160d142ee1e220a031554edeb2ca0ec1a95287bcea375e05e3216d815ba"
+        },
+        {
+          "path": "preservation/originals/2024-10-19-kon-pothe-jamayater-rajniti/source-20261213.html",
+          "bytes": 140569,
+          "sha256": "aa15996c1313e9f6e2d547589735fe1cd2d3e11ef1024f48f4b177745cd7276d"
+        },
+        {
+          "path": "preservation/originals/2024-10-19-kon-pothe-jamayater-rajniti/provenance-20261213.json",
+          "bytes": 3691,
+          "sha256": "9bc4d769c7f045b96b1579ae8a7dcb814543b5e38cf7f5312b0ed67677f14fdf"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not this archive website and not a newspaper-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-280.json"
     },
     {
       "slug": "2024-09-14-abar-tora-manush-ho",
       "url": "https://sangbad.net.bd/opinion/post-editorial/2024/125626/",
       "resolvedUrl": "https://web.archive.org/web/20240925180904/https://sangbad.net.bd/opinion/post-editorial/2024/125626/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:32:19.332Z",
       "title": "‘আবার তোরা মানুষ হ’",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8377,16 +8401,42 @@
         "onlineDate": "2024-09-14",
         "publishedDateLabel": "১৪ সেপ্টেম্বর ২০২৪",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2024-09-14-abar-tora-manush-ho/source-20261213.pdf",
+      "screenshot": "preservation/originals/2024-09-14-abar-tora-manush-ho/source-20261213.png",
+      "rawHtml": "preservation/originals/2024-09-14-abar-tora-manush-ho/source-20261213.html",
+      "provenance": "preservation/originals/2024-09-14-abar-tora-manush-ho/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2024-09-14-abar-tora-manush-ho/source-20261213.pdf",
+          "bytes": 212232,
+          "sha256": "51931bc434d1d5029e9e5a43d5150eb3548b13a3a67f7f99c26903a37a1dbcb1"
+        },
+        {
+          "path": "preservation/originals/2024-09-14-abar-tora-manush-ho/source-20261213.png",
+          "bytes": 1317956,
+          "sha256": "a0c5a63e0451bde6629bad222444eb50f91e207d0d4724a0cfec57e31102226c"
+        },
+        {
+          "path": "preservation/originals/2024-09-14-abar-tora-manush-ho/source-20261213.html",
+          "bytes": 138471,
+          "sha256": "591ad378ffa7d59772d9e043aeb964698d773b74da961a2f64a12a5a52a1674a"
+        },
+        {
+          "path": "preservation/originals/2024-09-14-abar-tora-manush-ho/provenance-20261213.json",
+          "bytes": 3643,
+          "sha256": "7b836500b3d2ba449aeb63b521d7387f78f57c0614ffd93f5ba786f527c2f363"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not this archive website and not a newspaper-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-280.json"
     },
     {
       "slug": "2024-09-07-bonyar-jonno-bharat-kototuku-dayi",
       "url": "https://sangbad.net.bd/opinion/post-editorial/2024/125188/",
       "resolvedUrl": "https://web.archive.org/web/20241011093633/https://sangbad.net.bd/opinion/post-editorial/2024/125188/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:32:43.598Z",
       "title": "বন্যার জন্য ভারত কতটুকু দায়ী",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8396,16 +8446,42 @@
         "onlineDate": "2024-09-07",
         "publishedDateLabel": "০৭ সেপ্টেম্বর ২০২৪",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2024-09-07-bonyar-jonno-bharat-kototuku-dayi/source-20261213.pdf",
+      "screenshot": "preservation/originals/2024-09-07-bonyar-jonno-bharat-kototuku-dayi/source-20261213.png",
+      "rawHtml": "preservation/originals/2024-09-07-bonyar-jonno-bharat-kototuku-dayi/source-20261213.html",
+      "provenance": "preservation/originals/2024-09-07-bonyar-jonno-bharat-kototuku-dayi/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2024-09-07-bonyar-jonno-bharat-kototuku-dayi/source-20261213.pdf",
+          "bytes": 229936,
+          "sha256": "7022d14fc60160ea04383bc01619689dd2a885012e4c067821f059ab199618b0"
+        },
+        {
+          "path": "preservation/originals/2024-09-07-bonyar-jonno-bharat-kototuku-dayi/source-20261213.png",
+          "bytes": 1299392,
+          "sha256": "eb067d476f2f17f84e37f4a40b2672824bba5b9597f676c38457ba82d4a0d970"
+        },
+        {
+          "path": "preservation/originals/2024-09-07-bonyar-jonno-bharat-kototuku-dayi/source-20261213.html",
+          "bytes": 137152,
+          "sha256": "9aab029db553e442e081449df35de449034c4210d3daee3fff261800bc5f8323"
+        },
+        {
+          "path": "preservation/originals/2024-09-07-bonyar-jonno-bharat-kototuku-dayi/provenance-20261213.json",
+          "bytes": 3748,
+          "sha256": "10a43e36020849c0d934831065ee1db72667581fe6f434e9204bffb3d852056d"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not this archive website and not a newspaper-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-280.json"
     },
     {
       "slug": "2024-06-15-bangladesh-bank-e-sangbadikder-probesh-niye-bitorko",
       "url": "https://sangbad.net.bd/opinion/post-editorial/2024/121142/",
       "resolvedUrl": "https://web.archive.org/web/20250811112403/https://sangbad.net.bd/opinion/post-editorial/2024/121142/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:33:28.503Z",
       "title": "বাংলাদেশ ব্যাংকে সাংবাদিকদের প্রবেশ নিয়ে বিতর্ক",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8415,16 +8491,42 @@
         "onlineDate": "2024-06-15",
         "publishedDateLabel": "১৫ জুন ২০২৪",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2024-06-15-bangladesh-bank-e-sangbadikder-probesh-niye-bitorko/source-20261213.pdf",
+      "screenshot": "preservation/originals/2024-06-15-bangladesh-bank-e-sangbadikder-probesh-niye-bitorko/source-20261213.png",
+      "rawHtml": "preservation/originals/2024-06-15-bangladesh-bank-e-sangbadikder-probesh-niye-bitorko/source-20261213.html",
+      "provenance": "preservation/originals/2024-06-15-bangladesh-bank-e-sangbadikder-probesh-niye-bitorko/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2024-06-15-bangladesh-bank-e-sangbadikder-probesh-niye-bitorko/source-20261213.pdf",
+          "bytes": 218078,
+          "sha256": "fd72b5a6195f0034f493c2ec2430a209d3e8502415cd76a67307a7f0e4288940"
+        },
+        {
+          "path": "preservation/originals/2024-06-15-bangladesh-bank-e-sangbadikder-probesh-niye-bitorko/source-20261213.png",
+          "bytes": 1397794,
+          "sha256": "410428e7779673ed225f70c2f417664272ab92cd2b365268dd2b65acad34e914"
+        },
+        {
+          "path": "preservation/originals/2024-06-15-bangladesh-bank-e-sangbadikder-probesh-niye-bitorko/source-20261213.html",
+          "bytes": 146110,
+          "sha256": "1bf203acf6ab1c9ac535d10d3b7543e1e08fcda734e8ec72dcd4c6a5a163669e"
+        },
+        {
+          "path": "preservation/originals/2024-06-15-bangladesh-bank-e-sangbadikder-probesh-niye-bitorko/provenance-20261213.json",
+          "bytes": 3969,
+          "sha256": "8e8c14e37a782ba56014284e4adc9b9d56d1059d87717bf64af1bb90add1952c"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not this archive website and not a newspaper-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-280.json"
     },
     {
       "slug": "2024-05-11-khelar-cheye-dhula-beshi",
       "url": "https://sangbad.net.bd/opinion/post-editorial/2024/119242/",
       "resolvedUrl": "https://web.archive.org/web/20240618003803/https://sangbad.net.bd/opinion/post-editorial/2024/119242/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:33:54.832Z",
       "title": "খেলার চেয়ে ‘ধুলা’ বেশি",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8434,16 +8536,42 @@
         "onlineDate": "2024-05-11",
         "publishedDateLabel": "১১ মে ২০২৪",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2024-05-11-khelar-cheye-dhula-beshi/source-20261213.pdf",
+      "screenshot": "preservation/originals/2024-05-11-khelar-cheye-dhula-beshi/source-20261213.png",
+      "rawHtml": "preservation/originals/2024-05-11-khelar-cheye-dhula-beshi/source-20261213.html",
+      "provenance": "preservation/originals/2024-05-11-khelar-cheye-dhula-beshi/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2024-05-11-khelar-cheye-dhula-beshi/source-20261213.pdf",
+          "bytes": 208189,
+          "sha256": "d94903524ebba89b5ad712563fcc87b8282c731a77729595ffe33db04938d556"
+        },
+        {
+          "path": "preservation/originals/2024-05-11-khelar-cheye-dhula-beshi/source-20261213.png",
+          "bytes": 1331292,
+          "sha256": "120b4749723073c04cd6c3ed1d35de2b8172783d86bfc304e10f5a77f3b2c001"
+        },
+        {
+          "path": "preservation/originals/2024-05-11-khelar-cheye-dhula-beshi/source-20261213.html",
+          "bytes": 137028,
+          "sha256": "6533c298d697856ad5f19bd494ade157756d61039ef753386c756238e6dabf94"
+        },
+        {
+          "path": "preservation/originals/2024-05-11-khelar-cheye-dhula-beshi/provenance-20261213.json",
+          "bytes": 3635,
+          "sha256": "1b36056b1148e8913b7e202a4ab24141e6ec210b12abb635540edc649fe4c39c"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not this archive website and not a newspaper-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-280.json"
     },
     {
       "slug": "2024-02-10-mulyosphiti-kombe-kibhabe",
       "url": "https://sangbad.net.bd/opinion/post-editorial/2024/114402/",
       "resolvedUrl": "https://web.archive.org/web/20240423020951/https://sangbad.net.bd/opinion/post-editorial/2024/114402/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:37:10.378Z",
       "title": "মূল্যস্ফীতি কমবে কীভাবে",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8453,16 +8581,42 @@
         "onlineDate": "2024-02-10",
         "publishedDateLabel": "১০ ফেব্রুয়ারি ২০২৪",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2024-02-10-mulyosphiti-kombe-kibhabe/source-20261213.pdf",
+      "screenshot": "preservation/originals/2024-02-10-mulyosphiti-kombe-kibhabe/source-20261213.png",
+      "rawHtml": "preservation/originals/2024-02-10-mulyosphiti-kombe-kibhabe/source-20261213.html",
+      "provenance": "preservation/originals/2024-02-10-mulyosphiti-kombe-kibhabe/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2024-02-10-mulyosphiti-kombe-kibhabe/source-20261213.pdf",
+          "bytes": 255605,
+          "sha256": "d6faf6f49a8c6923408a12b5a646691399718002a9273a2a7fc4bb5010a782de"
+        },
+        {
+          "path": "preservation/originals/2024-02-10-mulyosphiti-kombe-kibhabe/source-20261213.png",
+          "bytes": 1499868,
+          "sha256": "6ebcca1d7baf376e544bcad743f470d0062fc54f95f70fa7b348c318953a690a"
+        },
+        {
+          "path": "preservation/originals/2024-02-10-mulyosphiti-kombe-kibhabe/source-20261213.html",
+          "bytes": 146506,
+          "sha256": "a3677aa992618f60f21304ac0f8fbe381a2f80ca65915c792cd21e9f8ce7a602"
+        },
+        {
+          "path": "preservation/originals/2024-02-10-mulyosphiti-kombe-kibhabe/provenance-20261213.json",
+          "bytes": 3896,
+          "sha256": "8f4fbc7b6582e6b84e4b73d36bd2d2b23fd299b815e887a227db9be8c3829a1c"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not this archive website and not a newspaper-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-280.json"
     },
     {
       "slug": "2023-05-27-dutabaser-baroti-nirapotta-prtyahar",
       "url": "https://sangbad.net.bd/opinion/post-editorial/96082/",
       "resolvedUrl": "https://web.archive.org/web/20230604171510/https://sangbad.net.bd/opinion/post-editorial/96082/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:37:31.055Z",
       "title": "দূতাবাসের বাড়তি নিরাপত্তা প্রত্যাহার ও অবরোধের আশঙ্কা",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8472,16 +8626,42 @@
         "onlineDate": "2023-05-27",
         "publishedDateLabel": "২৭ মে ২০২৩",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2023-05-27-dutabaser-baroti-nirapotta-prtyahar/source-20261213.pdf",
+      "screenshot": "preservation/originals/2023-05-27-dutabaser-baroti-nirapotta-prtyahar/source-20261213.png",
+      "rawHtml": "preservation/originals/2023-05-27-dutabaser-baroti-nirapotta-prtyahar/source-20261213.html",
+      "provenance": "preservation/originals/2023-05-27-dutabaser-baroti-nirapotta-prtyahar/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2023-05-27-dutabaser-baroti-nirapotta-prtyahar/source-20261213.pdf",
+          "bytes": 199965,
+          "sha256": "5d05b8f67af26fc880bcb3a2371fa0971cc856077b52a2a1e05e203f3021755e"
+        },
+        {
+          "path": "preservation/originals/2023-05-27-dutabaser-baroti-nirapotta-prtyahar/source-20261213.png",
+          "bytes": 1402067,
+          "sha256": "78c63164d5db0ab71da676acfa5f616a860471089a3e5e830e686c21ca683f2f"
+        },
+        {
+          "path": "preservation/originals/2023-05-27-dutabaser-baroti-nirapotta-prtyahar/source-20261213.html",
+          "bytes": 143174,
+          "sha256": "a28196fa62845da12612f232b298e3f7576b556299ddf52a1442459f5bebef6a"
+        },
+        {
+          "path": "preservation/originals/2023-05-27-dutabaser-baroti-nirapotta-prtyahar/provenance-20261213.json",
+          "bytes": 5392,
+          "sha256": "a95f66a484a89f28f23eef1b9ea1049241c4b9093ccbc64e2c5296b3433d8b72"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not this archive website and not a newspaper-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-280.json"
     },
     {
       "slug": "2023-03-25-orokkhito-non-dr-muhammad-yunus",
       "url": "https://sangbad.net.bd/opinion/post-editorial/91030/",
       "resolvedUrl": "https://web.archive.org/web/20230608014118/https://sangbad.net.bd/opinion/post-editorial/91030/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:37:44.423Z",
       "title": "অরক্ষিত নন ড. মুহাম্মদ ইউনূস",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8491,16 +8671,42 @@
         "onlineDate": "2023-03-25",
         "publishedDateLabel": "২৫ মার্চ ২০২৩",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2023-03-25-orokkhito-non-dr-muhammad-yunus/source-20261213.pdf",
+      "screenshot": "preservation/originals/2023-03-25-orokkhito-non-dr-muhammad-yunus/source-20261213.png",
+      "rawHtml": "preservation/originals/2023-03-25-orokkhito-non-dr-muhammad-yunus/source-20261213.html",
+      "provenance": "preservation/originals/2023-03-25-orokkhito-non-dr-muhammad-yunus/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2023-03-25-orokkhito-non-dr-muhammad-yunus/source-20261213.pdf",
+          "bytes": 243329,
+          "sha256": "12304b20cb72add8680adde6884fdbdc7bcfff0c4e69e2cd54c11ccafc640c07"
+        },
+        {
+          "path": "preservation/originals/2023-03-25-orokkhito-non-dr-muhammad-yunus/source-20261213.png",
+          "bytes": 1672777,
+          "sha256": "42eeb8cf8bd4adac68868f8b02cf924f0cfab5c39a6c58e6e67f074fcae4546b"
+        },
+        {
+          "path": "preservation/originals/2023-03-25-orokkhito-non-dr-muhammad-yunus/source-20261213.html",
+          "bytes": 153130,
+          "sha256": "d2d17c5a31f8e8ce00dcc45a9ab0e595f9783cfbd8394cdfb05f74c864ebda09"
+        },
+        {
+          "path": "preservation/originals/2023-03-25-orokkhito-non-dr-muhammad-yunus/provenance-20261213.json",
+          "bytes": 4745,
+          "sha256": "89143d20e0a9b088ebd4646b740f5a9eebf8d865af2f7616ff615fa7b82376be"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not this archive website and not a newspaper-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-280.json"
     },
     {
       "slug": "2023-01-28-pathyo-boite-darwin-er-totto",
       "url": "https://sangbad.net.bd/opinion/post-editorial/86596/",
       "resolvedUrl": "https://web.archive.org/web/20230327004705/https://sangbad.net.bd/opinion/post-editorial/86596/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:38:04.672Z",
       "title": "পাঠ্যবইতে ডারউইনের তত্ত্ব",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8510,16 +8716,42 @@
         "onlineDate": "2023-01-28",
         "publishedDateLabel": "২৮ জানুয়ারি ২০২৩",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2023-01-28-pathyo-boite-darwin-er-totto/source-20261213.pdf",
+      "screenshot": "preservation/originals/2023-01-28-pathyo-boite-darwin-er-totto/source-20261213.png",
+      "rawHtml": "preservation/originals/2023-01-28-pathyo-boite-darwin-er-totto/source-20261213.html",
+      "provenance": "preservation/originals/2023-01-28-pathyo-boite-darwin-er-totto/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2023-01-28-pathyo-boite-darwin-er-totto/source-20261213.pdf",
+          "bytes": 229761,
+          "sha256": "74dd9fc2e0796e793b815eb7cc79bb620db9461f1f9c000ebafefa0a7ef61e6f"
+        },
+        {
+          "path": "preservation/originals/2023-01-28-pathyo-boite-darwin-er-totto/source-20261213.png",
+          "bytes": 1662890,
+          "sha256": "e70111af1ecaf5f17265316749a4577de396dde943f20f977c2dcf543e29f556"
+        },
+        {
+          "path": "preservation/originals/2023-01-28-pathyo-boite-darwin-er-totto/source-20261213.html",
+          "bytes": 156643,
+          "sha256": "96411905d619b67b9aefb3d6af1a2b298cbdafd67f87b2a3f88fcd053de5b2c3"
+        },
+        {
+          "path": "preservation/originals/2023-01-28-pathyo-boite-darwin-er-totto/provenance-20261213.json",
+          "bytes": 4349,
+          "sha256": "ddf39c5db561c81d213120b856564b4fcd9bd96103a180913d1526bd27ba0574"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not this archive website and not a newspaper-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-280.json"
     },
     {
       "slug": "2023-01-21-nirbachon-komishoner-bishshoyjoggyota",
       "url": "https://sangbad.net.bd/opinion/post-editorial/86051/",
       "resolvedUrl": "https://web.archive.org/web/20230327003412/https://sangbad.net.bd/opinion/post-editorial/86051/",
-      "status": "pending_capture",
-      "checkedAt": "2026-12-13T13:35:50.940461+00:00",
-      "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
-      "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:38:27.972Z",
       "title": "নির্বাচন কমিশনের বিশ্বাসযোগ্যতা",
       "publication": "সংবাদ",
       "catalogIdentity": {
@@ -8529,7 +8761,35 @@
         "onlineDate": "2023-01-21",
         "publishedDateLabel": "২১ জানুয়ারি ২০২৩",
         "printedDate": null
-      }
+      },
+      "pdf": "preservation/originals/2023-01-21-nirbachon-komishoner-bishshoyjoggyota/source-20261213.pdf",
+      "screenshot": "preservation/originals/2023-01-21-nirbachon-komishoner-bishshoyjoggyota/source-20261213.png",
+      "rawHtml": "preservation/originals/2023-01-21-nirbachon-komishoner-bishshoyjoggyota/source-20261213.html",
+      "provenance": "preservation/originals/2023-01-21-nirbachon-komishoner-bishshoyjoggyota/provenance-20261213.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2023-01-21-nirbachon-komishoner-bishshoyjoggyota/source-20261213.pdf",
+          "bytes": 255962,
+          "sha256": "423db2cc77d667928218fb8d86715c5e97f919185d24cd446c5964a2d8389404"
+        },
+        {
+          "path": "preservation/originals/2023-01-21-nirbachon-komishoner-bishshoyjoggyota/source-20261213.png",
+          "bytes": 1632243,
+          "sha256": "0b48a6ebf477edecbcce719e53912d3b73b66074aa2551b581c4cf854f78fe6b"
+        },
+        {
+          "path": "preservation/originals/2023-01-21-nirbachon-komishoner-bishshoyjoggyota/source-20261213.html",
+          "bytes": 155560,
+          "sha256": "dd137aed1aa98bace63814030029d7ee9dbeb6c5ef1d8d311ff7e546946d4bde"
+        },
+        {
+          "path": "preservation/originals/2023-01-21-nirbachon-komishoner-bishshoyjoggyota/provenance-20261213.json",
+          "bytes": 4468,
+          "sha256": "be01558e778eb1b083df797b7a9b690c15c6d2993b2b018ce41216ce5ed1545f"
+        }
+      ],
+      "captureType": "Unmodified archived original publisher page browser print PDF and full-page screenshot. Not this archive website and not a newspaper-issued PDF.",
+      "captureVerificationCheckpoint": "reports/catalog-quality-2026-12/archived-publisher-preservation-280.json"
     },
     {
       "slug": "2022-12-03-americar-moddhoborti-nirbachon",

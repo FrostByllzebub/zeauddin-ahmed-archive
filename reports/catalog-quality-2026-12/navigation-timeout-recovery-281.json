@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-12-13T14:44:46.435926+00:00",
+  "initialObservation": {
+    "slug": "2024-02-10-mulyosphiti-kombe-kibhabe",
+    "checkedAt": "2026-12-13T14:35:16.490Z",
+    "error": "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://web.archive.org/web/20240423020951/https://sangbad.net.bd/opinion/post-editorial/2024/114402/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+    "stoppedBatch": true
+  },
+  "existingPageObservation": {
+    "url": "https://web.archive.org/web/20240423020951/https://sangbad.net.bd/opinion/post-editorial/2024/114402/",
+    "title": "মূল্যস্ফীতি কমবে কীভাবে : সংবাদ অনলাইন",
+    "state": {
+      "readyState": "complete",
+      "navigation": [
+        {
+          "type": "navigate",
+          "responseStatus": 200,
+          "duration": 81384.69999998808
+        }
+      ]
+    },
+    "byline": "জিয়াউদ্দীন আহমেদ",
+    "date": "  : রোববার, ১১ ফেব্রুয়ারী ২০২৪"
+  },
+  "fullPublisherParagraphsMatched": 14,
+  "recoveredWithoutNewRequest": true,
+  "stoppedBatchOnTimeout": true,
+  "subsequentAction": "Existing page completed HTTP200; all source text verified before capture. No403/429observed."
+}
