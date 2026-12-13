@@ -1,0 +1,112 @@
+{
+  "version": 275,
+  "verifiedAt": "2026-12-13T07:52:04.447203+00:00",
+  "sourceCommit": "6ead1be93d5ddd4bf0328f85ee638ae9d852e497",
+  "githubCommit": "da9a1ad14142bc05c757b760cdefcb882ae1295c",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_9080551016608191afea894b49bc1238",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000aa0481f5aa6693603a9ae729",
+    "content_hash": "sha256:b387e013c3bd6748886c1bca93ea4ff07150ba18354b49c0792cc2e8fa381917",
+    "size_bytes": 177745920,
+    "file_count": 1341
+  },
+  "deployment": {
+    "id": "appgdep_6b1e4e5cdc108191b9737fcedbc75079",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_9080551016608191afea894b49bc1238",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T07:51:08.766535+00:00"
+  },
+  "localGzipSha256": "74a3feb41e8f16b614174a11f1d01cf359fef53f4cbeac6b2e95f1d30951e73b",
+  "localGzipBytes": 129377458,
+  "tests": {
+    "passed": 83,
+    "failed": 0
+  },
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49083739471,
+    "headSha": "da9a1ad14142bc05c757b760cdefcb882ae1295c",
+    "status": "completed"
+  },
+  "technicalSeo": {
+    "articles": 501,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "sourceLinkVerification": {
+    "count": 57,
+    "allMappedArticleParagraphsVerified": true,
+    "ownerHiddenSourceAbsent": true,
+    "unknownDatePrecisionPreserved": true,
+    "newSourceEvidence": "archived-publisher-verification-148.json"
+  },
+  "catalogDiff": {
+    "articlesCompared": 501,
+    "changed": [
+      {
+        "slug": "2024-05-11-khelar-cheye-dhula-beshi",
+        "fields": [
+          "authorNote",
+          "displayOriginalUrl",
+          "originalUrl"
+        ],
+        "allManuscriptParagraphsUnchanged": true,
+        "dateUnchanged": true
+      }
+    ]
+  },
+  "smoke": {
+    "passed": true,
+    "revision": "598154e43d3a1dc6dbf122cbcd3c2f6b205232cdd726768d27495ab9da632051"
+  },
+  "publicationObservation": "Initial save call returned no structured version; current Site metadata and latest version list still showed274, no275. Retried same source/archive once, saved275, then issued one deployment. No duplicate release/deployment initiated.",
+  "limitations": [
+    "Full goal remains incomplete:73partial proofreading/83open editorial questions,288identity/304date-provenance checks and21provenance issues remain.",
+    "Archived primary recovered; current live publisher availability and separate printed day not established.",
+    "No new article prose, dates, images or preservation PDF/screenshot changed in this release.",
+    "Technical SEO conformance is not Search Console indexing or field performance."
+  ],
+  "progress": {
+    "articles": 501,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 1,
+    "totalLedgerRecords": 502,
+    "consolidated": 1,
+    "freshlyProofread": 428,
+    "corrected": 375,
+    "reviewedParagraphs": 4473,
+    "remaining": 73,
+    "tracks": {
+      "identity": {
+        "verified": 213,
+        "remaining": 288
+      },
+      "datesAndProvenance": {
+        "verified": 197,
+        "remaining": 304
+      },
+      "sourceAvailability": {
+        "verified": 501,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 501,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 21,
+    "complete": false
+  }
+}
