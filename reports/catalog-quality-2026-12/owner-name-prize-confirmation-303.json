@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-12-13T17:03:46.063208+00:00",
+  "ownerNameDecision": {
+    "slug": "2023-06-10-visaniti-kon-nishedhaggya-noy",
+    "issueId": "153.1",
+    "annotationId": "e2296461-4345-4d2e-bed2-7bde1c75f708",
+    "exactApprovedName": "ব্যারিস্টার এম.আমীর-উল ইসলাম",
+    "changes": [
+      {
+        "field": "body.0.paragraphs.10",
+        "before": "ব্যারিস্টার আমিনুল ইসলাম",
+        "after": "ব্যারিস্টার এম.আমীর-উল ইসলাম",
+        "occurrences": 2,
+        "reason": "Owner explicitly confirmed exact name ব্যারিস্টার এম.আমীর-উল ইসলাম in annotation e2296461-4345-4d2e-bed2-7bde1c75f708; see owner-name-prize-confirmation-303.json."
+      }
+    ],
+    "observedOccurrences": 2,
+    "priorCompleteReviewFinalized": true
+  },
+  "prizeCheck": {
+    "annotationId": "c14f09b8-01d6-42a0-aeff-10fd3de70f6c",
+    "slug": "2023-05-20-ansmart-chikitsa-smart-bangladesh",
+    "reportedFullAwardName": "ভারত-বাংলাদেশ সম্প্রীতি পুরস্কার ২০২২",
+    "sources": [
+      {
+        "url": "https://www.dhakapost.com/national/129404",
+        "title": "সাম্প্রদায়িক সম্প্রীতি বিনষ্টকারীদের বিরুদ্ধে রুখে দাঁড়াতে হবে",
+        "publishedDate": "2022-07-18",
+        "access": "Search-provider extracted publisher page text; direct HTTP403, no bypass attempted."
+      },
+      {
+        "url": "https://www.manobshongbad.com/?p=58005",
+        "title": "সাম্প্রদায়িক সম্প্রীতি বিনষ্টকারীদের বিরুদ্ধে রুখে দাঁড়াতে হবে",
+        "publishedDate": "2022-07-18",
+        "access": "Search-provider extracted contemporary article text; may share the same event press release."
+      }
+    ],
+    "matchingContext": [
+      "18July2022",
+      "Bangladesh Shilpakala Academy music/recitation/dance auditorium",
+      "State minister K.M.Khalid",
+      "Gaan Adda chairman Jamal Uddin Ahmed",
+      "Award celebration for Panchashe Amra production"
+    ],
+    "decision": "Existing ভারত-বাংলাদেশ সম্প্রীতি পুরস্কার wording is supported. Preserve article prose; full reported year-bearing name retained in backend evidence. No new year or unrelated factual edits inserted.",
+    "scope": "Contemporary reporting establishes reported name and event correspondence; organizer certificate not recovered."
+  },
+  "scope": "One column has exactly2owner-approved name changes; prize column unchanged. All503other article fields including titles, URLs, dates and17normalized series titles retained."
+}

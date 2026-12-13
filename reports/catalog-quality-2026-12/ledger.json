@@ -18517,9 +18517,62 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "1e27cd74ef48a8e9a511cd9d4a30cfe08e25ca41733d2a3c23c9b02d71264bdb"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "fe94c1cd1567a1c0b17cf58438bce71b3b0f42254fbef6c0ba1967f37441ba01"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "4fcc7ef85407b2a6a5b00fab44fe06efbd89f22891fe006a1fc0c905cbf652e1"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "581a892cd0208e6e6860b62c60c5ff00d64c63766635a629561df9925b87d231"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "5ab9c9927ac0afebf0015c2d741f3d20d8d0c24dc8dcf134061135c9c7c717c9"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "d93296cdda6652433d4009827d55e225bf9c8b37be28ed2b4180de9c3f8bf41d"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "ca0ae02c8f310b0c379e322cdbd8a3b30ab717b007648de9e12f61044bd643de"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "b405b71702236fcb6a336ae105499d9930e781e279b4980b8eb9b62b66b04a16"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "165ff37318947bd58eda96f0546b1f25a88a4d6a15b9a4959dd4a219746d5339"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "031b54d8ddb2b1a0010287f7969863a0bc7b8311309a482fb5ba07e3c72e972a"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "4f36b760aba888e097823b3f729a3e16b2ec7552bd4b89bd0b6d73ff14ef5fcb"
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "sha256": "0b11503465b86ab125b9f5e1def095cb39c430b4e7589b0b738b5f0d81195600"
+        },
+        {
+          "field": "body.0.paragraphs.12",
+          "sha256": "53fa942c150a0b0875e09046c76af095f70ff7f2336f34ab8e1203c23f0966b7"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.0",
@@ -18548,11 +18601,16 @@
           "after": "বিএনপি কেন খুশি",
           "occurrences": 1,
           "reason": "Correct spelling without changing meaning."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "ব্যারিস্টার আমিনুল ইসলাম",
+          "after": "ব্যারিস্টার এম.আমীর-উল ইসলাম",
+          "occurrences": 2,
+          "reason": "Owner explicitly confirmed exact name ব্যারিস্টার এম.আমীর-উল ইসলাম in annotation e2296461-4345-4d2e-bed2-7bde1c75f708; see owner-name-prize-confirmation-303.json."
         }
       ],
-      "unresolved": [
-        "Paragraph 10 ব্যারিস্টার আমিনুল ইসলাম: asked whether আমীর-উল ইসলাম intended or a different lawyer; preserve attribution until confirmed."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -18585,10 +18643,41 @@
         ]
       },
       "latestOwnerDecisionEvidence": {
-        "checkpoint": "owner-wording-decisions-301.json",
+        "checkpoint": "owner-name-prize-confirmation-303.json",
         "issueId": "153.1",
-        "status": "pending-explanation",
-        "recordedAt": "2026-12-13T16:35:01.129145+00:00"
+        "status": "resolved-corrected",
+        "recordedAt": "2026-12-13T17:03:46.063208+00:00"
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issueId": "153.1",
+          "original": "Paragraph 10 ব্যারিস্টার আমিনুল ইসলাম: asked whether আমীর-উল ইসলাম intended or a different lawyer; preserve attribution until confirmed.",
+          "resolution": "resolved-corrected",
+          "checkpoint": "owner-name-prize-confirmation-303.json",
+          "resolvedAt": "2026-12-13T17:03:46.063208+00:00"
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T17:03:46.063208+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "d70948bf5f99a2e527e13979c18c5c2fed7a571cd0d4b46316c905f3676a83cc",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-11T12:30:19.653323+00:00",
+          "paragraphsRead": 13,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read all thirteen paragraphs including ending author bio, title caption headings in bounded sections. Corrected two case endings one independently verified public-name consonant and খুশি vowel. Preserve quotations names of private colleagues accepted কোন title form historical political claims rhetorical Afghanistan sentence and source date pending."
+        },
+        "ownerResolutionCheckpoint": "owner-name-prize-confirmation-303.json",
+        "notes": [
+          "Prior complete13paragraph/title/caption review retained. Owner resolves remaining personal-name attribution. Only2occurrences in paragraph11changed; all other article fields are compared unchanged. No new full re-read of unchanged paragraphs claimed."
+        ]
       }
     },
     {
@@ -19130,6 +19219,12 @@
         "notes": [
           "Prior full paragraph/title/caption review retained. Owner resolved the remaining issue; changed context checked and untouched fields compared exactly. No new full re-read claimed for unchanged paragraphs. All current paragraph hashes recorded."
         ]
+      },
+      "awardNameReferenceEvidence": {
+        "checkpoint": "owner-name-prize-confirmation-303.json",
+        "reportedFullAwardName": "ভারত-বাংলাদেশ সম্প্রীতি পুরস্কার ২০২২",
+        "outcome": "Two contemporary news reports describe the matching18July2022event, venue, minister and chairman. Existing shorter award name সম্প্রীতি পুরস্কার is supported; article unchanged.",
+        "scope": "Reference-name verification only, not publication identity/date verification for this archive column."
       }
     },
     {
