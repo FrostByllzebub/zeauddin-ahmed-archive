@@ -5149,8 +5149,8 @@
       "url": "https://zeauddinahmed.com/articles/2026-01-17-iran-er-dhormovittik-kortittobadi-shashonbebostha",
       "baselineTextSha256": "e55a32d719555e60b6be6d13aca7c8528de3c96cb926cf2fe920b7c852bb6069",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -5185,7 +5185,7 @@
         },
         {
           "field": "body.0.paragraphs.7",
-          "sha256": "6e771052bbebca214b9372920af41a7edc81839bfc05e19f7d40ae91d545eb2f"
+          "sha256": "5ba96bdf7aa79b4ac8c1cec16ef2c83dd1329367dddebeb3a591b6aa3055a5ec"
         },
         {
           "field": "body.0.paragraphs.8",
@@ -5210,6 +5210,13 @@
           "after": "দুর্নীতি বেড়েছে",
           "occurrences": 1,
           "reason": "Owner explicitly confirmed বেড়েছে on 2026-12-11; preserve intended tense."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "হয়ে থাইল্যাণ্ড শাসন করেছেন",
+          "after": "হয়ে থাইল্যান্ড শাসন করেছেন",
+          "occurrences": 1,
+          "reason": "Standard country-name spelling with dental ন, corroborated by Bangladesh Gazette and official Ministry of Foreign Affairs usage. Spelling only; country identity, personal names, quotations, figures and claims unchanged. Evidence: country-spelling-references-230.json. Phrase-level guard distinguishes the already-correct থাইল্যান্ডের in the same paragraph and preserves exact reversibility."
         }
       ],
       "unresolved": [],
@@ -5233,6 +5240,14 @@
         ],
         "notes": [
           "Read title, caption and all ten paragraphs. Corrected question particle and owner-confirmed verb spelling বেড়েছে. Preserved quotations, names, older variants and claims."
+        ],
+        "followupReviews": [
+          {
+            "checkedAt": "2026-12-13T11:34:41.590991+00:00",
+            "checkpoint": "country-spelling-followup-231.json",
+            "field": "body.0.paragraphs.7",
+            "scope": "Full corresponding publisher text plus all manuscript comparison spans read. Previously completed full review retained. Country spelling only, no new completed-column count."
+          }
         ]
       },
       "sourceEvidence": {
@@ -5255,7 +5270,17 @@
         "checkedAt": "2026-12-13T11:28:12.651250+00:00",
         "timestamp": "20260218185245",
         "indexedUrl": "https://sangbad.net.bd/opinion/post-editorial/2026/172993/",
-        "outcome": "Exact numeric-path candidate only; source text not yet fetched or compared. Identity and date remain pending."
+        "outcome": "Full source retrieved and compared; resolved by archived-publisher-verification-228.json. Canonical dates unchanged."
+      },
+      "primarySourceEvidence": {
+        "checkedAt": "2026-12-13T11:39:18.722945+00:00",
+        "checkpoint": "archived-publisher-verification-228.json",
+        "url": "https://web.archive.org/web/20260218185245id_/https://sangbad.net.bd/opinion/post-editorial/2026/172993/",
+        "scope": "All ten manuscript paragraphs correspond to nine publisher main paragraphs. Manuscript7/8 split publisher7; manuscript8/9 split publisher8. Numeric sequences match. Retain owner-confirmed বেড়েছে, manuscript নমনীয় near closing, all claims and paragraph splits. Publisher headline মুখোমুখী differs orthographically from canonical মুখোমুখি. Additional spelling-only follow-up changes থাইল্যাণ্ড to থাইল্যান্ড; no identity/date/factual substitution."
+      },
+      "sourcePreservationEvidence": {
+        "checkpoint": "archived-publisher-preservation-229.json",
+        "referenceHashesVerified": true
       }
     },
     {
@@ -5265,8 +5290,8 @@
       "url": "https://zeauddinahmed.com/articles/2026-01-10-trump-er-america-first-er-nomuna",
       "baselineTextSha256": "b200d7af7dac745544529b9f49092ee57b01f61c10327d93598b63a9dba52f74",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -5285,7 +5310,7 @@
         },
         {
           "field": "body.0.paragraphs.3",
-          "sha256": "b6d3f1d44b888462ae8a11bd5578f69300a379aad88137fb4843ac93a329a2d9"
+          "sha256": "8ba16b95e1a14450e86c2023fb7e7324af9619a139feaea31e84c176c45a97aa"
         },
         {
           "field": "body.0.paragraphs.4",
@@ -5326,6 +5351,13 @@
           "after": "নিকোলাস মাদুরোই",
           "occurrences": 1,
           "reason": "Correct identifiable public-figure given name নিকোলাস, consistent with the other occurrences and Bengali reporting."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "হণ্ডুরাসের",
+          "after": "হন্ডুরাসের",
+          "occurrences": 1,
+          "reason": "Standard country-name spelling with dental ন, corroborated by Bangladesh Gazette and official Ministry of Foreign Affairs usage. Spelling only; country identity, personal names, quotations, figures and claims unchanged. Evidence: country-spelling-references-230.json."
         }
       ],
       "unresolved": [],
@@ -5355,6 +5387,14 @@
         ],
         "notes": [
           "Read title, caption and all ten paragraphs. Corrected two misspelled proper names in clearly identified contexts. Preserved quotations, other transliteration variants, numbers, paragraph continuations and all claims."
+        ],
+        "followupReviews": [
+          {
+            "checkedAt": "2026-12-13T11:34:41.590991+00:00",
+            "checkpoint": "country-spelling-followup-231.json",
+            "field": "body.0.paragraphs.3",
+            "scope": "Full corresponding publisher text plus all manuscript comparison spans read. Previously completed full review retained. Country spelling only, no new completed-column count."
+          }
         ]
       },
       "sourceEvidence": {
@@ -5377,7 +5417,17 @@
         "checkedAt": "2026-12-13T11:28:12.651250+00:00",
         "timestamp": "20260218183628",
         "indexedUrl": "https://sangbad.net.bd/opinion/post-editorial/2026/172233/",
-        "outcome": "Exact numeric-path candidate only; source text not yet fetched or compared. Identity and date remain pending."
+        "outcome": "Full source retrieved and compared; resolved by archived-publisher-verification-228.json. Canonical dates unchanged."
+      },
+      "primarySourceEvidence": {
+        "checkedAt": "2026-12-13T11:39:18.722945+00:00",
+        "checkpoint": "archived-publisher-verification-228.json",
+        "url": "https://web.archive.org/web/20260218183628id_/https://sangbad.net.bd/opinion/post-editorial/2026/172233/",
+        "scope": "All ten manuscript paragraphs correspond to eight publisher main paragraphs. Publisher4 is a repeated pull quote, excluded from the main paragraph sequence; manuscript4/5 split source5 and7/8 split source7. Numeric sequences match. Retain manuscript wording, names, claims and splits. Country spelling হণ্ডুরাসের corrected to হন্ডুরাসের only. Browser title collapses double spaces and browser p count excludes the repeated pull quote; completeness verified by all eight main paragraph texts rather than equal markup counts."
+      },
+      "sourcePreservationEvidence": {
+        "checkpoint": "archived-publisher-preservation-229.json",
+        "referenceHashesVerified": true
       }
     },
     {
@@ -5387,8 +5437,8 @@
       "url": "https://zeauddinahmed.com/articles/2026-01-03-i-have-a-plan",
       "baselineTextSha256": "da223e2128b5e2293ccad4ed2ca81ef8146cff917a9826f680795195ef723489",
       "paragraphCount": 12,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -5506,7 +5556,17 @@
         "checkedAt": "2026-12-13T11:28:12.651250+00:00",
         "timestamp": "20260219065720",
         "indexedUrl": "https://sangbad.net.bd/opinion/post-editorial/2026/171412/",
-        "outcome": "Exact numeric-path candidate only; source text not yet fetched or compared. Identity and date remain pending."
+        "outcome": "Full source retrieved and compared; resolved by archived-publisher-verification-228.json. Canonical dates unchanged."
+      },
+      "primarySourceEvidence": {
+        "checkedAt": "2026-12-13T11:39:18.722945+00:00",
+        "checkpoint": "archived-publisher-verification-228.json",
+        "url": "https://web.archive.org/web/20260219065720id_/https://sangbad.net.bd/opinion/post-editorial/2026/171412/",
+        "scope": "All twelve manuscript paragraphs correspond to nine publisher main paragraphs. Manuscript0/1→source0;2→1;3/4→2;5→4;6→5;7→6;8/9→7;10→8;11→9. Publisher3 is a repeated pull quote;10 is disclaimer;11 biography. Numeric sequences match. Preserve manuscript Dr. honorifics, verb choices, quoted wording, split boundaries and all claims. Publisher byline prints জিয়াউদ্দীন আহমদে, a transposed surname; record that original string and preserve the owner-confirmed canonical author জিয়াউদ্দীন আহমেদ. Full corresponding text and bank-executive biography corroborate this as the same work; do not import the publisher typo."
+      },
+      "sourcePreservationEvidence": {
+        "checkpoint": "archived-publisher-preservation-229.json",
+        "referenceHashesVerified": true
       }
     },
     {

@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-13T11:34:41.590991+00:00",
+  "references": [
+    {
+      "url": "https://www.dpp.gov.bd/upload_file/gazettes/092-Law-2004.pdf",
+      "scope": "Official country table, printed page1609: হন্ডুরাস; page1611: থাইল্যান্ড. Consulted as orthographic evidence only, not legal guidance."
+    },
+    {
+      "url": "https://bangkok.mofa.gov.bd/pages/static-pages/6952667d35ce18e1c05a9827",
+      "scope": "Bangladesh Embassy in Bangkok official help desk uses থাইল্যান্ড."
+    },
+    {
+      "url": "https://mofa.gov.bd/pages/static-pages/ministry-of-foreign-affairs-citizen-s-charter-1ac9dd-694032e335ce18e1c0563e71",
+      "scope": "Foreign ministry country list uses হন্ডুরাস."
+    }
+  ],
+  "decisions": [
+    {
+      "before": "থাইল্যাণ্ড",
+      "after": "থাইল্যান্ড",
+      "scope": "Country Thailand only."
+    },
+    {
+      "before": "হণ্ডুরাস",
+      "after": "হন্ডুরাস",
+      "scope": "Country Honduras only, including Bengali case suffixes."
+    }
+  ],
+  "preserve": "No blanket ণ→ন normalization. Preserve personal names including সাদারল্যাণ্ড; preserve কাণ্ড, দণ্ড, বাণিজ্য, বণিক and every owner-confirmed name."
+}

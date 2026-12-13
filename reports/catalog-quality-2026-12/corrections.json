@@ -375,6 +375,13 @@
       "after": "দুর্নীতি বেড়েছে",
       "occurrences": 1,
       "reason": "Owner explicitly confirmed বেড়েছে on 2026-12-11; preserve intended tense."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "হয়ে থাইল্যাণ্ড শাসন করেছেন",
+      "after": "হয়ে থাইল্যান্ড শাসন করেছেন",
+      "occurrences": 1,
+      "reason": "Standard country-name spelling with dental ন, corroborated by Bangladesh Gazette and official Ministry of Foreign Affairs usage. Spelling only; country identity, personal names, quotations, figures and claims unchanged. Evidence: country-spelling-references-230.json. Phrase-level guard distinguishes the already-correct থাইল্যান্ডের in the same paragraph and preserves exact reversibility."
     }
   ],
   "2026-01-10-trump-er-america-first-er-nomuna": [
@@ -391,6 +398,13 @@
       "after": "নিকোলাস মাদুরোই",
       "occurrences": 1,
       "reason": "Correct identifiable public-figure given name নিকোলাস, consistent with the other occurrences and Bengali reporting."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "হণ্ডুরাসের",
+      "after": "হন্ডুরাসের",
+      "occurrences": 1,
+      "reason": "Standard country-name spelling with dental ন, corroborated by Bangladesh Gazette and official Ministry of Foreign Affairs usage. Spelling only; country identity, personal names, quotations, figures and claims unchanged. Evidence: country-spelling-references-230.json."
     }
   ],
   "2025-12-28-charidike-atonko-ar-shonka": [

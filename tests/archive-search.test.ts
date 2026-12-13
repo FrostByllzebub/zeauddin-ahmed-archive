@@ -21,10 +21,11 @@ test('Bengali normalization preserves consonants and equivalent nukta forms', ()
 });
 
 test('specific foreign-word spelling equivalents preserve other nasal consonants and names',()=>{
-  for(const [old,current] of [['হুণ্ডি','হুন্ডি'],['আণ্ডার','আন্ডার'],['পাউণ্ড','পাউন্ড'],['গ্রাউণ্ড','গ্রাউন্ড'],['লণ্ডন','লন্ডন'],['প্রপাগাণ্ডা','প্রপাগান্ডা'],['ইণ্ডেন্টিং','ইন্ডেন্টিং'],['সুইজারল্যাণ্ড','সুইজারল্যান্ড'],['স্ট্যাণ্ড','স্ট্যান্ড']]){
+  for(const [old,current] of [['হুণ্ডি','হুন্ডি'],['আণ্ডার','আন্ডার'],['পাউণ্ড','পাউন্ড'],['গ্রাউণ্ড','গ্রাউন্ড'],['লণ্ডন','লন্ডন'],['প্রপাগাণ্ডা','প্রপাগান্ডা'],['ইণ্ডেন্টিং','ইন্ডেন্টিং'],['সুইজারল্যাণ্ড','সুইজারল্যান্ড'],['স্ট্যাণ্ড','স্ট্যান্ড'],['থাইল্যাণ্ড','থাইল্যান্ড'],['হণ্ডুরাস','হন্ডুরাস']]){
     assert.equal(normalizeSearchText(old),normalizeSearchText(current));
   }
   assert.equal(normalizeSearchText('লণ্ডনের বাসস্ট্যাণ্ডে'),'লন্ডনের বাসস্ট্যান্ডে');
+  assert.equal(normalizeSearchText('থাইল্যাণ্ডে হণ্ডুরাসের'),'থাইল্যান্ডে হন্ডুরাসের');
   for(const word of ['কাণ্ড','দণ্ড','বাণিজ্য','বণিক','সাদারল্যাণ্ড'])assert.equal(normalizeSearchText(word),word);
   assert.notEqual(normalizeSearchText('বণিক'),normalizeSearchText('বনিক'));
 });

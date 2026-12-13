@@ -19,7 +19,7 @@ test('every full catalog headline is retrieved ahead of incidental matches',asyn
 
 test('lightweight public search agrees with every generated year shard for real Bengali queries',async()=>{
  const shards=[...publicationArtifacts()].filter(([p])=>p.startsWith('public/search-shards/')).map(([,s])=>JSON.parse(s) as SearchShard);
- const queries=['বাংলাদেশ ব্যাংক','ব্যাংক দুর্বল','ভিসা নীতি','টাঁকশাল','টাকশাল','কাওয়্যা','কাউয়া','বাঙালি','বাঙ্গালী','বাঙ্গালি','বাঙালী','চাকরি','চাকুরি','চাকুরী','চাকরী','দাবি','দাবী','বিদেশি','বিদেশী','খুশি','খুশী','ইসলামী ব্যাংক','ইসরাইল','ইসরায়েল','জিয়াউদ্দীন','২০২৬','অস্তিত্বহীনশব্দপরীক্ষা'];
+ const queries=['বাংলাদেশ ব্যাংক','ব্যাংক দুর্বল','ভিসা নীতি','টাঁকশাল','টাকশাল','কাওয়্যা','কাউয়া','বাঙালি','বাঙ্গালী','বাঙ্গালি','বাঙালী','চাকরি','চাকুরি','চাকুরী','চাকরী','দাবি','দাবী','বিদেশি','বিদেশী','খুশি','খুশী','থাইল্যান্ড','থাইল্যাণ্ড','হন্ডুরাস','হণ্ডুরাস','ইসলামী ব্যাংক','ইসরাইল','ইসরায়েল','জিয়াউদ্দীন','২০২৬','অস্তিত্বহীনশব্দপরীক্ষা'];
  for(const q of queries)for(const year of ['', '2026','2023']){
   const params=new URLSearchParams({q});if(year)params.set('year',year);
   const response=handleArchiveSearch(new Request('https://zeauddinahmed.com/api/archive-search?'+params));

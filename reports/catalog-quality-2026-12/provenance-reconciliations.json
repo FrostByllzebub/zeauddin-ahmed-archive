@@ -2418,6 +2418,69 @@
           "scope": "Full corresponding publisher text, byline and visible date; no capture-time substitution."
         }
       }
+    },
+    "2026-01-17-iran-er-dhormovittik-kortittobadi-shashonbebostha": {
+      "before": {
+        "authorNote": "User-provided complete column text identifies the দৈনিক সংবাদ publication, date ১৭ জানুয়ারি ২০২৬, and original URL https://sangbad.net/opinion/post-editorial/2026/172993/.",
+        "publishedAt": "2026-01-17",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": "https://sangbad.net/opinion/post-editorial/2026/172993/"
+      },
+      "after": {
+        "authorNote": "All ten manuscript paragraphs correspond to nine publisher main paragraphs. Manuscript7/8 split publisher7; manuscript8/9 split publisher8. Numeric sequences match. Retain owner-confirmed বেড়েছে, manuscript নমনীয় near closing, all claims and paragraph splits. Publisher headline মুখোমুখী differs orthographically from canonical মুখোমুখি. Additional spelling-only follow-up changes থাইল্যাণ্ড to থাইল্যান্ড; no identity/date/factual substitution. Primary date matches catalog; no dates changed. Capture and printed dates are not inferred. Source comparison and hash-verified original newspaper page backups: archived-publisher-verification-228.json and archived-publisher-preservation-229.json."
+      },
+      "evidence": {
+        "checkedAt": "2026-12-13T11:39:18.722945+00:00",
+        "checkpoint": "archived-publisher-verification-228.json",
+        "source": {
+          "url": "https://web.archive.org/web/20260218185245id_/https://sangbad.net.bd/opinion/post-editorial/2026/172993/",
+          "publisherDateLabel": ": শনিবার, ১৭ জানুয়ারী ২০২৬",
+          "scope": "Full corresponding text, byline and visible date read; no timestamp substitution."
+        }
+      }
+    },
+    "2026-01-10-trump-er-america-first-er-nomuna": {
+      "before": {
+        "authorNote": "User-provided complete column text identifies the দৈনিক সংবাদ publication, date ১০ জানুয়ারি ২০২৬, and original URL https://sangbad.net/opinion/post-editorial/2026/172233.",
+        "publishedAt": "2026-01-10",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": "https://sangbad.net/opinion/post-editorial/2026/172233"
+      },
+      "after": {
+        "authorNote": "All ten manuscript paragraphs correspond to eight publisher main paragraphs. Publisher4 is a repeated pull quote, excluded from the main paragraph sequence; manuscript4/5 split source5 and7/8 split source7. Numeric sequences match. Retain manuscript wording, names, claims and splits. Country spelling হণ্ডুরাসের corrected to হন্ডুরাসের only. Browser title collapses double spaces and browser p count excludes the repeated pull quote; completeness verified by all eight main paragraph texts rather than equal markup counts. Primary date matches catalog; no dates changed. Capture and printed dates are not inferred. Source comparison and hash-verified original newspaper page backups: archived-publisher-verification-228.json and archived-publisher-preservation-229.json."
+      },
+      "evidence": {
+        "checkedAt": "2026-12-13T11:39:18.722945+00:00",
+        "checkpoint": "archived-publisher-verification-228.json",
+        "source": {
+          "url": "https://web.archive.org/web/20260218183628id_/https://sangbad.net.bd/opinion/post-editorial/2026/172233/",
+          "publisherDateLabel": ": শনিবার, ১০ জানুয়ারী ২০২৬",
+          "scope": "Full corresponding text, byline and visible date read; no timestamp substitution."
+        }
+      }
+    },
+    "2026-01-03-i-have-a-plan": {
+      "before": {
+        "authorNote": "User-provided complete column text identifies the দৈনিক সংবাদ publication, date ৩ জানুয়ারি ২০২৬, and original URL https://sangbad.net/opinion/post-editorial/2026/171412/. The attachment author line contains a typo; the catalog uses the established author spelling জিয়াউদ্দীন আহমেদ.",
+        "publishedAt": "2026-01-03",
+        "publication": "সংবাদ",
+        "section": "মতামত",
+        "originalUrl": "https://sangbad.net/opinion/post-editorial/2026/171412/"
+      },
+      "after": {
+        "authorNote": "All twelve manuscript paragraphs correspond to nine publisher main paragraphs. Manuscript0/1→source0;2→1;3/4→2;5→4;6→5;7→6;8/9→7;10→8;11→9. Publisher3 is a repeated pull quote;10 is disclaimer;11 biography. Numeric sequences match. Preserve manuscript Dr. honorifics, verb choices, quoted wording, split boundaries and all claims. Publisher byline prints জিয়াউদ্দীন আহমদে, a transposed surname; record that original string and preserve the owner-confirmed canonical author জিয়াউদ্দীন আহমেদ. Full corresponding text and bank-executive biography corroborate this as the same work; do not import the publisher typo. Primary date matches catalog; no dates changed. Capture and printed dates are not inferred. Source comparison and hash-verified original newspaper page backups: archived-publisher-verification-228.json and archived-publisher-preservation-229.json."
+      },
+      "evidence": {
+        "checkedAt": "2026-12-13T11:39:18.722945+00:00",
+        "checkpoint": "archived-publisher-verification-228.json",
+        "source": {
+          "url": "https://web.archive.org/web/20260219065720id_/https://sangbad.net.bd/opinion/post-editorial/2026/171412/",
+          "publisherDateLabel": ": শনিবার, ০৩ জানুয়ারী ২০২৬",
+          "scope": "Full corresponding text, byline and visible date read; no timestamp substitution."
+        }
+      }
     }
   }
 }

@@ -29,6 +29,8 @@ export function normalizeSearchText(value: string) {
     .replace(/ইণ্ডেন্টিং/g, "ইন্ডেন্টিং")
     .replace(/সুইজারল্যাণ্ড/g, "সুইজারল্যান্ড")
     .replace(/স্ট্যাণ্ড/g, "স্ট্যান্ড")
+    .replace(/থাইল্যাণ্ড/g, "থাইল্যান্ড")
+    .replace(/হণ্ডুরাস/g, "হন্ডুরাস")
     .replace(/[০-৯]/g, (digit) => String(bengaliDigits.indexOf(digit)))
     .replace(/[^\u0980-\u09FFA-Za-z0-9]+/g, " ")
     .trim()
