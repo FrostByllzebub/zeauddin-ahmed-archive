@@ -5354,7 +5354,7 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "reviewed-no-change",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -5363,7 +5363,7 @@
         },
         {
           "field": "body.0.paragraphs.1",
-          "sha256": "32ca6e2450f7d29fd223fcfa38fff65569360e63148d966ae1263fb1cfe40f05"
+          "sha256": "15193f3233ebbfd7e7557c545e840bcebead4681e10945000a672c243bf2e5ef"
         },
         {
           "field": "body.0.paragraphs.2",
@@ -5406,7 +5406,15 @@
           "sha256": "366bfa2241cdfb880d2ea3b43d104d77b89a109eccdab97769bbad4a9489ebcb"
         }
       ],
-      "changes": [],
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "বুঝেন আদ্যপান্ত",
+          "after": "বুঝেন আদ্যোপান্ত",
+          "occurrences": 1,
+          "reason": "Correct lexical spelling; government dictionary. Preserve surrounding author wording."
+        }
+      ],
       "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-272.json",
@@ -5416,7 +5424,7 @@
         "scope": "All501 live canonical article title/description/canonical/social/Article schema and section/language/sitemap checked; zero technical failures. Smoke verified501routes/images, security, search/feed/private denial. Technical consistency only; not independent publisher date/identity, Search Console or field performance."
       },
       "proofreadingEvidence": {
-        "reviewedAt": "2026-12-11T08:53:31.231Z",
+        "reviewedAt": "2026-12-13T07:19:31.885Z",
         "titleAndCaptionReviewed": true,
         "titleSha256": "486f7433846c7c15866ee1299cc744f4971b5fb70ab9777069069564b13931f1",
         "captionSha256": "ede83c23fd1363b03c68805fb0ce42958666581503f83bb6eda8783ceaea686e",
@@ -5427,7 +5435,7 @@
           }
         ],
         "notes": [
-          "Read title, caption and all twelve paragraphs; paragraphs 1 to 6 re-read after combined output truncation. Dictionary confirms তফশিল as an attested variant, so preserved it. No definite spelling/punctuation correction. Preserved quotes, names, numbers and all claims."
+          "Fresh full reread of all12paragraphs/title/caption/heading. Corrected আদ্যপান্ত to dictionary spelling আদ্যোপান্ত only; author diction, quotations, names and all assertions preserved."
         ]
       },
       "editorialReferences": [
@@ -13445,18 +13453,18 @@
       "baselineTextSha256": "e9ee3ab29f617b730e85e13d038002ecf05d7af6a46e8d2704b944ad7040071c",
       "paragraphCount": 10,
       "identity": "verified",
-      "datesAndProvenance": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified",
       "sourceAvailability": "verified",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
           "field": "body.0.paragraphs.0",
-          "sha256": "b16b7d25e1f1bb9594de01443922072a9135dfde571e5658b020707f74d1c573"
+          "sha256": "33835600c3b86bbcd58ba1ba4e8543d1f3c110f361a677eaf6f2faf2bda2d740"
         },
         {
           "field": "body.0.paragraphs.1",
-          "sha256": "cc9cda184eae32f9cdcfa4cbdfdd694c89cbace22bdcbb39fbcebbd1e18aa6c2"
+          "sha256": "11461cfdcaa29b88fbc4a5ea788ba89d9a1894b1f92c0dd373ce998fcb475126"
         },
         {
           "field": "body.0.paragraphs.2",
@@ -13505,6 +13513,20 @@
           "after": "বিশ্ববিদ্যালয়ের ভাবমূর্তি এভাবে নষ্ট হতো না",
           "occurrences": 1,
           "reason": "Correct possessive ending before ভাবমূর্তি."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "উত্যক্ত করত না",
+          "after": "উত্ত্যক্ত করত না",
+          "occurrences": 1,
+          "reason": "Correct conjunct spelling; government dictionary and matching primary edition."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "ঘটনার আদ্যপান্ত",
+          "after": "ঘটনার আদ্যোপান্ত",
+          "occurrences": 1,
+          "reason": "Correct lexical spelling; government dictionary and matching primary edition."
         }
       ],
       "unresolved": [],
@@ -13543,7 +13565,7 @@
         "checkedAt": "2026-12-11T11:26:46.170415+00:00"
       },
       "proofreadingEvidence": {
-        "reviewedAt": "2026-12-11T11:26:46.589Z",
+        "reviewedAt": "2026-12-13T07:19:31.485Z",
         "titleAndCaptionReviewed": true,
         "titleSha256": "1425b30ebf3fe1fedf4afa2abc61272c3dd6e997d352ce42752cdfc558ec31e2",
         "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
@@ -13554,8 +13576,14 @@
           }
         ],
         "notes": [
-          "Read title, caption and all ten paragraphs. Corrected one progressive verb vowel and one possessive ending only. Preserved names, quotations, allegations, numerical claims and historical assertions. Publisher timestamp supports catalog 6 April online date; printed date unknown."
+          "Fresh full reread with archived Sangbad edition and government dictionary. Corrected two lexical spellings only; retained prior two corrections. All claims, names, numbers, publication and original URL preserved."
         ]
+      },
+      "primaryPublisherEvidence": {
+        "checkedAt": "2026-12-13T07:19:30.947573+00:00",
+        "checkpoint": "archived-publisher-verification-127.json",
+        "url": "https://web.archive.org/web/20240527212201id_/https://sangbad.net.bd/opinion/post-editorial/2024/117508/",
+        "notes": "Matching Sangbad edition confirms date; existing Views Bangladesh attribution and original URL preserved."
       }
     },
     {

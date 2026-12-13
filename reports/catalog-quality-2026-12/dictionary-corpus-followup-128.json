@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-13T07:19:30.947573+00:00",
+  "scope": "Targeted corpus concordance over501canonical articles; then full fresh read of128(10paragraphs) and58(12paragraphs), titles/captions/headings. Three lexical spelling corrections only. No new full-review count, names/facts/claims/quotations/metadata preserved.",
+  "sources": [
+    {
+      "word": "উত্ত্যক্ত",
+      "url": "https://accessibledictionary.gov.bd/inc/bn-to-en-home.php?alp=%E0%A6%89&page=6",
+      "status": 200,
+      "htmlSha256": "9873a227d27550867532d7eae4ea12cc40ae6e057b4f0b88c2fc882ea8e6d0dd",
+      "definition": "Harassed; উত্ত্যক্ত করা: cause annoyance or vexation."
+    },
+    {
+      "word": "আদ্যোপান্ত",
+      "url": "https://www.accessibledictionary.gov.bd/bengali-to-bengali/?alp=%E0%A6%86&page=22",
+      "status": 200,
+      "htmlSha256": "357ca65ecc93367d16449c49b0b13c032abbb4b8cc90d5a1af359b84d4dd7a7a",
+      "definition": "প্রথম থেকে শেষ পর্যন্ত; আগাগোড়া."
+    }
+  ],
+  "changes": [
+    {
+      "slug": "2024-04-06-abontikader-atmohotya",
+      "field": "body.0.paragraphs.0",
+      "before": "উত্যক্ত করত না",
+      "after": "উত্ত্যক্ত করত না",
+      "reason": "Correct conjunct spelling; government dictionary and matching primary edition."
+    },
+    {
+      "slug": "2024-04-06-abontikader-atmohotya",
+      "field": "body.0.paragraphs.1",
+      "before": "ঘটনার আদ্যপান্ত",
+      "after": "ঘটনার আদ্যোপান্ত",
+      "reason": "Correct lexical spelling; government dictionary and matching primary edition."
+    },
+    {
+      "slug": "2026-01-03-i-have-a-plan",
+      "field": "body.0.paragraphs.1",
+      "before": "বুঝেন আদ্যপান্ত",
+      "after": "বুঝেন আদ্যোপান্ত",
+      "reason": "Correct lexical spelling; government dictionary. Preserve surrounding author wording."
+    }
+  ],
+  "publicationStatus": "Pending next verified release; not yet live."
+}

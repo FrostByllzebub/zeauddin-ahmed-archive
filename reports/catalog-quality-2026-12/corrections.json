@@ -1655,6 +1655,20 @@
       "after": "বিশ্ববিদ্যালয়ের ভাবমূর্তি এভাবে নষ্ট হতো না",
       "occurrences": 1,
       "reason": "Correct possessive ending before ভাবমূর্তি."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "উত্যক্ত করত না",
+      "after": "উত্ত্যক্ত করত না",
+      "occurrences": 1,
+      "reason": "Correct conjunct spelling; government dictionary and matching primary edition."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "ঘটনার আদ্যপান্ত",
+      "after": "ঘটনার আদ্যোপান্ত",
+      "occurrences": 1,
+      "reason": "Correct lexical spelling; government dictionary and matching primary edition."
     }
   ],
   "2024-03-02-free-palestine": [
@@ -12357,6 +12371,15 @@
       "after": "একজন স্কুল শিক্ষকের বেতন কাঠামো",
       "occurrences": 1,
       "reason": "Restore missing case vowel in হাতে-কলমে/হিসেবে or remove erroneous plural suffix after একজন only; retain educational narrative."
+    }
+  ],
+  "2026-01-03-i-have-a-plan": [
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "বুঝেন আদ্যপান্ত",
+      "after": "বুঝেন আদ্যোপান্ত",
+      "occurrences": 1,
+      "reason": "Correct lexical spelling; government dictionary. Preserve surrounding author wording."
     }
   ]
 }
