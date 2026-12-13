@@ -11817,8 +11817,8 @@
       "url": "https://zeauddinahmed.com/articles/2024-09-07-bonyar-jonno-bharat-kototuku-dayi",
       "baselineTextSha256": "1b92e98716ef98f776e2d028c268d26f326a9b921b72e02eb01fb7600dd4454d",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "needs-owner-confirmation",
       "seo": "verified",
@@ -11847,10 +11847,37 @@
         "notes": "Read title, caption and all eight paragraphs. No clear spelling/punctuation corrections applied; apparent missing word awaits owner. Preserve all geographic names, figures, hydrological/legal/political assertions and accepted variants."
       },
       "sourceAvailabilityEvidence": {
-        "checkedAt": "2026-12-11T10:52:11.179748+00:00",
-        "url": null,
-        "outcome": "Catalog originalUrl empty; fresh exact-title/author search returned unrelated sources, no safe matching publisher URL.",
-        "scope": "Search attempt only; identity/date pending."
+        "checkedAt": "2026-12-13T07:09:36.007273+00:00",
+        "url": "https://web.archive.org/web/20241011093633id_/https://sangbad.net.bd/opinion/post-editorial/2024/125188/",
+        "outcome": "Archived primary publisher article recovered and fully compared; supersedes earlier unsuccessful title search.",
+        "scope": "Historical capture, not proof of current live publisher availability."
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-13T07:09:36.007273+00:00",
+        "checkpoint": "archived-publisher-verification-124.json",
+        "notes": "Read all eight catalog and corresponding publisher paragraphs, title, caption and empty heading. Same title, byline, date and paragraph order. Preserve manuscript wording (ডুম্বুর, সাথে, সন, manuscript opening of paragraph3), all names, figures and assertions; do not import publisher typos/encoding artifacts (শাপ, সøুইস, ধারনের, মহাম্মদ, ফর্মূলা, Ñ). Publisher repeats the paragraph5 incomplete phrase পানি দ্রুত সাগরে নেমে পথে; this does not settle the existing owner question about missing যাওয়ার. No prose correction or new proofreading completion."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-13T07:09:36.007273+00:00",
+        "checkpoint": "archived-publisher-verification-124.json",
+        "publisherDate": "2024-09-07",
+        "publisherDateLabel": "শনিবার, ০৭ সেপ্টেম্বর ২০২৪",
+        "catalogDate": "2024-09-07",
+        "notes": "Matching primary online date; no separate printed date inferred."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-13T07:09:36.007273+00:00",
+        "checkpoint": "archived-publisher-verification-124.json",
+        "url": "https://web.archive.org/web/20241011093633id_/https://sangbad.net.bd/opinion/post-editorial/2024/125188/",
+        "originalPublisherUrl": "https://sangbad.net.bd/opinion/post-editorial/2024/125188/",
+        "archiveTimestamp": "20241011093633",
+        "htmlSha256": "9aab029db553e442e081449df35de449034c4210d3daee3fff261800bc5f8323",
+        "scope": "Full corresponding publisher/manuscript comparison; unresolved editorial wording preserved."
+      },
+      "sourcePresentationEvidence": {
+        "status": "pending-publication",
+        "checkpoint": "archived-publisher-verification-124.json",
+        "notes": "Verified historical primary URL ready for next source-link publication batch; no public link change claimed."
       }
     },
     {
