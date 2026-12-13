@@ -241,3 +241,7 @@ Release300publishes owner name decision303. Exact approved name verified twice l
 ## Owner wording checkpoint304
 
 Applied ten exact body-span corrections across seven columns following owner annotations, including context-checked দায়ে and contemporary reporting confirming journalist উৎপল দাস. Original packet239 remains immutable. The Dennis Dilip Dutta attribution sentence is unchanged pending fuller-context clarification. Proofreading now459/503;44articles require51wording decisions. Identity/date provenance remains independently incomplete. See owner-wording-decisions-304.json and current packet.
+
+## Owner wording checkpoint305
+
+Owner approved insertion of মেলে in বীর মুক্তিযোদ্ধাদের স্মরণে. Exact sentence: এই সকল তথ্যের সাক্ষাৎ মেলে তার লেখা ‘একাত্তরে আমি’ নিবন্ধ থেকে। Proofreading460/503;43articles await50wording decisions. Identity/date tracks remain separately incomplete. See owner-wording-decisions-305.json.

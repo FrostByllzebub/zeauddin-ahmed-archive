@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-13T17:34:11.408Z",
-  "ledgerSha256": "bcc25583dc3212f58d9b278d05759eb29cabb37020b1e05207f70adbe1789adb",
+  "generatedAt": "2026-12-13T18:11:49.200Z",
+  "ledgerSha256": "df316a2bd79d2883553ea8cee7756f08de70d4994e3f1098d3af23bae10a423a",
   "scope": "Current actionable backlog, not an approval or a substitute for source review. Historical reports remain immutable. No review statuses, wording, dates or source URLs changed.",
   "counts": {
     "articles": 503,
     "identityPending": 275,
     "datePending": 290,
-    "wordingArticles": 44,
-    "wordingDecisions": 51,
+    "wordingArticles": 43,
+    "wordingDecisions": 50,
     "provenanceDecisions": 20,
-    "ownerQuestionContextsVerified": 52,
+    "ownerQuestionContextsVerified": 51,
     "sourceCapturesPending": 0,
     "capturedCatalogArticles": 194,
     "primarySourcesUnavailable": 34,
@@ -867,10 +867,8 @@
       "url": "https://zeauddinahmed.com/articles/2023-02-18-bir-muktijoddhader-smorone",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "175.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -878,8 +876,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {

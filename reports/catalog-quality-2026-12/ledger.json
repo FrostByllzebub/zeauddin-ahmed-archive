@@ -21670,9 +21670,54 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "93b9e86cf0641746b57c09904385818fb91fe2c609baf2c63aa8cd764cc3946f"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "42cdeefa59f25e6567e19862e78c3b36982ed5f4663d5bada3657bc3b9c931d2"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "4aa838355be19d6a9f7c291183ef801042041c1eb60bb4f77bc354d697142252"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "ea30ca3c92adeace82eff896a54902c07d0035d809c42863aa0a661c7ef6d2fc"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "a6bd33b95bf6d5c97b1decd275735bb5de95b252497d782a5499acc69855f2aa"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "5b860cc1ef3ca10770f3b399088f82e285ad0dec7e9917ab5c36dd5978844ae9"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "a177b410b0b8425767786451518e84afd625a24fe2643b2c74c428f4049401db"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "80ec9f7822542df454c62325ce92978e4018351ed9a02475df65e6e6ac5fa142"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "2ca02c51fc8cdb540d0215ba7322929f0442c898caeaa4f60a4c0e6d0035913d"
+        },
+        {
+          "field": "body.0.paragraphs.9",
+          "sha256": "e8473efc701c316c1d6616ad23ba0583801cae0e47901e5fc48883b1a98b4eb9"
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "sha256": "f01a5208012e27800742f099a46f3569054d349f1d1cea8eb94f979dff401811"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.0",
@@ -21708,11 +21753,16 @@
           "after": "আলাপের বর্ণনা দিয়েছেন",
           "occurrences": 1,
           "reason": "Restore honorific verb ending matching তিনি."
+        },
+        {
+          "field": "body.0.paragraphs.10",
+          "before": "এই সকল তথ্যের সাক্ষাৎ তার লেখা",
+          "after": "এই সকল তথ্যের সাক্ষাৎ মেলে তার লেখা",
+          "occurrences": 1,
+          "reason": "Owner annotation 728239de-bcd0-4892-860c-8db2be7b8d72; context checked; owner-wording-decisions-305.json."
         }
       ],
-      "unresolved": [
-        "Paragraph 10 তথ্যের সাক্ষাৎ: asked whether missing মেলে or another intended word; preserve until owner confirms."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -21749,9 +21799,62 @@
         ]
       },
       "latestOwnerDecisionEvidence": {
-        "checkpoint": "owner-wording-decisions-304.json",
-        "annotationId": "5ee59e5f-5d30-48f9-8acf-b0e3eacc2fd1",
-        "status": "Owner requests fuller context; wording preserved pending clarification."
+        "checkpoint": "owner-wording-decisions-305.json",
+        "annotationId": "728239de-bcd0-4892-860c-8db2be7b8d72",
+        "status": "Resolved: owner approved insertion of মেলে."
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "175.1",
+            "recordedIssue": "Paragraph 10 তথ্যের সাক্ষাৎ: asked whether missing মেলে or another intended word; preserve until owner confirms.",
+            "description": "Paragraph 10 তথ্যের সাক্ষাৎ: asked whether missing মেলে or another intended word; preserve until owner confirms.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.10",
+                "text": "যাহিদ হোসেন তার ‘মুজিবনগর সরকার গঠন একটি গুরুত্বপূর্ণ পদক্ষেপ’ এবং সৈয়দ মাহবুব রশীদ ‘মুক্তিযুদ্ধে আমি’ নিবন্ধে প্রবাসী সরকারের সচিবালয়ে কাজ করার স্মৃতিচারণ করেছেন। মো. হুমায়ূন কবীর সেরনিয়াবাত ‘মুক্তিযুদ্ধের স্মৃতি’ নিবন্ধে পাকিস্তান আমলে পূর্ব বাংলার প্রতি পশ্চিম পাকিস্তানের বৈষম্যমূলক আচরণের কিছু চিত্র তুলে ধরেছেন, বৈষম্যের অফিসিয়াল গোপন তথ্য নিয়মিত বঙ্গবন্ধুকে তিনি সরবরাহ করতেন। বাংলাদেশ ব্যাংকের চট্টগ্রাম অফিসে ১৯৯৯-২০০০ সনে আমি তার জুনিয়র সহকর্মী ছিলাম। রাজনৈতিক সংশ্লিষ্টতার কারণে ড. ডেনিস দিলীপ দত্তকে এনএসআই-এর চাপে ১৯৬৯ সনে ফিলিপিন্সে পাড়ি দিতে হয়। ফিলিপিন্সে পাকিস্তানের রাষ্ট্রদূত টাঙ্গাইলের খুররম খান পন্নী বাংলাদেশের আনুগত্য স্বীকার করলে ডেনিস দিলীপ দত্ত খুররম খান পন্নীর অনুরোধে প্রবাসী সরকারের পক্ষে ফিলিপিন্সে বাংলাদেশ দূতাবাসে যোগ দেন। দেশ স্বাধীন হওয়ার পর তিনি তার চার্চের যাজকের কাজে যোগ দেন। এই সকল তথ্যের সাক্ষাৎ তার লেখা ‘একাত্তরে আমি’ নিবন্ধ থেকে। তাদের অপর দুই সতীর্থ মো. খসরুজ্জমান চৌধুরী ও ড. আকবর আলী খান একাত্তরে কিশোরগঞ্জ ও হবিগঞ্জ মহকুমার প্রশাসক ছিলেন, তারাও মুক্তিযুদ্ধে গুরুত্বপূর্ণ ভূমিকা পালন করেন।",
+                "sha256": "351817b3aabcce41f51a33c1c8ac011e953cfcb10aa773e4292c7e1d4ffae144"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-305.json",
+          "resolvedAt": "2026-12-13T18:10:58.835474+00:00",
+          "decisions": [
+            {
+              "issueId": "175.1",
+              "slug": "2023-02-18-bir-muktijoddhader-smorone",
+              "annotationId": "728239de-bcd0-4892-860c-8db2be7b8d72",
+              "change": {
+                "field": "body.0.paragraphs.10",
+                "before": "এই সকল তথ্যের সাক্ষাৎ তার লেখা",
+                "after": "এই সকল তথ্যের সাক্ষাৎ মেলে তার লেখা",
+                "occurrences": 1,
+                "reason": "Owner annotation 728239de-bcd0-4892-860c-8db2be7b8d72; context checked; owner-wording-decisions-305.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T18:10:58.835474+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "a50336a5434634b16efea09a940eb9f30a57f74c906542403b300503c2a31ef8",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-11T13:30:26.915118+00:00",
+          "paragraphsRead": 11,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read all eleven paragraphs title caption headings. Corrected person noun short vowel public name spelling organizational verb homophone and honorific ending. Preserved family names all book and essay titles quotations memoir details dates historical claims and accepted আভাষণ আহুত variants. Final incomplete wording pending owner."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-305.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
