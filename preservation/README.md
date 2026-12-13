@@ -25,3 +25,5 @@ For new articles, capture the actual publisher page, compare title/byline/full t
 The Begumpara article retains its existing primary identity. Its `editions/` folders preserve Deshkal 3 February 2022 and Newsbangla 6 February 2022, including the publisher image, screenshot, PDF, visible text and hashes. The 9 December 2023 India column remains one entry with captured Bengali and English Views Bangladesh editions; language editions do not create duplicate articles.
 
 For an infinite related-news feed, preserve the publisher header and complete first article column; exclude unrelated subsequent articles and record that capture region. Preservation records existing sources and does not grant broader reuse rights.
+
+A captured source establishes saved evidence; it does not automatically settle pending first-online-date or primary-edition questions in the catalog-quality ledger.

@@ -1,0 +1,113 @@
+{
+  "version": 292,
+  "verifiedAt": "2026-12-13T14:12:01.801784+00:00",
+  "sourceCommit": "332fb8c5c140af96922b6f494261338bba013eb2",
+  "githubCommit": "0fffcad573696e870b5fd6b9f0303b34e7cc5554",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_696a6c4a0dac819197f61121b99799e8",
+  "deployment": {
+    "id": "appgdep_6b1ea53b3ca881918a3ba5e6440b43e2",
+    "status": "succeeded",
+    "updatedAt": "2026-12-13T14:01:46.129653+00:00"
+  },
+  "archive": {
+    "sha256": "e790cb9cc6ee2e977383c82550c506f0ea986febe2e9561c48a2e11cd82210e9",
+    "bytes": 178206720,
+    "files": 1345
+  },
+  "tests": {
+    "passed": 105,
+    "failed": 0,
+    "newRegressionCases": 6,
+    "renderedCanonicalRoutes": 508,
+    "requiredManifestMissingBlocksPublication": true,
+    "completeCheckoutMandatoryGatePasses": true
+  },
+  "liveSeo": {
+    "articles": 503,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "liveBodiesAndSourceRows": {
+    "articles": 503,
+    "fullBodiesMatched": 503,
+    "confirmedWrongLinksOmitted": 28,
+    "archivedLinksPreserved": 70,
+    "staleWarnings": 0
+  },
+  "livePreservationCoverage": {
+    "articles": 503,
+    "primarySources": 226,
+    "capturedArticles": 139,
+    "pendingCaptures": 54,
+    "additionalPublications": 1
+  },
+  "liveCoverageEvidence": "live-preservation-index-292.json",
+  "originalPublisherCapture": "publisher-page-preservation-270.json",
+  "manifestReconciliation": "preservation-manifest-reconciliation-275.json",
+  "publicationGateValidation": "preservation-gate-validation-276.json",
+  "preservation": {
+    "newPublisherCaptures": 1,
+    "importedRecentCapturePairs": 14,
+    "previouslyExistingRecentPairs": 13,
+    "newThreePagePdfVisuallyInspected": true,
+    "newRawPdfScreenshotReferenceHashesMatch": true,
+    "legacyAssetHashesUnchanged": 390,
+    "allCanonicalAssetHashesPassed": 444,
+    "primaryCaptured": 138,
+    "additionalCapturedPublication": 1,
+    "capturedCatalogArticles": 139,
+    "articleNotVisible": 34,
+    "pendingCaptures": 54,
+    "all226PrimaryUrlsHaveExplicitOutcomes": true,
+    "scope": "Inventory coverage is not capture completion;54archived source readers still need capture pairs. Captured-source evidence does not resolve pending first-online-date or primary-edition questions."
+  },
+  "all503CompleteArticleObjectsUnchanged": true,
+  "githubValidation": {
+    "conclusion": "success",
+    "headSha": "0fffcad573696e870b5fd6b9f0303b34e7cc5554",
+    "status": "completed",
+    "databaseId": 49118369394,
+    "fullPreservationGateExecuted": true,
+    "assetHashesVerified": 444
+  },
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 442,
+    "corrected": 391,
+    "reviewedParagraphs": 4592,
+    "remaining": 61,
+    "tracks": {
+      "identity": {
+        "verified": 227,
+        "remaining": 276
+      },
+      "datesAndProvenance": {
+        "verified": 212,
+        "remaining": 291
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "limitations": [
+    "Full goal remains incomplete:61articles await70wording decisions,276identity checks and291date/provenance checks remain, with20explicit provenance questions.",
+    "54archive-reader preservation pairs remain pending; no additional archive request followed the source63HTTP429during this turn. Its minimum backoff has elapsed; a future attempt must recheck actual access.",
+    "Search Console indexing/Google-selected canonical and field performance are not certified.",
+    "Nonblocking GitHub Actions Node20deprecation/forcedNode24annotation remains; no dependency upgrade performed."
+  ]
+}
