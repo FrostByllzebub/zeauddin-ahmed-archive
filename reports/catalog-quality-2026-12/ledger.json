@@ -6186,8 +6186,8 @@
       "url": "https://zeauddinahmed.com/articles/2025-11-29-tottabodhayok-shorkar-bebosthar-punorjonmo",
       "baselineTextSha256": "4c605e58859e58dc3a8dca3bd4f8475eafd706a7c90973fe1ce41a7e760f1306",
       "paragraphCount": 10,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -6276,27 +6276,53 @@
         ]
       },
       "sourceEvidence": {
-        "checkedAt": "2026-12-12T15:46:36.927400+00:00",
-        "url": "",
-        "checkpoint": "publisher-availability-002.json",
-        "outcome": "no-retained-publisher-url",
-        "notes": "Current catalog originalUrl is empty. Availability cannot be tested against an identified publisher page. This is an inventory-confirmed unknown, not a claim that no publisher page exists online. Existing manuscript/social provenance retained; identity/date review remains independent."
+        "checkedAt": "2026-12-13T14:19:12.202231+00:00",
+        "checkpoint": "archived-publisher-verification-278.json",
+        "url": "https://web.archive.org/web/20260117215246id_/https://sangbad.net.bd/opinion/post-editorial/2025/167731/",
+        "outcome": "Full historical publisher article recovered and compared. Current live host availability not asserted."
       },
       "publisherAnchorCandidateEvidence": {
         "checkpoint": "cached-publisher-anchor-discovery-242.json",
         "candidateUrl": "https://sangbad.net.bd/opinion/post-editorial/2025/167731/",
-        "status": "pending-full-text-verification",
-        "scope": "Exact anchor label found in cached publisher HTML; not proof of article body or publication date."
+        "status": "verified-full-text",
+        "scope": "Full publisher article recovered and compared; see resolution checkpoint.",
+        "resolvedBy": "archived-publisher-verification-278.json"
       },
       "indexedCaptureCandidateEvidence": {
         "checkpoint": "new-anchor-prefix-cdx-265.json",
         "archiveTimestamp": "20260117215246",
         "url": "https://web.archive.org/web/20260117215246id_/https://sangbad.net.bd/opinion/post-editorial/2025/167731/",
-        "retrievalCheckpoint": "source63-retrieval-266.json",
-        "retrievalStatus": 429,
-        "nextRetryNotBefore": "2026-12-13T13:37:57.016975+00:00",
-        "status": "pending-full-text-verification",
-        "scope": "Indexed source candidate only. No full article body retrieved; snapshot time is not publication time. Original URL, identity, dates and source capture registry unchanged."
+        "retrievalCheckpoint": "source63-retrieval-277.json",
+        "retrievalStatus": 200,
+        "status": "verified-full-text",
+        "scope": "Full publisher article recovered and compared; see resolution checkpoint.",
+        "resolvedBy": "archived-publisher-verification-278.json"
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-13T14:19:12.202231+00:00",
+        "checkpoint": "archived-publisher-verification-278.json",
+        "notes": "All ten catalog paragraphs correspond in full and in order to eleven publisher main paragraphs (0 and2–11). Publisher1 is a repeated pull quote from8;12 is the opinion disclaimer and13 author biography, not missing manuscript text. Publisher page duplicates the article in a print container; compare the first article instance only. Full sequence comparison records27 local spelling/punctuation/honorific differences, including ফেরকা/ফারাক and মুহাম্মদ/মোহাম্মদ. Preserve all catalog wording, honorifics, paragraph boundaries and prior spelling corrections. Exact author, title, full corresponding text and publisher header establish identity and29November2025online date. Capture date17January2026 is not publication date. Printed edition date is unknown."
+      },
+      "provenanceEvidence": {
+        "checkedAt": "2026-12-13T14:19:12.202231+00:00",
+        "checkpoint": "archived-publisher-verification-278.json",
+        "onlineDate": "2025-11-29",
+        "printedDate": null,
+        "scope": "Publisher date matches existing catalog online date; printed date unknown."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-13T14:19:12.202231+00:00",
+        "checkpoint": "archived-publisher-verification-278.json",
+        "url": "https://web.archive.org/web/20260117215246id_/https://sangbad.net.bd/opinion/post-editorial/2025/167731/",
+        "originalPublisherUrl": "https://sangbad.net.bd/opinion/post-editorial/2025/167731/",
+        "archiveTimestamp": "20260117215246",
+        "htmlSha256": "eff7211d4e41c7ae9fb18ff6e68a7b507f0a3aa05d1974eba96d8736f5d8d12a"
+      },
+      "preservationEvidence": {
+        "checkpoint": "archived-publisher-preservation-279.json",
+        "assets": 3,
+        "referenceBackupHashesVerified": true,
+        "pdfPagesVisuallyInspected": 12
       }
     },
     {

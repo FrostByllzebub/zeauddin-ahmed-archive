@@ -1,9 +1,9 @@
 {
   "checkedAt": "2026-12-10",
   "catalogArticles": 503,
-  "originalUrls": 226,
-  "withoutOriginalUrl": 277,
-  "preserved": 139,
+  "originalUrls": 227,
+  "withoutOriginalUrl": 276,
+  "preserved": 140,
   "articleNotVisible": 34,
   "blocked": 0,
   "records": [
@@ -2036,16 +2036,26 @@
       "checkedAt": "2026-12-13T13:35:50.940461+00:00",
       "reason": "First PDF/screenshot capture of this verified archive reader is pending. Batch deferred after documented archive HTTP429; this individual source has not been classified blocked.",
       "evidenceCheckpoint": "reports/catalog-quality-2026-12/remaining-archive-capture-queue-271.json"
+    },
+    {
+      "slug": "2025-11-29-tottabodhayok-shorkar-bebosthar-punorjonmo",
+      "url": "https://sangbad.net.bd/opinion/post-editorial/2025/167731/",
+      "resolvedUrl": "https://web.archive.org/web/20260117215246/https://sangbad.net.bd/opinion/post-editorial/2025/167731/",
+      "status": "captured",
+      "checkedAt": "2026-12-13T14:20:07.846697+00:00",
+      "captureType": "Unmodified archived original newspaper page browser print PDF and full-page screenshot. Not the archive website and not a newspaper-issued PDF.",
+      "pdf": "/articles/2025-11-29-tottabodhayok-shorkar-bebosthar-punorjonmo.pdf",
+      "screenshot": "/articles/2025-11-29-tottabodhayok-shorkar-bebosthar-punorjonmo-source-screenshot.png"
     }
   ],
-  "lastIncrementalUpdateAt": "2026-12-13T13:35:50.940461+00:00",
+  "lastIncrementalUpdateAt": "2026-12-13T14:20:07.846697+00:00",
   "catalogSourceRecords": 504,
-  "inventoriedUrls": 227,
-  "currentOriginalUrlsWithPreservationEntry": 226,
+  "inventoriedUrls": 228,
+  "currentOriginalUrlsWithPreservationEntry": 227,
   "currentOriginalUrlsWithoutPreservationEntry": 0,
-  "inventoryScope": "Every primary publisher URL has an explicit status.139captured catalog articles include138primary publications and one additional Dainik Bangla edition for an article with no retained primary URL.54verified archived readers await first PDF/screenshot capture. Inventory coverage does not mean capture completion. Alternate/language editions remain preserved without duplicate catalog articles.",
+  "inventoryScope": "Every primary publisher URL has an explicit status.140captured catalog articles include139primary publications and one additional Dainik Bangla edition for an article with no retained primary URL.54verified archive readers await first PDF/screenshot capture. Inventory coverage does not mean capture completion.",
   "summaryReconciledAt": "2026-12-13T13:35:50.940461+00:00",
-  "updatedAt": "2026-12-13T13:35:50.940461+00:00",
+  "updatedAt": "2026-12-13T14:20:07.846697+00:00",
   "schemaVersion": 2,
   "additionalPublications": [
     {
@@ -2061,6 +2071,6 @@
     }
   ],
   "pendingCapture": 54,
-  "capturedPrimarySources": 138,
+  "capturedPrimarySources": 139,
   "capturedAdditionalPublications": 1
 }
