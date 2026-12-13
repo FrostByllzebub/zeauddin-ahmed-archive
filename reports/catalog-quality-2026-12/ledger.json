@@ -12342,7 +12342,7 @@
       "baselineTextSha256": "ccc8f82d3e8002de274ba0602a1fe2cba94dae58bf546923b1488e0d344966cf",
       "paragraphCount": 8,
       "identity": "verified",
-      "datesAndProvenance": "verified-with-documented-unknowns",
+      "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -12444,6 +12444,17 @@
             "method": "Exact-source guarded current-note/category overlay; original intake preserved. Covered by source-field drift, immutable-input and primary-date preservation tests.",
             "scope": "Resolves the recorded note/category discrepancy only; any independent identity/date/source unknowns remain as documented in the ledger."
           }
+        },
+        {
+          "id": "online-print-date-118-owner-confirmed",
+          "status": "resolved",
+          "owner": "archive owner",
+          "resolution": {
+            "onlineDate": "2024-07-27",
+            "printedDate": "2024-07-28",
+            "checkpoint": "owner-date-confirmation-177.json",
+            "recordedAt": "2026-12-13T09:02:23.823007+00:00"
+          }
         }
       ],
       "proofreadingEvidence": {
@@ -12468,6 +12479,18 @@
         ],
         "historicalIntakePreserved": true,
         "primaryDateUnchanged": true
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-13T09:02:23.823007+00:00",
+        "checkpoint": "owner-date-confirmation-177.json",
+        "onlineDate": "2024-07-27",
+        "printedDate": "2024-07-28",
+        "method": "Explicit owner confirmation; institutional copy corroborates print day only. Primary online URL/exact timestamp still absent."
+      },
+      "institutionalSourceEvidence": {
+        "checkpoint": "parliament-library-preservation-177.json",
+        "checkedAt": "2026-12-13T09:02:23.823007+00:00",
+        "scope": "Same titled/bylined library prepared copy, no native newspaperPDFclaim."
       }
     },
     {
@@ -15981,7 +16004,7 @@
       "baselineTextSha256": "2ffa75602e73a870d2ed0a27085fbc2ba103eecb5d527286cd27fd5b2c2a6137",
       "paragraphCount": 9,
       "identity": "verified",
-      "datesAndProvenance": "pending",
+      "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -16136,7 +16159,7 @@
       },
       "provenanceIssues": [
         {
-          "status": "unresolved",
+          "status": "resolved",
           "owner": "archive owner",
           "issue": "Catalog August 4 versus matching publisher online August 1. Asked whether August 4 was print/share date; recommend publisher online date with old date retained privately.",
           "evidence": {
@@ -16146,6 +16169,15 @@
             "author": "জিয়াউদ্দীন আহমেদ",
             "displayDate": "১ আগস্ট, ২০২৩ ০৯:৫৮",
             "scope": "Publisher main article read in full through author bio, matching all nine catalog paragraphs with normal editorial differences. Current publisher explicitly dates online August 1, catalog August 4 remains pending owner clarification; no date or slug changed. Printed date unknown."
+          },
+          "resolution": {
+            "recordedAt": "2026-12-13T09:05:18.236837+00:00",
+            "checkpoint": "owner-edition-confirmation-178.json",
+            "primaryPublication": "সংবাদ",
+            "primaryOnlineDate": "2023-07-31",
+            "secondaryPublication": "দৈনিক বাংলা",
+            "secondaryOnlineDate": "2023-08-01",
+            "method": "Explicit ownerconfirmation; secondaryURLretained asrepublication, no primaryURLinvented."
           }
         }
       ],
@@ -16163,6 +16195,20 @@
         "notes": [
           "Read all nine paragraphs title caption and headings and full publisher main body. Corrected finite verb vowels mint spelling adjective and possessive ending only. Preserved family name financial claims figures accepted অনবচ্ছিন্ন যোগান বাৎসরিক and apostrophe convention. Date discrepancy tracked separately and does not certify date provenance."
         ]
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-13T09:05:18.236837+00:00",
+        "checkpoint": "owner-edition-confirmation-178.json",
+        "onlineDate": "2023-07-31",
+        "publication": "সংবাদ",
+        "secondaryPublication": "দৈনিক বাংলা",
+        "secondaryDate": "2023-08-01",
+        "notes": "Owner confirms both dates; old4August retained in frozen source, stable URL kept. Primary originalURL/exact timestamp and print day not independently recovered."
+      },
+      "institutionalSourceEvidence": {
+        "checkpoint": "parliament-library-preservation-177.json",
+        "checkedAt": "2026-12-13T09:05:18.236837+00:00",
+        "scope": "Same full text in Sangbad-branded library copy, not nativepublisherPDF."
       }
     },
     {
@@ -61053,6 +61099,16 @@
         "verifiedAt": "2026-12-13T08:50:10.757733+00:00",
         "scope": "Live exact10reviewedparagraphs/title/date/byline/canonical/archived-source-link/defaultimage verified, archive/sitemap and3search/yearcases passed. Repository/referencebackup hashes verified; all501 earlier finalrecords unchanged."
       }
+    }
+  ],
+  "intakeCandidates": [
+    {
+      "id": "2024-01-21-dwadash-jatiyo-shongshod-nirbachoner-ekrarnama",
+      "title": "দ্বাদশ জাতীয় সংসদ নির্বাচনের একরারনামা",
+      "status": "pending",
+      "checkpoint": "pending-recovered-column-179.json",
+      "ownerConfirmedOnlineDate": "2024-01-21",
+      "nextAction": "Checked Unicode transcription, fullbody duplicate screen and explicitintake; do not import brokenPDFtext."
     }
   ]
 }

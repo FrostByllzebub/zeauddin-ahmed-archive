@@ -1,3 +1,5 @@
+import inflationDateEvidence from "../reports/catalog-quality-2026-12/owner-edition-confirmation-178.json" with {type: "json"};
+import quotaDateEvidence from "../reports/catalog-quality-2026-12/owner-date-confirmation-177.json" with {type: "json"};
 import type {ArchiveArticle} from './articles';
 import evidence from '../reports/catalog-quality-2026-12/archived-publisher-verification-050.json' with {type: 'json'};
 import fatwaEvidence from '../reports/catalog-quality-2026-12/archived-publisher-verification-051.json' with {type: 'json'};
@@ -13,6 +15,30 @@ const recoveries = [
 // Preserve the frozen manuscript and stable URL. The article-visible publisher
 // day agrees with the supplied manuscript; capture time is not a date.
 export function applyRecoveredPublicationDate(article: ArchiveArticle): ArchiveArticle {
+  if (article.slug === '2023-08-04-chapano-takay-mulyosphiti') {
+    if (article.title !== 'ছাপানো টাকায় মূল্যস্ফীতি' || article.author !== 'জিয়াউদ্দীন আহমেদ' ||
+        article.publication !== 'দৈনিক বাংলা' || article.publishedAt !== '2023-08-04' ||
+        article.publishedDateLabel !== '৪ আগস্ট ২০২৩' || article.printedPublishedAt !== undefined ||
+        article.originalUrl !== 'https://www.dainikbangla.com.bd/opinion/27680/1690862305') {
+      throw Error('Owner-confirmed date source drift: ' + article.slug);
+    }
+    if (inflationDateEvidence.ownerConfirmation.onlineDate !== '2023-07-31' ||
+        inflationDateEvidence.ownerConfirmation.primaryPublication !== 'সংবাদ' ||
+        inflationDateEvidence.ownerConfirmation.secondaryOnlineDate !== '2023-08-01') {
+      throw Error('Owner-confirmed date evidence drift: ' + article.slug);
+    }
+    return {...article, publication: 'সংবাদ', publishedAt: '2023-07-31', publishedDateLabel: '৩১ জুলাই ২০২৩', originalUrl: ''};
+  }
+  if (article.slug === '2024-07-27-kota-niye-supreme-court-er-ray') {
+    if (article.title !== 'কোটা নিয়ে সুপ্রিম কোর্টের রায়' ||
+        article.author !== 'জিয়াউদ্দীন আহমেদ' || article.publication !== 'সংবাদ' ||
+        article.publishedAt !== '2024-07-27' || article.publishedDateLabel !== '২৭ জুলাই ২০২৪' ||
+        article.printedPublishedAt !== undefined) throw Error('Owner-confirmed date source drift: ' + article.slug);
+    if (quotaDateEvidence.ownerConfirmation.onlineDate !== '2024-07-27' ||
+        quotaDateEvidence.ownerConfirmation.printedDate !== '2024-07-28' ||
+        quotaDateEvidence.ownerConfirmation.answer !== 'Yes') throw Error('Owner-confirmed date evidence drift: ' + article.slug);
+    return {...article, printedPublishedAt: '2024-07-28'};
+  }
   if (article.slug === '2021-01-17-capitol-hile-hamla-markin-gonotantrer-sankat') {
     if (article.title !== 'ক্যাপিটল হিলে হামলা: মার্কিন গণতন্ত্রের সংকট' ||
         article.author !== 'জিয়াউদ্দীন আহমেদ' || article.publication !== 'সংবাদ' ||

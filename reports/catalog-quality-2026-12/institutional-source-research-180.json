@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-13T09:09:25.481921+00:00",
+  "archiveReplay": {
+    "checkpoint": "netbd-header-check-170.json",
+    "outcome": "HTTP429 on candidate221; stopped without retry in this turn. No blanket claim that other snapshots are unavailable."
+  },
+  "institutionalIndexes": {
+    "2024": "parliament-clippings-2024-172.json",
+    "2021to2023": "parliament-clippings-enumeration-175.json",
+    "scope": "Fresh annual pages retrieved and exact full author-name forms extracted. This is not proof of exhaustive author coverage; many index titles omit author names. The2024same-first-name writerজিয়াউদ্দিন হায়দার is a different person and excluded."
+  },
+  "preservation": "parliament-library-preservation-177.json",
+  "ownerResolutions": [
+    "owner-date-confirmation-177.json",
+    "owner-edition-confirmation-178.json"
+  ],
+  "pendingIntake": "pending-recovered-column-179.json",
+  "observations": {
+    "149": "Both library PDFpages visually compared with all9catalogparagraphs read in bounded outputs. Same opening, progression and closing with spelling/editorial and paragraph-boundary differences. Not a machine-exact match; PDFUnicode extraction broken. No manuscript text imported or replaced. Owner confirms primarySangbad31July and secondaryDainikBangla1August.",
+    "118": "Library header/byline/date read; owner confirms27Julyonline/28Julyprint. Existing manuscript unchanged.",
+    "152": "All3libraryPDFpages visually inspected for preservation legibility; no new textual or date decision inferred.",
+    "newElectionColumn": "BothPDFpages visually read, distinctive opening absent from stored corpus, owner confirms21January2024. Full checkedtranscription/duplicate screen/intake remain open."
+  },
+  "scope": "Research and owner-confirmed metadata corrections, not a new fullcatalog completion claim."
+}

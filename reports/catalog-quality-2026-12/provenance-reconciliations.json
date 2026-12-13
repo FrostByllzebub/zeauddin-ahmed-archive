@@ -208,7 +208,7 @@
         "originalUrl": ""
       },
       "after": {
-        "authorNote": "Matching secondary Views Bangladesh edition: কোটা আন্দোলনে জীবনহানি ও ধ্বংসযজ্ঞের পরিবেশ থেকে মুক্তি চাই, by জিয়াউদ্দীন আহমেদ, at https://bn.viewsbangladesh.com/quota-movement-seeking-relief-from-loss-of-lives-and-destruction/. Publisher timestamp 2024-07-27T21:18:13.348Z corresponds to 2024-07-28 in Bangladesh (UTC+06). This is a secondary edition with editorial wording, omissions or paragraph-boundary differences; it does not replace the archived manuscript. The catalog retains the primary সংবাদ date 2024-07-27; its primary publisher URL and exact timestamp have not been independently recovered. Printed edition date is unknown. The earlier source note remains preserved in reconciliation history."
+        "authorNote": "Matching secondary Views Bangladesh edition: কোটা আন্দোলনে জীবনহানি ও ধ্বংসযজ্ঞের পরিবেশ থেকে মুক্তি চাই, by জিয়াউদ্দীন আহমেদ, at https://bn.viewsbangladesh.com/quota-movement-seeking-relief-from-loss-of-lives-and-destruction/. Publisher timestamp 2024-07-27T21:18:13.348Z corresponds to 2024-07-28 in Bangladesh (UTC+06). This is a secondary edition with editorial wording, omissions or paragraph-boundary differences; it does not replace the archived manuscript. The owner explicitly confirmed primary সংবাদ online publication on2024-07-27 and the printed edition on2024-07-28 on2026-12-13. A Parliament Library prepared copy displays28July2024; it is not a native newspaper PDF. The primary newspaper URL and exact online timestamp have not been independently recovered. The earlier source note remains preserved in reconciliation history."
       },
       "evidence": {
         "ledger": "reports/catalog-quality-2026-12/ledger.json",
@@ -221,8 +221,21 @@
           "scope": "Secondary body and author match verified. Primary Sangbad date 27 July retained from catalog, not independently verified; printed date unknown. Secondary timestamp resolves to 28 July Bangladesh. Primary publisher URL still unknown.",
           "checkedAt": "2026-12-11T11:07:07.357049+00:00"
         },
-        "reviewedAt": "2026-12-11T11:33:56.199975+00:00"
-      }
+        "reviewedAt": "2026-12-11T11:33:56.199975+00:00",
+        "ownerDateConfirmation": {
+          "checkpoint": "owner-date-confirmation-177.json",
+          "recordedAt": "2026-12-13T09:02:23.823007+00:00"
+        }
+      },
+      "history": [
+        {
+          "recordedAt": "2026-12-13T09:02:23.823007+00:00",
+          "previousAfter": {
+            "authorNote": "Matching secondary Views Bangladesh edition: কোটা আন্দোলনে জীবনহানি ও ধ্বংসযজ্ঞের পরিবেশ থেকে মুক্তি চাই, by জিয়াউদ্দীন আহমেদ, at https://bn.viewsbangladesh.com/quota-movement-seeking-relief-from-loss-of-lives-and-destruction/. Publisher timestamp 2024-07-27T21:18:13.348Z corresponds to 2024-07-28 in Bangladesh (UTC+06). This is a secondary edition with editorial wording, omissions or paragraph-boundary differences; it does not replace the archived manuscript. The catalog retains the primary সংবাদ date 2024-07-27; its primary publisher URL and exact timestamp have not been independently recovered. Printed edition date is unknown. The earlier source note remains preserved in reconciliation history."
+          },
+          "reason": "Owner now explicitly confirms online and print days; historical unconfirmed note retained."
+        }
+      ]
     },
     "2024-06-08-nojirbihin-benzir": {
       "before": {
@@ -2233,6 +2246,28 @@
             "No new preservation PDF/screenshot capture in this checkpoint."
           ]
         }
+      }
+    },
+    "2023-08-04-chapano-takay-mulyosphiti": {
+      "before": {
+        "authorNote": "Dainik Bangla’s publisher page confirms the matching title, author, publication, and matching article text. It displays an online publication date of ১ August ২০২৩, while the local catalog/Facebook-derived record is dated ৪ August ২০২৩; the catalog date is retained and the discrepancy is flagged for review.",
+        "publishedAt": "2023-08-04",
+        "publication": "দৈনিক বাংলা",
+        "section": "মতামত",
+        "originalUrl": "https://www.dainikbangla.com.bd/opinion/27680/1690862305"
+      },
+      "after": {
+        "authorNote": "The owner confirmed the primary সংবাদ edition dated2023-07-31 and the separate দৈনিক বাংলা edition dated2023-08-01 on2026-12-13. The DainikBangla original URL is retained in publication-history.json and shown as a republication. A Parliament Library prepared Sangbad copy is dated31July2023; it is not a native newspaper-issued PDF or independent online timestamp. The former4August2023 intake date and DainikBangla primary attribution remain in frozen history. All9 manuscript paragraphs and the stable archive URL are retained; printed day not separately inferred."
+      },
+      "evidence": {
+        "ledger": "reports/catalog-quality-2026-12/ledger.json",
+        "ownerConfirmation": "owner-edition-confirmation-178.json",
+        "source": {
+          "url": "https://www.dainikbangla.com.bd/opinion/27680/1690862305",
+          "publisherDate": "2023-08-01",
+          "role": "Secondary edition"
+        },
+        "reviewedAt": "2026-12-13T09:05:18.236837+00:00"
       }
     }
   }

@@ -1052,9 +1052,9 @@ export const archiveMetadata = [
   {
     "slug": "2023-08-04-chapano-takay-mulyosphiti",
     "title": "ছাপানো টাকায় মূল্যস্ফীতি",
-    "publication": "দৈনিক বাংলা",
-    "publishedAt": "2023-08-04",
-    "publishedDateLabel": "৪ আগস্ট ২০২৩"
+    "publication": "সংবাদ",
+    "publishedAt": "2023-07-31",
+    "publishedDateLabel": "৩১ জুলাই ২০২৩"
   },
   {
     "slug": "2023-07-22-rajnitir-mathe-chokka-chaifur-theke-hiro-alom",

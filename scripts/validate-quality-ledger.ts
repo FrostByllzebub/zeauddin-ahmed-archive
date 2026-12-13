@@ -15,6 +15,17 @@ const activeRows=ledger.records.filter((r:any)=>!consolidatedArticles[r.slug]);
 assert.equal(activeRows.length,articles.length,'Every current catalog entry needs a ledger row');
 assert.equal(new Set(ledger.records.map((r:any)=>r.slug)).size,ledger.records.length,'Duplicate ledger identity');
 for(const [alias,target] of Object.entries(consolidatedArticles))assert(ledger.records.some((r:any)=>r.slug===alias&&r.consolidatedInto===target),'Consolidation evidence missing '+alias);
+// Recovered source candidates cannot disappear behind a complete canonical census.
+const intakeCandidates=ledger.intakeCandidates??[];
+assert(Array.isArray(intakeCandidates),'Intake candidate ledger must be an array');
+assert.equal(new Set(intakeCandidates.map((c:any)=>c.id)).size,intakeCandidates.length,'Duplicate intake candidate');
+for(const candidate of intakeCandidates){
+ assert(candidate.id&&['pending','added','rejected'].includes(candidate.status),'Invalid intake candidate');
+ assert(/^[a-z0-9-]+\.json$/.test(candidate.checkpoint)&&fs.existsSync(directory+'/'+candidate.checkpoint),'Intake candidate evidence missing '+candidate.id);
+ if(candidate.status==='added')assert(articles.some(a=>a.slug===candidate.canonicalSlug),'Resolved intake has no canonical article '+candidate.id);
+ if(candidate.status==='rejected')assert(candidate.resolutionNotes,'Rejected intake needs a reason '+candidate.id);
+}
+const pendingIntakes=intakeCandidates.filter((c:any)=>c.status==='pending').length;
 let paragraphs=0,reviewed=0,corrected=0;
 for(const a of articles){
  const r=ledger.records.find((r:any)=>r.slug===a.slug);assert(r,'Missing '+a.slug);
@@ -37,7 +48,7 @@ for(const a of articles){
 const verified=(status:string)=>['verified','verified-with-documented-unknowns'].includes(status);
 const tracks=Object.fromEntries(['identity','datesAndProvenance','sourceAvailability','seo'].map(track=>[track,{verified:activeRows.filter((r:any)=>verified(r[track])).length,remaining:activeRows.filter((r:any)=>!verified(r[track])).length}]));
 const unresolvedProvenanceIssues=activeRows.flatMap((r:any)=>r.provenanceIssues??[]).filter((issue:any)=>issue.status!=='resolved').length;
-const summary={articles:articles.length,retainedBaselineRecords:baselineSlugs.size,addedAfterBaseline:addedRows.length,totalLedgerRecords:ledger.records.length,consolidated:Object.keys(consolidatedArticles).length,freshlyProofread:reviewed,corrected,reviewedParagraphs:paragraphs,remaining:articles.length-reviewed,tracks,unresolvedProvenanceIssues,complete:reviewed===articles.length&&Object.values(tracks).every(track=>track.remaining===0)&&unresolvedProvenanceIssues===0};
+const summary={articles:articles.length,retainedBaselineRecords:baselineSlugs.size,addedAfterBaseline:addedRows.length,totalLedgerRecords:ledger.records.length,consolidated:Object.keys(consolidatedArticles).length,freshlyProofread:reviewed,corrected,reviewedParagraphs:paragraphs,remaining:articles.length-reviewed,tracks,unresolvedProvenanceIssues,pendingIntakes,complete:pendingIntakes===0&&reviewed===articles.length&&Object.values(tracks).every(track=>track.remaining===0)&&unresolvedProvenanceIssues===0};
 fs.writeFileSync(directory+'/progress.json',JSON.stringify(summary,null,2)+'\n');
 console.log(JSON.stringify(summary));
 if(process.argv.includes('--require-complete'))assert(summary.complete,'Audit has required work remaining');
