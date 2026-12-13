@@ -1,0 +1,174 @@
+{
+  "version": 276,
+  "verifiedAt": "2026-12-13T08:00:52.724381+00:00",
+  "sourceCommit": "f8b1c5b0568ed3115f858a5af1e3d2bce590bbd8",
+  "githubCommit": "4c594f01c220a015f1018f3d433f3d7dbba44871",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_f367dd333eac8191a9c0963a3ad0d43b",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_000000006e0881f5adcbafc1b9592efe",
+    "content_hash": "sha256:16023d1187645ffab7322ac1d272e356e0caf0f3377edb1e4a957e54ae703458",
+    "size_bytes": 177745920,
+    "file_count": 1341
+  },
+  "deployment": {
+    "id": "appgdep_6b1e50596b5c8191b3eb5ec3f3d08b75",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_f367dd333eac8191a9c0963a3ad0d43b",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T07:59:35.271752+00:00"
+  },
+  "localGzipSha256": "64a142a011b02fe1b18c100607508e37160914db5fa7bfdb5937fb47de12f752",
+  "localGzipBytes": 129377885,
+  "tests": {
+    "passed": 84,
+    "failed": 0
+  },
+  "technicalSeo": {
+    "articles": 501,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "searchVariantVerification": {
+    "verifiedAt": "2026-12-13T08:00:12.826195+00:00",
+    "results": [
+      {
+        "query": "বাঙালি",
+        "year": "",
+        "total": 117,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "বাঙালি",
+        "year": "2021",
+        "total": 17,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "বাঙালি",
+        "year": "2022",
+        "total": 22,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "বাঙ্গালি",
+        "year": "",
+        "total": 117,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "বাঙ্গালি",
+        "year": "2021",
+        "total": 17,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "বাঙ্গালি",
+        "year": "2022",
+        "total": 22,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "বাঙ্গালী",
+        "year": "",
+        "total": 117,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "বাঙ্গালী",
+        "year": "2021",
+        "total": 17,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "বাঙ্গালী",
+        "year": "2022",
+        "total": 22,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "বাঙালী",
+        "year": "",
+        "total": 117,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "বাঙালী",
+        "year": "2021",
+        "total": 17,
+        "exactRankedSlugsMatch": true
+      },
+      {
+        "query": "বাঙালী",
+        "year": "2022",
+        "total": 22,
+        "exactRankedSlugsMatch": true
+      }
+    ],
+    "allVersionedShardsMatch": true,
+    "shards": 10,
+    "catalogDiff": {
+      "articlesCompared": 501,
+      "articleRecordsIdentical": true,
+      "manuscriptAndMetadataUnchanged": true
+    }
+  },
+  "dictionaryEvidence": "search-variant-audit-151.json",
+  "smoke": {
+    "passed": true,
+    "revision": "598154e43d3a1dc6dbf122cbcd3c2f6b205232cdd726768d27495ab9da632051"
+  },
+  "limitations": [
+    "Full goal remains incomplete:73partial proofreading/83open editorial questions,288identity/304date-provenance checks and21provenance issues remain.",
+    "Search aliases only; all501article records identical, no spelling modernization of prose.",
+    "Historical source121still rate-limited; no identity/date promotion.",
+    "Technical SEO is not Search Console indexing or field performance."
+  ],
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49084559277,
+    "headSha": "4c594f01c220a015f1018f3d433f3d7dbba44871",
+    "status": "completed"
+  },
+  "progress": {
+    "articles": 501,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 1,
+    "totalLedgerRecords": 502,
+    "consolidated": 1,
+    "freshlyProofread": 428,
+    "corrected": 375,
+    "reviewedParagraphs": 4473,
+    "remaining": 73,
+    "tracks": {
+      "identity": {
+        "verified": 213,
+        "remaining": 288
+      },
+      "datesAndProvenance": {
+        "verified": 197,
+        "remaining": 304
+      },
+      "sourceAvailability": {
+        "verified": 501,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 501,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 21,
+    "complete": false
+  }
+}
