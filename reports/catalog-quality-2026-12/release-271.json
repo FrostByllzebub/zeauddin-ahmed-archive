@@ -1,0 +1,200 @@
+{
+  "version": 271,
+  "verifiedAt": "2026-12-13T07:03:05.930185+00:00",
+  "sourceCommit": "fbf6c55080c7ac3e596774e6059a6aaf05d4061c",
+  "githubCommit": "4124fbbc13ab5f42b568da345688e1bbe1730325",
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_f9ab9db4443c8191b1cd1375ea7bed12",
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_000000003dd081f5a9af1cbe57cd0a3f",
+    "content_hash": "sha256:53a2eb86bb151efe8b9e249d40b21d5458bb63f9c8ea442aedbe06121d5678f7",
+    "size_bytes": 177735680,
+    "file_count": 1341
+  },
+  "deployment": {
+    "id": "appgdep_6b1e4261020c8191ba3f5b7ef83a2aad",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_f9ab9db4443c8191b1cd1375ea7bed12",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T06:59:58.349839+00:00"
+  },
+  "localGzipSha256": "4605d887237862580be0d10262d7add913edb3adbef5134ca82ad3724e65913e",
+  "localGzipBytes": 129373894,
+  "tests": {
+    "passed": 82,
+    "failed": 0
+  },
+  "githubValidation": {
+    "conclusion": "success",
+    "databaseId": 49079406979,
+    "headSha": "4124fbbc13ab5f42b568da345688e1bbe1730325",
+    "status": "completed"
+  },
+  "newArticle": {
+    "slug": "2026-12-13-shotto-bola-kintu-baron",
+    "title": "‘সত্য বলা কিন্তু বারণ’",
+    "publishedAt": "2026-12-13",
+    "originalUrl": "https://sangbad.net/news/25297/",
+    "mainParagraphs": 7,
+    "copyEdits": [],
+    "sourceTextUnchanged": true,
+    "printedDate": "Unknown; no print day inferred.",
+    "assets": [
+      {
+        "path": "/articles/2026-12-13-shotto-bola-kintu-baron.jpg",
+        "bytes": 155897,
+        "sha256": "8896ff1115ac9aaae8649ad66739d8208e54235832ac37151ed44142004c031a"
+      },
+      {
+        "path": "/articles/2026-12-13-shotto-bola-kintu-baron.pdf",
+        "bytes": 704593,
+        "sha256": "3aea3fae8261793c75718f79704ef4a923b6c6ad0dda5ae19c808dda7560bc73"
+      },
+      {
+        "path": "/articles/2026-12-13-shotto-bola-kintu-baron-source-screenshot.png",
+        "bytes": 1929169,
+        "sha256": "959eab22014500dacaa3565c32f6c00a0b122d3a807aed53f8b01b4e37343b2c"
+      }
+    ],
+    "pdfCapture": "Browser PDF printed directly from the original Sangbad URL using its unmodified print stylesheet;3pages visually reviewed. Not our archive page, not re-typeset, and not claimed as a publisher-issued native PDF.",
+    "referenceBackup": {
+      "folder": "2026-12-13-shotto-bola-kintu-baron",
+      "verifiedAt": "2026-12-13T06:55:19.541175+00:00",
+      "files": [
+        {
+          "file": "2026-12-13-shotto-bola-kintu-baron.jpg",
+          "bytes": 155897,
+          "sha256": "8896ff1115ac9aaae8649ad66739d8208e54235832ac37151ed44142004c031a"
+        },
+        {
+          "file": "2026-12-13-shotto-bola-kintu-baron.pdf",
+          "bytes": 704593,
+          "sha256": "3aea3fae8261793c75718f79704ef4a923b6c6ad0dda5ae19c808dda7560bc73"
+        },
+        {
+          "file": "2026-12-13-shotto-bola-kintu-baron-source-screenshot.png",
+          "bytes": 1929169,
+          "sha256": "959eab22014500dacaa3565c32f6c00a0b122d3a807aed53f8b01b4e37343b2c"
+        },
+        {
+          "file": "2026-12-13-shotto-bola-kintu-baron-source.txt",
+          "bytes": 14955,
+          "sha256": "a59c66a3d34459e351abbc3e1b84cd6a8cd8b327e9ae06f27fc8014cf4745e46"
+        },
+        {
+          "file": "2026-12-13-shotto-bola-kintu-baron-publisher.json",
+          "bytes": 15531,
+          "sha256": "e0f2f1aa59a34f9de60b61d0a3083326a704470c82b9a8a2db56a5c1d1deb17a"
+        }
+      ]
+    }
+  },
+  "exactLiveVerification": {
+    "verifiedAt": "2026-12-13T07:00:18.481706+00:00",
+    "url": "https://zeauddinahmed.com/articles/2026-12-13-shotto-bola-kintu-baron",
+    "title": "‘সত্য বলা কিন্তু বারণ’",
+    "date": "2026-12-13",
+    "all7ParagraphsVerified": true,
+    "all500EarlierArticlesUnchanged": true,
+    "canonicalAndArticleSchemaVerified": true,
+    "originalSourceLinkVerified": true,
+    "originalHeroImageHashVerified": true,
+    "homeArchiveSitemapFeedVerified": true,
+    "search": [
+      {
+        "query": "সত্য বলা কিন্তু বারণ",
+        "year": "2026",
+        "publication": "সংবাদ",
+        "found": true,
+        "expected": true,
+        "passed": true
+      },
+      {
+        "query": "সত্য বলা কিন্তু বারণ",
+        "year": "2025",
+        "publication": "সংবাদ",
+        "found": false,
+        "expected": false,
+        "passed": true
+      },
+      {
+        "query": "সেলফ সেন্সরশিপ",
+        "year": "2026",
+        "publication": "সংবাদ",
+        "found": true,
+        "expected": true,
+        "passed": true
+      }
+    ],
+    "repositoryPreservationAndReferenceBackupHashesVerified": true,
+    "catalogArticles": 501,
+    "baselineRetained": 501,
+    "newCanonicalRecords": 1
+  },
+  "technicalSeo": {
+    "articles": 501,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "smoke": {
+    "passed": true,
+    "revision": "95242782596db00c61d4ee27dc68bde435255fdf77c0f63ad95ca2c08efd68d7"
+  },
+  "baselineIntegrity": {
+    "sha256": "062972a492ac4aa6f2b71369968bd096cbc460641975646371d6b6a65372c2b1",
+    "retainedRecords": 501,
+    "newRecords": 1,
+    "totalLedgerRecords": 502,
+    "existing500CanonicalRecordsUnchanged": true
+  },
+  "intakeGateImprovement": "Read all quoted/unquoted and variably indented source records; regressions verify full source coverage and rejection of imported-folder duplicates.",
+  "visualVerification": "Original publisher screenshot and all3PDFpages inspected; live new article viewport inspected.",
+  "browserConsoleObservation": "Cloudflare injected dynamic inline challenge code was blocked by existing strict CSP. RawHTML unmatched inline identified as __CF$cv$params; not new first-party article code. No unsafe-inline relaxation made.",
+  "limitations": [
+    "Fullcatalogauditstillincomplete:75partialproofreading/85editorialquestions;290identities/306dateprovenancechecks and21provenancequestions remain.",
+    "NewPDFis unmodified publisher-page browser print, not publisher-issued native newspaperPDF; PDF/screenshot retained in repository and reference library, not advertised as public Worker downloads.",
+    "No factual editing or inferred print date.",
+    "TechnicalSEO is not Search Console indexing or field performance."
+  ],
+  "progress": {
+    "articles": 501,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 1,
+    "totalLedgerRecords": 502,
+    "consolidated": 1,
+    "freshlyProofread": 426,
+    "corrected": 372,
+    "reviewedParagraphs": 4453,
+    "remaining": 75,
+    "tracks": {
+      "identity": {
+        "verified": 211,
+        "remaining": 290
+      },
+      "datesAndProvenance": {
+        "verified": 195,
+        "remaining": 306
+      },
+      "sourceAvailability": {
+        "verified": 501,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 501,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 21,
+    "complete": false
+  }
+}
