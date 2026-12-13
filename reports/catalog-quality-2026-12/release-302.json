@@ -1,0 +1,71 @@
+{
+  "version": 302,
+  "verifiedAt": "2026-12-13T18:15:59.494332+00:00",
+  "sourceCommit": "f2aafc5641c61480f13fb5825934d72ad0a475bf",
+  "githubCommit": "8aefe30861d313a8bb2ab571a3030e9a7fcc2473",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_9b9a159ec12c8191b614125fcce7e557",
+  "deployment": {
+    "id": "appgdep_6b1ee0acbf408191ae69b99b5fe01b1b",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_9b9a159ec12c8191b614125fcce7e557",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-13T18:15:24.745785+00:00"
+  },
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_000000006b4481f5ab2b0c214a6ed4c7",
+    "content_hash": "sha256:6cbb4b4179870ea5ff122f35a850b78e626ce0f93686b5c9b5f3cc49582d36bb",
+    "size_bytes": 178227200,
+    "file_count": 1345
+  },
+  "ci": {
+    "run": 49145290862,
+    "status": "success",
+    "tests": 107
+  },
+  "wordingEvidence": "owner-wording-decisions-305.json",
+  "liveBodiesEvidence": "live-source-links-305.json",
+  "liveSearchEvidence": "live-owner-wording-305.json",
+  "liveSmoke": "503article routes/images,security headers,search,feed and private endpoint denial passed",
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 460,
+    "corrected": 409,
+    "reviewedParagraphs": 4754,
+    "remaining": 43,
+    "tracks": {
+      "identity": {
+        "verified": 228,
+        "remaining": 275
+      },
+      "datesAndProvenance": {
+        "verified": 213,
+        "remaining": 290
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "scope": "One approved insertion of মেলে; all503catalog articles equal expected snapshot. Full audit remains incomplete."
+}
