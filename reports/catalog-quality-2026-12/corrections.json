@@ -3060,6 +3060,13 @@
       "after": "বড় অঙ্কের অর্থ",
       "occurrences": 1,
       "reason": "Correct consonant cluster in অঙ্ক."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "সমর্থনযোগ্য হয়",
+      "after": "সমর্থনযোগ্য নয়",
+      "occurrences": 1,
+      "reason": "Owner annotation 80dcfec5-befa-4cec-b2ef-88cc9ce0ba0b; context checked; owner-wording-decisions-304.json."
     }
   ],
   "2023-03-23-muktijuddhe-parashoktigulor-bhumika": [
@@ -3568,6 +3575,13 @@
       "after": "আদালত পরে এই আইন বাতিল করে দেয়",
       "occurrences": 1,
       "reason": "Restore publisher-corroborated omitted noun আইন."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "২০০৮০-২০১২",
+      "after": "২০০৮-২০১২",
+      "occurrences": 1,
+      "reason": "Owner annotation 60d12faa-d94b-4316-9857-27556b754bfc; context checked; owner-wording-decisions-304.json."
     }
   ],
   "2023-01-07-jonmot-gothone-samajik-jogajog-maddhom": [
@@ -3649,6 +3663,20 @@
       "after": "স্ট্যান্ড",
       "occurrences": 1,
       "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "আমাকে শুনে",
+      "after": "আমাকে শুনিয়ে",
+      "occurrences": 1,
+      "reason": "Owner annotation e0d57080-6bb7-4704-b0b7-ec865151bddf; context checked; owner-wording-decisions-304.json."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "অবচ্ছিন্ন থাকুক",
+      "after": "অবিচ্ছিন্ন থাকুক",
+      "occurrences": 1,
+      "reason": "Owner annotation 8ce5db64-2824-4729-925f-fbfa73c825fe; context checked; owner-wording-decisions-304.json."
     }
   ],
   "2022-12-31-afganistane-nari-shikkha": [
@@ -3781,6 +3809,13 @@
       "after": "পছন্দের টিমের জয়ে",
       "occurrences": 1,
       "reason": "Correct short vowel in borrowed team noun."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "এই আর্জেন্টাইনকে",
+      "after": "এই আর্জেন্টিনাকে",
+      "occurrences": 1,
+      "reason": "Owner annotation d56ae826-f6d1-41fa-a15f-efd2f8243fc1; context checked; owner-wording-decisions-304.json."
     }
   ],
   "2022-12-21-bnpir-10-dofa-rajnitir-hisab-nikash": [
@@ -4164,6 +4199,13 @@
       "after": "একজন কর্মকর্তা সাক্ষ্য দিয়েছিলেন",
       "occurrences": 1,
       "reason": "Correct testimony noun spelling."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "ঘুষ-দুর্নীতির মাধ্যমে বিএনপি’র নেতাদের শাস্তি",
+      "after": "ঘুষ-দুর্নীতির দায়ে বিএনপি’র নেতাদের শাস্তি",
+      "occurrences": 1,
+      "reason": "Owner annotation 16414d8c-293f-4ee3-8393-c62a98e5a6e7; context checked; owner-wording-decisions-304.json."
     }
   ],
   "2022-11-19-argentina-brazil-somorthokder-protijogita": [
@@ -4862,6 +4904,13 @@
       "after": "লন্ডনের",
       "occurrences": 1,
       "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "বিয়ারের কোটা",
+      "after": "বিয়ারের কৌটা",
+      "occurrences": 1,
+      "reason": "Owner annotation c7d52d9a-7f0b-4eae-afb2-8393c68e4b1c; context checked; owner-wording-decisions-304.json."
     }
   ],
   "2022-10-01-atmogopon-nikhonj-ar-gum": [
@@ -4934,6 +4983,27 @@
       "after": "দৃশ্যমান হয়ে ওঠে",
       "occurrences": 1,
       "reason": "Correct finite verb vowel."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "ওয়েভ নিউজ পোর্টালের",
+      "after": "ওয়েব নিউজ পোর্টালের",
+      "occurrences": 1,
+      "reason": "Owner annotation 6a6db5f2-8ede-494a-815e-0e9b7c26df72; context checked; owner-wording-decisions-304.json."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "রিপোর্টার উৎফল দত্ত",
+      "after": "রিপোর্টার উৎপল দাস",
+      "occurrences": 1,
+      "reason": "Owner annotation 56080677-1c3d-494e-ab40-192445eeca6b; context checked; owner-wording-decisions-304.json."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "বাংলাদেশে সংগঠিত বিচারবহির্ভূত হত্যাকাণ্ড",
+      "after": "বাংলাদেশে সংঘটিত বিচারবহির্ভূত হত্যাকাণ্ড",
+      "occurrences": 1,
+      "reason": "Owner annotation 4b72eefc-3549-4688-a053-32370c322261; context checked; owner-wording-decisions-304.json."
     }
   ],
   "2022-09-24-har-na-mana-lal-shobujer-meyera": [

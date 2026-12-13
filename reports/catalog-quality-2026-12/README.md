@@ -237,3 +237,7 @@ Release299publishes series formatting302: all17headings,34Bengali/English-digit 
 Owner confirmation303resolves lawyer name153.1with exact ব্যারিস্টার এম.আমীর-উল ইসলাম in2occurrences. Prior full13paragraph review finalized;51articles60wording decisions remain. Matching18July2022contemporary reports support the prize name ভারত-বাংলাদেশ সম্প্রীতি পুরস্কার ২০২২; article157wording unchanged and reported full name retained as reference evidence only. See `owner-name-prize-confirmation-303.json`.
 
 Release300publishes owner name decision303. Exact approved name verified twice live; two name/year search queries passed. Fresh all503SEO/body/route/image checks,107tests,508rendered canonical routes and664preservation asset hashes passed. Prize article remains unchanged; matching contemporary event reports retained in backend evidence.51articles60wording decisions remain. See `release-300.json`.
+
+## Owner wording checkpoint304
+
+Applied ten exact body-span corrections across seven columns following owner annotations, including context-checked দায়ে and contemporary reporting confirming journalist উৎপল দাস. Original packet239 remains immutable. The Dennis Dilip Dutta attribution sentence is unchanged pending fuller-context clarification. Proofreading now459/503;44articles require51wording decisions. Identity/date provenance remains independently incomplete. See owner-wording-decisions-304.json and current packet.

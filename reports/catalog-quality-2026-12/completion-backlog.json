@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-13T17:03:49.112Z",
-  "ledgerSha256": "9b30bb2e5f324f6212a6b31342f9e0dcc5b131c45a936f91f92dab5e1a227e51",
+  "generatedAt": "2026-12-13T17:34:11.408Z",
+  "ledgerSha256": "bcc25583dc3212f58d9b278d05759eb29cabb37020b1e05207f70adbe1789adb",
   "scope": "Current actionable backlog, not an approval or a substitute for source review. Historical reports remain immutable. No review statuses, wording, dates or source URLs changed.",
   "counts": {
     "articles": 503,
     "identityPending": 275,
     "datePending": 290,
-    "wordingArticles": 51,
-    "wordingDecisions": 60,
+    "wordingArticles": 44,
+    "wordingDecisions": 51,
     "provenanceDecisions": 20,
-    "ownerQuestionContextsVerified": 61,
+    "ownerQuestionContextsVerified": 52,
     "sourceCapturesPending": 0,
     "capturedCatalogArticles": 194,
     "primarySourcesUnavailable": 34,
@@ -809,10 +809,8 @@
       "url": "https://zeauddinahmed.com/articles/2023-03-25-orokkhito-non-dr-muhammad-yunus",
       "identityPending": false,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "168.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [
         "P168.1"
       ],
@@ -821,8 +819,7 @@
       "candidatePublisherUrl": null,
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -943,26 +940,6 @@
       ]
     },
     {
-      "number": 184,
-      "slug": "2023-01-12-rashtra-kathamo-meramote-bnpir-27-dofa",
-      "title": "রাষ্ট্র-কাঠামো মেরামতে বিএনপি’র ২৭ দফা",
-      "url": "https://zeauddinahmed.com/articles/2023-01-12-rashtra-kathamo-meramote-bnpir-27-dofa",
-      "identityPending": false,
-      "datePending": false,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "184.1"
-      ],
-      "ownerProvenanceIds": [],
-      "primarySourceUrl": "https://www.shampratikdeshkal.com/opinion/100601",
-      "sourceOutcome": "captured",
-      "candidatePublisherUrl": null,
-      "rejectedLeadEvidence": null,
-      "nextEvidenceNeeded": [
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
-      ]
-    },
-    {
       "number": 185,
       "slug": "2023-01-07-jonmot-gothone-samajik-jogajog-maddhom",
       "title": "জনমত গঠনে সামাজিক যোগাযোগমাধ্যম",
@@ -979,27 +956,6 @@
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
         "Explicit publication date and edition context; do not infer online date from print/snapshot date."
-      ]
-    },
-    {
-      "number": 186,
-      "slug": "2023-01-05-rangpure-nirbachon-awami-liger-jonno-sotorko-sonket",
-      "title": "রংপুরে নির্বাচন আওয়ামী লীগের জন্য সতর্ক সঙ্কেত",
-      "url": "https://zeauddinahmed.com/articles/2023-01-05-rangpure-nirbachon-awami-liger-jonno-sotorko-sonket",
-      "identityPending": false,
-      "datePending": false,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "186.1",
-        "186.2"
-      ],
-      "ownerProvenanceIds": [],
-      "primarySourceUrl": "https://www.dainikbangla.com.bd/opinion/9552/1672887293",
-      "sourceOutcome": "captured",
-      "candidatePublisherUrl": null,
-      "rejectedLeadEvidence": null,
-      "nextEvidenceNeeded": [
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
       ]
     },
     {
@@ -1028,10 +984,8 @@
       "url": "https://zeauddinahmed.com/articles/2022-12-24-bishwo-kap-joyi-argentina",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "189.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -1039,8 +993,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -1079,26 +1032,6 @@
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
         "Explicit publication date and edition context; do not infer online date from print/snapshot date."
-      ]
-    },
-    {
-      "number": 195,
-      "slug": "2022-11-26-durnitir-sathe-orth-pacharer-shomporko",
-      "title": "দুর্নীতির সাথে অর্থ পাচারের সম্পর্ক ঘনিষ্ঠ",
-      "url": "https://zeauddinahmed.com/articles/2022-11-26-durnitir-sathe-orth-pacharer-shomporko",
-      "identityPending": false,
-      "datePending": false,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "195.1"
-      ],
-      "ownerProvenanceIds": [],
-      "primarySourceUrl": "https://sangbad.net.bd/opinion/post-editorial/81654/",
-      "sourceOutcome": "article_not_visible",
-      "candidatePublisherUrl": null,
-      "rejectedLeadEvidence": null,
-      "nextEvidenceNeeded": [
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
       ]
     },
     {
@@ -1232,47 +1165,6 @@
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
         "Explicit publication date and edition context; do not infer online date from print/snapshot date."
-      ]
-    },
-    {
-      "number": 208,
-      "slug": "2022-10-06-bangladesher-shobuj-passport",
-      "title": "বাংলাদেশের সবুজ পাসপোর্ট",
-      "url": "https://zeauddinahmed.com/articles/2022-10-06-bangladesher-shobuj-passport",
-      "identityPending": false,
-      "datePending": false,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "208.1"
-      ],
-      "ownerProvenanceIds": [],
-      "primarySourceUrl": "https://www.shampratikdeshkal.com/opinion/91729",
-      "sourceOutcome": "captured",
-      "candidatePublisherUrl": null,
-      "rejectedLeadEvidence": null,
-      "nextEvidenceNeeded": [
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
-      ]
-    },
-    {
-      "number": 209,
-      "slug": "2022-10-01-atmogopon-nikhonj-ar-gum",
-      "title": "আত্মগোপন, নিখোঁজ আর গুম",
-      "url": "https://zeauddinahmed.com/articles/2022-10-01-atmogopon-nikhonj-ar-gum",
-      "identityPending": false,
-      "datePending": false,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "209.1",
-        "209.2"
-      ],
-      "ownerProvenanceIds": [],
-      "primarySourceUrl": "https://sangbad.net.bd/opinion/post-editorial/77137/",
-      "sourceOutcome": "article_not_visible",
-      "candidatePublisherUrl": null,
-      "rejectedLeadEvidence": null,
-      "nextEvidenceNeeded": [
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
       ]
     },
     {

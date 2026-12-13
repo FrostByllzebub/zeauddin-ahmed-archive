@@ -20631,9 +20631,46 @@
       "identity": "verified",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "2ab12955923db324fc819d82483c11f8a4c607cd051cab97bd9ba33e64600bdc"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "2981685c80c44346a081d028554dd14b28aefab1575a127cdf4983ad2b408ff1"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "320954eb461d7b9aa10b808ae14050c5efeac2407fcec49466e000ab790a37d4"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "0e441db81c39de771607b812af541b2f9d36fc664da565b08f8bfab6a18506e2"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "69489dfcf55704dc75929372aa019050b9a9306eeab6db956fa4445fc65d1477"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "316691d4626f5ce9e3d539bc321252af5024173af9879d6e6c6000acf68be95e"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "6347c24d76e12c96958fe36f4683fb63884c83017e47118e22bb3f93d13cb9fb"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "aa196043d960e151c1c3d2bc7cd480f89db89d7141b60818df8477bfd641e165"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "fea1a3993912d44b242f57aba96fd83f874812d1a3344b8486a03260dac9e876"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.5",
@@ -20648,11 +20685,16 @@
           "after": "বড় অঙ্কের অর্থ",
           "occurrences": 1,
           "reason": "Correct consonant cluster in অঙ্ক."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "সমর্থনযোগ্য হয়",
+          "after": "সমর্থনযোগ্য নয়",
+          "occurrences": 1,
+          "reason": "Owner annotation 80dcfec5-befa-4cec-b2ef-88cc9ce0ba0b; context checked; owner-wording-decisions-304.json."
         }
       ],
-      "unresolved": [
-        "Paragraph 5 সমর্থনযোগ্য হয়: owner asked whether নয় intended; preserve until confirmed."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -20737,6 +20779,59 @@
         "referenceBackupHashesVerified": true,
         "pdfPagesVisuallyInspected": 6,
         "fullPublisherParagraphsMatched": 14
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "168.1",
+            "recordedIssue": "Paragraph 5 সমর্থনযোগ্য হয়: owner asked whether নয় intended; preserve until confirmed.",
+            "description": "Paragraph 5 সমর্থনযোগ্য হয়: owner asked whether নয় intended; preserve until confirmed.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.5",
+                "text": "স্বচ্ছতা ও জবাবদিহিতা প্রতিষ্ঠায় প্রত্যেক প্রতিষ্ঠানে পরিদর্শন ও তদন্ত করা জরুরি। তদন্ত করে ভুল ও অনিয়ম পেলে তার প্রতিকার করাও জরুরি। ড. ইউনূস শুধু নোবেলবিজয়ী নন, তিনি অনেকগুলো প্রতিষ্ঠান পরিচালনার সাথে জড়িত। উক্ত প্রতিষ্ঠানগুলোর কর্মকাণ্ড তদন্তে চিহ্নিত অনিয়মের জবাব প্রতিষ্ঠানগুলোর ব্যবস্থাপনা কর্তৃপক্ষ হিসেবে ড. ইউনূসকেই দিতে হবে, এতে হয়রানি হলেও কিছু করার নেই। গ্রামীণ টেলিকমের কর্মকর্তা-কর্মচারীরা তাদের পাওনা ৪৩৭ কোটি টাকা পরিশোধ না করায় মামলা করেছিল, পরে অর্থপ্রদানের দাবি নিয়ে সমঝোতা হলে মামলা প্রত্যাহার করা হয়। এখানে আরেকটি অনুসন্ধানের আবশ্যকতা দেখা দিয়েছে; এই মামলার কর্মচারীদের আইনজীবী এবং মীমাংসায় মধ্যস্থতাকারী ইউসুফ আলী আকন্দকে গ্রামীণ টেলিকমের পক্ষ থেকে ১৬ কোটি টাকা ফি দেওয়ার বিষয়ে অনুসন্ধান শুরু করেছে দুর্নীতি দমন কমিশন। এই আইনজীবী নাকি অন্যান্য খরচ বাবত আরও ১০ কোটি টাকা নিয়েছেন। একজন আইনজীবীর ফি বাবত এত বড় অঙ্কের অর্থ দেওয়ার বিষয়ে তদন্ত হওয়াই স্বাভাবিক। অর্থ পাচার নিয়েও ড. ইউনূসের বিরুদ্ধে তদন্ত শুরু করেছে দুদক, গ্রামীণ টেলিকমের চেয়ারম্যান ড. মুহাম্মদ ইউনূসের অনুদানের অর্থের উৎস জানতে যুক্তরাষ্ট্র, কানাডা, জাপানসহ বিশ্বের সাতটি দেশে চিঠি পাঠিয়েছে দুদক। করসংক্রান্ত বিষয়েও এনবিআর তদন্ত করেছে, এই সকল তদন্ত হয়রানির পর্যায়ে পড়ে বলে মনে হয় না। তবে তদন্ত করার নামে অহেতুক হয়রানি করা কোনভাবেই সমর্থনযোগ্য হয়। সরকার ইচ্ছে করলে যে কোন লোককে বিভিন্ন অজুহাতে হেনস্তা করতে পারে। প্রতিটি সরকারের আমলে তদন্তের নামে কত সৎ ও কর্মঠ ব্যক্তিকে বিভিন্ন সরকারি সংস্থা হেনস্তা করছে তার হিসাব-নিকাশ করা কঠিন। রাজনীতির সাথে সংশ্লিষ্ট নন এমন নিরীহ ব্যক্তিগণ ঘুষ দিয়ে তদন্তের হয়রানি থেকে বাঁচার চেষ্টা করে থাকেন, তাদের সমর্থনে ড. ইউনূসের মতো বিবৃতি দেওয়ার মতো কোন লোক খুঁজেও পাওয়া যাবে না।",
+                "sha256": "1e952bd75e4da5ab90e2ec42c94f9acc73985634dbad3d0a89f932588895e87c"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-304.json",
+          "resolvedAt": "2026-12-13T17:34:06.340480+00:00",
+          "decisions": [
+            {
+              "issueId": "168.1",
+              "slug": "2023-03-25-orokkhito-non-dr-muhammad-yunus",
+              "annotationId": "80dcfec5-befa-4cec-b2ef-88cc9ce0ba0b",
+              "change": {
+                "field": "body.0.paragraphs.5",
+                "before": "সমর্থনযোগ্য হয়",
+                "after": "সমর্থনযোগ্য নয়",
+                "occurrences": 1,
+                "reason": "Owner annotation 80dcfec5-befa-4cec-b2ef-88cc9ce0ba0b; context checked; owner-wording-decisions-304.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T17:34:06.340480+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "c2cd93e13802d2806c7b868e44ab6ee9bfdd13e86a7b225431c2add9ca8f241b",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-11T13:12:28.133890+00:00",
+          "paragraphsRead": 9,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read all nine paragraphs title caption and headings in bounded outputs. Correct clear inflection spelling or verb vowel errors only. Preserve personal-name transliterations historical dates quoted language political judgments economic figures and factual assertions. Owner-dependent wording remains unchanged."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-304.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -21652,6 +21747,11 @@
         "issueIds": [
           "175.1"
         ]
+      },
+      "latestOwnerDecisionEvidence": {
+        "checkpoint": "owner-wording-decisions-304.json",
+        "annotationId": "5ee59e5f-5d30-48f9-8acf-b0e3eacc2fd1",
+        "status": "Owner requests fuller context; wording preserved pending clarification."
       }
     },
     {
@@ -22654,9 +22754,46 @@
       "identity": "verified",
       "datesAndProvenance": "verified",
       "sourceAvailability": "verified",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "17430be32c3f8d237cdfab14e6dbc4104701dedfd2a64528c9f4cb199b46e7b3"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "dd053b2849f02649c03ec688b0dc48a66d7a4b9b059b803ef716c5bd7534a1ce"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "05b619db937d56dc9d89c0783488a312e0f195cf334b832edae25af47aacab8a"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "23099cd52ad9624ea6e7e2aa7a69ea40448dc59aebf0fc559b210c5f277a09fd"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "87bbefd8d04b7b865f7b545b7509902a8beee3d26e9b17a5819ad8f23c7be0d8"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "e8ca21e534e69c7613193903b1e2c2705c3a7e73126a1a28ec8edd80d39af64e"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "6f669a01972f004508af42aacce4175647f7dcea2d18558805dfbe32ccebe0a6"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "cc18474e51ea2c6a3cdad53ad5cbae5e3b9537b0f34cf89ce70c9fb9598a62d9"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "8b5bba797dbc1381b6ac0bc723c47d77d93b45fd7d16eab82b0e7ba57679197c"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.2",
@@ -22685,11 +22822,16 @@
           "after": "আদালত পরে এই আইন বাতিল করে দেয়",
           "occurrences": 1,
           "reason": "Restore publisher-corroborated omitted noun আইন."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "২০০৮০-২০১২",
+          "after": "২০০৮-২০১২",
+          "occurrences": 1,
+          "reason": "Owner annotation 60d12faa-d94b-4316-9857-27556b754bfc; context checked; owner-wording-decisions-304.json."
         }
       ],
-      "unresolved": [
-        "Paragraph 3 ২০০৮০-২০১২: publisher repeats five-digit year; owner asked whether ২০০৮-২০১২ intended. Preserve until confirmed."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -22738,6 +22880,59 @@
         "issueIds": [
           "184.1"
         ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "184.1",
+            "recordedIssue": "Paragraph 3 ২০০৮০-২০১২: publisher repeats five-digit year; owner asked whether ২০০৮-২০১২ intended. Preserve until confirmed.",
+            "description": "Paragraph 3 ২০০৮০-২০১২: publisher repeats five-digit year; owner asked whether ২০০৮-২০১২ intended. Preserve until confirmed.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.3",
+                "text": "পঞ্চম দফায় বলা হয়েছে রাষ্ট্রপতি আর প্রধানমন্ত্রী পরপর দুইবারের বেশি দায়িত্ব পালন করতে পারবেন না। কিন্তু ক্ষমতার মোহ মারাত্মক, মালয়েশিয়ার সবচেয়ে জনপ্রিয় রাজনৈতিক ব্যক্তিত্ব মাহাথির মোহাম্মদ তার ৯৭ বছর বয়সে নির্বাচনে প্রার্থী হয়েছিলেন। ‘পরপর’ শব্দটি ব্যবহার করে বিএনপি রাশিয়ার কৌশল অবলম্বন করেছে; রাশিয়ায়ও একই নীতি বিদ্যমান। ভ্লাদিমির পুতিন ক্ষমতায় থাকার বাসনায় কখনো প্রেসিডেন্ট পদে, কখনো প্রধানমন্ত্রীর পদে প্রার্থী হয়েছেন। ১৯৯৯ সনে তাকে প্রথমে ভারপ্রাপ্ত প্রধানমন্ত্রী হিসেবে নিয়োগ করা হয়েছিল। ২০০০-২০০৮ মেয়াদে তিনি ছিলেন নির্বাচিত প্রেসিডেন্ট, ২০০৮০-২০১২ মেয়াদে হলেন প্রধানমন্ত্রী। ২০১২ সনে আবার প্রেসিডেন্ট পদে ফিরে যান এবং ২০১৮ সনের নির্বাচনে আবার প্রেসিডেন্ট হন। বিএনপিও হয়তো রাশিয়ার মতো তাদের দলীয় নেতাকে পরপর দুইবার প্রধানমন্ত্রী করে তৃতীয় টার্মে প্রেসিডেন্ট করবে এবং চতুর্থ ও পঞ্চম টার্মে আবার প্রধানমন্ত্রী।",
+                "sha256": "1c4b6bf8cdf2774b0f8f235e6b4e268dacb511bec9f5642126e67cd1b8e17c5e"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-304.json",
+          "resolvedAt": "2026-12-13T17:34:06.340480+00:00",
+          "decisions": [
+            {
+              "issueId": "184.1",
+              "slug": "2023-01-12-rashtra-kathamo-meramote-bnpir-27-dofa",
+              "annotationId": "60d12faa-d94b-4316-9857-27556b754bfc",
+              "change": {
+                "field": "body.0.paragraphs.3",
+                "before": "২০০৮০-২০১২",
+                "after": "২০০৮-২০১২",
+                "occurrences": 1,
+                "reason": "Owner annotation 60d12faa-d94b-4316-9857-27556b754bfc; context checked; owner-wording-decisions-304.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T17:34:06.340480+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "5958a43d609afe9ffe3cbd8bdf92e795a59432110e671bcc36cb549a169c5963",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-11T13:54:05.473237+00:00",
+          "paragraphsRead": 9,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read all nine paragraphs title caption headings and complete matching publisher main article through bio. Corrected preposition country vowel মজুরি vowel and source-corroborated omitted আইন noun. Preserved all constitutional political legal assertions quotations names ordinal forms and numeric claims. Five-digit year pending owner."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-304.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -22882,9 +23077,42 @@
       "identity": "verified",
       "datesAndProvenance": "verified",
       "sourceAvailability": "verified",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "039eadf9d04057c9286ae8f8d5498d1a39e8319d61ef84c5a2c242ca15dde962"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "5af9ceb8b7efd398d1795906a21c0ba8e32ee4d0473a613c7f3efe0e0a15552f"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "922233d0c6b29b55467840a4b39d54bd5756a4a57d04136aa81558a92cec22df"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "7c04a9a8bddd024780d8c8165fdcbc42e240b8cddfe79e8c8c8299331e16123c"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "da2467aeeab00ec6fbd5797171ea1a392718bf05844d1f65e07320cda7aa539c"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "5824d1c05afaa7edc741c22674f11ae2eef6001d82aa4e14ffddedc8d7065b75"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "076353501ae0d66c10497c39ea632e646afc7759cb47e0f612ed06f333449cd1"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "1137c3f0e222f7fb7df5364aaba2fb7390105ac01f6247d28d4fc1ecf1b88fe9"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.3",
@@ -22927,12 +23155,23 @@
           "after": "স্ট্যান্ড",
           "occurrences": 1,
           "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "আমাকে শুনে",
+          "after": "আমাকে শুনিয়ে",
+          "occurrences": 1,
+          "reason": "Owner annotation e0d57080-6bb7-4704-b0b7-ec865151bddf; context checked; owner-wording-decisions-304.json."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "অবচ্ছিন্ন থাকুক",
+          "after": "অবিচ্ছিন্ন থাকুক",
+          "occurrences": 1,
+          "reason": "Owner annotation 8ce5db64-2824-4729-925f-fbfa73c825fe; context checked; owner-wording-decisions-304.json."
         }
       ],
-      "unresolved": [
-        "Paragraph 3 আমাকে শুনে versus publisher শুনিয়ে: owner asked; retain original until intended direction confirmed.",
-        "Paragraph 7 অবচ্ছিন্ন থাকুক versus possible অবিচ্ছিন্ন: publisher rewrites সবসময় থাকুক; owner asked, retain original."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -22993,6 +23232,90 @@
           "186.1",
           "186.2"
         ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "186.1",
+            "recordedIssue": "Paragraph 3 আমাকে শুনে versus publisher শুনিয়ে: owner asked; retain original until intended direction confirmed.",
+            "description": "Paragraph 3 আমাকে শুনে versus publisher শুনিয়ে: owner asked; retain original until intended direction confirmed.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.3",
+                "text": "রংপুরে হুসেইন মুহাম্মদ এরশাদের জনপ্রিয়তা নিয়ে একটি সত্য ঘটনা নির্বাচন প্রসঙ্গে উল্লেখ করা দরকার। ১৯৯২ সনে রংপুর বাস স্ট্যান্ড থেকে রিকশা যোগে রংপুর জেলা প্রশাসকের কার্যালয়ে যাওয়ার পথে রিকশাচালক আমাকে শুনে এরশাদ সাহেবের প্রশংসা করছিলেন; ‘এরশাদ সাহেবের বাসায় মদের বোতল পাওয়া গেছে’—আমার মুখ থেকে কথাটি বের হওয়ার সাথে সাথে রিকশাওয়ালা আমাকে পথিমধ্যে তার রিকশা থেকে নামিয়ে দেয়। এই আবেগ এখনো আছে এবং আছে বলেই ভোটের ব্যবধান এত বেশি। ১৯৯০ সনে গণবিক্ষোভের চাপে এরশাদ সাহেবের পতনে রংপুরবাসীর মনে সৃষ্ট আবেগ এত প্রবল ছিল যে, ১৯৯১ ও ১৯৯৬ সনের জাতীয় সংসদ নির্বাচনে কারাগার থেকে অংশগ্রহণ করে তিনি পরপর দুইবার রংপুরের পাঁচটি আসন থেকে নির্বাচিত হন। তখন শুধু এরশাদ সাহেব জিতেননি, তার দলের প্রায় সকল প্রার্থীই রংপুর বিভাগ থেকে জয়লাভ করেছিল। ১৯৯১ সনে বিএনপি সরকার গঠন করলেও রংপুর বিভাগে ৩৩টি আসনের মধ্যে তারা কেবল পঞ্চগড়ের ১টি আসন থেকে জয়লাভ করেছিল। অপরদিকে আওয়ামী লীগ পেয়েছিল ১০টি। ১৯৯৬ সনে বিএনপি পায় ৩টি আসন এবং ২০০১ সনে জামায়াত ও বিএনপি জোট গঠন করলে বিএনপি পায় ৯টি আসন। ২০০৮ সনের নির্বাচনে জাতীয় পার্টি মহাজোটে অংশ নিলে রংপুর বিভাগে ভোটের চিত্র পুরোপুরি বদলে যায়—আওয়ামী লীগ পায় ২১টি আসন এবং জাতীয় পার্টি পায় ১২টি আসন; বিএনপি-জামায়াত জোট ২০০৮ সনের নির্বাচনে রংপুর বিভাগে একটি আসনও পায়নি।",
+                "sha256": "f1222db845be76532ef693baaf4eb1ca95f9ded092e8c3de12f4ba81c1d02a30"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-304.json",
+          "resolvedAt": "2026-12-13T17:34:06.340480+00:00",
+          "decisions": [
+            {
+              "issueId": "186.1",
+              "slug": "2023-01-05-rangpure-nirbachon-awami-liger-jonno-sotorko-sonket",
+              "annotationId": "e0d57080-6bb7-4704-b0b7-ec865151bddf",
+              "change": {
+                "field": "body.0.paragraphs.3",
+                "before": "আমাকে শুনে",
+                "after": "আমাকে শুনিয়ে",
+                "occurrences": 1,
+                "reason": "Owner annotation e0d57080-6bb7-4704-b0b7-ec865151bddf; context checked; owner-wording-decisions-304.json."
+              }
+            }
+          ]
+        },
+        {
+          "issue": {
+            "id": "186.2",
+            "recordedIssue": "Paragraph 7 অবচ্ছিন্ন থাকুক versus possible অবিচ্ছিন্ন: publisher rewrites সবসময় থাকুক; owner asked, retain original.",
+            "description": "Paragraph 7 অবচ্ছিন্ন থাকুক versus possible অবিচ্ছিন্ন: publisher rewrites সবসময় থাকুক; owner asked, retain original.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.7",
+                "text": "নির্বাচন এবং নির্বাচন কমিশনকে বিরোধী দলের কাছে গ্রহণযোগ্য করে তোলার অভিপ্রায়ে আওয়ামী লীগ দুর্বল প্রার্থীর মনোনয়ন দিয়েছে বলে অনেকে মনে করে। তবে তা যুক্তিগ্রাহ্য নয়, কারণ জামানত বাজেয়াপ্তের এই পরাজয়ে সারাদেশে আওয়ামী লীগের ইমেজ নষ্ট হয়েছে। বিএনপি মেয়র পদের এই নির্বাচনে অংশগ্রহণ করেনি, অংশগ্রহণ করলে বিএনপি’র অবস্থা হয়ত আওয়ামী লীগের চেয়েও বেশি শোচনীয় হতো। দেশের যে এলাকায় জাতীয় পার্টি সবল সেখানে বিএনপি দুর্বল। এই মেয়র নির্বাচনে ভোটার ভোট দিতে পেরেছে, ভোট প্রদানের এই পরিবেশ অবচ্ছিন্ন থাকুক—এই প্রত্যাশা জনগণের। খুশির আরেকটি খবর হচ্ছে, এই নির্বাচনে একমাত্র ট্রান্সজেন্ডার ভোটার ৩০ বছর বয়সী আনোয়ারা ইসলাম রানীও ভোট দিয়েছে।",
+                "sha256": "a7f333f2ecc37551fcdb31aadb2ae9222f6d666d6cc6e2f27325560a8bd79dbc"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-304.json",
+          "resolvedAt": "2026-12-13T17:34:06.340480+00:00",
+          "decisions": [
+            {
+              "issueId": "186.2",
+              "slug": "2023-01-05-rangpure-nirbachon-awami-liger-jonno-sotorko-sonket",
+              "annotationId": "8ce5db64-2824-4729-925f-fbfa73c825fe",
+              "change": {
+                "field": "body.0.paragraphs.7",
+                "before": "অবচ্ছিন্ন থাকুক",
+                "after": "অবিচ্ছিন্ন থাকুক",
+                "occurrences": 1,
+                "reason": "Owner annotation 8ce5db64-2824-4729-925f-fbfa73c825fe; context checked; owner-wording-decisions-304.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T17:34:06.340480+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "7459d63664f754a393373bc0e4b4e946746efc52c8098a672834afd081a34eea",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-11T13:56:45.346397+00:00",
+          "paragraphsRead": 8,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read all eight local paragraphs title caption headings and full corresponding publisher main article through bio including separately retrieved ending. Corrected vehicle consonants candidate name vowel missing possessive consonant owner-confirmed কাউয়া and খুশি vowel. Preserved electoral arithmetic numbers dates political allegations quotations memories older স্ট্যাণ্ড জিতেননি and name variants. Hearing-direction and continuity words pending owner."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-304.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -23270,9 +23593,38 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "1309c1c3b2a55ee62de8182e985cfefcfd2f6853c03d1c6cf67a62e6fcd38f83"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "6568b7c9732a069d340bcb9f982138436d2d5781241e74aa5a2cf0ce903126c4"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "88b80020b8f816cd130bb654008a4ad9d55adc206c48610e9b0d7c0db9648cfe"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "d8289bd06f4c883294a92b938c42e9618a20b3f030d5c18f31759fc5f3f7c8b4"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "f93666438606f1347825bd1ce1b9d713959a9b9db7c2575109e0d602af0f38ee"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "f31b7690ce73154de11eff136251c8e876dbc7bb21535a092d61638059e70dd3"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "efd269f14d62cafaaace0991d4a743e16b0bc86726cd3b6cd3d32ac86c48d041"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.0",
@@ -23322,11 +23674,16 @@
           "after": "পছন্দের টিমের জয়ে",
           "occurrences": 1,
           "reason": "Correct short vowel in borrowed team noun."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "এই আর্জেন্টাইনকে",
+          "after": "এই আর্জেন্টিনাকে",
+          "occurrences": 1,
+          "reason": "Owner annotation d56ae826-f6d1-41fa-a15f-efd2f8243fc1; context checked; owner-wording-decisions-304.json."
         }
       ],
-      "unresolved": [
-        "Final paragraph এই আর্জেন্টাইনকে ... মেরাদোনার দেশ: owner asked whether country আর্জেন্টিনাকে intended; preserve referent until confirmed."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -23352,6 +23709,59 @@
         "issueIds": [
           "189.1"
         ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "189.1",
+            "recordedIssue": "Final paragraph এই আর্জেন্টাইনকে ... মেরাদোনার দেশ: owner asked whether country আর্জেন্টিনাকে intended; preserve referent until confirmed.",
+            "description": "Final paragraph এই আর্জেন্টাইনকে ... মেরাদোনার দেশ: owner asked whether country আর্জেন্টিনাকে intended; preserve referent until confirmed.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.6",
+                "text": "আমরা প্রায় সবাই বিপ্লবী যোদ্ধা চে গুয়েভারার নাম শুনেছি। তিনি সারা পৃথিবীর নির্যাতিত মানুষের পক্ষে ছিলেন, অনেকগুলো দেশে অত্যাচারী শাসকের বিরুদ্ধে অস্ত্র হাতে যুদ্ধ করেছেন। তিনি কিউবার বিপ্লবী নেতা ফিদেল কাস্ত্রোর সাথে মিলে একনায়ক বাতিস্তাকে উৎখাতের আন্দোলনে যোগ দেন, কঙ্গোয় গিয়ে প্যাট্রিস লুমুম্বার নেতৃত্বাধীন বিদ্রোহী গোষ্ঠীকে সংগঠিত করার দায়িত্ব নেন, বলিভিয়ায় গিয়ে মার্কিন যুক্তরাষ্ট্রের মদদপুষ্ট স্বৈরশাসক বারিয়েন্তোসের বিরুদ্ধে গেরিলা যুদ্ধে লিপ্ত হন। যুদ্ধে আহত চে গুয়েভারাকে বলিভিয়ার সেনারা গুলি করে হত্যা করে। এই চে গুয়েভারা ছিলেন আর্জেন্টিনার মানুষ। এই আর্জেন্টাইনকে আমরা চিনি মারাদোনার দেশ বলে, এই আর্জেন্টিনা মেসির দেশ বলেই আমাদের এত প্রিয়। ব্রাজিল, ফ্রান্স, জার্মানি, মরক্কো বা আর্জেন্টিনা জিতলে বাংলাদেশের কোন লাভ-লোকসান নেই; কিন্তু ভালোবাসার টিমের জয়ে বাংলাদেশের মানুষ উদ্বেলিত হয়, পছন্দের টিমের জয়ে নিজেদের সফলতা খুঁজে পায়। অভিনন্দন আর্জেন্টিনা, অভিবাদন প্রিয় মেসি।",
+                "sha256": "56cd4f25505b7384de011b8b079d48838322e45eff93b78397dc0a132ed80f13"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-304.json",
+          "resolvedAt": "2026-12-13T17:34:06.340480+00:00",
+          "decisions": [
+            {
+              "issueId": "189.1",
+              "slug": "2022-12-24-bishwo-kap-joyi-argentina",
+              "annotationId": "d56ae826-f6d1-41fa-a15f-efd2f8243fc1",
+              "change": {
+                "field": "body.0.paragraphs.6",
+                "before": "এই আর্জেন্টাইনকে",
+                "after": "এই আর্জেন্টিনাকে",
+                "occurrences": 1,
+                "reason": "Owner annotation d56ae826-f6d1-41fa-a15f-efd2f8243fc1; context checked; owner-wording-decisions-304.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T17:34:06.340480+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "3ba8806b27b169a7f8ab615696adece88e92e94fdf35336a7a256c1d3881a623",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-11T14:11:52.644227+00:00",
+          "paragraphsRead": 7,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read title caption headings and all seven paragraphs, first three in preceding turn and final four now. Seven narrow spelling inflection and verb corrections; preserve historical monetary sports political religious assertions and names transliteration older forms dialect quotations. Original URL empty; exact title-author search no matching publisher. Maradona spelling attested at https://bangla.bdnews24.com/sport/article1830728.bdnews. Country-versus-person referent pending owner; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-304.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -24192,9 +24602,46 @@
       "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "246ab96e2fbca1b3cda567dabf14a253d6c18e145076258d7c17cafce0c67d9c"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "6ef7a675e747a1974fe71fca43f60a73bccf0546495e8f24e9dc9ffb7dfbbf09"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "28a5a342e4bdd4a6c645c969f71322202a326a854a498d738df224dbefc389ba"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "d587fe5ee1c88ef19dc3012e2ef0ba3d04002a9fa9d97c87b747889d5dfe93a4"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "d69584ad4a6335476accbab3aac10d95f485d6a00a9b7d79274c2b9334e7979b"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "2f1d4d8d850b52dae6a49ec7dc3e8c840fc5255c58a621e890f601e6ac1ae461"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "c944937d04e598d77ab20885f5046daaf96520e6efeb235ee51df3532f1cab4c"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "17c7e52c2eaf9aa35669c6fe63d24f34d7f57c88641b730d5ded709635cb317e"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "faf68e459a95c65fa46d7734d95c43b11d3dc6f4166c31a43c7e369062693c1e"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.1",
@@ -24223,11 +24670,16 @@
           "after": "একজন কর্মকর্তা সাক্ষ্য দিয়েছিলেন",
           "occurrences": 1,
           "reason": "Correct testimony noun spelling."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "ঘুষ-দুর্নীতির মাধ্যমে বিএনপি’র নেতাদের শাস্তি",
+          "after": "ঘুষ-দুর্নীতির দায়ে বিএনপি’র নেতাদের শাস্তি",
+          "occurrences": 1,
+          "reason": "Owner annotation 16414d8c-293f-4ee3-8393-c62a98e5a6e7; context checked; owner-wording-decisions-304.json."
         }
       ],
-      "unresolved": [
-        "Paragraph 6 ঘুষ-দুর্নীতির মাধ্যমে ... শাস্তি: owner asked whether দায়ে intended; preserve claim until confirmed."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -24283,6 +24735,59 @@
         "issueIds": [
           "195.1"
         ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "195.1",
+            "recordedIssue": "Paragraph 6 ঘুষ-দুর্নীতির মাধ্যমে ... শাস্তি: owner asked whether দায়ে intended; preserve claim until confirmed.",
+            "description": "Paragraph 6 ঘুষ-দুর্নীতির মাধ্যমে ... শাস্তি: owner asked whether দায়ে intended; preserve claim until confirmed.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.6",
+                "text": "আওয়ামী লীগ দীর্ঘদিন ধরে ক্ষমতায়, কোন মন্ত্রী বা আমলা ঘুষ-দুর্নীতির জন্য বিচারের সম্মুখীন হয়ে শাস্তি ভোগ করেছেন বলে জানা নেই। কিন্তু আওয়ামী লীগ ক্ষমতা হারালে মন্ত্রীদের বিরুদ্ধে দুর্নীতির মামলা করার হুমকি দিচ্ছে বিএনপি, মামলা হলে কিছু দুর্নীতিবাজ শাস্তি ভোগ করবে। আমাদের দেশের জনগণের চরিত্র অদ্ভুত, সবাই দুর্নীতির বিচার চায়, কিন্তু নিজ দলের নেতা-নেত্রীর বিরুদ্ধে দুর্নীতির অভিযোগ বিশ্বাস করে না। তাই বিএনপি ক্ষমতায় আসার পর আওয়ামী লীগ নেতাদের দুর্নীতির প্রমাণ পাওয়া গেলেও আওয়ামী লীগ থেকে বলা হবে, রাজনৈতিক প্রতিহিংসার বশবর্তী হয়ে আওয়ামী লীগের নেতাদের হেনস্তা করা হচ্ছে। এমন বক্তব্য আওয়ামী লীগ কর্মী এবং সমর্থকেরা বিশ্বাসও করবেন। এখন একই আচরণ করছে বিএনপি। ঘুষ-দুর্নীতির মাধ্যমে বিএনপি’র নেতাদের শাস্তি হওয়া সত্ত্বেও বিএনপি বলছে, ‘এইসব আওয়ামী লীগ সরকারের রাজনৈতিক প্রতিহিংসা’। বিচারের রায়কেও তারা প্রশ্নবিদ্ধ করছে। আওয়ামী লীগ আমলে বিএনপি এবং বিএনপি আমলে আওয়ামী লীগ বিচার বিভাগের রায়কে প্রশ্নবিদ্ধ করলে, সব দলের জন্য গ্রহণযোগ্য রায় পাওয়ার উপায় কী?",
+                "sha256": "11c5af3d4f3f954f37f9cf7588174e6fff7e56b3ac611d438517323331f68dba"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-304.json",
+          "resolvedAt": "2026-12-13T17:34:06.340480+00:00",
+          "decisions": [
+            {
+              "issueId": "195.1",
+              "slug": "2022-11-26-durnitir-sathe-orth-pacharer-shomporko",
+              "annotationId": "16414d8c-293f-4ee3-8393-c62a98e5a6e7",
+              "change": {
+                "field": "body.0.paragraphs.6",
+                "before": "ঘুষ-দুর্নীতির মাধ্যমে বিএনপি’র নেতাদের শাস্তি",
+                "after": "ঘুষ-দুর্নীতির দায়ে বিএনপি’র নেতাদের শাস্তি",
+                "occurrences": 1,
+                "reason": "Owner annotation 16414d8c-293f-4ee3-8393-c62a98e5a6e7; context checked; owner-wording-decisions-304.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T17:34:06.340480+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "aef60a3fc228afe13780531e803c5467a5c4c65d24ecbc5264526a1e599d440b",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-11T14:30:46.946681+00:00",
+          "paragraphsRead": 9,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read title caption headings and all nine paragraphs completely in two bounded reads. Four narrow testimony-noun and vowel corrections. Preserve names foreign spelling variants old forms all historical political legal financial numerical and biographical assertions quoted statements and dates. Means-versus-reason wording pending owner; not counted complete. Current original publisher URL redirects from sangbad.net.bd to sangbad.net and exposes generic opinion page without matching article body, title date or author; older stored verification is historical only, not a fresh identity/date verification."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-304.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -26012,9 +26517,38 @@
       "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "50082121f9c6589ca032c1b93f2d54087dc9f6953b4ecea2a22d3e7742f59000"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "6622f69736d66206be16183dcd680e9a071bb441c9408957895702590765e428"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "568c1328cc345b621a09cb4ec93bd6e38b0e0fa80ac583ba03d419d3ae6addf7"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "a1e2a8e699924ee2f6f0f92e74637eac2e8ca84864158feec368b29f90a3c14b"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "87ac60ad9b2dfccda9bcfe189e92c2e1254c060b84570d96cc20e0ed324713e6"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "7e789b2c99b77e88c43b3cd597b2624805a15309fe7b7309248019cb73220765"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "369ad5fb7669a704c4be2ec70420a78c5929169c17ca9eeda02fffc59e16da59"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.0",
@@ -26099,11 +26633,16 @@
           "after": "লন্ডনের",
           "occurrences": 1,
           "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "before": "বিয়ারের কোটা",
+          "after": "বিয়ারের কৌটা",
+          "occurrences": 1,
+          "reason": "Owner annotation c7d52d9a-7f0b-4eae-afb2-8393c68e4b1c; context checked; owner-wording-decisions-304.json."
         }
       ],
-      "unresolved": [
-        "Paragraph 4 বিয়ারের কোটা হাতে নিয়ে: owner asked whether container কৌটা intended; retain original until confirmed."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -26163,6 +26702,59 @@
         "issueIds": [
           "208.1"
         ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "208.1",
+            "recordedIssue": "Paragraph 4 বিয়ারের কোটা হাতে নিয়ে: owner asked whether container কৌটা intended; retain original until confirmed.",
+            "description": "Paragraph 4 বিয়ারের কোটা হাতে নিয়ে: owner asked whether container কৌটা intended; retain original until confirmed.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.4",
+                "text": "মালদ্বীপ, সংযুক্ত আরব আমিরাত, জর্ডান, তিউনেশিয়া, মালয়েশিয়া, ব্রুনাই প্রভৃতি দেশ মুসলিম-অধ্যুষিত হওয়া সত্ত্বেও এই সকল দেশের পাসপোর্ট ভিসার অপরিহার্যতা বিচারে অনেক উন্মুক্ত। দুবাইতে সারা বছর পর্যটকদের আনাগোনা রয়েছে, কোন কোন সময় পর্যটকদের ঢলও নামে। মালদ্বীপে শরিয়া আইন রয়েছে, সেখানে মুসলমান ব্যতীত অন্য কোন ধর্মাবলম্বী ভোটার হতে পারে না। ১৯৮৯ সনে মরিয়ম নামের যে মেয়েটিকে মালয়েশিয়ায় আমি স্কার্ট পরা দেখেছি, ঠিক সেই মেয়েটিকে বিশ বছর পর মালদ্বীপে দেখলাম হিজাব পরা। মেয়েটি আর কেউ নন, তিনি মালদ্বীপ কেন্দ্রীয় ব্যাংকের অ্যাসিস্ট্যান্ট গভর্নর। মালয়েশিয়ায় তিনি আমাদের সাথে স্কার্ট পরে ব্যাডমিন্টন খেলেছেন, কিন্তু মালদ্বীপে আমার সাথে ফটো তুলতে রাজি হননি। ধর্মীয় বিধান কঠোরভাবে মানলেও মালদ্বীপের মুসলমানেরা উগ্র নয়, কোন কড়াকড়ি নেই, বিয়ারের কোটা হাতে নিয়ে সুইমিং কস্টিউম পরে সমুদ্রসৈকতে বালির মধ্যে শুয়ে মেয়েরা রোদ পোহাচ্ছে; মালদ্বীপের লোকেরা তাদের পাশ দিয়ে ঘোরাফিরা করছে, কাজ করছে, কোন অস্বস্তি নেই। মালদ্বীপের পাসপোর্টে ৮৮টি দেশ বিনা ভিসায় ভ্রমণ করা যায়। জর্ডান, মালয়েশিয়ার অবস্থাও অনুরূপ। শুধু নিজ দেশের অভ্যন্তরে নয়, বিদেশে গিয়েও এই সকল দেশের লোকজন জেহাদি কর্মকাণ্ডে জড়িত হয় না।",
+                "sha256": "28bb13a58499bd3fb70cf8c42ebe2019ea16dc33388dc20e3135741fec17928a"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-304.json",
+          "resolvedAt": "2026-12-13T17:34:06.340480+00:00",
+          "decisions": [
+            {
+              "issueId": "208.1",
+              "slug": "2022-10-06-bangladesher-shobuj-passport",
+              "annotationId": "c7d52d9a-7f0b-4eae-afb2-8393c68e4b1c",
+              "change": {
+                "field": "body.0.paragraphs.4",
+                "before": "বিয়ারের কোটা",
+                "after": "বিয়ারের কৌটা",
+                "occurrences": 1,
+                "reason": "Owner annotation c7d52d9a-7f0b-4eae-afb2-8393c68e4b1c; context checked; owner-wording-decisions-304.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T17:34:06.340480+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "e314a908c5b21abcc138a44cd1e0fda2e4a7bf5a7e3d3e46f6ebb23c03ca8977",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-11T15:11:23.470305+00:00",
+          "paragraphsRead": 7,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read title caption headings all seven paragraphs completely in two bounded chunks. Thirteen spelling correction occurrences only. Preserve all personal names allegations security political historical visa-count medical biographical social and religious assertions facts numbers claims quoted wording older forms ডিঙ্গি রিমাণ্ড নবীজীর and foreign-name variants, no factual checking edits. Official accessible dictionary attests ডিঙ্গি. Final আক্রোশী is Sanskrit-derived long-vowel adjective attested in older Bengali texts, same word retained rather than synonym replacement. Container-versus-quota word pending owner, so not counted complete. Deshkal source URL unavailable; no fresh source identity or date inference."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-304.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -26175,9 +26767,46 @@
       "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "41d1d53e7f39228a546e18c74a51d23a337c9b32c80b63213de5aa10564f2fa0"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "12b90c2b770e4e7d71f3846a384526f0bacffc9c85cc8fb320657af40a19ca41"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "12572f0a6c783f4ee23f20a4b87a21a0d5d88a409c29c21a1bbf81a3497b5446"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "f9e725cf48e5764319b71b31be355b1ed5c97010f598af5072ee027fef24f84f"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "a7391e613283fa0854dc3bc935d756759f2acbe8b99c936cb28f680a718385ac"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "59f76cb12b111fca6bff4ee7059017449d5cf2804b9298ab459226076918fc85"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "a50bba36527948b4881d6b2527f125b8258b6a323121f769e9302ac1d89d99e4"
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "sha256": "ae5681cc6cbd4107d4441afd7f09e4a186f6d2fc674fc55976d38f3fc7efc01e"
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "sha256": "72fe9f83bb80829b953a8f9234d498c4500ec234e808ba663ddba27b71f20724"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.0",
@@ -26248,12 +26877,30 @@
           "after": "দৃশ্যমান হয়ে ওঠে",
           "occurrences": 1,
           "reason": "Correct finite verb vowel."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "ওয়েভ নিউজ পোর্টালের",
+          "after": "ওয়েব নিউজ পোর্টালের",
+          "occurrences": 1,
+          "reason": "Owner annotation 6a6db5f2-8ede-494a-815e-0e9b7c26df72; context checked; owner-wording-decisions-304.json."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "রিপোর্টার উৎফল দত্ত",
+          "after": "রিপোর্টার উৎপল দাস",
+          "occurrences": 1,
+          "reason": "Owner annotation 56080677-1c3d-494e-ab40-192445eeca6b; context checked; owner-wording-decisions-304.json."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "বাংলাদেশে সংগঠিত বিচারবহির্ভূত হত্যাকাণ্ড",
+          "after": "বাংলাদেশে সংঘটিত বিচারবহির্ভূত হত্যাকাণ্ড",
+          "occurrences": 1,
+          "reason": "Owner annotation 4b72eefc-3549-4688-a053-32370c322261; context checked; owner-wording-decisions-304.json."
         }
       ],
-      "unresolved": [
-        "Paragraph 5 উৎফল দত্ত and ওয়েভ: owner asked whether journalist উৎপল দাস and generic ওয়েব intended; contemporary https://bangla.bdnews24.com/bangladesh/article1411656.bdnews reports different surname and matching 2017 disappearance, so no silent identity substitution.",
-        "Paragraph 0 সংগঠিত versus সংঘটিত: organized and occurred both possible substantive meanings; owner asked, retain original."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -26310,6 +26957,102 @@
           "209.1",
           "209.2"
         ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "209.1",
+            "recordedIssue": "Paragraph 5 উৎফল দত্ত and ওয়েভ: owner asked whether journalist উৎপল দাস and generic ওয়েব intended; contemporary https://bangla.bdnews24.com/bangladesh/article1411656.bdnews reports different surname and matching 2017 disappearance, so no silent identity substitution.",
+            "description": "Paragraph 5 উৎফল দত্ত and ওয়েভ: owner asked whether journalist উৎপল দাস and generic ওয়েব intended; contemporary https://bangla.bdnews24.com/bangladesh/article1411656.bdnews reports different surname and matching 2017 disappearance, so no silent identity substitution.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.5",
+                "text": "আওয়ামী লীগ সরকার গুমের সাথে তাদের সংশ্লিষ্টতা অস্বীকার করলেও গুমের ঘটনা উন্মোচনে আইনশৃঙ্খলা বাহিনীর অক্ষমতা বা নিষ্ক্রিয়তা জনগণকে সন্দিহান করে তুলেছে। পুরোনো একটি খবরে দেখলাম, বাংলাদেশে ইউরোপিয়ান একটি দেশের অনারারি কনসুলার দীর্ঘদিন ধরে নিখোঁজ, ইত্যবসরে নিশ্চয়ই উদ্ধার হয়েছে। আওয়ামী লীগের প্রতি সহানুভূতিশীল ওয়েভ নিউজ পোর্টালের রিপোর্টার উৎফল দত্ত নিখোঁজ হয়েছেন ২০১৭ সনে। বিএনপির নেতা ইলিয়াস আলীর নিখোঁজ হওয়ার পর আইনশৃঙ্খলা বাহিনীর দৃশ্যমান প্রচেষ্টার অনুপস্থিতি নিয়ে বেশ সমালোচনা হচ্ছে। বাংলাদেশ গার্মেন্টস অ্যান্ড ইন্ডাস্ট্রিয়াল ওয়ার্কার্স ফেডারেশনের সদস্য আমিনুল ইসলামের গুম ও খুন হওয়ার পর বিভিন্ন দেশে সমালোচনার ঝড় ওঠে। আমিনুল ইসলামের হত্যাকারী মোস্তাফিজকে খুঁজে পেতে আইনশৃঙ্খলা বাহিনীর তৎপরতা নেই মর্মে অভিযোগ উঠেছে; অথচ স্বরাষ্ট্র মন্ত্রণালয় মোস্তাফিজকে ধরিয়ে দিতে এক লাখ টাকা পুরস্কার ঘোষণা করেছে। ওয়ার্ড কাউন্সিলর চৌধুরী আলম নিখোঁজ হওয়ার পর আজও সন্ধান মেলেনি। ২০০৮ সনে অপহৃত যুবলীগের কেন্দ্রীয় নেতা লিয়াকত হোসেনের খোঁজ আজও মেলেনি। যতগুলো গুমের ঘটনা ঘটেছে তার অধিকাংশ ঘটনার ক্ষেত্রে পুলিশের গোয়েন্দা বিভাগের কর্মকর্তা পরিচয়ে কিছু লোক এসে ভিকটিমদের তুলে নিয়ে গেছে। এই বিষয়টি ভয়ঙ্কর। আইনশৃঙ্খলা বাহিনীর নামে অন্য কোন প্রতিপক্ষ বা সন্ত্রাসী গোষ্ঠী কাউকে তুলে নিয়ে যাবে, অথচ তার দায় সরকার নেবে না, তা কোনভাবেই গ্রহণযোগ্য নয়।",
+                "sha256": "d5cbaea0ea8719f54311aef91c85aefe2ff85efd033792d5162d299c28aefee5"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-304.json",
+          "resolvedAt": "2026-12-13T17:34:06.340480+00:00",
+          "decisions": [
+            {
+              "issueId": "209.1",
+              "slug": "2022-10-01-atmogopon-nikhonj-ar-gum",
+              "annotationId": "6a6db5f2-8ede-494a-815e-0e9b7c26df72",
+              "change": {
+                "field": "body.0.paragraphs.5",
+                "before": "ওয়েভ নিউজ পোর্টালের",
+                "after": "ওয়েব নিউজ পোর্টালের",
+                "occurrences": 1,
+                "reason": "Owner annotation 6a6db5f2-8ede-494a-815e-0e9b7c26df72; context checked; owner-wording-decisions-304.json."
+              }
+            },
+            {
+              "issueId": "209.1",
+              "slug": "2022-10-01-atmogopon-nikhonj-ar-gum",
+              "annotationId": "56080677-1c3d-494e-ab40-192445eeca6b",
+              "change": {
+                "field": "body.0.paragraphs.5",
+                "before": "রিপোর্টার উৎফল দত্ত",
+                "after": "রিপোর্টার উৎপল দাস",
+                "occurrences": 1,
+                "reason": "Owner annotation 56080677-1c3d-494e-ab40-192445eeca6b; context checked; owner-wording-decisions-304.json."
+              }
+            }
+          ]
+        },
+        {
+          "issue": {
+            "id": "209.2",
+            "recordedIssue": "Paragraph 0 সংগঠিত versus সংঘটিত: organized and occurred both possible substantive meanings; owner asked, retain original.",
+            "description": "Paragraph 0 সংগঠিত versus সংঘটিত: organized and occurred both possible substantive meanings; owner asked, retain original.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.0",
+                "text": "জাতিসংঘের মতে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর হাতে আটক কোনো ব্যক্তিকে বিচারব্যবস্থার কাছে হাজির করা না হলে এবং তার যদি সন্ধান না মেলে সেটিও গুম। শুধু সরকারি বাহিনীর হাতে লোকজন গুম হচ্ছে না, গুম হচ্ছে বিভিন্ন ব্যক্তির হাতে, গোষ্ঠীর হাতে। আওয়ামী লীগ সরকারের বিরুদ্ধে গুম হওয়ার প্রচুর অভিযোগ রয়েছে। বাংলাদেশে সংগঠিত বিচারবহির্ভূত হত্যাকাণ্ড এবং গুম হওয়ার ঘটনা নিয়ে পৃথিবীর বিভিন্ন মানবাধিকার সংগঠন বেশ সোচ্চার। ইতোমধ্যে আমেরিকা র‍্যাব এবং এর কয়েকজন কর্মকর্তার উপর তাদের দেশ ভ্রমণের উপর নিষেধাজ্ঞা আরোপ করেছে। গুম হওয়া অধিকাংশ ব্যক্তিই তাদের দলের নেতাকর্মী বলে বিএনপি অভিযোগ করছে। এটা সত্য যে, বাংলাদেশে নিরাপত্তা বাহিনীর পরিচয়ে অপহরণ এবং গুমের প্রচুর ঘটনা ঘটেছে। অভিযোগে বলা হচ্ছে, সরকারি বাহিনীর লোকজন সিভিল ড্রেস বা ইউনিফর্মে নিজেদের অথবা ভাড়া করা গাড়িতে করে বিভিন্ন ব্যক্তিদের তুলে নিয়ে যাচ্ছে। তুলে নেয়া লোকদের মধ্যে অনেকে ফেরত আসছে, আবার কেউ কেউ একেবারেই অদৃশ্য হয়ে যাচ্ছে। যারা ফেরত আসছে তারা গুমের কোন তথ্য দিচ্ছে না, নীরব থাকছে, নীরবতার এই রহস্য আজও ভেদ করা যায়নি।",
+                "sha256": "ef53fd7d9aee40f56d253d58cefd3c88b6a8725f0b2c5c603022753c84111589"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-304.json",
+          "resolvedAt": "2026-12-13T17:34:06.340480+00:00",
+          "decisions": [
+            {
+              "issueId": "209.2",
+              "slug": "2022-10-01-atmogopon-nikhonj-ar-gum",
+              "annotationId": "4b72eefc-3549-4688-a053-32370c322261",
+              "change": {
+                "field": "body.0.paragraphs.0",
+                "before": "বাংলাদেশে সংগঠিত বিচারবহির্ভূত হত্যাকাণ্ড",
+                "after": "বাংলাদেশে সংঘটিত বিচারবহির্ভূত হত্যাকাণ্ড",
+                "occurrences": 1,
+                "reason": "Owner annotation 4b72eefc-3549-4688-a053-32370c322261; context checked; owner-wording-decisions-304.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-13T17:34:06.340480+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "b49fb05449f4fd5ee5ed11f7d15ced373c5a8e2dbea29b37716c626fc78e27a1",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-11T15:16:51.041671+00:00",
+          "paragraphsRead": 9,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read title caption headings and all nine paragraphs fully in three bounded chunks. Ten narrow finite-verb case vowel and sentence-end punctuation corrections. Preserve all political historical legal military security allegations biographies numerical claims disputed narrative and names foreign variants quotations dialect and period statements. Current Sangbad URL redirects to generic opinion listing without matching body, so historical note not counted as fresh date or identity evidence. Reporter-name portal-word and organized/occurred meanings pending owner; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-304.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
