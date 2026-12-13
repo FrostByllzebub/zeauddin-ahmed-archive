@@ -212,3 +212,12 @@ Release296 is published and verified:105tests,568canonical preservation assets,4
 Checkpoint297 completes the remaining24original publisher capture pairs. All source paragraphs were checked in order; every PDF page and full screenshot was visually inspected.96canonical assets and96Reference Library copies are hash recorded. The finite54-entry historical queue is complete.194catalog articles have captured publications;34primary URLs remain article-not-visible and276articles lack a primary URL. All503article objects and unresolved wording/date decisions remain unchanged. See `archived-publisher-preservation-286.json` and `publisher-capture-validation-287.json`.
 
 Release297 is live and GitHub validated:105tests,508rendered canonical routes,664preservation asset hashes, all503live article bodies/routes/images and the exact live preservation index. The remaining24captures and96Reference Library files are verified. The full audit remains incomplete with61articles awaiting70wording decisions,275identity and290date/provenance checks, including20explicit owner questions. See `release-297.json`.
+
+Current actionable backlog: `completion-backlog.json`, generated from the authoritative ledger and current catalog without overwriting historical completion-gap reports. Refresh it after editorial decisions with:
+
+```powershell
+node --import ./scripts/register-typescript.mjs scripts/validate-quality-ledger.ts
+node --import ./scripts/register-typescript.mjs scripts/report-quality-backlog.ts
+```
+
+The reporter refuses stale owner question text/title hashes, missing wording questions, changed provenance metadata and missing issue records. It verifies71paragraph contexts for70wording decisions and20provenance questions, then lists the next evidence needed for each remaining article. Counts are derived, not manually entered. This tooling does not turn unknown sources or pending reviews into completed work. `backlog-validation-288.json` records the checks and the research-only follow-up; live website remains verified release297.
