@@ -2019,11 +2019,11 @@
         },
         {
           "field": "body.0.paragraphs.2",
-          "sha256": "bdfebd1b6cf71c0aa30d22370c4a31ccd4c8fcd8a53d019ea10e0d6d886ddcf4"
+          "sha256": "7b54793e3bffaadf8fa5c23fc764fdd09254596170fc717f0567cf8ff0318a96"
         },
         {
           "field": "body.0.paragraphs.3",
-          "sha256": "7b8edec8fe60e7cccf54c99a1f82b561d21a3c1bc3552e3eba05150b42d35bda"
+          "sha256": "d5eb86715dbeb769e2fff1575393b49eb50b8d35472f1bc35f2ecaabf9dbaf35"
         },
         {
           "field": "body.0.paragraphs.4",
@@ -2053,6 +2053,20 @@
           "after": "ওয়াহাবীদের",
           "occurrences": 1,
           "reason": "Misspelled Wahhabi movement name; retain the author’s transliteration pattern and long-vowel form, correcting only the erroneous vowel."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "এত বেশি ঔৎসুক্য যে",
+          "after": "এত বেশি উৎসুক যে",
+          "occurrences": 1,
+          "reason": "Government dictionary noun ঔৎসুক্য cannot serve as adjectival predicate for the people here; use corresponding adjective উৎসুক without changing the statement."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "ইদানীং নারী সব পোশাকই",
+          "after": "ইদানীং নারীর সব পোশাকই",
+          "occurrences": 1,
+          "reason": "Restore missing genitive র linking women to their clothes; narrow case-ending spelling correction in full context, with all assertions retained. Publisher repeats same omission, so no publisher correction claimed."
         }
       ],
       "unresolved": [],
@@ -2070,7 +2084,7 @@
         }
       ],
       "proofreadingEvidence": {
-        "reviewedAt": "2026-12-11T08:10:08.291Z",
+        "reviewedAt": "2026-12-13T06:36:42.980Z",
         "titleAndCaptionReviewed": true,
         "titleSha256": "20a99fd3958519752524985ffaeb6852c689163738fd49c6a29449d5ed469255",
         "captionSha256": "e2c2b4574c102dd614297801036fd1b6095503709554154e708bc7484ce5387f",
@@ -2081,7 +2095,7 @@
           }
         ],
         "notes": [
-          "Read title, illustration caption and all nine paragraphs. Corrected the movement-name vowel only. Preserved proper-name variants বিউটি রাণী/রানী pending primary spelling evidence, historical বাদ-বিসম্বাদ, quoted সহীহ and all claims. Grammar/style rewriting is outside scope."
+          "Freshly read all9 paragraphs/title/caption/empty heading. Correct adjectival predicate এত বেশি ঔৎসুক্য যে to এত বেশি উৎসুক যে using government dictionary; restore missing genitive র in নারী সব পোশাকই to নারীর সব পোশাকই. Publisher spot-check repeats both original errors, so no publisher wording or owner approval invented. Keep all previous corrections, claims, names, quotations and dates; no factual rewrite."
         ]
       },
       "provenanceEvidence": {
@@ -21540,7 +21554,7 @@
         },
         {
           "field": "body.0.paragraphs.5",
-          "sha256": "6c771d424c36e47e96e2caeda637fac0b474cee813cc89dcd05a62c586dd10b6"
+          "sha256": "a5e7b9cd0c409c61ebe4552235f6aff4584dcec488d9ea4731e2fa9e62ecb297"
         },
         {
           "field": "body.0.paragraphs.6",
@@ -21589,6 +21603,13 @@
           "after": "পরিচিতি গড়ে ওঠা সত্ত্বেও",
           "occurrences": 1,
           "reason": "Correct infinitive vowel."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "ঔৎসুক্য নেত্রে",
+          "after": "উৎসুক নেত্রে",
+          "occurrences": 1,
+          "reason": "Use dictionary-attested adjective উৎসুক to modify নেত্রে; ঔৎসুক্য is abstract noun. Preserve training anecdote, names, dates and every assertion."
         }
       ],
       "unresolved": [],
@@ -21600,7 +21621,7 @@
         "scope": "All500 live canonical article title/description/canonical/social/Article schema and section/language/sitemap checked; zero technical failures. Smoke verified500routes/images, security, search/feed/private denial. Technical consistency only; not independent publisher date/identity, Search Console or field performance."
       },
       "proofreadingEvidence": {
-        "reviewedAt": "2026-12-11T14:31:45.205Z",
+        "reviewedAt": "2026-12-13T06:36:43.407Z",
         "titleAndCaptionReviewed": true,
         "titleSha256": "05d29e71e2c565b1b7cccd0a0452f09c56d6b05a2c39bd96647f841c12cd9473",
         "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
@@ -21611,7 +21632,7 @@
           }
         ],
         "notes": [
-          "Read title caption headings and all seven paragraphs completely in two bounded chunks. Seven correction occurrences: banner-hanging consonant, টেকার infinitive vowel, exact accidental repeated opening-match phrase, country Germany final vowel, two Malaysia spellings and ওঠা infinitive. Preserve all family memory personal names historical sporting geographical numerical political claims quotations dialect older spellings and foreign-name variants. টাকশাল and ম্যারাডোনা retained. Exact title-author search returned unrelated posts only, no original URL or date identity verification inferred."
+          "Freshly read all7 paragraphs/title/caption/empty heading. Correct only noun/adjective word form ঔৎসুক্য নেত্রে to উৎসুক নেত্রে using government dictionary. Preserve every name, historical/sports/economic claim, date, quotation and prior correction. No owner confirmation or new primary date/identity claim."
         ]
       },
       "sourceEvidence": {
@@ -32038,7 +32059,7 @@
         },
         {
           "field": "body.0.paragraphs.8",
-          "sha256": "bbb302bf8831c44b711eb590a9ea252e0ea4b5eedf98666809634e338b354ebe"
+          "sha256": "4f39cbbcb77ca821bdfd14d1aeea4d3370db8c71179f9ee4df0cca818d29b7e2"
         },
         {
           "field": "body.0.paragraphs.9",
@@ -32099,11 +32120,17 @@
           "after": "ভরে না ওঠে",
           "occurrences": 1,
           "reason": "Correct short/finite vowel or the clearly mistyped অনভিজ্ঞও হলও phrase in narrow context; preserve author meaning, quotations, names and factual claims."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "দুরন্তপনা শিক্ষার্থীদের",
+          "after": "দুরন্ত শিক্ষার্থীদের",
+          "occurrences": 1,
+          "reason": "Government dictionary identifies দুরন্ত as adjective for unruly students and দুরন্তপনা as abstract noun denoting their behaviour. Correct adjectival word form in this sentence only; retain all public-health assertions, figures and names."
         }
       ],
       "unresolved": [
-        "p4 মেধা আলাদা আলাদা দৃষ্টিভঙ্গি→মেধা ও আলাদা আলাদা দৃষ্টিভঙ্গি? Owner asked full sentence/link.",
-        "p8 দুরন্তপনা শিক্ষার্থীদের→দুরন্ত শিক্ষার্থীদের? Owner asked full sentence/link."
+        "p4 মেধা আলাদা আলাদা দৃষ্টিভঙ্গি→মেধা ও আলাদা আলাদা দৃষ্টিভঙ্গি? Owner asked full sentence/link."
       ],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-269.json",
@@ -32117,12 +32144,19 @@
         "notes": "Original publisher URL absent; exact-title/author search during full read was unrelated. Manuscript caption and historical Facebook note alone not new independent publisher identity/date verification. Primary date unchanged."
       },
       "partialReviewEvidence": {
-        "reviewedAt": "2026-12-12T08:42:36.020054+00:00",
-        "recordedAt": "2026-12-12T08:47:21.715183+00:00",
+        "reviewedAt": "2026-12-12T20:02:31.034569+00:00",
         "paragraphsRead": 13,
         "titleAndCaptionReviewed": true,
-        "notes": "Read all thirteen stored paragraphs, title/caption/headings in four bounded outputs during the current audit. Saved paragraph hashes matched every current source paragraph before applying this record; this imports an actual earlier full read, not an inferred review from the old486 ledger. Six narrow rules/seven occurrences: five বেশি, অনভিজ্ঞ হলেও and finite ওঠে. Preserve all named people and the stated আয়লান কুর্দি age, all medical/COVID/geographic/legal/economic/political/historical claims, figures/dates without factual adjudication. Preserve duplicate শিক্ষক in the list, older শরীক নিরবচ্ছিন্ন সাধ্যমত সুবিধামত, source caption and closing. Missing ও after মেধা and দুরন্তপনা versus দুরন্ত remain owner-dependent, original words retained; partial review not counted complete."
-      }
+        "notes": "Freshly read all13current paragraphs/title/caption/empty heading in bounded outputs. Correct one noun/adjective form using government dictionary: দুরন্তপনা শিক্ষার্থীদের→দুরন্ত শিক্ষার্থীদের. Preserve all earlier corrections, personal names, public-health/historical claims and numerical data, older variants and original intake/bio/contact. Paragraph4 missing conjunction question remains unresolved, so proofreading NOT marked complete."
+      },
+      "resolvedEditorialQuestions": [
+        {
+          "question": "p8 দুরন্তপনা শিক্ষার্থীদের→দুরন্ত শিক্ষার্থীদের? Owner asked full sentence/link.",
+          "resolution": "Dictionary-supported adjective দুরন্ত, not owner confirmation.",
+          "checkpoint": "dictionary-wordform-resolution-119.json",
+          "resolvedAt": "2026-12-12T20:02:31.034569+00:00"
+        }
+      ]
     },
     {
       "number": 284,
@@ -34974,7 +35008,7 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -35019,7 +35053,7 @@
         },
         {
           "field": "body.0.paragraphs.10",
-          "sha256": "70ec923c1e8602b09d59362a62896876d64417716a8ee31ad6bc3b52ddc82b86"
+          "sha256": "81c465c024004758613dfe72beb462b3982da64bfe914981a7568f885d478ee4"
         },
         {
           "field": "body.0.paragraphs.11",
@@ -35066,17 +35100,16 @@
           "after": "ডেমোক্রেটিক পার্টি অফিসে",
           "occurrences": 1,
           "reason": "Correct short-vowel খুশি/ডাইরি/বেশি or mistyped অফিস spelling; preserve persons, quotations, religious/legal/historical claims and original wording."
-        }
-      ],
-      "unresolved": [
+        },
         {
           "field": "body.0.paragraphs.10",
-          "text": "আমাদের মতো অতি ঔৎসুক্য সমাজেই শুধু এমন অভব্য, অশালীন আচরণ সমর্থন করা হয়।",
-          "question": "Was অতি উৎসুক সমাজেই intended instead of অতি ঔৎসুক্য সমাজেই? Owner sent full sentence and article URL; original retained.",
-          "owner": "archive owner",
-          "status": "awaiting-owner-confirmation"
+          "before": "অতি ঔৎসুক্য সমাজেই",
+          "after": "অতি উৎসুক সমাজেই",
+          "occurrences": 1,
+          "reason": "Government dictionary identifies ঔৎসুক্য as abstract noun and উৎসুক as corresponding adjective. The society is described here as excessively inquisitive, so restore the adjectival word form only; no change to allegations, actors, quotations or conclusion."
         }
       ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-checkpoint-269.json",
         "sourceCommit": "5cddc9ce1b893c517a86458057339465080cab88",
@@ -35099,7 +35132,36 @@
           "url": "https://accessibledictionary.gov.bd/inc/inc_bn_bn.php?alp=%E0%A6%A1&page=8",
           "scope": "Government dictionary explicitly attests ডায়েরি/ডায়েরী/ডাইরি; retained ডাইরি transliteration with short vowel."
         }
-      ]
+      ],
+      "resolvedEditorialQuestions": [
+        {
+          "question": {
+            "field": "body.0.paragraphs.10",
+            "text": "আমাদের মতো অতি ঔৎসুক্য সমাজেই শুধু এমন অভব্য, অশালীন আচরণ সমর্থন করা হয়।",
+            "question": "Was অতি উৎসুক সমাজেই intended instead of অতি ঔৎসুক্য সমাজেই? Owner sent full sentence and article URL; original retained.",
+            "owner": "archive owner",
+            "status": "awaiting-owner-confirmation"
+          },
+          "resolution": "Dictionary-supported noun/adjective lexical-form correction, not owner confirmation.",
+          "checkpoint": "dictionary-wordform-resolution-118.json",
+          "resolvedAt": "2026-12-12T20:00:13.332051+00:00"
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-12T20:00:17.335Z",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "43d8719e39969f4722fd74cc43a7396b36201e853d20cd2e2f5f016c10118852",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "notes": [
+          "Freshly read all15 current stored paragraphs plus title/caption/empty heading. Resolve sole pending noun/adjective issue using government dictionary: অতি ঔৎসুক্য সমাজেই to অতি উৎসুক সমাজেই, one occurrence. Retain all five prior spelling corrections, older বৃটেন/ইংল্যাণ্ড/ডিফেণ্ড forms, personal names, quotations, allegations, legal/religious/historical assertions, original intake/byline/bio/contact and every other word. Independent publisher identity/date remain pending; no owner approval invented."
+        ]
+      }
     },
     {
       "number": 305,

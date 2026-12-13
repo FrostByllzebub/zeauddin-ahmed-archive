@@ -875,8 +875,9 @@
           "contextField": "body.0.paragraphs.8",
           "contextSelection": "longest exact shared text; reading aid, not editorial evidence",
           "paragraphSha256": "bbb302bf8831c44b711eb590a9ea252e0ea4b5eedf98666809634e338b354ebe",
-          "status": "awaiting-owner-answer",
-          "answer": null
+          "status": "resolved-by-lexical-evidence",
+          "answer": "Dictionary-supported adjective দুরন্ত; not owner confirmation.",
+          "resolutionCheckpoint": "dictionary-wordform-resolution-119.json"
         }
       ]
     },
@@ -932,8 +933,9 @@
           "contextField": "body.0.paragraphs.10",
           "contextSelection": "explicit ledger field",
           "paragraphSha256": "70ec923c1e8602b09d59362a62896876d64417716a8ee31ad6bc3b52ddc82b86",
-          "status": "awaiting-owner-answer",
-          "answer": null
+          "status": "resolved-by-lexical-evidence",
+          "answer": "Dictionary-supported adjective উৎসুক; not owner confirmation.",
+          "resolutionCheckpoint": "dictionary-wordform-resolution-118.json"
         }
       ]
     },
@@ -1595,8 +1597,8 @@
       ]
     }
   ],
-  "articleCount": 76,
-  "questionCount": 87,
+  "articleCount": 75,
+  "questionCount": 85,
   "limitations": [
     "Context is a reading aid selected from current paragraph; follow canonical article link for whole passage.",
     "Existing unresolved wording is copied from authoritative ledger without guessing an answer.",

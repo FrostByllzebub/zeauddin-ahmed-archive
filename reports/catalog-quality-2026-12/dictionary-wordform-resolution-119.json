@@ -1,0 +1,36 @@
+{
+  "createdAt": "2026-12-12T20:02:31.034569+00:00",
+  "number": 283,
+  "slug": "2021-08-29-chhatr-chhatrider-mansik-abstha",
+  "title": "ছাত্র-ছাত্রীদের মানসিক অবস্থা",
+  "exactCorrection": {
+    "field": "body.0.paragraphs.8",
+    "before": "দুরন্তপনা শিক্ষার্থীদের",
+    "after": "দুরন্ত শিক্ষার্থীদের",
+    "occurrences": 1,
+    "reason": "Government dictionary identifies দুরন্ত as adjective for unruly students and দুরন্তপনা as abstract noun denoting their behaviour. Correct adjectival word form in this sentence only; retain all public-health assertions, figures and names."
+  },
+  "dictionaryEvidence": [
+    {
+      "url": "https://accessibledictionary.gov.bd/bengali-to-bengali.php?q=%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A6%A8%E0%A7%8D%E0%A6%A4",
+      "word": "দুরন্ত",
+      "partOfSpeech": "বিশেষণ",
+      "sense": "অশান্ত; দুষ্ট; দামাল",
+      "retrievedStatus": 200,
+      "htmlSha256": "3f278c736bbd1f011330f687477aca5bc025fa2986959ac4c1d46b595a5061f8"
+    },
+    {
+      "url": "https://accessibledictionary.gov.bd/bengali-to-bengali.php?q=%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A6%A8%E0%A7%8D%E0%A6%A4",
+      "word": "দুরন্তপনা",
+      "partOfSpeech": "বিশেষ্য",
+      "sense": "দুষ্টামি; উপদ্রব; দুষ্ট আচরণ"
+    }
+  ],
+  "reviewScope": "Fresh all13 current paragraphs/title/caption/empty heading read. Correct only adjectival word form modifying students in school-health-rule sentence.",
+  "resolutionBasis": "Single unambiguous noun/adjective lexical distinction from government dictionary and complete context; no owner approval invented.",
+  "limitations": [
+    "Paragraph4 missing conjunction remains pending; not a new completed proofreading record.",
+    "No new primary publisher identity/date confirmation.",
+    "All figures, assertions, structure and every other word preserved."
+  ]
+}

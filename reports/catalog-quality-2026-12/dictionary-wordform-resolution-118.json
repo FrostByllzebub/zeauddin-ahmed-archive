@@ -1,0 +1,38 @@
+{
+  "createdAt": "2026-12-12T20:00:13.332051+00:00",
+  "number": 304,
+  "slug": "2021-04-18-adipatay-bipryst-hefajte-islam-ebng-byktigt-gopniyta",
+  "title": "আড়িপাতায় বিপর্যস্ত হেফাজতে ইসলাম এবং ব্যক্তিগত গোপনীয়তা",
+  "exactCorrection": {
+    "field": "body.0.paragraphs.10",
+    "before": "অতি ঔৎসুক্য সমাজেই",
+    "after": "অতি উৎসুক সমাজেই",
+    "occurrences": 1,
+    "reason": "Government dictionary identifies ঔৎসুক্য as abstract noun and উৎসুক as corresponding adjective. The society is described here as excessively inquisitive, so restore the adjectival word form only; no change to allegations, actors, quotations or conclusion."
+  },
+  "dictionaryEvidence": [
+    {
+      "url": "https://accessibledictionary.gov.bd/bengali-to-bengali/?alp=&page=162",
+      "word": "উৎসুক",
+      "partOfSpeech": "বিশেষণ",
+      "sense": "আগ্রহান্বিত; ব্যগ্র; অধীর",
+      "retrievedStatus": 200,
+      "htmlSha256": "e4dee9eda5ce519d61b3938121d70349e2e774a521c81a0b099846db329e909e"
+    },
+    {
+      "url": "https://accessibledictionary.gov.bd/bengali-to-bengali/?alp=&page=188",
+      "word": "ঔৎসুক্য",
+      "partOfSpeech": "বিশেষ্য",
+      "sense": "আগ্রহ; উৎসুক ভাব",
+      "retrievedStatus": 200,
+      "htmlSha256": "d71bb37f1e58c0027f93d3d736a35114b46ae43ca61b083cdffeea070cdf9bb0"
+    }
+  ],
+  "reviewScope": "Freshly read all15 stored paragraphs/title/caption/empty heading in bounded outputs. Prior four rules/five occurrences retained. No intake/byline/bio/contact deletion, style modernization, factual change or additional word insertion.",
+  "resolutionBasis": "Same unambiguous noun/adjective lexical distinction as earlier342/351; dictionary plus full context establishes উৎসুক modifying society. No owner confirmation invented.",
+  "limitations": [
+    "Known related publisherURL32988 has no capture in exact CDX lookup; full primary article not recovered.",
+    "Independent identity and publication date tracks remain pending.",
+    "Original15paragraph layout and every other word preserved."
+  ]
+}

@@ -170,6 +170,20 @@
       "after": "ওয়াহাবীদের",
       "occurrences": 1,
       "reason": "Misspelled Wahhabi movement name; retain the author’s transliteration pattern and long-vowel form, correcting only the erroneous vowel."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "এত বেশি ঔৎসুক্য যে",
+      "after": "এত বেশি উৎসুক যে",
+      "occurrences": 1,
+      "reason": "Government dictionary noun ঔৎসুক্য cannot serve as adjectival predicate for the people here; use corresponding adjective উৎসুক without changing the statement."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "ইদানীং নারী সব পোশাকই",
+      "after": "ইদানীং নারীর সব পোশাকই",
+      "occurrences": 1,
+      "reason": "Restore missing genitive র linking women to their clothes; narrow case-ending spelling correction in full context, with all assertions retained. Publisher repeats same omission, so no publisher correction claimed."
     }
   ],
   "2026-07-18-haddi-amar-mangsho-apnar": [
@@ -3907,6 +3921,13 @@
       "after": "পরিচিতি গড়ে ওঠা সত্ত্বেও",
       "occurrences": 1,
       "reason": "Correct infinitive vowel."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "ঔৎসুক্য নেত্রে",
+      "after": "উৎসুক নেত্রে",
+      "occurrences": 1,
+      "reason": "Use dictionary-attested adjective উৎসুক to modify নেত্রে; ঔৎসুক্য is abstract noun. Preserve training anecdote, names, dates and every assertion."
     }
   ],
   "2022-11-12-sorkari-kormokortar-baddhotamulok-obosor": [
@@ -7411,6 +7432,13 @@
       "after": "ভরে না ওঠে",
       "occurrences": 1,
       "reason": "Correct short/finite vowel or the clearly mistyped অনভিজ্ঞও হলও phrase in narrow context; preserve author meaning, quotations, names and factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "দুরন্তপনা শিক্ষার্থীদের",
+      "after": "দুরন্ত শিক্ষার্থীদের",
+      "occurrences": 1,
+      "reason": "Government dictionary identifies দুরন্ত as adjective for unruly students and দুরন্তপনা as abstract noun denoting their behaviour. Correct adjectival word form in this sentence only; retain all public-health assertions, figures and names."
     }
   ],
   "2021-08-22-dbitiy-dfay-talebani-shasn": [
@@ -8109,6 +8137,13 @@
       "after": "ডেমোক্রেটিক পার্টি অফিসে",
       "occurrences": 1,
       "reason": "Correct short-vowel খুশি/ডাইরি/বেশি or mistyped অফিস spelling; preserve persons, quotations, religious/legal/historical claims and original wording."
+    },
+    {
+      "field": "body.0.paragraphs.10",
+      "before": "অতি ঔৎসুক্য সমাজেই",
+      "after": "অতি উৎসুক সমাজেই",
+      "occurrences": 1,
+      "reason": "Government dictionary identifies ঔৎসুক্য as abstract noun and উৎসুক as corresponding adjective. The society is described here as excessively inquisitive, so restore the adjectival word form only; no change to allegations, actors, quotations or conclusion."
     }
   ],
   "2021-04-11-hefajt-snggitanggn-grnthagar-ebng-agun": [

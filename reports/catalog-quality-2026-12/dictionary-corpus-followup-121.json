@@ -1,0 +1,61 @@
+{
+  "createdAt": "2026-12-13T06:36:42.407471+00:00",
+  "dictionaryCheckpoint": "dictionary-wordform-resolution-118.json",
+  "articles": [
+    {
+      "number": 24,
+      "slug": "2026-08-08-gane-gane-gogonbhedi-protibad",
+      "title": "গানে গানে গগনভেদী প্রতিবাদ",
+      "exactCorrections": [
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "এত বেশি ঔৎসুক্য যে",
+          "after": "এত বেশি উৎসুক যে",
+          "occurrences": 1,
+          "reason": "Government dictionary noun ঔৎসুক্য cannot serve as adjectival predicate for the people here; use corresponding adjective উৎসুক without changing the statement."
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "ইদানীং নারী সব পোশাকই",
+          "after": "ইদানীং নারীর সব পোশাকই",
+          "occurrences": 1,
+          "reason": "Restore missing genitive র linking women to their clothes; narrow case-ending spelling correction in full context, with all assertions retained. Publisher repeats same omission, so no publisher correction claimed."
+        }
+      ],
+      "paragraphsFreshlyRead": 9,
+      "titleCaptionHeadingReviewed": true,
+      "notes": "All current paragraphs read in bounded outputs. Preserve all earlier corrections, dated narrative, claims and names; no factual rewriting."
+    },
+    {
+      "number": 196,
+      "slug": "2022-11-19-argentina-brazil-somorthokder-protijogita",
+      "title": "আর্জেন্টিনা-ব্রাজিল সমর্থকদের প্রতিযোগিতা",
+      "exactCorrections": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "ঔৎসুক্য নেত্রে",
+          "after": "উৎসুক নেত্রে",
+          "occurrences": 1,
+          "reason": "Use dictionary-attested adjective উৎসুক to modify নেত্রে; ঔৎসুক্য is abstract noun. Preserve training anecdote, names, dates and every assertion."
+        }
+      ],
+      "paragraphsFreshlyRead": 7,
+      "titleCaptionHeadingReviewed": true,
+      "notes": "All current paragraphs read in bounded outputs. Preserve all earlier corrections, dated narrative, claims and names; no factual rewriting."
+    }
+  ],
+  "scope": "Follow-up of all remaining ঔৎসুক্য occurrences across500current articles. Both manuscript articles freshly read fully; no owner approval invented.",
+  "publisherSpotCheck": {
+    "url": "https://sangbad.net/news/13399/",
+    "status": 200,
+    "finalResponseUrl": "https://sangbad.net/news/13399/",
+    "htmlSha256": "0cb7910206d3c89eaf828ba588487a073c9caf978c3200c63a7ac332622acb5b",
+    "title": "গানে গানে গগনভেদী প্রতিবাদ",
+    "scope": "Only the two targeted paragraphs independently checked; original publisher also prints ঔৎসুক্য and নারী সব পোশাকই. Correction based on dictionary/grammatical case, not invented publisher wording or owner confirmation."
+  },
+  "limitations": [
+    "No new primary source/date verification for196.",
+    "24and196were already completed proofreading records; no extra completed-article count claimed.",
+    "No print date, paragraph deletion, new factual information, PDF or screenshot claim."
+  ]
+}
