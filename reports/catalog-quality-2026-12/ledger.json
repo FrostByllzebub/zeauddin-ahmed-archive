@@ -13261,8 +13261,8 @@
       "url": "https://zeauddinahmed.com/articles/2024-05-11-khelar-cheye-dhula-beshi",
       "baselineTextSha256": "0fcbb81c1e7675afb08d2302e7b2cacecba00824af93a5c2b830a3cfdfac486e",
       "paragraphCount": 8,
-      "identity": "pending",
-      "datesAndProvenance": "pending",
+      "identity": "verified",
+      "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
       "proofreading": "reviewed-corrected",
       "seo": "verified",
@@ -13318,10 +13318,10 @@
         "scope": "All501 live canonical article title/description/canonical/social/Article schema and section/language/sitemap checked; zero technical failures. Smoke verified501routes/images, security, search/feed/private denial. Technical consistency only; not independent publisher date/identity, Search Console or field performance."
       },
       "sourceAvailabilityEvidence": {
-        "checkedAt": "2026-12-11T11:20:47.476302+00:00",
-        "url": null,
-        "outcome": "Catalog originalUrl empty; fresh exact-title/author search attempted, no safe matching publisher source recovered.",
-        "scope": "Availability attempt only; primary identity/date remain pending."
+        "checkedAt": "2026-12-13T07:45:32.011582+00:00",
+        "url": "https://web.archive.org/web/20240618003803id_/https://sangbad.net.bd/opinion/post-editorial/2024/119242/",
+        "outcome": "Archived matching primary recovered; supersedes earlier unsuccessful Facebook/title searches.",
+        "scope": "Historical capture only; not current live source availability."
       },
       "proofreadingEvidence": {
         "reviewedAt": "2026-12-11T11:20:47.998Z",
@@ -13337,6 +13337,33 @@
         "notes": [
           "Read title, caption and all eight paragraphs. Corrected one passive verb vowel only. Preserved names and transliteration variants, quoted speech, religious/legal assertions and figures without factual rewriting."
         ]
+      },
+      "identityEvidence": {
+        "checkedAt": "2026-12-13T07:45:32.011582+00:00",
+        "checkpoint": "archived-publisher-verification-148.json",
+        "notes": "All8catalog paragraphs and16publisher paragraphs/title/byline/date read in full, plus catalog title/caption/emptyheading. Publisher0–13mainbody correspond in order to catalog0–7, with different paragraph boundaries;14biography,15empty. Same title/byline/date11May2024. Preserve manuscript diction, spellings, claims, names and quotations; do not import publisher typo/encoding forms দেখে যায়,ফারহেজগার,চিহৃ,টেন্ডুরকার,ভ-ামি,পূণরূপে,মাধ্যেমে,Ñ. Preserve manuscript আয়শা/আয়েশা occurrences without factual/name rewriting. No prose correction or extra completed-review count. No separate printed day inferred."
+      },
+      "dateEvidence": {
+        "checkedAt": "2026-12-13T07:45:32.011582+00:00",
+        "checkpoint": "archived-publisher-verification-148.json",
+        "publisherDate": "2024-05-11",
+        "publisherDateLabel": "শনিবার, ১১ মে ২০২৪",
+        "catalogDate": "2024-05-11",
+        "notes": "Matching primary date; archive capture not substituted for publication day; no printed date inferred."
+      },
+      "archivedSourceEvidence": {
+        "checkedAt": "2026-12-13T07:45:32.011582+00:00",
+        "checkpoint": "archived-publisher-verification-148.json",
+        "url": "https://web.archive.org/web/20240618003803id_/https://sangbad.net.bd/opinion/post-editorial/2024/119242/",
+        "originalPublisherUrl": "https://sangbad.net.bd/opinion/post-editorial/2024/119242/",
+        "archiveTimestamp": "20240618003803",
+        "htmlSha256": "6533c298d697856ad5f19bd494ade157756d61039ef753386c756238e6dabf94",
+        "scope": "Full corresponding publisher/manuscript comparison; all manuscript text retained."
+      },
+      "sourcePresentationEvidence": {
+        "status": "pending-publication",
+        "checkpoint": "archived-publisher-verification-148.json",
+        "notes": "Verified primary URL and archived replay ready for next source-link release; no public link change claimed."
       }
     },
     {

@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-12-13T07:41:31.763321+00:00",
+  "indexCheckpoint": "publisher-source-discovery-091.json",
+  "startIndex": 49,
+  "requestedMaximum": 6,
+  "results": [
+    {
+      "index": 49,
+      "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/2024/117514/",
+      "archiveTimestamp": "20240521071707",
+      "archivedUrl": "https://web.archive.org/web/20240521071707id_/https://sangbad.net.bd/opinion/post-editorial/2024/117514/",
+      "requestedAt": "2026-12-13T07:41:26.850401+00:00",
+      "status": 200,
+      "bytes": 113581,
+      "htmlSha256": "52f9c2d96b47b055f866fd4f9cafdb9096afa666205affbc0b7a896bf05882ec",
+      "headings": [
+        "উপ-সম্পাদকীয়",
+        "কমিশন কিংবা ভিজিটে জমি রেজিস্ট্রির আইনি বিধান ও প্রাসঙ্গিকতা",
+        "শীর্ষ সংবাদ",
+        "অনন্য স্থাপত্যশৈলীর এমসি কলেজের ঐতিহ্য সংরক্ষণ",
+        "তারুণ্যের শক্তিকে কাজে লাগাতে হবে",
+        "ফের চোখ রাঙাচ্ছে ডেঙ্গু : আতঙ্ক নয়, প্রয়োজন জনসচেতনতা",
+        "রবীন্দ্রনাথ ও গ্রীষ্মের তন্দ্রাচ্ছন্ন স্বপ্ন-দুপুর",
+        "লোকসভা নির্বাচন : কী হচ্ছে, কী হবে",
+        "জমির বায়না দলিল কার্যকর কিংবা বাতিলের আইনি প্রক্রিয়া",
+        "জনসেবায় পেশাদারিত্ব",
+        "খাদ্য কেবল নিরাপদ হলেই হবে না, পুষ্টিকরও হতে হবে",
+        "উচ্চশিক্ষাতেও আদিবাসীদের জন্য সুযোগ সৃষ্টি করতে হবে"
+      ],
+      "authorCandidates": [
+        "সিরাজ প্রামাণিক",
+        "সিরাজ প্রামাণিক"
+      ],
+      "bylineParagraphs": [],
+      "scope": "Header extraction only; not full-text identity or date verification."
+    },
+    {
+      "index": 50,
+      "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/2024/117550/",
+      "archiveTimestamp": "20240526193245",
+      "archivedUrl": "https://web.archive.org/web/20240526193245id_/https://sangbad.net.bd/opinion/post-editorial/2024/117550/",
+      "requestedAt": "2026-12-13T07:41:30.518679+00:00",
+      "error": "HTTP Error 429: Too Many Requests",
+      "status": 429
+    }
+  ],
+  "limitations": [
+    "Header extraction only; no independent catalog identity/date promotion.",
+    "HTTP429 stops immediately without retry."
+  ]
+}

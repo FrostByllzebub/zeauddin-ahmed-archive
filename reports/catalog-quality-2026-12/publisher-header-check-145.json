@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-13T07:44:13.082669+00:00",
+  "indexCheckpoint": "publisher-source-discovery-091.json",
+  "startIndex": 93,
+  "requestedMaximum": 1,
+  "results": [
+    {
+      "index": 93,
+      "originalUrl": "https://sangbad.net.bd/opinion/post-editorial/2024/119242/",
+      "archiveTimestamp": "20240618003803",
+      "archivedUrl": "https://web.archive.org/web/20240618003803id_/https://sangbad.net.bd/opinion/post-editorial/2024/119242/",
+      "requestedAt": "2026-12-13T07:44:09.655397+00:00",
+      "status": 200,
+      "bytes": 137028,
+      "htmlSha256": "6533c298d697856ad5f19bd494ade157756d61039ef753386c756238e6dabf94",
+      "headings": [
+        "উপ-সম্পাদকীয়",
+        "খেলার চেয়ে ‘ধুলা’ বেশি",
+        "শীর্ষ সংবাদ",
+        "দূর হোক মনের পশুত্ব",
+        "মনের পশুত্বের প্রতীকী ত্যাগের আরেক নাম কোরবানি",
+        "ঈদে সুস্থ খাদ্যাভ্যাস",
+        "এমআইটি : প্রযুক্তির সৃষ্টি রহস্যের খোঁজ",
+        "কবিগুরুর বাণী ‘প্রমাণিত মিথ্যা’",
+        "কিশোর গ্যাং কালচার বন্ধ হবে কিভাবে",
+        "কানিহাটি সিরিজ এবং পঞ্চব্রীহি নিয়ে আরও কিছু কথা",
+        "কলকাতায় হিজাব বিতর্ক",
+        "বাংলাদেশ ব্যাংকে সাংবাদিকদের প্রবেশ নিয়ে বিতর্ক"
+      ],
+      "authorCandidates": [
+        "জিয়াউদ্দীন আহমেদ",
+        "জিয়াউদ্দীন আহমেদ"
+      ],
+      "bylineParagraphs": [
+        "জিয়াউদ্দীন আহমেদ",
+        "জিয়াউদ্দীন আহমেদ"
+      ],
+      "scope": "Header extraction only; not full-text identity or date verification."
+    }
+  ],
+  "limitations": [
+    "Header extraction only; no independent catalog identity/date promotion.",
+    "HTTP429 stops immediately without retry."
+  ]
+}
