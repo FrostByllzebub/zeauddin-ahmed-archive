@@ -1,0 +1,58 @@
+{
+  "verifiedAt": "2026-12-20T09:02:45.210Z",
+  "queries": [
+    {
+      "q": "এক ওষুধ কোম্পানীর এমডি’র বড় ভাই",
+      "year": "2020",
+      "expectedSlug": "2020-05-10-gnsbasther-kit",
+      "matched": true
+    },
+    {
+      "q": "এতগুলো বিপত্তি",
+      "year": "2020",
+      "expectedSlug": "2020-04-26-maolana-ansarir-janaja",
+      "matched": true
+    },
+    {
+      "q": "কীর্তিমান ব্যক্তির",
+      "year": "2020",
+      "expectedSlug": "2020-04-26-maolana-ansarir-janaja",
+      "matched": true
+    },
+    {
+      "q": "সোলেইমানিকে হত্যার মাধ্যমে",
+      "year": "2020",
+      "expectedSlug": "2020-01-12-smr-bishard-soleimani",
+      "matched": true
+    },
+    {
+      "q": "অনেক ইসলামি ধর্মতত্ত্ববিদের",
+      "year": "2019",
+      "expectedSlug": "2019-12-22-angg-prtyngg-sngyojne-dhrm",
+      "matched": true
+    },
+    {
+      "q": "প্রয়োজনাতিরিক্ত পণ্য ক্রয় এবং মজুদ করে থাকে",
+      "year": "2019",
+      "expectedSlug": "2019-11-24-piyajer-jhanj",
+      "matched": true
+    },
+    {
+      "q": "সতেজ হয়ে ওঠে",
+      "year": "2019",
+      "expectedSlug": "2019-05-19-koutuk-abhineta-anis-bhai",
+      "matched": true
+    },
+    {
+      "q": "ঈর্ষণীয় জনপ্রিয়তা",
+      "year": "2019",
+      "expectedSlug": "2019-05-19-koutuk-abhineta-anis-bhai",
+      "matched": true
+    }
+  ],
+  "duplicateCleanup": {
+    "slug": "2020-02-16-jngner-opr-astha-nei",
+    "retainedOccurrences": 1,
+    "paragraphs": 8
+  }
+}

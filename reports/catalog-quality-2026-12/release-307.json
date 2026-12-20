@@ -1,0 +1,72 @@
+{
+  "version": 307,
+  "verifiedAt": "2026-12-20T09:03:17.069964+00:00",
+  "sourceCommit": "348ddf927c757c208ddb8b90e70b127a8218537e",
+  "githubCommit": "d8d8ebe66decc623197ccd415b13fcd1fdcc2b8e",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_c3a62a383bd48191a673a3145c4dc82b",
+  "deployment": {
+    "id": "appgdep_6b27999bbef081919ee5518ee2ab89e2",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_c3a62a383bd48191a673a3145c4dc82b",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-20T09:02:33.735293+00:00"
+  },
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_0000000019f881f5998008cd1e81347c",
+    "content_hash": "sha256:76454eebbaf25f808011dea7c3e20788746f9899da1b90a7e0b9bdcc6df0c805",
+    "size_bytes": 178237440,
+    "file_count": 1345
+  },
+  "ci": {
+    "run": 50604792541,
+    "status": "success",
+    "tests": 108
+  },
+  "wordingEvidence": "owner-wording-decisions-310.json",
+  "exactCatalogValidation": "owner-wording-validation-310.json",
+  "liveBodiesEvidence": "live-source-links-310.json",
+  "liveSearchAndDuplicateEvidence": "live-owner-wording-310.json",
+  "liveSmoke": "503article routes/images,security headers,search,feed and private endpoint denial passed",
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 485,
+    "corrected": 434,
+    "reviewedParagraphs": 5012,
+    "remaining": 18,
+    "tracks": {
+      "identity": {
+        "verified": 228,
+        "remaining": 275
+      },
+      "datesAndProvenance": {
+        "verified": 213,
+        "remaining": 290
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "scope": "Eight approved wording edits and one expressly approved duplicate-paragraph removal across seven articles. Full continuation and frozen source retained. Pharmaceutical-company clarity and uncertain record name are recommendations only. Full audit remains incomplete."
+}
