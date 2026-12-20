@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-20T08:09:35.505140+00:00",
+  "decisions": [
+    {
+      "issueId": "305.2",
+      "slug": "2021-04-11-hefajt-snggitanggn-grnthagar-ebng-agun",
+      "ownerInstruction": "Use মুফাসসিরগণের in both places; update website and GitHub.",
+      "change": {
+        "field": "body.0.paragraphs.8",
+        "before": "তাফসিরগণের",
+        "after": "মুফাসসিরগণের",
+        "occurrences": 2,
+        "reason": "Owner explicitly approved মুফাসসিরগণের in both places in current turn; owner-wording-decisions-309.json."
+      }
+    }
+  ],
+  "articlesChanged": 1,
+  "issuesResolved": 1,
+  "notes": "Owner explicitly approved মুফাসসিরগণের in both places after research308. Two occurrences in one paragraph only; no other wording or metadata changed."
+}

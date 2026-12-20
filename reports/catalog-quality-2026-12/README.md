@@ -257,3 +257,7 @@ Owner explicitly approved অ্যাসপায়ারিং মেম্ব�
 ## Owner wording checkpoint308
 
 Applied ten owner-approved body-span corrections across nine columns, including দেশে and the confirmed family name গোলাপ রোজ বেগম টেমু. Eight prior complete paragraph reviews finalized; article305remains pending commentator-term choice305.2. Research recommends মুফাসসিরগণের; original unchanged pending owner selection. Proofreading477/503;26articles await31wording decisions. Identity/date tracks remain independently incomplete. See owner-wording-decisions-308.json.
+
+## Owner wording checkpoint309
+
+Owner explicitly approved মুফাসসিরগণের in both places in হেফাজত, সঙ্গীতাঙ্গন, গ্রন্থাগার এবং আগুন. Two occurrences in one paragraph; no other text or metadata changes. Prior complete review finalized. Proofreading478/503;25articles await30wording decisions. Next10questions retain exact contexts in owner-question-batch-309.json. See owner-wording-decisions-309.json.
