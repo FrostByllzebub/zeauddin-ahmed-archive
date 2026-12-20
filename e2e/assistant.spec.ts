@@ -13,6 +13,8 @@ test('Bengali assistant opens at bottom right, returns genuine article citations
   expect((await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze()).violations).toEqual([]);
   await page.getByRole('button',{name:'আলাপ মুছুন',exact:true}).click();await expect(dialog.locator('.assistant-turn')).toHaveCount(0);
   await page.keyboard.press('Escape');await expect(dialog).not.toBeVisible();await expect(launcher).toBeFocused();
+  await page.evaluate(()=>window.scrollTo(0,document.documentElement.scrollHeight));
+  expect(await page.locator('.site-footer a').last().evaluate(a=>{const b=a.getBoundingClientRect();return a.contains(document.elementFromPoint(b.x+b.width/2,b.y+b.height/2));}),'Chat launcher must not cover footer links').toBe(true);
 });
 test('assistant handles connection failure and prevents sending contact details',async({page})=>{
   await page.goto('/');await page.getByRole('button',{name:'লেখা সহায়ক',exact:true}).click();
