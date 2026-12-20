@@ -13,11 +13,11 @@ function excerpt(article: (typeof articles)[number]) {
 
 export default function Home() {
   const recentArticles = [...articles].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.title.localeCompare(b.title, "bn")).slice(0, 3);
-  return <main className="site-shell home-page">
+  return <div className="site-shell home-page">
     <header className="site-header">
       <SiteBrand />
       <nav aria-label="প্রধান নেভিগেশন">{nav.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}</nav>
-    </header><span id="main-content" tabIndex={-1} />
+    </header><main id="main-content" tabIndex={-1}>
     <section className="home-hero" aria-labelledby="home-title">
       <h1 id="home-title">জিয়াউদ্দীন আহমেদের<span>কলাম ও প্রবন্ধ</span></h1>
       <div className="home-discovery">
@@ -39,6 +39,6 @@ export default function Home() {
       </article>)}</div>
     </section>
     <section className="home-starting" aria-labelledby="starting-title"><h2 id="starting-title">পড়া শুরু করতে পারেন</h2><div className="home-recent-grid">{startingSlugs.map(slug=>articles.find(a=>a.slug===slug)).filter(a=>a!==undefined).map(a=><article className="home-recent-item" key={a.slug}><h3><Link href={`/articles/${a.slug}`}>{a.title}</Link></h3><p className="home-article-meta">{a.publication} · {a.publishedDateLabel}</p></article>)}</div></section>
-    <footer className="site-footer"><span>জিয়ার দৃষ্টিতে</span><span>© ২০২৬ · <Link href="/policies">নীতি ও যোগাযোগ</Link></span></footer>
-  </main>;
+    </main><footer className="site-footer"><span>জিয়ার দৃষ্টিতে</span><span>© ২০২৬ · <Link href="/policies">নীতি ও যোগাযোগ</Link></span></footer>
+  </div>;
 }

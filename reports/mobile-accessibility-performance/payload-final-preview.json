@@ -1,0 +1,95 @@
+{
+  "checkedAt": "2026-12-20T14:44:16.884Z",
+  "origin": "http://127.0.0.1:5173",
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "htmlBytes": 36246,
+      "gzipHtmlBytes": 7676,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 33
+    },
+    {
+      "route": "/archive",
+      "status": 200,
+      "htmlBytes": 25576,
+      "gzipHtmlBytes": 6703,
+      "archiveRows": 16,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 16
+    },
+    {
+      "route": "/memories",
+      "status": 200,
+      "htmlBytes": 32867,
+      "gzipHtmlBytes": 7964,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 5
+    },
+    {
+      "route": "/policies",
+      "status": 200,
+      "htmlBytes": 53961,
+      "gzipHtmlBytes": 9656,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 6
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "htmlBytes": 20667,
+      "gzipHtmlBytes": 5141,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 5
+    },
+    {
+      "route": "/articles/2026-12-13-shotto-bola-kintu-baron",
+      "status": 200,
+      "htmlBytes": 79612,
+      "gzipHtmlBytes": 15702,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        },
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 20
+    }
+  ],
+  "scope": "HTML response and deterministic gzip-size measurement, not network-transfer or Core Web Vitals certification. Timings are single unthrottled observations and not a benchmark."
+}

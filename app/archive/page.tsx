@@ -18,6 +18,7 @@ import type { SearchRecord, SearchShard } from "../../lib/archive-search";
 const allPublicationsLabel = "সব প্রকাশনা";
 const allYearsLabel = "সব বছর";
 const bengaliDigits = "০১২৩৪৫৬৭৮৯";
+const metadataBySlug = new Map<string,(typeof archiveMetadata)[number]>(archiveMetadata.map(article=>[article.slug,article]));
 function displayYear(year: string) {
   return year.replace(/\d/g, (digit) => bengaliDigits[Number(digit)]);
 }
@@ -32,6 +33,7 @@ function highlight(text: string, query: string) {
 
 export default function ArchivePage() {
   const [visibleCount,setVisibleCount] = useState(16);
+  const nextResultFocus = useRef<number | null>(null);
   const [excerpts,setExcerpts] = useState<Record<string,string>>({});
   const [topic,setTopic] = useState("");
   const [savedOnly,setSavedOnly] = useState(false);
@@ -108,7 +110,7 @@ export default function ArchivePage() {
       activeFilter.publication === allPublicationsLabel ? "" : activeFilter.publication,
       activeFilter.year === allYearsLabel ? "" : activeFilter.year)
       .map((record, index) => {
-        const article = archiveMetadata.find((candidate) => candidate.slug === record.slug);
+        const article = metadataBySlug.get(record.slug);
         return article ? { record, article, index } : null;
       })
       .filter((item): item is { record: SearchRecord; article: (typeof archiveMetadata)[number]; index: number } => item !== null
@@ -123,6 +125,11 @@ export default function ArchivePage() {
   }, [activeFilter, loadedYears, query, searchRecords, savedOnly, savedSlugs, topic]);
 
   useEffect(()=>{setVisibleCount(16);setExcerpts({});},[query,activeFilter,topic,savedOnly]);
+  useEffect(()=>{
+    if(nextResultFocus.current===null)return;
+    document.querySelectorAll<HTMLElement>('.archive-article-link')[nextResultFocus.current]?.focus();
+    nextResultFocus.current=null;
+  },[visibleCount]);
   const excerptSlugs=query.trim()?filteredArticles.slice(0,visibleCount).map(a=>a.article.slug).join(","):"";
   useEffect(()=>{
     if(!excerptSlugs || !query.trim())return;
@@ -151,12 +158,12 @@ export default function ArchivePage() {
   const resultLabel = loadingSearch ? "লেখাগুলো খোঁজা হচ্ছে" : hasFilters ? `এই খোঁজে ${filteredArticles.length.toLocaleString("bn-BD")} লেখা` : `সূচি · ${archiveMetadata.length.toLocaleString("bn-BD")} লেখা`;
   const queryActive = Boolean(query.trim());
 
-  return <main className="site-shell">
+  return <div className="site-shell">
     <header className="site-header">
       <SiteBrand />
       <nav aria-label="প্রধান নেভিগেশন"><Link href="/archive">আর্কাইভ</Link><Link href="/memories">স্মৃতির খাতা</Link><Link href="/about">পরিচিতি</Link></nav>
       <Link className="header-action" href="/">হোম <span>↗</span></Link>
-    </header><span id="main-content" tabIndex={-1} />
+    </header><main id="main-content" tabIndex={-1}>
     <section className="page-wrap">
       <div className="page-heading archive-heading"><p className="eyebrow">{resultLabel}</p><h1><em>প্রকাশিত লেখার আর্কাইভ</em></h1></div>
       <div className="archive-toolbar" data-ready={urlReady} role="search" aria-label="আর্কাইভ অনুসন্ধান">
@@ -173,10 +180,10 @@ export default function ArchivePage() {
       {topic && <p className="topic-description">এই বিষয়ে নির্বাচিত লেখা। সম্পূর্ণ সংগ্রহের জন্য সব বিষয় দেখুন।</p>}
       <label className="saved-filter"><input type="checkbox" checked={savedOnly} onChange={e=>setSavedOnly(e.target.checked)} /> শুধু সংরক্ষিত লেখা</label>
       <div className="sr-only" role="status" aria-live="polite">{loadingSearch ? "লেখাগুলো খোঁজা হচ্ছে" : resultLabel}</div>
-      {indexError ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">!</div><div><p className="eyebrow">সাময়িক সমস্যা</p><h2>সার্চ প্রস্তুত করা যাচ্ছে না</h2><p>পৃষ্ঠাটি পুনরায় লোড করে আবার চেষ্টা করুন।</p></div></div> : filteredArticles.length === 0 ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">০</div><div><p className="eyebrow">{loadingSearch ? "খোঁজা হচ্ছে" : "ফলাফল নেই"}</p><h2>{loadingSearch ? "লেখাগুলোতে শব্দটি খোঁজা হচ্ছে" : "এই খোঁজের সঙ্গে কোনো লেখা মেলেনি"}</h2><p>{loadingSearch ? "এক মুহূর্ত অপেক্ষা করুন।" : "অন্য শব্দ বা ফিল্টার দিয়ে আবার চেষ্টা করুন।"}</p></div></div> : <div className="archive-results">{filteredArticles.slice(0,queryActive?visibleCount:filteredArticles.length).map(({ article, record }) => <article className="content-card" key={article.slug}><h2><Link className="archive-article-link" href={`/articles/${article.slug}`}>{queryActive ? highlight(record.title, query) : article.title}</Link></h2>{queryActive && (excerpts[article.slug] || record.excerpt) && <p className="search-excerpt">{highlight(excerpts[article.slug] || record.excerpt, query)}</p>}<div className="article-meta"><time dateTime={exactPublicationDate(article)}>{article.publishedDateLabel}</time></div></article>)}</div>}
-      {queryActive && filteredArticles.length>visibleCount && <button className="archive-reset" type="button" onClick={()=>setVisibleCount(n=>n+16)}>আরও ফলাফল দেখুন</button>}
+      {indexError ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">!</div><div><p className="eyebrow">সাময়িক সমস্যা</p><h2>সার্চ প্রস্তুত করা যাচ্ছে না</h2><p>পৃষ্ঠাটি পুনরায় লোড করে আবার চেষ্টা করুন।</p></div></div> : filteredArticles.length === 0 ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">০</div><div><p className="eyebrow">{loadingSearch ? "খোঁজা হচ্ছে" : "ফলাফল নেই"}</p><h2>{loadingSearch ? "লেখাগুলোতে শব্দটি খোঁজা হচ্ছে" : "এই খোঁজের সঙ্গে কোনো লেখা মেলেনি"}</h2><p>{loadingSearch ? "এক মুহূর্ত অপেক্ষা করুন।" : "অন্য শব্দ বা ফিল্টার দিয়ে আবার চেষ্টা করুন।"}</p></div></div> : <div className="archive-results" id="archive-results" aria-busy={loadingSearch}>{filteredArticles.slice(0,visibleCount).map(({ article, record }) => <article className="content-card" key={article.slug}><h2><Link className="archive-article-link" href={`/articles/${article.slug}`}>{queryActive ? highlight(record.title, query) : article.title}</Link></h2>{queryActive && (excerpts[article.slug] || record.excerpt) && <p className="search-excerpt">{highlight(excerpts[article.slug] || record.excerpt, query)}</p>}<div className="article-meta"><time dateTime={exactPublicationDate(article)}>{article.publishedDateLabel}</time></div></article>)}</div>}
+      {filteredArticles.length>visibleCount && <button className="archive-reset" type="button" aria-controls="archive-results" onClick={()=>{nextResultFocus.current=visibleCount;setVisibleCount(n=>n+16);}}>{queryActive?"আরও ফলাফল দেখুন":"আরও লেখা দেখুন"}</button>}
       <details className="archive-date-note"><summary>প্রকাশের তারিখ সম্পর্কে</summary><PublicationDateNotice /></details>
     </section>
-    <footer className="site-footer"><span>জিয়ার দৃষ্টিতে</span><span><Link href="/policies">কপিরাইট ও যোগাযোগ</Link></span></footer>
-  </main>;
+    </main><footer className="site-footer"><span>জিয়ার দৃষ্টিতে</span><span><Link href="/policies">কপিরাইট ও যোগাযোগ</Link></span></footer>
+  </div>;
 }

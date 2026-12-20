@@ -12,7 +12,7 @@ const sections = [
 ] as const;
 export default function PoliciesPage() {
   return (
-    <main className="site-shell policies-page">
+    <div className="site-shell policies-page">
       <header className="site-header">
         <SiteBrand />
         <nav aria-label="প্রধান নেভিগেশন">
@@ -23,7 +23,7 @@ export default function PoliciesPage() {
         <Link className="header-action" href="/">
           হোম ↗
         </Link>
-      </header><span id="main-content" tabIndex={-1} />
+      </header><main id="main-content" tabIndex={-1}>
       <div className="policy-document">
         <header className="policy-heading">
           <h1>সম্পাদনা ও গোপনীয়তার নীতি</h1>
@@ -179,10 +179,10 @@ export default function PoliciesPage() {
           </p>
         </section>
       </div>
-      <footer className="site-footer">
+      </main><footer className="site-footer">
         <span>জিয়ার দৃষ্টিতে</span>
         <Link href="/archive">আর্কাইভে ফিরুন →</Link>
       </footer>
-    </main>
+    </div>
   );
 }

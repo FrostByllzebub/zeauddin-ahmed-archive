@@ -1,0 +1,95 @@
+{
+  "checkedAt": "2026-12-20T14:39:23.256Z",
+  "origin": "http://127.0.0.1:5173",
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "htmlBytes": 36246,
+      "gzipHtmlBytes": 7673,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 43
+    },
+    {
+      "route": "/archive",
+      "status": 200,
+      "htmlBytes": 25576,
+      "gzipHtmlBytes": 6697,
+      "archiveRows": 16,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 22
+    },
+    {
+      "route": "/memories",
+      "status": 200,
+      "htmlBytes": 32867,
+      "gzipHtmlBytes": 7958,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 15
+    },
+    {
+      "route": "/policies",
+      "status": 200,
+      "htmlBytes": 53961,
+      "gzipHtmlBytes": 9651,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 16
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "htmlBytes": 20667,
+      "gzipHtmlBytes": 5133,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 14
+    },
+    {
+      "route": "/articles/2026-12-13-shotto-bola-kintu-baron",
+      "status": 200,
+      "htmlBytes": 79612,
+      "gzipHtmlBytes": 15696,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        },
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 19
+    }
+  ],
+  "scope": "HTML response and deterministic gzip-size measurement, not network-transfer or Core Web Vitals certification. Timings are single unthrottled observations and not a benchmark."
+}

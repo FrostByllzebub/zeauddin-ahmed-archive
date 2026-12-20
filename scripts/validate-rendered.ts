@@ -19,6 +19,11 @@ for (const { route, title } of routes) {
   const file = path.join(directory, route === '/' ? 'index.html' : route.slice(1) + '.html');
   assert(fs.existsSync(file), `Missing built route: ${route}`);
   const html = fs.readFileSync(file, 'utf8');
+  const mainTags=[...html.matchAll(/<main\b[^>]*>/g)];
+  assert.equal(mainTags.length,1,`Exactly one main landmark required: ${route}`);
+  assert(/id="main-content"/.test(mainTags[0][0])&&/tabindex="-1"/.test(mainTags[0][0]),`Skip link must target the focusable main landmark: ${route}`);
+  assert(html.indexOf('<header class="site-header"')<html.indexOf(mainTags[0][0]),`Header must precede main: ${route}`);
+  assert(html.indexOf('</main>')<html.indexOf('<footer class="site-footer"'),`Footer must follow main: ${route}`);
   assert(!/href=["'](?:https:\/\/zeauddinahmed\.com)?\/publications(?:["'?#/])/.test(html), `Retired publications link returned: ${route}`);
   if (route === '/archive' || route === '/policies') {
     assert(html.includes(publicationDateNotice), `Publication date notice missing: ${route}`);

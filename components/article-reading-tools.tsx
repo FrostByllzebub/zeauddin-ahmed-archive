@@ -23,19 +23,22 @@ export default function ArticleReadingTools({ title }: ArticleReadingToolsProps)
     let previous=0;
     const update = () => {
       const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-      setProgress(scrollable > 0 ? Math.min(100, Math.max(0, (window.scrollY / scrollable) * 100)) : 100);
+      setProgress(scrollable > 0 ? Math.round(Math.min(100, Math.max(0, (window.scrollY / scrollable) * 100))) : 100);
       setShowTop(window.scrollY > 520);
       if (body && window.scrollY >= body.offsetTop && Date.now()-previous > 1200) {
         previous=Date.now(); const fraction=Math.max(0,Math.min(1,(window.scrollY-body.offsetTop)/Math.max(1,body.offsetHeight-window.innerHeight)));
         writeReaderState({...readReaderState(),last:{slug,title,progress:fraction}});
       }
     };
+    let frame=0;
+    const schedule=()=>{if(!frame)frame=requestAnimationFrame(()=>{frame=0;update();});};
     update();
-    window.addEventListener("scroll", update, { passive: true });
-    window.addEventListener("resize", update);
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule);
     return () => {
-      window.removeEventListener("scroll", update);
-      window.removeEventListener("resize", update);
+      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", schedule);
+      cancelAnimationFrame(frame);
     };
   }, [title]);
 
@@ -79,6 +82,6 @@ export default function ArticleReadingTools({ title }: ArticleReadingToolsProps)
       <button type="button" onClick={() => void shareArticle()}>শেয়ার</button>
     </div>
     <p className="sr-only" role="status" aria-live="polite">{message}</p>
-    {showTop && <button className="back-to-top" type="button" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} aria-label="পাতার ওপরে ফিরে যান">ওপরে ↑</button>}
+    {showTop && <button className="back-to-top" type="button" onClick={() => { document.getElementById('main-content')?.focus({preventScroll:true}); window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth' }); }} aria-label="পাতার ওপরে ফিরে যান">ওপরে ↑</button>}
   </>;
 }

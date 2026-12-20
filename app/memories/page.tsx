@@ -5,7 +5,7 @@ import { MemoryCollection } from "../../components/memory-collection";
 import { MemoryManagement } from "../../components/memory-management";
 export default function MemoriesPage() {
   return (
-    <main className="site-shell memories-page">
+    <div className="site-shell memories-page">
       <header className="site-header">
         <SiteBrand />
         <nav aria-label="প্রধান নেভিগেশন">
@@ -18,7 +18,7 @@ export default function MemoriesPage() {
         <Link className="header-action" href="/">
           হোম ↗
         </Link>
-      </header><span id="main-content" tabIndex={-1} />
+      </header><main id="main-content" tabIndex={-1}>
       <section className="memories-hero" aria-labelledby="memories-title">
         <div>
           <h1 id="memories-title">
@@ -52,13 +52,13 @@ export default function MemoriesPage() {
         </div>
       </section>
       <MemoryManagement />
-      <footer className="site-footer">
+      </main><footer className="site-footer">
         <span>জিয়ার দৃষ্টিতে</span>
         <span>
           <Link href="/policies">গোপনীয়তা ও নীতি</Link> ·{" "}
           <Link href="/admin">সম্পাদকীয় কর্মক্ষেত্র</Link>
         </span>
       </footer>
-    </main>
+    </div>
   );
 }

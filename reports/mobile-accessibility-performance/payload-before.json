@@ -1,0 +1,95 @@
+{
+  "checkedAt": "2026-12-20T14:34:30.728Z",
+  "origin": "https://zeauddinahmed.com",
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "htmlBytes": 37348,
+      "gzipHtmlBytes": 8183,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 536
+    },
+    {
+      "route": "/archive",
+      "status": 200,
+      "htmlBytes": 184692,
+      "gzipHtmlBytes": 32531,
+      "archiveRows": 503,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 63
+    },
+    {
+      "route": "/memories",
+      "status": 200,
+      "htmlBytes": 33969,
+      "gzipHtmlBytes": 8464,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 41
+    },
+    {
+      "route": "/policies",
+      "status": 200,
+      "htmlBytes": 55065,
+      "gzipHtmlBytes": 10164,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 83
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "htmlBytes": 21771,
+      "gzipHtmlBytes": 5636,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 48
+    },
+    {
+      "route": "/articles/2026-12-13-shotto-bola-kintu-baron",
+      "status": 200,
+      "htmlBytes": 80714,
+      "gzipHtmlBytes": 16241,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        },
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 45
+    }
+  ],
+  "scope": "HTML response and deterministic gzip-size measurement, not network-transfer or Core Web Vitals certification. Timings are single unthrottled observations and not a benchmark."
+}
