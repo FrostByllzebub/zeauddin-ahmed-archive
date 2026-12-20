@@ -1,0 +1,73 @@
+{
+  "version": 309,
+  "verifiedAt": "2026-12-20T12:13:01.972266+00:00",
+  "sourceCommit": "7407bab9aca5056f0285327df2fee26f42fd230e",
+  "githubCommit": "ab5ecbcff00af2f1cd09af7df8616e37a6022276",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_e8ac0f7cd2f08191ab40dcec758d510d",
+  "deployment": {
+    "id": "appgdep_6b27c6010fd081918d64c9304c43382c",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_e8ac0f7cd2f08191ab40dcec758d510d",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-20T12:11:57.649833+00:00"
+  },
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000166481f5a79a545930273ae9",
+    "content_hash": "sha256:fc26f9895ce0c1b457df5ec040e66d654442c27edfc4e7718da21a8712ab500f",
+    "size_bytes": 178247680,
+    "file_count": 1345
+  },
+  "ci": {
+    "run": 50623120474,
+    "status": "success",
+    "tests": 108
+  },
+  "wordingEvidence": "owner-wording-decisions-313.json",
+  "readableChangeRecord": "owner-wording-decisions-313.md",
+  "liveBodiesEvidence": "live-source-links-313.json",
+  "liveSearchEvidence": "live-owner-wording-313.json",
+  "liveSmoke": "503article routes/images,security headers,search,feed and private endpoint denial passed",
+  "nextQuestions": "owner-question-batch-313.json",
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 494,
+    "corrected": 443,
+    "reviewedParagraphs": 5150,
+    "remaining": 9,
+    "tracks": {
+      "identity": {
+        "verified": 228,
+        "remaining": 275
+      },
+      "datesAndProvenance": {
+        "verified": 213,
+        "remaining": 290
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "scope": "All10questions from batch312expressly approved and applied across eight columns. Exact before/after, owner approval and prior full review retained. All503catalog articles equal expected snapshot; metadata unchanged. Full audit remains incomplete."
+}
