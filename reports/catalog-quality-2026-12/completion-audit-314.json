@@ -1,0 +1,79 @@
+{
+  "auditedAt": "2026-12-20T13:12:28.013075+00:00",
+  "fullAuditComplete": false,
+  "immutableBaselineSha256": "062972a492ac4aa6f2b71369968bd096cbc460641975646371d6b6a65372c2b1",
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 503,
+    "corrected": 452,
+    "reviewedParagraphs": 5315,
+    "remaining": 0,
+    "tracks": {
+      "identity": {
+        "verified": 228,
+        "remaining": 275
+      },
+      "datesAndProvenance": {
+        "verified": 213,
+        "remaining": 290
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "remaining": {
+    "articles": 503,
+    "identityPending": 275,
+    "datePending": 290,
+    "wordingArticles": 0,
+    "wordingDecisions": 0,
+    "provenanceDecisions": 20,
+    "ownerQuestionContextsVerified": 0,
+    "sourceCapturesPending": 0,
+    "capturedCatalogArticles": 194,
+    "primarySourcesUnavailable": 34,
+    "articlesWithoutPrimaryUrl": 276
+  },
+  "completed": [
+    "Durable baseline and ledger",
+    "All 503 spelling/punctuation reviews; 5315 paragraphs; all owner wording questions resolved",
+    "Bengali search regression checks, variants and filters within tested scope",
+    "All 503 live article bodies match approved catalog",
+    "Fresh technical SEO census:503 pages,zero failures,zero sitemap omissions",
+    "108 tests and GitHub CI passed; live routes/images/search/feed/security checks passed"
+  ],
+  "remainingWork": [
+    "Verify publication identity for 275 entries",
+    "Verify online dates/provenance for 290 entries; these overlap identity entries",
+    "Resolve 20 specific provenance questions in owner-provenance-decision-packet-314.md",
+    "Obtain attributable publisher pages, dated originals/scans or author records:276 entries lack a primary URL and34 known primary pages do not show the article",
+    "Run final completeness validator without weakening criteria once evidence resolves outstanding entries"
+  ],
+  "limits": [
+    "Review completion is not a guarantee of error-free prose; owner-confirmed original forms remain preserved",
+    "Technical SEO checks do not certify Google indexing, Google-selected canonicals or field Core Web Vitals",
+    "Source-gap and pending-track counts overlap and must not be added together"
+  ],
+  "evidence": [
+    "owner-wording-decisions-314.json",
+    "owner-wording-decisions-314.md",
+    "owner-provenance-decision-packet-314.md",
+    "live-source-links-314.json",
+    "live-owner-wording-314.json",
+    "live-final-proofreading-seo-314.json"
+  ],
+  "release": "release-310.json"
+}

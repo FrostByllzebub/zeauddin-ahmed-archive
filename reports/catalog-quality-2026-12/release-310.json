@@ -1,0 +1,74 @@
+{
+  "version": 310,
+  "verifiedAt": "2026-12-20T13:12:28.013075+00:00",
+  "sourceCommit": "463f070df2c5b84c155aa9fb15c4d905ec327752",
+  "githubCommit": "6e0afaa203c18ecc232dc503cc671f87cdfe3dd6",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_52b6256feabc8191921f23730e80ae7f",
+  "deployment": {
+    "id": "appgdep_6b27d3e19c00819187ce00be7ae93b21",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_52b6256feabc8191921f23730e80ae7f",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-20T13:11:11.188547+00:00"
+  },
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_0000000044dc81f5b0cdea5eec20123d",
+    "content_hash": "sha256:434766a4b7cd010de3f036ce7c537cad042e5181b6f569f9b935d14109efd68c",
+    "size_bytes": 178237440,
+    "file_count": 1345
+  },
+  "ci": {
+    "run": 50629054590,
+    "status": "success",
+    "tests": 108
+  },
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 503,
+    "corrected": 452,
+    "reviewedParagraphs": 5315,
+    "remaining": 0,
+    "tracks": {
+      "identity": {
+        "verified": 228,
+        "remaining": 275
+      },
+      "datesAndProvenance": {
+        "verified": 213,
+        "remaining": 290
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "wordingEvidence": "owner-wording-decisions-314.json",
+  "readableChangeRecord": "owner-wording-decisions-314.md",
+  "completionAudit": "completion-audit-314.json",
+  "liveBodiesEvidence": "live-source-links-314.json",
+  "liveSearchEvidence": "live-owner-wording-314.json",
+  "liveSeoEvidence": "live-final-proofreading-seo-314.json",
+  "liveSmoke": "503 routes/images,headers,search,feed,private-endpoint denial passed",
+  "catalogRevision": "4761eabf1fbb2a2bf2ee57c66eb6f63eb8b1a700bc7b8c4de8e7eba576698d5b"
+}
