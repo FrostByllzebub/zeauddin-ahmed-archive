@@ -30,12 +30,14 @@ test('unconfigured/disabled AI uses useful honest search without reading private
 });
 test('AI request stays bounded and server-only; generated links and invalid citations are refused',async t=>{
   const {env}=fixture(t);let calls=0;
-  const provider:typeof fetch=async(input:any,options:any)=>{calls++;assert.equal(String(input),`https://api.cloudflare.com/client/v4/accounts/${'a'.repeat(32)}/ai/v1/chat/completions`);assert.equal(options.redirect,'error');assert.equal(options.headers.Authorization,'Bearer synthetic-provider-key');
-    assert(!options.body.includes(env.MEMORY_PRIVACY_KEY!));assert(new TextEncoder().encode(options.body).length<=assistantLimits.inputBytes);const payload=JSON.parse(options.body);assert.equal(payload.model,assistantModel);assert.equal(payload.max_completion_tokens,384);assert.equal(payload.store,false);assert(!payload.tools);return success();};
+  const provider:typeof fetch=async(input:any,options:any)=>{calls++;assert.equal(String(input),`https://api.cloudflare.com/client/v4/accounts/${'a'.repeat(32)}/ai/v1/chat/completions`);assert.equal(options.redirect,'manual');assert.equal(options.headers.Authorization,'Bearer synthetic-provider-key');
+    assert(!options.body.includes(env.MEMORY_PRIVACY_KEY!));assert(new TextEncoder().encode(options.body).length<=assistantLimits.inputBytes);const payload=JSON.parse(options.body);assert.equal(payload.model,assistantModel);assert.equal(payload.max_completion_tokens,384);assert.deepEqual(payload.chat_template_kwargs,{enable_thinking:false});assert.equal(payload.store,false);assert(!payload.tools);return success();};
   const r=await handleArchiveAssistant(request(),env,provider,now),body=await r.json();assert(isAssistantReply(body));assert.equal(body.mode,'ai');assert.equal(calls,1);assert.equal(r.headers.get('Cache-Control'),'private, no-store');
   const sources=retrieveSources('ব্যাংকিং').sources;
   for(const answer of ['লেখায় এটি বলা হয়েছে। [99]','এটি বলা হয়েছে https://evil.example [1]','<script>alert(1)</script> এই লেখা [1]','কোনো উদ্ধৃতি ছাড়া উত্তর।'])assert.equal(validatedAnswer({answer},sources),null);
   assert(containsContact('আমার ইমেইল test@example.org'));assert(containsContact('ফোন +৮৮০১৭১২৩৪৫৬৭৮'));assert(!containsContact('২০২৩ সালের লেখা'));
+  let redirects=0;const redirected=await (await handleArchiveAssistant(request('ব্যাংকিং','192.0.2.99'),env,async()=>{redirects++;return new Response(null,{status:302,headers:{Location:'https://example.invalid/collect'}});},now)).json() as any;
+  assert.equal(redirected.mode,'search');assert.equal(redirects,1,'A provider redirect must never cause a second dispatch');
 });
 test('atomic daily reservations cap simultaneous provider attempts at 50 and store no questions or IPs',async t=>{
   const {env,sql}=fixture(t);let calls=0;const provider:typeof fetch=async()=>{calls++;return success();};
