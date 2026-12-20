@@ -56117,7 +56117,7 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -56166,7 +56166,7 @@
         },
         {
           "field": "body.0.paragraphs.11",
-          "sha256": "cc2abb5382377f640e7c2275ea9ad8e9e6f56423d5cabae5ce3d6c48a39822ca"
+          "sha256": "a9a190d522d837f03b2eb0c817b0fb689c8ecb2ed8fc4dce0b5c2d7cbaf4db0a"
         },
         {
           "field": "body.0.paragraphs.12",
@@ -56177,10 +56177,16 @@
           "sha256": "3bbcec940649afe2184121794473a4ee2f45ab69a256b4a059d14d78ed7ff3e0"
         }
       ],
-      "changes": [],
-      "unresolved": [
-        "Paragraph11 তহবিল সংগ্রহ করা তার একটি উদ্যোগই যথেষ্ট: owner asked whether সংগ্রহ করতে intended; original retained, completecount excluded."
+      "changes": [
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "তহবিল সংগ্রহ করা তার",
+          "after": "তহবিল সংগ্রহ করতে তার",
+          "occurrences": 1,
+          "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
+        }
       ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -56236,6 +56242,68 @@
         "ids": [
           "P423.1"
         ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "423.1",
+            "recordedIssue": "Paragraph11 তহবিল সংগ্রহ করা তার একটি উদ্যোগই যথেষ্ট: owner asked whether সংগ্রহ করতে intended; original retained, completecount excluded.",
+            "description": "Paragraph11 তহবিল সংগ্রহ করা তার একটি উদ্যোগই যথেষ্ট: owner asked whether সংগ্রহ করতে intended; original retained, completecount excluded.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.11",
+                "text": "একাত্তরে জর্জ হ্যারিসনের মতো একটি বিনোদনমূলক অনুষ্ঠানের মাধ্যমে রোহিঙ্গা শরণার্থীদের জন্য তহবিল সংগ্রহ করা তার একটি উদ্যোগই যথেষ্ট। তিনি ব্যক্তিগত তহবিল থেকে কোটি কোটি টাকা পৃথিবীর নিগৃহীত মানব ও এতিমদের কল্যাণে দান করেছেন। তিনি কম্বোডিয়া, ইথিওপিয়া ও ভিয়েতনামের এতিমখানা থেকে দত্তক নিয়েছেন তিন শিশুকে। মিডিয়া জগতে অ্যাঞ্জেলিনা জোলির উপস্থিতির গুরুত্ব বোঝার জন্য সামান্য একটি উদাহরণই যথেষ্ট; জোলির প্রথম কন্যা জন্ম নেয়ার সংবাদ ও তার প্রথম ছবিটি প্রচারের জন্য জোলি ও তার স্বামী পিট উত্তর আমেরিকা স্বত্বের জন্য পিপল ম্যাগাজিনের কাছে ৪১ লাখ মার্কিন ডলার এবং বিশ্বব্যাপী স্বত্বের জন্য ব্রিটিশ ম্যাগাজিন হ্যালোর কাছ থেকে প্রায় ৩৫ লাখ মার্কিন ডলারে বিক্রি করেন। পুরো অর্থ তারা একটি দাতব্য প্রতিষ্ঠানে দান করে দেন। পরে জন্ম নেয়া তার যমজ সন্তানের প্রথম ছবিটি উক্ত দুটি ম্যাগাজিনের নিকট ১ কোটি ৪০ লাখ মার্কিন ডলারে বিক্রি করে প্রাপ্ত অর্থ দাতব্য সংগঠন জোলি-পিট ফাউন্ডেশনে দান করে দেন। রোহিঙ্গা শরণার্থীদের নিয়ে সামাজিক যোগাযোগ মাধ্যমে দেওয়া তার স্ট্যাটাস ইতোমধ্যে লাখ লাখ লোক দেখে রোহিঙ্গাদের প্রতি সমবেদনা ও মায়ানমার সরকারের বিরুদ্ধে নিন্দা জানিয়েছে। গত বছর জাতিসংঘের শিশু তহবিলের শুভেচ্ছাদূত হিসেবে রোহিঙ্গা শরণার্থী শিবির পরিদর্শন করেন মুম্বাইয়ের অভিনেত্রী, সাবেক বিশ্বসুন্দরী প্রিয়াঙ্কা চোপড়া। বিশ্বনন্দিত এমন তারকাদের আগমনে রোহিঙ্গা ইস্যুটি আরও বেশি করে বিশ্ববাসীর মনোযোগ আকর্ষণ করবে বলে আমাদের বিশ্বাস। মায়ানমারকে রোহিঙ্গাদের নাগরিকত্ব প্রদানসহ নিজ ভূমিতে ফেরত নেয়ার ব্যাপারে বিভিন্ন প্রক্রিয়ায় আন্তর্জাতিক পর্যায়ে শক্ত চাপ সৃষ্টি করা জরুরি।",
+                "sha256": "cc2abb5382377f640e7c2275ea9ad8e9e6f56423d5cabae5ce3d6c48a39822ca"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-313.json",
+          "resolvedAt": "2026-12-20T12:06:55.460788+00:00",
+          "decisions": [
+            {
+              "issueId": "423.1",
+              "slug": "2019-01-01-shrnarthi-shibire-ayanjelina-joli",
+              "ownerInstruction": "Yes, apply all 10 corrections, keep a record of the changes, update the website and GitHub, then ask the next10questions.",
+              "change": {
+                "field": "body.0.paragraphs.11",
+                "before": "তহবিল সংগ্রহ করা তার",
+                "after": "তহবিল সংগ্রহ করতে তার",
+                "occurrences": 1,
+                "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-20T12:06:55.460788+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "ec8c4cf5d520d87d5475fe25261be747a7d4bb0420f46235346493f4edc2d2b4",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-12T13:17:07.913100+00:00",
+          "recordedAt": "2026-12-12T13:17:08.082361+00:00",
+          "paragraphsRead": 14,
+          "titleAndCaptionReviewed": true,
+          "titleSha256": "ec8c4cf5d520d87d5475fe25261be747a7d4bb0420f46235346493f4edc2d2b4",
+          "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+          "headings": [
+            {
+              "section": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "notes": "Full14 paragraphs/title/caption/empty heading actually read in three bounded outputs. No clear narrow spelling edits; ambiguous infinitive constructionp11ownerquestion remains. Preserve all historical religious/legal/demographic/criminal/economic allegations, figures/dates/publicnames and quotes, dictionaryattested খারি and old মায়ানমার/কাহিনী/সতেরশ, all intake/bio/email. Do not factualreplace জনপথ with জনপদ or change identity/technicalclaims/quantities. No current financial/legal guidance or claimadjudication. Separateprovenance: manuscript17February2019vs catalogyearonlyplaceholder, primaryURL absent; exacttitle/byline query no attributable matching primary, independent primaryidentity/date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-313.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -56367,7 +56435,7 @@
       "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -56376,7 +56444,7 @@
         },
         {
           "field": "body.0.paragraphs.1",
-          "sha256": "556fed322125b4ea93e4311626936bd38e92ebab5edc679cb829b2dd98ba8be2"
+          "sha256": "c5c01056391c739944c1d25a8862e195f0c33c4ac49cba4ece8904293447cfe4"
         },
         {
           "field": "body.0.paragraphs.2",
@@ -56392,7 +56460,7 @@
         },
         {
           "field": "body.0.paragraphs.5",
-          "sha256": "8f1f61a750aaa44c9ebb0971fff0d759fd43a01ac6ee4f7e2202ba09480f0e13"
+          "sha256": "fb3b5e7e10c975de9a428cbfc5c6935d52bd3c6b25d61877b68e4222c3a1716c"
         },
         {
           "field": "body.0.paragraphs.6",
@@ -56410,12 +56478,23 @@
           "after": "তাদের জীবনাচার গড়ে ওঠে।",
           "occurrences": 1,
           "reason": "Correct finite ওঠে only; preserve all names, quotes and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "সংখ্যাগরিষ্ঠতা লাভে সমর্থকেরাই",
+          "after": "সংখ্যাগরিষ্ঠতা লাভে সমর্থরাই",
+          "occurrences": 1,
+          "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "অস্ত্র কিনে যুক্তরাষ্ট্রের",
+          "after": "অস্ত্র কেনা যায়। যুক্তরাষ্ট্রের",
+          "occurrences": 1,
+          "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
         }
       ],
-      "unresolved": [
-        "Paragraph1 সংখ্যাগরিষ্ঠতা লাভে সমর্থকেরাই: owner asked whether সমর্থরাই intended; original retained.",
-        "Paragraph5 broken transition অস্ত্র কিনে যুক্তরাষ্ট্রের...: git62e7b86 introduced factualrewrite and dangling phrase; owner asked whether অস্ত্র কেনা যায়। যুক্তরাষ্ট্রের... intended, no unapproved restore/rewrite."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -56479,6 +56558,99 @@
           "425.1",
           "425.2"
         ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "425.1",
+            "recordedIssue": "Paragraph1 সংখ্যাগরিষ্ঠতা লাভে সমর্থকেরাই: owner asked whether সমর্থরাই intended; original retained.",
+            "description": "Paragraph1 সংখ্যাগরিষ্ঠতা লাভে সমর্থকেরাই: owner asked whether সমর্থরাই intended; original retained.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.1",
+                "text": "গণতন্ত্রের শর্ত মোতাবেক নির্বাচনে সংখ্যাগরিষ্ঠতা লাভে সমর্থকেরাই সরকার গঠন করে থাকে। সিম্পল মেজরিটি অর্থাৎ অর্ধেকের চেয়ে এক ভোট বা একজন প্রতিনিধি বেশি হলেই সংখ্যাগরিষ্ঠতায় সরকার গঠন সম্ভব হয়। এক্ষেত্রে জনগণের মোট ভোটের আধিক্যের বিষয়টি বিবেচনায় নেয়া হয় না। কোন নির্বাচনে পাঁচজন প্রার্থীর মধ্যে পরাজিত চারজন প্রার্থীর প্রাপ্ত মোট ভোট বিজয়ী প্রার্থীর চেয়ে অনেক বেশি হলেও বিজয়ী প্রার্থী গণতান্ত্রিক নির্বাচনে সকলের প্রতিনিধিত্ব করার সুযোগ পেয়ে যায়। একটি নির্বাচনী এলাকায় তিন লাখ ভোটারের মধ্যে একজন প্রার্থী ষাট বা সত্তর হাজার ভোট পেয়ে শুধু সর্বোচ্চ ভোট পাওয়ার কারণে ওই এলাকার নির্বাচিত জনপ্রতিনিধি হওয়ার সুযোগ পেয়ে যান। তবে শুধু নির্বাচিত প্রতিনিধির সমন্বয়ে গঠিত সরকারই গণতান্ত্রিক সরকার নয়। হিটলার, মুসোলিনিরাও নির্বাচিত জনপ্রতিনিধি ছিলেন; কিন্তু তাদের সরকারকে গণতান্ত্রিক সরকার বলা হয় না। তাই গণতান্ত্রিক সরকার হতে হলে নির্বাচনের পরও সরকার ও বিরোধী দলকে গণতান্ত্রিক আচরণ করতে হয়। আবার রাজনীতির বর্তমান জটিল মারপ্যাঁচে নির্বাচিত সরকারও কখনও কখনও বিশ্বের স্বীকৃতি পায় না। তাই ব্রাদারহুড নির্বাচনে জয়লাভ করেও বেশি দিন মিসরের ক্ষমতায় থাকতে পারেনি, হামাস নির্বাচনে জয়লাভ করে ফিলিস্তিনি কর্তৃপক্ষের সরকার গঠন করলেও, পরে ফিলিস্তিনের সর্বত্র শাসনক্ষমতা প্রতিষ্ঠা করতে পারেনি। অথচ ভোটবিহীন রাজতন্ত্র, স্বৈরতন্ত্র, সামরিকতন্ত্র বিশ্বের মোড়লদের সমর্থনে নিশ্চিন্তে অনেক দেশে বহাল-তবিয়তে বিরাজ করছে।",
+                "sha256": "556fed322125b4ea93e4311626936bd38e92ebab5edc679cb829b2dd98ba8be2"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-313.json",
+          "resolvedAt": "2026-12-20T12:06:55.460788+00:00",
+          "decisions": [
+            {
+              "issueId": "425.1",
+              "slug": "2018-12-30-gonotantrik-nirbachon",
+              "ownerInstruction": "Yes, apply all 10 corrections, keep a record of the changes, update the website and GitHub, then ask the next10questions.",
+              "change": {
+                "field": "body.0.paragraphs.1",
+                "before": "সংখ্যাগরিষ্ঠতা লাভে সমর্থকেরাই",
+                "after": "সংখ্যাগরিষ্ঠতা লাভে সমর্থরাই",
+                "occurrences": 1,
+                "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
+              }
+            }
+          ]
+        },
+        {
+          "issue": {
+            "id": "425.2",
+            "recordedIssue": "Paragraph5 broken transition অস্ত্র কিনে যুক্তরাষ্ট্রের...: git62e7b86 introduced factualrewrite and dangling phrase; owner asked whether অস্ত্র কেনা যায়। যুক্তরাষ্ট্রের... intended, no unapproved restore/rewrite.",
+            "description": "Paragraph5 broken transition অস্ত্র কিনে যুক্তরাষ্ট্রের...: git62e7b86 introduced factualrewrite and dangling phrase; owner asked whether অস্ত্র কেনা যায়। যুক্তরাষ্ট্রের... intended, no unapproved restore/rewrite.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.5",
+                "text": "মার্কিন যুক্তরাষ্ট্রে নির্বাচনকালীন রাজনৈতিক দলগুলো ঘোষণা দিয়ে চাঁদা তোলে। যে প্রার্থী যত বেশি টাকা আদায় করতে পারে সেই প্রার্থীর সক্ষমতা তত বেশি। বড় বড় ব্যবসায়ীরা নির্বাচনে চাঁদা দিয়ে নিজের সমর্থিত দল বা প্রার্থীকে জেতানোর সর্বাত্মক চেষ্টা করে। সবাই জানে এ চাঁদা তাদের ব্যবসায়িক বিনিয়োগ। এরা সরকারের সিদ্ধান্তে প্রভাব খাটাতে পারে। আমেরিকায় ইহুদি গ্রুপ প্রার্থীর হার-জিতের প্রধান নিয়ামক। সব প্রার্থীই তাই নির্বাচনের আগে-পরে ইসরাইলের পক্ষে কথা বলে থাকে। অন্যান্য পেশা-গোষ্ঠীও অনুরূপভাবে সরকারের কোন কোন সিদ্ধান্তে প্রবল প্রভাব বিস্তার করে থাকে। আমেরিকায় প্রতি বছর অস্ত্রধারীর গুলি ছোড়ার খামখেয়ালিপনায় অসংখ্য লোক, ছাত্রছাত্রী অকাতরে প্রাণ হারায়। আমেরিকায় আলু-পটোলের মতো অস্ত্র কিনে যুক্তরাষ্ট্রের সংবিধানের দ্বিতীয় সংশোধনী অস্ত্র রাখার অধিকার স্বীকার করে; তবে অস্ত্র কেনা ও রাখার ওপর ফেডারেল ও অঙ্গরাজ্য আইনে বিধিনিষেধ রয়েছে। এ সুযোগে অস্ত্র ব্যবসায়ীরা মিলিয়ন মিলিয়ন ডলারের ব্যবসা করার সুযোগ পায়। মার্কিন সরকারের ওপরে সর্বোচ্চ মাত্রায় প্রভাব বিস্তারে সক্ষম লবিগুলির একটি হচ্ছে এ অস্ত্র ব্যবসায়ী।",
+                "sha256": "8f1f61a750aaa44c9ebb0971fff0d759fd43a01ac6ee4f7e2202ba09480f0e13"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-313.json",
+          "resolvedAt": "2026-12-20T12:06:55.460788+00:00",
+          "decisions": [
+            {
+              "issueId": "425.2",
+              "slug": "2018-12-30-gonotantrik-nirbachon",
+              "ownerInstruction": "Yes, apply all 10 corrections, keep a record of the changes, update the website and GitHub, then ask the next10questions.",
+              "change": {
+                "field": "body.0.paragraphs.5",
+                "before": "অস্ত্র কিনে যুক্তরাষ্ট্রের",
+                "after": "অস্ত্র কেনা যায়। যুক্তরাষ্ট্রের",
+                "occurrences": 1,
+                "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-20T12:06:55.460788+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "48b32b653f6c26ab79d5b4bda24faf131af68c9f4bacb3c37c38d0fddf341a5f",
+        "captionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-12T13:19:39.530090+00:00",
+          "recordedAt": "2026-12-12T13:25:02.439764+00:00",
+          "paragraphsRead": 8,
+          "titleAndCaptionReviewed": true,
+          "titleSha256": "48b32b653f6c26ab79d5b4bda24faf131af68c9f4bacb3c37c38d0fddf341a5f",
+          "captionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "headings": [
+            {
+              "section": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "notes": "Full8 paragraphs/title/empty caption/empty heading actually read in two bounded outputs during242build. One future finite correction ওঠে. Two unclear constructions require separate investigation/owner questions, now asked; retain unchanged and exclude completecount. Preserve owner-confirmed শুকুজ্জা, all historical political/legal/criminal/financial assertions, statistics/dates/names, directquotes and title; do not fact-correct প্রেসিডেন্ট আল গোর or other identifiers/claims. Keep all paragraphstructure and covercaptionempty. Original printSangbadURL webopen returned internal inaccessible result, no fresh primaryidentity/date proof; DirectHTTP result saved source-check425; original primaryidentity/date not freshly verified. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-313.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -58111,7 +58283,7 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -58176,7 +58348,7 @@
         },
         {
           "field": "body.0.paragraphs.15",
-          "sha256": "3ac9611beab791e14144bb7c12ac5442f1ece3c2e7fb89392ba73bdcd3d7bc12"
+          "sha256": "27b626364db6fb7d83212a974fc6f9899aad60ff772062a0f6c1b14ea29e2a62"
         },
         {
           "field": "body.0.paragraphs.16",
@@ -58231,11 +58403,16 @@
           "after": "কিছুদিনের মধ্যে গতানুগতিক",
           "occurrences": 1,
           "reason": "Correct typographic case suffix only; preserve actor identities, claims and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.15",
+          "before": "বড় ভাইদের অবাধ চলাফেরা শিশু-কিশোরদের",
+          "after": "বড় ভাইদের অবাধ চলাফেরা দেখে শিশু-কিশোরদের",
+          "occurrences": 1,
+          "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
         }
       ],
-      "unresolved": [
-        "Paragraph15 অপরাধ করার পর বড় ভাইদের অবাধ চলাফেরা শিশু-কিশোরদের অপরাধোত্তর শাস্তির ভীতি থাকে না: owner asked whether missing দেখে after চলাফেরা; original preserved."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -58267,6 +58444,68 @@
         "issueIds": [
           "439.1"
         ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "439.1",
+            "recordedIssue": "Paragraph15 অপরাধ করার পর বড় ভাইদের অবাধ চলাফেরা শিশু-কিশোরদের অপরাধোত্তর শাস্তির ভীতি থাকে না: owner asked whether missing দেখে after চলাফেরা; original preserved.",
+            "description": "Paragraph15 অপরাধ করার পর বড় ভাইদের অবাধ চলাফেরা শিশু-কিশোরদের অপরাধোত্তর শাস্তির ভীতি থাকে না: owner asked whether missing দেখে after চলাফেরা; original preserved.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.15",
+                "text": "ঢাকা শহরে পাড়ায় পাড়ায় এই কম বয়সী কিশোরেরাই নির্ভীক চিত্তে সব অঘটন ঘটাচ্ছে। পরিবার বা সমাজের অবহেলা এদের মারমুখী হতে সহায়তা করে থাকে। অপরাধ করার পর বড় ভাইদের অবাধ চলাফেরা শিশু-কিশোরদের অপরাধোত্তর শাস্তির ভীতি থাকে না এবং সন্ত্রাস করে ইনডেমনিটি পাওয়ার অহংবোধের প্রথম বহিঃপ্রকাশ ঘটিয়ে থাকে কোন দুর্বলের ওপর নির্যাতন করে। পাড়ার কিশোর মাস্তানদের এই নিষ্ঠুর আক্রোশগুলো ঘটতে ঘটতে সবার কাছে এক সময় স্বাভাবিক বলে মনে হতে থাকে। নিম্নবিত্তের শিশুরা বেশিরভাগ সময় রাস্তায় সময় কাটায় বলে মাস্তানদের সঙ্গে মেশার সুযোগ পায়। এই শিশুগুলোর মাস্তানির প্রথম ছবক হয় রাস্তার নিরীহ কুকুর-বিড়ালের প্রতি নিষ্ঠুর আচরণের মধ্য দিয়ে। রাস্তায় কুকুর দেখলেই এরা তাদের লক্ষ্য করে ঢিল মারে অথবা লাঠি দিয়ে বাড়ি মারে। খেলাচ্ছলে এই এনিমেল এবিউজ তাদের এক সময় হিংস্র করে তোলে।",
+                "sha256": "3ac9611beab791e14144bb7c12ac5442f1ece3c2e7fb89392ba73bdcd3d7bc12"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-313.json",
+          "resolvedAt": "2026-12-20T12:06:55.460788+00:00",
+          "decisions": [
+            {
+              "issueId": "439.1",
+              "slug": "2018-09-16-kishor-mastan",
+              "ownerInstruction": "Yes, apply all 10 corrections, keep a record of the changes, update the website and GitHub, then ask the next10questions.",
+              "change": {
+                "field": "body.0.paragraphs.15",
+                "before": "বড় ভাইদের অবাধ চলাফেরা শিশু-কিশোরদের",
+                "after": "বড় ভাইদের অবাধ চলাফেরা দেখে শিশু-কিশোরদের",
+                "occurrences": 1,
+                "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-20T12:06:55.460788+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "2b561025a0228d4524efe5d9d96511bf47e9ab5e2b20ec0172967ecdcf8fa991",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-12T13:48:00.421237+00:00",
+          "recordedAt": "2026-12-12T13:48:00.606703+00:00",
+          "paragraphsRead": 22,
+          "titleAndCaptionReviewed": true,
+          "titleSha256": "2b561025a0228d4524efe5d9d96511bf47e9ab5e2b20ec0172967ecdcf8fa991",
+          "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+          "headings": [
+            {
+              "section": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "notes": "Actually read all22 stored paragraphs/title/caption/emptyheading in three bounded outputs. Four narrow case-suffix corrections. Paragraph15 missing connector potentially দেখে asked owner, completecount excluded. Preserve direct quoted dialect খুনিগো/কইরা, duplicated gangnames and আবার, historical policing/criminal/armedconflict allegations, minor testimony and facts/figures. Keep সংগঠিতসন্ত্রাস as potentially organizedterror rather than assume সংঘটিত; old variantsঘুপচি/কারো/গ্রেফতার and exact emailidentifier eauddinahmed not guessed repair. OriginalURL/authorNote absent; fresh exacttitle/byline query unrelated, primaryverification pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-313.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -59195,7 +59434,7 @@
       "identity": "verified",
       "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -59244,7 +59483,7 @@
         },
         {
           "field": "body.0.paragraphs.11",
-          "sha256": "4260485873a98de6599920403a2040e12b76f8bca2d2334739437943561fca06"
+          "sha256": "fce1bb2a69d5ba5baf6ceeab1920af598665df82a135563dcf5ee5a57fad6d23"
         },
         {
           "field": "body.0.paragraphs.12",
@@ -59252,7 +59491,7 @@
         },
         {
           "field": "body.0.paragraphs.13",
-          "sha256": "f060caa5042132102d3e6270a6ff2483aa2c0efb4bacb44bf6a3a01cbf285937"
+          "sha256": "3f688bfc06c21dc5d78378ad38aedd8beefa5e79eea8ac59d4cd946d6185f868"
         },
         {
           "field": "body.0.paragraphs.14",
@@ -59284,12 +59523,23 @@
           "after": "হয়ে জাতে ওঠার মতো",
           "occurrences": 1,
           "reason": "Correct finite/infinitive vowel or malformed compound spelling only; preserve statements, figures and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.11",
+          "before": "নাগরিকদের মতো, ক্ষোভ",
+          "after": "নাগরিকদের মত, ক্ষোভ",
+          "occurrences": 1,
+          "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
+        },
+        {
+          "field": "body.0.paragraphs.13",
+          "before": "আর্থিক দীনতা কেটে উঠার আশায়",
+          "after": "আর্থিক দীনতা কাটিয়ে ওঠার আশায়",
+          "occurrences": 1,
+          "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
         }
       ],
-      "unresolved": [
-        "Paragraph11 নাগরিকদের মতো, ক্ষোভ, দুঃখ প্রকাশের: asked owner whether মত (opinion) intended; original preserved.",
-        "Paragraph13 আর্থিক দীনতা কেটে উঠার আশায়: asked owner whether কাটিয়ে ওঠার intended; original preserved."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -59362,6 +59612,99 @@
         "referenceBackupHashesVerified": true,
         "pdfPagesVisuallyInspected": 8,
         "allSourceParagraphsVerified": 14
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "446.1",
+            "recordedIssue": "Paragraph11 নাগরিকদের মতো, ক্ষোভ, দুঃখ প্রকাশের: asked owner whether মত (opinion) intended; original preserved.",
+            "description": "Paragraph11 নাগরিকদের মতো, ক্ষোভ, দুঃখ প্রকাশের: asked owner whether মত (opinion) intended; original preserved.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.11",
+                "text": "রাষ্ট্রীয় ব্যবস্থা বা সরকারের ধরন যেমনই হোক না কেন পত্রিকাবিহীন রাষ্ট্র এখন আর নেই। তবে সরকারভেদে পত্রিকায় লেখার স্বাধীনতা ভিন্নতর হয়ে থাকে। পশ্চিমের দেশগুলোতে লেখা ও বলার স্বাধীনতা অফুরন্ত। শুধু বলা বা লেখা নয়, স্বাধীনতা উপভোগের মাত্রাও ভিন্নতর। আমাদের দেশে বিশ্বকাপ ফুটবলে অনেকে তার প্রিয় দেশের পতাকা বাড়ির ছাদে টাঙিয়ে আনন্দ পেয়ে থাকে; অন্য দেশের পতাকা নিয়ে এ প্রীতি কঠোর হস্তে দমন করার প্রচেষ্টা প্রধানমন্ত্রী শেখ হাসিনার হস্তক্ষেপে বন্ধ হয়েছিল। অথচ আমেরিকায় একজন নাগরিকের বিরুদ্ধে তার দেশের একটি পতাকা ছিঁড়ে ফেলার অপরাধে মামলা হলে আদালত রায়ে বলেছিল যে, কোন ব্যক্তি সংক্ষুব্ধ হয়ে নিজের অধিকারভুক্ত পতাকা ছিঁড়তে পারবে, পোড়াতে পারবে, কিন্তু অন্যের অধিকারভুক্ত পতাকার ওপর কোন ক্ষোভ প্রকাশ করা যাবে না। নাগরিকদের মতো, ক্ষোভ, দুঃখ প্রকাশের এমন স্বাধীনতা পৃথিবীর খুব কম দেশেই দেখা যায়। আমাদের দেশে সংসদ কার্যকর না থাকলে অথবা বিরোধী দলের ভূমিকা যুৎসই না হলে সংবাদপত্র বিরোধী দলের ভূমিকা পালন করে থাকে। সংবাদপত্র শুধু বিরোধী দলের ভূমিকা পালন করে না, বিরোধী দলের সমালোচনাও করে। সমাজের দুর্বল শ্রেণির লোকগুলো অন্যত্র নির্যাতন-নিপীড়নের প্রতিকার না পেয়ে অনেক সময় কর্তৃপক্ষের দৃষ্টি আকর্ষণের প্রত্যাশায় ছুটে আসে প্রেসক্লাব বা পত্রিকা অফিসে। তাই সংবাদপত্রকে লড়াই করতে হয় নানাবিধ শক্তিধরের সঙ্গে।",
+                "sha256": "4260485873a98de6599920403a2040e12b76f8bca2d2334739437943561fca06"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-313.json",
+          "resolvedAt": "2026-12-20T12:06:55.460788+00:00",
+          "decisions": [
+            {
+              "issueId": "446.1",
+              "slug": "2018-07-29-sngbad-er-bys-bchhr",
+              "ownerInstruction": "Yes, apply all 10 corrections, keep a record of the changes, update the website and GitHub, then ask the next10questions.",
+              "change": {
+                "field": "body.0.paragraphs.11",
+                "before": "নাগরিকদের মতো, ক্ষোভ",
+                "after": "নাগরিকদের মত, ক্ষোভ",
+                "occurrences": 1,
+                "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
+              }
+            }
+          ]
+        },
+        {
+          "issue": {
+            "id": "446.2",
+            "recordedIssue": "Paragraph13 আর্থিক দীনতা কেটে উঠার আশায়: asked owner whether কাটিয়ে ওঠার intended; original preserved.",
+            "description": "Paragraph13 আর্থিক দীনতা কেটে উঠার আশায়: asked owner whether কাটিয়ে ওঠার intended; original preserved.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.13",
+                "text": "অর্থনীতিবিদ অমর্ত্য সেনের মতে যেখানে সংবাদপত্রের স্বাধীনতা রয়েছে, সেখানে দুর্ভিক্ষে মানুষ মারা যায় কম। সংবাদপত্রের মাধ্যমে প্রতিকার পাওয়ার এমন প্রত্যাশার মাঝে কোন কোন সংবাদপত্রের অপসাংবাদিকতা এবং কিছু সাংবাদিকের পুলিশি আচরণে সংবাদপত্র ও সাংবাদিকদের বিশ্বস্ততা নষ্ট করে দেয়। শক্তিশালী গণমাধ্যমটির অপব্যবহার করে পাকিস্তান আমল থেকে পরিবেশিত উসকানিমূলক খবর সাম্প্রদায়িক দাঙ্গা সৃষ্টির ক্ষেত্রে সহায়ক ভূমিকা পালন করেছে। সংবাদপত্রের কাটতি বাড়াতে অনেক সময় পত্রিকাগুলো জেনেশুনে অপসাংবাদিকতাকে প্রশ্রয় দিয়ে থাকে; অনেক সময় আবার আর্থিক দীনতা কেটে উঠার আশায় সাংবাদিকেরা ভুয়া ও সম্মানবিনাশী খবর পরিবেশনের হুমকি দিয়ে থাকে। পত্রিকা প্রকাশে এমনতর নানা প্রতিবন্ধকতার মধ্যেও আজ পর্যন্ত ‘সংবাদ’ ইচ্ছাকৃতভাবে অন্যায় করেনি, অন্যায়ের সঙ্গে আপসও করেনি। তাই ‘সংবাদ’ তার কর্ম দিয়ে জনগণের মাঝে বেঁচে থাকুক, এই প্রত্যাশা করছি।",
+                "sha256": "f060caa5042132102d3e6270a6ff2483aa2c0efb4bacb44bf6a3a01cbf285937"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-313.json",
+          "resolvedAt": "2026-12-20T12:06:55.460788+00:00",
+          "decisions": [
+            {
+              "issueId": "446.2",
+              "slug": "2018-07-29-sngbad-er-bys-bchhr",
+              "ownerInstruction": "Yes, apply all 10 corrections, keep a record of the changes, update the website and GitHub, then ask the next10questions.",
+              "change": {
+                "field": "body.0.paragraphs.13",
+                "before": "আর্থিক দীনতা কেটে উঠার আশায়",
+                "after": "আর্থিক দীনতা কাটিয়ে ওঠার আশায়",
+                "occurrences": 1,
+                "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-20T12:06:55.460788+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0ca525c72b3d5609d6d2ad3d02301864feb091bade4e7a43c8650ce2c5a6c0a4",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-12T13:59:02.131252+00:00",
+          "recordedAt": "2026-12-12T13:59:02.317290+00:00",
+          "paragraphsRead": 16,
+          "titleAndCaptionReviewed": true,
+          "titleSha256": "0ca525c72b3d5609d6d2ad3d02301864feb091bade4e7a43c8650ce2c5a6c0a4",
+          "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+          "headings": [
+            {
+              "section": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "notes": "Actually read all16 paragraphs/title/caption/emptyheading in three bounded outputs. Three narrow vowel/compound corrections নাভিশ্বাসওঠে/সত্যাসত্য/ওঠার. Two wording ambiguities asked owner, wholeparagraphs11/13 retained and fullcompletioncount excluded. Preserve all historical press-history/legal/political/economic statements and counts, quotedcomments/names/title67vsentry68 and dates unaltered. Oldহেনস্থা/লিখা/যুৎসই variants; all intake/bio/email retained. Source absent, fresh titlefragment/bylinequery unrelated;28JulyFacebookshare/29Julycaption not independent primary onlinedate. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-313.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -59650,7 +59993,7 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -59675,7 +60018,7 @@
         },
         {
           "field": "body.0.paragraphs.5",
-          "sha256": "90c3c9b945883469dc2a23a83c013df20ae07c295d04decbb535417912bdd775"
+          "sha256": "fbe4787d1cdad9c48d81e32445b210ea175dd2220c691957e48b55e637ef8107"
         },
         {
           "field": "body.0.paragraphs.6",
@@ -59714,10 +60057,16 @@
           "sha256": "3bbcec940649afe2184121794473a4ee2f45ab69a256b4a059d14d78ed7ff3e0"
         }
       ],
-      "changes": [],
-      "unresolved": [
-        "Paragraph5 মনোনয়ন সময় পাওয়ার প্রত্যাশী: asked owner whether সময় accidentally inserted and should be omitted; original preserved."
+      "changes": [
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "মনোনয়ন সময় পাওয়ার প্রত্যাশী",
+          "after": "মনোনয়ন পাওয়ার প্রত্যাশী",
+          "occurrences": 1,
+          "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
+        }
       ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -59749,6 +60098,68 @@
         "issueIds": [
           "449.1"
         ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "449.1",
+            "recordedIssue": "Paragraph5 মনোনয়ন সময় পাওয়ার প্রত্যাশী: asked owner whether সময় accidentally inserted and should be omitted; original preserved.",
+            "description": "Paragraph5 মনোনয়ন সময় পাওয়ার প্রত্যাশী: asked owner whether সময় accidentally inserted and should be omitted; original preserved.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.5",
+                "text": "জাহাঙ্গীর আলম একজন সফল ব্যবসায়ী। তবে জাহাঙ্গীর আলম অন্যান্য ধনী ব্যবসায়ীর মতো রাজনৈতিক দলের কেন্দ্রের সঙ্গে যোগাযোগ করে মনোনয়ন নিয়ে উড়ে এসে জুড়ে প্রার্থী হননি। তিনি ছাত্রজীবন থেকেই রাজনীতির সঙ্গে ঘনিষ্ঠভাবে সংশ্লিষ্ট। চান্দনা উচ্চ বিদ্যালয় শাখা ছাত্রলীগের সভাপতি হিসেবে তার রাজনীতির শুরু। ভাওয়াল বদরে আলম সরকারি কলেজ শাখা ছাত্রলীগের নির্বাচিত সাধারণ সম্পাদক, বাংলাদেশ ছাত্রলীগ গাজীপুর জেলা শাখার সহ-সভাপতি, বাংলাদেশ ছাত্রলীগ কেন্দ্রীয় কার্যনির্বাহী সংসদের সদস্য, বাংলাদেশ ছাত্রলীগ কেন্দ্রীয় কার্যনির্বাহী সংসদের সহ-সম্পাদক ও বাংলাদেশ ছাত্রলীগ কেন্দ্রীয় কার্যনির্বাহী সংসদের সহ-সভাপতি হিসেবে দায়িত্ব পালন করেছেন। তিনি পর পর তিন বার ভাওয়াল বদরে আলম সরকারি কলেজ ছাত্র সংসদের ভিপি ছিলেন। মোহাম্মদ জাহাঙ্গীর আলম গাজীপুর সদর ও টঙ্গী উপজেলা ভাইস চেয়ারম্যান পদে বিপুল ভোটের ব্যবধানে নির্বাচিত হন। পরে ভারপ্রাপ্ত চেয়ারম্যানের দায়িত্বও পালন করেন। ২০১৩ সালের নির্বাচনেও জাহাঙ্গীর আলম মেয়র পদের জন্য মনোনয়ন সময় পাওয়ার প্রত্যাশী ছিলেন, মনোনয়ন না পাওয়াতে অনেক যুবককে কান্নাকাটি করতে দেখেছি। পরবর্তী সময় তিনি গাজীপুর মহানগর আওয়ামী লীগের সাধারণ সম্পাদক হন।",
+                "sha256": "90c3c9b945883469dc2a23a83c013df20ae07c295d04decbb535417912bdd775"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-313.json",
+          "resolvedAt": "2026-12-20T12:06:55.460788+00:00",
+          "decisions": [
+            {
+              "issueId": "449.1",
+              "slug": "2018-07-08-ekjn-smart-krmodyogi-meyr",
+              "ownerInstruction": "Yes, apply all 10 corrections, keep a record of the changes, update the website and GitHub, then ask the next10questions.",
+              "change": {
+                "field": "body.0.paragraphs.5",
+                "before": "মনোনয়ন সময় পাওয়ার প্রত্যাশী",
+                "after": "মনোনয়ন পাওয়ার প্রত্যাশী",
+                "occurrences": 1,
+                "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-20T12:06:55.460788+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "37ef48d394f3a37b55ac622b15cf3ed3dd95ea5f9b4cd5480bdc77affebfd4e0",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-12T14:06:25.035201+00:00",
+          "recordedAt": "2026-12-12T14:06:25.194574+00:00",
+          "paragraphsRead": 15,
+          "titleAndCaptionReviewed": true,
+          "titleSha256": "37ef48d394f3a37b55ac622b15cf3ed3dd95ea5f9b4cd5480bdc77affebfd4e0",
+          "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+          "headings": [
+            {
+              "section": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "notes": "Actually read all15 paragraphs/title/caption/emptyheading in three bounded outputs. No unambiguous spelling/punctuation edits. Potentialextraসময় in paragraph5 ownerasked; wholetextunchanged, fullcompletioncount excluded. Preserve all historical political/election/financial/securityclaims, counts/dates/names and privatefamily/professional anecdotes, no factupdates. Keep attested/authorvariantsটাকশাল/কর্পোরেশন/গেইট/ঢুকার/টঙ্গী/টঙ্গি/বেড়িয়ে, incompleteidiomউড়েএসেজুড়ে not rewritten. SourceURL/authorNote absent; fresh exacttitle/bylinequery noresults, primaryidentity/date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-313.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -60823,7 +61234,7 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -60860,7 +61271,7 @@
         },
         {
           "field": "body.0.paragraphs.8",
-          "sha256": "4714ebb2db3d751808ce176ed11c3e8fcaee87ee20866e8ba661276a080b27b0"
+          "sha256": "ad835d6bc8b58370f7a53447562a6ea0f4bf9b5b2ba2da0eb0592c2adb970437"
         },
         {
           "field": "body.0.paragraphs.9",
@@ -60912,11 +61323,16 @@
           "after": "স্বার্থ যখন মুখ্য হয়ে ওঠে তখন",
           "occurrences": 1,
           "reason": "Correct finite verb vowel only; preserve quotations, names and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "ধর্মগত প্রাণ নয়",
+          "after": "ধর্মপ্রাণ নয়",
+          "occurrences": 1,
+          "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
         }
       ],
-      "unresolved": [
-        "Paragraph8 এরা বেশিরভাগ আচারনিষ্ঠ, ধর্মগত প্রাণ নয়: asked owner whether ধর্মপ্রাণ নয় intended; original retained."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -60948,6 +61364,68 @@
         "issueIds": [
           "457.1"
         ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "457.1",
+            "recordedIssue": "Paragraph8 এরা বেশিরভাগ আচারনিষ্ঠ, ধর্মগত প্রাণ নয়: asked owner whether ধর্মপ্রাণ নয় intended; original retained.",
+            "description": "Paragraph8 এরা বেশিরভাগ আচারনিষ্ঠ, ধর্মগত প্রাণ নয়: asked owner whether ধর্মপ্রাণ নয় intended; original retained.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.8",
+                "text": "এ সাম্প্রদায়িক শক্তির প্রতিপক্ষ শুধু ভিন্ন ধর্মাবলম্বীরা নয়; তাদের ধর্মে বিশ্বাসী কম ভক্তিওয়ালা লোকদেরও হেনেস্থা করে থাকে। দেশে তাদের সংখ্যাগরিষ্ঠতার জোরে তারা যা চাইবে তাই হতে হবে; তাদের বিশ্বাস দেশ তাদের, সমাজ তাদের, নীতি তাদের, আইন তাদের। একই ধর্মমতে বিশ্বাসী কেউ অন্য ধর্মাবলম্বী কোন নির্যাতিত লোকের পক্ষে কথা বললে তারা সমস্বরে বলে ওঠে, ‘ওরা নাস্তিক’, ‘এরা ব্লগার’। এ গোঁড়া ধর্মান্ধরা স্ব স্ব স্বার্থে বাবা-মা, ভাইবোন, আত্মীয়-স্বজন, পাড়া-প্রতিবেশী সবাইকে খুন করতে পারে। স্বার্থ যখন মুখ্য হয়ে ওঠে তখন আর ধর্ম মুখ্য থাকে না। এরা বেশিরভাগ আচারনিষ্ঠ, ধর্মগত প্রাণ নয়। শুধু এক ধর্মাবলম্বীদের নিয়ে গঠিত দেশ পৃথিবীতে খুবই কম। ধর্মভিত্তিক দেশ গড়ে উঠলেই যে সম্প্রদায়গত বিভেদ দূর হয়ে যাবে তা কিন্তু নয়। একই ধর্মের মধ্যে আবার অনেক বিভেদ। ভিন্ন ধর্মাবলম্বী না থাকলে ভিন্ন তরিকার লোকদের সঙ্গে দাঙ্গা করতে এদের দ্বিধা হবে না। তরিকার মধ্যেও আবার শ্রেষ্ঠত্বের লড়াই আছে। এই তরিকার লড়াই চলছে তুরস্কে, ইরাকে, সিরিয়ায়, ইয়েমেনে, সৌদি আরবে, পাকিস্তানে।",
+                "sha256": "4714ebb2db3d751808ce176ed11c3e8fcaee87ee20866e8ba661276a080b27b0"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-313.json",
+          "resolvedAt": "2026-12-20T12:06:55.460788+00:00",
+          "decisions": [
+            {
+              "issueId": "457.1",
+              "slug": "2018-05-13-unnynshil-desh-anunnt-manush",
+              "ownerInstruction": "Yes, apply all 10 corrections, keep a record of the changes, update the website and GitHub, then ask the next10questions.",
+              "change": {
+                "field": "body.0.paragraphs.8",
+                "before": "ধর্মগত প্রাণ নয়",
+                "after": "ধর্মপ্রাণ নয়",
+                "occurrences": 1,
+                "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-20T12:06:55.460788+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "10574a49dac11209bf6c3500a8178a3cac8685e3fa615682fc7fab358fd64289",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-12T14:17:35.687120+00:00",
+          "recordedAt": "2026-12-12T14:17:44.716966+00:00",
+          "paragraphsRead": 16,
+          "titleAndCaptionReviewed": true,
+          "titleSha256": "10574a49dac11209bf6c3500a8178a3cac8685e3fa615682fc7fab358fd64289",
+          "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+          "headings": [
+            {
+              "section": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "notes": "Actually read all16 paragraphs/title/caption/emptyheading in three bounded outputs. Three finiteverb corrections ওঠে outside quotedwords. ধর্মগতপ্রাণ ambiguity ownerasked, original retained and fullcompletioncount excluded. Preserve all historical atrocities/legal/political accusations and namedindividualsincludingসানজিরাম/চন্দ্রপ্রকাশগঙ্গা/লালসিং/মাহবুবামুফতি, all quotes, original title without extra comma, oldহেনেস্থা/ধরণী/খরস্রোতে. Preserve factual authorcorrectionparagraph13 তৈমুরলং/বাবর exactly and other assertions notfactrepair. All intake/bio/email retained. SourceURL/authorNote absent; exacttitle/bylinequery unrelated, independentidentity/date pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-313.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -62127,7 +62605,7 @@
       "identity": "verified",
       "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -62184,7 +62662,7 @@
         },
         {
           "field": "body.0.paragraphs.13",
-          "sha256": "0229d2131e171041ca34ebeed40c5673a4f87fdc7c707efb7d8d95c3ffaabd2f"
+          "sha256": "962970d761071013efbbe332e98dd426911992933ea6186e341fb9c67129e57d"
         },
         {
           "field": "body.0.paragraphs.14",
@@ -62220,11 +62698,16 @@
           "after": "ধর্ম অবমাননায় ক্ষেপে ওঠে।",
           "occurrences": 1,
           "reason": "Correct case suffix, verb person or finite verb spelling only; preserve original claims and quotations."
+        },
+        {
+          "field": "body.0.paragraphs.13",
+          "before": "নামাজ পড়ার তালিকা",
+          "after": "নামাজ পড়ার তরিকা",
+          "occurrences": 1,
+          "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
         }
       ],
-      "unresolved": [
-        "Paragraph13 নামাজ পড়ার তালিকা: owner asked whether তরিকা intended; original retained pending confirmation."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -62296,6 +62779,68 @@
         "referenceBackupHashesVerified": true,
         "pdfPagesVisuallyInspected": 6,
         "allSourceParagraphsVerified": 16
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "466.1",
+            "recordedIssue": "Paragraph13 নামাজ পড়ার তালিকা: owner asked whether তরিকা intended; original retained pending confirmation.",
+            "description": "Paragraph13 নামাজ পড়ার তালিকা: owner asked whether তরিকা intended; original retained pending confirmation.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.13",
+                "text": "যে ফয়জুর ধর্ম অবমাননার জন্য জাফর ইকবালকে আক্রমণ করেছে সে ফয়জুরের নামাজ পড়ার তালিকা নিয়ে তার গ্রামের মসজিদের ইমাম ও গ্রামের সাধারণ মুসল্লিদের সঙ্গে ফয়জুরের ঝামেলা হয়। ফয়জুর সালাফি মতাদর্শের বলে সে মসজিদে ভিন্ন তরিকায় নামাজ আদায় করত। আমাদের এলাকায় সুন্নি ব্যতীত অন্য কোন তরিকাকে এক সময় সহ্য করা হতো না, টুপি পরার ভিন্নতা দেখে এদের চিহ্নিত করে সুন্নিরা অপমান করত। গ্রামের মুরব্বিরা তদ্রূপ ফয়জুরকে ডেকে সুন্নি কায়দায় নামাজ পড়ার পরামর্শ দেয়, কিন্তু সে তা মানেনি। মানুষ সত্যিই অদ্ভুত; ফয়জুরের ধর্মাচার নিয়ে যেখানে ইমাম সাহেব ও মুরব্বিরা একমত নন, সে ফয়জুর আবার অন্যের ধর্ম অবমাননায় ক্ষেপে ওঠে।",
+                "sha256": "0229d2131e171041ca34ebeed40c5673a4f87fdc7c707efb7d8d95c3ffaabd2f"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-313.json",
+          "resolvedAt": "2026-12-20T12:06:55.460788+00:00",
+          "decisions": [
+            {
+              "issueId": "466.1",
+              "slug": "2018-03-11-mrityunjyi-jafr-ikbal",
+              "ownerInstruction": "Yes, apply all 10 corrections, keep a record of the changes, update the website and GitHub, then ask the next10questions.",
+              "change": {
+                "field": "body.0.paragraphs.13",
+                "before": "নামাজ পড়ার তালিকা",
+                "after": "নামাজ পড়ার তরিকা",
+                "occurrences": 1,
+                "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-20T12:06:55.460788+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "2945c2029505ff8c94fddbc4eff967d3015ed8d699acdfde1a534b0abbe04406",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-12T14:33:21.957677+00:00",
+          "recordedAt": "2026-12-12T14:33:22.109308+00:00",
+          "paragraphsRead": 17,
+          "titleAndCaptionReviewed": true,
+          "titleSha256": "2945c2029505ff8c94fddbc4eff967d3015ed8d699acdfde1a534b0abbe04406",
+          "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+          "headings": [
+            {
+              "section": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "notes": "Actually read all17 stored paragraphs/title/caption/empty heading in three bounded outputs. Three narrow case/person/finiteverb corrections. Preserve all historical attack allegations, biographical/academic claims and names, quoted threats exactly including English casing, literary title and quoted magic incantation, dialect and old লিখা/কল্পকাহিনী/ঋণখেলাপী variants. Preserve intake/bio/email. Paragraph13 তালিকা versus তরিকা explicitly pending owner; no inferred replacement. OriginalURL absent and exact title/byline search unrelated, primary identity/date remain pending. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-313.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -62308,7 +62853,7 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -62333,7 +62878,7 @@
         },
         {
           "field": "body.0.paragraphs.5",
-          "sha256": "7fa2e0d89978b8b9d0dc803b3256b90e371ac12ee69c97d845b942fad1493de4"
+          "sha256": "52ac88249cd38c5411c56184fe546128d25faedbee8f7797b5bc2030bba874db"
         },
         {
           "field": "body.0.paragraphs.6",
@@ -62391,11 +62936,16 @@
           "after": "তাই শত চেষ্টায়ও সিটি করপোরেশন",
           "occurrences": 1,
           "reason": "Restore locative case suffix only; preserve the original assertion."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "এসব জলাশয়ে মশার বংশবিস্তার করে মশা",
+          "after": "এসব জলাশয়ে বংশবিস্তার করে মশা",
+          "occurrences": 1,
+          "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
         }
       ],
-      "unresolved": [
-        "Paragraph5 এসব জলাশয়ে মশার বংশবিস্তার করে মশা: owner asked whether extra মশার should be removed; original retained."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -62427,6 +62977,68 @@
         "issueIds": [
           "467.1"
         ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "467.1",
+            "recordedIssue": "Paragraph5 এসব জলাশয়ে মশার বংশবিস্তার করে মশা: owner asked whether extra মশার should be removed; original retained.",
+            "description": "Paragraph5 এসব জলাশয়ে মশার বংশবিস্তার করে মশা: owner asked whether extra মশার should be removed; original retained.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.5",
+                "text": "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দর ও আশপাশে একাধিক জলাশয় রয়েছে। এসব জলাশয়ে মশার বংশবিস্তার করে মশা। গরিবের নুন আনতে পান্তা ফুরায় বলেই বোধ হয় আমাদের বিমানবন্দরে প্রয়োজনানুযায়ী বোর্ডিং ব্রিজ নেই; অনেক বিমানের যাত্রীদের বে এরিয়া থেকে ওঠা-নামা করতে হয়। খোলা জায়গায় যাত্রী ওঠা-নামার সময় বিমানের দরজা অনেকক্ষণ খোলা রাখতে হয় বলে বিমানবন্দরের মশাগুলো সুযোগ বুঝে বিমানের ভেতরে ঢুকে পড়ে। দেশে মশা থাকলে এ অবৈধ অনুপ্রবেশ ঠেকানো কঠিন। অবশ্য পৃথিবীর অনেক সমৃদ্ধ ও উন্নত বিমানবন্দরেও সব বিমানকে বোর্ডিং ব্রিজ দেওয়া সম্ভব হয় না। কারণ ঐ সব বিমানবন্দরে প্রতি মুহূর্তে বিমান উঠা-নামা করে থাকে। এইসব বিমানবন্দরে বিমান উড্ডয়নে ট্রাফিক জ্যামের মতো একটার পেছনে আরেকটা দাঁড়িয়ে থাকে অনেকক্ষণ। কিন্তু উন্নত দেশের কোন বিমানবন্দরে বিমানের ভেতরে মশার আক্রমণের কথা সচরাচর শোনা যায় না।",
+                "sha256": "7fa2e0d89978b8b9d0dc803b3256b90e371ac12ee69c97d845b942fad1493de4"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-313.json",
+          "resolvedAt": "2026-12-20T12:06:55.460788+00:00",
+          "decisions": [
+            {
+              "issueId": "467.1",
+              "slug": "2018-03-04-biman-atke-dil-msha",
+              "ownerInstruction": "Yes, apply all 10 corrections, keep a record of the changes, update the website and GitHub, then ask the next10questions.",
+              "change": {
+                "field": "body.0.paragraphs.5",
+                "before": "এসব জলাশয়ে মশার বংশবিস্তার করে মশা",
+                "after": "এসব জলাশয়ে বংশবিস্তার করে মশা",
+                "occurrences": 1,
+                "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-20T12:06:55.460788+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "0f28261e3aabe39da559517f475cafdf9c436668ba25387a1ce56582c322a037",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-12T14:38:52.014889+00:00",
+          "recordedAt": "2026-12-12T14:38:52.158857+00:00",
+          "paragraphsRead": 18,
+          "titleAndCaptionReviewed": true,
+          "titleSha256": "0f28261e3aabe39da559517f475cafdf9c436668ba25387a1ce56582c322a037",
+          "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+          "headings": [
+            {
+              "section": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "notes": "Actually read all18 stored paragraphs/title/caption/empty heading in three bounded outputs. One clear suffix correction শত চেষ্টায়ও. Preserve all historical aviation, mosquito biology, health, pesticide, environmental and political claims including 47 teeth, sex roles, counts and DDT restrictions; no informational correction or current medical guidance. Keep airline transliteration variants, এক্তিয়ার/সময়মত/নেবানো/নারিকেল/ভিজা and quotations, proper names অর্ণব/জিতু/আনিসুল হক, intake/bio/email. Repeated মশার phrase explicitly owner pending. Exact title/byline search unrelated; no primary identity/date verification. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-313.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {

@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-20T11:58:10.084Z",
-  "ledgerSha256": "9caf473c40ff28ca5c74c6a90dbdf3e388bb1252ec3c909f9a4925f323bae5e2",
+  "generatedAt": "2026-12-20T12:07:00.824Z",
+  "ledgerSha256": "a5583a4060334a86038936e5daf5a0f0fe53c33b7bfd510a8ed634df3b1ca6e7",
   "scope": "Current actionable backlog, not an approval or a substitute for source review. Historical reports remain immutable. No review statuses, wording, dates or source URLs changed.",
   "counts": {
     "articles": 503,
     "identityPending": 275,
     "datePending": 290,
-    "wordingArticles": 17,
-    "wordingDecisions": 20,
+    "wordingArticles": 9,
+    "wordingDecisions": 10,
     "provenanceDecisions": 20,
-    "ownerQuestionContextsVerified": 20,
+    "ownerQuestionContextsVerified": 10,
     "sourceCapturesPending": 0,
     "capturedCatalogArticles": 194,
     "primarySourcesUnavailable": 34,
@@ -4499,10 +4499,8 @@
       "url": "https://zeauddinahmed.com/articles/2019-01-01-shrnarthi-shibire-ayanjelina-joli",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "423.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [
         "P423.1"
       ],
@@ -4512,8 +4510,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -4535,27 +4532,6 @@
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
         "Explicit publication date and edition context; do not infer online date from print/snapshot date."
-      ]
-    },
-    {
-      "number": 425,
-      "slug": "2018-12-30-gonotantrik-nirbachon",
-      "title": "গণতান্ত্রিক নির্বাচন",
-      "url": "https://zeauddinahmed.com/articles/2018-12-30-gonotantrik-nirbachon",
-      "identityPending": false,
-      "datePending": false,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "425.1",
-        "425.2"
-      ],
-      "ownerProvenanceIds": [],
-      "primarySourceUrl": "https://print.thesangbad.net/opinion/post-editorial/গণতান্ত্রিক+নির্বাচন-42882/",
-      "sourceOutcome": "article_not_visible",
-      "candidatePublisherUrl": null,
-      "rejectedLeadEvidence": null,
-      "nextEvidenceNeeded": [
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
       ]
     },
     {
@@ -4755,10 +4731,8 @@
       "url": "https://zeauddinahmed.com/articles/2018-09-16-kishor-mastan",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "439.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -4766,8 +4740,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -4828,27 +4801,6 @@
       ]
     },
     {
-      "number": 446,
-      "slug": "2018-07-29-sngbad-er-bys-bchhr",
-      "title": "‘সংবাদ’-এর বয়স ৬৭ বছর",
-      "url": "https://zeauddinahmed.com/articles/2018-07-29-sngbad-er-bys-bchhr",
-      "identityPending": false,
-      "datePending": false,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "446.1",
-        "446.2"
-      ],
-      "ownerProvenanceIds": [],
-      "primarySourceUrl": "http://print.thesangbad.net:80/opinion/post-editorial/%E2%80%98%E0%A6%B8%E0%A6%82%E0%A6%AC%E0%A6%BE%E0%A6%A6%E2%80%99%E0%A6%8F%E0%A6%B0%20%E0%A6%AC%E0%A7%9F%E0%A6%B8%20%E0%A7%AC%E0%A7%AD%20%E0%A6%AC%E0%A6%9B%E0%A6%B0%20-31299/",
-      "sourceOutcome": "captured",
-      "candidatePublisherUrl": null,
-      "rejectedLeadEvidence": null,
-      "nextEvidenceNeeded": [
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
-      ]
-    },
-    {
       "number": 447,
       "slug": "2018-07-22-bangladesh-machhe-sbyngmbhr",
       "title": "বাংলাদেশ মাছে স্বয়ম্ভর",
@@ -4893,10 +4845,8 @@
       "url": "https://zeauddinahmed.com/articles/2018-07-08-ekjn-smart-krmodyogi-meyr",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "449.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -4904,8 +4854,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -4991,10 +4940,8 @@
       "url": "https://zeauddinahmed.com/articles/2018-05-13-unnynshil-desh-anunnt-manush",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "457.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -5002,8 +4949,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -5102,36 +5048,14 @@
       ]
     },
     {
-      "number": 466,
-      "slug": "2018-03-11-mrityunjyi-jafr-ikbal",
-      "title": "মৃত্যুঞ্জয়ী জাফর ইকবাল",
-      "url": "https://zeauddinahmed.com/articles/2018-03-11-mrityunjyi-jafr-ikbal",
-      "identityPending": false,
-      "datePending": false,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "466.1"
-      ],
-      "ownerProvenanceIds": [],
-      "primarySourceUrl": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%9F%E0%A7%80+%E0%A6%9C%E0%A6%BE%E0%A6%AB%E0%A6%B0+%E0%A6%87%E0%A6%95%E0%A6%AC%E0%A6%BE%E0%A6%B2-21403/",
-      "sourceOutcome": "captured",
-      "candidatePublisherUrl": null,
-      "rejectedLeadEvidence": null,
-      "nextEvidenceNeeded": [
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
-      ]
-    },
-    {
       "number": 467,
       "slug": "2018-03-04-biman-atke-dil-msha",
       "title": "বিমান আটকে দিল মশা",
       "url": "https://zeauddinahmed.com/articles/2018-03-04-biman-atke-dil-msha",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "467.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -5139,8 +5063,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {

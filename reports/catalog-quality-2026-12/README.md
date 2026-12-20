@@ -273,3 +273,7 @@ Owner explicitly approved the three-sentence pharmaceutical-company passage and 
 ## Owner KEEP decision312
 
 Owner explicitly retains original বড়– দাসের because intended name cannot be confirmed. Editorial wording issue377.1resolved without asserting the damaged name is correct or independently identified. No public article text changed. Prior full paragraph review finalized. Next10questions are recorded in owner-question-batch-312.json. See owner-keep-decision-312.json.
+
+## Owner-approved wording batch313
+
+All10questions from batch312were approved and applied across eight columns. Exact before/after and approval are retained in owner-wording-decisions-313.json and its readable Markdown companion. No metadata or unapproved text changes. Proofreading494/503;9articles await10wording decisions, retained in owner-question-batch-313.json. Identity/date provenance remains independently incomplete.

@@ -11583,6 +11583,20 @@
       "after": "তাদের জীবনাচার গড়ে ওঠে।",
       "occurrences": 1,
       "reason": "Correct finite ওঠে only; preserve all names, quotes and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "সংখ্যাগরিষ্ঠতা লাভে সমর্থকেরাই",
+      "after": "সংখ্যাগরিষ্ঠতা লাভে সমর্থরাই",
+      "occurrences": 1,
+      "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "অস্ত্র কিনে যুক্তরাষ্ট্রের",
+      "after": "অস্ত্র কেনা যায়। যুক্তরাষ্ট্রের",
+      "occurrences": 1,
+      "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
     }
   ],
   "2018-12-23-mashrafe-vote-prarthi": [
@@ -11833,6 +11847,13 @@
       "after": "কিছুদিনের মধ্যে গতানুগতিক",
       "occurrences": 1,
       "reason": "Correct typographic case suffix only; preserve actor identities, claims and quotations."
+    },
+    {
+      "field": "body.0.paragraphs.15",
+      "before": "বড় ভাইদের অবাধ চলাফেরা শিশু-কিশোরদের",
+      "after": "বড় ভাইদের অবাধ চলাফেরা দেখে শিশু-কিশোরদের",
+      "occurrences": 1,
+      "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
     }
   ],
   "2018-09-09-gnpribhne-youn-niryatn": [
@@ -11994,6 +12015,20 @@
       "after": "হয়ে জাতে ওঠার মতো",
       "occurrences": 1,
       "reason": "Correct finite/infinitive vowel or malformed compound spelling only; preserve statements, figures and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.11",
+      "before": "নাগরিকদের মতো, ক্ষোভ",
+      "after": "নাগরিকদের মত, ক্ষোভ",
+      "occurrences": 1,
+      "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
+    },
+    {
+      "field": "body.0.paragraphs.13",
+      "before": "আর্থিক দীনতা কেটে উঠার আশায়",
+      "after": "আর্থিক দীনতা কাটিয়ে ওঠার আশায়",
+      "occurrences": 1,
+      "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
     }
   ],
   "2018-07-22-bangladesh-machhe-sbyngmbhr": [
@@ -12224,6 +12259,13 @@
       "after": "স্বার্থ যখন মুখ্য হয়ে ওঠে তখন",
       "occurrences": 1,
       "reason": "Correct finite verb vowel only; preserve quotations, names and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "ধর্মগত প্রাণ নয়",
+      "after": "ধর্মপ্রাণ নয়",
+      "occurrences": 1,
+      "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
     }
   ],
   "2018-05-06-nirmm-nishthurta": [
@@ -12394,6 +12436,13 @@
       "after": "ধর্ম অবমাননায় ক্ষেপে ওঠে।",
       "occurrences": 1,
       "reason": "Correct case suffix, verb person or finite verb spelling only; preserve original claims and quotations."
+    },
+    {
+      "field": "body.0.paragraphs.13",
+      "before": "নামাজ পড়ার তালিকা",
+      "after": "নামাজ পড়ার তরিকা",
+      "occurrences": 1,
+      "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
     }
   ],
   "2018-03-04-biman-atke-dil-msha": [
@@ -12403,6 +12452,13 @@
       "after": "তাই শত চেষ্টায়ও সিটি করপোরেশন",
       "occurrences": 1,
       "reason": "Restore locative case suffix only; preserve the original assertion."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "এসব জলাশয়ে মশার বংশবিস্তার করে মশা",
+      "after": "এসব জলাশয়ে বংশবিস্তার করে মশা",
+      "occurrences": 1,
+      "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
     }
   ],
   "2018-01-01-feik-niuj-ayaoyard": [
@@ -13264,6 +13320,24 @@
       "after": "অনেক ইসলামি ধর্মতত্ত্ববিদের",
       "occurrences": 1,
       "reason": "Owner annotation d595557b-e166-40f4-bad7-bb758de677f6; context checked; owner-wording-decisions-310.json."
+    }
+  ],
+  "2019-01-01-shrnarthi-shibire-ayanjelina-joli": [
+    {
+      "field": "body.0.paragraphs.11",
+      "before": "তহবিল সংগ্রহ করা তার",
+      "after": "তহবিল সংগ্রহ করতে তার",
+      "occurrences": 1,
+      "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
+    }
+  ],
+  "2018-07-08-ekjn-smart-krmodyogi-meyr": [
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "মনোনয়ন সময় পাওয়ার প্রত্যাশী",
+      "after": "মনোনয়ন পাওয়ার প্রত্যাশী",
+      "occurrences": 1,
+      "reason": "Owner expressly approved all10questions from owner-question-batch-312.json in current turn and requested retained change records; owner-wording-decisions-313.json."
     }
   ]
 }
