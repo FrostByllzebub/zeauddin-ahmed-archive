@@ -1,6 +1,6 @@
 # Bengali archive assistant
 
-Owner: website maintainer. Status: in progress. Provenance verification remains postponed.
+Owner: website maintainer. Status: steps 1–6 complete; awaiting owner connection for step 7. Provenance verification remains postponed.
 
 1. Confirm deployment capabilities, active free-access model and account prerequisites.
 2. Build the Bengali bottom-right chat panel with accessible keyboard/mobile behavior.
@@ -11,3 +11,5 @@ Owner: website maintainer. Status: in progress. Provenance verification remains 
 7. Connect the owner's Free-plan Cloudflare Workers AI account securely, verify live Bengali generation and keep paid billing disabled.
 
 The native tracker still holds the paused provenance goal; this separate ledger owns the assistant work. No article text/date, private memory content, backup configuration or production schema change is authorized by this goal. The final AI connection requires an owner-provided scoped Cloudflare credential; never request it in chat or commit it. Search fallback must be labelled honestly while AI is inactive.
+
+The chat panel and cited search fallback are published as version 317. The exact GitHub code CI passed 128 unit tests and 96 browser checks before publication. See [release evidence](RELEASE.md), [metadata](release.json), [final local matrix](local-matrix-reading.json) and [live search checks](live-search-final.json). No real provider inference has been tested yet; the complete goal must not be marked finished until the owner's Free-plan connection and live Bengali generation are verified.

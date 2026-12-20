@@ -1,0 +1,99 @@
+{
+  "verifiedAt": "2026-12-20T19:13:14.803Z",
+  "status": "deployed_search; owner AI connection pending",
+  "site": "https://zeauddinahmed.com",
+  "saved": {
+    "id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_7375bc42336c8191af2c0eee4659ee08",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "version_number": 317,
+    "source": {
+      "commit_sha": "14a29a6ffce58230e3033842b8f5633ec851b289"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000610881f5b3c254f446b45d7c",
+      "content_hash": "sha256:473bdc5faeb030979fd0e9516a427323b63443607b4bbabd6b45d3bfe5007919",
+      "size_bytes": 197099520,
+      "file_count": 1497
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "deployment": {
+    "id": "appgdep_6b282856b82081919c26ad35ac3ce46d",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_7375bc42336c8191af2c0eee4659ee08",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 2,
+    "updated_at": "2026-12-20T19:11:33.453035+00:00"
+  },
+  "initialRelease": {
+    "saved": {
+      "id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_2c8b78aee5108191a024d4c6914ab527",
+      "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+      "version_number": 316,
+      "source": {
+        "commit_sha": "5e07e0289687d92928d079bc2c02141e7724bab5"
+      },
+      "archive_storage": {
+        "archive_format": "tar",
+        "sediment_file_id": "file_000000005b1081f5a4fd200bd3bfe6d5",
+        "content_hash": "sha256:77ceb0435438860b898a36861fa2b20b65e2e0794339aaf4955bbbe8aad17f91",
+        "size_bytes": 197099520,
+        "file_count": 1497
+      },
+      "screenshot_url": null,
+      "deployment_id": null
+    },
+    "deployment": {
+      "id": "appgdep_6b28261b009881919a59ddadea5166eb",
+      "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+      "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+      "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_2c8b78aee5108191a024d4c6914ab527",
+      "type": "publish",
+      "status": "succeeded",
+      "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+      "has_mcp": false,
+      "screenshot_asset_pointer": null,
+      "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+      "failure_message": null,
+      "env_set_revision": 2,
+      "updated_at": "2026-12-20T19:02:02.808429+00:00"
+    }
+  },
+  "github": {
+    "codeCommit": "8db95b0c845c2850a0bc5fef31759d93618d1216",
+    "run": 50667146218,
+    "conclusion": "success"
+  },
+  "validation": {
+    "nodeTests": 128,
+    "browserChecks": 96,
+    "axeScans": 52,
+    "liveArticleRoutesAndImages": 503,
+    "liveCitationRoutes": 3,
+    "yearFilter": "2023",
+    "manualPanelReview": true
+  },
+  "limits": {
+    "globalDailyAttempts": 50,
+    "perNetworkHourly": 5,
+    "perNetworkDaily": 20,
+    "promptBytes": 12000,
+    "outputTokens": 384,
+    "providerTimeoutMs": 20000
+  },
+  "model": "@cf/google/gemma-4-26b-a4b-it",
+  "aiConfigured": false,
+  "realProviderInferenceTested": false,
+  "productionPrivateMutations": 0,
+  "provenance": "postponed",
+  "catalogRevision": "4761eabf1fbb2a2bf2ee57c66eb6f63eb8b1a700bc7b8c4de8e7eba576698d5b"
+}
