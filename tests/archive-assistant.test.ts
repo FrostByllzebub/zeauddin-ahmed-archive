@@ -25,6 +25,7 @@ test('unconfigured/disabled AI uses useful honest search without reading private
   const env={} as AssistantEnv;const call=async()=>{assert.fail('No provider call allowed');return new Response();};
   const response=await handleArchiveAssistant(request(),env,call,now),body=await response.json();assert(isAssistantReply(body));assert.equal(body.mode,'search');assert.equal(body.reason,'not_connected');assert(body.sources.length>0);
   const missing=await (await handleArchiveAssistant(request('অস্তিত্বহীনশব্দপরীক্ষা'),env,call,now)).json() as any;assert.equal(missing.reason,'no_match');
+  const dated=await (await handleArchiveAssistant(request('২০২৩ ব্যাংকিং'),env,call,now)).json() as any;const params=new URL(dated.searchUrl,'https://example.org').searchParams;assert.equal(params.get('year'),'2023');assert.equal(params.get('q'),'ব্যাংকিং');
   const state=await (await handleArchiveAssistant(new Request('https://zeauddinahmed.com/api/archive-assistant'),env,call,now)).json() as any;assert.equal(state.aiAvailable,false);
 });
 test('AI request stays bounded and server-only; generated links and invalid citations are refused',async t=>{

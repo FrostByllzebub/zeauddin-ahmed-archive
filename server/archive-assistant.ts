@@ -55,7 +55,9 @@ export async function handleArchiveAssistant(request:Request,env:AssistantEnv,up
   try{const input=JSON.parse(await bounded(request,limits.bodyBytes));question=typeof input.question==='string'?input.question.trim():'';if(question.length<2||question.length>limits.question)throw Error('question');}
   catch{return response(request,{error:'২ থেকে ২৪০ অক্ষরের মধ্যে প্রশ্ন লিখুন।'},400);}
   if(containsContact(question))return response(request,{error:'ইমেইল, ফোন নম্বর বা ব্যক্তিগত তথ্য দেবেন না। শুধু প্রকাশিত লেখা নিয়ে প্রশ্ন করুন।'},400);
-  const {query,sources}=retrieveSources(question),searchUrl='/archive?'+new URLSearchParams({q:query});
+  const {query,sources}=retrieveSources(question),year=searchTokens(question).find(t=>/^(?:19|20)\d{2}$/.test(t));
+  const search=new URLSearchParams({q:year?query.split(' ').filter(t=>t!==year).join(' '):query});if(year)search.set('year',year);
+  const searchUrl='/archive?'+search;
   const fallback=(reason:string):Response=>response(request,{mode:'search',reason,answer:!sources.length?'এই প্রশ্নের সঙ্গে যথেষ্ট মিল আছে এমন প্রকাশিত লেখা পাইনি। বিষয়টি অল্প কথায় আবার লিখুন।':reason==='limit'?'আজকের বা এই সময়ের সহায়ক ব্যবহারের সীমা পূর্ণ হয়েছে। নিচের লেখাগুলো পড়তে পারেন।':reason==='not_connected'?'প্রশ্নটির সঙ্গে মেলে এমন প্রকাশিত লেখা পাওয়া গেছে। AI সংযোগ এখনো সক্রিয় হয়নি; নিচে মূল লেখার অংশ ও লিংক দেওয়া হলো।':'এখন AI সংক্ষিপ্ত উত্তর পাওয়া যাচ্ছে না। প্রশ্নের সঙ্গে মেলে এমন লেখার অংশ ও লিংক নিচে দেওয়া হলো।',sources,searchUrl} satisfies AssistantReply);
   if(!sources.length)return fallback('no_match');
   if(!aiConfigured(env))return fallback('not_connected');
