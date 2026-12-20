@@ -1,0 +1,72 @@
+{
+  "version": 306,
+  "verifiedAt": "2026-12-20T08:14:30.254122+00:00",
+  "sourceCommit": "da5e160dc7db5bfb5d3c3f84c6f053bc7df05a92",
+  "githubCommit": "9692dfc209b87c73506cb1c59d5d413e1803f2a7",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_94d71e1e65e48191a379a61e45e06485",
+  "deployment": {
+    "id": "appgdep_6b278e3807188191837e894263044851",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_94d71e1e65e48191a379a61e45e06485",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-20T08:13:56.465840+00:00"
+  },
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000162881f5b7feb317f10ba7e1",
+    "content_hash": "sha256:c07eea8187bd61e19e93f1b4b56bc83e345d2a1f81d628344676c0e60ccff57f",
+    "size_bytes": 178237440,
+    "file_count": 1345
+  },
+  "ci": {
+    "run": 50600312558,
+    "status": "success",
+    "tests": 107
+  },
+  "wordingEvidence": "owner-wording-decisions-309.json",
+  "liveBodiesEvidence": "live-source-links-309.json",
+  "liveTermAndSearchEvidence": "live-owner-wording-309.json",
+  "liveSmoke": "503article routes/images,security headers,search,feed and private endpoint denial passed",
+  "nextQuestions": "owner-question-batch-309.json",
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 478,
+    "corrected": 427,
+    "reviewedParagraphs": 4945,
+    "remaining": 25,
+    "tracks": {
+      "identity": {
+        "verified": 228,
+        "remaining": 275
+      },
+      "datesAndProvenance": {
+        "verified": 213,
+        "remaining": 290
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "scope": "Owner-approved commentator term verified twice live; former term absent. All503catalog articles equal expected snapshot. Full audit remains incomplete."
+}
