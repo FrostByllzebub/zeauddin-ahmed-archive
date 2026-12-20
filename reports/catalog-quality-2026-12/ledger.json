@@ -46918,7 +46918,7 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -46931,7 +46931,7 @@
         },
         {
           "field": "body.0.paragraphs.2",
-          "sha256": "a01adea9de3af98e4c34d3834fa45f71e8b323130a14b8e5cf4738884a6b9bce"
+          "sha256": "63e59089523b2d3cae63898cbf9940a9d771ba00bff91610615fd005a50b12fa"
         },
         {
           "field": "body.0.paragraphs.3",
@@ -46960,11 +46960,16 @@
           "after": "রোগীর শরীরে করোনাভাইরাস আছে",
           "occurrences": 1,
           "reason": "Correct unambiguous case/verb spelling only; preserve meaning, quotations, names and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "এক ওষুধ কোম্পানীর বড় ভাই",
+          "after": "এক ওষুধ কোম্পানীর এমডি’র বড় ভাই",
+          "occurrences": 1,
+          "reason": "Owner annotation fd9fd109-6ba5-4989-ba1c-748d74b168e2; context checked; owner-wording-decisions-310.json."
         }
       ],
-      "unresolved": [
-        "Paragraph2: ওষুধ কোম্পানীর বড় ভাই appears to omit a person designation. Owner asked whether এমডি’র বড় ভাই intended; original retained until confirmed."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -47006,6 +47011,68 @@
         "issueIds": [
           "354.1"
         ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "354.1",
+            "recordedIssue": "Paragraph2: ওষুধ কোম্পানীর বড় ভাই appears to omit a person designation. Owner asked whether এমডি’র বড় ভাই intended; original retained until confirmed.",
+            "description": "Paragraph2: ওষুধ কোম্পানীর বড় ভাই appears to omit a person designation. Owner asked whether এমডি’র বড় ভাই intended; original retained until confirmed.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.2",
+                "text": "ডা. জাফরুল্লাহ চৌধুরী বিএনপি’র রাজনীতির সাথে সংশ্লিষ্ট বিধায় পক্ষ-বিপক্ষ সৃষ্টি করতে সমর্থ হয়েছেন; সামাজিক যোগাযোগমাধ্যমে গণস্বাস্থ্যের এই কিটের জোরালো সমর্থন সৃষ্টি হয়েছে। সাংবাদিক সম্মেলনে কিট উদ্ভাবকদের গবেষণায় প্রাপ্ত তথ্যের বিশ্লেষণের পরিবর্তে ওষুধ প্রশাসনের বিরুদ্ধে ডা. জাফরুল্লাহ চৌধুরীর অভিযোগের বিষোদগার পরিলক্ষিত হয়েছে, তিনি ওষুধ প্রশাসনের দুর্নীতি নিয়ে কথা বলেছেন। ওষুধ প্রশাসন সম্পর্কে আমারও বিরূপ ধারণা রয়েছে। বাংলাদেশের নামকরা এক ওষুধ কোম্পানীর বড় ভাই বাংলাদেশ ব্যাংকে আমার সহকর্মী ছিলেন, তার সাথে আমি বহু বছর আগে তাদের কোম্পানীর হেড অফিসে তার ছোট ভাই কোম্পানীর এমডি’র সাথে বসে চা খাচ্ছিলাম, কক্ষে ছিলেন টেলিভিশনের ম্যাগাজিন অনুষ্ঠানের একজন সঞ্চালক। তাদের মধ্যে কথা হচ্ছিলো ওষুধ প্রশাসন নিয়ে, এমডি মহোদয় স্পষ্ট করে উল্লেখ করলেন যে, ‘ঢাকা বিশ্ববিদ্যালয়ের ফার্মেসি বিভাগের অধ্যাপক ড. মুনির উদ্দিন আহমেদ যাতে কোনভাবেই ওষুধ প্রশাসনে আসতে না পারেন সে চেষ্টা আমরা সকল ওষুধ কোম্পানী একযোগে করে যাচ্ছি’। আমি অযাচিতভাবে জিজ্ঞেস করলাম, ‘তাকে ঠেকানোর এত চেষ্টা কেন?’ উত্তরে তিনি বললেন, ‘এত নীতিবান লোক দিয়ে ওষুধ প্রশাসন চলে না—এমন লোক ওষুধ কোম্পানির জন্য ক্ষতিকারক’। আমি আর মুখ খুলিনি, কারণ ড. মুনির উদ্দিন আহমেদ যে আমার অব্যবহিত বড় ভাই তা তিনি জানতেন না। তখনই বুঝতে পেরেছিলাম, ওখানকার কর্মকর্তাদের নিয়োগ ও কার্যক্রম পরিচালনায় ওষুধ কোম্পানিগুলো একজোট হয়ে প্রভাব বিস্তার করে থাকে। বর্তমান ওষুধ প্রশাসন সম্পর্কে আমার কোন ধারণা নেই; দুর্নীতি নিয়ে ডা. জাফরুল্লাহর অভিযোগ সত্য না হলেও ওষুধ প্রশাসন গণস্বাস্থ্যের কিট নিয়ে বালসুলভ আচরণ করেছে। কিট পরীক্ষার অনুমতি ওষুধ প্রশাসন শেষ পর্যন্ত দিলেও পানি ঘোলা করার আমলাতান্ত্রিক প্রবণতা পরিহার করতে পারেনি।",
+                "sha256": "a01adea9de3af98e4c34d3834fa45f71e8b323130a14b8e5cf4738884a6b9bce"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-310.json",
+          "resolvedAt": "2026-12-20T08:57:40.002303+00:00",
+          "decisions": [
+            {
+              "issueId": "354.1",
+              "slug": "2020-05-10-gnsbasther-kit",
+              "annotationId": "fd9fd109-6ba5-4989-ba1c-748d74b168e2",
+              "change": {
+                "field": "body.0.paragraphs.2",
+                "before": "এক ওষুধ কোম্পানীর বড় ভাই",
+                "after": "এক ওষুধ কোম্পানীর এমডি’র বড় ভাই",
+                "occurrences": 1,
+                "reason": "Owner annotation fd9fd109-6ba5-4989-ba1c-748d74b168e2; context checked; owner-wording-decisions-310.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-20T08:57:40.002303+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "63c853d910432727f139d74896e534459554224c2f5b926396a50dd01fb62edf",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-12T11:31:53.891530+00:00",
+          "recordedAt": "2026-12-12T11:31:54.926311+00:00",
+          "paragraphsRead": 6,
+          "titleAndCaptionReviewed": true,
+          "titleSha256": "63c853d910432727f139d74896e534459554224c2f5b926396a50dd01fb62edf",
+          "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+          "headings": [
+            {
+              "section": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "notes": "Full six paragraphs, title/caption/empty heading actually read in two bounded outputs. Correct only হওয়া পর্যন্ত and locative শরীরে. Owner asked missing designation in ওষুধ কোম্পানীর বড় ভাই; preserve pending confirmation and do not invent এমডি/মালিক. Government dictionary explicitly attests সনাক্ত=শনাক্ত and বালসুলভ, preserve these and older আমদানী/কোম্পানী/বেশী/এন্টিবডি variants. Preserve direct executive quotes, author brother মুনির উদ্দিন আহমেদ and all names; all historical clinical/testing/cost/political/corruption assertions and quantities remain unchanged, no current medical guidance. Fresh source search returned related reports, not attributable same column, originalURL absent. Historical9May share and10Maycaption retained without certifying online date. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-310.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -47095,12 +47162,12 @@
       "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
           "field": "body.0.paragraphs.0",
-          "sha256": "4309ddf23e3f6b8a10b43b7058ab1f5797a2b5c28d9d2532eaf7c68f652d3c7e"
+          "sha256": "ee2bca821c522dd52649e79ca62e6a36b459a5c546be7a7e3356f20eba36efd9"
         },
         {
           "field": "body.0.paragraphs.1",
@@ -47108,7 +47175,7 @@
         },
         {
           "field": "body.0.paragraphs.2",
-          "sha256": "c7d2c90848114e5b1aa0d0219101fc9025632c028e16de789dd2b2859f2dc598"
+          "sha256": "254ee22f3e3dabce8b6fcfdcbbe0d88c13709aa8caa2e3fe9864d82dff2772d9"
         },
         {
           "field": "body.0.paragraphs.3",
@@ -47138,12 +47205,23 @@
           "after": "বিরুদ্ধভাবাপন্ন হয়ে ওঠেন",
           "occurrences": 1,
           "reason": "Correct finite verb ওঠে/ওঠেন only; preserve rhetorical wording, facts and names."
+        },
+        {
+          "field": "body.0.paragraphs.0",
+          "before": "এগুলো বিপত্তি",
+          "after": "এতগুলো বিপত্তি",
+          "occurrences": 1,
+          "reason": "Owner annotation e6130b73-3da5-4169-98eb-e0f97c91297a; context checked; owner-wording-decisions-310.json."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "কৃতিমান ব্যক্তির",
+          "after": "কীর্তিমান ব্যক্তির",
+          "occurrences": 1,
+          "reason": "Owner annotation b2a24880-3445-4410-822b-aabb77712a47; context checked; owner-wording-decisions-310.json."
         }
       ],
-      "unresolved": [
-        "Paragraph0 এগুলো বিপত্তি: owner asked whether এতগুলো intended; preserve.",
-        "Paragraph2 কৃতিমান: owner asked whether কীর্তিমান intended; preserve."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -47213,6 +47291,99 @@
         "referenceBackupHashesVerified": true,
         "pdfPagesVisuallyInspected": 6,
         "allSourceParagraphsVerified": 10
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "356.1",
+            "recordedIssue": "Paragraph0 এগুলো বিপত্তি: owner asked whether এতগুলো intended; preserve.",
+            "description": "Paragraph0 এগুলো বিপত্তি: owner asked whether এতগুলো intended; preserve.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.0",
+                "text": "মরণঘাতী করোনাভাইরাসের সংক্রমণ ঠেকাতে সারা দেশে জনসমাগম নিষিদ্ধ সম্পর্কিত সরকারের নির্দেশ অমান্য করে ব্রাহ্মণবাড়িয়ার সরাইলের খেলাফত মজলিসের নায়েবে আমির মাওলানা যোবায়ের আহমদ আনসারীর জানাজায় হাজার হাজার মানুষ অংশ নেন। মাওলানা সাহেব সৌভাগ্যবান ব্যক্তি। এখন করোনায় আক্রান্ত জীবিত রোগীর কলও অনেক ডাক্তার রিসিভ করেন না, হাসপাতালে ডাক্তার, নার্স, দারোয়ানও করোনারোগী ও তার আত্মীয়-স্বজন থেকে যোজন মাইল দূরে থাকেন, করোনায় মৃত মা’কে সন্তান জঙ্গলে ফেলে দিয়ে আসে, শ্বাসকষ্টে হাসপাতালে অক্সিজেন দেওয়ার লোক খুঁজে পাওয়া যায় না, হাসপাতালের বিছানায় চিকিৎসা ছাড়া একাকী চিৎকার করতে করতে মরতে হয়, মরার পর বউও স্বামীর মরদেহ দেখার আগ্রহ দেখায় না—এমন নির্দয় পৃথিবীতে তিনি হাজার হাজার ভক্তের জানাজা পেয়েছেন। এগুলো বিপত্তি জানা সত্ত্বেও আহম্মক ও নির্বোধ না হলে জনসমাগমে যোগ দিয়ে নিজের মৃত্যু কেউ নিজে ডেকে আনে না। অতি ধার্মিকেরা অতি বিশ্বাসী—ওরা নিজেও মরে অন্যকেও মারে। করোনা ঠেকাতে আল্লাহর ঘর বায়তুল্লাহ’র তাওয়াফ বন্ধ, অধিক লোকের জামায়াতে জুমা ও পাঁচ ওয়াক্ত নামাজ বন্ধ, করোনার সংক্রমণ দীর্ঘায়িত হলে হজও বন্ধ হওয়ার সম্ভাবনা রয়েছে—এই অবস্থায়ও জামায়াতে ফরজ নামাজ আদায়ের চেয়ে ফরজে কেফায়ার জানাজা এদের কাছে গুরুত্বপূর্ণ। নিশ্চয়ই এর পেছনে কোন কারণ রয়েছে। ভাইরাল হওয়া একটি মেসেজে দুইজনের টেলিফোনে কথোপকথন থেকে মনে হলো, বর্তমান সরকারকে একটা উচিত শিক্ষা দেওয়ার জন্য পরিকল্পনা করে বিভিন্ন মাদ্রাসা থেকে জানাজায় লোক জড়ো করা হয়েছে। মেসেজটির সত্যাসত্য যাচাই করার কোন ইনস্ট্রুমেন্ট আমার কাছে নেই। যে ব্রাহ্মণবাড়িয়ায় আনসারি হুজুরের জানাজায় হাজার হাজার লোক অংশগ্রহণ করেন সেই ব্রাহ্মণবাড়িয়ায় শিশু অথৈ-এর করোনা সন্দেহে তার মরদেহ বহনের জন্য মসজিদ কমিটি খাটিয়া দেয়নি, জানাজা পড়াতে কোন ইমাম পাওয়া যায়নি, প্রশাসনিকভাবে গঠিত দাফন কমিটির মাধ্যমে লাশ দাফন করার ব্যবস্থা নেয়া হয়েছে বলে সামাজিক যোগাযোগমাধ্যমে দেখলাম। অন্যদিকে ভারতের তামিলনাড়ুর এক গ্রামে এক ষাঁড়ের শেষকৃত্য অনুষ্ঠানে লকডাউনের ভেতর জমায়েত হয়েছিলো কয়েক হাজার মানুষ।",
+                "sha256": "4309ddf23e3f6b8a10b43b7058ab1f5797a2b5c28d9d2532eaf7c68f652d3c7e"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-310.json",
+          "resolvedAt": "2026-12-20T08:57:40.002303+00:00",
+          "decisions": [
+            {
+              "issueId": "356.1",
+              "slug": "2020-04-26-maolana-ansarir-janaja",
+              "annotationId": "e6130b73-3da5-4169-98eb-e0f97c91297a",
+              "change": {
+                "field": "body.0.paragraphs.0",
+                "before": "এগুলো বিপত্তি",
+                "after": "এতগুলো বিপত্তি",
+                "occurrences": 1,
+                "reason": "Owner annotation e6130b73-3da5-4169-98eb-e0f97c91297a; context checked; owner-wording-decisions-310.json."
+              }
+            }
+          ]
+        },
+        {
+          "issue": {
+            "id": "356.2",
+            "recordedIssue": "Paragraph2 কৃতিমান: owner asked whether কীর্তিমান intended; preserve.",
+            "description": "Paragraph2 কৃতিমান: owner asked whether কীর্তিমান intended; preserve.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.2",
+                "text": "ব্রাহ্মণবাড়িয়া তার অনেক কৃতিমান ব্যক্তির জন্য ভারত উপমহাদেশ ও বিশ্বব্যাপী পরিচিত। এক সময় ব্রাহ্মণবাড়িয়া শিক্ষা ও সংস্কৃতির পীঠস্থান হিসেবে পরিগণিত হতো। শিক্ষা ও সংস্কৃতির পীঠস্থানরূপে পরিচিত ব্রাহ্মণবাড়িয়া জেলাকে বাংলাদেশের সাংস্কৃতিক রাজধানী বলা হয়। বাংলায় ঈশা খাঁ প্রথম অস্থায়ী রাজধানী স্থাপন করেন ব্রাহ্মণবাড়িয়ার সরাইলে। শান্তিনিকেতনের অধ্যাপক, উচ্চাঙ্গ সঙ্গীত শিল্পী, মরণোত্তর স্বাধীনতা পুরস্কারপ্রাপ্ত ওস্তাদ আয়েত আলী খাঁ, সেতার ও সানাইবাদক, সুরসম্রাট, শাস্ত্রীয় সঙ্গীতে ওস্তাদ আলাউদ্দিন খাঁ, ভাষাসৈনিক ধীরেন্দ্রনাথ দত্ত, ‘তিতাস একটি নদীর নাম’ উপন্যাসের লেখক অদ্বৈত মল্লবর্মনের জন্মস্থান ব্রাহ্মণবাড়িয়ায়। ইংল্যান্ডের রানী ওস্তাদ আলাউদ্দিন খাঁকে ‘সুরসম্রাট’ খেতাবে ভূষিত করেন; তিনি ভারতের সর্বোচ্চ রাষ্ট্রীয় খেতাব পদ্মভূষণ লাভ করেন, তাঁকে ঢাকা বিশ্ববিদ্যালয় হতে সম্মানসূচক ‘ডক্টরেট’ ডিগ্রি",
+                "sha256": "c7d2c90848114e5b1aa0d0219101fc9025632c028e16de789dd2b2859f2dc598"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-310.json",
+          "resolvedAt": "2026-12-20T08:57:40.002303+00:00",
+          "decisions": [
+            {
+              "issueId": "356.2",
+              "slug": "2020-04-26-maolana-ansarir-janaja",
+              "annotationId": "b2a24880-3445-4410-822b-aabb77712a47",
+              "change": {
+                "field": "body.0.paragraphs.2",
+                "before": "কৃতিমান ব্যক্তির",
+                "after": "কীর্তিমান ব্যক্তির",
+                "occurrences": 1,
+                "reason": "Owner annotation b2a24880-3445-4410-822b-aabb77712a47; context checked; owner-wording-decisions-310.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-20T08:57:40.002303+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "da039d00df86dad346bff22f0115592978a78a51a51c879555f898ed47bd4034",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-12T11:33:02.560137+00:00",
+          "recordedAt": "2026-12-12T11:33:03.611629+00:00",
+          "paragraphsRead": 8,
+          "titleAndCaptionReviewed": true,
+          "titleSha256": "da039d00df86dad346bff22f0115592978a78a51a51c879555f898ed47bd4034",
+          "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+          "headings": [
+            {
+              "section": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "notes": "Full eight stored paragraphs plus title/caption/empty heading actually read in two bounded outputs. One finite verb spelling ওঠেন; preserve paragraph2ending ডিগ্রি continuing3দেওয়া and3হ্যারিসনের continuing4উদ্যোগে. Owner asked ambiguous এগুলো বিপত্তি and কৃতিমান; retain both without inferring extra quantifier or substituting different adjective. Preserve historical pandemic/religious/political/cultural/geographic assertions, all proper-name spellings and quoted claims/statistics/dates. Keep dictionary-attested গোঁয়ার্তুমি and বালসুলভ. SourceURL absent, exact-title/byline query returned unrelated material, no independent primary date/identity confirmation. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-310.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -48213,11 +48384,11 @@
       "title": "জনগণের ওপর আস্থা নেই",
       "url": "https://zeauddinahmed.com/articles/2020-02-16-jngner-opr-astha-nei",
       "baselineTextSha256": "0f42e2c8be0738e23981c30708f0f493fcfcab52d35dfbbfb35a33161b0c2237",
-      "paragraphCount": 9,
+      "paragraphCount": 8,
       "identity": "verified",
       "datesAndProvenance": "verified",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -48226,41 +48397,43 @@
         },
         {
           "field": "body.0.paragraphs.1",
-          "sha256": "427e792cdacca9350cb29e4771fca971748383464f9567b8325eb7678eda6e99"
-        },
-        {
-          "field": "body.0.paragraphs.2",
           "sha256": "4f3ecc0e0576437038b466e2c219f20acc0de1fff0948bb124ae8e355716fd1c"
         },
         {
-          "field": "body.0.paragraphs.3",
+          "field": "body.0.paragraphs.2",
           "sha256": "8fd95616bf1a28718e6ece0e06dd89d790a07b9bfe0073946e313b173383749e"
         },
         {
-          "field": "body.0.paragraphs.4",
+          "field": "body.0.paragraphs.3",
           "sha256": "018162591a10beac0e59005bac9a5c05ffd3ebe68ac94275c527dc6373e10d86"
         },
         {
-          "field": "body.0.paragraphs.5",
+          "field": "body.0.paragraphs.4",
           "sha256": "e44d4649eb7d9baf533dc6e87c7f383675f37b1b2a6b03daabc697a8a4e05607"
         },
         {
-          "field": "body.0.paragraphs.6",
+          "field": "body.0.paragraphs.5",
           "sha256": "54148962c560f65650b477afc97873e30a1263542e019431db99ff0259a94aab"
         },
         {
-          "field": "body.0.paragraphs.7",
+          "field": "body.0.paragraphs.6",
           "sha256": "69ac0ab22ad8c3f4cdae618f0e81d4ba344a051df8db32a490090452ee89a851"
         },
         {
-          "field": "body.0.paragraphs.8",
+          "field": "body.0.paragraphs.7",
           "sha256": "d8c299470392a71b3af9679374455c45537aa7eef3e9c8bda0bae5330600b2af"
         }
       ],
-      "changes": [],
-      "unresolved": [
-        "Paragraph1 is repeated verbatim at start of2. Owner asked whether to remove first duplicate paragraph; no structural deletion authorized yet, original preserved."
+      "changes": [
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "ক্ষমতায় থেকে কোনো দলই হারতে চায় না; এটা শুধু ক্ষমতার মোহ নয়, নির্বাচনের পর নির্যাতনের শিকার হওয়ার আশঙ্কাও। কারণ নির্বাচনে হেরে গেলেই দলীয় নেতা-কর্মীদের ওপর নির্যাতন নেমে আসে। ক্ষমতায় এসেই তাদের নেতা-কর্মীদের ওপর অতীতের নির্যাতনের প্রতিশোধ তুলতে থাকে। এই প্রতিশোধস্পৃহা চক্রাকারে আবর্তিত হয় বলে এর কোন শেষ নেই।",
+          "after": "",
+          "occurrences": 1,
+          "reason": "Owner annotation b2ca215f-acc2-4e5d-b843-3c66d9817bb5 explicitly approved removing first standalone duplicate, retaining complete following paragraph. Applied in catalog-cleanup.ts; frozen source unchanged."
+        }
       ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -48332,6 +48505,82 @@
         "referenceBackupHashesVerified": true,
         "pdfPagesVisuallyInspected": 6,
         "allSourceParagraphsVerified": 13
+      },
+      "structuralCleanupEvidence": {
+        "checkpoint": "owner-wording-decisions-310.json",
+        "sourceParagraphCount": 9,
+        "currentParagraphCount": 8,
+        "removedSourceParagraphIndex": 1,
+        "removedSha256": "427e792cdacca9350cb29e4771fca971748383464f9567b8325eb7678eda6e99",
+        "retainedFollowingParagraphSha256": "4f3ecc0e0576437038b466e2c219f20acc0de1fff0948bb124ae8e355716fd1c",
+        "notes": "All original content remains in continuation paragraph; earlier duplicate alone omitted from public presentation."
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "366.1",
+            "recordedIssue": "Paragraph1 is repeated verbatim at start of2. Owner asked whether to remove first duplicate paragraph; no structural deletion authorized yet, original preserved.",
+            "description": "Paragraph1 is repeated verbatim at start of2. Owner asked whether to remove first duplicate paragraph; no structural deletion authorized yet, original preserved.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.1",
+                "text": "ক্ষমতায় থেকে কোনো দলই হারতে চায় না; এটা শুধু ক্ষমতার মোহ নয়, নির্বাচনের পর নির্যাতনের শিকার হওয়ার আশঙ্কাও। কারণ নির্বাচনে হেরে গেলেই দলীয় নেতা-কর্মীদের ওপর নির্যাতন নেমে আসে। ক্ষমতায় এসেই তাদের নেতা-কর্মীদের ওপর অতীতের নির্যাতনের প্রতিশোধ তুলতে থাকে। এই প্রতিশোধস্পৃহা চক্রাকারে আবর্তিত হয় বলে এর কোন শেষ নেই।",
+                "sha256": "427e792cdacca9350cb29e4771fca971748383464f9567b8325eb7678eda6e99"
+              },
+              {
+                "field": "body.0.paragraphs.2",
+                "text": "ক্ষমতায় থেকে কোনো দলই হারতে চায় না; এটা শুধু ক্ষমতার মোহ নয়, নির্বাচনের পর নির্যাতনের শিকার হওয়ার আশঙ্কাও। কারণ নির্বাচনে হেরে গেলেই দলীয় নেতা-কর্মীদের ওপর নির্যাতন নেমে আসে। ক্ষমতায় এসেই তাদের নেতা-কর্মীদের ওপর অতীতের নির্যাতনের প্রতিশোধ তুলতে থাকে। এই প্রতিশোধস্পৃহা চক্রাকারে আবর্তিত হয় বলে এর কোন শেষ নেই। অন্যদিকে জোর করে ক্ষমতাচ্যুত করাও আগের মতো তত সহজ নয়। কারণ জনগণের দৃষ্টিভঙ্গির বদল হয়েছে—হরতালের ডাকে কেউ এখন আর সাড়া দেয় না। রাস্তায় জনসভা বা মিছিল করলে জনগণের ভোগান্তির কূলকিনারা থাকে না। অন্যদিকে বিএনপির আগুন সন্ত্রাসের পর জনস্বার্থে পুলিশও মারমুখী অবস্থানে থাকে; এসব ক্ষেত্রে পুলিশের আইনগত ব্যবস্থা নেয়া সহজ, কারণ রাস্তা-ঘাটে মিছিল, জনসভা করা বৈধ নয়। আগের মতো ‘জনতার মঞ্চ’ তৈরি করার ক্ষমতা বিএনপির নেই। বিএনপির কোমর ভেঙে গেছে—আওয়ামী লীগের সাধারণ সম্পাদকের এই বক্তব্যটি শ্রুতিকটু হলেও মেয়র নির্বাচনের পর আমারও তাই মনে হয়েছে। যুবক এবং কিশোরদের ওপর এক সময় বিএনপির প্রায় একচেটিয়া প্রভাব থাকলেও এখন রদবদল হয়েছে। এবারের নির্বাচনে কিশোর এবং যুবকদের ‘জয় বাংলা’ স্লোগান দিতে শুনেছি। এটা আওয়ামী লীগের দীর্ঘদিন ক্ষমতায় থাকার জন্যও হতে পারে।",
+                "sha256": "4f3ecc0e0576437038b466e2c219f20acc0de1fff0948bb124ae8e355716fd1c"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-310.json",
+          "resolvedAt": "2026-12-20T08:57:40.002303+00:00",
+          "decisions": [
+            {
+              "issueId": "366.1",
+              "slug": "2020-02-16-jngner-opr-astha-nei",
+              "annotationId": "b2ca215f-acc2-4e5d-b843-3c66d9817bb5",
+              "structuralChange": {
+                "field": "body.0.paragraphs.1",
+                "before": "ক্ষমতায় থেকে কোনো দলই হারতে চায় না; এটা শুধু ক্ষমতার মোহ নয়, নির্বাচনের পর নির্যাতনের শিকার হওয়ার আশঙ্কাও। কারণ নির্বাচনে হেরে গেলেই দলীয় নেতা-কর্মীদের ওপর নির্যাতন নেমে আসে। ক্ষমতায় এসেই তাদের নেতা-কর্মীদের ওপর অতীতের নির্যাতনের প্রতিশোধ তুলতে থাকে। এই প্রতিশোধস্পৃহা চক্রাকারে আবর্তিত হয় বলে এর কোন শেষ নেই।",
+                "after": "",
+                "occurrences": 1,
+                "reason": "Owner annotation b2ca215f-acc2-4e5d-b843-3c66d9817bb5 explicitly approved removing first standalone duplicate, retaining complete following paragraph. Applied in catalog-cleanup.ts; frozen source unchanged."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-20T08:57:40.002303+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "92897c0e55470032ec53d8ea66fd599ab60fc2f2951d32da756f24ef0be922b9",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-12T11:47:58.377148+00:00",
+          "recordedAt": "2026-12-12T11:48:55.637253+00:00",
+          "paragraphsRead": 9,
+          "titleAndCaptionReviewed": true,
+          "titleSha256": "92897c0e55470032ec53d8ea66fd599ab60fc2f2951d32da756f24ef0be922b9",
+          "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+          "headings": [
+            {
+              "section": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "notes": "Full nine stored paragraphs plus title/caption/empty heading actually read in three bounded outputs during232CI. No clear spelling or punctuation corrections. Exact paragraph1 repeated as prefix of2, independently asserted in frozen export; owner asked about deleting duplication because beyond spelling-only scope. Preserve all full quoted consultant/political utterances; all reported election/legal/political allegations, dates, percentage rules and historical claims unchanged; no current election/legal guidance. Preserve pronoun/genitive colloquialisms, এম্বেসী/সেশন and distinct names; no EVM expansion inserted where not erroneous. OriginalURL absent, fresh exact-title/byline query returned unrelated material;15Februaryshare/16Februarycaption not independent primary date proof. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-310.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -48796,7 +49045,7 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -48805,7 +49054,7 @@
         },
         {
           "field": "body.0.paragraphs.1",
-          "sha256": "6dd00e059b34afa06ac93c17f8131959a1be42e027ee085a7a0e80e89905411a"
+          "sha256": "3abd4903b1ea04dbb6693b618f44d973c5b26c949bb671ec2a649e17a17c1a16"
         },
         {
           "field": "body.0.paragraphs.2",
@@ -48849,11 +49098,16 @@
           "after": "ধ্বংস হয়ে গেলে",
           "occurrences": 1,
           "reason": "Correct unambiguous converb/case spelling only; preserve all names, meaning and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "before": "সোলেইমানির সহায়তায়",
+          "after": "সোলেইমানিকে হত্যার মাধ্যমে",
+          "occurrences": 1,
+          "reason": "Owner annotation 25d542a3-8d98-4f5c-ab04-d4811a592b3e; context checked; owner-wording-decisions-310.json."
         }
       ],
-      "unresolved": [
-        "Paragraph1 সোলেইমানির সহায়তায়: owner asked whether intended সোলেইমানিকে হত্যার মাধ্যমে; meaning-sensitive original remains unchanged."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -48885,6 +49139,68 @@
         "issueIds": [
           "371.1"
         ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "371.1",
+            "recordedIssue": "Paragraph1 সোলেইমানির সহায়তায়: owner asked whether intended সোলেইমানিকে হত্যার মাধ্যমে; meaning-sensitive original remains unchanged.",
+            "description": "Paragraph1 সোলেইমানির সহায়তায়: owner asked whether intended সোলেইমানিকে হত্যার মাধ্যমে; meaning-sensitive original remains unchanged.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.1",
+                "text": "জেনারেল সোলেইমানিকে হত্যা করার পেছনে অজুহাত হচ্ছে, মার্কিন যুক্তরাষ্ট্র এবং তাদের মিত্রবাহিনীর শত শত হাজার হাজার সেনার মৃত্যু ও আহত হওয়ার জন্য সোলেইমানি এবং তার কুদস বাহিনী দায়ী। আরেক অজুহাত হচ্ছে, কাসেম সোলেইমানির সহায়তায় ইরানের দিল্লি ও লন্ডন হামলার পরিকল্পনা নস্যাৎ করা সম্ভব হয়েছে; কারণ কাসেম সোলেইমানি দিল্লি ও লন্ডনে হামলার পরিকল্পনা করেছিলেন। এছাড়াও এই ঘটনার পূর্বে মার্কিন হামলায় ইরান-সমর্থিত বাগদাদের হিজবুল্লাহ গোষ্ঠীর ৩০ জনের মৃত্যুর পর বাগদাদে মার্কিন দূতাবাসে হামলা চালানো হয়। মার্কিনীদের এই হামলার প্রতিশোধ নিতে ইরান-সমর্থিত হিজবুল্লাহ গ্রুপ বাগদাদে মার্কিন দূতাবাসে হামলা, ভাঙচুর, আগুন লাগায়। সাদ্দাম হোসেনের পতনের পর ইরাকে মার্কিন সেনাবাহিনী ও সেনাঘাঁটির উপর যে সকল হামলা হয়েছে তার পেছনে সোলেইমানির হাত রয়েছে বলে মার্কিন যুক্তরাষ্ট্র মনে করে থাকে। আমেরিকার অভিযোগ হচ্ছে, লেবাননের হিজবুল্লাহ, ফিলিস্তিনের হামাসসহ ইসলামী জিহাদি গোষ্ঠী এবং যুক্তরাষ্ট্র ঘোষিত মধ্যপ্রাচ্যের সন্ত্রাসী গোষ্ঠীদের অর্থ, প্রশিক্ষণ, অস্ত্র সরবরাহ করছে ইরানের কুদস ফোর্স। ডোনাল্ড ট্রাম্পের অভিমত হচ্ছে, সোলেইমানিকে আরও আগে খুন করা হলে মার্কিন যুক্তরাষ্ট্র ও তাদের মিত্রদের আরও কিছু লোক জানে বেঁচে যেত।",
+                "sha256": "6dd00e059b34afa06ac93c17f8131959a1be42e027ee085a7a0e80e89905411a"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-310.json",
+          "resolvedAt": "2026-12-20T08:57:40.002303+00:00",
+          "decisions": [
+            {
+              "issueId": "371.1",
+              "slug": "2020-01-12-smr-bishard-soleimani",
+              "annotationId": "25d542a3-8d98-4f5c-ab04-d4811a592b3e",
+              "change": {
+                "field": "body.0.paragraphs.1",
+                "before": "সোলেইমানির সহায়তায়",
+                "after": "সোলেইমানিকে হত্যার মাধ্যমে",
+                "occurrences": 1,
+                "reason": "Owner annotation 25d542a3-8d98-4f5c-ab04-d4811a592b3e; context checked; owner-wording-decisions-310.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-20T08:57:40.002303+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "4460614648a798f72c9a65db326c9400aa9c17a796ea1113c6a178672ab0e2a5",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-12T11:52:49.292582+00:00",
+          "recordedAt": "2026-12-12T11:56:54.746494+00:00",
+          "paragraphsRead": 7,
+          "titleAndCaptionReviewed": true,
+          "titleSha256": "4460614648a798f72c9a65db326c9400aa9c17a796ea1113c6a178672ab0e2a5",
+          "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+          "headings": [
+            {
+              "section": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "notes": "Full seven paragraphs plus title/caption/empty heading actually read in two bounded outputs during233build. Three clear future spelling candidates উঠে আসা,কর্মকাণ্ড চালায়,হয়ে গেলে. Owner asked ambiguous সহায়তায় wording, no substitution or factual assessment. Preserve all military/geopolitical/war-casualty/attack/alleged-responsibility assertions, predictions, proper-name transliterations, numbers/dates and direct quotes, not current conflict reporting. Keep older মার্কিনীদের/চারিদিকে/ধর্না/প্রণালী and original rhetorical syntax. SourceURL absent, fresh exact-title/byline query returned no results;11Januaryshare/12Januarycaption not independent primary publication proof. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-310.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -49090,7 +49406,7 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -49107,7 +49423,7 @@
         },
         {
           "field": "body.0.paragraphs.3",
-          "sha256": "40868c41594fa9ed708c5e23026754450d46cbf4d6905b9466a4923607677f24"
+          "sha256": "0275b6da8f54fe890975bd84e77b833e0bb0190860773b73ca9aee52a137c2d4"
         },
         {
           "field": "body.0.paragraphs.4",
@@ -49146,10 +49462,16 @@
           "sha256": "3bbcec940649afe2184121794473a4ee2f45ab69a256b4a059d14d78ed7ff3e0"
         }
       ],
-      "changes": [],
-      "unresolved": [
-        "Paragraph3 অনেক ইসলামি ধর্মতত্ত্বের: owner asked whether ধর্মতত্ত্ববিদের intended; original retained, no automatic addition."
+      "changes": [
+        {
+          "field": "body.0.paragraphs.3",
+          "before": "অনেক ইসলামি ধর্মতত্ত্বের",
+          "after": "অনেক ইসলামি ধর্মতত্ত্ববিদের",
+          "occurrences": 1,
+          "reason": "Owner annotation d595557b-e166-40f4-bad7-bb758de677f6; context checked; owner-wording-decisions-310.json."
+        }
       ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -49191,6 +49513,68 @@
         "issueIds": [
           "374.1"
         ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "374.1",
+            "recordedIssue": "Paragraph3 অনেক ইসলামি ধর্মতত্ত্বের: owner asked whether ধর্মতত্ত্ববিদের intended; original retained, no automatic addition.",
+            "description": "Paragraph3 অনেক ইসলামি ধর্মতত্ত্বের: owner asked whether ধর্মতত্ত্ববিদের intended; original retained, no automatic addition.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.3",
+                "text": "আইনি জটিলতা ছাড়াও সামাজিক সংস্কার ও ধর্মীয় প্রতিবন্ধকতার জন্য মানুষ জীবনকালে বা মরণোত্তর অঙ্গদানে আগ্রহী হয় না। কোরআন-হাদিসে এ বিষয়ে সুস্পষ্ট নির্দেশনা না থাকায় আমাদের ধর্মীয় দৃষ্টিকোণ থেকে জীবিতকালে বা মরণোত্তর অঙ্গ-প্রত্যঙ্গ দানে আলেমদের মধ্যে মতভেদ রয়েছে। মিসরের আল আজহার বিশ্ববিদ্যালয়ের পণ্ডিতগণসহ পৃথিবীর বহু খ্যাতিমান আলেমের মতে, কিছু শর্তসাপেক্ষে অঙ্গ-প্রত্যঙ্গ দানে ইসলাম ধর্মে কোন বাধা নেই। ইসলাম ধর্মতত্ত্বের প্রফেসর সাইম ইয়েপ্রেমের মতে, অঙ্গ প্রদানে ইসলাম ধর্মের কোথাও নিষেধাজ্ঞা না থাকায় অঙ্গদান অনুমোদনযোগ্য। তার মতো অনেক ইসলামি ধর্মতত্ত্বের এমন ফতোয়ার কারণে সৌদি আরবসহ বহু ইসলামি দেশেই অঙ্গদান অনুমোদিত ও তা দীর্ঘদিন থেকেই বাস্তবায়িত হচ্ছে। ২০০৮ সনে অনুষ্ঠিত আন্তর্জাতিক সম্মেলনে অংশগ্রহণকারী ইসলামবিশারদগণ অঙ্গদানের ব্যাপারে ইতিবাচক মতৈক্যে পৌঁছান। এমন মতৈক্য থাকা সত্ত্বেও মুসলিম-প্রধান দেশগুলোতে জীবিতকালে বা মরণোত্তর অঙ্গদানে মুসলমানদের মধ্যে অনীহা লক্ষ্য করা যায়। কোন কোন অঙ্গদান সব ধর্মের জীবিত মানুষের জন্য ভীতিজনক ও ঝুঁকিপূর্ণ; মরণের পর ভীতি ও ঝুঁকি তিরোহিত হলেও মরণোত্তর অঙ্গদানে মুসলমানের অঙ্গদানে অনীহা দেখা যায় এবং এর প্রধান কারণ কিছু আলেমের অঙ্গ প্রদানের ক্ষেত্রে বিরুদ্ধাচারণ। মালিকানাবহির্ভূত বস্তু ক্রয়-বিক্রয় বা দান করা হারাম বিধায় সৃষ্টিকর্তার মালিকানাধীন মানবের অঙ্গ-প্রত্যঙ্গ দান বা ক্রয়-বিক্রয় করা, মরণোত্তর দানের অসিয়ত করা তাদের মতে হারাম ও নিষিদ্ধ; তবে তারাই আবার বলেন যে, বুকের দুধ যেহেতু একজন মা অন্য মা’য়ের সন্তানকে খাওয়ানোর ক্ষেত্রে কোন ধর্মীয় বিধি-নিষেধ নেই সেহেতু দুধের মতো প্রবাহিত রক্ত দান ও ক্রয়-বিক্রয় করা যাবে।",
+                "sha256": "40868c41594fa9ed708c5e23026754450d46cbf4d6905b9466a4923607677f24"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-310.json",
+          "resolvedAt": "2026-12-20T08:57:40.002303+00:00",
+          "decisions": [
+            {
+              "issueId": "374.1",
+              "slug": "2019-12-22-angg-prtyngg-sngyojne-dhrm",
+              "annotationId": "d595557b-e166-40f4-bad7-bb758de677f6",
+              "change": {
+                "field": "body.0.paragraphs.3",
+                "before": "অনেক ইসলামি ধর্মতত্ত্বের",
+                "after": "অনেক ইসলামি ধর্মতত্ত্ববিদের",
+                "occurrences": 1,
+                "reason": "Owner annotation d595557b-e166-40f4-bad7-bb758de677f6; context checked; owner-wording-decisions-310.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-20T08:57:40.002303+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "a7d6cb9e6b017ccfc30d5cd16e14bda51b189c4487bff5c99b91015510efb8c6",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-12T11:59:41.306977+00:00",
+          "recordedAt": "2026-12-12T11:59:42.202741+00:00",
+          "paragraphsRead": 13,
+          "titleAndCaptionReviewed": true,
+          "titleSha256": "a7d6cb9e6b017ccfc30d5cd16e14bda51b189c4487bff5c99b91015510efb8c6",
+          "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+          "headings": [
+            {
+              "section": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "notes": "Full thirteen stored paragraphs plus title/caption/empty heading actually read in three bounded outputs. No clear spelling or punctuation edit applied; owner asked whether ধর্মতত্ত্বের should be ধর্মতত্ত্ববিদের in paragraph3, preserve original until confirmed and exclude complete count. Government dictionary distinguishes theology ধর্মতত্ত্ব and theologian ধর্মতত্ত্ববিদ; not an automatic factual substitution. Dictionary attests বিধ্বংস as noun destruction, retain nominal বিমান বিধ্বংস হলে rather than forcibly replace with adjective বিধ্বস্ত. Preserve all religious/medical/legal/history claims, donor/private/public names and all figures/dates, direct scripture/English quotes, older আঙ্গুল and title/caption. Preserve intake0–2andbio/email11–12, paragraph7endingঅপরাপর continuing8অঙ্গ-প্রত্যঙ্গ; no structural cleanup or medical/religious advice. SourceURL absent, fresh title/byline query unrelated;21Decshare/22Deccaption not primary online date proof. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-310.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -49532,6 +49916,11 @@
         "issueIds": [
           "377.1"
         ]
+      },
+      "latestOwnerDecisionEvidence": {
+        "checkpoint": "owner-wording-decisions-310.json",
+        "annotationId": "0bee729d-6387-4a6e-85f5-eb9539782652",
+        "status": "Research completed without identifying exact record; damaged name preserved, generic reconstruction proposed only."
       }
     },
     {
@@ -49544,7 +49933,7 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -49577,7 +49966,7 @@
         },
         {
           "field": "body.0.paragraphs.7",
-          "sha256": "0946bfede014fbc460387a8506714d052fb0c3db62f1ceccaea6b057a3aeea41"
+          "sha256": "edfd45f2ee58991f693210c1c5c1c11954bdff8a083db1a61219ff2aa549357b"
         },
         {
           "field": "body.0.paragraphs.8",
@@ -49628,11 +50017,16 @@
           "after": "রসুন খেয়ে মসজিদে যেতে",
           "occurrences": 1,
           "reason": "Correct unambiguous case/finite/infinitive spelling only; preserve quotes, names and all numerical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.7",
+          "before": "প্রয়োজনাতিরিক্ত পণ্য করে থাকে",
+          "after": "প্রয়োজনাতিরিক্ত পণ্য ক্রয় এবং মজুদ করে থাকে",
+          "occurrences": 1,
+          "reason": "Owner annotation a26ac2dd-9c36-48a8-a70b-6ad34baffcc8; context checked; owner-wording-decisions-310.json."
         }
       ],
-      "unresolved": [
-        "Paragraph7 প্রয়োজনাতিরিক্ত পণ্য করে থাকে: owner asked missing verb ক্রয় or মজুদ; original retained."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -49670,6 +50064,68 @@
         "issueIds": [
           "378.1"
         ]
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "378.1",
+            "recordedIssue": "Paragraph7 প্রয়োজনাতিরিক্ত পণ্য করে থাকে: owner asked missing verb ক্রয় or মজুদ; original retained.",
+            "description": "Paragraph7 প্রয়োজনাতিরিক্ত পণ্য করে থাকে: owner asked missing verb ক্রয় or মজুদ; original retained.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.7",
+                "text": "আমাদের দেশেও পিয়াজ উৎপাদন হয়। বছরে আমাদের চাহিদা ২৮ টনের (কারও কারও মতে ২৪ টন) বিপরীতে আমরা উৎপাদন করি ২২-২৩ টন। দেশে উৎপাদিত এ পিয়াজের ৩০ শতাংশ নষ্ট হয় অব্যবস্থাপনা ও সংরক্ষণ সংকটের কারণে। তাই ঘাটতি থাকে ১০ টনের মতো। সেই কারণে সারা বছরেই আমাদের উৎপাদিত পিয়াজের পাশাপাশি ভারতের পিয়াজ বাজারে দেখা যায়। আমরা ধান, পাট, সবজি, মাছ ইত্যাদি উৎপাদনে অনেক সাফল্য অর্জন করেছি। এবার তো ধান উৎপাদন এত বেশি হয়েছে যে, কৃষকেরা ধানের ন্যায্য মূল্যই পায়নি; সরকার বাধ্য হয়ে চাল রফতানির ঘোষণা দিয়েছিল। প্রচুর মজুদ থাকা সত্ত্বেও এখন চালের দামও বেড়ে যাচ্ছে। ন্যায্য দর না পেয়ে বহু কৃষক আলু, বেগুন, দুধ রাস্তায় ফেলে প্রতিবাদ করেছে। পণ্যের জোগানের তুলনায় চাহিদা কম থাকা, সংরক্ষণের আধুনিক ব্যবস্থাদি গড়ে না ওঠা এবং বিপণনের সুব্যবস্থা না থাকায় অনেক উৎপাদিত পণ্য নিয়ে মাঝে মাঝে কৃষকদের এমন সমস্যায় পড়তে হয়। তবে দেশে মজুত পর্যাপ্ত থাকলে অশিক্ষায় কিছু মানুষ গুজবে বিশ্বাস করে প্রয়োজনাতিরিক্ত পণ্য করে থাকে; সম্প্রতি গুজবে বেশি দামে অনেক লবণ বিক্রি হয়েছে। ঘরে মজুদ করার ব্যাপারেও ধর্মে নিষেধ করা হয়েছে—মজুদদারের বিরুদ্ধে হাদিসে বলা হয়েছে—‘যে সব লোক আন্দাজ-অনুমান করে খাদ্যদ্রব্য কিনত, রাসুলুল্লাহ (সা.)-এর সামনে তাদের শাস্তি দেওয়া হতো, যাতে তারা সেগুলো নিজেদের স্থানে নিয়ে যাবার পরই বিক্রি করে (গুদামজাত না করে)’—সহীহ বোখারি শরিফ-৯৯৫। পরিবহন ধর্মঘটের কারণে এখন সব পণ্যের দাম বেড়ে যাবে।",
+                "sha256": "0946bfede014fbc460387a8506714d052fb0c3db62f1ceccaea6b057a3aeea41"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-310.json",
+          "resolvedAt": "2026-12-20T08:57:40.002303+00:00",
+          "decisions": [
+            {
+              "issueId": "378.1",
+              "slug": "2019-11-24-piyajer-jhanj",
+              "annotationId": "a26ac2dd-9c36-48a8-a70b-6ad34baffcc8",
+              "change": {
+                "field": "body.0.paragraphs.7",
+                "before": "প্রয়োজনাতিরিক্ত পণ্য করে থাকে",
+                "after": "প্রয়োজনাতিরিক্ত পণ্য ক্রয় এবং মজুদ করে থাকে",
+                "occurrences": 1,
+                "reason": "Owner annotation a26ac2dd-9c36-48a8-a70b-6ad34baffcc8; context checked; owner-wording-decisions-310.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-20T08:57:40.002303+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "4801869ea468d765536d67cac69bb4c7a678514e06f1ba888d8c2b7ae6086d72",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-12T12:04:45.756700+00:00",
+          "recordedAt": "2026-12-12T12:07:43.204327+00:00",
+          "paragraphsRead": 13,
+          "titleAndCaptionReviewed": true,
+          "titleSha256": "4801869ea468d765536d67cac69bb4c7a678514e06f1ba888d8c2b7ae6086d72",
+          "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+          "headings": [
+            {
+              "section": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "notes": "Full thirteen paragraphs plus title/caption/empty heading actually read in three bounded outputs during234packaging. Four narrow future spelling candidates হওয়ার কারণে,না ওঠা,নাভিশ্বাস ওঠে,মসজিদে যেতে. Owner asked missing verb after পণ্য; no guessing. Preserve all historical economic/agricultural/medical/religious/asserted-policy facts/counts/date/amounts and direct hadith quote and named coworker জহুরুল ইসলাম নসু. Preserve all statistics units টন despite377author correction note লক্ষ টন; informational unit correction outside spelling-only scope, not applied. Preserve intake0–2andbio/email11–12. Dictionary confirms পিয়াজ and পেয়াজ valid variants; no blanket modernization. SourceURL absent, exact-title/byline query did not recover attributable primary;23Novshare/24Novcaption not independent online publication proof. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-310.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
@@ -52969,7 +53425,7 @@
       "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "verified-with-documented-unknowns",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -52994,7 +53450,7 @@
         },
         {
           "field": "body.0.paragraphs.5",
-          "sha256": "851173beebdac83e2646e2c45baa9534287a2048aa1021b7977e2c864bec0fbf"
+          "sha256": "e668f7957d2231a5565dd7042225a54eb5f519bfbf32ea52596815c79542871c"
         },
         {
           "field": "body.0.paragraphs.6",
@@ -53006,7 +53462,7 @@
         },
         {
           "field": "body.0.paragraphs.8",
-          "sha256": "ca142385b425059a57bdc58cfa61cf649fe04aa32c99220d63fef4a6abf929f5"
+          "sha256": "27bcdf79cc18df61fdb34e624fbe024963c66a71c04cea6a9b1cbc33da7d001b"
         },
         {
           "field": "body.0.paragraphs.9",
@@ -53028,12 +53484,23 @@
           "after": "ঘনিষ্ঠ সম্পর্ক গড়ে ওঠে।",
           "occurrences": 1,
           "reason": "Correct finite ওঠে only; preserve all proper names, recollections and historical assertions."
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "before": "সতেজ হতে উঠে",
+          "after": "সতেজ হয়ে ওঠে",
+          "occurrences": 1,
+          "reason": "Owner annotation d9f0cf78-66a9-4e7c-99b8-b3abce70c232; context checked; owner-wording-decisions-310.json."
+        },
+        {
+          "field": "body.0.paragraphs.8",
+          "before": "ঈর্ষান্বিত জনপ্রিয়তা",
+          "after": "ঈর্ষণীয় জনপ্রিয়তা",
+          "occurrences": 1,
+          "reason": "Owner annotation 810f68d9-719e-44cb-a290-3ac1e952f09b; context checked; owner-wording-decisions-310.json."
         }
       ],
-      "unresolved": [
-        "Paragraph5 সতেজ হতে উঠে: owner asked whether সতেজ হয়ে ওঠে intended; original retained.",
-        "Paragraph8 ঈর্ষান্বিত জনপ্রিয়তা: owner asked whether ঈর্ষণীয় জনপ্রিয়তা intended; original retained."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -53103,6 +53570,99 @@
         "referenceBackupHashesVerified": true,
         "pdfPagesVisuallyInspected": 5,
         "allSourceParagraphsVerified": 11
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "404.1",
+            "recordedIssue": "Paragraph5 সতেজ হতে উঠে: owner asked whether সতেজ হয়ে ওঠে intended; original retained.",
+            "description": "Paragraph5 সতেজ হতে উঠে: owner asked whether সতেজ হয়ে ওঠে intended; original retained.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.5",
+                "text": "মানুষের একটি জীবনে হাসির তুলনায় কান্না একটু বেশি। সুস্থভাবে জীবনযাপনের জন্য হাস্যরসের প্রয়োজন অপরিহার্য; তাই আজকাল বিভিন্ন পার্কে জোটবদ্ধ হয়ে অনেক বন্ধুকে একত্রে হাসির ব্যায়াম করতে দেখা যায়। সুস্থ জীবন নিয়ে বেশি দিন বেঁচে থাকার এই প্রয়াস হাসির গুরুত্বকে অপরিহার্য করে তোলে। কিন্তু অনেকে মনে করেন, জনসম্মুখে হাসি-কান্নার শব্দ একজন ব্যক্তির ব্যক্তিত্ব নষ্ট করে থাকে। এজন্য প্রিয়জনের মৃত্যুতেও অনেকে কাঁদেন না; প্রিয়জনের মৃত্যুতে ‘গান্ধী’ সিনেমায় গান্ধীর কান্নার চিত্রটি খেয়াল করলে বিষয়টি স্পষ্ট হবে। ব্যক্তিত্বের কৃত্রিম আবরণে ঢাকা এ মানুষগুলো হাসির বেগ দমন করেন অনুশীলন করে। অ্যাটিকেট অ্যান্ড ম্যানারের দাপটে কোথাও কোথাও জোরে হাসা কঠিন অপরাধ। তবে ব্যক্তি ও স্থানভেদে কখনও কখনও অট্টহাসিও গ্রহণযোগ্য হয়। কাজী নজরুল ইসলামের অট্টহাসিতে ছাদ ফেটে গেলেও কেউ সৌজন্যবিরোধী ভাবতো না। কমেডি সাহিত্য মানেই হাস্যরসের ছড়াছড়ি। তবে শিল্পসম্মত কমেডি না হলে ঔচিত্যবোধের ব্যাঘাত ঘটে। কমেডির পরিবেশনে বাংলা সিনেমায় কৌতুক অভিনেতাদের সবাই সমান দক্ষ ছিলেন তা বলা যাবে না। আমার জীবনে প্রথম দেখা সিনেমা ‘বাহার’; এই সিনেমায় শেরেগুল এলেই সিনেমা হলে সবাইকে হাসতে দেখেছি। চলচ্চিত্র বিনোদনের মাধ্যম হিসেবে বিবেচিত হয় বিধায় কমেডি চলচ্চিত্রের অপরিহার্য উপাদান। নির্বাক চলচ্চিত্রে কৌতুক অভিনেতাদের পোশাক-পরিচ্ছদ, চলাফেরা, চাল-চলন, অঙ্গ-ভঙ্গি দ্বারা হাসির ফোয়ারার সৃষ্টি হয়। চার্লি চ্যাপলিনকে দেখলেই দর্শক হাসিমুখে সতেজ হতে উঠে; তাকে সংলাপ উচ্চারণ করতে হয় না। তবে উপযোগী সংলাপ পরিবেশনায় বাচনভঙ্গি হাস্যরস সৃষ্টিতে প্রধান অনুষঙ্গ। অনেকে কাতুকুতু দিয়ে হাসানোর কসরত করে থাকেন। ভাঁড় আর কৌতুক অভিনেতা এক নয়; ভাঁড়ামিতে অতিনাটকীয়তা থাকে। সংলাপ, ভাষা, উচ্চারণ আর অভিনেতার অঙ্গভঙ্গি দ্বারা কৌতুক এবং ভাঁড়ামির পার্থক্য দর্শক বুঝতে পারে। তবে দর্শকভেদে কৌতুক আর ভাঁড়ামির পার্থক্যও ভিন্নতর হয়ে থাকে।",
+                "sha256": "851173beebdac83e2646e2c45baa9534287a2048aa1021b7977e2c864bec0fbf"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-310.json",
+          "resolvedAt": "2026-12-20T08:57:40.002303+00:00",
+          "decisions": [
+            {
+              "issueId": "404.1",
+              "slug": "2019-05-19-koutuk-abhineta-anis-bhai",
+              "annotationId": "d9f0cf78-66a9-4e7c-99b8-b3abce70c232",
+              "change": {
+                "field": "body.0.paragraphs.5",
+                "before": "সতেজ হতে উঠে",
+                "after": "সতেজ হয়ে ওঠে",
+                "occurrences": 1,
+                "reason": "Owner annotation d9f0cf78-66a9-4e7c-99b8-b3abce70c232; context checked; owner-wording-decisions-310.json."
+              }
+            }
+          ]
+        },
+        {
+          "issue": {
+            "id": "404.2",
+            "recordedIssue": "Paragraph8 ঈর্ষান্বিত জনপ্রিয়তা: owner asked whether ঈর্ষণীয় জনপ্রিয়তা intended; original retained.",
+            "description": "Paragraph8 ঈর্ষান্বিত জনপ্রিয়তা: owner asked whether ঈর্ষণীয় জনপ্রিয়তা intended; original retained.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.8",
+                "text": "ভারতের নির্বাচনে সিনেমার অভিনেতা, অভিনেত্রীদের দোর্দণ্ড প্রতাপ রয়েছে; দেব, দেবীর চরিত্রে যারা অভিনয় করেন বাস্তব জীবনেও তাদের দেব-দেবী সমজ্ঞানে সম্মান করা হয়। ঈর্ষান্বিত জনপ্রিয়তা নিয়ে জয়ললিতা বহু বছর তামিলনাড়ুর মুখ্যমন্ত্রী ছিলেন। গোটা দক্ষিণ ভারতেই তিনি ‘আম্মা’ নামে সবার কাছে পরিচিত। তামিলনাড়ুতে তাকে দেবীতুল্য ভক্তি-শ্রদ্ধা করা হতো বলে তার মৃত্যু সহ্য করতে না পেরে অনেকে আত্মাহুতি দিয়েছিলেন। পশ্চিমবঙ্গেও অনেক অভিনেতা, অভিনেত্রী সংসদ সদস্য। বাংলাদেশেও দুয়েকজন অভিনেতা, অভিনেত্রী সংসদ সদস্য হয়েছেন। কিন্তু বাংলাদেশ ও ভারতে কোন কৌতুক অভিনেতাকে সংসদ নির্বাচনে কোন রাজনৈতিক দল মনোনয়নও দেয়নি। চলচ্চিত্র জগতেও আমাদের দেশে কৌতুক অভিনেতাকে অভিনেতা জ্ঞানে সম্মান ও সম্মানী দেওয়া হয় না। সম্প্রতি দুটি দেশে দুজন কৌতুক অভিনেতাকে সরকার ও রাষ্ট্র পরিচালনার দায়িত্ব দিয়েছে সেই দেশের জনগণ। কৌতুকাভিনেতা ভ্লাদিমির জেলেনস্কি প্রদত্ত ভোটের ৭০ শতাংশ পেয়ে সম্প্রতি ইউক্রেনের প্রেসিডেন্ট হয়েছেন। লোক হাসানোর পেশা নিয়ে আরেকজন কৌতুক অভিনেতা জিমি মোরালস প্রেসিডেন্ট হয়েছেন গুয়াতেমালায়। ব্রিটিশ কমেডিয়ান ইয়ান কগনিটো অভিনয় করার সময় মারা যান; মঞ্চে তার সত্যিকার মৃত্যুকালীন দৃশ্য দেখে দর্শকেরা ভেবেছে তিনি স্ট্রোকের নিখুঁত অভিনয় করছেন; তাই মৃত্যুর কোলে ঢলে পড়ার পর তার নিখুঁত অভিনয়ে সবাই হাতে তালিও দিয়েছে। কিন্তু কিছুক্ষণ পর দর্শক বুঝতে পারল—ইয়ান সত্যি সত্যি মারা গেছেন। চলচ্চিত্রের ইতিহাসে কৌতুক অভিনেতা ঢাকার ‘পোলা’ পদার্থবিজ্ঞানের ছাত্র ভানু (সৌম্য) বন্দ্যোপাধ্যায় ধনী-গরিব, শিক্ষিত-অশিক্ষিত, কৃষক-শ্রমিক সবাইর কাছে সমান জনপ্রিয়। সিনেমা, নাটক ছাড়াও ভানু বন্দ্যোপাধ্যায় দর্শক, শ্রোতাদের জন্য কৌতুক পরিবেশন করে কৌতুককে শিল্পরূপ দিতে সমর্থ হয়েছেন।",
+                "sha256": "ca142385b425059a57bdc58cfa61cf649fe04aa32c99220d63fef4a6abf929f5"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-310.json",
+          "resolvedAt": "2026-12-20T08:57:40.002303+00:00",
+          "decisions": [
+            {
+              "issueId": "404.2",
+              "slug": "2019-05-19-koutuk-abhineta-anis-bhai",
+              "annotationId": "810f68d9-719e-44cb-a290-3ac1e952f09b",
+              "change": {
+                "field": "body.0.paragraphs.8",
+                "before": "ঈর্ষান্বিত জনপ্রিয়তা",
+                "after": "ঈর্ষণীয় জনপ্রিয়তা",
+                "occurrences": 1,
+                "reason": "Owner annotation 810f68d9-719e-44cb-a290-3ac1e952f09b; context checked; owner-wording-decisions-310.json."
+              }
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-20T08:57:40.002303+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "33d1467d6e755ae5949cc14a8829c0f694eb8f1252fc8ae946c17810836c298f",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-12T12:48:18.610128+00:00",
+          "recordedAt": "2026-12-12T12:48:18.796191+00:00",
+          "paragraphsRead": 12,
+          "titleAndCaptionReviewed": true,
+          "titleSha256": "33d1467d6e755ae5949cc14a8829c0f694eb8f1252fc8ae946c17810836c298f",
+          "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+          "headings": [
+            {
+              "section": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "notes": "Full12 paragraphs/title/caption/empty heading actually read in three bounded outputs. One clear finite spelling correction ওঠে. Two uncertain wording questions sent to owner, not counted fully complete. Preserve owner-confirmed শেরেগুল/মহিউদ্দিন আহমেদ, all private family/person names and film/actor titles/spellings, quotedactor/character references unchanged; no fact repair of chronology, countries, political/cinematic/clinical assertions or counts. Preserve old অনবচ্ছিন্ন/হাল্কা/কাহিনী/টিকাটুলী and author idiom সবাইর/অভিনেতার আর দেখা যায় না rather than rewrite style. All intake/bio/email retained. SourceURL absent, title/byline search unrelated;photo-post not primarysource/date proof. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-310.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {

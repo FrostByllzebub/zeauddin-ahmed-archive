@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-20T08:09:40.485Z",
-  "ledgerSha256": "240f67a150ff025ccba9af90b209b2729ea4d5f9784a43ef9ef5a8a960e1346c",
+  "generatedAt": "2026-12-20T08:57:45.163Z",
+  "ledgerSha256": "82ac06973c6b680b1ed01f14e6fd423b629da06290b2849f3e1933646462753a",
   "scope": "Current actionable backlog, not an approval or a substitute for source review. Historical reports remain immutable. No review statuses, wording, dates or source URLs changed.",
   "counts": {
     "articles": 503,
     "identityPending": 275,
     "datePending": 290,
-    "wordingArticles": 25,
-    "wordingDecisions": 30,
+    "wordingArticles": 18,
+    "wordingDecisions": 21,
     "provenanceDecisions": 20,
-    "ownerQuestionContextsVerified": 31,
+    "ownerQuestionContextsVerified": 21,
     "sourceCapturesPending": 0,
     "capturedCatalogArticles": 194,
     "primarySourcesUnavailable": 34,
@@ -3448,10 +3448,8 @@
       "url": "https://zeauddinahmed.com/articles/2020-05-10-gnsbasther-kit",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "354.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -3459,8 +3457,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -3480,27 +3477,6 @@
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
         "Explicit publication date and edition context; do not infer online date from print/snapshot date."
-      ]
-    },
-    {
-      "number": 356,
-      "slug": "2020-04-26-maolana-ansarir-janaja",
-      "title": "মাওলানা আনসারীর জানাজা",
-      "url": "https://zeauddinahmed.com/articles/2020-04-26-maolana-ansarir-janaja",
-      "identityPending": false,
-      "datePending": false,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "356.1",
-        "356.2"
-      ],
-      "ownerProvenanceIds": [],
-      "primarySourceUrl": "http://print.thesangbad.net/opinion/post-editorial/%E0%A6%AE%E0%A6%BE%E0%A6%93%E0%A6%B2%E0%A6%BE%E0%A6%A8%E0%A6%BE%2B%E0%A6%86%E0%A6%A8%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%B0%2B%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%BE-75377/",
-      "sourceOutcome": "captured",
-      "candidatePublisherUrl": null,
-      "rejectedLeadEvidence": null,
-      "nextEvidenceNeeded": [
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
       ]
     },
     {
@@ -3656,26 +3632,6 @@
       ]
     },
     {
-      "number": 366,
-      "slug": "2020-02-16-jngner-opr-astha-nei",
-      "title": "জনগণের ওপর আস্থা নেই",
-      "url": "https://zeauddinahmed.com/articles/2020-02-16-jngner-opr-astha-nei",
-      "identityPending": false,
-      "datePending": false,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "366.1"
-      ],
-      "ownerProvenanceIds": [],
-      "primarySourceUrl": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%9C%E0%A6%A8%E0%A6%97%E0%A6%A3%E0%A7%87%E0%A6%B0+%E0%A6%93%E0%A6%AA%E0%A6%B0+%E0%A6%86%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE+%E0%A6%A8%E0%A7%87%E0%A6%87-71399/",
-      "sourceOutcome": "captured",
-      "candidatePublisherUrl": null,
-      "rejectedLeadEvidence": null,
-      "nextEvidenceNeeded": [
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
-      ]
-    },
-    {
       "number": 367,
       "slug": "2020-02-09-ami-bhot-diyechhi",
       "title": "আমি ভোট দিয়েছি",
@@ -3739,10 +3695,8 @@
       "url": "https://zeauddinahmed.com/articles/2020-01-12-smr-bishard-soleimani",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "371.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -3750,8 +3704,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -3799,10 +3752,8 @@
       "url": "https://zeauddinahmed.com/articles/2019-12-22-angg-prtyngg-sngyojne-dhrm",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "374.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -3810,8 +3761,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -3881,10 +3831,8 @@
       "url": "https://zeauddinahmed.com/articles/2019-11-24-piyajer-jhanj",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "378.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -3892,8 +3840,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -4274,27 +4221,6 @@
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
         "Explicit publication date and edition context; do not infer online date from print/snapshot date."
-      ]
-    },
-    {
-      "number": 404,
-      "slug": "2019-05-19-koutuk-abhineta-anis-bhai",
-      "title": "কৌতুক অভিনেতা আনিস ভাই",
-      "url": "https://zeauddinahmed.com/articles/2019-05-19-koutuk-abhineta-anis-bhai",
-      "identityPending": false,
-      "datePending": false,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "404.1",
-        "404.2"
-      ],
-      "ownerProvenanceIds": [],
-      "primarySourceUrl": "http://print.thesangbad.net:80/opinion/post-editorial/%E0%A6%95%E0%A7%8C%E0%A6%A4%E0%A7%81%E0%A6%95+%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE+%E0%A6%86%E0%A6%A8%E0%A6%BF%E0%A6%B8+%E0%A6%AD%E0%A6%BE%E0%A6%87-53067/",
-      "sourceOutcome": "captured",
-      "candidatePublisherUrl": null,
-      "rejectedLeadEvidence": null,
-      "nextEvidenceNeeded": [
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
       ]
     },
     {

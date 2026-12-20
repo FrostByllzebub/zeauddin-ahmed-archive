@@ -11,6 +11,12 @@ const removed:Record<number,string>={
  12:'ahmedzeauddin0@gmail.com',
 };
 export function applyCatalogCleanup(article:ArchiveArticle):ArchiveArticle{
+ if(article.slug==='2020-02-16-jngner-opr-astha-nei'){
+  const paragraphs=article.body[0]?.paragraphs;
+  const duplicate='ক্ষমতায় থেকে কোনো দলই হারতে চায় না; এটা শুধু ক্ষমতার মোহ নয়, নির্বাচনের পর নির্যাতনের শিকার হওয়ার আশঙ্কাও। কারণ নির্বাচনে হেরে গেলেই দলীয় নেতা-কর্মীদের ওপর নির্যাতন নেমে আসে। ক্ষমতায় এসেই তাদের নেতা-কর্মীদের ওপর অতীতের নির্যাতনের প্রতিশোধ তুলতে থাকে। এই প্রতিশোধস্পৃহা চক্রাকারে আবর্তিত হয় বলে এর কোন শেষ নেই।';
+  if(article.body.length!==1||paragraphs?.length!==9||paragraphs[1]!==duplicate||!paragraphs[2].startsWith(duplicate+' '))throw Error('Owner-approved duplicate cleanup source changed '+article.slug);
+  return {...article,body:[{...article.body[0],paragraphs:paragraphs.filter((_,i)=>i!==1)}]};
+ }
  if(article.slug==='2019-08-04-gune-ny-mane-alada'){
   const paragraphs=article.body[0]?.paragraphs;
   const removed:Record<number,string>={0:'আজকের (রোববার, ০৪ আগস্ট ২০১৯) দৈনিক সংবাদে প্রকাশিত উপসম্পাদকীয়।',1:'গুণে নয়, মানে আলাদা',2:'জিয়াউদ্দীন আহমেদ',9:'[লেখক: বাংলাদেশ ব্যাংকের সাবেক নির্বাহী পরিচালক ও সিকিউরিটি প্রিন্টিং করপোরেশনের সাবেক ব্যবস্থাপনা পরিচালক]',10:'zeauddinahmed@gmail.com'};
@@ -27,6 +33,16 @@ export function applyCatalogCleanup(article:ArchiveArticle):ArchiveArticle{
 
 // Audit overlays retain source coordinates even after the approved presentation cleanup.
 export function catalogSourceFieldToCurrentField(article:ArchiveArticle,field:string):string{
+ if(article.slug==='2020-02-16-jngner-opr-astha-nei'){
+  const match=/^body\.0\.paragraphs\.(\d+)$/.exec(field);
+  if(!match)return field;
+  const count=article.body[0]?.paragraphs.length;
+  if(article.body.length!==1||(count!==9&&count!==8))throw Error('Unknown cleanup shape '+article.slug);
+  if(count===9)return field;
+  const index=Number(match[1]);
+  if(index===1)throw Error('Copy edit targets removed source paragraph '+article.slug+'/'+index);
+  return `body.0.paragraphs.${index>1?index-1:index}`;
+ }
  if(article.slug==='2019-08-04-gune-ny-mane-alada'){
   const match=/^body\.0\.paragraphs\.(\d+)$/.exec(field);
   if(!match)return field;

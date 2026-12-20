@@ -261,3 +261,7 @@ Applied ten owner-approved body-span corrections across nine columns, including 
 ## Owner wording checkpoint309
 
 Owner explicitly approved মুফাসসিরগণের in both places in হেফাজত, সঙ্গীতাঙ্গন, গ্রন্থাগার এবং আগুন. Two occurrences in one paragraph; no other text or metadata changes. Prior complete review finalized. Proofreading478/503;25articles await30wording decisions. Next10questions retain exact contexts in owner-question-batch-309.json. See owner-wording-decisions-309.json.
+
+## Owner wording checkpoint310
+
+Applied eight expressly approved wording edits and one owner-approved duplicate-paragraph removal across seven columns. Duplicate cleanup guards exact source text and retained continuation; source remains intact and source-coordinate mapping is preserved. Pharmaceutical-company clarity rewrite and uncertain record-drama name are proposals only. Prior full reviews finalized where wording resolved. Proofreading485/503;18articles await21wording decisions. See owner-wording-decisions-310.json.

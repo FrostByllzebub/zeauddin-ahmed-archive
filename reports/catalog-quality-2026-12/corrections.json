@@ -10249,6 +10249,13 @@
       "after": "রোগীর শরীরে করোনাভাইরাস আছে",
       "occurrences": 1,
       "reason": "Correct unambiguous case/verb spelling only; preserve meaning, quotations, names and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "এক ওষুধ কোম্পানীর বড় ভাই",
+      "after": "এক ওষুধ কোম্পানীর এমডি’র বড় ভাই",
+      "occurrences": 1,
+      "reason": "Owner annotation fd9fd109-6ba5-4989-ba1c-748d74b168e2; context checked; owner-wording-decisions-310.json."
     }
   ],
   "2020-05-03-chiki-skder-atngk": [
@@ -10267,6 +10274,20 @@
       "after": "বিরুদ্ধভাবাপন্ন হয়ে ওঠেন",
       "occurrences": 1,
       "reason": "Correct finite verb ওঠে/ওঠেন only; preserve rhetorical wording, facts and names."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "এগুলো বিপত্তি",
+      "after": "এতগুলো বিপত্তি",
+      "occurrences": 1,
+      "reason": "Owner annotation e6130b73-3da5-4169-98eb-e0f97c91297a; context checked; owner-wording-decisions-310.json."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "কৃতিমান ব্যক্তির",
+      "after": "কীর্তিমান ব্যক্তির",
+      "occurrences": 1,
+      "reason": "Owner annotation b2a24880-3445-4410-822b-aabb77712a47; context checked; owner-wording-decisions-310.json."
     }
   ],
   "2020-04-19-basntir-prtyabrtner-pddhbni": [
@@ -10582,6 +10603,13 @@
       "after": "ধ্বংস হয়ে গেলে",
       "occurrences": 1,
       "reason": "Correct unambiguous converb/case spelling only; preserve all names, meaning and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.1",
+      "before": "সোলেইমানির সহায়তায়",
+      "after": "সোলেইমানিকে হত্যার মাধ্যমে",
+      "occurrences": 1,
+      "reason": "Owner annotation 25d542a3-8d98-4f5c-ab04-d4811a592b3e; context checked; owner-wording-decisions-310.json."
     }
   ],
   "2019-12-29-bharter-samprdayik-pdkshep": [
@@ -10683,6 +10711,13 @@
       "after": "রসুন খেয়ে মসজিদে যেতে",
       "occurrences": 1,
       "reason": "Correct unambiguous case/finite/infinitive spelling only; preserve quotes, names and all numerical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "প্রয়োজনাতিরিক্ত পণ্য করে থাকে",
+      "after": "প্রয়োজনাতিরিক্ত পণ্য ক্রয় এবং মজুদ করে থাকে",
+      "occurrences": 1,
+      "reason": "Owner annotation a26ac2dd-9c36-48a8-a70b-6ad34baffcc8; context checked; owner-wording-decisions-310.json."
     }
   ],
   "2019-11-17-duhkh-prkash-o-bktby-prtyahar": [
@@ -11232,6 +11267,20 @@
       "after": "ঘনিষ্ঠ সম্পর্ক গড়ে ওঠে।",
       "occurrences": 1,
       "reason": "Correct finite ওঠে only; preserve all proper names, recollections and historical assertions."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "সতেজ হতে উঠে",
+      "after": "সতেজ হয়ে ওঠে",
+      "occurrences": 1,
+      "reason": "Owner annotation d9f0cf78-66a9-4e7c-99b8-b3abce70c232; context checked; owner-wording-decisions-310.json."
+    },
+    {
+      "field": "body.0.paragraphs.8",
+      "before": "ঈর্ষান্বিত জনপ্রিয়তা",
+      "after": "ঈর্ষণীয় জনপ্রিয়তা",
+      "occurrences": 1,
+      "reason": "Owner annotation 810f68d9-719e-44cb-a290-3ac1e952f09b; context checked; owner-wording-decisions-310.json."
     }
   ],
   "2019-05-12-bipnn-bhabmurti-niye-bienpi": [
@@ -13199,6 +13248,15 @@
       "after": "সাগরে নেমে যাওয়ার পথে",
       "occurrences": 1,
       "reason": "Owner annotation2 on2026-12-13; exact approved wording. See owner-wording-decisions-301.json."
+    }
+  ],
+  "2019-12-22-angg-prtyngg-sngyojne-dhrm": [
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "অনেক ইসলামি ধর্মতত্ত্বের",
+      "after": "অনেক ইসলামি ধর্মতত্ত্ববিদের",
+      "occurrences": 1,
+      "reason": "Owner annotation d595557b-e166-40f4-bad7-bb758de677f6; context checked; owner-wording-decisions-310.json."
     }
   ]
 }

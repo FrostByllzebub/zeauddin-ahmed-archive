@@ -3,6 +3,21 @@ import assert from 'node:assert/strict';
 import {articles,catalogSourceRecords} from '../lib/articles';
 import {applyCatalogCleanup,catalogSourceFieldToCurrentField} from '../lib/catalog-cleanup';
 import {applyCatalogCopyEdits,restoreCatalogCopyEdits} from '../lib/catalog-copy-edits';
+
+test('approved repeated paragraph is removed once while its complete continuation and source remain intact',()=>{
+ const slug='2020-02-16-jngner-opr-astha-nei';
+ const raw=catalogSourceRecords.find(a=>a.slug===slug)!,snapshot=structuredClone(raw);
+ const cleaned=articles.find(a=>a.slug===slug)!;
+ assert.equal(raw.body[0].paragraphs.length,9);
+ assert.equal(cleaned.body[0].paragraphs.length,8);
+ assert(raw.body[0].paragraphs[2].startsWith(raw.body[0].paragraphs[1]+' '));
+ assert.deepEqual(cleaned.body[0].paragraphs,raw.body[0].paragraphs.filter((_,i)=>i!==1));
+ assert.deepEqual(raw,snapshot);
+ const drift=structuredClone(raw);drift.body[0].paragraphs[2]='A different continuation';
+ assert.throws(()=>applyCatalogCleanup(drift),/duplicate cleanup source changed/);
+ assert.equal(catalogSourceFieldToCurrentField(cleaned,'body.0.paragraphs.2'),'body.0.paragraphs.1');
+ assert.throws(()=>catalogSourceFieldToCurrentField(cleaned,'body.0.paragraphs.1'),/removed source paragraph/);
+});
 test('owner-approved author spelling is consistent without altering historical evidence',()=>{
  assert(articles.every(a=>a.author==='জিয়াউদ্দীন আহমেদ'));
  for(const a of articles)assert.deepEqual(applyCatalogCopyEdits(restoreCatalogCopyEdits(a)),a);
