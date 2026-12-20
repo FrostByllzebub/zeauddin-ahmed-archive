@@ -66,6 +66,8 @@ Cookie-free performance measurement runs only on home/archive/article pages, res
 
 ## Private backup and restoration
 
+Daily unattended encrypted captures and isolated recovery tests are configured in `.github/workflows/private-backup.yml`; the authoritative [automation/recovery runbook](../docs/AUTOMATED_BACKUPS.md) covers its dedicated export-only credential, 30-day off-host retention, owner key copies, monitoring, failure handling and manual recovery. Existing browser owner access below is preserved. No web endpoint accepts a production restore.
+
 Owner-only `GET /api/maintenance/backup` exports application schemas and table rows in a bounded, consistent D1 batch. It refuses tables above 1000 rows or exports above 24 MB; extend pagination before reaching those limits. `?objects=1` lists 100 private R2 objects per page; continue with the returned cursor until null. `?key=<encoded exact key>` downloads the original object as an attachment. All operations are read-only, retain existing owner authorization, and return private/no-store. No restore SQL is ever accepted from a web request.
 
 The current format1 envelope includes `expectedTables` and per-table `rowCounts`. `lib/backup-contract.mjs` owns the12-table inventory; tests compare it with every application table created by the reviewed migrations. The owner UI can also save a complete zero-object R2 manifest. A partial listing is not a complete bucket backup.

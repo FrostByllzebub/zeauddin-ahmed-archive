@@ -72,3 +72,8 @@ backend/wrangler.toml
 *.db-journal
 private-database-backup*.json
 private-object-manifest*.json
+*.agekey
+recovery-identity*.txt
+verification-identity*.txt
+__pycache__/
+*.pyc

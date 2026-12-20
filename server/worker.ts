@@ -2,6 +2,7 @@ import { searchExcerpts } from "./search-excerpts";
 import { handleArchiveSearch } from "./archive-search";
 import { handleVitals } from "./vitals";
 import { handleBackup } from "./backup";
+import { handleAutomatedBackup } from "./automated-backup";
 import { secureResponse } from "./security";
 import siteHandler from "vinext/server/fetch-handler";
 import { handleMemoryRequest, type MemoryEnv } from "./memories";
@@ -14,6 +15,7 @@ export default {
     if(new URL(request.url).pathname === "/api/search-excerpts") return secure(searchExcerpts(request));
     if(new URL(request.url).pathname === "/api/maintenance/vitals") return secure(await handleVitals(request,env));
     if(new URL(request.url).pathname === "/api/maintenance/backup") return secure(await handleBackup(request,env));
+    if(new URL(request.url).pathname === "/api/maintenance/automated-backup") return secure(await handleAutomatedBackup(request,env));
     const redirect = retiredSiteRedirect(request);
     if (redirect) return secure(redirect);
     if (new URL(request.url).pathname.startsWith("/api/editorial-requests"))

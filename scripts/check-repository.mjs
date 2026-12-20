@@ -4,6 +4,7 @@ import {execFileSync} from 'node:child_process';
 
 const files=execFileSync('git',['ls-files','-z'],{encoding:'utf8'}).split('\0').filter(Boolean);
 const forbidden=files.filter(file=>/(^|\/)(?:node_modules|dist|out|\.next|\.vinext|\.wrangler|\.sites-runtime|private-backups|\.private-backups)(?:\/|$)/.test(file)||/(?:^|\/)(?:\.env(?:\..*)?|\.dev\.vars(?:\..*)?)$/.test(file)&&!file.endsWith('.example')||/\.(?:sqlite3?|db)(?:-(?:wal|shm|journal))?$/.test(file)||/(?:^|\/)(?:private-database-backup|private-object-manifest).*\.json$/.test(file));
+for(const file of files)assert(!/(?:^|\/)(?:__pycache__\/|(?:recovery|verification)-identity[^/]*\.txt$)|\.(?:pyc|agekey)$/.test(file),'Private key/generated Python file tracked: '+file);
 assert.equal(forbidden.length,0,'Generated/private files tracked: '+forbidden.join(', '));
 for(const file of files){
   if(fs.existsSync(file)&&fs.statSync(file).isFile())assert(fs.statSync(file).size<50*1024*1024,'Oversized tracked file requires review: '+file);

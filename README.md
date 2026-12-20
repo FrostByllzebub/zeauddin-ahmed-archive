@@ -18,6 +18,8 @@ Production is https://zeauddinahmed.com, published through Sites to the configur
 
 See [the operations runbook](docs/OPERATIONS.md) for dependency maintenance, publishing, rollback, backup ownership and verification limits. The [infrastructure audit goal and evidence](reports/infrastructure-audit-2026-12/GOAL.md) track this work separately from postponed provenance verification.
 
+Daily encrypted private backups and isolated recovery testing are maintained through the [backup runbook](docs/AUTOMATED_BACKUPS.md) and [dedicated tracking goal](reports/automated-private-backups/GOAL.md). Private exports and decryption identities never belong in this repository.
+
 Every canonical built page must have its own correct title/canonical URL. Every article hero must exist and declare its measured dimensions. Publication stops if a gate fails. Node >=22.13 runs maintenance TypeScript through the checked-in loader, without `tsx` or an extra installation.
 
 See EDITORIAL_INTAKE_WORKFLOW.md for editorial approval and publication ownership. Historical source/rights review queues remain in their owner documents.

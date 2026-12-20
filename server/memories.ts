@@ -12,6 +12,7 @@ export type MemoryEnv = {
   BUCKET: R2Bucket;
   MEMORY_EDITOR_EMAIL?: string;
   MEMORY_PRIVACY_KEY?: string;
+  BACKUP_AUTOMATION_TOKEN?: string;
 };
 const MAX_FILE = 5 * 1024 * 1024,
   MAX_BODY = 6 * 1024 * 1024;

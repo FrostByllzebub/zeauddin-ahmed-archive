@@ -4,6 +4,10 @@ import { backupTables } from '../lib/backup-contract.mjs';
 const tables=backupTables;
 export async function handleBackup(request:Request,env:MemoryEnv) {
  if(!isEditor(request,env))return response(request,{error:'Forbidden'},403);
+ return readBackup(request,env);
+}
+// Export transport shared by owner UI and the narrowly scoped automation route.
+export async function readBackup(request:Request,env:MemoryEnv) {
  if(request.method!=='GET')return response(request,{error:'Method not allowed'},405);
  const url=new URL(request.url);
  if(url.searchParams.has('key')){
