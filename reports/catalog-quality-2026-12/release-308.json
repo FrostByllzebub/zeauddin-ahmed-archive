@@ -1,0 +1,72 @@
+{
+  "version": 308,
+  "verifiedAt": "2026-12-20T10:08:33.339914+00:00",
+  "sourceCommit": "be69877eca57687705dbb8262a4e6c0639272676",
+  "githubCommit": "512ad2782a78c5da4127942441541d6045303708",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_91c8c54547948191ab7cc8a624f14f1d",
+  "deployment": {
+    "id": "appgdep_6b27a8e87b848191b5599c757d6a4ed0",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_91c8c54547948191ab7cc8a624f14f1d",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-20T10:07:49.589968+00:00"
+  },
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_0000000077dc81f582440c5abcbaa161",
+    "content_hash": "sha256:12715c7e03cab55146f4775b01dd89f7e180df6c351665611df87198023cf888",
+    "size_bytes": 178237440,
+    "file_count": 1345
+  },
+  "ci": {
+    "run": 50611164191,
+    "status": "success",
+    "tests": 108
+  },
+  "clarityRevisionEvidence": "owner-clarity-revision-311.json",
+  "readableHistory": "owner-clarity-revision-311.md",
+  "liveBodiesEvidence": "live-source-links-311.json",
+  "liveClarityAndSearchEvidence": "live-owner-clarity-311.json",
+  "liveSmoke": "503article routes/images,security headers,search,feed and private endpoint denial passed",
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 485,
+    "corrected": 434,
+    "reviewedParagraphs": 5012,
+    "remaining": 18,
+    "tracks": {
+      "identity": {
+        "verified": 228,
+        "remaining": 275
+      },
+      "datesAndProvenance": {
+        "verified": 213,
+        "remaining": 290
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "scope": "One expressly approved clarity revision in article354; before/after and approval retained. Newest-first overlay restoration preserves successive approved stages and frozen original source. Damaged record name377unchanged. Full audit remains incomplete."
+}
