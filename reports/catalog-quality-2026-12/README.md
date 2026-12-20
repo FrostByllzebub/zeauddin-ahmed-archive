@@ -281,3 +281,7 @@ All10questions from batch312were approved and applied across eight columns. Exac
 ## Final owner wording batch314
 
 All10remaining wording decisions were expressly approved and applied across nine columns. Exact before/after, approval and dictionary explanation of জাগরণ are retained in owner-wording-decisions-314.json and its Markdown companion. Full spelling/punctuation review503/503,5315paragraphs,452corrected,51reviewed without new changes. No wording decisions remain. Full objective remains incomplete:275identity records,290date/provenance records and20specific provenance decisions remain open. Source inventory reviewed with documented unknowns; no factual or identity/date verification inferred from spelling approval.
+
+## Independent audit checkpoint315
+
+Owner provenance answers are deferred. See [independent-work-315.md](independent-work-315.md): the live SEO audit now tests every legacy redirect and returns a failing process status for page, sitemap or redirect failures. All503 canonical pages and92 redirect requests passed the expanded census. Article text, publication metadata and pending provenance questions remain unchanged. Fresh bounded source searches did not establish new primary matches; no verification counts were inflated.
