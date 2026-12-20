@@ -33,3 +33,7 @@ Baseline: [payload-before.json](payload-before.json). Preview measurements are r
 ## Limits
 
 This is a completed engineering audit and fixes for the documented public surfaces, not a claim of universal WCAG conformance. Automated DOM sampling and keyboard tests do not replace assistive-technology user testing. No claim is made for field Core Web Vitals, every physical phone/browser, private editorial workflows or third-party publisher pages. Load-more and search require JavaScript; all article URLs remain in the sitemap. Publication/date verification remains postponed.
+
+## Published result
+
+Published version 311. Archive HTML: 184,692 → 26,690 bytes (85.55% reduction). Estimated gzip HTML: 32,531 → 7,199 bytes (77.87% reduction). All503live article bodies match; all503SEO checks and92redirect requests pass; live light390px/night320px checks passed across all six page types. See [release evidence](release.json).

@@ -1,6 +1,6 @@
 # Mobile usability, accessibility, then performance
 
-Owner: archive maintainer. Status: active. Publication identity/date verification remains postponed; its ledger and unresolved questions must not change.
+Owner: archive maintainer. Status: complete for this new task. Publication identity/date verification remains postponed; its ledger and unresolved questions must not change.
 
 The native goal tracker retains the previous unfinished goal as paused and refuses a second goal in this thread. This file tracks the newly requested work without marking the old audit complete.
 
@@ -11,3 +11,5 @@ The native goal tracker retains the previous unfinished goal as paused and refus
 5. Run meaningful regression tests, types, build, live checks and GitHub CI; publish runtime changes and retain exact evidence/limitations.
 
 Completion requires actual observed checks, not a blanket claim of WCAG compliance or field Core Web Vitals. References: [reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html), [contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), [target size](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html). Target 44px primary touch controls; WCAG 2.2 AA minimum target size is 24px with documented exceptions.
+
+Completion evidence: [release.json](release.json), [browser checks](browser-verification.json), [live payload](payload-published.json), [live article bodies](live-bodies.json) and [SEO/redirect census](live-seo-and-redirects.json). The original provenance goal remains paused and incomplete.

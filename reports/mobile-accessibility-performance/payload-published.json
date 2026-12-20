@@ -1,0 +1,95 @@
+{
+  "checkedAt": "2026-12-20T14:52:49.697Z",
+  "origin": "https://zeauddinahmed.com",
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "htmlBytes": 37360,
+      "gzipHtmlBytes": 8190,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 492
+    },
+    {
+      "route": "/archive",
+      "status": 200,
+      "htmlBytes": 26690,
+      "gzipHtmlBytes": 7199,
+      "archiveRows": 16,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 444
+    },
+    {
+      "route": "/memories",
+      "status": 200,
+      "htmlBytes": 33981,
+      "gzipHtmlBytes": 8466,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 43
+    },
+    {
+      "route": "/policies",
+      "status": 200,
+      "htmlBytes": 55075,
+      "gzipHtmlBytes": 10169,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 67
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "htmlBytes": 21781,
+      "gzipHtmlBytes": 5640,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 57
+    },
+    {
+      "route": "/articles/2026-12-13-shotto-bola-kintu-baron",
+      "status": 200,
+      "htmlBytes": 80726,
+      "gzipHtmlBytes": 16246,
+      "archiveRows": 0,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        },
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 47
+    }
+  ],
+  "scope": "HTML response and deterministic gzip-size measurement, not network-transfer or Core Web Vitals certification. Timings are single unthrottled observations and not a benchmark."
+}

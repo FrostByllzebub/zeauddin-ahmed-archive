@@ -1,0 +1,93 @@
+{
+  "verifiedAt": "2026-12-20T14:54:21.244912+00:00",
+  "version": 311,
+  "sourceCommit": "71a1facf03eb734149571e61501fc196dc9a29aa",
+  "githubCommit": "744d97b5c1d74aa1570791e91e7d7c1b6b39fe42",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_c78531194fec81918cca0c8d500ee4c2",
+  "deployment": {
+    "id": "appgdep_6b27ebab59b08191bdc237c8a01ce110",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_c78531194fec81918cca0c8d500ee4c2",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-20T14:52:39.222307+00:00"
+  },
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_0000000046b081f5a34a096a7420c918",
+    "content_hash": "sha256:2a105cc300972e479684333b3c5fd52c9a06b6314fa7a4860f84bd0ff0aed787",
+    "size_bytes": 178227200,
+    "file_count": 1345
+  },
+  "ci": {
+    "run": 50639820046,
+    "status": "success",
+    "tests": 110,
+    "typescript": "passed",
+    "productionBuild": "passed",
+    "renderedCanonicalRoutes": 508
+  },
+  "live": {
+    "articles": 503,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "redirects": 92,
+    "redirectFailures": 0,
+    "sourceUrls": 0,
+    "sourceHttpSuccess": 0
+  },
+  "smoke": "503article routes/images,security headers,search,feed,private endpoint denial passed",
+  "catalogRevision": "4761eabf1fbb2a2bf2ee57c66eb6f63eb8b1a700bc7b8c4de8e7eba576698d5b",
+  "preservationAssetsVerified": 664,
+  "articleBodiesMatched": 503,
+  "provenanceVerification": "postponed; native original goal paused; editorial ledger and questions unchanged",
+  "performance": {
+    "archiveBefore": {
+      "route": "/archive",
+      "status": 200,
+      "htmlBytes": 184692,
+      "gzipHtmlBytes": 32531,
+      "archiveRows": 503,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 63
+    },
+    "archivePublished": {
+      "route": "/archive",
+      "status": 200,
+      "htmlBytes": 26690,
+      "gzipHtmlBytes": 7199,
+      "archiveRows": 16,
+      "images": [
+        {
+          "sized": true,
+          "lazy": false
+        }
+      ],
+      "elapsedMs": 444
+    },
+    "htmlBytesReductionPercent": 85.55,
+    "estimatedGzipHtmlReductionPercent": 77.87,
+    "scope": "HTML bytes and local gzip estimates; no field Core Web Vitals or universal load-speed claim"
+  },
+  "completion": {
+    "baseline": true,
+    "mobileAndAccessibilityFixes": true,
+    "responsiveKeyboardFormsThemeChecks": true,
+    "performanceImprovementMeasured": true,
+    "publishedAndGithubPushed": true,
+    "liveVerification": true,
+    "scopeComplete": true
+  }
+}

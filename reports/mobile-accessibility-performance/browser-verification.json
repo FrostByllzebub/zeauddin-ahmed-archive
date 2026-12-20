@@ -1,0 +1,170 @@
+{
+  "verifiedAt": "2026-12-20T14:54:21.244912+00:00",
+  "method": "Observed CUA browser DOM, computed-style samples and keyboard/locator interactions; no private form submissions",
+  "publishedChecks": [
+    {
+      "route": "/",
+      "theme": "paper",
+      "viewportWidth": 390,
+      "documentWidth": 375,
+      "mainLandmarks": 1,
+      "headerOutsideMain": true,
+      "footerOutsideMain": true,
+      "sampledContrastIssues": [],
+      "visibleTextInputsUnder16px": []
+    },
+    {
+      "route": "/",
+      "theme": "night",
+      "viewportWidth": 320,
+      "documentWidth": 305,
+      "mainLandmarks": 1,
+      "headerOutsideMain": true,
+      "footerOutsideMain": true,
+      "sampledContrastIssues": [],
+      "visibleTextInputsUnder16px": []
+    },
+    {
+      "route": "/archive",
+      "theme": "paper",
+      "viewportWidth": 390,
+      "documentWidth": 375,
+      "mainLandmarks": 1,
+      "headerOutsideMain": true,
+      "footerOutsideMain": true,
+      "sampledContrastIssues": [],
+      "visibleTextInputsUnder16px": []
+    },
+    {
+      "route": "/archive",
+      "theme": "night",
+      "viewportWidth": 320,
+      "documentWidth": 305,
+      "mainLandmarks": 1,
+      "headerOutsideMain": true,
+      "footerOutsideMain": true,
+      "sampledContrastIssues": [],
+      "visibleTextInputsUnder16px": []
+    },
+    {
+      "route": "/memories",
+      "theme": "paper",
+      "viewportWidth": 390,
+      "documentWidth": 375,
+      "mainLandmarks": 1,
+      "headerOutsideMain": true,
+      "footerOutsideMain": true,
+      "sampledContrastIssues": [],
+      "visibleTextInputsUnder16px": []
+    },
+    {
+      "route": "/memories",
+      "theme": "night",
+      "viewportWidth": 320,
+      "documentWidth": 305,
+      "mainLandmarks": 1,
+      "headerOutsideMain": true,
+      "footerOutsideMain": true,
+      "sampledContrastIssues": [],
+      "visibleTextInputsUnder16px": []
+    },
+    {
+      "route": "/policies",
+      "theme": "paper",
+      "viewportWidth": 390,
+      "documentWidth": 375,
+      "mainLandmarks": 1,
+      "headerOutsideMain": true,
+      "footerOutsideMain": true,
+      "sampledContrastIssues": [],
+      "visibleTextInputsUnder16px": []
+    },
+    {
+      "route": "/policies",
+      "theme": "night",
+      "viewportWidth": 320,
+      "documentWidth": 305,
+      "mainLandmarks": 1,
+      "headerOutsideMain": true,
+      "footerOutsideMain": true,
+      "sampledContrastIssues": [],
+      "visibleTextInputsUnder16px": []
+    },
+    {
+      "route": "/about",
+      "theme": "paper",
+      "viewportWidth": 390,
+      "documentWidth": 375,
+      "mainLandmarks": 1,
+      "headerOutsideMain": true,
+      "footerOutsideMain": true,
+      "sampledContrastIssues": [],
+      "visibleTextInputsUnder16px": []
+    },
+    {
+      "route": "/about",
+      "theme": "night",
+      "viewportWidth": 320,
+      "documentWidth": 305,
+      "mainLandmarks": 1,
+      "headerOutsideMain": true,
+      "footerOutsideMain": true,
+      "sampledContrastIssues": [],
+      "visibleTextInputsUnder16px": []
+    },
+    {
+      "route": "/articles/2026-12-13-shotto-bola-kintu-baron",
+      "theme": "paper",
+      "viewportWidth": 390,
+      "documentWidth": 375,
+      "mainLandmarks": 1,
+      "headerOutsideMain": true,
+      "footerOutsideMain": true,
+      "sampledContrastIssues": [],
+      "visibleTextInputsUnder16px": []
+    },
+    {
+      "route": "/articles/2026-12-13-shotto-bola-kintu-baron",
+      "theme": "night",
+      "viewportWidth": 320,
+      "documentWidth": 305,
+      "mainLandmarks": 1,
+      "headerOutsideMain": true,
+      "footerOutsideMain": true,
+      "sampledContrastIssues": [],
+      "visibleTextInputsUnder16px": []
+    }
+  ],
+  "previewWidthsActuallyVerified": [
+    320,
+    390,
+    768,
+    1280
+  ],
+  "interactions": {
+    "skipLinkFocused": "main-content",
+    "archiveInitialRows": 16,
+    "archiveLoadMoreStepsToEntireCatalog": 31,
+    "archiveFinalUniqueLinks": 503,
+    "loadMoreFocusMovedToNewArticle": true,
+    "finalLoadMoreButtonRemoved": true,
+    "filteredSearch": {
+      "year": "2024",
+      "query": "বাংলাদেশ ব্যাংক",
+      "rows": 15,
+      "excerpts": 15
+    },
+    "escapeClearedQueryAndKeptSearchFocus": true,
+    "emptyMemoryFormFocused": "memory-name",
+    "emptyEditorialRequestFocused": "request-email",
+    "invalidFieldsExposeDescriptions": true,
+    "articleFontSettingPx": 22,
+    "backToTopReturnedFocusTo": "main-content",
+    "temporaryViewportOverridesReset": true
+  },
+  "limitations": [
+    "Computed contrast sampling does not model every gradient, image or alpha-composited surface.",
+    "No assistive-technology user testing or universal WCAG certification.",
+    "Viewport requests that stayed at320px were excluded from390/768coverage; those widths were verified in Edge."
+  ]
+}
