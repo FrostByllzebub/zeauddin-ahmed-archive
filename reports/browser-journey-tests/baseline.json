@@ -1,0 +1,15 @@
+{
+  "scope": "First isolated Chromium run before render-focus repair",
+  "stats": {
+    "startTime": "2026-12-20T16:54:13.998Z",
+    "duration": 34245.59,
+    "expected": 19,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  },
+  "failed": [
+    "submission confirmation focus"
+  ],
+  "productionRequests": 0
+}

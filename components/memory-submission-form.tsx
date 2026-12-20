@@ -21,6 +21,7 @@ const initial = {
 };
 export function MemorySubmissionForm() {
   const [values, setValues] = useState(initial),
+    [ready, setReady] = useState(false),
     [photo, setPhoto] = useState<File | null>(null),
     [photoUrl, setPhotoUrl] = useState(""),
     [errors, setErrors] = useState<Record<string, string>>({}),
@@ -34,7 +35,14 @@ export function MemorySubmissionForm() {
     key = useRef("");
   useEffect(() => {
     key.current = crypto.randomUUID();
+    setReady(true);
   }, []);
+  useEffect(() => {
+    if (preview) document.getElementById("memory-preview-title")?.focus();
+  }, [preview]);
+  useEffect(() => {
+    if (receipt) document.getElementById("memory-success")?.focus();
+  }, [receipt]);
   useEffect(() => {
     if (!photo) {
       setPhotoUrl("");
@@ -82,7 +90,7 @@ export function MemorySubmissionForm() {
   }
   async function submit(event: FormEvent) {
     event.preventDefault();
-    if (busyRef.current) return;
+    if (!ready || busyRef.current) return;
     const e = validateMemory(values, !!photo);
     if (Object.keys(e).length) {
       setPreview(false);
@@ -93,10 +101,6 @@ export function MemorySubmissionForm() {
     if (!preview) {
       setMessage("");
       setPreview(true);
-      setTimeout(
-        () => document.getElementById("memory-preview-title")?.focus(),
-        0,
-      );
       return;
     }
     busyRef.current = true;
@@ -113,6 +117,7 @@ export function MemorySubmissionForm() {
     const controller = new AbortController(),
       timer = setTimeout(() => controller.abort(), 45000);
     try {
+      if (photo) data.set("photo", await prepareMemoryPhoto(photo));
       const r = await fetch(`${memoryApi()}/api/memories`, {
         method: "POST",
         body: data,
@@ -132,7 +137,6 @@ export function MemorySubmissionForm() {
         throw Error(result.error || "চিহ্নিত ঘরগুলো ঠিক করে আবার চেষ্টা করুন।");
       }
       setReceipt({ id: result.id, code: result.code });
-      setTimeout(() => document.getElementById("memory-success")?.focus(), 0);
     } catch (error) {
       setMessage(
         error instanceof Error && error.name !== "AbortError"
@@ -239,6 +243,7 @@ export function MemorySubmissionForm() {
       aria-label="স্মৃতি জমাদান"
       onSubmit={submit}
       noValidate
+      aria-busy={!ready || busy}
     >
       <label className="honeypot" hidden aria-hidden="true">
         Website
@@ -299,7 +304,7 @@ export function MemorySubmissionForm() {
           </div>
         </section>
       ) : (
-        <fieldset disabled={busy}>
+        <fieldset disabled={busy || !ready}>
           <legend className="sr-only">আপনার স্মৃতি ও প্রকাশের অনুমতি</legend>
           <p className="memory-required-note">
             * চিহ্নিত ঘরগুলো পূরণ করুন। নাম, ইমেইল ও ফোন ব্যক্তিগত থাকবে।

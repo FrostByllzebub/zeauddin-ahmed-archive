@@ -30,4 +30,19 @@ jobs:
         run: npm run check:repository && npm run audit:dependencies
       - name: Validate catalog, tests, types and production build
         run: npm run build
+      - name: Install browser test engines
+        run: |
+          npx playwright install --with-deps chromium firefox webkit
+          sudo apt-get install -y --no-install-recommends fonts-noto-core
+      - name: Exercise isolated browser journeys and accessibility
+        id: browser
+        run: npm run test:browser
+      - name: Retain synthetic browser reports and failure traces
+        if: always() && steps.browser.outcome != 'skipped' && steps.browser.outcome != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: browser-journeys-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/playwright/
+          retention-days: 7
+          if-no-files-found: warn
 # Sites owns production publishing. Passing CI does not mean production was updated.

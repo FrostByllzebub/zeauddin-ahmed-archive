@@ -17,9 +17,12 @@ Use Node >=22.13; CI verifies the supported Node22 line, while this audit also b
 npm run check:repository
 npm run audit:dependencies
 npm run build
+npm run test:browser
 ```
 
 The build validates source preservation/rights/date format, generated artifact agreement, search, tests, types, canonical rendered pages, CSP and artifact budgets. It currently caps the expanded release at220MiB and estimated compressed Worker modules at9.5MiB. These limits must not be raised to conceal accidental bundle growth.
+
+Install the pinned Playwright browser engines before the browser command. [Browser testing](BROWSER_TESTING.md) owns the isolated loopback-only storage/identity setup, journey matrix, accessibility checks and report handling. Public and private submission journeys must pass against temporary data before publication; never point this suite at production.
 
 The advisory check reads the lockfile and fails on high/critical findings. Review all findings, including lower severities; a zero result only describes the registry response at the time of the check. Weekly CI reruns catch newly disclosed advisories without a source push. Network/advisory-service failures must remain visible as failed checks.
 
