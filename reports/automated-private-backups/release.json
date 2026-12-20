@@ -1,0 +1,103 @@
+{
+  "verifiedAt": "2026-12-20T16:33:31.206Z",
+  "version": 313,
+  "sourceCommit": "73c9013d56272e3b2e01b2a4fde7a6d89c3a3274",
+  "githubCodeCommit": "9af16b1fd156cab564af55060b0c61f65aef9eb4",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_1a311f5fb9cc819189e15b66e905ef31",
+  "deployment": {
+    "id": "appgdep_6b280266351c8191b9654fb17957d438",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_1a311f5fb9cc819189e15b66e905ef31",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 2,
+    "updated_at": "2026-12-20T16:29:45.386555+00:00"
+  },
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000c66481f59d6b6e4921aa710c",
+    "content_hash": "sha256:3161867c3b0140b808423b8d885d784d68da33152a217cdc3470064a966a7c27",
+    "size_bytes": 196833280,
+    "file_count": 1494
+  },
+  "validation": {
+    "githubRun": 50650189566,
+    "conclusion": "success",
+    "nodeTests": 118,
+    "pythonArchiveSafetyTests": 2,
+    "typescript": "passed",
+    "productionBuild": "passed",
+    "renderedCanonicalRoutes": 508,
+    "preservationAssets": 664,
+    "dependencyAdvisories": 0,
+    "expandedReleaseBytes": 195664636,
+    "estimatedWorkerGzipBytes": 9236853
+  },
+  "live": {
+    "articlesAndImages": 503,
+    "securityHeaders": "passed",
+    "anonymousPrivateEndpointDenial": "passed including automated export",
+    "searchManifestAndFeed": "passed",
+    "catalogRevision": "4761eabf1fbb2a2bf2ee57c66eb6f63eb8b1a700bc7b8c4de8e7eba576698d5b",
+    "browser": {
+      "previewWidth": 319,
+      "previewPaginationRows": 32,
+      "publishedArchiveRows": 16,
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "backupGuidanceAndWorkflowLink": "visible",
+      "editorSignInBoundary": "preserved; anonymous reads denied"
+    }
+  },
+  "backup": {
+    "workflowId": 461542160,
+    "schedule": "43 6 * * *",
+    "timezone": "UTC",
+    "retentionDays": 30,
+    "workflowState": "active",
+    "firstRealRun": 50650527696,
+    "artifactId": 17375374378,
+    "artifactExpiresAt": "2027-01-19T16:30:38Z",
+    "captureSucceeded": true,
+    "tables": 12,
+    "rows": 47,
+    "objects": 1,
+    "objectBytes": 67,
+    "ownerDecryption": "passed",
+    "databaseRecovery": "passed",
+    "imageRecovery": "failed: pre-existing image-decode problem",
+    "workflowConclusion": "failure; artifact retained and failure exposed",
+    "evidence": "first-production-recovery.json"
+  },
+  "monitor": {
+    "id": "Automation_fad2ffc2525c81918b922053543a44db",
+    "enabled": true,
+    "timezone": "America/Toronto",
+    "dailyTime": "08:15",
+    "nextRun": "2026-12-21T08:15:00-05:00",
+    "firstScheduledRunExecuted": false,
+    "readAccess": "Verified in-session through supported GitHub repository-run collection, workflow state, artifact listing and job-step tools",
+    "promptCorrected": "Use repository /actions/runs, not unsupported workflow-specific /runs connector URL"
+  },
+  "keyCustody": {
+    "localCopy": "Windows ACL restricted to owner",
+    "offDeviceCopy": "Google Drive reference-library private backup folder; permission metadata reports owner only",
+    "copiesMatch": true,
+    "identityInGitHubOrProduction": false,
+    "ownerIdentityDecryptsActualArtifact": true
+  },
+  "scope": {
+    "provenance": "postponed",
+    "articleTextAndDates": "unchanged",
+    "noProductionRestore": true,
+    "knownOpenItem": "Working original required for the67-byte PNG; no data repaired/replaced/deleted",
+    "rpoRto": "not guaranteed",
+    "scheduledMonitorDelivery": "not yet exercised; account notification settings apply"
+  }
+}

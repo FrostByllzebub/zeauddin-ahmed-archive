@@ -23,6 +23,8 @@ A recovery failure **does not discard the captured bytes**: the encrypted artifa
 
 The export credential authorizes only `GET /api/maintenance/automated-backup`, including its database/list/object variants. It supplies no editor identity, cannot invoke admin mutations, and cannot restore production. Missing/wrong credentials are rejected; existing owner sign-in/export remains unchanged. Never put the token in a URL or schedule prompt. Requests cannot follow redirects or send the credential to another host.
 
+Archives contain application rows and R2 objects, not provider-account credentials or production secret values. Retain `MEMORY_PRIVACY_KEY` separately in owner-controlled secret storage; restoring rows alone does not recover that key or the ability to validate existing contributor receipts after total credential loss.
+
 Rotate the export credential by setting a new random 32-byte value in the Site secret and matching GitHub secret, then publishing and manually verifying a new capture. Coordinate the change so a daily run is not left using the old value. Do not rotate `MEMORY_PRIVACY_KEY` as part of backup maintenance; it controls contributor receipts. Preserve old age identities until all archives encrypted to them have expired or been re-encrypted and verified.
 
 ## Monitor and retry
@@ -30,6 +32,8 @@ Rotate the export credential by setting a new random 32-byte value in the Site s
 Open [the backup workflow](https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/workflows/private-backup.yml). Check its **enabled state**, last completed run, recovery outcome, and retained artifact expiration. A successful unrelated CI run is not a backup. A retained artifact is not proof that recovery passed.
 
 The workflow's failed status and sanitized job summary expose failures through GitHub. Email/push delivery depends on the owner's GitHub notification preferences; this work does not send emails, install a webhook, or certify delivery. An independent linked monitoring task, if recorded in the release evidence, checks for a disabled schedule, no recent completed capture, missing/expired artifacts or failed recovery. It does not download private backups or decrypt anything. Review its own enabled state as well.
+
+The linked monitor is enabled for **08:15 America/Toronto** each morning. Its first scheduled execution is pending; its GitHub read path was verified during setup. Use the supported repository `/actions/runs` collection and filter backup workflow461542160/path; the connector rejects the workflow-specific `/runs` URL. Keep this distinction in future task instructions. The monitor uses artifact metadata and job steps/logs, never private exports.
 
 For a manual retry:
 
@@ -57,5 +61,7 @@ Current safety limits: 1,000 rows per table, 24MiB snapshot, 1,000 objects, 32Mi
 ## Existing data limitation
 
 The previously identified 67-byte PNG fails decoding despite matching preserved copies. Keep it in encrypted captures and report the failure until a working original is supplied. No automated repair, replacement or deletion is authorized. The release report records the actual fresh capture/decryption results separately from historical snapshots.
+
+The initial real unattended run captured12tables/47rows and that one object. It encrypted/retained the artifact and restored the complete database in CI and again locally using the retained owner key. Image decoding correctly failed, so the backup workflow is red even though the encrypted capture was retained. See [fresh recovery evidence](../reports/automated-private-backups/first-production-recovery.json). A separate synthetic archive containing a usable image passed the complete recovery path.
 
 References: [age CLI and format](https://github.com/FiloSottile/age), [GitHub artifact retention](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/download-workflow-artifacts), [scheduled workflow limitations](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).

@@ -1,0 +1,62 @@
+{
+  "checkedAt": "2026-12-20T16:33:31.088735+00:00",
+  "source": "Actual downloaded encrypted GitHub Actions artifact, decrypted with retained owner identity copied to the owner-only reference library",
+  "capture": {
+    "format": 1,
+    "createdAt": "2026-12-20T16:30:35.840Z",
+    "captureSucceeded": true,
+    "databaseRestorePassed": true,
+    "objectsRecoverable": false,
+    "healthy": false,
+    "tables": 12,
+    "rows": 47,
+    "objects": 1,
+    "objectBytes": 67,
+    "consistent": true,
+    "objectFailures": [
+      {
+        "index": 0,
+        "kind": "image-decode"
+      }
+    ]
+  },
+  "ownerRecovery": {
+    "databasePassed": true,
+    "objectsPassed": false,
+    "healthy": false,
+    "database": {
+      "scope": "current-12-table-snapshot",
+      "tables": 12,
+      "rows": 47,
+      "integrity": "ok",
+      "foreignKeys": "ok",
+      "rowEquality": "all snapshot tables",
+      "schema": "matched reviewed migrations",
+      "sha256": "00ef1731b2bb4f18220435602190f7ebf3e790a4991b5519423b3cefc3d9476c"
+    },
+    "objects": {
+      "objects": 1,
+      "bytes": 67,
+      "checksumVerified": 1,
+      "imagesChecked": 1,
+      "failures": [
+        {
+          "index": 0,
+          "kind": "image-decode"
+        }
+      ],
+      "complete": false,
+      "scope": "Local bytes compared with the supplied inventory; not a fresh remote bucket census. ETags are not treated as SHA-256. Private object keys are omitted from this report."
+    },
+    "scope": "Decrypted off-host artifact; new local database and all downloaded objects. No production restore."
+  },
+  "run": 50650527696,
+  "artifactId": 17375374378,
+  "artifactName": "private-backup-50650527696-1",
+  "artifactExpiresAt": "2027-01-19T16:30:38Z",
+  "workflowConclusion": "failure",
+  "reason": "Recovery correctly detects the pre-existing unreadable67-byte PNG; database, capture consistency, encryption, decryption, artifact retention and runner cleanup succeeded. Original object is preserved unchanged.",
+  "privateContentsPublished": false,
+  "productionRestorePerformed": false,
+  "productionDataChanged": false
+}
