@@ -94,7 +94,7 @@
     {
       "name": "eslint",
       "before": "9.39.4",
-      "after": "10.17.0",
+      "after": "9.39.5",
       "group": "devDependencies"
     },
     {
@@ -152,5 +152,6 @@
     "https://github.com/actions/checkout/releases/tag/v7.0.1",
     "https://github.com/actions/setup-node/releases/tag/v7.2.0",
     "https://docs.github.com/en/actions/reference/security/secure-use"
-  ]
+  ],
+  "installCompatibility": "Regenerated lock with npm10; npm10 ci dry-run passed. ESLint10 deferred until Next lint plugins support its peer range. First GitHub clean-install failure retained in release evidence."
 }
