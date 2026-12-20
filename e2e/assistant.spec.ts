@@ -1,0 +1,32 @@
+import AxeBuilder from '@axe-core/playwright';
+import {test,expect,noOverflow} from './fixtures';
+
+test('Bengali assistant opens at bottom right, returns genuine article citations and restores focus',async({page})=>{
+  await page.goto('/archive');
+  const launcher=page.getByRole('button',{name:'লেখা সহায়ক',exact:true});await launcher.click();
+  const dialog=page.getByRole('dialog',{name:'লেখা সহায়ক'});await expect(dialog).toBeVisible();await expect(page.getByRole('textbox',{name:'আপনার প্রশ্ন'})).toBeFocused();
+  await page.getByRole('button',{name:'ব্যাংকিং নিয়ে লেখা খুঁজুন',exact:true}).click();
+  await expect(dialog.getByText('আর্কাইভ অনুসন্ধান',{exact:true})).toBeVisible();await expect(dialog.getByText(/AI সংযোগ এখনো সক্রিয় হয়নি/)).toBeVisible();
+  const citations=dialog.locator('.assistant-sources a');expect(await citations.count()).toBeGreaterThan(0);
+  const link=await citations.first().getAttribute('href');expect(link).toMatch(/^\/articles\/[a-z0-9-]+$/);
+  expect((await page.request.get(link!)).status()).toBe(200);await noOverflow(page);
+  expect((await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze()).violations).toEqual([]);
+  await page.getByRole('button',{name:'আলাপ মুছুন',exact:true}).click();await expect(dialog.locator('.assistant-turn')).toHaveCount(0);
+  await page.keyboard.press('Escape');await expect(dialog).not.toBeVisible();await expect(launcher).toBeFocused();
+});
+test('assistant handles connection failure and prevents sending contact details',async({page})=>{
+  await page.goto('/');await page.getByRole('button',{name:'লেখা সহায়ক',exact:true}).click();
+  const input=page.getByRole('textbox',{name:'আপনার প্রশ্ন'});await input.fill('আমার ইমেইল synthetic@example.org');await page.getByRole('button',{name:'প্রশ্ন পাঠান',exact:true}).click();
+  await expect(page.getByRole('dialog').getByRole('alert')).toContainText('ব্যক্তিগত তথ্য');
+  await page.route('**/api/archive-assistant',r=>r.fulfill({status:503,contentType:'application/json',body:JSON.stringify({error:'এখন সংযোগ পাওয়া যাচ্ছে না।'})}));
+  await input.fill('মূল্যস্ফীতি');await page.getByRole('button',{name:'প্রশ্ন পাঠান',exact:true}).click();await expect(page.getByRole('dialog').getByRole('alert')).toContainText('সংযোগ পাওয়া যাচ্ছে না');await expect(input).toHaveValue('মূল্যস্ফীতি');
+  await page.getByRole('button',{name:'সহায়ক বন্ধ করুন'}).click();
+});
+test('assistant displays cited AI response safely, remains usable at 320px and hides from print',async({page})=>{
+  await page.setViewportSize({width:320,height:700});await page.goto('/');
+  await page.route('**/api/archive-assistant',r=>r.fulfill({status:200,contentType:'application/json',body:JSON.stringify({mode:'ai',answer:'প্রকাশিত লেখায় লেখকের বক্তব্যের সংক্ষিপ্ত উত্তর। [1]',sources:[{id:1,slug:'2026-12-13-shotto-bola-kintu-baron',title:'‘সত্য বলা কিন্তু বারণ’',publication:'সংবাদ',date:'১৩ ডিসেম্বর ২০২৬',excerpt:'প্রকাশিত লেখার উদ্ধৃত অংশ।'}],searchUrl:'/archive?q='+encodeURIComponent('লেখা')})}));
+  await page.getByRole('button',{name:'লেখা সহায়ক',exact:true}).click();await page.getByRole('textbox',{name:'আপনার প্রশ্ন'}).fill('লেখা খুঁজুন');await page.getByRole('button',{name:'প্রশ্ন পাঠান',exact:true}).click();
+  await expect(page.getByText('AI সংক্ষিপ্ত উত্তর',{exact:true})).toBeVisible();await noOverflow(page);
+  expect((await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze()).violations).toEqual([]);
+  await page.getByRole('button',{name:'সহায়ক বন্ধ করুন'}).click();await page.emulateMedia({media:'print'});await expect(page.getByRole('button',{name:'লেখা সহায়ক',exact:true})).not.toBeVisible();
+});

@@ -1,0 +1,42 @@
+# Bengali archive assistant
+
+Owner: website maintainer. Reviewed: 20 December 2026. Provenance verification remains postponed.
+
+## Reader experience
+
+The bottom-right “লেখা সহায়ক” button opens a Bengali modal chat panel on public HTML pages; it is absent in the private editor and print. The launcher stays separate from the article's back-to-top button. Native dialog focus containment, Escape, labelled controls, returned launcher focus, touch targets, narrow layouts and theme colors are covered by browser tests.
+
+The conversation stays in React memory, limited to the latest six turns. Refresh/navigation clears it; “আলাপ মুছুন” clears the current conversation. Each question is retrieved independently, so include its subject rather than an ambiguous “more.” No conversation, raw question, provider response or raw network address is stored in database rows or application logs. There is no persistent answer cache. Hosting/Cloudflare processing is subject to provider policies; do not enter private information.
+
+The assistant searches only the current permitted full-text, published catalog. It excludes unpublished drafts and metadata-only works, and cannot access private memories/photos, contacts, backups, provider keys or arbitrary websites. Bengali normalization, simple English topic equivalents, a year filter and ranked article excerpts support natural topic questions. Retrieval is lexical, not a promise of complete semantic understanding. Article wording/dates/provenance are not altered.
+
+Sources are built server-side from catalog titles, dates, publications, slugs and excerpts. The model sees at most three bounded public excerpts and the current question, with no tools or credentials. It returns short Bengali text with numbered citations. Unrecognized citation numbers, URLs, HTML, malformed JSON, oversized/non-Bengali answers or contact details cause search fallback. Model-generated links are never rendered. Citation validation establishes a link to the selected source, not proof every generated claim is true; readers must check the article and historical context. Answers summarize excerpts rather than certify whole articles or current facts, and must not impersonate the author.
+
+## Free-tier guardrails
+
+- Fixed model: `@cf/google/gemma-4-26b-a4b-it`; no automatic model/provider upgrades, paid gateways, subscriptions or retry chain. Cloudflare's current model page and pricing were checked; older Qwen3 models have been retired.
+- Maximum 50 globally reserved AI attempts per UTC day, atomically enforced in D1 before any provider dispatch. An attempt is not refunded after failure, timeout, or subsequent visitor-limit rejection. This conservative rule bounds both billing exposure and the number of visitor-counter rows.
+- Maximum five successful quota reservations per network per UTC hour and 20 per UTC day. Shared networks/proxies may share limits. Network identifiers use a keyed, daily salted digest; raw addresses and questions are never stored. This limits cost rather than guaranteeing fairness against distributed attackers.
+- Question: 2–240 characters; bounded 1,536-byte request body. Inference payload: at most 12,000 UTF-8 bytes; generation: at most 384 completion tokens, including provider reasoning where applicable. Timeout: 20 seconds. One provider call per reserved attempt, no retries or redirects.
+- Existing `memory_rate_limits` holds only prefixed counters and expiry. No migration or new table is needed. Assistant expiry cleanup touches only its own prefix; existing memory/backup behavior remains unchanged. At most 101 new counter rows per full day are admitted; expired counters are removed on subsequent configured assistant requests.
+- Missing credentials/free-plan confirmation, invalid input, missing evidence, unavailable D1, exhausted quota, invalid output or provider failure cannot bypass the cap. Search fallback stays available; its mode label never claims AI generated the result.
+
+Cloudflare currently provides 10,000 neurons/day on Free, shared with other AI use on that account. Input/output pricing and tokenization mean request counts are not exact neuron accounting. The cap and payload limits are conservative; the account must remain on Free to prevent automatic paid overage. Never enable paid Workers/Gateway credits to make a failing call work. If other applications exhaust the account's free allowance, fail to search fallback. The existing site hosting/D1 service is separate; this feature does not change that hosting plan or claim to eliminate existing hosting costs.
+
+## Owner connection and activation
+
+The Sites publication tools expose D1/R2 but no AI binding, so inference uses Cloudflare's fixed HTTPS account API. The owner confirmed a Free-plan account; its scoped credential is still required for activation. Do not reuse broad deployment tokens or ask for credentials in a chat message.
+
+1. In the owner's Cloudflare account, confirm Free billing and Workers AI access. The owner creates an account-scoped token with only Workers AI Read/Edit. Complete any provider credential/terms step personally; do not broaden to DNS, billing, Workers deployment or all accounts.
+2. Securely configure these **server runtime** values through Sites environment management: `CLOUDFLARE_AI_ACCOUNT_ID`, secret `CLOUDFLARE_AI_TOKEN`, `ASSISTANT_AI_FREE_CONFIRMED=1`, and `ASSISTANT_AI_ENABLED=1`. Preserve all existing memory/backup secrets. The account ID must be 32 lowercase hexadecimal characters. No token belongs in browser code, `.openai/hosting.json`, GitHub secrets for this feature, Git, reports, terminal arguments or chat.
+3. Publish the reviewed source against the new environment revision. Verify `GET /api/archive-assistant` says `aiAvailable:true`; it discloses no credentials and makes no model call.
+4. Exercise a real Bengali article question, confirm actual AI mode, appropriate Bengali output and matching citations. Verify quota/provider errors still fall back. Mocked local provider tests do not prove live model quality or credential access.
+5. If quality/provider/price changes cause concern, set `ASSISTANT_AI_ENABLED=0` and publish. Search remains available. Rotate a leaked scoped AI token separately; never rotate the unrelated memory privacy key. Do not reset quota counters to conceal usage or regain the same day's allowance.
+
+## Monitoring and verification
+
+`assistant_unavailable` console events contain only fixed reason `provider` or `service`; they never contain prompts, provider bodies or tokens. The existing incident log review can flag those error events generically. A quota or ordinary no-match response is not a production incident. The health endpoint does not call a paid/free model and cannot certify the AI account's quota or generation quality.
+
+Node tests cover retrieval eligibility, spelling/year/topic handling, citation validation, contact rejection, exact provider URL, bounded prompts, global concurrency, visitor limits, UTC reset and fail-closed behavior. Browser tests exercise genuine local search fallback, mocked AI display, keyboard focus/clear/Escape, privacy validation, network failure, 320px reflow, print and axe checks. All browser storage is synthetic and loopback-only; no CI job receives the production AI token. Manual physical-phone/screen-reader assessment and live provider quality remain distinct checks.
+
+References: [Workers AI pricing](https://developers.cloudflare.com/workers-ai/platform/pricing/), [Gemma model and parameters](https://developers.cloudflare.com/workers-ai/models/gemma-4-26b-a4b-it/), [REST account token setup](https://developers.cloudflare.com/workers-ai/get-started/rest-api/).

@@ -1,0 +1,66 @@
+"use client";
+import {useEffect,useRef,useState,type FormEvent} from 'react';
+import {usePathname} from 'next/navigation';
+import {assistantSuggestions,containsContact,isAssistantReply,type AssistantReply} from '../lib/assistant-policy';
+
+type Turn={question:string;reply:AssistantReply};
+export default function ArchiveAssistant(){
+  const path=usePathname(),[open,setOpen]=useState(false),[question,setQuestion]=useState(''),[turns,setTurns]=useState<Turn[]>([]),[busy,setBusy]=useState(false),[error,setError]=useState('');
+  const dialog=useRef<HTMLDialogElement>(null),launcher=useRef<HTMLButtonElement>(null),input=useRef<HTMLTextAreaElement>(null),result=useRef<HTMLDivElement>(null),pending=useRef<AbortController|null>(null),wasOpen=useRef(false);
+  const hidden=path?.startsWith('/admin');
+  useEffect(()=>{
+    if(open){dialog.current?.showModal();input.current?.focus();}
+    else if(wasOpen.current){pending.current?.abort();launcher.current?.focus({preventScroll:true});}
+    wasOpen.current=open;
+  },[open]);
+  useEffect(()=>()=>pending.current?.abort(),[]);
+  useEffect(()=>{if(turns.length)result.current?.scrollIntoView({block:'nearest',behavior:'instant'});},[turns]);
+  async function ask(value:string){
+    if(busy)return;const text=value.trim();setError('');
+    if(text.length<2||text.length>240){setError('২ থেকে ২৪০ অক্ষরের মধ্যে প্রশ্ন লিখুন।');input.current?.focus();return;}
+    if(containsContact(text)){setError('ইমেইল, ফোন নম্বর বা ব্যক্তিগত তথ্য দেবেন না।');input.current?.focus();return;}
+    const controller=new AbortController();pending.current=controller;setBusy(true);
+    const timer=setTimeout(()=>controller.abort(),25000);
+    try{
+      const response=await fetch('/api/archive-assistant',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:text}),signal:controller.signal});
+      const reply=await response.json();if(!response.ok)throw Error(reply&&typeof reply==='object'&&'error' in reply&&typeof reply.error==='string'?reply.error:'এখন উত্তর পাওয়া যাচ্ছে না।');
+      if(!isAssistantReply(reply))throw Error('উত্তর পাওয়া যায়নি। আর্কাইভে খুঁজুন বা আবার চেষ্টা করুন।');
+      setTurns(old=>[...old.slice(-5),{question:text,reply}]);setQuestion('');
+    }catch(e){if(!controller.signal.aborted)setError(e instanceof Error?e.message:'সংযোগ পাওয়া যায়নি। আবার চেষ্টা করুন।');else if(dialog.current?.open)setError('উত্তর আসতে দেরি হচ্ছে। আবার চেষ্টা করুন বা আর্কাইভে খুঁজুন।');}
+    finally{clearTimeout(timer);setBusy(false);pending.current=null;}
+  }
+  function submit(e:FormEvent){e.preventDefault();void ask(question);}
+  if(hidden)return null;
+  return <>
+    <button ref={launcher} type="button" className="assistant-launcher" aria-haspopup="dialog" aria-expanded={open} aria-controls={open?'archive-assistant':undefined} onClick={()=>setOpen(true)}>
+      <svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="M20 11a8 8 0 0 1-8 8H5l-3 3V11a9 9 0 0 1 18 0Z"/><path d="M7 9h8M7 13h5"/></svg><span>লেখা সহায়ক</span>
+    </button>
+    {open&&<dialog ref={dialog} id="archive-assistant" className="assistant-dialog" aria-labelledby="assistant-title" aria-describedby="assistant-description" onCancel={e=>{e.preventDefault();setOpen(false);}}>
+      <div className="assistant-panel">
+        <header className="assistant-header"><div><h2 id="assistant-title">লেখা সহায়ক</h2><p>প্রশ্ন থেকে প্রকাশিত লেখায়</p></div><button type="button" className="assistant-close" aria-label="সহায়ক বন্ধ করুন" onClick={()=>setOpen(false)}>×</button></header>
+        <div className="assistant-conversation" tabIndex={0} aria-label="কথোপকথন">
+          <p id="assistant-description" className="assistant-intro">আমি প্রকাশিত লেখা খুঁজতে সাহায্য করি। AI উত্তর ভুল হতে পারে—লিংক থেকে মূল লেখা মিলিয়ে নিন। এটি লেখকের হয়ে কথা বলে না।</p>
+          {!turns.length&&<div className="assistant-welcome"><h3>কোন বিষয়ে পড়তে চান?</h3><p>বিষয়টি লিখুন, অথবা একটি প্রশ্ন বেছে নিন।</p><div className="assistant-suggestions">{assistantSuggestions.map(q=><button type="button" key={q} disabled={busy} onClick={()=>void ask(q)}>{q}</button>)}</div></div>}
+          {turns.map((turn,index)=><section className="assistant-turn" key={index} aria-label={`প্রশ্ন ${index+1}`}>
+            <p className="assistant-question">{turn.question}</p>
+            <div className="assistant-answer"><p className="assistant-mode">{turn.reply.mode==='ai'?'AI সংক্ষিপ্ত উত্তর':'আর্কাইভ অনুসন্ধান'}</p><p>{turn.reply.answer}</p>
+              {!!turn.reply.sources.length&&<ol className="assistant-sources" aria-label="উত্তরের সূত্র">{turn.reply.sources.map(s=><li key={s.slug}>
+                <a href={'/articles/'+s.slug}><span>[{s.id}]</span> {s.title}</a><small>{s.publication} · {s.date}</small><p>“{s.excerpt}”</p>
+              </li>)}</ol>}
+              <a className="assistant-search-link" href={turn.reply.searchUrl}>আর্কাইভে আরও খুঁজুন</a>
+            </div>
+          </section>)}
+          <div ref={result} />
+        </div>
+        <div className="assistant-status" role="status" aria-live="polite">{busy?'প্রকাশিত লেখায় খুঁজছি…':turns.length?'উত্তর প্রস্তুত। সূত্রের লিংক থেকে পুরো লেখা পড়তে পারেন।':''}</div>
+        <form onSubmit={submit} className="assistant-form" aria-busy={busy}>
+          <label htmlFor="assistant-question">আপনার প্রশ্ন</label>
+          <textarea ref={input} id="assistant-question" rows={2} maxLength={240} value={question} disabled={busy} onChange={e=>setQuestion(e.target.value)} placeholder="যেমন: ব্যাংকিং নিয়ে কী লিখেছেন?" aria-describedby={'assistant-privacy'+(error?' assistant-error':'')} aria-invalid={!!error} />
+          {error&&<p id="assistant-error" className="assistant-error" role="alert">{error}</p>}
+          <div className="assistant-actions"><button type="submit" disabled={busy}>প্রশ্ন পাঠান</button>{!!turns.length&&<button type="button" disabled={busy} onClick={()=>{setTurns([]);setQuestion('');setError('');input.current?.focus();}}>আলাপ মুছুন</button>}</div>
+          <p id="assistant-privacy">ব্যক্তিগত তথ্য দেবেন না। AI চালু থাকলে প্রশ্ন ও নির্বাচিত প্রকাশিত অংশ Cloudflare-এ যায়। সাইট আলাপ সংরক্ষণ করে না। <a href="/policies#archive-assistant-privacy">ব্যবহার ও গোপনীয়তা</a></p>
+        </form>
+      </div>
+    </dialog>}
+  </>;
+}

@@ -5,7 +5,7 @@ import {matchingRecordIndexes,scoreArchiveRecord,type SearchShard} from '../lib/
 // Immutable public catalog, indexed once per Worker isolate. No queries,
 // identities, reader preferences or private submissions are persisted here.
 let cached:SearchShard|undefined;
-function publicIndex(){
+export function publicIndex(){
  if(cached)return cached;
  const shard:SearchShard={records:[],postings:Object.create(null)};
  for(const a of articles){

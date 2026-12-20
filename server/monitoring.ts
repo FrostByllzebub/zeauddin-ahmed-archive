@@ -4,6 +4,7 @@ import type { MemoryEnv } from './memories';
 export function routeCategory(request: Request) {
   const path = new URL(request.url).pathname;
   if (path === '/api/health') return 'health';
+  if (path === '/api/archive-assistant') return 'archive_assistant';
   if (path === '/api/memories' && request.method === 'POST') return 'memory_submission';
   if (path.startsWith('/api/memories')) return 'memory_service';
   if (path.startsWith('/api/editorial-requests')) return 'editorial_service';

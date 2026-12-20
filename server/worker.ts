@@ -9,11 +9,13 @@ import { handleMemoryRequest, type MemoryEnv } from "./memories";
 import { retiredSiteRedirect } from "../lib/site-redirects";
 import { handleEditorialRequest } from "./editorial-requests";
 import { observeRequest, healthResponse } from "./monitoring";
+import { handleArchiveAssistant, type AssistantEnv } from "./archive-assistant";
 export default {
-  async fetch(request: Request, env: MemoryEnv, ctx: ExecutionContext) {
+  async fetch(request: Request, env: AssistantEnv, ctx: ExecutionContext) {
     const secure=(value:Response)=>secureResponse(request,value,env.CSP_REPORT_ONLY === "1");
     return secure(await observeRequest(request, async () => {
     if(new URL(request.url).pathname === "/api/health") return healthResponse(request,env);
+    if(new URL(request.url).pathname === "/api/archive-assistant") return handleArchiveAssistant(request,env);
     if(new URL(request.url).pathname === "/api/archive-search") return secure(handleArchiveSearch(request));
     if(new URL(request.url).pathname === "/api/search-excerpts") return secure(searchExcerpts(request));
     if(new URL(request.url).pathname === "/api/maintenance/vitals") return secure(await handleVitals(request,env));
