@@ -1,0 +1,106 @@
+{
+  "verifiedAt": "2026-12-20T15:54:10.514Z",
+  "version": 312,
+  "sourceCommit": "2b23f878341141054fce46f88414cd13215c9936",
+  "githubCommit": "21127fefc265f58389d01be10aa96ce0cfe67f02",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_4a03e52965f08191b1d7a86907c9b4bb",
+  "deployment": {
+    "id": "appgdep_6b27f9c646b481918d8b1ffeee4dabdf",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_4a03e52965f08191b1d7a86907c9b4bb",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-20T15:52:52.122524+00:00"
+  },
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000049881f588664f41f73db15c",
+    "content_hash": "sha256:14bad85167578476b2a4f4e65bfaa7f26fa7f8dcba53474ec064b6f8c69fe2a0",
+    "size_bytes": 196823040,
+    "file_count": 1493
+  },
+  "ci": {
+    "run": 50646156421,
+    "url": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/50646156421",
+    "status": "success",
+    "tests": 114,
+    "typescript": "passed",
+    "productionBuild": "passed",
+    "renderedCanonicalRoutes": 508,
+    "initialFailure": {
+      "run": 50645673980,
+      "commit": "fdfe5f3327ed3925c6edf72afae552429477464a",
+      "reason": "npm10 clean install rejected npm11-generated lock placement; Next lint plugin peers do not support ESLint10",
+      "resolution": "Regenerated with npm10, retained compatible ESLint9.39.5; exact corrected commit CI succeeded"
+    }
+  },
+  "dependencies": {
+    "registryAdvisoriesBefore": 36,
+    "criticalBefore": 4,
+    "highBefore": 13,
+    "registryAdvisoriesAfter": 0,
+    "scope": "Time-specific npm registry response; not a permanent security guarantee",
+    "eslint10": "Deferred until current Next lint plugin peer compatibility is available"
+  },
+  "validation": {
+    "preservationAssets": 664,
+    "tests": 114,
+    "drizzleSchemaExport": "passed",
+    "dependencyTree": "passed",
+    "repositoryPreflight": "passed",
+    "expandedReleaseBytes": 195659302,
+    "estimatedWorkerGzipBytes": 9236527
+  },
+  "live": {
+    "articles": 503,
+    "fullBodiesMatched": 503,
+    "technicalFailures": 0,
+    "sitemapMissing": [],
+    "redirects": 92,
+    "redirectFailures": 0,
+    "privateEndpointAnonymousDenial": "passed",
+    "searchAndFeed": "passed",
+    "catalogRevision": "4761eabf1fbb2a2bf2ee57c66eb6f63eb8b1a700bc7b8c4de8e7eba576698d5b",
+    "evidence": [
+      "live-bodies.json",
+      "live-seo-and-redirects.json",
+      "payload-published.json",
+      "browser-verification.json"
+    ]
+  },
+  "backups": {
+    "historicalSnapshot": "2026-12-11",
+    "tables": 12,
+    "rows": 6,
+    "schemaAndAllRowsIntegrityAndForeignKeys": "passed",
+    "freshProductionSnapshot": false,
+    "knownCorruptImage": {
+      "bytes": 67,
+      "copies": 2,
+      "checksumsMatch": true,
+      "decoding": "failed; pre-existing problem",
+      "disposition": "Keep preserved; owner must supply a working original before recovery can be claimed"
+    },
+    "noProductionRestore": true,
+    "noProductionMigration": true
+  },
+  "rollback": {
+    "priorKnownGoodVersion": 311,
+    "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_c78531194fec81918cca0c8d500ee4c2",
+    "productionRollbackPerformed": false
+  },
+  "scope": {
+    "provenance": "postponed; no identity/date decisions, article wording changes or verification-ledger completion",
+    "sourceHttpProbes": "Existing technical crawl also collected source HTTP availability. This is not provenance verification and did not update any provenance decisions.",
+    "mfa": "postponed",
+    "unattendedPrivateBackups": "not configured",
+    "recoveryGuarantee": "No RPO/RTO guarantee"
+  }
+}

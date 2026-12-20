@@ -27,6 +27,8 @@ Dependabot proposes npm and GitHub Actions updates weekly. Compatible npm minor/
 
 Upgrade coupled framework packages together: React, ReactDOM and RSC must match Vinext's peers, with Vite/RSC/Cloudflare tooling verified by the production build. Check override reasons before removing/changing them:
 
+Regenerate and validate lockfiles with CI's npm10 resolver before pushing; a local build against existing modules is not a clean-install check. ESLint9.39.5 remains pinned because Next's current lint plugins do not support ESLint10's peer range. Review that compatibility constraint with dependency updates rather than bypassing peer resolution.
+
 - `miniflare > sharp`: patched0.35.6.
 - `@vercel/og`: maintained1.4.0 replaces the older vulnerable transitive pin; this site uses static social images.
 - `@esbuild-kit/core-utils > esbuild`: patched0.25.12 replaces a vulnerable loader dependency. The Drizzle schema export command is verified after the override. Do not accept an audit-proposed downgrade to an older, incompatible Drizzle generation.
