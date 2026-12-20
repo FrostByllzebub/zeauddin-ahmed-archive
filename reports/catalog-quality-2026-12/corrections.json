@@ -5062,6 +5062,13 @@
       "after": "আরও একটু বেশি কিছু",
       "occurrences": 1,
       "reason": "Correct বেশি vowel."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "সানজিদা খাতুন",
+      "after": "সানজিদা আক্তার",
+      "occurrences": 1,
+      "reason": "Owner annotation 3105720e-48b4-4cd8-88c3-88fa3a954c09; context checked; owner-wording-decisions-306.json."
     }
   ],
   "2022-09-17-sheikh-hasina-bharat-theke-ki-ki-enechen": [
@@ -5452,6 +5459,13 @@
       "after": "সুইজারল্যান্ডের",
       "occurrences": 1,
       "reason": "Reviewed foreign-word/geographic spelling with dental ন; rule and attested spellings retained in foreign-spelling-review-194.json. Full affected paragraph read; personal names, quotations, claims, figures and all other wording preserved."
+    },
+    {
+      "field": "body.0.paragraphs.2",
+      "before": "ভারতে নিয়ে বিপদে",
+      "after": "ভারতে গিয়ে বিপদে",
+      "occurrences": 1,
+      "reason": "Owner annotation c3f34cd2-6b4c-4e6e-be7c-3e8f8fac66e8; context checked; owner-wording-decisions-306.json."
     }
   ],
   "2022-08-13-jbalani-teler-dam-o-kichu-proshno": [
@@ -5693,6 +5707,13 @@
       "after": "খেয়ালখুশি মতো",
       "occurrences": 1,
       "reason": "Correct vowel/consonant spelling or separate completed clauses with semicolon; preserve meaning."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "এই সকল হয়রানি মুক্তি পেতে",
+      "after": "এই সকল হয়রানি থেকে মুক্তি পেতে",
+      "occurrences": 1,
+      "reason": "Owner annotation a05c6a04-342f-4f0a-acaf-82fcf0f646e9; context checked; owner-wording-decisions-306.json."
     }
   ],
   "2022-07-21-loadshedding-niye-shorgol": [
@@ -7134,6 +7155,13 @@
       "after": "পশু-পাখির কোন পোশাক",
       "occurrences": 1,
       "reason": "Correct short vowel, finite verb or noun-case ending in narrow context; preserve meaning and factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.0",
+      "before": "হেনেস্তার তরুণী",
+      "after": "হেনেস্তার শিকার তরুণী",
+      "occurrences": 1,
+      "reason": "Owner annotation 23654f15-71c3-455f-a10c-e0f321fb853e; context checked; owner-wording-decisions-306.json."
     }
   ],
   "2021-12-25-rohinggader-shibire-htyakand": [
@@ -7428,6 +7456,13 @@
       "after": "মাদকের প্রতি আগ্রহ বেশি",
       "occurrences": 1,
       "reason": "Correct short-vowel spelling, finite present verb or publication-caption punctuation in narrow context; preserve quotations, names, meaning and all factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "আগুনে জ্বালিয়ে দেওয়া",
+      "after": "আগুন জ্বালিয়ে দেওয়া",
+      "occurrences": 1,
+      "reason": "Owner annotation 61647bb8-ebec-41c4-a3c7-dc0d7f693649; context checked; owner-wording-decisions-306.json."
     }
   ],
   "2021-11-21-dhrshn-mamlay-bicharker-prybekshn": [
@@ -7597,6 +7632,13 @@
       "after": "একটি কওমি মাদ্রাসার শিক্ষক",
       "occurrences": 1,
       "reason": "Correct short-vowel spelling or noun-case ending in narrow context; preserve meaning, names, quotations and factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "আল্লাহর রাব্বুল আলামিনের কাছে",
+      "after": "আল্লাহ রাব্বুল আলামিনের কাছে",
+      "occurrences": 1,
+      "reason": "Owner annotation e2b570e4-6635-44ee-b4ee-dc27c74c4c67; context checked; owner-wording-decisions-306.json."
     }
   ],
   "2021-10-24-bhonta-anubhuti-chai": [
@@ -7666,6 +7708,20 @@
       "after": "বিষয়টি বেশি জরুরি",
       "occurrences": 1,
       "reason": "Correct short-vowel spelling, finite present verb or noun-case ending in narrow context; preserve author meaning, quotations, names and factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "উক্ত প্রতিষ্ঠানগুলোর দায় এবং দুটোই আছে",
+      "after": "উক্ত প্রতিষ্ঠানগুলোর দায় এবং সম্পদ দুটোই আছে",
+      "occurrences": 1,
+      "reason": "Owner annotation f7f36a91-ec8b-4cf0-9757-9270645c1048; context checked; owner-wording-decisions-306.json."
+    },
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "কাজ ভাগানোর",
+      "after": "কাজ বাগানোর",
+      "occurrences": 1,
+      "reason": "Owner annotation 536d51e1-52e2-405e-89b3-a2ece25ede78; context checked; owner-wording-decisions-306.json."
     }
   ],
   "2021-10-10-rbindrnather-chulo-lmba-chhilo": [

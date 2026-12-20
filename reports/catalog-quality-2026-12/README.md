@@ -245,3 +245,7 @@ Applied ten exact body-span corrections across seven columns following owner ann
 ## Owner wording checkpoint305
 
 Owner approved insertion of মেলে in বীর মুক্তিযোদ্ধাদের স্মরণে. Exact sentence: এই সকল তথ্যের সাক্ষাৎ মেলে তার লেখা ‘একাত্তরে আমি’ নিবন্ধ থেকে। Proofreading460/503;43articles await50wording decisions. Identity/date tracks remain separately incomplete. See owner-wording-decisions-305.json.
+
+## Owner wording checkpoint306
+
+Applied seven expressly approved spelling/wording changes and contemporary-news verification of Sanjida Akter, across seven columns. Retained রাজপুত on owner instruction. NATO terminology research completed; অ্যাম্পিয়ারিং মেম্বার remains unchanged pending replacement approval. Full prior paragraph review finalized in eight articles. Proofreading468/503;35articles await41wording decisions. Identity/date tracks remain independently incomplete. See owner-wording-decisions-306.json.
