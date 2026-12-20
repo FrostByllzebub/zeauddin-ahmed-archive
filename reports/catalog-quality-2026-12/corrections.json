@@ -7879,6 +7879,13 @@
       "after": "সংখ্যালঘু শিয়া হাজারাদের ওপর",
       "occurrences": 1,
       "reason": "Correct short-vowel or same-community name spelling, or noun-case ending, in narrow context; preserve meaning, quotations, identities and all factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "বোমা ফাটতে পারে",
+      "after": "বোমা ফাটাতে পারে",
+      "occurrences": 1,
+      "reason": "Owner annotation e0a64bd5-4fbd-4e49-a7f7-353fd738b321; context checked; owner-wording-decisions-308.json."
     }
   ],
   "2021-09-12-netibachk-khbrer-pradhany": [
@@ -8034,6 +8041,13 @@
       "after": "দুরন্ত শিক্ষার্থীদের",
       "occurrences": 1,
       "reason": "Government dictionary identifies দুরন্ত as adjective for unruly students and দুরন্তপনা as abstract noun denoting their behaviour. Correct adjectival word form in this sentence only; retain all public-health assertions, figures and names."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "মেধা আলাদা আলাদা দৃষ্টিভঙ্গি",
+      "after": "মেধা ও আলাদা আলাদা দৃষ্টিভঙ্গি",
+      "occurrences": 1,
+      "reason": "Owner annotation fbbf7d34-ea55-4ac3-ac29-8bc15b935676; context checked; owner-wording-decisions-308.json."
     }
   ],
   "2021-08-22-dbitiy-dfay-talebani-shasn": [
@@ -8050,6 +8064,13 @@
       "after": "সীমান্তে লোক জড়ো হওয়া",
       "occurrences": 1,
       "reason": "Correct infinitive vowel or missing ও vowel in the gathering phrase; preserve meaning, names, quotations and factual claims."
+    },
+    {
+      "field": "body.0.paragraphs.5",
+      "before": "পাথর মেরে ব্যভিচারের মৃত্যু",
+      "after": "পাথর মেরে ব্যভিচারীর মৃত্যু",
+      "occurrences": 1,
+      "reason": "Owner annotation ee11ef75-fe63-4d0f-a735-8d1b435331d4; context checked; owner-wording-decisions-308.json."
     }
   ],
   "2021-08-16-yt-dosh-nnd-ghosh": [
@@ -8293,6 +8314,20 @@
       "after": "রিকশা-ভ্যান চালকদের",
       "occurrences": 1,
       "reason": "Correct finite/infinitive vowel, emphatic যখনই, দাবি/বেশিক্ষণ/রিকশা spelling, or the mistyped adjective সমর্থ; preserve historical claims and original wording otherwise."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "সৃষ্টি হয়নি, কানাডা",
+      "after": "সৃষ্টি হয়নি যে, কানাডা",
+      "occurrences": 1,
+      "reason": "Owner annotation 7b9993b7-0479-4a9f-b16d-1e3a7229a260; context checked; owner-wording-decisions-308.json."
+    },
+    {
+      "field": "body.0.paragraphs.7",
+      "before": "দেশের এমন অবস্থার",
+      "after": "দেশে এমন অবস্থার",
+      "occurrences": 1,
+      "reason": "Owner annotation a3fe5ec8-67dc-4df2-8461-902b564d28b9; context checked; owner-wording-decisions-308.json."
     }
   ],
   "2021-07-04-dhaka-bishbbidyaly-rbindrnath-ebng-birodhitar-kahini": [
@@ -8769,6 +8804,13 @@
       "after": "নামে গড়ে ওঠা সঙ্গীতাঙ্গনে",
       "occurrences": 1,
       "reason": "Correct infinitive ওঠা vowel in narrow context; retain owner-confirmed পান্না ভাত, quotations, names and religious/historical claims."
+    },
+    {
+      "field": "body.0.paragraphs.6",
+      "before": "গোলাফ রোজ বেগম টেমু",
+      "after": "গোলাপ রোজ বেগম টেমু",
+      "occurrences": 1,
+      "reason": "Owner annotation 381d267f-3b4a-4c3a-a0d8-a376eeed222b; context checked; owner-wording-decisions-308.json."
     }
   ],
   "2021-04-04-modir-bangladesh-sfr": [
@@ -9033,6 +9075,13 @@
       "after": "জীবনের মরণ যে নাই।’",
       "occurrences": 1,
       "reason": "Correct clear vowel/case endings, finite/infinitive ওঠে/ওঠা, ভাঙছে/বেশি/month spelling, or extraneous quote-closing space; preserve names, poetic words/dialect and historical claims."
+    },
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "সংস্কৃত কর্মীদের",
+      "after": "সংস্কৃতিকর্মীদের",
+      "occurrences": 1,
+      "reason": "Owner annotation 6a7e3d98-df1b-4ea7-a7ae-3da5419ef1bf; context checked; owner-wording-decisions-308.json."
     }
   ],
   "2021-02-21-rashtriyo-khetab-batil": [
@@ -9389,6 +9438,13 @@
       "after": "জেলাটিন",
       "occurrences": 3,
       "reason": "Correct বেশি and gelatin transliteration জেলাটিন; preserve all historical clinical, ingredient and religious assertions without factual correction."
+    },
+    {
+      "field": "body.0.paragraphs.9",
+      "before": "হতভম্ব পড়ে পড়েছিলো",
+      "after": "হতভম্ব হয়ে পড়েছিলো",
+      "occurrences": 1,
+      "reason": "Owner annotation 910381c7-5959-4b3b-a8ee-e34ba029db09; context checked; owner-wording-decisions-308.json."
     }
   ],
   "2021-01-01-taleban-shasne-afgan-nari": [
@@ -9723,6 +9779,13 @@
       "after": "অসূর্যস্পশ্যা",
       "occurrences": 1,
       "reason": "Correct spelling to dictionary-listed অসূর্যস্পশ্যা, explicitly distinguished as correct from অসূর্যস্পর্শা in Ministry language-guidance table; preserve intended secluded-woman meaning."
+    },
+    {
+      "field": "body.0.paragraphs.4",
+      "before": "পাকঘরের বাইরে হয় বলেই",
+      "after": "পাকঘরের বাইরে যায় বলেই",
+      "occurrences": 1,
+      "reason": "Owner annotation 818bf857-e623-49e6-94fa-7e2dbd69ca67; context checked; owner-wording-decisions-308.json."
     }
   ],
   "2020-09-20-msjide-bisforn": [
@@ -9829,6 +9892,13 @@
       "after": "সংকীর্ণতা বড় হয়ে ওঠে",
       "occurrences": 1,
       "reason": "Restore final vowel in verified public institution name and correct locative/finite vowel only; preserve uncertain agricultural phrase and all historical claims."
+    },
+    {
+      "field": "body.0.paragraphs.3",
+      "before": "সবজি বিপন্ন কৃষকদের",
+      "after": "সবজি বিপণনে বিপন্ন কৃষকদের",
+      "occurrences": 1,
+      "reason": "Owner annotation b58d0624-5dbf-4e51-923a-0fd1967abfca; context checked; owner-wording-decisions-308.json."
     }
   ],
   "2020-08-23-krona-bhyaksin-abiskar": [

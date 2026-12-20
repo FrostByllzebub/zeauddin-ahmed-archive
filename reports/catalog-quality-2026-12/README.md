@@ -253,3 +253,7 @@ Applied seven expressly approved spelling/wording changes and contemporary-news 
 ## Owner wording checkpoint307
 
 Owner explicitly approved অ্যাসপায়ারিং মেম্বার in ইউক্রেনে রাশিয়ার মর্যাদার লড়াই following terminology research306. One body-span correction; no other text or metadata changed. Proofreading469/503;34articles await40wording decisions. See owner-wording-decisions-307.json.
+
+## Owner wording checkpoint308
+
+Applied ten owner-approved body-span corrections across nine columns, including দেশে and the confirmed family name গোলাপ রোজ বেগম টেমু. Eight prior complete paragraph reviews finalized; article305remains pending commentator-term choice305.2. Research recommends মুফাসসিরগণের; original unchanged pending owner selection. Proofreading477/503;26articles await31wording decisions. Identity/date tracks remain independently incomplete. See owner-wording-decisions-308.json.

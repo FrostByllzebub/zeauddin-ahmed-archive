@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-20T07:18:27.532Z",
-  "ledgerSha256": "5904df1a3e1013613bd336f3fa9edaddbb18903afaf5af9db42e017df817c737",
+  "generatedAt": "2026-12-20T08:01:19.779Z",
+  "ledgerSha256": "84ee11ff2f50ecbd4f3675b66d03700c730c3655426dfd71d126f337f305dfb6",
   "scope": "Current actionable backlog, not an approval or a substitute for source review. Historical reports remain immutable. No review statuses, wording, dates or source URLs changed.",
   "counts": {
     "articles": 503,
     "identityPending": 275,
     "datePending": 290,
-    "wordingArticles": 34,
-    "wordingDecisions": 40,
+    "wordingArticles": 26,
+    "wordingDecisions": 31,
     "provenanceDecisions": 20,
-    "ownerQuestionContextsVerified": 41,
+    "ownerQuestionContextsVerified": 32,
     "sourceCapturesPending": 0,
     "capturedCatalogArticles": 194,
     "primarySourcesUnavailable": 34,
@@ -2262,26 +2262,6 @@
       ]
     },
     {
-      "number": 279,
-      "slug": "2021-09-18-talebander-srkar-gthn",
-      "title": "তালেবানদের সরকার গঠন",
-      "url": "https://zeauddinahmed.com/articles/2021-09-18-talebander-srkar-gthn",
-      "identityPending": false,
-      "datePending": false,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "279.1"
-      ],
-      "ownerProvenanceIds": [],
-      "primarySourceUrl": "https://sangbad.net.bd/opinion/post-editorial/44970/?fbclid=IwAR1Jkmp-NzcAHf93StwRQq8RPZhQl0YumHnufGskZGbsTXqYZXnx32eMhXc",
-      "sourceOutcome": "captured",
-      "candidatePublisherUrl": null,
-      "rejectedLeadEvidence": null,
-      "nextEvidenceNeeded": [
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
-      ]
-    },
-    {
       "number": 280,
       "slug": "2021-09-12-netibachk-khbrer-pradhany",
       "title": "নেতিবাচক খবরের প্রাধান্য",
@@ -2326,10 +2306,8 @@
       "url": "https://zeauddinahmed.com/articles/2021-08-29-chhatr-chhatrider-mansik-abstha",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "283.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -2337,8 +2315,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -2348,10 +2325,8 @@
       "url": "https://zeauddinahmed.com/articles/2021-08-22-dbitiy-dfay-talebani-shasn",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "284.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -2359,8 +2334,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -2465,10 +2439,8 @@
       "url": "https://zeauddinahmed.com/articles/2021-07-11-lkdaun-na-shatdaun",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "291.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -2476,8 +2448,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -2696,7 +2667,6 @@
       "datePending": true,
       "wordingPending": true,
       "ownerWordingIds": [
-        "305.1",
         "305.2"
       ],
       "ownerProvenanceIds": [],
@@ -2793,10 +2763,8 @@
       "url": "https://zeauddinahmed.com/articles/2021-02-28-shohid-minar-prtibader-manch",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "311.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -2804,8 +2772,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -2947,10 +2914,8 @@
       "url": "https://zeauddinahmed.com/articles/2021-01-03-kronar-ntun-sngskrn-o-tika",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "321.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -2958,8 +2923,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -3181,10 +3145,8 @@
       "url": "https://zeauddinahmed.com/articles/2020-10-04-dhrshner-brbrta",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "335.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -3192,8 +3154,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
@@ -3260,10 +3221,8 @@
       "url": "https://zeauddinahmed.com/articles/2020-08-30-manush-banche-manusher-jny",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "340.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -3271,8 +3230,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {
