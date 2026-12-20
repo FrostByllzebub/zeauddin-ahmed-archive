@@ -1,6 +1,6 @@
 # Bengali archive assistant
 
-Owner: website maintainer. Status: steps 1–6 complete; awaiting owner connection for step 7. Provenance verification remains postponed.
+Owner: website maintainer. Status: complete — all seven steps verified on 20 December 2026. Provenance verification remains postponed.
 
 1. Confirm deployment capabilities, active free-access model and account prerequisites.
 2. Build the Bengali bottom-right chat panel with accessible keyboard/mobile behavior.
@@ -12,4 +12,4 @@ Owner: website maintainer. Status: steps 1–6 complete; awaiting owner connecti
 
 The native tracker still holds the paused provenance goal; this separate ledger owns the assistant work. No article text/date, private memory content, backup configuration or production schema change is authorized by this goal. The final AI connection requires an owner-provided scoped Cloudflare credential; never request it in chat or commit it. Search fallback must be labelled honestly while AI is inactive.
 
-The chat panel and cited search fallback are published as version 317. The exact GitHub code CI passed 128 unit tests and 96 browser checks before publication. See [release evidence](RELEASE.md), [metadata](release.json), [final local matrix](local-matrix-reading.json) and [live search checks](live-search-final.json). No real provider inference has been tested yet; the complete goal must not be marked finished until the owner's Free-plan connection and live Bengali generation are verified.
+The connected assistant is published as version 319 against secret environment revision 3. The exact GitHub code CI and local build passed 128 unit tests and 96 browser checks. Three genuine live Bengali answers were checked against their public excerpts, six retrieved article links were HTTP-checked, and a citation was opened through the chat panel. All 503 article routes/images and private endpoint denial passed live smoke checks. See [release evidence](RELEASE.md), [activation metadata](activation.json), [local matrix](local-matrix-activation.json) and [live answers](live-ai.json). No paid billing change was made; the owner confirmed Free-plan use. These sampled answers do not guarantee all future model answers are correct.

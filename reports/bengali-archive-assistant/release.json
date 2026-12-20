@@ -1,18 +1,18 @@
 {
-  "verifiedAt": "2026-12-20T19:13:14.803Z",
-  "status": "deployed_search; owner AI connection pending",
+  "verifiedAt": "2026-12-20T20:01:52.330Z",
+  "status": "complete; live AI activated and verified",
   "site": "https://zeauddinahmed.com",
   "saved": {
-    "id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_7375bc42336c8191af2c0eee4659ee08",
+    "id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_78cac5df8e248191838c3265df4e21a2",
     "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
-    "version_number": 317,
+    "version_number": 319,
     "source": {
-      "commit_sha": "14a29a6ffce58230e3033842b8f5633ec851b289"
+      "commit_sha": "bb512ef88d6a30f18f002d6c64c6ddc3d5a11925"
     },
     "archive_storage": {
       "archive_format": "tar",
-      "sediment_file_id": "file_00000000610881f5b3c254f446b45d7c",
-      "content_hash": "sha256:473bdc5faeb030979fd0e9516a427323b63443607b4bbabd6b45d3bfe5007919",
+      "sediment_file_id": "file_00000000f2e081f59ca64ffa2cf4f7f2",
+      "content_hash": "sha256:8fe64028202418dbd2101f67d2a46a63b0367165641d52642aee975e1a18d1c9",
       "size_bytes": 197099520,
       "file_count": 1497
     },
@@ -20,10 +20,10 @@
     "deployment_id": null
   },
   "deployment": {
-    "id": "appgdep_6b282856b82081919c26ad35ac3ce46d",
+    "id": "appgdep_6b2833be64b48191945d857880a63044",
     "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
     "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
-    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_7375bc42336c8191af2c0eee4659ee08",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_78cac5df8e248191838c3265df4e21a2",
     "type": "publish",
     "status": "succeeded",
     "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
@@ -31,8 +31,8 @@
     "screenshot_asset_pointer": null,
     "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
     "failure_message": null,
-    "env_set_revision": 2,
-    "updated_at": "2026-12-20T19:11:33.453035+00:00"
+    "env_set_revision": 3,
+    "updated_at": "2026-12-20T20:00:16.236094+00:00"
   },
   "initialRelease": {
     "saved": {
@@ -69,8 +69,8 @@
     }
   },
   "github": {
-    "codeCommit": "8db95b0c845c2850a0bc5fef31759d93618d1216",
-    "run": 50667146218,
+    "codeCommit": "11926ab3e2fdef3bfaeb12aea16b5a0b6c30ed1b",
+    "run": 50672435438,
     "conclusion": "success"
   },
   "validation": {
@@ -78,9 +78,16 @@
     "browserChecks": 96,
     "axeScans": 52,
     "liveArticleRoutesAndImages": 503,
-    "liveCitationRoutes": 3,
+    "liveCitationRoutes": 6,
     "yearFilter": "2023",
-    "manualPanelReview": true
+    "manualPanelReview": true,
+    "liveBengaliAnswers": 3,
+    "manualCitationClick": true,
+    "liveGuardrails": [
+      "no_match fallback",
+      "contact rejection",
+      "cross-origin rejection"
+    ]
   },
   "limits": {
     "globalDailyAttempts": 50,
@@ -91,9 +98,47 @@
     "providerTimeoutMs": 20000
   },
   "model": "@cf/google/gemma-4-26b-a4b-it",
-  "aiConfigured": false,
-  "realProviderInferenceTested": false,
+  "aiConfigured": true,
+  "realProviderInferenceTested": true,
   "productionPrivateMutations": 0,
   "provenance": "postponed",
-  "catalogRevision": "4761eabf1fbb2a2bf2ee57c66eb6f63eb8b1a700bc7b8c4de8e7eba576698d5b"
+  "catalogRevision": "4761eabf1fbb2a2bf2ee57c66eb6f63eb8b1a700bc7b8c4de8e7eba576698d5b",
+  "searchRelease": {
+    "saved": {
+      "id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_7375bc42336c8191af2c0eee4659ee08",
+      "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+      "version_number": 317,
+      "source": {
+        "commit_sha": "14a29a6ffce58230e3033842b8f5633ec851b289"
+      },
+      "archive_storage": {
+        "archive_format": "tar",
+        "sediment_file_id": "file_00000000610881f5b3c254f446b45d7c",
+        "content_hash": "sha256:473bdc5faeb030979fd0e9516a427323b63443607b4bbabd6b45d3bfe5007919",
+        "size_bytes": 197099520,
+        "file_count": 1497
+      },
+      "screenshot_url": null,
+      "deployment_id": null
+    },
+    "deployment": {
+      "id": "appgdep_6b282856b82081919c26ad35ac3ce46d",
+      "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+      "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+      "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_7375bc42336c8191af2c0eee4659ee08",
+      "type": "publish",
+      "status": "succeeded",
+      "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+      "has_mcp": false,
+      "screenshot_asset_pointer": null,
+      "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+      "failure_message": null,
+      "env_set_revision": 2,
+      "updated_at": "2026-12-20T19:11:33.453035+00:00"
+    },
+    "aiConfigured": false
+  },
+  "activationEvidence": "activation.json",
+  "liveAnswerEvidence": "live-ai.json",
+  "productionMutationScope": "Only secret configuration and bounded assistant quota counters; zero private memory/photo changes"
 }

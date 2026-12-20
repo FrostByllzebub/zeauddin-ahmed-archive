@@ -1,0 +1,61 @@
+{
+  "verifiedAt": "2026-12-20T20:01:52.330Z",
+  "saved": {
+    "id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_78cac5df8e248191838c3265df4e21a2",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "version_number": 319,
+    "source": {
+      "commit_sha": "bb512ef88d6a30f18f002d6c64c6ddc3d5a11925"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000f2e081f59ca64ffa2cf4f7f2",
+      "content_hash": "sha256:8fe64028202418dbd2101f67d2a46a63b0367165641d52642aee975e1a18d1c9",
+      "size_bytes": 197099520,
+      "file_count": 1497
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "deployment": {
+    "id": "appgdep_6b2833be64b48191945d857880a63044",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_78cac5df8e248191838c3265df4e21a2",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 3,
+    "updated_at": "2026-12-20T20:00:16.236094+00:00"
+  },
+  "github": {
+    "codeCommit": "11926ab3e2fdef3bfaeb12aea16b5a0b6c30ed1b",
+    "run": 50672435438,
+    "conclusion": "success"
+  },
+  "configuration": {
+    "environmentRevision": 3,
+    "allNewValuesSecret": true,
+    "existingSecretsPreserved": true,
+    "ownerConfirmedFreePlan": true,
+    "paidPlanChanges": 0
+  },
+  "fixes": {
+    "localSetup": "same-origin referrer policy preserves strict Origin validation; synthetic browser submission passed",
+    "workerRedirect": "manual mode with all non-2xx refused; compatibility date 2026-12-10",
+    "model": "enable_thinking:false; unchanged 384-token output cap"
+  },
+  "tests": {
+    "node": 128,
+    "browser": 96,
+    "axeScans": 52,
+    "liveBengaliAnswers": 3,
+    "citationTargetsCheckedByHttp": 6,
+    "manualCitationClick": true
+  },
+  "provenance": "postponed"
+}
