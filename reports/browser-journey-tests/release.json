@@ -1,0 +1,61 @@
+{
+  "completedAt": "2026-12-20T17:34:07.996Z",
+  "scope": "Automated browser journeys; provenance verification postponed",
+  "site": "https://zeauddinahmed.com",
+  "saved": {
+    "id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_6ad0513546ac8191ae9344e76e05532e",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "version_number": 314,
+    "source": {
+      "commit_sha": "19172f39164f9601377d02a2890c70108bcab541"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000599081f5bc48012a01adc9e2",
+      "content_hash": "sha256:8526c86019594bf1ecfee13384c9602d8d29bea0b1ac90d40683b5f0864c80af",
+      "size_bytes": 196843520,
+      "file_count": 1493
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "deployment": {
+    "id": "appgdep_6b28111a5a988191af302723bf5697af",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_6ad0513546ac8191ae9344e76e05532e",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 2,
+    "updated_at": "2026-12-20T17:32:24.894560+00:00"
+  },
+  "github": {
+    "commit": "1721c7e53be2181ec5d784576ad5d6e455532770",
+    "run": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/50656670206",
+    "conclusion": "success",
+    "artifactId": 17378687116,
+    "artifactRetentionDays": 7
+  },
+  "checks": {
+    "browserChecksPerPlatform": 84,
+    "platforms": [
+      "Windows local",
+      "Linux GitHub"
+    ],
+    "skipped": 0,
+    "flaky": 0,
+    "nodeTests": 118,
+    "axeScansPerFullRun": 44,
+    "renderedRoutes": 508,
+    "liveArticleRoutesAndImages": 503,
+    "liveFullBodiesMatched": 503,
+    "dependencyAdvisories": 0
+  },
+  "catalogRevision": "4761eabf1fbb2a2bf2ee57c66eb6f63eb8b1a700bc7b8c4de8e7eba576698d5b",
+  "productionTestSubmissions": 0
+}

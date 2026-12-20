@@ -44,7 +44,7 @@ Linux CI also installs the distribution's Noto core fonts so Bengali layout chec
 
 Review any browser failure before changing a test. Fix real application defects; update a selector only when the intended accessible behavior is still correct. Do not suppress axe rules, swallow browser exceptions, add production auth bypasses, raise timeouts to conceal hangs, or use production submissions to make a test pass.
 
-Automated accessibility checks cannot prove full WCAG compliance. Retain manual keyboard/screen-reader, physical-device and inclusive-user assessment for meaningful UI changes. Screenshots and emulated text scaling are regression signals, not a legal compliance certificate.
+Automated accessibility checks cannot prove full WCAG compliance. Retain manual keyboard/screen-reader, physical-device and inclusive-user assessment for meaningful UI changes. Screenshots and emulated text scaling are regression signals, not a legal compliance certificate. The 200% text check sets the root font size; it scales relative units and does not certify native browser zoom or doubling of every fixed-pixel label.
 
 Chromium/Firefox verify sequential Tab reachability of the skip link. This Windows mobile-WebKit engine skips links with both Tab gestures, so that project checks the native link's tab stop, programmatic focus visibility and real Enter activation instead. It does not certify physical iOS keyboard traversal. See the [Playwright keyboard-preference discussion](https://github.com/microsoft/playwright/issues/5609); assess native Safari/assistive-device navigation manually.
 
