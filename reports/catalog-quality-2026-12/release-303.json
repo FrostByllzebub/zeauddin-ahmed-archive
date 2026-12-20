@@ -1,0 +1,72 @@
+{
+  "version": 303,
+  "verifiedAt": "2026-12-20T07:12:52.626596+00:00",
+  "sourceCommit": "1fb8450687cfe875d5d5531bc1a13d19c8cb3795",
+  "githubCommit": "ddfb15f68ee77d27d43165de97b839e4a5d9d767",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_fe4de056ae4c8191b225cb2a13cea701",
+  "deployment": {
+    "id": "appgdep_6b277fc09ba88191853b5a8aa16929bd",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_fe4de056ae4c8191b225cb2a13cea701",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-20T07:12:14.987849+00:00"
+  },
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_000000000a4081f5b85d4ddd37424856",
+    "content_hash": "sha256:01ec964712f3b5bdc0220eadf9a06a5a6c0c2233fe633ea0508960aeb065b95c",
+    "size_bytes": 178227200,
+    "file_count": 1345
+  },
+  "ci": {
+    "run": 50594867049,
+    "status": "success",
+    "tests": 107
+  },
+  "wordingEvidence": "owner-wording-decisions-306.json",
+  "exactCatalogValidation": "owner-wording-validation-306.json",
+  "liveBodiesEvidence": "live-source-links-306.json",
+  "liveSearchEvidence": "live-owner-wording-306.json",
+  "liveSmoke": "503article routes/images,security headers,search,feed and private endpoint denial passed",
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 468,
+    "corrected": 417,
+    "reviewedParagraphs": 4833,
+    "remaining": 35,
+    "tracks": {
+      "identity": {
+        "verified": 228,
+        "remaining": 275
+      },
+      "datesAndProvenance": {
+        "verified": 213,
+        "remaining": 290
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "scope": "Eight body-span changes across seven articles, explicit KEEP রাজপুত; NATO research only, wording unchanged. All503catalog articles equal expected snapshot. Full audit remains incomplete."
+}
