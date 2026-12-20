@@ -1,0 +1,72 @@
+{
+  "version": 305,
+  "verifiedAt": "2026-12-20T08:05:56.538459+00:00",
+  "sourceCommit": "c4dc5508dfe63532cbaef802f21c90659ab91881",
+  "githubCommit": "dba9c21c7f2fe653ae2251e1eaf974316e6463ab",
+  "savedVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_f4285a61068881918b4e757046f6e6e8",
+  "deployment": {
+    "id": "appgdep_6b278c31e22081919d6b8dfc264fc905",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_f4285a61068881918b4e757046f6e6e8",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 1,
+    "updated_at": "2026-12-20T08:05:19.849230+00:00"
+  },
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000163c81f5aabc6116937a3a0e",
+    "content_hash": "sha256:5da46ce1deb14e837b3600de6fc059497d63f6a52b9e643c793a10fd8f2fa574",
+    "size_bytes": 178227200,
+    "file_count": 1345
+  },
+  "ci": {
+    "run": 50599519809,
+    "status": "success",
+    "tests": 107
+  },
+  "wordingEvidence": "owner-wording-decisions-308.json",
+  "exactCatalogValidation": "owner-wording-validation-308.json",
+  "liveBodiesEvidence": "live-source-links-308.json",
+  "liveSearchEvidence": "live-owner-wording-308.json",
+  "liveSmoke": "503article routes/images,security headers,search,feed and private endpoint denial passed",
+  "progress": {
+    "articles": 503,
+    "retainedBaselineRecords": 501,
+    "addedAfterBaseline": 3,
+    "totalLedgerRecords": 504,
+    "consolidated": 1,
+    "freshlyProofread": 477,
+    "corrected": 426,
+    "reviewedParagraphs": 4932,
+    "remaining": 26,
+    "tracks": {
+      "identity": {
+        "verified": 228,
+        "remaining": 275
+      },
+      "datesAndProvenance": {
+        "verified": 213,
+        "remaining": 290
+      },
+      "sourceAvailability": {
+        "verified": 503,
+        "remaining": 0
+      },
+      "seo": {
+        "verified": 503,
+        "remaining": 0
+      }
+    },
+    "unresolvedProvenanceIssues": 20,
+    "pendingIntakes": 0,
+    "complete": false
+  },
+  "scope": "Ten expressly owner-approved body edits across nine articles.305.2 terminology researched and recommended only; two original occurrences unchanged. All503catalog articles equal expected snapshot. Full audit remains incomplete."
+}
