@@ -1,0 +1,71 @@
+{
+  "verifiedAt": "2026-12-20T17:59:58.559Z",
+  "site": "https://zeauddinahmed.com",
+  "saved": {
+    "id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_dcc9d9b2fe108191b29e3318750806e7",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "version_number": 315,
+    "source": {
+      "commit_sha": "ea41da4f69fac989598ec6c83c0ee50931e89951"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000826481f599898e34654161b4",
+      "content_hash": "sha256:f9dedf1930bbfa811f4b0871bded932d98b28d4abe767ddf51074981eef4dbe3",
+      "size_bytes": 196843520,
+      "file_count": 1493
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "deployment": {
+    "id": "appgdep_6b2816fd9c0c81918b695e7f4d01bbeb",
+    "project_id": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "title": "জিয়ার কলাম — বাংলা লেখার আর্কাইভ",
+    "version_id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_dcc9d9b2fe108191b29e3318750806e7",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://zeas-bengali-column-archive.tanvir1990.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ab148e0303c8191966aafadb6448463",
+    "failure_message": null,
+    "env_set_revision": 2,
+    "updated_at": "2026-12-20T17:57:34.749551+00:00"
+  },
+  "github": {
+    "codeCommit": "69e8d03233d40ffabb91368b4bd915f8ec30edbb",
+    "validationRun": 50659324025,
+    "validationConclusion": "success",
+    "productionMonitorRun": 50659944990,
+    "productionMonitorConclusion": "failure",
+    "productionMonitorFailures": [
+      "backup_recovery_failed"
+    ],
+    "sanitizedArtifactId": 17379922342
+  },
+  "checks": {
+    "nodeTests": 122,
+    "browserChecks": 84,
+    "canonicalBuiltRoutes": 508,
+    "liveArticleRoutesAndImages": 503,
+    "temporaryBrowserFixturesRemaining": 0
+  },
+  "cloudTask": {
+    "id": "Automation_fad2ffc2525c81918b922053543a44db",
+    "enabled": true,
+    "schedule": "BEGIN:VEVENT\nDTSTART:20261220T175708Z\nRRULE:FREQ=HOURLY;BYMINUTE=15;BYSECOND=0\nEND:VEVENT",
+    "timezone": "America/Toronto",
+    "nextRun": "2026-12-20T13:15:00-05:00",
+    "firstScheduledExecutionVerified": false
+  },
+  "emailDelivery": {
+    "sendAccepted": true,
+    "inboxMatched": true,
+    "verifiedAt": "2026-12-20T17:58:39.848Z"
+  },
+  "catalogRevision": "4761eabf1fbb2a2bf2ee57c66eb6f63eb8b1a700bc7b8c4de8e7eba576698d5b",
+  "provenance": "postponed",
+  "productionTestMutations": 0,
+  "knownOpenIncident": "Previously damaged original photo prevents successful backup recovery; encrypted capture preserved."
+}
