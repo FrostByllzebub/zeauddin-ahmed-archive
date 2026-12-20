@@ -22,6 +22,8 @@ Daily encrypted private backups and isolated recovery testing are maintained thr
 
 Automated desktop/mobile browser journeys and accessibility regression checks are documented in [browser testing](docs/BROWSER_TESTING.md), with a [separate goal ledger](reports/browser-journey-tests/GOAL.md). They use only loopback endpoints and synthetic temporary storage.
 
+Read-only production checks and incident email review are documented in [production monitoring](docs/PRODUCTION_MONITORING.md), with a [separate goal ledger](reports/production-monitoring/GOAL.md). Alerts contain sanitized check categories; recipient details stay in private task configuration.
+
 Every canonical built page must have its own correct title/canonical URL. Every article hero must exist and declare its measured dimensions. Publication stops if a gate fails. Node >=22.13 runs maintenance TypeScript through the checked-in loader, without `tsx` or an extra installation.
 
 See EDITORIAL_INTAKE_WORKFLOW.md for editorial approval and publication ownership. Historical source/rights review queues remain in their owner documents.

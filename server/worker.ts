@@ -8,9 +8,12 @@ import siteHandler from "vinext/server/fetch-handler";
 import { handleMemoryRequest, type MemoryEnv } from "./memories";
 import { retiredSiteRedirect } from "../lib/site-redirects";
 import { handleEditorialRequest } from "./editorial-requests";
+import { observeRequest, healthResponse } from "./monitoring";
 export default {
   async fetch(request: Request, env: MemoryEnv, ctx: ExecutionContext) {
     const secure=(value:Response)=>secureResponse(request,value,env.CSP_REPORT_ONLY === "1");
+    return secure(await observeRequest(request, async () => {
+    if(new URL(request.url).pathname === "/api/health") return healthResponse(request,env);
     if(new URL(request.url).pathname === "/api/archive-search") return secure(handleArchiveSearch(request));
     if(new URL(request.url).pathname === "/api/search-excerpts") return secure(searchExcerpts(request));
     if(new URL(request.url).pathname === "/api/maintenance/vitals") return secure(await handleVitals(request,env));
@@ -23,5 +26,6 @@ export default {
     if (new URL(request.url).pathname.startsWith("/api/memories"))
       return secure(await handleMemoryRequest(request, env));
     return secure(await siteHandler.fetch(request, env, ctx));
+    }));
   },
 };

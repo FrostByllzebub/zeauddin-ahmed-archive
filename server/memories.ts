@@ -520,10 +520,7 @@ export async function handleMemoryRequest(
     }
     return response(request, { error: "Not found" }, 404);
   } catch (error) {
-    console.error(
-      "Memory service failure",
-      error instanceof Error ? error.name : "unknown",
-    );
+    // The Worker records only a fixed route category/status, never error data.
     return response(
       request,
       {

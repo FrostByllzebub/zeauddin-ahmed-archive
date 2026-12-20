@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "checkedAt": "2026-12-20T17:48:22.029Z",
+  "healthy": false,
+  "checks": [
+    {
+      "id": "tls_certificate",
+      "ok": true,
+      "durationMs": 73
+    },
+    {
+      "id": "home",
+      "ok": true,
+      "durationMs": 116
+    },
+    {
+      "id": "archive",
+      "ok": true,
+      "durationMs": 156
+    },
+    {
+      "id": "memories_page",
+      "ok": true,
+      "durationMs": 57
+    },
+    {
+      "id": "article_and_cover",
+      "ok": true,
+      "durationMs": 92
+    },
+    {
+      "id": "search",
+      "ok": true,
+      "durationMs": 725
+    },
+    {
+      "id": "search_asset",
+      "ok": true,
+      "durationMs": 444
+    },
+    {
+      "id": "storage_health",
+      "ok": false,
+      "durationMs": 1736
+    },
+    {
+      "id": "memory_read",
+      "ok": true,
+      "durationMs": 252
+    },
+    {
+      "id": "retired_redirect",
+      "ok": true,
+      "durationMs": 62
+    },
+    {
+      "id": "private_access_denied",
+      "ok": true,
+      "durationMs": 72
+    },
+    {
+      "id": "feed",
+      "ok": true,
+      "durationMs": 154
+    },
+    {
+      "id": "backup_recovery_failed",
+      "ok": false,
+      "durationMs": 0
+    },
+    {
+      "id": "backup_metadata_access",
+      "ok": true,
+      "durationMs": 819
+    }
+  ],
+  "failures": [
+    "storage_health",
+    "backup_recovery_failed"
+  ]
+}

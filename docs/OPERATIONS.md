@@ -57,6 +57,8 @@ For data recovery, follow the private-backup section in the backend runbook: res
 
 ## Owner routine and limits
 
+[Production monitoring](PRODUCTION_MONITORING.md) owns quarter-hour read-only checks, hourly incident email review, fixed-category Worker errors and incident response. Check the monitor's own freshness and cloud-task delivery history; a green build alone does not certify production availability.
+
 The [automated backup runbook](AUTOMATED_BACKUPS.md) now owns daily encrypted off-host captures, isolated database/photo recovery tests, 30-day retention, key ownership, monitoring and manual retries. Take an additional owner-only backup before data/schema-affecting releases. No RPO/RTO is guaranteed. Repository history, original newspaper captures and a database export each protect different assets; none alone backs up private R2 objects and secrets.
 
 The December11 database snapshot was reverified in the infrastructure audit. The known67-byte PNG has matching backup/recovery hashes but fails decoding. It remains preserved, with a working original required before claiming recovery. Fresh automated capture/decryption evidence is tracked separately under `reports/automated-private-backups`. Account MFA and provider-level recovery controls remain owner-controlled; do not infer them from green CI.

@@ -1,0 +1,42 @@
+# Production monitoring and incident response
+
+Owner: website maintainer. Reviewed: 20 December 2026. Provenance verification remains postponed.
+
+## Checks and timing
+
+`.github/workflows/production-monitor.yml` runs at minutes 07, 22, 37 and 52 each UTC hour. It also supports manual dispatch. It uses Node's built-in HTTP/TLS support; no package install, production export credential, database writes or real memory submissions are needed. GitHub Actions schedules are best effort, can be delayed, and can be disabled after public-repository inactivity. This is a monitoring interval, not a guaranteed detection SLA.
+
+The script checks the homepage, archive, representative article and its cover, search response and shard availability, memories page/public read API, RSS, permanent publications redirect, denial of anonymous editor access and storage health. TLS verification remains enabled and certificates with fewer than 14 days left raise an incident. Requests reject unexpected redirects, have 12-second timeouts and bounded bodies, and retry once before failing. TLS probes time out after 10 seconds. HTTP probes are sequential to limit production load.
+
+`GET /api/health` performs `SELECT 1` and a one-object R2 metadata listing, checks essential memory-service configuration and returns only a boolean, fixed service name and timestamp. It never exports rows or object names and is not a photo decode/recovery test. Its response is no-store; non-GET methods are refused. Do not add a production test submission to this endpoint.
+
+The same job checks the enabled backup workflow, latest completed main-branch capture within 36 hours, recovery conclusion and matching unexpired encrypted artifact metadata. A retained archive does not mean recovery passed. The known damaged 67-byte PNG continues to produce `backup_recovery_failed`; do not suppress that failure or delete preserved bytes.
+
+Run manually with `node scripts/monitor-production.mjs`. The fixed target is `https://zeauddinahmed.com`; it cannot be changed using SITE_URL. Optional GH_TOKEN is sent only to the fixed GitHub repository API, never the website. Reports at ignored `output/monitoring/report.json` contain only fixed check IDs, booleans, timestamps and timings. Seven-day GitHub artifacts preserve those sanitized reports. HTTP bodies, private records and tokens are not retained. A failed check exits nonzero; do not mark failed backup recovery green to quiet monitoring.
+
+## Worker failures and email delivery
+
+The Worker emits `production_failure` for responses >=500 and caught handler exceptions. Fields are a fixed route category, numeric status and allowlisted method. Memory POST failures have the separate `memory_submission` category. Request URLs, queries, IDs, bodies, emails, IPs, authorization headers, exception messages and stack traces are excluded. Validation/rate-limit rejections are not reported as server failures. An exception receives a generic no-store 503 response. Provider invocation logs are provider-owned and outside this custom-log guarantee.
+
+The existing linked cloud backup monitor is expanded to hourly incident review; its private task configuration owns the owner's chosen email address. No recipient or mail credential is committed to this public repository. It reads current workflow metadata and sanitized monitor job output, checks recent Worker error events, detects an overdue/disabled monitor itself, and sends incident/recovery email using the owner's connected Gmail. It does not download/decrypt private archives or forward raw logs.
+
+Alert policy: send on a new failure set, send one recovery when all incidents clear, and remind at most once per 24 hours for an unchanged failure set. Search only this monitor's sent-mail prefix to determine prior delivered state; unknown history is not evidence of recovery. Email includes check/category names, observation time and run/runbook links only. A cloud run cannot roll back, publish, repair data, rotate secrets or resume provenance. If any source/connector is inaccessible, report monitoring unavailable instead of silently declaring health.
+
+Check both GitHub workflow state and cloud task enabled state. GitHub failures can trigger the owner's separate GitHub notifications, but those preferences are not the email delivery mechanism configured here. Cloud scheduling and connector availability are also best effort; an enabled task and an initial delivery test do not certify future execution or inbox placement. No monitoring service can report its own complete outage through a failed delivery channel. Retain provider-account notifications and review the task history periodically.
+
+## Investigate and recover
+
+1. Open [monitor runs](https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/workflows/production-monitor.yml). Record the failing check IDs, time and run link. Dispatch another read-only run to distinguish a transient fault from a continuing incident. Check GitHub and hosting-provider status if access itself fails.
+2. For uptime/search/image/redirect failure, compare the last successful deployment and catalog revision. Check the exact failed URL privately; do not paste submission contents or raw logs into issues or email. TLS warning requires reviewing the Cloudflare/custom-domain certificate configuration; never bypass validation.
+3. For `storage_health` or `memory_submission`, inspect fixed-category Worker events and provider D1/R2 availability/configuration. Public health cannot detect every write failure. Reproduce submissions only in the isolated browser-test fixture, never using production contacts or private photos.
+4. For backup failure, use [automated backup operations](AUTOMATED_BACKUPS.md): check retained encrypted artifact and sanitized recovery outcome, retry with workflow_dispatch when appropriate. An old corrupt original remains a separate owner recovery item. Never restore over production as a diagnostic.
+5. For a release regression, select the prior known-good saved version in immutable release evidence. Confirm schema compatibility, then redeploy that exact version through Sites while preserving audience, storage bindings and secrets. A code rollback does not undo data writes. No automatic production rollback is configured.
+6. After mitigation, dispatch the monitor, run the relevant browser tests and live smoke check, then confirm a recovery notification. Record cause, impact, mitigation, follow-up owner and timestamps in a sanitized incident document. Keep private evidence outside Git.
+
+## Maintenance and limits
+
+Update the representative article/asset assertion if its route is intentionally retired; follow its reviewed redirect to choose a replacement rather than allowing all redirects. Keep pinned action references and read-only permissions. Artifact retention is seven days; backup retention remains 30 days. Alert changes require a delivery test. The monitoring workflow itself does not deploy the website.
+
+Tests simulate redirects, transient failures, unsafe error contents, expired/missing artifacts, disabled/overdue backups, certificate expiry and storage failures. Browser regression tests remain the authority for interaction journeys. Live checks cover representative public behavior, not every browser session or every asset. Worker-log visibility is bounded by provider retention/sampling and each hourly review window; it is not a complete request ledger or guaranteed real-time paging system.
+
+References: [GitHub scheduled-workflow limits](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule), [Cloudflare Worker logs](https://developers.cloudflare.com/workers/observability/logs/workers-logs/).

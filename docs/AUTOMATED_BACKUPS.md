@@ -33,7 +33,7 @@ Open [the backup workflow](https://github.com/FrostByllzebub/zeauddin-ahmed-arch
 
 The workflow's failed status and sanitized job summary expose failures through GitHub. Email/push delivery depends on the owner's GitHub notification preferences; this work does not send emails, install a webhook, or certify delivery. An independent linked monitoring task, if recorded in the release evidence, checks for a disabled schedule, no recent completed capture, missing/expired artifacts or failed recovery. It does not download private backups or decrypt anything. Review its own enabled state as well.
 
-The linked monitor is enabled for **08:15 America/Toronto** each morning. Its first scheduled execution is pending; its GitHub read path was verified during setup. Use the supported repository `/actions/runs` collection and filter backup workflow461542160/path; the connector rejects the workflow-specific `/runs` URL. Keep this distinction in future task instructions. The monitor uses artifact metadata and job steps/logs, never private exports.
+The linked backup monitor is expanded into the hourly production incident review described in [production monitoring](PRODUCTION_MONITORING.md). GitHub also checks backup state and freshness every quarter-hour. Use the supported repository `/actions/runs` collection and filter backup workflow461542160/path when using the connector; the script's ordinary GitHub HTTP client can use workflow-specific run listing. The monitor uses artifact metadata and job steps/logs, never private exports. Check task history for actual executions; enabled state alone is not delivery evidence.
 
 For a manual retry:
 
