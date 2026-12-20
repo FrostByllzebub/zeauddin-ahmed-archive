@@ -5,9 +5,10 @@ import {assistantSuggestions,containsContact,isAssistantReply,type AssistantRepl
 
 type Turn={question:string;reply:AssistantReply};
 export default function ArchiveAssistant(){
-  const path=usePathname(),[open,setOpen]=useState(false),[question,setQuestion]=useState(''),[turns,setTurns]=useState<Turn[]>([]),[busy,setBusy]=useState(false),[error,setError]=useState('');
+  const path=usePathname(),[ready,setReady]=useState(false),[open,setOpen]=useState(false),[question,setQuestion]=useState(''),[turns,setTurns]=useState<Turn[]>([]),[busy,setBusy]=useState(false),[error,setError]=useState('');
   const dialog=useRef<HTMLDialogElement>(null),launcher=useRef<HTMLButtonElement>(null),input=useRef<HTMLTextAreaElement>(null),result=useRef<HTMLDivElement>(null),pending=useRef<AbortController|null>(null),wasOpen=useRef(false);
   const hidden=path?.startsWith('/admin');
+  useEffect(()=>setReady(true),[]);
   useEffect(()=>{
     if(open){dialog.current?.showModal();input.current?.focus();}
     else if(wasOpen.current){pending.current?.abort();launcher.current?.focus({preventScroll:true});}
@@ -32,7 +33,7 @@ export default function ArchiveAssistant(){
   function submit(e:FormEvent){e.preventDefault();void ask(question);}
   if(hidden)return null;
   return <>
-    <button ref={launcher} type="button" className="assistant-launcher" aria-haspopup="dialog" aria-expanded={open} aria-controls={open?'archive-assistant':undefined} onClick={()=>setOpen(true)}>
+    <button ref={launcher} type="button" className="assistant-launcher" disabled={!ready} aria-busy={!ready} aria-haspopup="dialog" aria-expanded={open} aria-controls={open?'archive-assistant':undefined} onClick={()=>setOpen(true)}>
       <svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="M20 11a8 8 0 0 1-8 8H5l-3 3V11a9 9 0 0 1 18 0Z"/><path d="M7 9h8M7 13h5"/></svg><span>লেখা সহায়ক</span>
     </button>
     {open&&<dialog ref={dialog} id="archive-assistant" className="assistant-dialog" aria-labelledby="assistant-title" aria-describedby="assistant-description" onCancel={e=>{e.preventDefault();setOpen(false);}}>
