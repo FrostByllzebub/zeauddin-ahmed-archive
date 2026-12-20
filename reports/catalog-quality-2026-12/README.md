@@ -277,3 +277,7 @@ Owner explicitly retains original বড়– দাসের because intended nam
 ## Owner-approved wording batch313
 
 All10questions from batch312were approved and applied across eight columns. Exact before/after and approval are retained in owner-wording-decisions-313.json and its readable Markdown companion. No metadata or unapproved text changes. Proofreading494/503;9articles await10wording decisions, retained in owner-question-batch-313.json. Identity/date provenance remains independently incomplete.
+
+## Final owner wording batch314
+
+All10remaining wording decisions were expressly approved and applied across nine columns. Exact before/after, approval and dictionary explanation of জাগরণ are retained in owner-wording-decisions-314.json and its Markdown companion. Full spelling/punctuation review503/503,5315paragraphs,452corrected,51reviewed without new changes. No wording decisions remain. Full objective remains incomplete:275identity records,290date/provenance records and20specific provenance decisions remain open. Source inventory reviewed with documented unknowns; no factual or identity/date verification inferred from spelling approval.
