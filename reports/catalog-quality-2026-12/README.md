@@ -269,3 +269,7 @@ Applied eight expressly approved wording edits and one owner-approved duplicate-
 ## Owner clarity revision311
 
 Owner explicitly approved the three-sentence pharmaceutical-company passage and requested a retained alteration record. Exact before/after, hashes, approval annotation and prior MD insertion checkpoint are in owner-clarity-revision-311.json and its readable Markdown companion. Original source remains intact; restore overlays newest-first so successive approvals round-trip to original text. Existing all503article round-trip tests pass. Proofreading485/503;18articles await21wording decisions. Damaged record-name377remains unchanged.
+
+## Owner KEEP decision312
+
+Owner explicitly retains original বড়– দাসের because intended name cannot be confirmed. Editorial wording issue377.1resolved without asserting the damaged name is correct or independently identified. No public article text changed. Prior full paragraph review finalized. Next10questions are recorded in owner-question-batch-312.json. See owner-keep-decision-312.json.

@@ -49829,7 +49829,7 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
       "reviewedParagraphs": [
         {
@@ -49904,9 +49904,7 @@
           "reason": "Correct unambiguous verb/case spelling only; preserve musical titles, quotations and names."
         }
       ],
-      "unresolved": [
-        "Paragraph4 damaged বড়– দাসের record-drama name. Owner asked whether previously approved বড়ু চণ্ডীদাস intended here; do not infer identity from another row."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -49940,9 +49938,59 @@
         ]
       },
       "latestOwnerDecisionEvidence": {
-        "checkpoint": "owner-wording-decisions-310.json",
-        "annotationId": "0bee729d-6387-4a6e-85f5-eb9539782652",
-        "status": "Research completed without identifying exact record; damaged name preserved, generic reconstruction proposed only."
+        "checkpoint": "owner-keep-decision-312.json",
+        "annotationId": "7bcc1d1c-e0b2-49c8-ac90-970a58b5cf58",
+        "status": "Resolved: owner elects to retain original because name cannot be verified."
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "377.1",
+            "recordedIssue": "Paragraph4 damaged বড়– দাসের record-drama name. Owner asked whether previously approved বড়ু চণ্ডীদাস intended here; do not infer identity from another row.",
+            "description": "Paragraph4 damaged বড়– দাসের record-drama name. Owner asked whether previously approved বড়ু চণ্ডীদাস intended here; do not infer identity from another row.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.4",
+                "text": "সলিল চৌধুরীর সৃষ্টি দ্বারা সাজানো এ গানের অনুষ্ঠান দেখার আগে আমার ধারণা ছিল না যে, কালজয়ী অনেকগুলো গানের তিনি রচয়িতা ও সুরকার। আমার মেজ ভাই মহিউদ্দিন আহমেদ ভারতে বেড়াতে গিয়ে আমাদের সব ভাইদের জন্য সলিল চৌধুরীর কয়েকটি গানের ক্যাসেট এনে দিয়েছিলেন, বহু বছর আগে পাওয়া এ ক্যাসেট থেকেই সলিল চৌধুরীর সঙ্গে প্রথম পরিচয়। আমার আব্বার কলেরগানে সলিল চৌধুরীর কোন গান শুনেছি বলে মনে পড়ে না। কুকুরের ছবি সংবলিত হিজ মাস্টার্স ভয়েসের যে ১২৫টির মতো রেকর্ড আব্বার কাছে ছিল তার অধিকাংশ রেকর্ডেই ছিল বড়– দাসের জীবনী নিয়ে নাটক, লতা মঙ্গেশকর, মোহাম্মদ রফি, ফিরোজা বেগম, আব্বাস উদ্দিনের গান। তবে আমরা সাধারণ শ্রোতারা কখনও গানের রচয়িতা বা সুরকার নিয়ে মাথা ঘামাই না, আমরা মনে করি পুরো গানের জন্য কৃতিত্ব শুধু গায়ক, গায়িকার। কিন্তু যিনি গানটি লেখেন এবং সুর দেন তার কৃতিত্ব তো গায়ক-গায়িকার চেয়ে অনেক বেশি। তাই আব্বার সংগৃহীত রেকর্ডে সলিল চৌধুরী ছিলেন কিনা তা এখন আর মনে করতে পারছি না। আমি সঙ্গীতজ্ঞ নই, শুধু শ্রোতা; তবে ভালো শ্রোতাও নই। কথার চেয়ে সুর আমার নিকট আকর্ষণীয়। সুরের মূর্ছনায় গানের কথা প্রায়ই আমার কানে বাজে না। এ দুর্বলতার জন্য কোন গানের কয়েকটি চরণও ঠিকমতো মনে রাখতে পারি না। কিন্তু সলিল চৌধুরীর গান আমি রবীন্দ্রসঙ্গীতের মতো নিবিষ্ট মনে শুনি। জলতরঙ্গের এ অনুষ্ঠানে নিমগ্ন হয়ে গান শুনতে শুনতে মনে হলো—অসাধারণ গান রচনায়, সহজাত সুর সংযোজনায় সলিল চৌধুরী ছিলেন একক ও ব্যতিক্রমধর্মী। উপমহাদেশের কিংবদন্তি সঙ্গীতজ্ঞ সলিল চৌধুরীকে নিয়ে ব্যতিক্রমী ও আকর্ষণীয় এবারের আয়োজনে হল ভর্তি ছিল, এত বিরাট হলে বসার চেয়ার খালি না থাকায় অনেকে দীর্ঘক্ষণ দাঁড়িয়ে দাঁড়িয়ে গান শুনেছেন।",
+                "sha256": "52c5802b4da216b59194f7ac7f669e95fcd75ff1e0e91168a8eabfe461add8db"
+              }
+            ]
+          },
+          "checkpoint": "owner-keep-decision-312.json",
+          "resolvedAt": "2026-12-20T11:58:06.798906+00:00",
+          "annotationId": "7bcc1d1c-e0b2-49c8-ac90-970a58b5cf58",
+          "decision": "KEEP original বড়– দাসের; intended identity cannot be confirmed."
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-20T11:58:06.798906+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "58694ea65b923098248e442a5f2077fbf580a61c3933cbc556e0434a65db2833",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-12T12:01:40.713994+00:00",
+          "recordedAt": "2026-12-12T12:07:43.010393+00:00",
+          "paragraphsRead": 12,
+          "titleAndCaptionReviewed": true,
+          "titleSha256": "58694ea65b923098248e442a5f2077fbf580a61c3933cbc556e0434a65db2833",
+          "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+          "headings": [
+            {
+              "section": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "notes": "Full twelve stored paragraphs plus title/caption/empty heading actually read in three bounded outputs during234build. Three narrow future spelling candidates লেখেন,গানগুলোর,ওঠেন. Owner asked damaged record-drama name বড়– দাস; preserve until confirmed, no unsupported restoration. Preserve owner brother মহিউদ্দিন আহমেদ and friend মাসুদা খান ইতি, all musician/private names and all song/film/poem titles/lyrics and actor quotes verbatim. Preserve author final correction note about previous onion column লক্ষ টন, originalintake0–2andbio/email10–11. All historic biographical/political/musical/dates/counts assertions unchanged, no factual or attribution correction. Empty originalURL, fresh exact-title/byline query unrelated;1December2019retained without independent primary certification. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-keep-decision-312.json",
+        "notes": "Previous complete paragraph/title/caption read finalized after explicit KEEP decision; no public text changed."
       }
     },
     {
