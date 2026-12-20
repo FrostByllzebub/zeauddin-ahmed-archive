@@ -6,7 +6,7 @@ import {assistantSuggestions,containsContact,isAssistantReply,type AssistantRepl
 type Turn={question:string;reply:AssistantReply};
 export default function ArchiveAssistant(){
   const path=usePathname(),[ready,setReady]=useState(false),[open,setOpen]=useState(false),[question,setQuestion]=useState(''),[turns,setTurns]=useState<Turn[]>([]),[busy,setBusy]=useState(false),[error,setError]=useState('');
-  const dialog=useRef<HTMLDialogElement>(null),launcher=useRef<HTMLButtonElement>(null),input=useRef<HTMLTextAreaElement>(null),result=useRef<HTMLDivElement>(null),pending=useRef<AbortController|null>(null),wasOpen=useRef(false);
+  const dialog=useRef<HTMLDialogElement>(null),launcher=useRef<HTMLButtonElement>(null),input=useRef<HTMLTextAreaElement>(null),result=useRef<HTMLElement>(null),conversation=useRef<HTMLDivElement>(null),pending=useRef<AbortController|null>(null),wasOpen=useRef(false);
   const hidden=path?.startsWith('/admin');
   useEffect(()=>setReady(true),[]);
   useEffect(()=>{
@@ -15,7 +15,7 @@ export default function ArchiveAssistant(){
     wasOpen.current=open;
   },[open]);
   useEffect(()=>()=>pending.current?.abort(),[]);
-  useEffect(()=>{if(turns.length)result.current?.scrollIntoView({block:'nearest',behavior:'instant'});},[turns]);
+  useEffect(()=>{if(open&&turns.length&&result.current&&conversation.current){const parent=conversation.current;parent.scrollTop+=result.current.getBoundingClientRect().top-parent.getBoundingClientRect().top-12;}},[turns,open]);
   async function ask(value:string){
     if(busy)return;const text=value.trim();setError('');
     if(text.length<2||text.length>240){setError('২ থেকে ২৪০ অক্ষরের মধ্যে প্রশ্ন লিখুন।');input.current?.focus();return;}
@@ -39,10 +39,10 @@ export default function ArchiveAssistant(){
     {open&&<dialog ref={dialog} id="archive-assistant" className="assistant-dialog" aria-labelledby="assistant-title" aria-describedby="assistant-description" onCancel={e=>{e.preventDefault();setOpen(false);}}>
       <div className="assistant-panel">
         <header className="assistant-header"><div><h2 id="assistant-title">লেখা সহায়ক</h2><p>প্রশ্ন থেকে প্রকাশিত লেখায়</p></div><button type="button" className="assistant-close" aria-label="সহায়ক বন্ধ করুন" onClick={()=>setOpen(false)}>×</button></header>
-        <div className="assistant-conversation" tabIndex={0} aria-label="কথোপকথন">
+        <div ref={conversation} className="assistant-conversation" tabIndex={0} aria-label="কথোপকথন">
           <p id="assistant-description" className="assistant-intro">আমি প্রকাশিত লেখা খুঁজতে সাহায্য করি। AI উত্তর ভুল হতে পারে—লিংক থেকে মূল লেখা মিলিয়ে নিন। এটি লেখকের হয়ে কথা বলে না।</p>
           {!turns.length&&<div className="assistant-welcome"><h3>কোন বিষয়ে পড়তে চান?</h3><p>বিষয়টি লিখুন, অথবা একটি প্রশ্ন বেছে নিন।</p><div className="assistant-suggestions">{assistantSuggestions.map(q=><button type="button" key={q} disabled={busy} onClick={()=>void ask(q)}>{q}</button>)}</div></div>}
-          {turns.map((turn,index)=><section className="assistant-turn" key={index} aria-label={`প্রশ্ন ${index+1}`}>
+          {turns.map((turn,index)=><section ref={index===turns.length-1?result:undefined} className="assistant-turn" key={index} aria-label={`প্রশ্ন ${index+1}`}>
             <p className="assistant-question">{turn.question}</p>
             <div className="assistant-answer"><p className="assistant-mode">{turn.reply.mode==='ai'?'AI সংক্ষিপ্ত উত্তর':'আর্কাইভ অনুসন্ধান'}</p><p>{turn.reply.answer}</p>
               {!!turn.reply.sources.length&&<ol className="assistant-sources" aria-label="উত্তরের সূত্র">{turn.reply.sources.map(s=><li key={s.slug}>
@@ -51,7 +51,6 @@ export default function ArchiveAssistant(){
               <a className="assistant-search-link" href={turn.reply.searchUrl}>আর্কাইভে আরও খুঁজুন</a>
             </div>
           </section>)}
-          <div ref={result} />
         </div>
         <div className="assistant-status" role="status" aria-live="polite">{busy?'প্রকাশিত লেখায় খুঁজছি…':turns.length?'উত্তর প্রস্তুত। সূত্রের লিংক থেকে পুরো লেখা পড়তে পারেন।':''}</div>
         <form onSubmit={submit} className="assistant-form" aria-busy={busy}>

@@ -6,7 +6,7 @@ test('Bengali assistant opens at bottom right, returns genuine article citations
   const launcher=page.getByRole('button',{name:'লেখা সহায়ক',exact:true});await launcher.click();
   const dialog=page.getByRole('dialog',{name:'লেখা সহায়ক'});await expect(dialog).toBeVisible();await expect(page.getByRole('textbox',{name:'আপনার প্রশ্ন'})).toBeFocused();
   await page.getByRole('button',{name:'ব্যাংকিং নিয়ে লেখা খুঁজুন',exact:true}).click();
-  await expect(dialog.getByText('আর্কাইভ অনুসন্ধান',{exact:true})).toBeVisible();await expect(dialog.getByText(/AI সংযোগ এখনো সক্রিয় হয়নি/)).toBeVisible();
+  await expect(dialog.getByText('আর্কাইভ অনুসন্ধান',{exact:true})).toBeInViewport();await expect(dialog.getByText(/AI সংযোগ এখনো সক্রিয় হয়নি/)).toBeVisible();
   const citations=dialog.locator('.assistant-sources a');expect(await citations.count()).toBeGreaterThan(0);
   const link=await citations.first().getAttribute('href');expect(link).toMatch(/^\/articles\/[a-z0-9-]+$/);
   expect((await page.request.get(link!)).status()).toBe(200);await noOverflow(page);
