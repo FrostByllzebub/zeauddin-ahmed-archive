@@ -1,8 +1,8 @@
 # Memories: production ownership and operations
 
-The active service is the Site Worker at `server/worker.ts`, which routes `/api/memories*` to `server/memories.ts` and delegates ordinary pages to Vinext. Both the Sites and GitHub static frontend use the canonical website API. Existing legacy Worker source in `backend/src/` is retained for history; it is not the active service and should not be deployed for the current memory book.
+The active service is the Site Worker at `server/worker.ts`, which routes `/api/memories*` to `server/memories.ts` and delegates ordinary pages to Vinext. The production frontend and any separately built compatibility static frontend use the canonical website API. Existing legacy Worker source in `backend/src/` is retained for history; it is not the active service and should not be deployed for the current memory book.
 
-Owner: the website owner/editor. Last reviewed: 2026-10-29.
+Owner: the website owner/editor. Last reviewed: 2026-12-20. Release/dependency operations are maintained in [the operations runbook](../docs/OPERATIONS.md).
 
 ## Data and permission boundaries
 
@@ -68,8 +68,16 @@ Cookie-free performance measurement runs only on home/archive/article pages, res
 
 Owner-only `GET /api/maintenance/backup` exports application schemas and table rows in a bounded, consistent D1 batch. It refuses tables above 1000 rows or exports above 24 MB; extend pagination before reaching those limits. `?objects=1` lists 100 private R2 objects per page; continue with the returned cursor until null. `?key=<encoded exact key>` downloads the original object as an attachment. All operations are read-only, retain existing owner authorization, and return private/no-store. No restore SQL is ever accepted from a web request.
 
+The current format1 envelope includes `expectedTables` and per-table `rowCounts`. `lib/backup-contract.mjs` owns the12-table inventory; tests compare it with every application table created by the reviewed migrations. The owner UI can also save a complete zero-object R2 manifest. A partial listing is not a complete bucket backup.
+
+Use `npm run verify:backup -- <private-export.json> <new-local.sqlite>` to verify an export. The verifier refuses an existing output file, validates table/row inventory, recreates schema from reviewed repository migrations, checks exported schema against that revision, compares every row, then checks integrity and foreign keys. It never executes SQL from an export. Legacy11-table snapshots are labelled historical rather than silently treated as current12-table backups. Use a source revision matching the snapshot if schema comparison fails; do not edit snapshot SQL to make the check pass. Failed attempts may leave a new incomplete local database; they are not verified backups.
+
+Use `npm run verify:objects -- <complete-manifest.json> <objects-folder> <expected-sha256-inventory.json>` for downloaded objects. Keep object keys as relative paths beneath the objects folder. The expected inventory contains an `objects` array with each `key`, `size` and independently retained `sha256`. The checker rejects missing/duplicate/unsafe paths, size/checksum differences and undecodable image objects. ETags are not treated as SHA-256. Without a captured checksum inventory, a download can establish a new baseline but cannot independently prove equality with an earlier original. JSON summaries omit private object keys.
+
 Keep exports and object files in a private reference-library folder, outside source control and public source-capture folders. Save a SHA-256 inventory, restore schemas/tables into a new disposable SQLite database, compare every row, run integrity/foreign-key checks, and copy/hash-check each R2 object against its manifest. Do not restore over production as a test. Preserve the existing Sites runtime secrets separately through the owner's account; their redacted values are not exported, and the privacy key must not be rotated during restore.
 
 The 2026-12-10 native D1 export was complete across all 11 existing application tables: 5 rows, restored row-for-row, integrity check OK. Private R2 verification is tracked separately in the upgrade report. MFA/passkeys and genuine permissioned memories are explicitly deferred by the owner while they check accounts and gather contributions.
+
+Those are historical counts. This audit reverified the December11 snapshot:12tables,6rows, matching reviewed migrations and row-for-row restoration. Both local copies of its single67-byte PNG match the recorded bytes but still fail image decoding. A working original is required; a byte-exact backup is not evidence that the original was a usable image. No production object was repaired, replaced or deleted, and no new production snapshot is claimed. See the sanitized [backup audit](../reports/infrastructure-audit-2026-12/backup-verification.json).
 
 Publication also enforces a 220 MiB expanded build budget, below the hosting archive limit, and refuses local `.dev.vars` in a release. Unreferenced build copies of article images and preservation PDFs are omitted only after confirming the repository original matches byte-for-byte. Any catalog hero, rendered reference or legacy redirect target remains deployed. Source originals and reference-library backups remain intact. The header-protected build measured 166.9 MiB, with an estimated 8.98 MiB gzipped Worker. The build also caps estimated compressed Worker modules at 9.5 MiB. These are deployment-size figures, not page-download measurements.

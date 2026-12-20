@@ -4,7 +4,7 @@ Bengali-first public archive site for columnist and writer **Zeauddin Ahmed** (`
 
 ## Production and publication validation
 
-Production is https://zeauddinahmed.com, published through Sites. GitHub Pages is a separate source/build path; a GitHub commit alone does not update the Sites deployment.
+Production is https://zeauddinahmed.com, published through Sites to the configured Cloudflare Worker. GitHub stores the source mirror and runs validation; a GitHub commit alone does not update production. The retained `deploy-pages.yml` filename does not imply a GitHub Pages deployment.
 
 `lib/articles.ts` (including imported folder records and reviewed corrections) is the authoritative rendering catalog. Metadata, search indexes, image dimensions, redirects and sitemap are generated together from that catalog. The root `articles.ts` is only a compatibility export.
 
@@ -12,7 +12,11 @@ Production is https://zeauddinahmed.com, published through Sites. GitHub Pages i
 - `npm run validate:website`: read-only check; stale or invalid derived output fails.
 - `npm run test:website`: normalization, search, filters and rejection tests.
 - `npm run build`: Sites build with mandatory source, search, test and rendered-HTML gates.
-- `npm run build:pages`: Next.js static export with the same gates, used by GitHub Actions.
+- `npm run build:pages`: optional compatibility static export; current GitHub CI uses `npm run build`.
+- `npm run check:repository`: tracked-file/private-file hygiene, pinned workflow actions and manifest/lockfile agreement.
+- `npm run audit:dependencies`: registry advisory check for the locked dependency graph; high/critical findings fail.
+
+See [the operations runbook](docs/OPERATIONS.md) for dependency maintenance, publishing, rollback, backup ownership and verification limits. The [infrastructure audit goal and evidence](reports/infrastructure-audit-2026-12/GOAL.md) track this work separately from postponed provenance verification.
 
 Every canonical built page must have its own correct title/canonical URL. Every article hero must exist and declare its measured dimensions. Publication stops if a gate fails. Node >=22.13 runs maintenance TypeScript through the checked-in loader, without `tsx` or an extra installation.
 
@@ -61,7 +65,7 @@ Local tool usage metrics are disabled by default. Set `WRANGLER_SEND_METRICS=tru
 - `.openai/hosting.json` declares optional Sites D1 and R2 bindings
 - `vite.config.ts` simulates declared bindings for local development
 - `db/index.ts` reads the D1 binding from the Cloudflare Worker environment
-- `db/schema.ts` starts intentionally empty
+- `db/schema.ts` declares application tables; reviewed migrations are retained under `drizzle/`
 - `@cloudflare/workers-types` provides Worker types; `cloudflare-env.d.ts` declares optional `DB`/`BUCKET` bindings—update these declarations if binding names change
 - `examples/d1/` contains an optional D1 example surface
 - `drizzle.config.ts` supports local migration generation when needed

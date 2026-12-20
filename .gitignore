@@ -54,3 +54,21 @@ backend/wrangler.toml
 /deployment-artifacts/
 /deployment-reconcile/
 /.dev.vars*
+
+# Private application exports and disposable restore databases never belong in Git.
+/private-backups/
+/.private-backups/
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+private-database-backup*.json
+private-object-manifest*.json

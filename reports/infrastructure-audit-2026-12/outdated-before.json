@@ -1,0 +1,177 @@
+{
+  "@base-ui/react": {
+    "current": "1.7.0",
+    "wanted": "1.10.0",
+    "latest": "1.10.0"
+  },
+  "@cf-wasm/photon": {
+    "current": "0.4.0",
+    "wanted": "0.4.0",
+    "latest": "0.4.2"
+  },
+  "@cloudflare/vite-plugin": {
+    "current": "1.37.1",
+    "wanted": "1.37.1",
+    "latest": "2.2.0"
+  },
+  "@cloudflare/workers-types": {
+    "current": "4.20260515.1",
+    "wanted": "4.20260515.1",
+    "latest": "5.20261217.1"
+  },
+  "@hookform/resolvers": {
+    "current": "5.7.1",
+    "wanted": "5.9.2",
+    "latest": "7.0.24"
+  },
+  "@shadcn/react": {
+    "current": "0.3.0",
+    "wanted": "0.3.1",
+    "latest": "0.3.1"
+  },
+  "@tailwindcss/postcss": {
+    "current": "4.2.1",
+    "wanted": "4.2.1",
+    "latest": "4.3.5"
+  },
+  "@types/node": {
+    "current": "22.19.19",
+    "wanted": "22.19.19",
+    "latest": "26.6.12"
+  },
+  "@types/react": {
+    "current": "19.2.14",
+    "wanted": "19.2.14",
+    "latest": "19.3.4"
+  },
+  "@types/react-dom": {
+    "current": "19.2.3",
+    "wanted": "19.2.3",
+    "latest": "19.3.0"
+  },
+  "@vitejs/plugin-react": {
+    "current": "6.0.2",
+    "wanted": "6.0.2",
+    "latest": "6.3.1"
+  },
+  "@vitejs/plugin-rsc": {
+    "current": "0.5.26",
+    "wanted": "0.5.26",
+    "latest": "0.5.41"
+  },
+  "drizzle-kit": {
+    "current": "0.31.10",
+    "wanted": "0.31.10",
+    "latest": "0.31.11"
+  },
+  "drizzle-orm": {
+    "current": "0.45.2",
+    "wanted": "0.45.2",
+    "latest": "0.45.4"
+  },
+  "eslint": {
+    "current": "9.39.4",
+    "wanted": "9.39.4",
+    "latest": "10.17.0"
+  },
+  "eslint-config-next": {
+    "current": "16.3.4",
+    "wanted": "16.3.4",
+    "latest": "16.5.3"
+  },
+  "input-otp": {
+    "current": "1.4.2",
+    "wanted": "1.5.0",
+    "latest": "1.5.0"
+  },
+  "lucide-react": {
+    "current": "1.31.0",
+    "wanted": "1.94.0",
+    "latest": "1.94.0"
+  },
+  "next": {
+    "current": "16.3.4",
+    "wanted": "16.3.4",
+    "latest": "16.5.3"
+  },
+  "radix-ui": {
+    "current": "1.6.7",
+    "wanted": "1.9.1",
+    "latest": "1.9.1"
+  },
+  "react": {
+    "current": "19.2.6",
+    "wanted": "19.2.6",
+    "latest": "19.3.1"
+  },
+  "react-day-picker": {
+    "current": "10.0.1",
+    "wanted": "10.0.3",
+    "latest": "10.0.3"
+  },
+  "react-dom": {
+    "current": "19.2.6",
+    "wanted": "19.2.6",
+    "latest": "19.3.1"
+  },
+  "react-hook-form": {
+    "current": "7.85.0",
+    "wanted": "7.94.0",
+    "latest": "7.94.0"
+  },
+  "react-resizable-panels": {
+    "current": "4.12.2",
+    "wanted": "4.27.5",
+    "latest": "4.27.5"
+  },
+  "react-server-dom-webpack": {
+    "current": "19.2.6",
+    "wanted": "19.2.6",
+    "latest": "19.3.1"
+  },
+  "recharts": {
+    "current": "3.8.0",
+    "wanted": "3.11.3",
+    "latest": "3.11.3"
+  },
+  "tailwind-merge": {
+    "current": "3.6.0",
+    "wanted": "3.6.0",
+    "latest": "3.7.3"
+  },
+  "tailwindcss": {
+    "current": "4.2.1",
+    "wanted": "4.2.1",
+    "latest": "4.3.5"
+  },
+  "tw-animate-css": {
+    "current": "1.4.0",
+    "wanted": "1.5.0",
+    "latest": "1.5.0"
+  },
+  "typescript": {
+    "current": "5.9.3",
+    "wanted": "5.9.3",
+    "latest": "7.1.2"
+  },
+  "vinext": {
+    "current": "1.0.0-beta.5",
+    "wanted": "1.0.0-beta.5",
+    "latest": "1.4.9"
+  },
+  "vite": {
+    "current": "8.0.13",
+    "wanted": "8.0.13",
+    "latest": "8.4.4"
+  },
+  "wrangler": {
+    "current": "4.92.0",
+    "wanted": "4.92.0",
+    "latest": "4.176.0"
+  },
+  "zod": {
+    "current": "3.25.76",
+    "wanted": "3.25.76",
+    "latest": "4.6.7"
+  }
+}

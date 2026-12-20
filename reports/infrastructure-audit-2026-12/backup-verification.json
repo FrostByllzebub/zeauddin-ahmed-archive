@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-20T15:31:42.043873+00:00",
+  "historicalSnapshot": "2026-12-11",
+  "database": {
+    "tables": 12,
+    "rows": 6,
+    "rowEquality": true,
+    "integrity": "ok",
+    "foreignKeys": "ok",
+    "schema": "matches reviewed migrations"
+  },
+  "privateObjects": [
+    {
+      "objects": 1,
+      "bytes": 67,
+      "checksumVerified": 1,
+      "imagesChecked": 1,
+      "failures": [
+        {
+          "index": 0,
+          "kind": "image-decode"
+        }
+      ],
+      "complete": false,
+      "scope": "Local bytes compared with the supplied inventory; not a fresh remote bucket census. ETags are not treated as SHA-256. Private object keys are omitted from this report.",
+      "copy": "objects",
+      "exitCode": 1
+    },
+    {
+      "objects": 1,
+      "bytes": 67,
+      "checksumVerified": 1,
+      "imagesChecked": 1,
+      "failures": [
+        {
+          "index": 0,
+          "kind": "image-decode"
+        }
+      ],
+      "complete": false,
+      "scope": "Local bytes compared with the supplied inventory; not a fresh remote bucket census. ETags are not treated as SHA-256. Private object keys are omitted from this report.",
+      "copy": "recovery-check",
+      "exitCode": 1
+    }
+  ],
+  "freshProductionSnapshot": false,
+  "knownDataLimitation": "The67-byte original image already has a damaged PNG checksum. Two byte-exact local copies do not make it decodable; keep originals unchanged and obtain a working original before claiming image recovery."
+}

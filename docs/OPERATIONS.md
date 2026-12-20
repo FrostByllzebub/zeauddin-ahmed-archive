@@ -1,0 +1,57 @@
+# Archive operations and release runbook
+
+Owner: website maintainer/editor. Reviewed: 2026-12-20. Scope: the current Cloudflare Worker, GitHub source mirror, build tooling and backups. Provenance verification, MFA setup and collection of real memories remain postponed.
+
+## System of record
+
+- Production: `https://zeauddinahmed.com`. Sites publishes the configured Cloudflare Worker and public assets. Existing D1/R2 bindings and runtime secrets are preserved during publication.
+- GitHub `main`: source mirror and CI. `.github/workflows/deploy-pages.yml` is the retained historical filename; it validates source and does **not** deploy GitHub Pages or production.
+- `lib/articles.ts` plus reviewed imports/overlays: rendering catalog. Generated indexes, sitemap, image metadata and redirects must agree with it. Do not edit derived files independently.
+- Original publisher preservation assets and their manifest live in the GitHub mirror/reference library. Private database/photo backups are separate, owner-only files outside Git. See [backend operations](../backend/README.md#private-backup-and-restoration).
+
+## Development and dependencies
+
+Use Node >=22.13; CI verifies the supported Node22 line, while this audit also builds locally on Node24. Keep `package.json` and `package-lock.json` together. Use `npm ci` for a clean lockfile install; the Sites installer handles the local execution profile and preserves host lifecycle-script policy. Do not overlap installations or commit `node_modules`, runtime state or environment files.
+
+```text
+npm run check:repository
+npm run audit:dependencies
+npm run build
+```
+
+The build validates source preservation/rights/date format, generated artifact agreement, search, tests, types, canonical rendered pages, CSP and artifact budgets. It currently caps the expanded release at220MiB and estimated compressed Worker modules at9.5MiB. These limits must not be raised to conceal accidental bundle growth.
+
+The advisory check reads the lockfile and fails on high/critical findings. Review all findings, including lower severities; a zero result only describes the registry response at the time of the check. Weekly CI reruns catch newly disclosed advisories without a source push. Network/advisory-service failures must remain visible as failed checks.
+
+Dependabot proposes npm and GitHub Actions updates weekly. Compatible npm minor/patch updates are grouped; majors remain separately reviewable. There is no automatic merge or production publication. The workflow has read-only repository permissions, pinned action commits, no persisted checkout credential and a20-minute timeout.
+
+Upgrade coupled framework packages together: React, ReactDOM and RSC must match Vinext's peers, with Vite/RSC/Cloudflare tooling verified by the production build. Check override reasons before removing/changing them:
+
+- `miniflare > sharp`: patched0.35.6.
+- `@vercel/og`: maintained1.4.0 replaces the older vulnerable transitive pin; this site uses static social images.
+- `@esbuild-kit/core-utils > esbuild`: patched0.25.12 replaces a vulnerable loader dependency. The Drizzle schema export command is verified after the override. Do not accept an audit-proposed downgrade to an older, incompatible Drizzle generation.
+
+## Release checklist
+
+1. Inspect branch/status and preserve unrelated edits. Record the starting source/mirror commits.
+2. Run the checks above. In the mirror, require the full original-preservation manifest with `REQUIRE_SOURCE_PRESERVATION=1`; the hosted checkout's public coverage ledger does not replace that asset verification.
+3. Preview the built Worker on loopback with `npm start -- --port 5173`. Inspect representative public pages, search/filtering, themes and form validation. Never submit invented memories or production test contacts.
+4. Push the scoped GitHub code commit and wait for its exact CI run to pass. A green older commit does not certify a newer one.
+5. Package the tested source commit using the Sites helper. Save the returned full source SHA and archive as one version, then deploy that exact saved version to the existing audience. Credentials belong only in session memory/stdin, never shell arguments, files or Git.
+6. Wait for terminal deployment success. Record version ID, source SHA, GitHub SHA, archive hash and deployment ID.
+7. Run `node scripts/smoke-live.mjs`. Check live canonical article bodies, private-endpoint denial, representative UI, search, redirects and metadata appropriate to the change. Keep immutable evidence under the task's report directory; do not overwrite earlier snapshots.
+8. Commit/push final evidence, synchronize the hosted source and stop owned previews. Documentation-only evidence changes do not require another runtime deployment.
+
+## Rollback and incident recovery
+
+Retain the prior known-good saved version and release evidence. Before rollback, check whether a migration or data-format change prevents older code from reading current data. Redeploy the retained saved version through the same publisher; preserve audience, bindings and secrets. Do not force-push, reset Git history, replay migrations or restore over production as a smoke test.
+
+This audit introduces no database migration. Its backup-envelope additions are additive to format1, and production authorization is unchanged. No production rollback or production data restore was performed as an audit exercise. A code rollback does not undo database writes or photo withdrawals.
+
+For data recovery, follow the private-backup section in the backend runbook: restore into a **new local database**, verify every snapshot table/row and image before considering an owner-reviewed production recovery. Keep the privacy key separately under owner control; changing it can invalidate contributor receipts. Failed verification files are untrusted restore attempts and must not be reused as known-good backups.
+
+## Owner routine and limits
+
+Take an owner-only application backup before data/schema-affecting releases and on a regular owner-chosen schedule; keep a validated current snapshot and a prior known-good copy in access-restricted storage. This audit does not enable an unattended private-backup service or certify an RPO/RTO. Repository history, original newspaper captures and a database export each protect different assets; none alone backs up private R2 objects and secrets.
+
+The December11 database snapshot was reverified in this audit. The known67-byte PNG in that snapshot has matching backup/recovery hashes but fails decoding. It remains preserved, with a working original required before claiming recovery. A fresh production backup, account MFA and provider-level recovery controls remain owner-controlled; do not infer them from green CI.
