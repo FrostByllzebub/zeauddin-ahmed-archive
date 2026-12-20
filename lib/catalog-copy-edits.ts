@@ -9,7 +9,8 @@ const edits=corrections as Record<string,Edit[]>;
 export function applyCatalogCopyEdits(article:ArchiveArticle,reverse=false):ArchiveArticle{
  const changes=edits[article.slug];if(!changes)return article;
  let result={...article};
- for(const edit of changes){
+ // Undo the newest approval first when a later revision includes earlier edits.
+ for(const edit of reverse?[...changes].reverse():changes){
   const before=reverse?edit.after:edit.before,after=reverse?edit.before:edit.after;
   if(edit.field==='author'){
    if(edit.occurrences!==1||result.author!==before)throw Error('Catalog correction source drift '+article.slug);

@@ -46931,7 +46931,7 @@
         },
         {
           "field": "body.0.paragraphs.2",
-          "sha256": "63e59089523b2d3cae63898cbf9940a9d771ba00bff91610615fd005a50b12fa"
+          "sha256": "02961d67b5804c8c552ccb2da807bd38866bf9eef9fb92f52aae960558011641"
         },
         {
           "field": "body.0.paragraphs.3",
@@ -46967,6 +46967,13 @@
           "after": "এক ওষুধ কোম্পানীর এমডি’র বড় ভাই",
           "occurrences": 1,
           "reason": "Owner annotation fd9fd109-6ba5-4989-ba1c-748d74b168e2; context checked; owner-wording-decisions-310.json."
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "before": "বাংলাদেশের নামকরা এক ওষুধ কোম্পানীর এমডি’র বড় ভাই বাংলাদেশ ব্যাংকে আমার সহকর্মী ছিলেন, তার সাথে আমি বহু বছর আগে তাদের কোম্পানীর হেড অফিসে তার ছোট ভাই কোম্পানীর এমডি’র সাথে বসে চা খাচ্ছিলাম, কক্ষে ছিলেন টেলিভিশনের ম্যাগাজিন অনুষ্ঠানের একজন সঞ্চালক।",
+          "after": "বাংলাদেশ ব্যাংকে আমার এক সহকর্মীর ছোট ভাই ছিলেন দেশের একটি নামকরা ওষুধ কোম্পানির এমডি। বহু বছর আগে কোম্পানিটির প্রধান কার্যালয়ে দুই ভাইয়ের সঙ্গে বসে আমি চা খাচ্ছিলাম। কক্ষে টেলিভিশনের একটি ম্যাগাজিন অনুষ্ঠানের একজন সঞ্চালকও ছিলেন।",
+          "occurrences": 1,
+          "reason": "Owner explicitly approved three-sentence clarity rewrite and requested retained alteration history; annotation7d597099-1d54-4009-bbab-e8efd5c90379; owner-clarity-revision-311.json."
         }
       ],
       "unresolved": [],
@@ -47072,8 +47079,23 @@
           "notes": "Full six paragraphs, title/caption/empty heading actually read in two bounded outputs. Correct only হওয়া পর্যন্ত and locative শরীরে. Owner asked missing designation in ওষুধ কোম্পানীর বড় ভাই; preserve pending confirmation and do not invent এমডি/মালিক. Government dictionary explicitly attests সনাক্ত=শনাক্ত and বালসুলভ, preserve these and older আমদানী/কোম্পানী/বেশী/এন্টিবডি variants. Preserve direct executive quotes, author brother মুনির উদ্দিন আহমেদ and all names; all historical clinical/testing/cost/political/corruption assertions and quantities remain unchanged, no current medical guidance. Fresh source search returned related reports, not attributable same column, originalURL absent. Historical9May share and10Maycaption retained without certifying online date. Imported saved actual full read only after every current paragraph/title/caption/heading matched; not counted complete."
         },
         "ownerResolutionCheckpoint": "owner-wording-decisions-310.json",
-        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
-      }
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted.",
+        "latestOwnerClarityRevision": {
+          "checkpoint": "owner-clarity-revision-311.json",
+          "verifiedAt": "2026-12-20T10:03:48.268098+00:00",
+          "scope": "Owner-approved replacement reviewed in full paragraph context; other paragraphs retain prior complete review."
+        }
+      },
+      "ownerClarityRevisions": [
+        {
+          "checkpoint": "owner-clarity-revision-311.json",
+          "annotationId": "7d597099-1d54-4009-bbab-e8efd5c90379",
+          "approvedAt": "2026-12-20T10:03:48.268098+00:00",
+          "field": "body.0.paragraphs.2",
+          "beforeSha256": "e2dd9203b6c3c0e21642a8bbbc71a686128c90d800b7b16ced71990b0da43f64",
+          "afterSha256": "9e71ba8bb070cfae4656eb59bc3f1ebd1e129ba509100762a249d0d79e6c9c16"
+        }
+      ]
     },
     {
       "number": 355,

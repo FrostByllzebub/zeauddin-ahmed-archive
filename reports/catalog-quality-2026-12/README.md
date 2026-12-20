@@ -265,3 +265,7 @@ Owner explicitly approved মুফাসসিরগণের in both places in
 ## Owner wording checkpoint310
 
 Applied eight expressly approved wording edits and one owner-approved duplicate-paragraph removal across seven columns. Duplicate cleanup guards exact source text and retained continuation; source remains intact and source-coordinate mapping is preserved. Pharmaceutical-company clarity rewrite and uncertain record-drama name are proposals only. Prior full reviews finalized where wording resolved. Proofreading485/503;18articles await21wording decisions. See owner-wording-decisions-310.json.
+
+## Owner clarity revision311
+
+Owner explicitly approved the three-sentence pharmaceutical-company passage and requested a retained alteration record. Exact before/after, hashes, approval annotation and prior MD insertion checkpoint are in owner-clarity-revision-311.json and its readable Markdown companion. Original source remains intact; restore overlays newest-first so successive approvals round-trip to original text. Existing all503article round-trip tests pass. Proofreading485/503;18articles await21wording decisions. Damaged record-name377remains unchanged.
