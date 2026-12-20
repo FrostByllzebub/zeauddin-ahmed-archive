@@ -249,3 +249,7 @@ Owner approved insertion of মেলে in বীর মুক্তিযো�
 ## Owner wording checkpoint306
 
 Applied seven expressly approved spelling/wording changes and contemporary-news verification of Sanjida Akter, across seven columns. Retained রাজপুত on owner instruction. NATO terminology research completed; অ্যাম্পিয়ারিং মেম্বার remains unchanged pending replacement approval. Full prior paragraph review finalized in eight articles. Proofreading468/503;35articles await41wording decisions. Identity/date tracks remain independently incomplete. See owner-wording-decisions-306.json.
+
+## Owner wording checkpoint307
+
+Owner explicitly approved অ্যাসপায়ারিং মেম্বার in ইউক্রেনে রাশিয়ার মর্যাদার লড়াই following terminology research306. One body-span correction; no other text or metadata changed. Proofreading469/503;34articles await40wording decisions. See owner-wording-decisions-307.json.

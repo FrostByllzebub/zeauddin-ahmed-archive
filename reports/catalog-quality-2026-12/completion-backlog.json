@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-20T07:08:34.644Z",
-  "ledgerSha256": "50c770b333e7eb978797afb98fb51dec04c7784fc39f6520ec2964a6e675f032",
+  "generatedAt": "2026-12-20T07:18:27.532Z",
+  "ledgerSha256": "5904df1a3e1013613bd336f3fa9edaddbb18903afaf5af9db42e017df817c737",
   "scope": "Current actionable backlog, not an approval or a substitute for source review. Historical reports remain immutable. No review statuses, wording, dates or source URLs changed.",
   "counts": {
     "articles": 503,
     "identityPending": 275,
     "datePending": 290,
-    "wordingArticles": 35,
-    "wordingDecisions": 41,
+    "wordingArticles": 34,
+    "wordingDecisions": 40,
     "provenanceDecisions": 20,
-    "ownerQuestionContextsVerified": 42,
+    "ownerQuestionContextsVerified": 41,
     "sourceCapturesPending": 0,
     "capturedCatalogArticles": 194,
     "primarySourcesUnavailable": 34,
@@ -1785,10 +1785,8 @@
       "url": "https://zeauddinahmed.com/articles/2022-02-05-ukraine-rashiar-morjadar-lorai",
       "identityPending": true,
       "datePending": true,
-      "wordingPending": true,
-      "ownerWordingIds": [
-        "250.1"
-      ],
+      "wordingPending": false,
+      "ownerWordingIds": [],
       "ownerProvenanceIds": [],
       "primarySourceUrl": "",
       "sourceOutcome": "no-retained-primary-url",
@@ -1796,8 +1794,7 @@
       "rejectedLeadEvidence": null,
       "nextEvidenceNeeded": [
         "Attributable full publisher text or equivalent primary record; a headline or HTTP200 alone is insufficient.",
-        "Explicit publication date and edition context; do not infer online date from print/snapshot date.",
-        "Owner response to the linked wording IDs; preserve current wording until resolved."
+        "Explicit publication date and edition context; do not infer online date from print/snapshot date."
       ]
     },
     {

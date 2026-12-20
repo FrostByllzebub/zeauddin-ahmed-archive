@@ -32400,9 +32400,38 @@
       "identity": "pending",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
-      "proofreading": "needs-owner-confirmation",
+      "proofreading": "reviewed-corrected",
       "seo": "verified",
-      "reviewedParagraphs": [],
+      "reviewedParagraphs": [
+        {
+          "field": "body.0.paragraphs.0",
+          "sha256": "70cb4ca9ba6d5066a7350f2a0c737b92836d57ee173ee9db1833d70f3b12b6fd"
+        },
+        {
+          "field": "body.0.paragraphs.1",
+          "sha256": "859d26ee08ed064ef3c1dfde0baabe0b2738c4c223387f716837b056263a8cbf"
+        },
+        {
+          "field": "body.0.paragraphs.2",
+          "sha256": "e0255b9220b99baa703af536d02d04a210a3571d629bee6725ef55fdafdadef2"
+        },
+        {
+          "field": "body.0.paragraphs.3",
+          "sha256": "122f2f1a9d8336807ec959fa9bd60e2d64f67dbffe7d4aab8a4c0f146642b535"
+        },
+        {
+          "field": "body.0.paragraphs.4",
+          "sha256": "afa312d3ee5c52abaa56510f3a5f33764ef6cff43f10fd68d110bc6e2173f7f9"
+        },
+        {
+          "field": "body.0.paragraphs.5",
+          "sha256": "9c9adff372d6bbfd29912620ecc1c1e74b50f7f62d9f4214b38b512d6fbe10ac"
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "sha256": "92f1c0f581a2e8149e2286d9205ce615706c194884a6f19949bfa6bc2f013fe5"
+        }
+      ],
       "changes": [
         {
           "field": "body.0.paragraphs.1",
@@ -32417,11 +32446,16 @@
           "after": "একই নীতি অব্যাহত রেখেছেন",
           "occurrences": 1,
           "reason": "Correct vowel, consonant or missing case ending in narrow context; preserve meaning and claims."
+        },
+        {
+          "field": "body.0.paragraphs.6",
+          "before": "অ্যাম্পিয়ারিং মেম্বার",
+          "after": "অ্যাসপায়ারিং মেম্বার",
+          "occurrences": 1,
+          "reason": "Owner explicitly approved অ্যাসপায়ারিং মেম্বার in current turn; owner-wording-decisions-307.json."
         }
       ],
-      "unresolved": [
-        "Paragraph 6: অ্যাম্পিয়ারিং মেম্বার is unclear; possible intended অ্যাসপায়ারিং মেম্বার. Preserve pending owner confirmation. Ukrainian government report dated 12 March 2018 identifies Aspirant country, which does not prove the exact intended manuscript wording."
-      ],
+      "unresolved": [],
       "seoEvidence": {
         "checkpoint": "live-series-seo-302.json",
         "sourceCommit": "e7bafa1ec3951eeeeae0fdf45702ac233119dce4",
@@ -32445,9 +32479,61 @@
         ]
       },
       "latestOwnerDecisionEvidence": {
-        "checkpoint": "owner-wording-decisions-306.json",
-        "annotationId": "ba2b5a1e-37ee-4999-b2bd-fbeee73fee28",
-        "status": "Owner requested terminology verification; research supports aspiring member or aspirant country, wording preserved pending approval."
+        "checkpoint": "owner-wording-decisions-307.json",
+        "status": "Resolved: owner explicitly approved অ্যাসপায়ারিং মেম্বার in current turn."
+      },
+      "resolvedOwnerIssues": [
+        {
+          "issue": {
+            "id": "250.1",
+            "recordedIssue": "Paragraph 6: অ্যাম্পিয়ারিং মেম্বার is unclear; possible intended অ্যাসপায়ারিং মেম্বার. Preserve pending owner confirmation. Ukrainian government report dated 12 March 2018 identifies Aspirant country, which does not prove the exact intended manuscript wording.",
+            "description": "Paragraph 6: অ্যাম্পিয়ারিং মেম্বার is unclear; possible intended অ্যাসপায়ারিং মেম্বার. Preserve pending owner confirmation. Ukrainian government report dated 12 March 2018 identifies Aspirant country, which does not prove the exact intended manuscript wording.",
+            "contextSelection": "Exact source coordinate from the recorded zero-based paragraph note; checked against current article text.",
+            "contexts": [
+              {
+                "field": "body.0.paragraphs.6",
+                "text": "রুশপন্থী ভিক্টর ইয়ানোকোভিচ যতদিন ইউক্রেনের প্রেসিডেন্ট ছিলেন ততদিন ইউক্রেনের সাথে রাশিয়ার কোন সমস্যার উদ্ভব হয়নি। ২০১৪ সনে ইয়ানোকোভিচ ক্ষমতা হারালে পশ্চিমাপন্থী পেত্র পোরোশেনকো ক্ষমতায় এসেই রাশিয়াকে উপেক্ষা করতে থাকেন এবং ইউক্রেনকে ইউরোপীয় ইউনিয়ন ও ন্যাটোর সদস্যভুক্ত করার উদ্যোগ নেন; বর্তমান প্রেসিডেন্ট ভলোদিমির জেলেনস্কিও একই নীতি অব্যাহত রেখেছেন। ২০১৮ সন থেকে ইউক্রেন ন্যাটোর অ্যাম্পিয়ারিং মেম্বার, সম্প্রতি ইউক্রেনকে পূর্ণ সদস্য করার সবুজ সঙ্কেতও দেওয়া হয়েছে। এই অবস্থায় ইউক্রেনের চারিদিকে সেনা সমাবেশ ঘটিয়ে রাশিয়া পূর্ব ইউরোপে ন্যাটোর সম্প্রসারণ বন্ধ করতে চাচ্ছে। ইউরোপীয় বলয় থেকে দূরে রাখার কৌশলের অংশ হিসাবে ইউক্রেনের ওপর রাশিয়া চাপ সৃষ্টি অব্যাহত রাখবে এবং ইউক্রেনে রুশপন্থী সরকারপ্রধান ক্ষমতায় এলে রাশিয়ার মাথাব্যথা আর থাকবে না। যুক্তরাষ্ট্র এ অঞ্চলে যত জড়িত হবে, রাশিয়া তত বেশি আগ্রাসী হবে। রাশিয়া যে কোনো মূল্যে তার সীমান্ত নিরাপত্তা নিশ্চিত করবে। তবে মুখোমুখি যুদ্ধ হওয়ার সম্ভাবনা খুবই কম, কারণ মার্কিন যুক্তরাষ্ট্র জানে, পুতিন সাদ্দাম হোসেন নন।",
+                "sha256": "8cda03859e847ed21c47a6d11e7c0dc6cbb474287c124960185ffd01ebfa328b"
+              }
+            ]
+          },
+          "checkpoint": "owner-wording-decisions-307.json",
+          "resolvedAt": "2026-12-20T07:17:57.232136+00:00",
+          "decisions": [
+            {
+              "issueId": "250.1",
+              "slug": "2022-02-05-ukraine-rashiar-morjadar-lorai",
+              "change": {
+                "field": "body.0.paragraphs.6",
+                "before": "অ্যাম্পিয়ারিং মেম্বার",
+                "after": "অ্যাসপায়ারিং মেম্বার",
+                "occurrences": 1,
+                "reason": "Owner explicitly approved অ্যাসপায়ারিং মেম্বার in current turn; owner-wording-decisions-307.json."
+              },
+              "ownerInstruction": "Yes, use অ্যাসপায়ারিং মেম্বার; update website and GitHub."
+            }
+          ]
+        }
+      ],
+      "proofreadingEvidence": {
+        "reviewedAt": "2026-12-20T07:17:57.232136+00:00",
+        "titleAndCaptionReviewed": true,
+        "titleSha256": "c9b3aa4556f87a9ccf1cf8c283ad2179de1cf63a284624faf516a675693bed0b",
+        "captionSha256": "17e1c96a6c2a5ad6447e3af48cad677aae454047d104bfe8d7ea209c76121491",
+        "headings": [
+          {
+            "section": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "priorCompleteParagraphRead": {
+          "reviewedAt": "2026-12-12T06:38:11.962459+00:00",
+          "paragraphsRead": 7,
+          "titleAndCaptionReviewed": true,
+          "notes": "Read all seven paragraphs, title, caption and headings fully in three bounded outputs. Two narrow finite/infinitive and নীতি spelling corrections. Preserve foreign names, all historical military geopolitical economic political legal claims and numerical forecasts without factual adjudication. Keep author wording and older variants ছিলো নেয়া. Ambiguous loan word অ্যাম্পিয়ারিং retained; contextual government source https://www.kmu.gov.ua/en/news/250593535 uses Aspirant country, not proof of exact intended word. Source URL empty; exact title/author search returned no results. Partial review is not counted complete."
+        },
+        "ownerResolutionCheckpoint": "owner-wording-decisions-307.json",
+        "notes": "Prior documented full paragraph/title/caption review finalized after owner answers; affected full paragraphs reread this checkpoint. Identity and publication-date statuses not promoted."
       }
     },
     {
