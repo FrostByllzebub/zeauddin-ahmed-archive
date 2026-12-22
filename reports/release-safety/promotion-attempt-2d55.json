@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "candidate": {
+    "githubCommit": "2d55a6a30ef94a67c8a8e50b90ff7c54eca1a3b1",
+    "fingerprint": "b7cebcd056001acbfce9dc26727ac687586d3a99f5cf3b971afbfae0d9a4c2a3",
+    "payloadSHA256": "a6befa92c5b53d348ef90163203cdd8fc8b5dcdc77993e0865a0afbacc196460",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b"
+  },
+  "ci": {
+    "commit": "2d55a6a30ef94a67c8a8e50b90ff7c54eca1a3b1",
+    "conclusion": "success",
+    "url": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51189225174"
+  },
+  "production": {
+    "projectId": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "previousVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_915403a46fc48191a0adf4864f038f8f",
+    "candidateVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_dab7e57e68e481919d0ce53ec2bfc023",
+    "sourceCommit": "bf1d7e307382bff5950cfe27d63836d9e2fbd558"
+  },
+  "staging": {
+    "projectId": "appgprj_6b2af3dc902881919d058dbd26f184d4",
+    "versionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_01a9acacac1c819198c308a17b6f17f6",
+    "ownerOnly": true,
+    "syntheticOnly": true,
+    "fingerprint": "b7cebcd056001acbfce9dc26727ac687586d3a99f5cf3b971afbfae0d9a4c2a3",
+    "payloadSHA256": "a6befa92c5b53d348ef90163203cdd8fc8b5dcdc77993e0865a0afbacc196460",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "checksPassed": true,
+    "hostedChecks": 13,
+    "anonymousAccessStatus": 401,
+    "browserMarkerVerified": true
+  },
+  "rollback": {
+    "rehearsed": true,
+    "dataPreserved": true,
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "fromVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_01a9acacac1c819198c308a17b6f17f6",
+    "toVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_0b3a94099d0881919f3ddc60a7b67ab4",
+    "rollbackDeploymentId": "appgdep_6b2afe2c84a88191ba612ab3f5a55a6c",
+    "rollforwardDeploymentId": "appgdep_6b2afe59a1948191a68b0e42c268b8f1",
+    "migrationGitTree": "897dc6bdda6f735e32a3494f94628f5aab62376e"
+  },
+  "provenanceVerification": "postponed"
+}

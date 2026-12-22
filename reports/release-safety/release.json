@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "status": "complete",
+  "date": "2026-12-22",
+  "provenanceVerification": "postponed",
+  "production": {
+    "version": 326,
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_7c51258fe00c8191b428571b06c64e25",
+    "sourceCommit": "cb97b1da77e54c8fd99ab6dc616da6df0e84d7ea",
+    "archiveHash": "sha256:41e06f49d4488a1ae982905b799d0cdb32e8bdbc34fa53d9f193408f8c67dc89",
+    "deploymentId": "appgdep_6b2b0257b9788191943b167913a99ef8",
+    "previousVersion": 322
+  },
+  "staging": {
+    "url": "https://zeauddin-archive-staging.tanvir1990.chatgpt.site",
+    "audience": "owner-only",
+    "version": 4,
+    "versionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_6fb7e22498708191a9ca6cd383681df1",
+    "sourceCommit": "f608a73eea6e971f2c3c626d50e48a34b8c9bce2",
+    "archiveHash": "sha256:8b311901a06cef9280172245c812a5b3d60a8d03c56a43fcb3f41acea1e58e4a",
+    "independentStorage": true,
+    "syntheticOnly": true
+  },
+  "sourceFingerprint": "6ca7267e01f9dc7111fcd969c8fb8f458bc162c4f3f5fc4c11c307d0c2d50aaa",
+  "payloadFingerprint": "3f55d0752aff5c342288ae75d02db2ec1f113b34364fde698199c914c1dc8e1c",
+  "githubRuntimeCommit": "9896b448aa4b0c62da8a978eb284e879979e1164",
+  "ciRun": 51191539500,
+  "tests": 140,
+  "browserJourneys": 104,
+  "hostedChecks": 13,
+  "rollback": "Real staging saved-version rollback and roll-forward; withdrawn synthetic record and photo bytes preserved. Production version322 retained; no production database restore.",
+  "productionDataSafety": {
+    "originalRecords": 1,
+    "currentRecords": 1,
+    "existingRowsUnchanged": true,
+    "noStagingFixtureInProduction": true
+  },
+  "backupRun": 51193965200,
+  "monitorRun": 51194297879,
+  "monitor": "success",
+  "limitations": [
+    "Promotion command enforces the documented operator workflow; it cannot prevent independent owner publishing.",
+    "CI source identity is verified; cross-platform compiled outputs are not claimed byte-identical.",
+    "Documentation closure commits follow the deployed runtime source and do not require another runtime release."
+  ]
+}

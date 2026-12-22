@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "passed": true,
+  "observations": [
+    {
+      "checkedAt": "2026-12-22T22:30:14.659Z",
+      "environment": "staging",
+      "fingerprint": "8168e1b068e2a55b5167cf7d5a6557c46bfa4b1e980b355f1ee4bca8bc984773",
+      "rows": 1,
+      "status": "withdrawn",
+      "objects": [
+        {
+          "bytes": 36,
+          "sha256": "350ad552e3b50080ba5dbc63e7a0486e44d242eb10db4b86ad53d75b4f3432c3"
+        }
+      ],
+      "publicMemories": 0,
+      "syntheticOnly": true
+    },
+    {
+      "checkedAt": "2026-12-22T22:47:44.406Z",
+      "environment": "staging",
+      "fingerprint": "b7cebcd056001acbfce9dc26727ac687586d3a99f5cf3b971afbfae0d9a4c2a3",
+      "rows": 1,
+      "status": "withdrawn",
+      "objects": [
+        {
+          "bytes": 36,
+          "sha256": "350ad552e3b50080ba5dbc63e7a0486e44d242eb10db4b86ad53d75b4f3432c3"
+        }
+      ],
+      "publicMemories": 0,
+      "syntheticOnly": true
+    },
+    {
+      "checkedAt": "2026-12-22T22:48:46.729Z",
+      "environment": "staging",
+      "fingerprint": "8168e1b068e2a55b5167cf7d5a6557c46bfa4b1e980b355f1ee4bca8bc984773",
+      "rows": 1,
+      "status": "withdrawn",
+      "objects": [
+        {
+          "bytes": 36,
+          "sha256": "350ad552e3b50080ba5dbc63e7a0486e44d242eb10db4b86ad53d75b4f3432c3"
+        }
+      ],
+      "publicMemories": 0,
+      "syntheticOnly": true
+    },
+    {
+      "checkedAt": "2026-12-22T22:49:34.437Z",
+      "environment": "staging",
+      "fingerprint": "b7cebcd056001acbfce9dc26727ac687586d3a99f5cf3b971afbfae0d9a4c2a3",
+      "rows": 1,
+      "status": "withdrawn",
+      "objects": [
+        {
+          "bytes": 36,
+          "sha256": "350ad552e3b50080ba5dbc63e7a0486e44d242eb10db4b86ad53d75b4f3432c3"
+        }
+      ],
+      "publicMemories": 0,
+      "syntheticOnly": true
+    }
+  ],
+  "withdrawalPreserved": true,
+  "photoBytesAndChecksumPreserved": true,
+  "publicMemories": 0,
+  "productionDataRestored": false,
+  "migrationGitTree": "897dc6bdda6f735e32a3494f94628f5aab62376e",
+  "schemaNormalizationNote": "Baseline metadata used raw EOL hashing. Both saved sources have the exact same migration Git tree; the candidate uses normalized cross-platform source hashing."
+}

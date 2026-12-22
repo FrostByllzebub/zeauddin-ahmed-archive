@@ -1,0 +1,73 @@
+{
+  "format": 1,
+  "checkedAt": "2026-12-22T23:09:59.213Z",
+  "healthy": true,
+  "checks": [
+    {
+      "id": "tls_certificate",
+      "ok": true,
+      "durationMs": 94
+    },
+    {
+      "id": "home",
+      "ok": true,
+      "durationMs": 1540
+    },
+    {
+      "id": "archive",
+      "ok": true,
+      "durationMs": 54
+    },
+    {
+      "id": "memories_page",
+      "ok": true,
+      "durationMs": 45
+    },
+    {
+      "id": "article_and_cover",
+      "ok": true,
+      "durationMs": 99
+    },
+    {
+      "id": "search",
+      "ok": true,
+      "durationMs": 2083
+    },
+    {
+      "id": "search_asset",
+      "ok": true,
+      "durationMs": 1080
+    },
+    {
+      "id": "storage_health",
+      "ok": true,
+      "durationMs": 144
+    },
+    {
+      "id": "memory_read",
+      "ok": true,
+      "durationMs": 57
+    },
+    {
+      "id": "retired_redirect",
+      "ok": true,
+      "durationMs": 61
+    },
+    {
+      "id": "private_access_denied",
+      "ok": true,
+      "durationMs": 48
+    },
+    {
+      "id": "feed",
+      "ok": true,
+      "durationMs": 69
+    },
+    {
+      "id": "backup_metadata_access",
+      "ok": true,
+      "durationMs": 1024
+    }
+  ],
+  "failures": []
+}

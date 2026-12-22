@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "sourceRevision": "4761eabf1fbb2a2bf2ee57c66eb6f63eb8b1a700bc7b8c4de8e7eba576698d5b",
+  "articleRoutesAndImages": 503,
+  "checks": [
+    "document security headers",
+    "search",
+    "feed",
+    "private endpoint denial"
+  ],
+  "environment": "production",
+  "productionVersion": 326
+}

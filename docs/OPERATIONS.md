@@ -1,6 +1,6 @@
 # Archive operations and release runbook
 
-Owner: website maintainer/editor. Reviewed: 2026-12-20. Scope: the current Cloudflare Worker, GitHub source mirror, build tooling and backups. Provenance verification, MFA setup and collection of real memories remain postponed.
+Owner: website maintainer/editor. Reviewed: 2026-12-22. Scope: the current Cloudflare Worker, GitHub source mirror, build tooling and backups. Provenance verification, MFA setup and collection of real memories remain postponed.
 
 ## System of record
 
@@ -26,7 +26,7 @@ Install the pinned Playwright browser engines before the browser command. [Brows
 
 The advisory check reads the lockfile and fails on high/critical findings. Review all findings, including lower severities; a zero result only describes the registry response at the time of the check. Weekly CI reruns catch newly disclosed advisories without a source push. Network/advisory-service failures must remain visible as failed checks.
 
-Dependabot proposes npm and GitHub Actions updates weekly. Compatible npm minor/patch updates are grouped; majors remain separately reviewable. There is no automatic merge or production publication. The workflow has read-only repository permissions, pinned action commits, no persisted checkout credential and a20-minute timeout.
+Dependabot proposes npm and GitHub Actions updates weekly. Compatible npm minor/patch updates are grouped; majors remain separately reviewable. There is no automatic merge or production publication. The workflow has read-only repository permissions, pinned action commits, no persisted checkout credential and a30-minute job timeout, including a20-minute bounded browser installation step. Public browser engines are cached against the lockfile; private data and credentials never enter that cache.
 
 Upgrade coupled framework packages together: React, ReactDOM and RSC must match Vinext's peers, with Vite/RSC/Cloudflare tooling verified by the production build. Check override reasons before removing/changing them:
 
@@ -42,10 +42,11 @@ Regenerate and validate lockfiles with CI's npm10 resolver before pushing; a loc
 2. Run the checks above. In the mirror, require the full original-preservation manifest with `REQUIRE_SOURCE_PRESERVATION=1`; the hosted checkout's public coverage ledger does not replace that asset verification.
 3. Preview the built Worker on loopback with `npm start -- --port 5173`. Inspect representative public pages, search/filtering, themes and form validation. Never submit invented memories or production test contacts.
 4. Push the scoped GitHub code commit and wait for its exact CI run to pass. A green older commit does not certify a newer one.
-5. Package the tested source commit using the Sites helper. Save the returned full source SHA and archive as one version, then deploy that exact saved version to the existing audience. Credentials belong only in session memory/stdin, never shell arguments, files or Git.
-6. Wait for terminal deployment success. Record version ID, source SHA, GitHub SHA, archive hash and deployment ID.
-7. Run `node scripts/smoke-live.mjs`. Check live canonical article bodies, private-endpoint denial, representative UI, search, redirects and metadata appropriate to the change. Keep immutable evidence under the task's report directory; do not overwrite earlier snapshots.
-8. Commit/push final evidence, synchronize the hosted source and stop owned previews. Documentation-only evidence changes do not require another runtime deployment.
+5. Follow [release safety](RELEASE_SAFETY.md): copy the frozen build to the owner-only staging project, changing only its hosting project identity. Verify matching payloads/bindings, hosted checks and the data-preserving saved-version rollback/roll-forward rehearsal. Never copy production private rows, photos or credentials into staging.
+6. Run `node scripts/check-release.mjs <promotion-evidence.json> dist`. Require the exact successful GitHub CI artifact, matching cross-platform source identity and the verified staged payload. Resolve failures; do not bypass the gate by relabelling evidence.
+7. Package the tested source through Sites. Save the returned full source SHA and archive, publish that exact saved version to the existing audience, and wait for terminal success. Preserve bindings and secrets. Credentials belong only in session memory/stdin, never shell arguments, files or Git. Record version/source/GitHub/archive/deployment identities separately.
+8. Run `node scripts/smoke-live.mjs` and production monitoring. Verify `/api/release` and protected-document headers match the staged fingerprint, public robots/indexing remain correct, and private access remains denied. Scope article checks to the change; routing/header changes warrant the complete catalog check. Preserve prior evidence.
+9. Commit/push final documentation and evidence, synchronize hosted source and stop owned previews. Documentation-only closure changes do not require another runtime deployment.
 
 ## Rollback and incident recovery
 

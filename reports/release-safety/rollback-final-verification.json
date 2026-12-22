@@ -1,0 +1,117 @@
+{
+  "format": 1,
+  "passed": true,
+  "observations": [
+    {
+      "checkedAt": "2026-12-22T22:30:14.659Z",
+      "environment": "staging",
+      "fingerprint": "8168e1b068e2a55b5167cf7d5a6557c46bfa4b1e980b355f1ee4bca8bc984773",
+      "rows": 1,
+      "status": "withdrawn",
+      "objects": [
+        {
+          "bytes": 36,
+          "sha256": "350ad552e3b50080ba5dbc63e7a0486e44d242eb10db4b86ad53d75b4f3432c3"
+        }
+      ],
+      "publicMemories": 0,
+      "syntheticOnly": true
+    },
+    {
+      "checkedAt": "2026-12-22T22:47:44.406Z",
+      "environment": "staging",
+      "fingerprint": "b7cebcd056001acbfce9dc26727ac687586d3a99f5cf3b971afbfae0d9a4c2a3",
+      "rows": 1,
+      "status": "withdrawn",
+      "objects": [
+        {
+          "bytes": 36,
+          "sha256": "350ad552e3b50080ba5dbc63e7a0486e44d242eb10db4b86ad53d75b4f3432c3"
+        }
+      ],
+      "publicMemories": 0,
+      "syntheticOnly": true
+    },
+    {
+      "checkedAt": "2026-12-22T22:48:46.729Z",
+      "environment": "staging",
+      "fingerprint": "8168e1b068e2a55b5167cf7d5a6557c46bfa4b1e980b355f1ee4bca8bc984773",
+      "rows": 1,
+      "status": "withdrawn",
+      "objects": [
+        {
+          "bytes": 36,
+          "sha256": "350ad552e3b50080ba5dbc63e7a0486e44d242eb10db4b86ad53d75b4f3432c3"
+        }
+      ],
+      "publicMemories": 0,
+      "syntheticOnly": true
+    },
+    {
+      "checkedAt": "2026-12-22T22:49:34.437Z",
+      "environment": "staging",
+      "fingerprint": "b7cebcd056001acbfce9dc26727ac687586d3a99f5cf3b971afbfae0d9a4c2a3",
+      "rows": 1,
+      "status": "withdrawn",
+      "objects": [
+        {
+          "bytes": 36,
+          "sha256": "350ad552e3b50080ba5dbc63e7a0486e44d242eb10db4b86ad53d75b4f3432c3"
+        }
+      ],
+      "publicMemories": 0,
+      "syntheticOnly": true
+    },
+    {
+      "checkedAt": "2026-12-22T23:01:04.603Z",
+      "environment": "staging",
+      "fingerprint": "6ca7267e01f9dc7111fcd969c8fb8f458bc162c4f3f5fc4c11c307d0c2d50aaa",
+      "rows": 1,
+      "status": "withdrawn",
+      "objects": [
+        {
+          "bytes": 36,
+          "sha256": "350ad552e3b50080ba5dbc63e7a0486e44d242eb10db4b86ad53d75b4f3432c3"
+        }
+      ],
+      "publicMemories": 0,
+      "syntheticOnly": true
+    },
+    {
+      "checkedAt": "2026-12-22T23:02:23.443Z",
+      "environment": "staging",
+      "fingerprint": "8168e1b068e2a55b5167cf7d5a6557c46bfa4b1e980b355f1ee4bca8bc984773",
+      "rows": 1,
+      "status": "withdrawn",
+      "objects": [
+        {
+          "bytes": 36,
+          "sha256": "350ad552e3b50080ba5dbc63e7a0486e44d242eb10db4b86ad53d75b4f3432c3"
+        }
+      ],
+      "publicMemories": 0,
+      "syntheticOnly": true
+    },
+    {
+      "checkedAt": "2026-12-22T23:04:03.329Z",
+      "environment": "staging",
+      "fingerprint": "6ca7267e01f9dc7111fcd969c8fb8f458bc162c4f3f5fc4c11c307d0c2d50aaa",
+      "rows": 1,
+      "status": "withdrawn",
+      "objects": [
+        {
+          "bytes": 36,
+          "sha256": "350ad552e3b50080ba5dbc63e7a0486e44d242eb10db4b86ad53d75b4f3432c3"
+        }
+      ],
+      "publicMemories": 0,
+      "syntheticOnly": true
+    }
+  ],
+  "withdrawalPreserved": true,
+  "photoBytesAndChecksumPreserved": true,
+  "publicMemories": 0,
+  "productionDataRestored": false,
+  "migrationGitTree": "897dc6bdda6f735e32a3494f94628f5aab62376e",
+  "schemaNormalizationNote": "Baseline A used raw-EOL schema hashing. Both saved versions have the exact same reviewed migration Git tree; the candidate uses cross-platform text normalization."
+}

@@ -1,0 +1,27 @@
+{
+  "databasePassed": true,
+  "objectsPassed": true,
+  "healthy": true,
+  "database": {
+    "scope": "current-12-table-snapshot",
+    "tables": 12,
+    "rows": 57,
+    "integrity": "ok",
+    "foreignKeys": "ok",
+    "rowEquality": "all snapshot tables",
+    "schema": "matched reviewed migrations",
+    "sha256": "1f44fa911fb36fbfe7000aa70b322b6675797d294fe5e4518e302c357fa6c967"
+  },
+  "objects": {
+    "objects": 2,
+    "bytes": 135,
+    "checksumVerified": 2,
+    "imagesChecked": 1,
+    "preservedDamagedEvidence": 1,
+    "photoReferencesChecked": 1,
+    "failures": [],
+    "complete": true,
+    "scope": "Local bytes compared with the supplied inventory; not a fresh remote bucket census. ETags are not treated as SHA-256. Preserved damaged evidence is byte-verified, never declared a valid image. Private object keys are omitted from this report."
+  },
+  "scope": "Decrypted off-host artifact; new local database and all downloaded objects. No production restore."
+}
