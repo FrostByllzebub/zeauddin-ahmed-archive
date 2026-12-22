@@ -10,8 +10,5 @@ export function releaseResponse(request:Request,response:Response) {
  headers.set('X-Archive-Environment',staging?'staging':'production');
  headers.set('X-Release-Fingerprint',build.fingerprint);
  if(staging){headers.set('X-Robots-Tag','noindex, nofollow, noarchive');headers.set('Cache-Control','private, no-store');}
- const wrapped=new Response(response.body,{status:response.status,statusText:response.statusText,headers});
- if(staging&&headers.get('content-type')?.includes('text/html')&&typeof HTMLRewriter!=='undefined')
-  return new HTMLRewriter().on('body',{element(el){el.prepend('<aside role="note" style="padding:12px;background:#682942;color:#fff;text-align:center">ব্যক্তিগত পরীক্ষামূলক সাইট — শুধু কৃত্রিম পরীক্ষার তথ্য ব্যবহার করুন</aside>',{html:true});}}).transform(wrapped);
- return wrapped;
+ return new Response(response.body,{status:response.status,statusText:response.statusText,headers});
 }

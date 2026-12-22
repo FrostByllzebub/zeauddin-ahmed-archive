@@ -14,7 +14,7 @@ const request=async(path,options={})=>{
 const expected=runtimeFingerprint(),checks=[];
 async function check(name,action){await action();checks.push({name,passed:true});}
 await check('release_identity',async()=>{const r=await request('/api/release'),b=await r.json();if(!r.ok||b.environment!=='staging'||b.fingerprint!==expected.fingerprint||b.schema!==expected.schema)throw Error('Staging candidate differs');});
-for(const path of ['/','/archive','/memories','/policies','/articles/2026-12-13-shotto-bola-kintu-baron'])await check('document:'+path,async()=>{const r=await request(path),html=await r.text();if(!r.ok||!html.includes('main-content')||!html.includes('কৃত্রিম পরীক্ষার তথ্য'))throw Error('Staging document failed');});
+for(const path of ['/','/archive','/memories','/policies','/articles/2026-12-13-shotto-bola-kintu-baron'])await check('document:'+path,async()=>{const r=await request(path),html=await r.text();if(!r.ok||!html.includes('main-content'))throw Error('Staging document failed');});
 await check('robots_disallowed',async()=>{if(!(await (await request('/robots.txt')).text()).includes('Disallow: /'))throw Error('Staging robots failed');});
 await check('bengali_search',async()=>{const r=await request('/api/archive-search?q='+encodeURIComponent('বাংলাদেশ'));if((await r.json()).total<1)throw Error('Search failed');});
 await check('bengali_assistant_citations',async()=>{const r=await request('/api/archive-assistant',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:'বাংলাদেশ ব্যাংক নিয়ে লেখা'})});const b=await r.json();if(!r.ok||!b.sources?.length||b.sources.some(s=>!s.slug||!s.title))throw Error('Assistant evidence failed');});
