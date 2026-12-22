@@ -18,7 +18,9 @@ Public document frequency caches are bounded to 32 documents. No vector service,
 
 ## Answers and passages
 
-Sentence windows favor nearby subject coverage and preserve original punctuation/negation. The assistant only offers complete sentences within bounded public excerpts. Very long sentences without a usable bounded passage can therefore be omitted. Selected passages are checked against the original public article in the frozen regression set.
+Sentence windows favor nearby subject coverage and preserve original punctuation/negation. The assistant only offers complete sentences within bounded public excerpts. Very long sentences without a usable bounded passage can therefore be omitted. Selected passages are checked against the unchanged archive text in the frozen regression set; this is not external publisher verification. Sentence segmentation and context detection are heuristic.
+
+Clearly referential openings and question-like sentences are not offered as standalone answer evidence. Window ranking considers usable evidence before discarding an article, so an unusable first match does not hide a relevant later passage.
 
 The model returns at most two integer `{source, passage}` selections, or an empty list. It cannot submit reader-visible prose. The server verifies known IDs, bounds, no duplicates, Bengali content, subject overlap and safe plain text, then constructs the answer using exact source sentences, title, date and catalog-owned citations. Added assertions, changed numbers/negations, fabricated quotes, unknown references and invalid selections are refused. Empty/invalid selections produce an honestly labelled insufficient-evidence search fallback, without retrying or increasing the free-tier cap.
 
@@ -29,3 +31,5 @@ The UI calls these results “AI নির্বাচিত উদ্ধৃত�
 Keep provider tests small and record actual AI mode separately from search fallback. Review selected quotes for relevance and open citations. Do not place production AI credentials in CI or reset production counters for testing. Tests for quota exhaustion and malformed provider output use synthetic local fixtures.
 
 Benchmark latency is local Node timing, not a production SLA. Report cold initialization separately from warmed queries: extra public ranking signals add initialization work, while prefix-range lookup speeds repeated queries. Physical-device/screen-reader testing and independent Bengali relevance review remain separate from automated checks. See the goal's release report for measured results and deployment evidence.
+
+The completed release and measured tradeoffs are recorded in [the release report](../reports/search-answer-quality/RELEASE.md).

@@ -1,6 +1,6 @@
 # Bengali archive assistant
 
-Owner: website maintainer. Reviewed: 20 December 2026. Provenance verification remains postponed.
+Owner: website maintainer. Reviewed: 22 December 2026. Provenance verification remains postponed.
 
 ## Reader experience
 

@@ -1,0 +1,617 @@
+{
+  "verifiedAt": "2026-12-22T20:09:04.573118+00:00",
+  "scope": "Full matrix before final archive-order correction; GitHub aadb9ec, native b68d2ff",
+  "stats": {
+    "startTime": "2026-12-22T19:59:41.775Z",
+    "duration": 331600.223,
+    "expected": 100,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "checks": [
+    {
+      "journey": "WCAG automated checks /",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 2923
+    },
+    {
+      "journey": "WCAG automated checks /",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 2337
+    },
+    {
+      "journey": "WCAG automated checks /",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 6797
+    },
+    {
+      "journey": "WCAG automated checks /",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 5183
+    },
+    {
+      "journey": "WCAG automated checks /archive",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 1940
+    },
+    {
+      "journey": "WCAG automated checks /archive",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 2268
+    },
+    {
+      "journey": "WCAG automated checks /archive",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 3449
+    },
+    {
+      "journey": "WCAG automated checks /archive",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 3826
+    },
+    {
+      "journey": "WCAG automated checks /articles/2026-12-13-shotto-bola-kintu-baron",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 2780
+    },
+    {
+      "journey": "WCAG automated checks /articles/2026-12-13-shotto-bola-kintu-baron",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 2545
+    },
+    {
+      "journey": "WCAG automated checks /articles/2026-12-13-shotto-bola-kintu-baron",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 3212
+    },
+    {
+      "journey": "WCAG automated checks /articles/2026-12-13-shotto-bola-kintu-baron",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 3962
+    },
+    {
+      "journey": "WCAG automated checks /memories",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 2778
+    },
+    {
+      "journey": "WCAG automated checks /memories",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 2403
+    },
+    {
+      "journey": "WCAG automated checks /memories",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 3280
+    },
+    {
+      "journey": "WCAG automated checks /memories",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 4564
+    },
+    {
+      "journey": "WCAG automated checks /about",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 1833
+    },
+    {
+      "journey": "WCAG automated checks /about",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 1656
+    },
+    {
+      "journey": "WCAG automated checks /about",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 3103
+    },
+    {
+      "journey": "WCAG automated checks /about",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 3246
+    },
+    {
+      "journey": "WCAG automated checks /policies",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 2549
+    },
+    {
+      "journey": "WCAG automated checks /policies",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 2347
+    },
+    {
+      "journey": "WCAG automated checks /policies",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 3208
+    },
+    {
+      "journey": "WCAG automated checks /policies",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 3774
+    },
+    {
+      "journey": "WCAG automated checks /admin",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 1593
+    },
+    {
+      "journey": "WCAG automated checks /admin",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 1639
+    },
+    {
+      "journey": "WCAG automated checks /admin",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 2520
+    },
+    {
+      "journey": "WCAG automated checks /admin",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 3475
+    },
+    {
+      "journey": "night reader controls retain accessible contrast and labels",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 2713
+    },
+    {
+      "journey": "night reader controls retain accessible contrast and labels",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 2569
+    },
+    {
+      "journey": "night reader controls retain accessible contrast and labels",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 3794
+    },
+    {
+      "journey": "night reader controls retain accessible contrast and labels",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 4479
+    },
+    {
+      "journey": "320px reflow and doubled text size retain page content without horizontal scrolling",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 2828
+    },
+    {
+      "journey": "320px reflow and doubled text size retain page content without horizontal scrolling",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 2633
+    },
+    {
+      "journey": "320px reflow and doubled text size retain page content without horizontal scrolling",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 3724
+    },
+    {
+      "journey": "320px reflow and doubled text size retain page content without horizontal scrolling",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 5049
+    },
+    {
+      "journey": "assistant removes incidental matches and offers an honest no-evidence state",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 2648
+    },
+    {
+      "journey": "assistant removes incidental matches and offers an honest no-evidence state",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 1390
+    },
+    {
+      "journey": "assistant removes incidental matches and offers an honest no-evidence state",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 3001
+    },
+    {
+      "journey": "assistant removes incidental matches and offers an honest no-evidence state",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 2252
+    },
+    {
+      "journey": "Bengali assistant opens at bottom right, returns genuine article citations and restores focus",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 2408
+    },
+    {
+      "journey": "Bengali assistant opens at bottom right, returns genuine article citations and restores focus",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 2469
+    },
+    {
+      "journey": "Bengali assistant opens at bottom right, returns genuine article citations and restores focus",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 3625
+    },
+    {
+      "journey": "Bengali assistant opens at bottom right, returns genuine article citations and restores focus",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 4115
+    },
+    {
+      "journey": "assistant handles connection failure and prevents sending contact details",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 946
+    },
+    {
+      "journey": "assistant handles connection failure and prevents sending contact details",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 1102
+    },
+    {
+      "journey": "assistant handles connection failure and prevents sending contact details",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 1680
+    },
+    {
+      "journey": "assistant handles connection failure and prevents sending contact details",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 2016
+    },
+    {
+      "journey": "assistant displays cited AI response safely, remains usable at 320px and hides from print",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 1954
+    },
+    {
+      "journey": "assistant displays cited AI response safely, remains usable at 320px and hides from print",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 1860
+    },
+    {
+      "journey": "assistant displays cited AI response safely, remains usable at 320px and hides from print",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 3221
+    },
+    {
+      "journey": "assistant displays cited AI response safely, remains usable at 320px and hides from print",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 3783
+    },
+    {
+      "journey": "empty form and invalid photo are rejected without submitting data",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 955
+    },
+    {
+      "journey": "empty form and invalid photo are rejected without submitting data",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 1052
+    },
+    {
+      "journey": "empty form and invalid photo are rejected without submitting data",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 1733
+    },
+    {
+      "journey": "empty form and invalid photo are rejected without submitting data",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 2265
+    },
+    {
+      "journey": "real local photo submission, consent, editor publication, private projection and withdrawal",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 6527
+    },
+    {
+      "journey": "real local photo submission, consent, editor publication, private projection and withdrawal",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 6196
+    },
+    {
+      "journey": "real local photo submission, consent, editor publication, private projection and withdrawal",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 12084
+    },
+    {
+      "journey": "real local photo submission, consent, editor publication, private projection and withdrawal",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 16911
+    },
+    {
+      "journey": "anonymous attribution preview hides private identity and remains editable",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 1328
+    },
+    {
+      "journey": "anonymous attribution preview hides private identity and remains editable",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 1361
+    },
+    {
+      "journey": "anonymous attribution preview hides private identity and remains editable",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 2173
+    },
+    {
+      "journey": "anonymous attribution preview hides private identity and remains editable",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 4304
+    },
+    {
+      "journey": "server error retains the story for editing and a successful retry",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 1645
+    },
+    {
+      "journey": "server error retains the story for editing and a successful retry",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 1460
+    },
+    {
+      "journey": "server error retains the story for editing and a successful retry",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 2425
+    },
+    {
+      "journey": "server error retains the story for editing and a successful retry",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 3748
+    },
+    {
+      "journey": "reader preferences and bookmarks persist across reloads and archive filtering",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 3067
+    },
+    {
+      "journey": "reader preferences and bookmarks persist across reloads and archive filtering",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 3027
+    },
+    {
+      "journey": "reader preferences and bookmarks persist across reloads and archive filtering",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 4228
+    },
+    {
+      "journey": "reader preferences and bookmarks persist across reloads and archive filtering",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 7400
+    },
+    {
+      "journey": "skip link, reading progress, continue reading and back-to-top support keyboard use",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 2066
+    },
+    {
+      "journey": "skip link, reading progress, continue reading and back-to-top support keyboard use",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 2103
+    },
+    {
+      "journey": "skip link, reading progress, continue reading and back-to-top support keyboard use",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 2897
+    },
+    {
+      "journey": "skip link, reading progress, continue reading and back-to-top support keyboard use",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 4053
+    },
+    {
+      "journey": "article images load and print layout retains readable content",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 975
+    },
+    {
+      "journey": "article images load and print layout retains readable content",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 971
+    },
+    {
+      "journey": "article images load and print layout retains readable content",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 3224
+    },
+    {
+      "journey": "article images load and print layout retains readable content",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 1653
+    },
+    {
+      "journey": "archive pagination transfers focus to the next article",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 895
+    },
+    {
+      "journey": "archive pagination transfers focus to the next article",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 956
+    },
+    {
+      "journey": "archive pagination transfers focus to the next article",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 1865
+    },
+    {
+      "journey": "archive pagination transfers focus to the next article",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 1842
+    },
+    {
+      "journey": "Bengali search, publication/year/topic filters and shared URLs persist",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 2323
+    },
+    {
+      "journey": "Bengali search, publication/year/topic filters and shared URLs persist",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 2206
+    },
+    {
+      "journey": "Bengali search, publication/year/topic filters and shared URLs persist",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 3726
+    },
+    {
+      "journey": "Bengali search, publication/year/topic filters and shared URLs persist",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 4265
+    },
+    {
+      "journey": "documented Bengali spelling variants return equivalent results",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 1319
+    },
+    {
+      "journey": "documented Bengali spelling variants return equivalent results",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 1378
+    },
+    {
+      "journey": "documented Bengali spelling variants return equivalent results",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 1875
+    },
+    {
+      "journey": "documented Bengali spelling variants return equivalent results",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 2517
+    },
+    {
+      "journey": "empty results remain accessible and can be cleared",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 1030
+    },
+    {
+      "journey": "empty results remain accessible and can be cleared",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 1087
+    },
+    {
+      "journey": "empty results remain accessible and can be cleared",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 1734
+    },
+    {
+      "journey": "empty results remain accessible and can be cleared",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 2565
+    },
+    {
+      "journey": "search falls back to versioned shards when search API fails",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 1016
+    },
+    {
+      "journey": "search falls back to versioned shards when search API fails",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 1100
+    },
+    {
+      "journey": "search falls back to versioned shards when search API fails",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 1561
+    },
+    {
+      "journey": "search falls back to versioned shards when search API fails",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 2304
+    }
+  ],
+  "productionMutations": 0,
+  "providerCredentials": "none; synthetic local fixtures",
+  "storage": "isolated local D1/R2 discarded after test run"
+}
