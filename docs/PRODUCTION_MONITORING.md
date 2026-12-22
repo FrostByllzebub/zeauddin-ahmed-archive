@@ -1,6 +1,6 @@
 # Production monitoring and incident response
 
-Owner: website maintainer. Reviewed: 20 December 2026. Provenance verification remains postponed.
+Owner: website maintainer. Reviewed: 22 December 2026. Provenance verification remains postponed.
 
 ## Checks and timing
 
@@ -10,7 +10,7 @@ The script checks the homepage, archive, representative article and its cover, s
 
 `GET /api/health` performs `SELECT 1` and a one-object R2 metadata listing, checks essential memory-service configuration and returns only a boolean, fixed service name and timestamp. It never exports rows or object names and is not a photo decode/recovery test. Its response is no-store; non-GET methods are refused. Do not add a production test submission to this endpoint.
 
-The same job checks the enabled backup workflow, latest completed main-branch capture within 36 hours, recovery conclusion and matching unexpired encrypted artifact metadata. A retained archive does not mean recovery passed. The known damaged 67-byte PNG continues to produce `backup_recovery_failed`; do not suppress that failure or delete preserved bytes.
+The same job checks the enabled backup workflow, latest completed main-branch capture within 36 hours, recovery conclusion and matching unexpired encrypted artifact metadata. A retained archive does not mean recovery passed. The withdrawn QA PNG incident was resolved through unchanged-pixel container recovery and separately preserved damaged evidence; fresh backup run 51174442833 passed. See the [incident ledger](../reports/private-photo-recovery/GOAL.md). The monitor still fails for any new recovery failure; no check or alert threshold was suppressed.
 
 Run manually with `node scripts/monitor-production.mjs`. The fixed target is `https://zeauddinahmed.com`; it cannot be changed using SITE_URL. Optional GH_TOKEN is sent only to the fixed GitHub repository API, never the website. Reports at ignored `output/monitoring/report.json` contain only fixed check IDs, booleans, timestamps and timings. Seven-day GitHub artifacts preserve those sanitized reports. HTTP bodies, private records and tokens are not retained. A failed check exits nonzero; do not mark failed backup recovery green to quiet monitoring.
 
@@ -29,7 +29,7 @@ Check both GitHub workflow state and cloud task enabled state. GitHub failures c
 1. Open [monitor runs](https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/workflows/production-monitor.yml). Record the failing check IDs, time and run link. Dispatch another read-only run to distinguish a transient fault from a continuing incident. Check GitHub and hosting-provider status if access itself fails.
 2. For uptime/search/image/redirect failure, compare the last successful deployment and catalog revision. Check the exact failed URL privately; do not paste submission contents or raw logs into issues or email. TLS warning requires reviewing the Cloudflare/custom-domain certificate configuration; never bypass validation.
 3. For `storage_health` or `memory_submission`, inspect fixed-category Worker events and provider D1/R2 availability/configuration. Public health cannot detect every write failure. Reproduce submissions only in the isolated browser-test fixture, never using production contacts or private photos.
-4. For backup failure, use [automated backup operations](AUTOMATED_BACKUPS.md): check retained encrypted artifact and sanitized recovery outcome, retry with workflow_dispatch when appropriate. An old corrupt original remains a separate owner recovery item. Never restore over production as a diagnostic.
+4. For backup failure, use [automated backup operations](AUTOMATED_BACKUPS.md): check retained encrypted artifact and sanitized recovery outcome, retry with workflow_dispatch when appropriate. Preserve corrupt bytes separately; do not treat checksum equality as proof of image validity. Never restore over production as a diagnostic.
 5. For a release regression, select the prior known-good saved version in immutable release evidence. Confirm schema compatibility, then redeploy that exact version through Sites while preserving audience, storage bindings and secrets. A code rollback does not undo data writes. No automatic production rollback is configured.
 6. After mitigation, dispatch the monitor, run the relevant browser tests and live smoke check, then confirm a recovery notification. Record cause, impact, mitigation, follow-up owner and timestamps in a sanitized incident document. Keep private evidence outside Git.
 

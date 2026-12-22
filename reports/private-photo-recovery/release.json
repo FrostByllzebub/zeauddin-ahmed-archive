@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "completedDate": "2026-12-22",
+  "scope": "Withdrawn synthetic QA attachment, not a contributor photograph",
+  "provenanceVerification": "postponed",
+  "catalog": {
+    "articles": 503,
+    "unchanged": true,
+    "revision": "4761eabf1fbb2a2bf2ee57c66eb6f63eb8b1a700bc7b8c4de8e7eba576698d5b"
+  },
+  "website": {
+    "url": "https://zeauddinahmed.com",
+    "version": 322,
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_915403a46fc48191a0adf4864f038f8f",
+    "runtimeSourceCommit": "3ae603b3215546f7c7b87e2bb9893b232fa66122",
+    "deploymentId": "appgdep_6b2aeb282044819194cc6416b2469d50",
+    "deploymentStatus": "succeeded",
+    "environmentRevision": 3,
+    "audienceBindingsAndSecretsPreserved": true,
+    "archiveSHA256": "13ffa6593fffb560d9ba933d5aec83d52ec3a68831983666630bf014a18b4193"
+  },
+  "github": {
+    "repository": "FrostByllzebub/zeauddin-ahmed-archive",
+    "codeCommit": "424422ecd6b319b7f6c1091b0799c9aada4d4c14",
+    "codeCI": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51173804502",
+    "codeCIStatus": "success",
+    "nodeTests": 137,
+    "browserChecks": 104,
+    "finalEvidenceChanges": "Documentation only; runtime code remains the exact tested code commit."
+  },
+  "preservation": {
+    "originalBytes": 67,
+    "recoveredBytes": 68,
+    "compressedPixelsUnchanged": true,
+    "decodedRGBA": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "dimensions": [
+      1,
+      1
+    ],
+    "originalSHA256": "2142f54f2bd88700b1fdf7eb233fb97568eaba7a4e1d5faa03a8993eaa320b5a",
+    "recoveredSHA256": "5e3d382db4dd83d59aa5742793ad6b7903409e865c83bcbc54835049f043bc15",
+    "damagedEvidenceRetained": "Restricted local storage, owner-only Reference Library, private R2 and encrypted captures",
+    "referenceLibraryFolder": "https://drive.google.com/drive/folders/1TrE-S_vskTcX-QOCeTifE_XwBco-trZI",
+    "driveOwnerOnlyPermissionsVerified": true,
+    "driveOriginalSHA256Verified": true,
+    "drivePostRepairArtifactSHA256Verified": true,
+    "historicalFailedCapturesUnchanged": true
+  },
+  "dataSafety": {
+    "changedSubmissionFields": [
+      "photo_bytes"
+    ],
+    "withdrawn": true,
+    "storyConsentContactsUnchanged": true,
+    "recoveryEventsAdded": 1,
+    "publicMemories": 0,
+    "anonymousPrivateAccessChecksPassed": 5,
+    "productionDatabaseRestore": false,
+    "deletedObjects": 0
+  },
+  "backup": {
+    "preRepairRun": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51171601514",
+    "preRepairResult": "Database passed; original PNG correctly failed strict decoding; encrypted artifact preserved.",
+    "postRepairRun": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51174442833",
+    "postRepairStatus": "success",
+    "retainedOwnerKeyLocalRecovery": "passed",
+    "tables": 12,
+    "rows": 57,
+    "objects": 2,
+    "checksumVerified": 2,
+    "imagesChecked": 1,
+    "preservedDamagedEvidence": 1,
+    "photoReferencesChecked": 1,
+    "postRepairArtifactSHA256": "326abd074fb07abd122a19b364ef2b8eff36711fd325058a320eb3ffa52f037b"
+  },
+  "monitoring": {
+    "run": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51174775120",
+    "status": "success",
+    "checks": 13,
+    "failures": [],
+    "checksOrThresholdsSuppressed": false
+  },
+  "remainingIncidentTasks": []
+}
