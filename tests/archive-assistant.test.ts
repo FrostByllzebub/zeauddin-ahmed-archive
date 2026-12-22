@@ -12,7 +12,7 @@ function fixture(t:any){
   t.after(()=>sql.close());return {env,sql};
 }
 function request(question='ব্যাংকিং নিয়ে লেখা খুঁজুন',ip='192.0.2.1'){return new Request('https://zeauddinahmed.com/api/archive-assistant',{method:'POST',headers:{Origin:'https://zeauddinahmed.com','Content-Type':'application/json','CF-Connecting-IP':ip},body:JSON.stringify({question})});}
-const success=async()=>Response.json({choices:[{message:{content:JSON.stringify({answer:'প্রকাশিত লেখায় লেখক ব্যাংকিং খাতের বিভিন্ন বিষয় আলোচনা করেছেন। [1]'})}}]});
+const success=async()=>Response.json({choices:[{message:{content:JSON.stringify({selections:[{source:1,passage:1}]})}}]});
 
 test('retrieval handles natural Bengali questions, years and synonyms; citations are only eligible catalog entries',()=>{
   for(const q of ['ব্যাংকিং নিয়ে কী লিখেছেন?','inflation','টাঁকশাল','টাকশাল','২০২৩ ব্যাংকিং','মুক্তিযুদ্ধ নিয়ে লেখা খুঁজুন']){
@@ -52,7 +52,7 @@ test('per-network hourly/day limits, UTC reset and failed providers never bypass
   await handleArchiveAssistant(request(),env,provider,now+86400000);assert.equal(calls,7);
   const failed=await (await handleArchiveAssistant(request('ব্যাংকিং','192.0.2.42'),env,async()=>new Response('private error',{status:429}),now)).json() as any;assert.equal(failed.reason,'unavailable');assert.equal(failed.mode,'search');
   assert(sql.prepare("SELECT count FROM memory_rate_limits WHERE key=?").get('assistant:ai:'+Math.floor(now/86400000)));
-  const bad=await (await handleArchiveAssistant(request('ব্যাংকিং','192.0.2.43'),env,async()=>Response.json({choices:[{message:{content:'{"answer":"ভুল সূত্র [99]"}'}}]}),now)).json() as any;assert.equal(bad.mode,'search');assert.equal(bad.reason,'invalid_answer');
+  const bad=await (await handleArchiveAssistant(request('ব্যাংকিং','192.0.2.43'),env,async()=>Response.json({choices:[{message:{content:'{"answer":"ভুল সূত্র [99]"}'}}]}),now)).json() as any;assert.equal(bad.mode,'search');assert.equal(bad.reason,'insufficient_evidence');
   for(let i=0;i<25;i++)await handleArchiveAssistant(request('ব্যাংকিং','192.0.2.44'),env,provider,now+Math.floor(i/5)*3600000);
   assert.equal(calls,27,'A network receives at most 20 AI answers in the same UTC day, even across hours');
 });

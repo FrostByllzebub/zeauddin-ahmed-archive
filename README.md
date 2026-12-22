@@ -186,3 +186,5 @@ Recovered exact publication days are applied through `lib/recovered-publication-
 For the Capitol Hill column, the owner confirmed 16 January 2021 online and 17 January in print. The guarded date overlay stores `printedPublishedAt` separately while showing only the online day; its January 17 URL and supplied manuscript heading remain stable. Original publisher evidence and owner confirmation are recorded in `archived-publisher-verification-084.json`.
 
 New articles are appended to the quality ledger with `addedAfterBaseline` and an intake evidence checkpoint. The immutable December 2026 baseline is retained; progress reports distinguish its retained records from later additions and total ledger records. The intake duplicate gate reads both quoted and unquoted catalog keys, independent of record spacing.
+
+Search relevance and AI evidence selection are documented in [the quality runbook](docs/SEARCH_QUALITY.md), with a versioned 64-case benchmark (`npm run evaluate:search`). Provenance verification remains postponed.

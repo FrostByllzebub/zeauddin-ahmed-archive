@@ -1,3 +1,6 @@
+import {passageSentences} from './search-excerpt';
+import {assistantQuery} from './assistant-query';
+import {searchTokens} from './search-normalization';
 export const assistantLimits = Object.freeze({question:240,bodyBytes:1536,inputBytes:12000,outputTokens:384,dailyAI:50,hourlyClient:5,dailyClient:20,timeoutMs:20000});
 export const assistantModel='@cf/google/gemma-4-26b-a4b-it';
 export type AssistantSource={id:number;slug:string;title:string;publication:string;date:string;excerpt:string};
@@ -7,13 +10,20 @@ export function isAssistantReply(value:unknown):value is AssistantReply{
   if(!value||typeof value!=='object')return false;const r=value as AssistantReply;
   return ['ai','search'].includes(r.mode)&&typeof r.answer==='string'&&r.answer.length<=1600&&typeof r.searchUrl==='string'&&r.searchUrl.startsWith('/archive?')&&Array.isArray(r.sources)&&r.sources.length<=3&&r.sources.every(s=>s&&typeof s==='object'&&Number.isInteger(s.id)&&s.id>=1&&s.id<=3&&/^[a-z0-9-]{1,180}$/.test(s.slug)&&['title','publication','date','excerpt'].every(k=>typeof s[k as keyof AssistantSource]==='string'));
 }
-export function containsContact(value:string){return /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i.test(value)||/[+০-৯\d][০-৯\d\s()-]{7,}[০-৯\d]/.test(value);}
-export function validatedAnswer(value:unknown,sources:AssistantSource[]):string|null{
+export function containsContact(value:string){return /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i.test(value)||/[+০-৯\d][০-৯\d\s()-]{7,}[০-৯\d]/.test(value.replace(/(?:[১২][০-৯]{3}|[12]\d{3})\s*[-–]\s*(?:[১২][০-৯]{3}|[12]\d{3})/g,''));}
+export function evidenceOptions(source:AssistantSource){return passageSentences(source.excerpt).filter(text=>!containsContact(text));}
+export function validatedAnswer(value:unknown,sources:AssistantSource[],question=''):string|null{
   if(!value||typeof value!=='object')return null;
-  const answer=(value as {answer?:unknown}).answer;
-  if(typeof answer!=='string'||answer.length<15||answer.length>1600||!/[\u0980-\u09ff]/.test(answer)||/[<>]|https?:|www\.|\]\(/i.test(answer)||containsContact(answer))return null;
-  const refs=[...answer.matchAll(/\[(\d+)\]/g)].map(m=>Number(m[1]));
-  if(!refs.length||refs.some(id=>!sources.some(s=>s.id===id)))return null;
-  // Only catalog-generated links are ever rendered; model text remains plain text.
-  return answer.trim();
+  const selections=(value as {selections?:unknown}).selections;
+  if(Object.keys(value).some(k=>k!=='selections')||!Array.isArray(selections)||selections.length<1||selections.length>2)return null;
+  const seen=new Set<string>(),parts:string[]=[],terms=assistantQuery(question).terms;
+  for(const selected of selections){
+    if(!selected||typeof selected!=='object'||Object.keys(selected).some(k=>!['source','passage'].includes(k))||!Number.isInteger(selected.source)||!Number.isInteger(selected.passage))return null;
+    const source=sources.find(s=>s.id===selected.source);if(!source)return null;
+    const quote=evidenceOptions(source)[selected.passage-1],key=selected.source+':'+selected.passage;
+    if(!quote||seen.has(key)||!/[\u0980-\u09ff]/.test(quote)||/[<>]|https?:|www\.|\]\(/i.test(quote))return null;
+    if(terms.length&&!terms.some(q=>searchTokens(quote).some(w=>w.startsWith(q))))return null;
+    seen.add(key);parts.push(`‘${source.title}’ (${source.date})-এ লেখা আছে: “${quote}” [${source.id}]`);
+  }
+  const answer=parts.join('\n\n');return answer.length<=1600?answer:null;
 }

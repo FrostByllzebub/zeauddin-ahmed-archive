@@ -26,7 +26,8 @@
     "check:repository": "node scripts/check-repository.mjs",
     "audit:dependencies": "npm audit --package-lock-only --audit-level=high",
     "verify:backup": "node scripts/verify-private-backup.mjs",
-    "verify:objects": "node scripts/verify-private-objects.mjs"
+    "verify:objects": "node scripts/verify-private-objects.mjs",
+    "evaluate:search": "node --import ./scripts/register-typescript.mjs scripts/evaluate-search-quality.ts --check"
   },
   "dependencies": {
     "@base-ui/react": "^1.7.0",

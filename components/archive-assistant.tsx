@@ -40,11 +40,11 @@ export default function ArchiveAssistant(){
       <div className="assistant-panel">
         <header className="assistant-header"><div><h2 id="assistant-title">লেখা সহায়ক</h2><p>প্রশ্ন থেকে প্রকাশিত লেখায়</p></div><button type="button" className="assistant-close" aria-label="সহায়ক বন্ধ করুন" onClick={()=>setOpen(false)}>×</button></header>
         <div ref={conversation} className="assistant-conversation" tabIndex={0} aria-label="কথোপকথন">
-          <p id="assistant-description" className="assistant-intro">আমি প্রকাশিত লেখা খুঁজতে সাহায্য করি। AI উত্তর ভুল হতে পারে—লিংক থেকে মূল লেখা মিলিয়ে নিন। এটি লেখকের হয়ে কথা বলে না।</p>
+          <p id="assistant-description" className="assistant-intro">আমি প্রকাশিত লেখা খুঁজতে সাহায্য করি। AI মূল লেখা থেকে প্রাসঙ্গিক উদ্ধৃতি বেছে দেয়—লিংক থেকে পুরো প্রসঙ্গ মিলিয়ে নিন। এটি লেখকের হয়ে কথা বলে না।</p>
           {!turns.length&&<div className="assistant-welcome"><h3>কোন বিষয়ে পড়তে চান?</h3><p>বিষয়টি লিখুন, অথবা একটি প্রশ্ন বেছে নিন।</p><div className="assistant-suggestions">{assistantSuggestions.map(q=><button type="button" key={q} disabled={busy} onClick={()=>void ask(q)}>{q}</button>)}</div></div>}
           {turns.map((turn,index)=><section ref={index===turns.length-1?result:undefined} className="assistant-turn" key={index} aria-label={`প্রশ্ন ${index+1}`}>
             <p className="assistant-question">{turn.question}</p>
-            <div className="assistant-answer"><p className="assistant-mode">{turn.reply.mode==='ai'?'AI সংক্ষিপ্ত উত্তর':'আর্কাইভ অনুসন্ধান'}</p><p>{turn.reply.answer}</p>
+            <div className="assistant-answer"><p className="assistant-mode">{turn.reply.mode==='ai'?'AI নির্বাচিত উদ্ধৃতি':'আর্কাইভ অনুসন্ধান'}</p><p>{turn.reply.answer}</p>
               {!!turn.reply.sources.length&&<ol className="assistant-sources" aria-label="উত্তরের সূত্র">{turn.reply.sources.map(s=><li key={s.slug}>
                 <a href={'/articles/'+s.slug}><span>[{s.id}]</span> {s.title}</a><small>{s.publication} · {s.date}</small><p>“{s.excerpt}”</p>
               </li>)}</ol>}

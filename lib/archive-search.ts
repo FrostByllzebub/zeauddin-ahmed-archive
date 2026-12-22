@@ -1,6 +1,6 @@
 import { searchTokens,normalizeSearchText } from './search-normalization';
 
-export type SearchRecord = { slug: string; title: string; publication: string; publishedAt: string; publishedDateLabel: string; excerpt: string };
+export type SearchRecord = { slug: string; title: string; publication: string; publishedAt: string; publishedDateLabel: string; excerpt: string; signals?:string };
 export type SearchShard = { records: SearchRecord[]; postings: Record<string, number[]> };
 
 export async function fetchArchiveJson<T>(url:string,options:RequestInit={},timeoutMs=20000):Promise<T>{
@@ -14,14 +14,17 @@ export async function fetchArchiveJson<T>(url:string,options:RequestInit={},time
  }finally{clearTimeout(timer);options.signal?.removeEventListener('abort',abort);}
 }
 
+const publicRecordSignals=new WeakMap<SearchRecord,{title:string;titleTokens:string[];signals:string[];excerpt:string}>();
 export function scoreArchiveRecord(record:SearchRecord,query:string){
  const normalized=normalizeSearchText(query),tokens=[...new Set(searchTokens(query))];
  if(!tokens.length)return 0;
- const title=normalizeSearchText(record.title),titleTokens=searchTokens(record.title);
+ let cached=publicRecordSignals.get(record);if(!cached){cached={title:normalizeSearchText(record.title),titleTokens:searchTokens(record.title),signals:searchTokens(record.signals??''),excerpt:normalizeSearchText(record.excerpt)};publicRecordSignals.set(record,cached);}
+ const {title,titleTokens,signals,excerpt}=cached;
  const matched=tokens.filter(q=>titleTokens.some(t=>t.startsWith(q))).length;
  return (title===normalized?1000:0)+(title.includes(normalized)?400:0)
   +(matched===tokens.length?100:0)+matched*40
-  +(normalizeSearchText(record.excerpt).includes(normalized)?8:0);
+  +(excerpt.includes(normalized)?8:0)
+  +tokens.filter(q=>signals.some(t=>t.startsWith(q))).length*12;
 }
 
 export function readArchiveQuery(params: URLSearchParams, records: ReadonlyArray<{ publication: string; publishedAt: string }>) {
@@ -39,12 +42,17 @@ export function archiveUrl(query: string, publication = '', year = '') {
   return params.size ? '/archive?' + params.toString() : '/archive';
 }
 
+const publicVocabulary=new WeakMap<SearchShard,string[]>();
 export function matchingRecordIndexes(shard: SearchShard, query: string) {
   const tokens = [...new Set(searchTokens(query))];
   if (!tokens.length) return [];
-  const sets = tokens.map(token => new Set(Object.entries(shard.postings)
-    .filter(([term]) => term.startsWith(token)).flatMap(([, posting]) => posting)));
-  return [...sets[0]].filter(index => sets.every(set => set.has(index)));
+  let vocabulary=publicVocabulary.get(shard);if(!vocabulary){vocabulary=Object.keys(shard.postings).sort();publicVocabulary.set(shard,vocabulary);}
+  const sets=tokens.map(token=>{
+    let low=0,high=vocabulary!.length;while(low<high){const mid=(low+high)>>>1;if(vocabulary![mid]<token)low=mid+1;else high=mid;}
+    const found=new Set<number>();for(let i=low;i<vocabulary!.length&&vocabulary![i].startsWith(token);i++)for(const id of shard.postings[vocabulary![i]])found.add(id);
+    return found;
+  }).sort((a,b)=>a.size-b.size);
+  return [...sets[0]].filter(index=>sets.every(set=>set.has(index))).sort((a,b)=>a-b);
 }
 
 export function filterSearchRecords(records: SearchRecord[], publication = '', year = '') {

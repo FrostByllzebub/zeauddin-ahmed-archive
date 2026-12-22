@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { articles } from '../lib/articles';
 import { legacyArticleSlugs } from '../lib/articleRedirects';
 import { searchTokens } from '../lib/search-normalization';
+import { signalsFromTokens } from '../lib/search-signals';
 import { siteOrigin, sitePages } from '../lib/site-pages';
 import type { SearchShard } from '../lib/archive-search';
 import { imageDimensions } from './image-dimensions';
@@ -22,9 +23,10 @@ export function publicationArtifacts() {
     const shard = shards.get(year) ?? { records: [], postings: Object.create(null) as Record<string, number[]> };
     const index = shard.records.length;
     const body = article.body.flatMap(section => [section.heading ?? '', ...section.paragraphs]).join(' ');
+    const tokens=searchTokens(body);
     shard.records.push({ slug: article.slug, title: article.title, publication: article.publication, publishedAt: article.publishedAt,
-      publishedDateLabel: article.publishedDateLabel, excerpt: body.replace(/\s+/g, ' ').trim().slice(0, 260) });
-    for (const term of new Set(searchTokens([article.title, article.author, article.publication, body].join(' ')))) {
+      publishedDateLabel: article.publishedDateLabel, excerpt: body.replace(/\s+/g, ' ').trim().slice(0, 260), signals:signalsFromTokens(tokens) });
+    for (const term of new Set([...searchTokens([article.title, article.author, article.publication].join(' ')),...tokens])) {
       (shard.postings[term] ??= []).push(index);
     }
     shards.set(year, shard);

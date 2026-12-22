@@ -1,6 +1,7 @@
 import {articles} from '../lib/articles';
 import {searchTokens} from '../lib/search-normalization';
 import {matchingRecordIndexes,scoreArchiveRecord,type SearchShard} from '../lib/archive-search';
+import {signalsFromTokens} from '../lib/search-signals';
 
 // Immutable public catalog, indexed once per Worker isolate. No queries,
 // identities, reader preferences or private submissions are persisted here.
@@ -9,9 +10,9 @@ export function publicIndex(){
  if(cached)return cached;
  const shard:SearchShard={records:[],postings:Object.create(null)};
  for(const a of articles){
-  const index=shard.records.length,body=a.body.flatMap(s=>[s.heading??'',...s.paragraphs]).join(' ');
-  shard.records.push({slug:a.slug,title:a.title,publication:a.publication,publishedAt:a.publishedAt,publishedDateLabel:a.publishedDateLabel,excerpt:body.replace(/\s+/g,' ').trim().slice(0,260)});
-  for(const token of new Set(searchTokens([a.title,a.author,a.publication,body].join(' '))))(shard.postings[token]??=[]).push(index);
+  const index=shard.records.length,body=a.body.flatMap(s=>[s.heading??'',...s.paragraphs]).join(' '),tokens=searchTokens(body);
+  shard.records.push({slug:a.slug,title:a.title,publication:a.publication,publishedAt:a.publishedAt,publishedDateLabel:a.publishedDateLabel,excerpt:body.replace(/\s+/g,' ').trim().slice(0,260),signals:signalsFromTokens(tokens)});
+  for(const token of new Set([...searchTokens([a.title,a.author,a.publication].join(' ')),...tokens]))(shard.postings[token]??=[]).push(index);
  }
  cached=shard;return shard;
 }
