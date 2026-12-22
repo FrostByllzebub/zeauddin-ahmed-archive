@@ -1,5 +1,6 @@
 import { sanitizePhoto } from "./photo-sanitizer";
 import { recoverQA } from "./qa-photo-recovery";
+import {isStaging} from './release-policy';
 import {
   publicMemory,
   normalizePhone,
@@ -25,6 +26,7 @@ const origins = new Set([
 export function allowed(request: Request) {
   const u = new URL(request.url),
     o = request.headers.get("origin");
+  if (isStaging(request)) return o === u.origin;
   return !!o && (origins.has(o) || o === u.origin);
 }
 export function response(request: Request, data: unknown, status = 200) {

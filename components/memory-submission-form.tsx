@@ -151,7 +151,7 @@ export function MemorySubmissionForm() {
   }
   function saveReceipt() {
     if (!receipt) return;
-    const body = `স্মৃতির খাতা — জমার রসিদ\nজমার নম্বর: ${receipt.id}\nগোপন কোড: ${receipt.code}\nঅবস্থা / সংশোধন / প্রত্যাহার: https://zeauddinahmed.com/memories#manage-memory\nএই কোড গোপন রাখুন। কোডধারী ব্যক্তি গল্প প্রত্যাহার করতে পারবেন।`;
+    const body = `স্মৃতির খাতা — জমার রসিদ\nজমার নম্বর: ${receipt.id}\nগোপন কোড: ${receipt.code}\nঅবস্থা / সংশোধন / প্রত্যাহার: ${window.location.origin}/memories#manage-memory\nএই কোড গোপন রাখুন। কোডধারী ব্যক্তি গল্প প্রত্যাহার করতে পারবেন।`;
     const url = URL.createObjectURL(
       new Blob([body], { type: "text/plain;charset=utf-8" }),
     );

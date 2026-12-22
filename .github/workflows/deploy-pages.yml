@@ -37,6 +37,15 @@ jobs:
       - name: Exercise isolated browser journeys and accessibility
         id: browser
         run: npm run test:browser
+      - name: Record exact-code release checks
+        run: node scripts/write-ci-release.mjs
+      - name: Retain verified candidate identity
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-candidate-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/release/ci-attestation.json
+          retention-days: 30
+          if-no-files-found: error
       - name: Retain synthetic browser reports and failure traces
         if: always() && steps.browser.outcome != 'skipped' && steps.browser.outcome != ''
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

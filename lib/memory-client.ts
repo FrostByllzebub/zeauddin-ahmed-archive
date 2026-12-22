@@ -1,9 +1,5 @@
-export const memoryApi = () =>
-  process.env.NEXT_PUBLIC_MEMORY_API_URL ||
-  (typeof window !== "undefined" &&
-  ["localhost", "127.0.0.1"].includes(window.location.hostname)
-    ? ""
-    : "https://zeauddinahmed.com");
+// Never send staging submissions, editor actions or photos to production.
+export const memoryApi = () => "";
 export const memoryStatus: Record<string, string> = {
   pending: "অপেক্ষমাণ",
   reviewed: "পর্যালোচিত",

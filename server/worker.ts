@@ -1,4 +1,5 @@
 import { searchExcerpts } from "./search-excerpts";
+import {isStaging,releaseInfo,releaseResponse} from './release-policy';
 import { handleArchiveSearch } from "./archive-search";
 import { handleVitals } from "./vitals";
 import { handleBackup } from "./backup";
@@ -12,8 +13,10 @@ import { observeRequest, healthResponse } from "./monitoring";
 import { handleArchiveAssistant, type AssistantEnv } from "./archive-assistant";
 export default {
   async fetch(request: Request, env: AssistantEnv, ctx: ExecutionContext) {
-    const secure=(value:Response)=>secureResponse(request,value,env.CSP_REPORT_ONLY === "1");
+    const secure=(value:Response)=>releaseResponse(request,secureResponse(request,value,env.CSP_REPORT_ONLY === "1"));
     return secure(await observeRequest(request, async () => {
+    if(new URL(request.url).pathname === '/api/release') return new Response(JSON.stringify(releaseInfo(request)),{status:request.method==='GET'?200:405,headers:{'Content-Type':'application/json','Cache-Control':'no-store'}});
+    if(isStaging(request)&&new URL(request.url).pathname==='/robots.txt')return new Response('User-agent: *\nDisallow: /\n',{headers:{'Content-Type':'text/plain'}});
     if(new URL(request.url).pathname === "/api/health") return healthResponse(request,env);
     if(new URL(request.url).pathname === "/api/archive-assistant") return handleArchiveAssistant(request,env);
     if(new URL(request.url).pathname === "/api/archive-search") return secure(handleArchiveSearch(request));
