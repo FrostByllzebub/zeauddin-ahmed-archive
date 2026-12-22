@@ -25,5 +25,6 @@ test('release fingerprint is reproducible; payload mutation is detected',t=>{
  assert.deepEqual(runtimeFingerprint(),runtimeFingerprint());
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'zea-release-test-'));t.after(()=>{assert(path.dirname(root)===os.tmpdir()&&path.basename(root).startsWith('zea-release-test-'));fs.rmSync(root,{recursive:true,force:true});});
  fs.writeFileSync(path.join(root,'worker.js'),'candidate');const a=payloadFingerprint(root);fs.writeFileSync(path.join(root,'worker.js'),'changed');assert.notEqual(payloadFingerprint(root).sha256,a.sha256);
- const text=path.join(root,'source.ts');fs.writeFileSync(text,'same\r\nsource\r\n');const crlf=sourceDigest(text);fs.writeFileSync(text,'same\nsource\n');assert.equal(sourceDigest(text),crlf);
+ for(const name of ['source.ts','CNAME','LICENSE','vendor.LICENSE']){const text=path.join(root,name);fs.writeFileSync(text,'same\r\nsource\r\n');const crlf=sourceDigest(text);fs.writeFileSync(text,'same\nsource\n');assert.equal(sourceDigest(text),crlf,name);}
+ const binary=path.join(root,'evidence.png');fs.writeFileSync(binary,new Uint8Array([0,13,10,255]));const raw=sourceDigest(binary);fs.writeFileSync(binary,new Uint8Array([0,10,255]));assert.notEqual(sourceDigest(binary),raw,'Binary evidence remains byte-exact');
 });

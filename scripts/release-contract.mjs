@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 const digest=bytes=>createHash('sha256').update(bytes).digest('hex');
 // Git checkouts on Windows may use CRLF; source identity must agree with Linux CI.
 export const sourceDigest=(file)=>{
- const bytes=fs.readFileSync(file),text=/\.(?:[cm]?[jt]sx?|json|css|svg|xml|txt|md|sql|toml|ya?ml|py|ps1|sh|html)$/.test(file)||path.basename(file).startsWith('_');
+ const bytes=fs.readFileSync(file),name=path.basename(file),text=/\.(?:[cm]?[jt]sx?|json|css|svg|xml|txt|md|sql|toml|ya?ml|py|ps1|sh|html)$/.test(file)||name.startsWith('_')||name==='CNAME'||name==='LICENSE'||name.endsWith('.LICENSE');
  return digest(text?bytes.toString('utf8').replace(/\r\n/g,'\n'):bytes);
 };
 const walk=(directory,prefix='')=>fs.readdirSync(directory,{withFileTypes:true}).sort((a,b)=>a.name.localeCompare(b.name,'en')).flatMap(entry=>{
