@@ -19,6 +19,7 @@ const allPublicationsLabel = "সব প্রকাশনা";
 const allYearsLabel = "সব বছর";
 const bengaliDigits = "০১২৩৪৫৬৭৮৯";
 const metadataBySlug = new Map<string,(typeof archiveMetadata)[number]>(archiveMetadata.map(article=>[article.slug,article]));
+const metadataOrder = new Map<string,number>(archiveMetadata.map((article,index)=>[article.slug,index]));
 function displayYear(year: string) {
   return year.replace(/\d/g, (digit) => bengaliDigits[Number(digit)]);
 }
@@ -81,7 +82,9 @@ export default function ArchivePage() {
           const data=await fetchArchiveJson<{format:number;slugs:string[];total:number}>("/api/archive-search?"+params,{cache:"no-store",signal:controller.signal},12000);
           const metadata=new Map<string,(typeof archiveMetadata)[number]>(archiveMetadata.map(a=>[a.slug,a]));
           if(data.format!==1||!Array.isArray(data.slugs)||data.slugs.length>archiveMetadata.length||data.total!==data.slugs.length||new Set(data.slugs).size!==data.slugs.length||data.slugs.some(slug=>!metadata.has(slug)))throw new Error("Invalid search response");
-          return data.slugs.map(slug=>({...metadata.get(slug)!,excerpt:""}));
+          // The API already ranked full-text signals that this metadata does
+          // not carry. Preserve its order instead of re-scoring partial data.
+          return data.slugs.map((slug,serverRank)=>({...metadata.get(slug)!,excerpt:"",serverRank}));
         }catch(error){
           if(cancelled)throw error;
           return legacySearch();
@@ -111,7 +114,7 @@ export default function ArchivePage() {
       activeFilter.year === allYearsLabel ? "" : activeFilter.year)
       .map((record, index) => {
         const article = metadataBySlug.get(record.slug);
-        return article ? { record, article, index } : null;
+        return article ? { record, article, index:metadataOrder.get(record.slug)??index } : null;
       })
       .filter((item): item is { record: SearchRecord; article: (typeof archiveMetadata)[number]; index: number } => item !== null
         && (!topic || topicSlugs(topic).includes(item.article.slug))
@@ -120,7 +123,9 @@ export default function ArchivePage() {
         && (activeFilter.year === allYearsLabel || item.article.publishedAt.startsWith(activeFilter.year)),
       )
       .sort((a, b) => queryActive
-        ? scoreArchiveRecord(b.record, query) - scoreArchiveRecord(a.record, query) || a.index - b.index
+        ? a.record.serverRank!==undefined&&b.record.serverRank!==undefined
+          ? a.record.serverRank-b.record.serverRank
+          : scoreArchiveRecord(b.record, query) - scoreArchiveRecord(a.record, query) || a.index - b.index
         : a.index - b.index);
   }, [activeFilter, loadedYears, query, searchRecords, savedOnly, savedSlugs, topic]);
 

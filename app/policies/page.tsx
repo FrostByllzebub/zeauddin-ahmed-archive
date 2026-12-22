@@ -33,7 +33,7 @@ export default function PoliciesPage() {
             কীভাবে সংরক্ষিত ও ব্যবহৃত হয়—এই পাতায় তার বিবরণ পাবেন।
           </p>
           <p className="policy-updated">
-            সর্বশেষ হালনাগাদ: <time dateTime="2026-12-20">২০ ডিসেম্বর ২০২৬</time>
+            সর্বশেষ হালনাগাদ: <time dateTime="2026-12-22">২২ ডিসেম্বর ২০২৬</time>
           </p>
         </header>
         <nav className="policy-contents" aria-label="এই পাতায়">

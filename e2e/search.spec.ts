@@ -35,3 +35,16 @@ test('search falls back to versioned shards when search API fails',async({page})
  await page.route('**/api/archive-search?*',route=>route.fulfill({status:503,body:'unavailable'}));
  await page.goto('/archive?year=2024&q='+encodeURIComponent('বাংলাদেশ ব্যাংক'));await expect(page.getByRole('status')).toContainText('১৫ লেখা');await expect(page.locator('.archive-article-link')).toHaveCount(15);
 });
+
+test('archive respects authoritative API order and retains it with downloaded-shard fallback',async({page})=>{
+ const params=new URLSearchParams({year:'2024',q:'বাংলাদেশ ব্যাংক'}),api='/api/archive-search?'+params;
+ const expected=(await (await page.request.get(api)).json()).slugs as string[];
+ const links=()=>page.locator('.archive-article-link').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')));
+ const hrefs=expected.map(slug=>'/articles/'+slug);await page.goto('/archive?'+params);await expect.poll(links).toEqual(hrefs);
+ // A synthetic server order proves that the browser does not secretly rank
+ // stripped metadata instead of respecting the ordered response contract.
+ const synthetic=[...expected].reverse();await page.route('**/api/archive-search?*',r=>r.fulfill({status:200,contentType:'application/json',body:JSON.stringify({format:1,slugs:synthetic,total:synthetic.length})}));
+ await page.reload();await expect.poll(links).toEqual(synthetic.map(slug=>'/articles/'+slug));
+ await page.unroute('**/api/archive-search?*');await page.route('**/api/archive-search?*',r=>r.fulfill({status:503,body:'unavailable'}));
+ await page.reload();await expect.poll(links).toEqual(hrefs);
+});

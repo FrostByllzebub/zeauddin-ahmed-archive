@@ -1,6 +1,6 @@
 import { searchTokens,normalizeSearchText } from './search-normalization';
 
-export type SearchRecord = { slug: string; title: string; publication: string; publishedAt: string; publishedDateLabel: string; excerpt: string; signals?:string };
+export type SearchRecord = { slug: string; title: string; publication: string; publishedAt: string; publishedDateLabel: string; excerpt: string; signals?:string; serverRank?:number };
 export type SearchShard = { records: SearchRecord[]; postings: Record<string, number[]> };
 
 export async function fetchArchiveJson<T>(url:string,options:RequestInit={},timeoutMs=20000):Promise<T>{
