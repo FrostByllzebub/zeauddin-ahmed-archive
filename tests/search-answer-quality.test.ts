@@ -35,6 +35,8 @@ test('AI can only select exact server-owned passages, never add an assertion or 
  assert.equal(validatedAnswer(selection,[source],'চিকিৎসা'),null);
  const payload=inferencePayload('ঋণ',[source]);assert(payload.messages[1].content.includes('খেলাপি ঋণ কমেনি।'));assert(!('tools' in payload));assert.equal(payload.max_completion_tokens,384);
  assert(!containsContact('বাজেট ২০২৩-২০২৪'));assert(!containsContact('budget 2023-2024'));assert(containsContact('ফোন +৮৮০১৭১২৩৪৫৬৭৮'));
+ assert.deepEqual(evidenceOptions({excerpt:'উল্লিখিত যে দুটি কারণে মূল্যস্ফীতি হয়েছে তা বন্ধ হবে কী করে! মূল্যস্ফীতির চাপ কমাতে সরকার পণ্য বিক্রি করছে।'}),['মূল্যস্ফীতির চাপ কমাতে সরকার পণ্য বিক্রি করছে।']);
+ assert.deepEqual(evidenceOptions({excerpt:'মূল্যস্ফীতি কমবে কীভাবে?'}),[]);
 });
 test('API and downloaded shard ranking agree for all judged archive queries, not just result membership',async()=>{
  const shards=[...publicationArtifacts()].filter(([p])=>p.startsWith('public/search-shards/')).map(([,s])=>JSON.parse(s) as SearchShard),order=new Map(articles.map((a,i)=>[a.slug,i]));

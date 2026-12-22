@@ -1,0 +1,161 @@
+{
+  "verifiedAt": "2026-12-22T20:13:09.341063+00:00",
+  "scope": "Final archive-order correction; GitHub 8ccad92",
+  "stats": {
+    "startTime": "2026-12-22T20:10:47.879Z",
+    "duration": 87896.913,
+    "expected": 24,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "checks": [
+    {
+      "journey": "archive pagination transfers focus to the next article",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 1346
+    },
+    {
+      "journey": "archive pagination transfers focus to the next article",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 1170
+    },
+    {
+      "journey": "archive pagination transfers focus to the next article",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 4967
+    },
+    {
+      "journey": "archive pagination transfers focus to the next article",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 2528
+    },
+    {
+      "journey": "Bengali search, publication/year/topic filters and shared URLs persist",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 3915
+    },
+    {
+      "journey": "Bengali search, publication/year/topic filters and shared URLs persist",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 2520
+    },
+    {
+      "journey": "Bengali search, publication/year/topic filters and shared URLs persist",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 4378
+    },
+    {
+      "journey": "Bengali search, publication/year/topic filters and shared URLs persist",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 4818
+    },
+    {
+      "journey": "documented Bengali spelling variants return equivalent results",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 1259
+    },
+    {
+      "journey": "documented Bengali spelling variants return equivalent results",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 1333
+    },
+    {
+      "journey": "documented Bengali spelling variants return equivalent results",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 2184
+    },
+    {
+      "journey": "documented Bengali spelling variants return equivalent results",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 2619
+    },
+    {
+      "journey": "empty results remain accessible and can be cleared",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 956
+    },
+    {
+      "journey": "empty results remain accessible and can be cleared",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 1134
+    },
+    {
+      "journey": "empty results remain accessible and can be cleared",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 1784
+    },
+    {
+      "journey": "empty results remain accessible and can be cleared",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 2227
+    },
+    {
+      "journey": "search falls back to versioned shards when search API fails",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 1048
+    },
+    {
+      "journey": "search falls back to versioned shards when search API fails",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 1253
+    },
+    {
+      "journey": "search falls back to versioned shards when search API fails",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 1611
+    },
+    {
+      "journey": "search falls back to versioned shards when search API fails",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 2260
+    },
+    {
+      "journey": "archive respects authoritative API order and retains it with downloaded-shard fallback",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 2911
+    },
+    {
+      "journey": "archive respects authoritative API order and retains it with downloaded-shard fallback",
+      "project": "chromium-mobile",
+      "status": "passed",
+      "durationMs": 2857
+    },
+    {
+      "journey": "archive respects authoritative API order and retains it with downloaded-shard fallback",
+      "project": "firefox-desktop",
+      "status": "passed",
+      "durationMs": 3671
+    },
+    {
+      "journey": "archive respects authoritative API order and retains it with downloaded-shard fallback",
+      "project": "webkit-mobile",
+      "status": "passed",
+      "durationMs": 2906
+    }
+  ],
+  "productionMutations": 0,
+  "providerCredentials": "none; synthetic local fixtures",
+  "storage": "isolated local D1/R2 discarded after test run"
+}

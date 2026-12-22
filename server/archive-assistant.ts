@@ -20,9 +20,9 @@ export function retrieveSources(question:string):{query:string;sources:Assistant
     const frequencies=terms.map(q=>[...stat!.counts].filter(([word])=>word.startsWith(q)).reduce((sum,[,n])=>sum+n,0));
     const total=frequencies.reduce((sum,n)=>sum+n,0),signals=searchTokens(shard.records[id].signals??'');
     const strong=titleHits>0||frequencies.every(n=>n>=3)&&total/Math.max(1,stat.length)>=.012&&terms.every(q=>signals.some(w=>w.startsWith(q)));
-    const excerpt=strong?relevantPassage(a.body.flatMap(s=>s.paragraphs),query):'';
+    const excerpt=strong?relevantPassage(a.body.flatMap(s=>s.paragraphs),query,text=>evidenceOptions({excerpt:text}).some(p=>searchTokens(p).some(word=>terms.some(q=>word.startsWith(q))))):'';
     return {id,excerpt,score:scoreArchiveRecord(shard.records[id],query)+frequencies.reduce((sum,n)=>sum+Math.log2(1+n)*5,0)};
-  }).filter(s=>s.excerpt&&!containsContact(s.excerpt)).sort((a,b)=>b.score-a.score||a.id-b.id).slice(0,3);
+  }).filter(s=>s.excerpt&&!containsContact(s.excerpt)&&evidenceOptions(s).length>0).sort((a,b)=>b.score-a.score||a.id-b.id).slice(0,3);
   return {query,sources:ranked.map(({id,excerpt},i)=>{const a=articles[id];return {id:i+1,slug:a.slug,title:a.title,publication:a.publication,date:a.publishedDateLabel,excerpt};})};
 }
 export function aiConfigured(env:AssistantEnv){return env.ASSISTANT_AI_ENABLED==='1'&&env.ASSISTANT_AI_FREE_CONFIRMED==='1'&&/^[a-f0-9]{32}$/.test(env.CLOUDFLARE_AI_ACCOUNT_ID??'')&&!!env.CLOUDFLARE_AI_TOKEN&&!!env.MEMORY_PRIVACY_KEY;}

@@ -4,11 +4,11 @@ export function passageSentences(text:string){
 }
 // Pick a complete sentence or adjacent sentence pair. Never manufacture a
 // sentence by joining unrelated fragments or dropping a negation mid-sentence.
-export function relevantPassage(paragraphs:string[],query:string){
+export function relevantPassage(paragraphs:string[],query:string,accept:(text:string)=>boolean=()=>true){
  const terms=[...new Set(searchTokens(query))];let best={score:0,text:''};
  for(const paragraph of paragraphs){const sentences=passageSentences(paragraph);
   for(let i=0;i<sentences.length;i++)for(const size of [1,2]){
-   const text=sentences.slice(i,i+size).join(' ');if(text.length>650)continue;
+   const text=sentences.slice(i,i+size).join(' ');if(text.length>650||!accept(text))continue;
    const words=searchTokens(text),hits=terms.filter(q=>words.some(w=>w.startsWith(q)));
    const occurrences=terms.reduce((sum,q)=>sum+Math.min(3,words.filter(w=>w.startsWith(q)).length),0);
    const score=hits.length*100+occurrences*4+hits.length/Math.max(1,words.length);

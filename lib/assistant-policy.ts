@@ -11,7 +11,9 @@ export function isAssistantReply(value:unknown):value is AssistantReply{
   return ['ai','search'].includes(r.mode)&&typeof r.answer==='string'&&r.answer.length<=1600&&typeof r.searchUrl==='string'&&r.searchUrl.startsWith('/archive?')&&Array.isArray(r.sources)&&r.sources.length<=3&&r.sources.every(s=>s&&typeof s==='object'&&Number.isInteger(s.id)&&s.id>=1&&s.id<=3&&/^[a-z0-9-]{1,180}$/.test(s.slug)&&['title','publication','date','excerpt'].every(k=>typeof s[k as keyof AssistantSource]==='string'));
 }
 export function containsContact(value:string){return /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i.test(value)||/[+০-৯\d][০-৯\d\s()-]{7,}[০-৯\d]/.test(value.replace(/(?:[১২][০-৯]{3}|[12]\d{3})\s*[-–]\s*(?:[১২][০-৯]{3}|[12]\d{3})/g,''));}
-export function evidenceOptions(source:AssistantSource){return passageSentences(source.excerpt).filter(text=>!containsContact(text));}
+export function evidenceOptions(source:Pick<AssistantSource,'excerpt'>){return passageSentences(source.excerpt).filter(text=>!containsContact(text)
+  && !/^(?:উল্লিখিত|উপরোক্ত|পূর্বোক্ত|এই দুটি|সেই দুটি|এ দুটির)/.test(text)
+  && !/\?$|(?:কী|কেন|কেমন|কিভাবে|কীভাবে).*[!?]$/.test(text));}
 export function validatedAnswer(value:unknown,sources:AssistantSource[],question=''):string|null{
   if(!value||typeof value!=='object')return null;
   const selections=(value as {selections?:unknown}).selections;
@@ -23,7 +25,7 @@ export function validatedAnswer(value:unknown,sources:AssistantSource[],question
     const quote=evidenceOptions(source)[selected.passage-1],key=selected.source+':'+selected.passage;
     if(!quote||seen.has(key)||!/[\u0980-\u09ff]/.test(quote)||/[<>]|https?:|www\.|\]\(/i.test(quote))return null;
     if(terms.length&&!terms.some(q=>searchTokens(quote).some(w=>w.startsWith(q))))return null;
-    seen.add(key);parts.push(`‘${source.title}’ (${source.date})-এ লেখা আছে: “${quote}” [${source.id}]`);
+    seen.add(key);parts.push(`${source.title} (${source.date})-এ লেখা আছে: “${quote}” [${source.id}]`);
   }
   const answer=parts.join('\n\n');return answer.length<=1600?answer:null;
 }
