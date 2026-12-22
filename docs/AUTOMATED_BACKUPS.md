@@ -1,6 +1,6 @@
 # Automated private backups and recovery
 
-Owner: website maintainer. Reviewed: 2026-12-20. Provenance verification remains postponed.
+Owner: website maintainer. Reviewed: 2026-12-22. Provenance verification remains postponed.
 
 ## What runs
 
@@ -58,10 +58,14 @@ python scripts/recover-private-backup.py <private-backup.tar.age> <owner-identit
 
 Current safety limits: 1,000 rows per table, 24MiB snapshot, 1,000 objects, 32MiB per object and 256MiB total object bytes. Exceeding a limit fails visibly; add reviewed pagination/streaming before growth reaches it. Runner timeout is 15 minutes. Retention may also be constrained by GitHub account storage/plan policies.
 
-## Existing data limitation
+## QA photo recovery incident
 
-The previously identified 67-byte PNG fails decoding despite matching preserved copies. Keep it in encrypted captures and report the failure until a working original is supplied. No automated repair, replacement or deletion is authorized. The release report records the actual fresh capture/decryption results separately from historical snapshots.
+The flagged 67-byte PNG belongs to an explicitly labelled, withdrawn deployment-validation fixture, not a contributor photograph. Matching copies prove preservation, not image validity. Its eleven compressed pixel bytes remain intact; a malformed/truncated IDAT CRC boundary prevents strict decoding. The owner authorized a container-only repair with unchanged 1×1 white RGBA pixels, after private byte-exact evidence preservation. See the [incident ledger](../reports/private-photo-recovery/GOAL.md) for execution and release evidence.
 
-The initial real unattended run captured12tables/47rows and that one object. It encrypted/retained the artifact and restored the complete database in CI and again locally using the retained owner key. Image decoding correctly failed, so the backup workflow is red even though the encrypted capture was retained. See [fresh recovery evidence](../reports/automated-private-backups/first-production-recovery.json). A separate synthetic archive containing a usable image passed the complete recovery path.
+The editor's QA recovery action accepts only that withdrawn fixture and its known synthetic checksum. It first preserves the original under a separate private evidence key with attachment/binary metadata, verifies those bytes, then conditionally writes the corrected 68-byte PNG against the original object ETag. D1 updates only its byte count and appends an idempotent recovery event. Story, contacts, consent, withdrawal and publication dates remain unchanged. Dry-run is read-only; retry resumes an interrupted object/database operation. Changed records, objects or evidence fail closed. Export credentials cannot invoke the action. This is not a historical database restore or a general contributor-photo repair tool.
+
+Backup verification now decodes every referenced photo regardless of MIME, plus every image-typed object. The separately preserved damaged QA evidence must match its explicit key, length, original SHA-256 and metadata contract; it is counted as `preservedDamagedEvidence`, never as a successfully decoded image, and cannot be used as a photo reference. Production capture and encrypted round-trip verification supply the database snapshot for reference checks. The optional three-argument object verifier remains available for historical manifest-only checks and reports `photoReferencesChecked: null`.
+
+The initial unattended run captured12tables/47rows and the malformed fixture. It retained encrypted evidence and restored the database; image decoding correctly failed. That historical failure remains recorded in [initial recovery evidence](../reports/automated-private-backups/first-production-recovery.json). Do not rewrite historical reports to make old captures appear healthy. New post-repair captures must independently pass recovery with the owner-retained key.
 
 References: [age CLI and format](https://github.com/FiloSottile/age), [GitHub artifact retention](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/download-workflow-artifacts), [scheduled workflow limitations](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).

@@ -1,3 +1,4 @@
+import { validPNG } from "./png-integrity";
 /** The only public projection: private names, contact details and management hashes never leave the editor API. */
 export function publicMemory(row: Record<string, unknown>) {
   return {
@@ -74,7 +75,7 @@ export function validPhotoBytes(bytes: Uint8Array, type: string, maxPixels = 400
   const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
   if (type === "image/png") {
     if (
-      bytes.length < 45 ||
+      !validPNG(bytes) ||
       ![137, 80, 78, 71, 13, 10, 26, 10].every((x, i) => bytes[i] === x) ||
       new TextDecoder().decode(bytes.slice(12, 16)) !== "IHDR" ||
       new TextDecoder().decode(bytes.slice(-8, -4)) !== "IEND"

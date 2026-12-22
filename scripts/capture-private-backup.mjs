@@ -82,9 +82,9 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
   health.databaseRestorePassed=db.status===0;
   if(db.status===0)json(path.join(directory,'database-verification.json'),JSON.parse(db.stdout));
   stage='object-recovery';
-  const objects=run('scripts/verify-private-objects.mjs',[path.join(directory,'private-object-manifest.json'),path.join(directory,'objects'),path.join(directory,'checksums.json')]);
+  const objects=run('scripts/verify-private-objects.mjs',[path.join(directory,'private-object-manifest.json'),path.join(directory,'objects'),path.join(directory,'checksums.json'),path.join(directory,'private-database-backup.json')]);
   health.objectsRecoverable=objects.status===0;
-  try{const report=JSON.parse(objects.stdout);json(path.join(directory,'object-verification.json'),report);health.objectFailures=report.failures;}catch{health.objectFailures=[{kind:'verification-process-failed'}];}
+  try{const report=JSON.parse(objects.stdout);json(path.join(directory,'object-verification.json'),report);health.objectFailures=report.failures;health.preservedDamagedEvidence=report.preservedDamagedEvidence;health.photoReferencesChecked=report.photoReferencesChecked;}catch{health.objectFailures=[{kind:'verification-process-failed'}];}
   health.healthy=health.databaseRestorePassed&&health.objectsRecoverable;
  }catch{health.failureStage=stage;}
  // Never print raw HTTP bodies, paths, object keys, contacts or subprocess errors.

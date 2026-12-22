@@ -100,8 +100,12 @@ export function AdminModerationDashboard() {
       });
       const d = (await r.json()) as { error?: string };
       if (!r.ok) throw Error(d.error || "কাজটি করা যায়নি।");
-      await load();
-      setMessage("সিদ্ধান্ত সংরক্ষিত হয়েছে।");
+      if (action === "check_qa_photo") {
+        setMessage("যাচাই সফল: ১×১ পরীক্ষামূলক PNG-এর পিক্সেল অপরিবর্তিত রেখে মেরামত করা সম্ভব। মূল ক্ষতিগ্রস্ত ফাইল আগে আলাদাভাবে সংরক্ষিত হবে; জমাটি প্রত্যাহৃত থাকবে।");
+      } else {
+        await load();
+        setMessage(action === "recover_qa_photo" ? "পরীক্ষামূলক ছবির মেরামত যাচাই হয়েছে। ক্ষতিগ্রস্ত মূল ফাইল সংরক্ষিত; জমাটি প্রত্যাহৃত আছে।" : "সিদ্ধান্ত সংরক্ষিত হয়েছে।");
+      }
     } catch (e) {
       setMessage(e instanceof Error ? e.message : "আবার চেষ্টা করুন।");
     } finally {
@@ -196,6 +200,13 @@ export function AdminModerationDashboard() {
                   {memoryStatus[selected.status]} · {selected.id}
                 </p>
                 <h2>{selected.title}</h2>
+                {selected.status === "withdrawn" && selected.title === "[QA — WITHDRAWN] Deployment validation" && selected.photo_key && (
+                  <section aria-label="পরীক্ষামূলক ছবির পুনরুদ্ধার">
+                    <p>এটি বাস্তব স্মৃতি নয়। শুধু পরীক্ষামূলক PNG-এর কাঠামো মেরামত হবে; পিক্সেল, গল্প, অনুমতি ও প্রত্যাহার অপরিবর্তিত থাকবে। ক্ষতিগ্রস্ত মূল ফাইল ব্যক্তিগতভাবে সংরক্ষিত হবে।</p>
+                    <button className="button" disabled={busy} onClick={() => void act(selected.id, "check_qa_photo")}>পরীক্ষামূলক ছবি যাচাই করুন</button>
+                    <button className="button" disabled={busy} onClick={() => void act(selected.id, "recover_qa_photo")}>মূল প্রমাণ রেখে পরীক্ষামূলক PNG মেরামত করুন</button>
+                  </section>
+                )}
                 <dl className="memory-private-details">
                   <dt>ব্যক্তিগত নাম</dt>
                   <dd>{selected.name}</dd>

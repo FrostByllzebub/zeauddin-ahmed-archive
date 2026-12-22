@@ -24,7 +24,7 @@ def verify(script,*arguments):
  except (ValueError,TypeError): report={'verified':False,'failure':'verification-process-failed'}
  return result.returncode==0,report
 database,db_report=verify('scripts/verify-private-backup.mjs',snapshot/'private-database-backup.json',args.directory/'recovered.sqlite')
-objects,obj_report=verify('scripts/verify-private-objects.mjs',snapshot/'private-object-manifest.json',snapshot/'objects',snapshot/'checksums.json')
+objects,obj_report=verify('scripts/verify-private-objects.mjs',snapshot/'private-object-manifest.json',snapshot/'objects',snapshot/'checksums.json',snapshot/'private-database-backup.json')
 report={'databasePassed':database,'objectsPassed':objects,'healthy':database and objects,'database':db_report,'objects':obj_report,'scope':'Decrypted off-host artifact; new local database and all downloaded objects. No production restore.'}
 with (args.directory/'recovery-report.json').open('x',encoding='utf-8') as file: json.dump(report,file,indent=2)
 print(json.dumps(report))

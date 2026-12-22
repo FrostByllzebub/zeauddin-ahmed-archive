@@ -1,4 +1,5 @@
 import { sanitizePhoto } from "./photo-sanitizer";
+import { recoverQA } from "./qa-photo-recovery";
 import {
   publicMemory,
   normalizePhone,
@@ -450,6 +451,10 @@ export async function handleMemoryRequest(
           .bind(id)
           .first<Record<string, unknown>>();
         if (!row) return response(request, { error: "Not found" }, 404);
+        if (data.action === "check_qa_photo" || data.action === "recover_qa_photo") {
+          const result = await recoverQA(env, row, actor, data.action === "recover_qa_photo");
+          return response(request, result.body, result.status);
+        }
         const now = new Date().toISOString();
         if (data.action === "edit") {
           if (
