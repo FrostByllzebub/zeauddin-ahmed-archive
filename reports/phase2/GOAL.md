@@ -15,3 +15,10 @@ Track delivery through library and reading tools, discovery and twelve artwork p
 - Initial hosted private staging v16 passed the standard isolation suite plus checks for the library, collection count, twelve images, series response, reading controls, exact paragraph links, dated comparisons and editor-only analytics. Staging and production build files matched before promotion.
 - Estimated compressed Worker 9.31 MiB against 9.5 MiB project limit. Recheck before expanding bundled content. Total deployment 181.9 MiB under 220 MiB. See docs/READER_EXPERIENCE.md for operating limits.
 - Scope remains unchanged for broader provenance and all three unavailable Facebook attachments.
+
+## Final release checks
+
+- GitHub [run 51356082013](https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51356082013) passed on df0a60c8eef3985cd33d449ee451656469b98512. All 164 browser checks passed after correcting the early click on reader controls. The separate local Chromium rerun passed all 82 checks.
+- Private staging v17 passed the isolation checks and the Phase 2 feature checks after propagation. The promotion gate matched source, payload and GitHub evidence. The unchanged database schema permits reuse of the prior rollback rehearsal recorded in promotion.json. Production v337 remains the rollback target.
+- Production v338 (appgprj_6ab148e0303c8191966aafadb6448463~appgver_9f0d39b27bd88191b9350ae9581e2833, deployment appgdep_6b2bdc5c6f1c819187cd996c22831dff) succeeded. An initial homepage request still returned the prior navigation during rollout. Repeat checks on the public domain confirmed the new homepage, library, reading controls, series, ten collections, twelve illustrations, Bengali comparison and article citations with working paragraph anchors, and access restrictions.
+- Production monitor passed all 13 checks. The full live scan verified 507 routes and images, security headers, search manifest, feed and private endpoint denial. Phase 2 complete. Provenance remains postponed and the three Facebook attachments remain flagged.
