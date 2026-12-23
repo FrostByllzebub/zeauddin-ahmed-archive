@@ -1,5 +1,12 @@
 export const archiveMetadata = [
   {
+    "slug": "2026-12-22-taka-ekhon-thake-servere-kintu-serverer-talao-mojbut-noy",
+    "title": "টাকা এখন থাকে সার্ভারে, কিন্তু সার্ভারের তালাও মজবুত নয়",
+    "publication": "চরচা",
+    "publishedAt": "2026-12-22",
+    "publishedDateLabel": "২২ ডিসেম্বর ২০২৬"
+  },
+  {
     "slug": "2026-12-13-shotto-bola-kintu-baron",
     "title": "‘সত্য বলা কিন্তু বারণ’",
     "publication": "সংবাদ",

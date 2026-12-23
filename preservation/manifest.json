@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
-  "catalogArticles": 503,
+  "catalogArticles": 504,
   "articlesWithoutOriginalUrl": 276,
-  "knownPrimarySourceUrls": 227,
-  "checkedSourceUrls": 227,
-  "inventoriedPrimarySourceUrls": 227,
+  "knownPrimarySourceUrls": 228,
+  "checkedSourceUrls": 228,
+  "inventoriedPrimarySourceUrls": 228,
   "summary": {
-    "captured": 193,
+    "captured": 194,
     "article_not_visible": 34,
     "blocked": 0,
     "pending_capture": 0,
     "additionalPublicationsCaptured": 1
   },
-  "reconciledAt": "2026-12-13T15:40:23.726378+00:00",
+  "reconciledAt": "2026-12-23T06:16:26.050161+00:00",
   "captureDescription": "Source-faithful screenshots and visual PDFs of publisher pages. Article-region capture excludes unrelated infinite feeds where necessary. Not publisher-issued PDFs. Original URLs are retained even when unavailable.",
   "scope": "Canonical primary source outcomes plus separately retained verified additional publications. Pending capture is not captured or unavailable. catalogIdentity records current article metadata; historical capture fields and unchanged assets remain preserved.",
   "previousManifest": {
@@ -10812,6 +10812,50 @@
           "path": "preservation/originals/2025-11-29-tottabodhayok-shorkar-bebosthar-punorjonmo/provenance-20261213.json",
           "bytes": 3290,
           "sha256": "accbae14a4f175b3c6d9593acde89e5ae74fff61c25b9ee6e02a7d55cd47ad4a"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-22-taka-ekhon-thake-servere-kintu-serverer-talao-mojbut-noy",
+      "url": "https://www.chaarcha.com/thoughts/chhw5897bq3p",
+      "resolvedUrl": "https://www.chaarcha.com/thoughts/chhw5897bq3p",
+      "status": "captured",
+      "checkedAt": "2026-12-23T06:16:26.050161+00:00",
+      "retriedAt": null,
+      "pdf": "preservation/originals/2026-12-22-taka-ekhon-thake-servere-kintu-serverer-talao-mojbut-noy/source-20261222.pdf",
+      "screenshot": "preservation/originals/2026-12-22-taka-ekhon-thake-servere-kintu-serverer-talao-mojbut-noy/source-20261222.png",
+      "captureType": "Unchanged full-page publisher screenshot embedded in a visual PDF; not a publisher-issued downloadable PDF.",
+      "title": "টাকা এখন থাকে সার্ভারে, কিন্তু সার্ভারের তালাও মজবুত নয়",
+      "publication": "চরচা",
+      "catalogIdentity": {
+        "title": "টাকা এখন থাকে সার্ভারে, কিন্তু সার্ভারের তালাও মজবুত নয়",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "publication": "চরচা",
+        "onlineDate": "2026-12-22",
+        "publishedDateLabel": "২২ ডিসেম্বর ২০২৬",
+        "printedDate": null
+      },
+      "provenance": "preservation/originals/2026-12-22-taka-ekhon-thake-servere-kintu-serverer-talao-mojbut-noy/provenance-20261222.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2026-12-22-taka-ekhon-thake-servere-kintu-serverer-talao-mojbut-noy/source-20261222.pdf",
+          "bytes": 1337560,
+          "sha256": "9ac0cc6eb3e6be908eb14dd0f020eecf2d83b8fe4653667586da1d219484efd0"
+        },
+        {
+          "path": "preservation/originals/2026-12-22-taka-ekhon-thake-servere-kintu-serverer-talao-mojbut-noy/source-20261222.png",
+          "bytes": 1068269,
+          "sha256": "21b73ac9ec6cbdd97df2bb37ef9e71bfd651a69259c377511b8e71b40077b403"
+        },
+        {
+          "path": "preservation/originals/2026-12-22-taka-ekhon-thake-servere-kintu-serverer-talao-mojbut-noy/publisher-original.webp",
+          "bytes": 93276,
+          "sha256": "825d9ed1dece3b87d45fc1292f0a7454dacd8664b432f784eeeef542422ec096"
+        },
+        {
+          "path": "preservation/originals/2026-12-22-taka-ekhon-thake-servere-kintu-serverer-talao-mojbut-noy/provenance-20261222.json",
+          "bytes": 2008,
+          "sha256": "47ca7ef50e103ce6468ddfb20322e6607505775fac7d76665d42fadb537e81d6"
         }
       ]
     }

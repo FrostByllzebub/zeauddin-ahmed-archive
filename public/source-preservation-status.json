@@ -1,9 +1,9 @@
 {
   "checkedAt": "2026-12-10",
-  "catalogArticles": 503,
-  "originalUrls": 227,
+  "catalogArticles": 504,
+  "originalUrls": 228,
   "withoutOriginalUrl": 276,
-  "preserved": 194,
+  "preserved": 195,
   "articleNotVisible": 34,
   "blocked": 0,
   "records": [
@@ -2100,16 +2100,27 @@
       "captureType": "Unmodified archived original newspaper page browser print PDF and full-page screenshot. Not the archive website and not a newspaper-issued PDF.",
       "pdf": "/articles/2025-11-29-tottabodhayok-shorkar-bebosthar-punorjonmo.pdf",
       "screenshot": "/articles/2025-11-29-tottabodhayok-shorkar-bebosthar-punorjonmo-source-screenshot.png"
+    },
+    {
+      "slug": "2026-12-22-taka-ekhon-thake-servere-kintu-serverer-talao-mojbut-noy",
+      "url": "https://www.chaarcha.com/thoughts/chhw5897bq3p",
+      "resolvedUrl": "https://www.chaarcha.com/thoughts/chhw5897bq3p",
+      "status": "captured",
+      "checkedAt": "2026-12-23T06:16:26.050161+00:00",
+      "retriedAt": null,
+      "pdf": "/articles/2026-12-22-taka-ekhon-thake-servere-kintu-serverer-talao-mojbut-noy.pdf",
+      "screenshot": "/articles/2026-12-22-taka-ekhon-thake-servere-kintu-serverer-talao-mojbut-noy-source-screenshot.png",
+      "captureType": "Unchanged full-page publisher screenshot embedded in a visual PDF; not a publisher-issued downloadable PDF."
     }
   ],
-  "lastIncrementalUpdateAt": "2026-12-13T15:40:23.726378+00:00",
-  "catalogSourceRecords": 504,
-  "inventoriedUrls": 228,
-  "currentOriginalUrlsWithPreservationEntry": 227,
+  "lastIncrementalUpdateAt": "2026-12-23T06:16:26.050161+00:00",
+  "catalogSourceRecords": 505,
+  "inventoriedUrls": 229,
+  "currentOriginalUrlsWithPreservationEntry": 228,
   "currentOriginalUrlsWithoutPreservationEntry": 0,
-  "inventoryScope": "Every primary publisher URL has an explicit outcome.194catalog articles have captured publications (193primary and one additional Dainik Bangla edition).The finite archived-reader capture queue is complete;34primary URLs are article-not-visible and276articles have no primary URL. Inventory coverage is not capture completion.",
+  "inventoryScope": "Every primary publisher URL has an explicit outcome. Inventory coverage is distinct from capture completion. Existing unavailable/missing sources and postponed provenance verification are unchanged; this intake adds one verified captured original.",
   "summaryReconciledAt": "2026-12-13T13:35:50.940461+00:00",
-  "updatedAt": "2026-12-13T15:40:23.726378+00:00",
+  "updatedAt": "2026-12-23T06:16:26.050161+00:00",
   "schemaVersion": 2,
   "additionalPublications": [
     {
@@ -2125,6 +2136,6 @@
     }
   ],
   "pendingCapture": 0,
-  "capturedPrimarySources": 193,
+  "capturedPrimarySources": 194,
   "capturedAdditionalPublications": 1
 }
