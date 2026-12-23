@@ -10,6 +10,8 @@
     {
       "id": "eight-232",
       "question": "“নড়বড় লকডাউন” কলামটি খুঁজুন",
+      "category": "lookup",
+      "expectedCitation": true,
       "digest": "e6b301f807d6468935c8aab6a6f289a0544e933238c2aae78b680b13d84c4b50",
       "verdict": "pass",
       "reason": "Both exact quotations identify the requested 7 June 2020 lockdown column, covering limits of long-term relief and the lifting of restrictions in Europe. All three excerpts match their dated paragraphs.",
@@ -44,6 +46,8 @@
     {
       "id": "eight-129",
       "question": "২০২৫ সালের কলাম খুঁজুন: সর্বদলীয় ঐক্য",
+      "category": "year",
+      "expectedCitation": true,
       "digest": "b8017bca5b37c49daad858f847ccfb817d1d7a2503ccf5316e32b0a32a49f445",
       "verdict": "needs_context",
       "reason": "The correct 22 August 2025 article and paragraph were cited. The standalone quote begins with তিনি. The preceding sentence identifies adviser সৈয়দা রিজওয়ানা হাসান. Include the attribution or select a self-contained sentence.",

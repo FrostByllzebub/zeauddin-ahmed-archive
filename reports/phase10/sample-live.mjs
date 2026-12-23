@@ -1,19 +1,19 @@
 // Public benchmark only. Never use private submissions or rotate clients.
 import fs from 'node:fs';
 import path from 'node:path';
-import crypto from 'node:crypto';
+import {category,questionQueue} from './question-mix.mjs';
 import assert from 'node:assert/strict';
-const questions=JSON.parse(fs.readFileSync('reports/phase8/questions.json')).filter(q=>q.kind==='positive');
-import {directory,inventory,digest,budgetFor} from './answer-count.mjs';
+import {sampleFile,directory,inventory,digest,budgetFor} from './answer-count.mjs';
 const origin='https://zeauddinahmed.com';
 const {times,used,seen}=inventory();
 let count=seen.size;
 const budget=budgetFor(times,count);
-const queue=questions.filter(q=>!used.has(q.question)).sort((a,b)=>crypto.createHash('sha256').update(a.id).digest('hex').localeCompare(crypto.createHash('sha256').update(b.id).digest('hex')));
+const queue=questionQueue(used);
 if(count<150&&!queue.length)throw Error('Benchmark exhausted');
 assert.equal(queue.length,new Set(queue.map(q=>q.question)).size);
-assert(queue.every(q=>/^eight-\d+$/.test(q.id)));
-if(process.argv.includes('--dry-run')){console.log({count,budget,remaining:queue.length});process.exit(0);}
+assert(queue.every(q=>sampleFile.test(q.id+'.json')));
+assert.equal(queue.length,new Set(queue.map(q=>q.id)).size);
+if(process.argv.includes('--dry-run')){console.log({count,budget,remaining:queue.length,next:queue.slice(0,4).map(q=>category(q.question))});process.exit(0);}
 fs.mkdirSync(directory,{recursive:true});
 for(let i=0;i<Math.min(budget,queue.length);i++){
  const {question,relevant}=queue[i];

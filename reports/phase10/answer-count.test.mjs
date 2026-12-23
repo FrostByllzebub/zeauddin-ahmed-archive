@@ -1,3 +1,5 @@
+import {category,questionQueue} from './question-mix.mjs';
+import {sampleFile} from './answer-count.mjs';
 import {checkAnswer} from './check-answer.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -38,4 +40,18 @@ test('Reject ambiguous IDs, broken paragraph links and misleading source data',(
  for(const changes of [{anchor:'p-1-2'},{slug:'wrong'},{excerpt:'একটি কথা। ভুল।'},{publication:'ভুল'}]){
   assert.equal(verify(line,[{...source,...changes}]),false);
  }
+});
+
+test('Rotate positive prompts, retaining targets and excluding attempted questions',()=>{
+ const queue=questionQueue(new Set());
+ assert.equal(new Set(queue.map(q=>q.id)).size,queue.length);
+ assert.equal(new Set(queue.map(q=>digest(q.question))).size,queue.length);
+ assert.ok(queue.every(q=>q.kind==='positive'&&q.relevant.length&&sampleFile.test(q.id+'.json')));
+ assert.equal(new Set(queue.slice(0,5).map(q=>category(q.question))).size,5);
+ const tried=new Set(queue.slice(0,4).map(q=>q.question));
+ const next=questionQueue(tried);
+ assert.equal(next.length,queue.length-4);
+ assert.ok(next.every(q=>!tried.has(q.question)));
+ assert.equal(new Set(next.slice(0,5).map(q=>category(q.question))).size,5);
+ assert.equal(sampleFile.test('baseline.json'),false);
 });

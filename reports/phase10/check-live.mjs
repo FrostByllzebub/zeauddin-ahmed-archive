@@ -1,4 +1,5 @@
 // Corroboration for an independent reader. This never assigns editorial verdicts.
+import {category} from './question-mix.mjs';
 import assert from 'node:assert/strict';
 import {checkAnswer} from './check-answer.mjs';
 import fs from 'node:fs';
@@ -26,7 +27,8 @@ for(const row of unique){
  const hash=digest(answer);
  const done=reviewed(review,row,support);
  if(!done)pending.push(row.id);
- reports.push({id:row.id,question:row.question,digest:hash,verdict:done?review.verdict:'pending',reason:done?review.reason:'',support,references:refs});
+ const expectedCitation=refs.some(r=>r.quoted&&row.relevant.includes(r.slug));
+ reports.push({id:row.id,question:row.question,category:category(row.question),expectedCitation,digest:hash,verdict:done?review.verdict:'pending',reason:done?review.reason:'',support,references:refs});
 }
 console.log(JSON.stringify({baselineVerified:baseline.length,attempts:attempts.length,excluded,uniqueIncludingSeed:count,reviewed:count-pending.length,pending,unsupported:reports.filter(r=>!r.support).map(r=>r.id)}));
 if(process.argv.includes('--detail'))console.log(JSON.stringify(reports,null,2));

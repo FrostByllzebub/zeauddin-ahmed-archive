@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 export const digest=s=>createHash('sha256').update(s.normalize('NFC').replace(/\s+/gu,' ').trim()).digest('hex');
+export const sampleFile=/^(?:six|seven|eight)-\d+\.json$/;
 export const directory=path.resolve('../phase10-live');
 export function budgetFor(times,count,now=Date.now()){
  assert(times.every(Number.isFinite));
@@ -17,7 +18,7 @@ export function inventory(dir=directory){
  assert.deepEqual(seed.map(x=>x.question),keys.map(x=>x.question));
  const used=new Set(keys.map(x=>x.question)),seen=new Set(keys.map(x=>x.digest));
  assert.equal(used.size,seed.length);assert.equal(seen.size,seed.length);
- const attempts=fs.existsSync(dir)?fs.readdirSync(dir).filter(f=>/^eight-\d+\.json$/.test(f)).map(f=>({...JSON.parse(fs.readFileSync(path.join(dir,f))),id:f.slice(0,-5)})).sort((a,b)=>a.time-b.time):[];
+ const attempts=fs.existsSync(dir)?fs.readdirSync(dir).filter(f=>sampleFile.test(f)).map(f=>({...JSON.parse(fs.readFileSync(path.join(dir,f))),id:f.slice(0,-5)})).sort((a,b)=>a.time-b.time):[];
  const prior=JSON.parse(fs.readFileSync(new URL('live-progress.json',import.meta.url)));
  const result=classify(attempts,used,seen);
  for(const r of prior.reports)assert(result.unique.some(a=>a.id===r.id&&a.question===r.question&&digest(a.reply.answer)===r.digest),'Previous local benchmark samples missing or changed');
