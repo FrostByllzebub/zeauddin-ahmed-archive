@@ -13,8 +13,8 @@ const walk=(directory,prefix='')=>fs.readdirSync(directory,{withFileTypes:true})
  return entry.isDirectory()?walk(path.join(directory,entry.name),relative+'/'):[relative];
 });
 export function runtimeFingerprint(root=process.cwd()) {
- const directories=['app','components','lib','server','scripts','build','db','drizzle','e2e','tests','public','release','.github/workflows'];
- const roots=['package.json','package-lock.json','vite.config.ts','next.config.ts','tsconfig.json','tsconfig.publication.json','playwright.config.ts'];
+ const directories=['app','components','hooks','lib','server','scripts','build','db','drizzle','e2e','tests','public','release','.github/workflows'];
+ const roots=['eslint.config.mjs','package.json','package-lock.json','vite.config.ts','next.config.ts','tsconfig.json','tsconfig.publication.json','playwright.config.ts'];
  const files=[...directories.flatMap(dir=>fs.existsSync(path.join(root,dir))?walk(path.join(root,dir)).map(p=>dir+'/'+p):[]),...roots.filter(p=>fs.existsSync(path.join(root,p)))].filter(p=>!['lib/release-build.json','public/release-build.json'].includes(p)&&!p.endsWith('.pyc')&&!p.includes('/__pycache__/')).sort();
  return {format:1,fingerprint:digest(files.map(p=>p+'\0'+sourceDigest(path.join(root,p))).join('\n')),files:files.length,
   schema:digest(walk(path.join(root,'drizzle')).map(p=>p+'\0'+sourceDigest(path.join(root,'drizzle',p))).join('\n'))};

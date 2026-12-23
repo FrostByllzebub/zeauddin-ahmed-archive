@@ -17,7 +17,7 @@ export function backupProblems(workflow,runs,artifacts,now=Date.now()) {
 }
 export function certificateDays(validTo,now=Date.now()) {const days=(Date.parse(validTo)-now)/86400000;if(!Number.isFinite(days))throw Error('certificate_invalid');return Math.floor(days);}
 export function readCertificate(){return new Promise((resolve,reject)=>{
-  const socket=tls.connect({host:'zeauddinahmed.com',port:443,servername:'zeauddinahmed.com',rejectUnauthorized:true},()=>{const valid=socket.authorized&&socket.getPeerCertificate().valid_to;socket.end();valid?resolve(valid):reject(Error('certificate_invalid'));});
+  const socket=tls.connect({host:'zeauddinahmed.com',port:443,servername:'zeauddinahmed.com',rejectUnauthorized:true},()=>{const valid=socket.authorized&&socket.getPeerCertificate().valid_to;socket.end();if(valid)resolve(valid);else reject(Error('certificate_invalid'));});
   socket.setTimeout(10000,()=>socket.destroy(Error('certificate_timeout')));socket.once('error',()=>reject(Error('certificate_unavailable')));
 });}
 async function limitedText(response,max=2*1024*1024){

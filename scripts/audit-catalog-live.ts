@@ -14,7 +14,7 @@ const output=directory+'/'+checkpoint+'.json';
 if(fs.existsSync(output)) throw Error('Retain baseline evidence; choose a new explicit checkpoint for another crawl.');
 const origin='https://zeauddinahmed.com';
 const decode=(s:string)=>s.replaceAll('&amp;','&').replaceAll('&quot;','"').replaceAll('&#x27;',"'").replaceAll('&lt;','<').replaceAll('&gt;','>');
-const results:any[]=[];
+const results: Awaited<ReturnType<typeof inspect>>[]=[];
 async function inspect(a:typeof articles[number]){
  const url=origin+'/articles/'+a.slug;
  try{
@@ -32,10 +32,10 @@ async function inspect(a:typeof articles[number]){
 let next=0;
 await Promise.all(Array.from({length:6},async()=>{while(next<articles.length){const a=articles[next++];results.push(await inspect(a));if(results.length%100===0)console.log('Audited '+results.length+' article pages');}}));
 const urls=process.argv.includes('--skip-sources')?[]:[...new Set(articles.flatMap(a=>[a.originalUrl,...(a.sourceEditions??[]).map(e=>e.url)]).filter(Boolean))];
-const sources:any[]=[];next=0;
+const sources: {url: string; status?: number; finalUrl?: string; title?: string; error?: string; articleContentVerified: boolean}[]=[];next=0;
 await Promise.all(Array.from({length:4},async()=>{while(next<urls.length){const url=urls[next++];try{const r=await fetch(url,{signal:AbortSignal.timeout(15000),headers:{'User-Agent':'ZeauddinArchiveAudit/1.0'}});const text=await r.text();sources.push({url,status:r.status,finalUrl:r.url,title:decode(text.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]??'').replace(/\s+/g,' ').trim(),articleContentVerified:false});}catch(e){sources.push({url,error:String(e),articleContentVerified:false});}}}));
 const sitemap=await (await fetch(origin+'/sitemap.xml')).text();
-const failures=results.filter(r=>r.error||Object.values(r.checks).some(v=>!v));
+const failures=results.filter(r=>r.error||Object.values(r.checks ?? {}).some(v=>!v));
 const redirectPairs=[...Object.entries(legacyArticleSlugs).map(([alias,target])=>[origin+'/articles/'+alias,origin+'/articles/'+target]),...retiredSitePaths.flatMap(path=>['','?year=2026&q='+encodeURIComponent('বাংলাদেশ')].map(query=>[origin+path+query,origin+'/archive'+query]))];
 const redirects:Awaited<ReturnType<typeof inspectPermanentRedirect>>[]=[];next=0;
 await Promise.all(Array.from({length:6},async()=>{while(next<redirectPairs.length){const [source,target]=redirectPairs[next++];redirects.push(await inspectPermanentRedirect(source,target));}}));

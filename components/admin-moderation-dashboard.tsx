@@ -1,5 +1,6 @@
 "use client";
-import { useEffect, useState } from "react";
+import NativeImage from "./native-image";
+import { useCallback, useEffect, useState } from "react";
 import { memoryApi, memoryStatus } from "../lib/memory-client";
 type Memory = {
   id: string;
@@ -35,19 +36,17 @@ export function AdminModerationDashboard() {
     [selected, setSelected] = useState<Memory | null>(null),
     [message, setMessage] = useState(""),
     [locked, setLocked] = useState(false),
-    [busy, setBusy] = useState(false),
+    [busy, setBusy] = useState(true),
     [edit, setEdit] = useState(false),
     [title, setTitle] = useState(""),
     [story, setStory] = useState(""),
     [note, setNote] = useState(""),
     [events, setEvents] = useState<Event[]>([]);
-  async function load() {
-    setBusy(true);
-    try {
-      const r = await fetch(
+  const load = useCallback(async () => {
+    return fetch(
         `${memoryApi()}/api/memories/admin?status=${status}`,
         { credentials: "include", cache: "no-store" },
-      );
+      ).then(async (r) => {
       if (r.status === 401) {
         setLocked(true);
         setItems([]);
@@ -63,22 +62,17 @@ export function AdminModerationDashboard() {
       setItems(data.memories);
       setRequests(data.requests);
       setSelected(null);
-    } catch (e) {
+    }).catch((e: unknown) => {
       setMessage(e instanceof Error ? e.message : "আবার চেষ্টা করুন।");
-    } finally {
+    }).finally(() => {
       setBusy(false);
-    }
-  }
-  useEffect(() => {
-    void load();
+    });
   }, [status]);
   useEffect(() => {
+    void load();
+  }, [load]);
+  useEffect(() => {
     if (!selected) return;
-    setTitle(selected.title);
-    setStory(selected.story);
-    setNote(selected.note || "");
-    setEdit(false);
-    setEvents([]);
     fetch(`${memoryApi()}/api/memories/admin/${selected.id}/events`, {
       credentials: "include",
       cache: "no-store",
@@ -87,6 +81,14 @@ export function AdminModerationDashboard() {
       .then((d) => setEvents((d as { events: Event[] }).events))
       .catch(() => setMessage("সম্পাদনার ইতিহাস এখন খোলা যাচ্ছে না।"));
   }, [selected]);
+  function selectMemory(memory: Memory) {
+    setSelected(memory);
+    setTitle(memory.title);
+    setStory(memory.story);
+    setNote(memory.note || "");
+    setEdit(false);
+    setEvents([]);
+  }
   async function act(id: string, action: string, requestId?: string) {
     if (busy) return;
     setBusy(true);
@@ -116,7 +118,7 @@ export function AdminModerationDashboard() {
     <div className="memory-editor">
       <div className="memory-editor-toolbar">
         <p>ব্যক্তিগত জমা শুধু সাইটের মালিক দেখতে পারবেন।</p>
-        <button className="button" disabled={busy} onClick={() => void load()}>
+        <button className="button" disabled={busy} onClick={() => { setBusy(true); void load(); }}>
           হালনাগাদ
         </button>
       </div>
@@ -147,7 +149,7 @@ export function AdminModerationDashboard() {
                 className={status === key ? "button button-accent" : "button"}
                 key={key}
                 aria-pressed={status === key}
-                onClick={() => setStatus(key)}
+                onClick={() => { if (key !== status) { setBusy(true); setStatus(key); } }}
               >
                 {label}
               </button>
@@ -184,7 +186,7 @@ export function AdminModerationDashboard() {
                   <button
                     key={m.id}
                     className={selected?.id === m.id ? "selected" : ""}
-                    onClick={() => setSelected(m)}
+                    onClick={() => selectMemory(m)}
                   >
                     <strong>{m.title}</strong>
                     <span>
@@ -229,7 +231,7 @@ export function AdminModerationDashboard() {
                 </p>
                 {selected.photo_key && (
                   <figure>
-                    <img
+                    <NativeImage
                       src={`${memoryApi()}/api/memories/admin/${selected.id}/photo`}
                       alt={selected.photo_caption || "জমা দেওয়া ব্যক্তিগত ছবি"}
                     />

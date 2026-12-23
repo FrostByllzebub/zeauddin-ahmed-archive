@@ -28,6 +28,8 @@ jobs:
       - run: npm ci
       - name: Check repository hygiene and locked dependency advisories
         run: npm run check:repository && npm run audit:dependencies
+      - name: Enforce clean repository lint
+        run: npm run lint
       - name: Validate catalog, tests, types and production build
         run: npm run build
       - name: Cache pinned browser engines

@@ -1,5 +1,6 @@
 "use client";
 
+import { useHydrated } from "../../hooks/use-hydrated";
 import { topicNames, topicSlugs } from "../../lib/topics";
 import { readReaderState } from "../../lib/reader-state";
 import SiteBrand from "../../components/site-brand";
@@ -13,7 +14,7 @@ import Link from "../../components/safe-link";
 import { archiveMetadata } from "../../lib/archiveMetadata";
 import { searchTokens } from "../../lib/search-normalization";
 import { fetchArchiveJson,scoreArchiveRecord, matchingRecordIndexes, filterSearchRecords, loadSearchShard, readArchiveQuery, archiveUrl } from "../../lib/archive-search";
-import type { SearchRecord, SearchShard } from "../../lib/archive-search";
+import type { SearchRecord } from "../../lib/archive-search";
 
 const allPublicationsLabel = "সব প্রকাশনা";
 const allYearsLabel = "সব বছর";
@@ -33,39 +34,40 @@ function highlight(text: string, query: string) {
 }
 
 export default function ArchivePage() {
+  const ready = useHydrated();
+  return <ArchiveContent key={String(ready)} ready={ready} search={ready ? window.location.search : ""} />;
+}
+
+function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
+  const initialParams = new URLSearchParams(search);
+  const initialQuery = readArchiveQuery(initialParams, archiveMetadata);
+  const initialTopic = initialParams.get("topic") ?? "";
   const [visibleCount,setVisibleCount] = useState(16);
   const nextResultFocus = useRef<number | null>(null);
   const [excerpts,setExcerpts] = useState<Record<string,string>>({});
-  const [topic,setTopic] = useState("");
-  const [savedOnly,setSavedOnly] = useState(false);
-  const [savedSlugs,setSavedSlugs] = useState<string[]>([]);
-  const [urlReady, setUrlReady] = useState(false);
-  const [query, setQuery] = useState("");
+  const [topic,setTopic] = useState(topicNames.includes(initialTopic as typeof topicNames[number]) ? initialTopic : "");
+  const [savedOnly,setSavedOnly] = useState(initialParams.get("saved") === "1");
+  const [savedSlugs,setSavedSlugs] = useState<string[]>(() => ready ? readReaderState().saved : []);
+  const urlReady = ready;
+  const [query, setQuery] = useState(initialQuery.query);
   const [searchRecords, setSearchRecords] = useState<SearchRecord[]>([]);
-  const [loadedYears, setLoadedYears] = useState<Set<string>>(new Set());
+  const [loadedSearch, setLoadedSearch] = useState("");
   const [indexError, setIndexError] = useState(false);
-  const [activeFilter, setActiveFilter] = useState({ publication: allPublicationsLabel, year: allYearsLabel });
+  const [activeFilter, setActiveFilter] = useState({ publication: initialQuery.publication || allPublicationsLabel, year: initialQuery.year || allYearsLabel });
+  const searchKey = JSON.stringify([query, activeFilter.year]);
+  const resultsReady = loadedSearch === searchKey;
   const searchInputRef = useRef<HTMLInputElement>(null);
   const hasFilters = Boolean(topic) || savedOnly || query.trim().length > 0 || activeFilter.publication !== allPublicationsLabel || activeFilter.year !== allYearsLabel;
 
   useEffect(() => {
-    const state = readArchiveQuery(new URLSearchParams(window.location.search), archiveMetadata);
-    const selectedTopic=new URLSearchParams(window.location.search).get("topic") ?? "";
-    if(topicNames.includes(selectedTopic as typeof topicNames[number])) setTopic(selectedTopic);
-    setSavedOnly(new URLSearchParams(window.location.search).get("saved")==="1");
-    const update=()=>setSavedSlugs(readReaderState().saved); update();
+    const update=()=>setSavedSlugs(readReaderState().saved);
     window.addEventListener("reader-change",update); window.addEventListener("storage",update);
-    setQuery(state.query);
-    setActiveFilter({ publication: state.publication || allPublicationsLabel, year: state.year || allYearsLabel });
-    setUrlReady(true);
     return ()=>{ window.removeEventListener("reader-change",update); window.removeEventListener("storage",update); };
   }, []);
 
   useEffect(() => {
     if (!query.trim() || indexError) return;
     let cancelled = false;
-    setSearchRecords([]);
-    setLoadedYears(new Set());
     const requestedYear = activeFilter.year === allYearsLabel ? "all" : activeFilter.year;
     const controller=new AbortController();
     const legacySearch=async()=>{
@@ -89,7 +91,7 @@ export default function ArchivePage() {
           if(cancelled)throw error;
           return legacySearch();
         }
-      })().then(records=>{if(!cancelled){setSearchRecords(records);setLoadedYears(new Set([requestedYear]));}})
+      })().then(records=>{if(!cancelled){setSearchRecords(records);setLoadedSearch(JSON.stringify([query, activeFilter.year]));}})
         .catch(()=>{if(!cancelled)setIndexError(true);});
     },150);
     return ()=>{cancelled=true;clearTimeout(timer);controller.abort();};
@@ -108,7 +110,7 @@ export default function ArchivePage() {
   const years = [...new Set(archiveMetadata.map((article) => article.publishedAt.slice(0, 4)).filter(Boolean))].sort().reverse();
   const filteredArticles = useMemo(() => {
     const queryActive = Boolean(query.trim());
-    if (queryActive && !loadedYears.size) return [];
+    if (queryActive && !resultsReady) return [];
     return filterSearchRecords(queryActive ? searchRecords : archiveMetadata.map((article) => ({ ...article, excerpt: "" })),
       activeFilter.publication === allPublicationsLabel ? "" : activeFilter.publication,
       activeFilter.year === allYearsLabel ? "" : activeFilter.year)
@@ -127,9 +129,15 @@ export default function ArchivePage() {
           ? a.record.serverRank-b.record.serverRank
           : scoreArchiveRecord(b.record, query) - scoreArchiveRecord(a.record, query) || a.index - b.index
         : a.index - b.index);
-  }, [activeFilter, loadedYears, query, searchRecords, savedOnly, savedSlugs, topic]);
+  }, [activeFilter, resultsReady, query, searchRecords, savedOnly, savedSlugs, topic]);
 
-  useEffect(()=>{setVisibleCount(16);setExcerpts({});},[query,activeFilter,topic,savedOnly]);
+  const filterKey = JSON.stringify([query, activeFilter, topic, savedOnly]);
+  const [previousFilter, setPreviousFilter] = useState(filterKey);
+  if (previousFilter !== filterKey) {
+    setPreviousFilter(filterKey);
+    setVisibleCount(16);
+    setExcerpts({});
+  }
   useEffect(()=>{
     if(nextResultFocus.current===null)return;
     document.querySelectorAll<HTMLElement>('.archive-article-link')[nextResultFocus.current]?.focus();
@@ -159,7 +167,7 @@ export default function ArchivePage() {
     setSavedOnly(false);
     setActiveFilter({ publication: allPublicationsLabel, year: allYearsLabel });
   };
-  const loadingSearch = Boolean(query.trim()) && !loadedYears.size && !indexError;
+  const loadingSearch = Boolean(query.trim()) && !resultsReady && !indexError;
   const resultLabel = loadingSearch ? "লেখাগুলো খোঁজা হচ্ছে" : hasFilters ? `এই খোঁজে ${filteredArticles.length.toLocaleString("bn-BD")} লেখা` : `সূচি · ${archiveMetadata.length.toLocaleString("bn-BD")} লেখা`;
   const queryActive = Boolean(query.trim());
 

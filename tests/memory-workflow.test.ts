@@ -133,7 +133,7 @@ async function submit(
   return handleMemoryRequest(request("/api/memories", "POST", form), env);
 }
 async function data(r: Response) {
-  return (await r.json()) as Record<string, any>;
+  return (await r.json()) as { id: string; code: string; memories: Record<string, unknown>[]; requests: {id: string}[] };
 }
 async function command(env: MemoryEnv, id: string, action: string, extra = {}) {
   return handleMemoryRequest(

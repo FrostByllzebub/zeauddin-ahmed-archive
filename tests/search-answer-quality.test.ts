@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {DatabaseSync} from 'node:sqlite';
+import {DatabaseSync, type SQLInputValue} from 'node:sqlite';
 import {articles} from '../lib/articles';
 import {retrieveSources,handleArchiveAssistant,inferencePayload,type AssistantEnv} from '../server/archive-assistant';
 import {evidenceOptions,validatedAnswer,containsContact,type AssistantSource} from '../lib/assistant-policy';
@@ -22,8 +22,8 @@ test('frozen 64-case relevance set preserves positive targets and rejects judged
 });
 test('scope and missing evidence use ingress admission but never reserve AI quota or call the provider',async t=>{
  const sql=new DatabaseSync(':memory:');sql.exec('CREATE TABLE memory_rate_limits(key TEXT PRIMARY KEY,count INTEGER,expires_at INTEGER)');t.after(()=>sql.close());
- const env={MEMORY_PRIVACY_KEY:'synthetic',CLOUDFLARE_AI_ACCOUNT_ID:'a'.repeat(32),CLOUDFLARE_AI_TOKEN:'synthetic',ASSISTANT_AI_ENABLED:'1',ASSISTANT_AI_FREE_CONFIRMED:'1',DB:{prepare(query:string){return {bind(...values:any[]){assert(!values.some(v=>typeof v==='string'&&v.startsWith('assistant:')),'Unsupported requests must not reserve inference quota');return {async first(){return sql.prepare(query).get(...values)||null;},async run(){return sql.prepare(query).run(...values);}};}};}}} as unknown as AssistantEnv;
- for(const c of fixture.cases.filter((c:any)=>c.kind==='unsupported')){const request=new Request('https://zeauddinahmed.com/api/archive-assistant',{method:'POST',headers:{Origin:'https://zeauddinahmed.com','Content-Type':'application/json'},body:JSON.stringify({question:c.question})});const reply=await (await handleArchiveAssistant(request,env,async()=>{assert.fail('No inference');})).json() as any;assert.equal(reply.mode,'search');assert.equal(reply.reason,'no_match');}
+ const env={MEMORY_PRIVACY_KEY:'synthetic',CLOUDFLARE_AI_ACCOUNT_ID:'a'.repeat(32),CLOUDFLARE_AI_TOKEN:'synthetic',ASSISTANT_AI_ENABLED:'1',ASSISTANT_AI_FREE_CONFIRMED:'1',DB:{prepare(query:string){return {bind(...values:SQLInputValue[]){assert(!values.some(v=>typeof v==='string'&&v.startsWith('assistant:')),'Unsupported requests must not reserve inference quota');return {async first(){return sql.prepare(query).get(...values)||null;},async run(){return sql.prepare(query).run(...values);}};}};}}} as unknown as AssistantEnv;
+ for(const c of fixture.cases.filter((c:{kind?: string; archiveQuery?: string})=>c.kind==='unsupported')){const request=new Request('https://zeauddinahmed.com/api/archive-assistant',{method:'POST',headers:{Origin:'https://zeauddinahmed.com','Content-Type':'application/json'},body:JSON.stringify({question:c.question})});const reply=await (await handleArchiveAssistant(request,env,async()=>{assert.fail('No inference');})).json() as {mode?: string; reason?: string; slugs: string[]};assert.equal(reply.mode,'search');assert.equal(reply.reason,'no_match');}
 });
 test('sentence selection favors local topic coverage and preserves complete negation and numbers',()=>{
  const text='ব্যাংকের খেলাপি ঋণ কমেনি। ব্যাংকের নজরদারি বাড়াতে হবে।';
@@ -42,9 +42,9 @@ test('AI can only select exact server-owned passages, never add an assertion or 
 });
 test('API and downloaded shard ranking agree for all judged archive queries, not just result membership',async()=>{
  const shards=[...publicationArtifacts()].filter(([p])=>p.startsWith('public/search-shards/')).map(([,s])=>JSON.parse(s) as SearchShard),order=new Map(articles.map((a,i)=>[a.slug,i]));
- for(const c of fixture.cases.filter((c:any)=>c.archiveQuery)){
+ for(const c of fixture.cases.filter((c:{kind?: string; archiveQuery?: string})=>c.archiveQuery)){
   const params=new URLSearchParams({q:c.archiveQuery});if(c.year)params.set('year',c.year);
-  const result=await handleArchiveSearch(new Request('https://zeauddinahmed.com/api/archive-search?'+params)).json() as any;
+  const result=await handleArchiveSearch(new Request('https://zeauddinahmed.com/api/archive-search?'+params)).json() as {mode?: string; reason?: string; slugs: string[]};
   const expected=shards.flatMap(s=>matchingRecordIndexes(s,c.archiveQuery).map(i=>s.records[i])).filter(r=>!c.year||r.publishedAt.startsWith(c.year+'-')).sort((a,b)=>scoreArchiveRecord(b,c.archiveQuery)-scoreArchiveRecord(a,c.archiveQuery)||order.get(a.slug)!-order.get(b.slug)!).map(r=>r.slug);
   assert.deepEqual(result.slugs,expected,c.id);assert(c.relevant.some((slug:string)=>expected.slice(0,3).includes(slug)),c.id);
  }

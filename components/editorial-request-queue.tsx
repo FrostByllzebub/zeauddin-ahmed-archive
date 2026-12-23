@@ -13,14 +13,12 @@ type Item = {
 export function EditorialRequestQueue() {
   const [items, setItems] = useState<Item[]>([]),
     [message, setMessage] = useState(""),
-    [busy, setBusy] = useState(false);
+    [busy, setBusy] = useState(true);
   async function load() {
-    setBusy(true);
-    try {
-      const r = await fetch(`${memoryApi()}/api/editorial-requests/admin`, {
+    return fetch(`${memoryApi()}/api/editorial-requests/admin`, {
         credentials: "include",
         cache: "no-store",
-      });
+      }).then(async (r) => {
       if (!r.ok)
         throw Error(
           r.status === 401
@@ -30,12 +28,12 @@ export function EditorialRequestQueue() {
       const d = (await r.json()) as { requests: Item[] };
       setItems(d.requests);
       setMessage("");
-    } catch (e) {
+    }).catch((e: unknown) => {
       setItems([]);
       setMessage(e instanceof Error ? e.message : "আবার চেষ্টা করুন।");
-    } finally {
+    }).finally(() => {
       setBusy(false);
-    }
+    });
   }
   useEffect(() => {
     void load();
@@ -67,7 +65,7 @@ export function EditorialRequestQueue() {
         শুধু মালিকের জন্য। প্রয়োজন হলে প্রদত্ত ইমেইলে আলাদাভাবে যোগাযোগ করুন;
         এখানে কোনো স্বয়ংক্রিয় ইমেইল পাঠানো হয় না।
       </p>
-      <button className="button" disabled={busy} onClick={() => void load()}>
+      <button className="button" disabled={busy} onClick={() => { setBusy(true); void load(); }}>
         তালিকা হালনাগাদ
       </button>
       {message && <p role="status">{message}</p>}

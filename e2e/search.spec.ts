@@ -48,3 +48,18 @@ test('archive respects authoritative API order and retains it with downloaded-sh
  await page.unroute('**/api/archive-search?*');await page.route('**/api/archive-search?*',r=>r.fulfill({status:503,body:'unavailable'}));
  await page.reload();await expect.poll(links).toEqual(hrefs);
 });
+
+
+test('changing filters resets pagination and hides results from the previous request',async({page})=>{
+ await page.goto('/archive');await page.getByRole('button',{name:'আরও লেখা দেখুন'}).click();
+ await expect(page.locator('.archive-article-link')).toHaveCount(32);
+ let release:()=>void=()=>{};
+ const gate=new Promise<void>(resolve=>{release=resolve;});
+ await page.route('**/api/archive-search?*',async route=>{await gate;await route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({format:1,slugs:[],total:0})});});
+ await page.getByRole('searchbox').fill('অস্তিত্বহীনশব্দপরীক্ষা');
+ await expect(page.getByRole('status')).toContainText('খোঁজা হচ্ছে');
+ await expect(page.locator('.archive-article-link')).toHaveCount(0);
+ release();await expect(page.getByRole('status')).toContainText('০ লেখা');
+ await page.getByRole('button',{name:'খোঁজার শব্দ মুছুন'}).click();
+ await expect(page.locator('.archive-article-link')).toHaveCount(16);
+});

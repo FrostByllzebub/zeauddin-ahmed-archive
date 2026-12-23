@@ -7,7 +7,7 @@ const checks=[];const times:number[]=[];
 for(const c of fixture.cases){
  const started=performance.now(),found=retrieveSources(c.question).sources;times.push(performance.now()-started);
  const ids=found.map(s=>s.slug);let archiveIds:string[]=[];
- if(c.archiveQuery){const params=new URLSearchParams({q:c.archiveQuery});if(c.year)params.set('year',c.year);archiveIds=(await (await handleArchiveSearch(new Request('https://zeauddinahmed.com/api/archive-search?'+params))).json() as any).slugs??[];}
+ if(c.archiveQuery){const params=new URLSearchParams({q:c.archiveQuery});if(c.year)params.set('year',c.year);archiveIds=(await (await handleArchiveSearch(new Request('https://zeauddinahmed.com/api/archive-search?'+params))).json() as {slugs?: string[]}).slugs??[];}
  checks.push({id:c.id,kind:c.kind,question:c.question,assistantTop3:ids,assistantPass:c.kind==='unsupported'?ids.length===0:c.relevant.some((s:string)=>ids.includes(s)),exclusionsPass:!(c.excluded??[]).some((s:string)=>ids.includes(s)),assistantTop1:c.relevant.includes(ids[0]),archiveTop3:archiveIds.slice(0,3),archivePass:!c.archiveQuery?null:c.relevant.some((s:string)=>archiveIds.slice(0,3).includes(s))});
 }
 const positives=checks.filter(c=>c.kind==='positive'),negatives=checks.filter(c=>c.kind==='unsupported');

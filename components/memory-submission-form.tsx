@@ -1,4 +1,6 @@
 "use client";
+import NativeImage from "./native-image";
+import { useHydrated } from "../hooks/use-hydrated";
 import { prepareMemoryPhoto } from "../lib/prepare-memory-photo";
 import { useEffect, useRef, useState } from "react";
 import type { FormEvent } from "react";
@@ -21,8 +23,8 @@ const initial = {
 };
 export function MemorySubmissionForm() {
   const [values, setValues] = useState(initial),
-    [ready, setReady] = useState(false),
-    [photo, setPhoto] = useState<File | null>(null),
+    ready = useHydrated(),
+    [photo, updatePhoto] = useState<File | null>(null),
     [photoUrl, setPhotoUrl] = useState(""),
     [errors, setErrors] = useState<Record<string, string>>({}),
     [preview, setPreview] = useState(false),
@@ -35,7 +37,6 @@ export function MemorySubmissionForm() {
     key = useRef("");
   useEffect(() => {
     key.current = crypto.randomUUID();
-    setReady(true);
   }, []);
   useEffect(() => {
     if (preview) document.getElementById("memory-preview-title")?.focus();
@@ -43,15 +44,11 @@ export function MemorySubmissionForm() {
   useEffect(() => {
     if (receipt) document.getElementById("memory-success")?.focus();
   }, [receipt]);
-  useEffect(() => {
-    if (!photo) {
-      setPhotoUrl("");
-      return;
-    }
-    const url = URL.createObjectURL(photo);
-    setPhotoUrl(url);
-    return () => URL.revokeObjectURL(url);
-  }, [photo]);
+  function setPhoto(file: File | null) {
+    setPhotoUrl(file ? URL.createObjectURL(file) : "");
+    updatePhoto(file);
+  }
+  useEffect(() => () => { if (photoUrl) URL.revokeObjectURL(photoUrl); }, [photoUrl]);
   function update(name: string, value: string) {
     setValues((v) => ({ ...v, [name]: value }));
     setErrors((e) => ({ ...e, [name]: "" }));
@@ -271,7 +268,7 @@ export function MemorySubmissionForm() {
           </p>
           {photoUrl && (
             <figure>
-              <img
+              <NativeImage
                 src={photoUrl}
                 alt={values.photoCaption || "আপনার নির্বাচিত ছবি"}
               />
@@ -434,7 +431,7 @@ export function MemorySubmissionForm() {
             </label>
             {photoUrl && (
               <div className="memory-photo-preview">
-                <img
+                <NativeImage
                   src={photoUrl}
                   alt="নির্বাচিত ছবির প্রিভিউ"
                   onError={() => {

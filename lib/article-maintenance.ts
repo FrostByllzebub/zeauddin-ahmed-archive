@@ -21,7 +21,9 @@ export function restoreArticleMaintenance(article: ArchiveArticle): ArchiveArtic
   if (!review) return article;
   if (article.printedPublishedAt !== review.printedPublishedAt) throw new Error(`Unrecorded printed date change: ${article.slug}`);
   if (article.hideOriginalSource !== review.hideOriginalSource) throw new Error(`Unrecorded source visibility change: ${article.slug}`);
-  const { printedPublishedAt, hideOriginalSource, ...original } = article;
+  const original = { ...article };
+  delete original.printedPublishedAt;
+  delete original.hideOriginalSource;
   const result = { ...original, slug: review.oldSlug,
     body: article.body.map(section => ({ ...section, paragraphs: [...section.paragraphs] })) };
   for (const edit of review.edits) {

@@ -1,4 +1,5 @@
 "use client";
+import NativeImage from "./native-image";
 import { useEffect, useState } from "react";
 import { memoryApi } from "../lib/memory-client";
 type Memory = {
@@ -18,7 +19,6 @@ export function MemoryCollection() {
     [open, setOpen] = useState<string | null>(null),
     [limit, setLimit] = useState(6);
   function load() {
-    setState("loading");
     fetch(`${memoryApi()}/api/memories`, { cache: "no-store" })
       .then(async (r) => {
         if (!r.ok) throw Error();
@@ -29,12 +29,13 @@ export function MemoryCollection() {
       .catch(() => setState("error"));
   }
   useEffect(() => {
+    const refresh = () => { setState("loading"); load(); };
     load();
-    window.addEventListener("memories-updated", load);
-    window.addEventListener("focus", load);
+    window.addEventListener("memories-updated", refresh);
+    window.addEventListener("focus", refresh);
     return () => {
-      window.removeEventListener("memories-updated", load);
-      window.removeEventListener("focus", load);
+      window.removeEventListener("memories-updated", refresh);
+      window.removeEventListener("focus", refresh);
     };
   }, []);
   return (
@@ -58,7 +59,7 @@ export function MemoryCollection() {
       ) : state === "error" ? (
         <div className="memory-empty">
           <p>এই মুহূর্তে স্মৃতিগুলো খোলা যাচ্ছে না।</p>
-          <button className="button" onClick={load}>
+          <button className="button" onClick={() => { setState("loading"); load(); }}>
             আবার চেষ্টা করুন
           </button>
         </div>
@@ -81,7 +82,7 @@ export function MemoryCollection() {
               <article className="memory-story-card" key={m.id}>
                 {m.photoUrl && (
                   <figure>
-                    <img
+                    <NativeImage
                       src={`${memoryApi()}${m.photoUrl}`}
                       alt={m.photoCaption || "স্মৃতির সঙ্গে প্রকাশিত ছবি"}
                       loading="lazy"

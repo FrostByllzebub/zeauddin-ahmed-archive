@@ -1,20 +1,21 @@
 "use client";
 
 import { readReaderState, writeReaderState } from "../lib/reader-state";
+import { useSavedArticle } from "../hooks/use-saved-article";
 import ReaderPreferences from "./reader-preferences";
 import { useEffect, useState } from "react";
 
 type ArticleReadingToolsProps = { title: string };
 
 export default function ArticleReadingTools({ title }: ArticleReadingToolsProps) {
-  const [saved, setSaved] = useState(false);
+  const saved = useSavedArticle();
   const [progress, setProgress] = useState(0);
   const [showTop, setShowTop] = useState(false);
   const [message, setMessage] = useState("");
 
   useEffect(() => {
     const slug=window.location.pathname.split("/").pop()!;
-    const initial=readReaderState(); setSaved(initial.saved.includes(slug));
+    const initial=readReaderState();
     const body=document.querySelector<HTMLElement>(".article-body");
     if (window.location.hash === "#continue-reading" && initial.last?.slug === slug && body) {
       const resume=initial.last.progress;
@@ -32,7 +33,7 @@ export default function ArticleReadingTools({ title }: ArticleReadingToolsProps)
     };
     let frame=0;
     const schedule=()=>{if(!frame)frame=requestAnimationFrame(()=>{frame=0;update();});};
-    update();
+    schedule();
     window.addEventListener("scroll", schedule, { passive: true });
     window.addEventListener("resize", schedule);
     return () => {
@@ -76,7 +77,7 @@ export default function ArticleReadingTools({ title }: ArticleReadingToolsProps)
     <div className="reading-progress" aria-hidden="true"><span style={{ width: `${progress}%` }} /></div>
     <ReaderPreferences />
     <div className="article-tools" aria-label="লেখা ব্যবহারের সরঞ্জাম">
-      <button type="button" aria-pressed={saved} onClick={() => { const state=readReaderState();const slug=window.location.pathname.split("/").pop()!; const next=!state.saved.includes(slug); if (next && state.saved.length>=100) { announce("সর্বোচ্চ ১০০টি লেখা সংরক্ষণ করা যায়");return; } if(writeReaderState({...state,saved:next?[slug,...state.saved]:state.saved.filter(s=>s!==slug)})) { setSaved(next); announce(next?"লেখাটি সংরক্ষিত হয়েছে":"সংরক্ষণ সরানো হয়েছে"); } else announce("এই ব্রাউজারে সংরক্ষণ করা যাচ্ছে না"); }}>{saved?"সংরক্ষিত":"সংরক্ষণ করুন"}</button>
+      <button type="button" aria-pressed={saved} onClick={() => { const state=readReaderState();const slug=window.location.pathname.split("/").pop()!; const next=!state.saved.includes(slug); if (next && state.saved.length>=100) { announce("সর্বোচ্চ ১০০টি লেখা সংরক্ষণ করা যায়");return; } if(writeReaderState({...state,saved:next?[slug,...state.saved]:state.saved.filter(s=>s!==slug)})) { announce(next?"লেখাটি সংরক্ষিত হয়েছে":"সংরক্ষণ সরানো হয়েছে"); } else announce("এই ব্রাউজারে সংরক্ষণ করা যাচ্ছে না"); }}>{saved?"সংরক্ষিত":"সংরক্ষণ করুন"}</button>
       <button type="button" onClick={() => window.print()}>প্রিন্ট</button>
       <button type="button" onClick={() => void copyArticle()}>কপি</button>
       <button type="button" onClick={() => void shareArticle()}>শেয়ার</button>

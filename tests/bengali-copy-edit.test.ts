@@ -29,7 +29,7 @@ test('paragraph correction preserves the input, metadata and paragraph boundarie
   const result = applyCopyEdits(sample, [{ field: 'body.0.paragraphs.0', before: 'রিমাণ্ড', after: 'রিমান্ড', occurrences: 1, reason: 'বিদেশি শব্দে ন' }]);
   assert.equal(sample.body[0].paragraphs[0], 'রিমাণ্ডে ১২ জন।');
   assert.deepEqual(result.body, [{ heading: 'শিরোনাম', paragraphs: ['রিমান্ডে ১২ জন।', 'অপরিবর্তিত।'] }]);
-  const { body: originalBody, ...originalMetadata } = sample;
-  const { body: revisedBody, ...revisedMetadata } = result;
+  const originalMetadata = { ...sample, body: undefined };
+  const revisedMetadata = { ...result, body: undefined };
   assert.deepEqual(revisedMetadata, originalMetadata);
 });

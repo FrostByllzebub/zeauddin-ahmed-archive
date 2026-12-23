@@ -81,7 +81,7 @@ async function audit(env: Env, entityId: string, action: string, actorId: string
   await env.DB.prepare("INSERT INTO audit_events (entity_type, entity_id, action, actor_id, details) VALUES ('memory', ?, ?, ?, ?)").bind(entityId, action, actorId, JSON.stringify(details)).run();
 }
 
-export default {
+const worker = {
   async fetch(request: Request, env: AccessEnv): Promise<Response> {
     const url = new URL(request.url);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: corsHeaders(request) });
@@ -194,3 +194,5 @@ export default {
     }
   },
 };
+
+export default worker;

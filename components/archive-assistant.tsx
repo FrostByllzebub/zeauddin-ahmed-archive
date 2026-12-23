@@ -3,12 +3,13 @@ import {useEffect,useRef,useState,type FormEvent} from 'react';
 import {usePathname} from 'next/navigation';
 import {assistantSuggestions,containsContact,isAssistantReply,type AssistantReply} from '../lib/assistant-policy';
 
+import {useHydrated} from "../hooks/use-hydrated";
+
 type Turn={question:string;reply:AssistantReply};
 export default function ArchiveAssistant(){
-  const path=usePathname(),[ready,setReady]=useState(false),[open,setOpen]=useState(false),[question,setQuestion]=useState(''),[turns,setTurns]=useState<Turn[]>([]),[busy,setBusy]=useState(false),[error,setError]=useState('');
+  const path=usePathname(),ready=useHydrated(),[open,setOpen]=useState(false),[question,setQuestion]=useState(''),[turns,setTurns]=useState<Turn[]>([]),[busy,setBusy]=useState(false),[error,setError]=useState('');
   const dialog=useRef<HTMLDialogElement>(null),launcher=useRef<HTMLButtonElement>(null),input=useRef<HTMLTextAreaElement>(null),result=useRef<HTMLElement>(null),conversation=useRef<HTMLDivElement>(null),pending=useRef<AbortController|null>(null),wasOpen=useRef(false);
   const hidden=path?.startsWith('/admin');
-  useEffect(()=>setReady(true),[]);
   useEffect(()=>{
     if(open){dialog.current?.showModal();input.current?.focus();}
     else if(wasOpen.current){pending.current?.abort();launcher.current?.focus({preventScroll:true});}

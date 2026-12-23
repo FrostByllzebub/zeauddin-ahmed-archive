@@ -18,7 +18,7 @@ const temporary=fs.mkdtempSync(path.join(os.tmpdir(),'zea-release-attestation-')
 try{
  execFileSync('gh',['run','download',runId,'--repo','FrostByllzebub/zeauddin-ahmed-archive','--name',`release-candidate-${runId}-${run.run_attempt}`,'--dir',temporary],{stdio:'pipe'});
  const proof=JSON.parse(fs.readFileSync(path.join(temporary,'ci-attestation.json'),'utf8'));
- if(proof.commit!==evidence.candidate.githubCommit||proof.fingerprint!==source.fingerprint||proof.schema!==source.schema||!['repository','dependencies','buildTestsTypes','browser'].every(k=>proof.checks[k]===true))throw Error('Release refused: exact-code CI artifact does not match');
+ if(proof.commit!==evidence.candidate.githubCommit||proof.fingerprint!==source.fingerprint||proof.schema!==source.schema||!['lint','repository','dependencies','buildTestsTypes','browser'].every(k=>proof.checks[k]===true))throw Error('Release refused: exact-code CI artifact does not match');
 }finally{
  if(path.dirname(temporary)!==os.tmpdir()||!path.basename(temporary).startsWith('zea-release-attestation-'))throw Error('Unsafe temporary path');
  fs.rmSync(temporary,{recursive:true,force:true});

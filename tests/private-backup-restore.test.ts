@@ -22,7 +22,7 @@ test('backup contract rejects omitted tables/counts and distinguishes historical
   assert.throws(()=>validateBackupSnapshot({format:1,tables:{}}),/Missing/);
   const missing=structuredClone(data);delete missing.tables.works;assert.throws(()=>validateBackupSnapshot(missing),/Missing/);
   const wrong=structuredClone(data);wrong.rowCounts.memory_rate_limits=2;assert.throws(()=>validateBackupSnapshot(wrong),/count mismatch/);
-  const historical:any=structuredClone(data);delete historical.expectedTables;delete historical.tables.performance_counts;delete historical.rowCounts.performance_counts;historical.schema=historical.schema.filter((r:any)=>r.name!=='performance_counts');
+  const historical: Omit<typeof data, "expectedTables"> & {expectedTables?: typeof data.expectedTables} = structuredClone(data);delete historical.expectedTables;delete historical.tables.performance_counts;delete historical.rowCounts.performance_counts;historical.schema=historical.schema.filter((r)=>r.name!=='performance_counts');
   assert.equal(validateBackupSnapshot(historical).scope,'historical-11-table-snapshot');
 });
 
@@ -38,6 +38,6 @@ test('restore CLI verifies all rows, refuses overwrites and never executes snaps
   const bad=structuredClone(data);bad.schema[0].sql+='; CREATE TABLE injected (value text)';fs.writeFileSync(input,JSON.stringify(bad));
   const rejected=path.join(folder,'rejected.sqlite');assert.notEqual(run(rejected).status,0);
   const db=new DatabaseSync(rejected,{readOnly:true});assert.equal(db.prepare("SELECT count(*) AS n FROM sqlite_master WHERE name='injected'").get()!.n,0);db.close();
-  const incomplete:any=structuredClone(data);delete incomplete.tables.memory_submissions;fs.writeFileSync(input,JSON.stringify(incomplete));
+  const incomplete=structuredClone(data);delete incomplete.tables.memory_submissions;fs.writeFileSync(input,JSON.stringify(incomplete));
   const absent=path.join(folder,'must-not-exist.sqlite');assert.notEqual(run(absent).status,0);assert.equal(fs.existsSync(absent),false);
 });

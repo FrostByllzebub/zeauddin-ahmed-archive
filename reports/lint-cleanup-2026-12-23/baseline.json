@@ -1,0 +1,698 @@
+{
+  "errors": 296,
+  "warnings": 57,
+  "files": [
+    {
+      "path": "app/archive/page.tsx",
+      "errors": 3,
+      "warnings": 1,
+      "rules": {
+        "@typescript-eslint/no-unused-vars": 1,
+        "react-hooks/set-state-in-effect": 3
+      }
+    },
+    {
+      "path": "app/articles/[slug]/page.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "rules": {
+        "@next/next/no-img-element": 1
+      }
+    },
+    {
+      "path": "backend/src/index.ts",
+      "errors": 0,
+      "warnings": 1,
+      "rules": {
+        "import/no-anonymous-default-export": 1
+      }
+    },
+    {
+      "path": "components/admin-moderation-dashboard.tsx",
+      "errors": 2,
+      "warnings": 2,
+      "rules": {
+        "react-hooks/set-state-in-effect": 2,
+        "react-hooks/exhaustive-deps": 1,
+        "@next/next/no-img-element": 1
+      }
+    },
+    {
+      "path": "components/archive-assistant.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "rules": {
+        "react-hooks/set-state-in-effect": 1
+      }
+    },
+    {
+      "path": "components/article-reading-tools.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "rules": {
+        "react-hooks/set-state-in-effect": 1
+      }
+    },
+    {
+      "path": "components/editorial-request-queue.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "rules": {
+        "react-hooks/set-state-in-effect": 1
+      }
+    },
+    {
+      "path": "components/environment-banner.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "rules": {
+        "react-hooks/set-state-in-effect": 1
+      }
+    },
+    {
+      "path": "components/memory-collection.tsx",
+      "errors": 1,
+      "warnings": 1,
+      "rules": {
+        "react-hooks/set-state-in-effect": 1,
+        "@next/next/no-img-element": 1
+      }
+    },
+    {
+      "path": "components/memory-submission-form.tsx",
+      "errors": 2,
+      "warnings": 2,
+      "rules": {
+        "react-hooks/set-state-in-effect": 2,
+        "@next/next/no-img-element": 2
+      }
+    },
+    {
+      "path": "components/site-brand.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "rules": {
+        "@next/next/no-img-element": 1
+      }
+    },
+    {
+      "path": "lib/article-maintenance.ts",
+      "errors": 0,
+      "warnings": 2,
+      "rules": {
+        "@typescript-eslint/no-unused-vars": 2
+      }
+    },
+    {
+      "path": "lib/articles.ts",
+      "errors": 0,
+      "warnings": 1,
+      "rules": {
+        "@typescript-eslint/no-unused-vars": 1
+      }
+    },
+    {
+      "path": "scripts/audit-catalog-baseline.ts",
+      "errors": 2,
+      "warnings": 1,
+      "rules": {
+        "@typescript-eslint/no-explicit-any": 2,
+        "@typescript-eslint/no-unused-vars": 1
+      }
+    },
+    {
+      "path": "scripts/audit-catalog-live.ts",
+      "errors": 2,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-explicit-any": 2
+      }
+    },
+    {
+      "path": "scripts/audit-publisher-availability.ts",
+      "errors": 1,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-explicit-any": 1
+      }
+    },
+    {
+      "path": "scripts/clean-2020-article-text.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/evaluate-search-quality.ts",
+      "errors": 1,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-explicit-any": 1
+      }
+    },
+    {
+      "path": "scripts/monitor-production.mjs",
+      "errors": 0,
+      "warnings": 1,
+      "rules": {
+        "@typescript-eslint/no-unused-expressions": 1
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-01-05.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-01-12.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-01-19.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-01-26.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-02-02.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-02-09.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-02-16.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-02-23.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-03-01.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-03-08.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-03-15.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-03-22.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-03-29.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-04-06.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-04-12.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-04-19.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-04-26.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-05-03.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-05-10.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-05-17.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-05-31.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-06-07.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-06-14.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-06-21.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-06-28.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-07-05.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-07-12.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-07-19.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-07-26.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-08-09.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-08-17.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-08-23.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-08-30.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-09-06.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-09-13.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-09-20.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-09-27.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-10-04.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-10-11.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-10-18.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-10-25.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-11-01.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-11-08.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-11-15.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-11-22.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-11-29.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-12-06.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-12-13.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-12-20-additional.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-2020-12-20.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/proofread-bagha-jatin.cjs",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 3
+      }
+    },
+    {
+      "path": "scripts/record-quality-review.ts",
+      "errors": 1,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-explicit-any": 1
+      }
+    },
+    {
+      "path": "scripts/report-quality-backlog.ts",
+      "errors": 23,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-explicit-any": 23
+      }
+    },
+    {
+      "path": "scripts/stage-samprotik-deshkal-2021-12-23.cjs",
+      "errors": 1,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-require-imports": 1
+      }
+    },
+    {
+      "path": "scripts/validate-quality-ledger.ts",
+      "errors": 13,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-explicit-any": 13
+      }
+    },
+    {
+      "path": "server/memories.ts",
+      "errors": 0,
+      "warnings": 2,
+      "rules": {
+        "@typescript-eslint/no-unused-vars": 2
+      }
+    },
+    {
+      "path": "server/worker.ts",
+      "errors": 0,
+      "warnings": 2,
+      "rules": {
+        "@typescript-eslint/no-unused-vars": 1,
+        "import/no-anonymous-default-export": 1
+      }
+    },
+    {
+      "path": "tests/abuse-policy.test.ts",
+      "errors": 10,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-explicit-any": 10
+      }
+    },
+    {
+      "path": "tests/archive-assistant.test.ts",
+      "errors": 12,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-explicit-any": 12
+      }
+    },
+    {
+      "path": "tests/automated-backup.test.ts",
+      "errors": 5,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-explicit-any": 5
+      }
+    },
+    {
+      "path": "tests/bengali-copy-edit.test.ts",
+      "errors": 0,
+      "warnings": 2,
+      "rules": {
+        "@typescript-eslint/no-unused-vars": 2
+      }
+    },
+    {
+      "path": "tests/memory-workflow.test.ts",
+      "errors": 1,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-explicit-any": 1
+      }
+    },
+    {
+      "path": "tests/private-backup-restore.test.ts",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-explicit-any": 3
+      }
+    },
+    {
+      "path": "tests/production-monitoring.test.ts",
+      "errors": 3,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-explicit-any": 3
+      }
+    },
+    {
+      "path": "tests/release-safety.test.ts",
+      "errors": 9,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-explicit-any": 9
+      }
+    },
+    {
+      "path": "tests/search-answer-quality.test.ts",
+      "errors": 5,
+      "warnings": 0,
+      "rules": {
+        "@typescript-eslint/no-explicit-any": 5
+      }
+    }
+  ],
+  "excludedLocalScratch": {
+    "files": 68,
+    "errors": 36,
+    "warnings": 37
+  }
+}

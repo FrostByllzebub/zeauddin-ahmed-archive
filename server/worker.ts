@@ -6,12 +6,12 @@ import { handleBackup } from "./backup";
 import { handleAutomatedBackup } from "./automated-backup";
 import { secureResponse } from "./security";
 import siteHandler from "vinext/server/fetch-handler";
-import { handleMemoryRequest, type MemoryEnv } from "./memories";
+import { handleMemoryRequest } from "./memories";
 import { retiredSiteRedirect } from "../lib/site-redirects";
 import { handleEditorialRequest } from "./editorial-requests";
 import { observeRequest, healthResponse } from "./monitoring";
 import { handleArchiveAssistant, type AssistantEnv } from "./archive-assistant";
-export default {
+const worker = {
   async fetch(request: Request, env: AssistantEnv, ctx: ExecutionContext) {
     const secure=(value:Response)=>releaseResponse(request,secureResponse(request,value,env.CSP_REPORT_ONLY === "1"));
     return secure(await observeRequest(request, async () => {
@@ -34,3 +34,5 @@ export default {
     }));
   },
 };
+
+export default worker;

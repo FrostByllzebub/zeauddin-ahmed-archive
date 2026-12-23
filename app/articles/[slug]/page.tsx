@@ -1,3 +1,4 @@
+import NativeImage from "../../../components/native-image";
 import { relatedArticles } from "../../../lib/related-articles";
 import SiteBrand from "../../../components/site-brand";
 import type { Metadata } from "next";
@@ -53,7 +54,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <ArticleReadingTools title={article.title} />
       <nav className="article-breadcrumb" aria-label="লেখার অবস্থান"><Link href="/archive">← আর্কাইভে ফিরুন</Link><span aria-hidden="true">/</span><span aria-current="page">{article.title}</span></nav>
       <div className="page-heading"><p className="eyebrow">{article.publication} · {article.publishedDateLabel}</p><h1>{article.title}</h1></div>
-      <figure className="article-hero"><img src={heroImage} alt={cover?.alt ?? article.title} {...articleImages[heroImage]} /><figcaption className="sr-only">{cover?.disclosure ?? (article.heroCaption || article.title)}</figcaption></figure>
+      <figure className="article-hero"><NativeImage src={heroImage} alt={cover?.alt ?? article.title} {...articleImages[heroImage]} /><figcaption className="sr-only">{cover?.disclosure ?? (article.heroCaption || article.title)}</figcaption></figure>
       {article.archiveNote && <aside className="content-card" aria-label="সংরক্ষণ সম্পর্কিত তথ্য"><p>{article.archiveNote}</p></aside>}
       <ArticlePublicationHistory slug={article.slug} />
       <div className="content-columns"><div className="content-card article-body">

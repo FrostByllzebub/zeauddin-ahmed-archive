@@ -10,6 +10,7 @@ Production is https://zeauddinahmed.com, published through Sites to the configur
 
 - `npm run prepare:publication`: validate source assets/dates/rights, regenerate all derived files, then verify agreement and Bengali search/filter behavior.
 - `npm run validate:website`: read-only check; stale or invalid derived output fails.
+- `npm run lint`: zero-error, zero-warning source lint; required by GitHub CI. Local research and generated output are excluded, while explicit CommonJS scripts retain their native module syntax.
 - `npm run test:website`: normalization, search, filters and rejection tests.
 - `npm run build`: Sites build with mandatory source, search, test and rendered-HTML gates.
 - `npm run build:pages`: optional compatibility static export; current GitHub CI uses `npm run build`.

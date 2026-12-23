@@ -410,7 +410,12 @@ export async function handleMemoryRequest(
         ).all();
         return response(request, {
           memories: rows.results.map(
-            ({ token_hash, submission_key, ...row }) => row,
+            (record) => {
+              const row = { ...record };
+              delete row.token_hash;
+              delete row.submission_key;
+              return row;
+            },
           ),
           requests: requests.results,
         });

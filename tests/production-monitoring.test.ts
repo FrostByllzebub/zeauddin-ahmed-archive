@@ -15,7 +15,7 @@ test('Worker failures expose fixed categories, without request or exception data
   await observeRequest(request,async()=>new Response(null,{status:500}),s=>logs.push(s));assert.equal(logs.length,2);
 });
 test('health probe is read-only, no-store and reveals no private storage contents',async()=>{
-  let writes=0;const env={MEMORY_PRIVACY_KEY:'synthetic',MEMORY_EDITOR_EMAIL:'editor@example.org',DB:{prepare(sql:string){assert.equal(sql,'SELECT 1 AS ok');return {async first(){return {ok:1};},run(){writes++;}};}},BUCKET:{async list(options:any){assert.deepEqual(options,{limit:1});return {objects:[{key:'PRIVATE'}]};}}} as unknown as MemoryEnv;
+  let writes=0;const env={MEMORY_PRIVACY_KEY:'synthetic',MEMORY_EDITOR_EMAIL:'editor@example.org',DB:{prepare(sql:string){assert.equal(sql,'SELECT 1 AS ok');return {async first(){return {ok:1};},run(){writes++;}};}},BUCKET:{async list(options:RequestInit){assert.deepEqual(options,{limit:1});return {objects:[{key:'PRIVATE'}]};}}} as unknown as MemoryEnv;
   const request=new Request('https://example.org/api/health');
   const response=await healthResponse(request,env);assert.equal(response.status,200);assert.equal(response.headers.get('cache-control'),'no-store');assert(!JSON.stringify(await response.json()).includes('PRIVATE'));assert.equal(writes,0);
   assert.equal((await healthResponse(new Request(request,{method:'POST'}),env)).status,405);
@@ -35,8 +35,8 @@ test('backup health distinguishes disabled, overdue, failed recovery and expired
 });
 test('monitor retries failures, refuses redirects, uses only read-only allowlisted origins and sanitizes results',async()=>{
   let failHome=1;const methods:string[]=[];
-  const request=async(raw:any,options:any)=>{
-    const url=new URL(raw);assert(['https://zeauddinahmed.com','https://api.github.com'].includes(url.origin));assert.equal(options.redirect,'manual');methods.push(options.method);if(url.origin!=='https://api.github.com')assert(!options.headers.Authorization);
+  const request:typeof fetch=async(raw,options)=>{
+    const url=new URL(raw instanceof Request ? raw.url : raw);assert(['https://zeauddinahmed.com','https://api.github.com'].includes(url.origin));assert(options);assert.equal(options.redirect,'manual');methods.push(options.method ?? "GET");if(url.origin!=='https://api.github.com')assert(!new Headers(options.headers).get('Authorization'));
     if(url.pathname==='/') {if(failHome-->0)throw Error('PRIVATE network diagnostic');}
     if(url.pathname==='/archive')return new Response('PRIVATE',{status:302,headers:{Location:'https://evil.example'}});
     const body=url.pathname.includes('private-backup.yml/runs')?{workflow_runs:[run]}:url.pathname.endsWith('private-backup.yml')?{state:'active'}:url.pathname.endsWith('/artifacts')?{artifacts:[artifact]}:url.pathname==='/api/health'?{ok:true}:url.pathname==='/api/archive-search'?{format:1,slugs:['a'],total:1}:url.pathname==='/search-manifest.json'?{format:3,years:['2026']}:url.pathname==='/search-shards/2026.json'?{records:[{}]}:url.pathname==='/api/memories'?{memories:[]}:null;

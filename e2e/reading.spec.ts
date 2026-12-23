@@ -26,3 +26,13 @@ test('article images load and print layout retains readable content',async({page
  await page.goto(article);await expect.poll(()=>page.locator('.article-hero img').evaluateAll(imgs=>imgs.length>0&&imgs.every(img=>(img as HTMLImageElement).naturalWidth>0))).toBe(true);
  await noOverflow(page);await page.emulateMedia({media:'print'});await expect(page.locator('.article-body')).toBeVisible();await expect(page.locator('.article-tools')).toBeHidden();
 });
+
+
+test('bookmark controls follow reader-store changes without a reload',async({page})=>{
+ await page.goto(article);
+ const save=page.getByRole('button',{name:'সংরক্ষণ করুন',exact:true});await expect(save).toBeVisible();
+ await page.evaluate(()=>{const slug=location.pathname.split('/').pop()!;localStorage.setItem('zea-reader-v1',JSON.stringify({saved:[slug],size:20,theme:'paper'}));window.dispatchEvent(new Event('reader-change'));});
+ await expect(page.getByRole('button',{name:'সংরক্ষিত',exact:true})).toHaveAttribute('aria-pressed','true');
+ await page.evaluate(()=>{localStorage.removeItem('zea-reader-v1');window.dispatchEvent(new StorageEvent('storage',{key:'zea-reader-v1'}));});
+ await expect(save).toHaveAttribute('aria-pressed','false');
+});

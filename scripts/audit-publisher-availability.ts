@@ -14,7 +14,7 @@ for(const article of articles)for(const url of new Set([article.originalUrl,...(
 }
 const normalize=(text:string)=>text.normalize('NFC').replace(/[^\p{L}\p{M}\p{N}]+/gu,' ').trim().replace(/\s+/g,' ');
 const strip=(html:string)=>html.replace(/<!--[\s\S]*?-->/g,' ').replace(/<script\b[\s\S]*?<\/script>/gi,' ').replace(/<style\b[\s\S]*?<\/style>/gi,' ').replace(/<[^>]*>/g,' ').replace(/&(?:nbsp|amp|quot|#39|#x27);/g,' ');
-const entries=[...references],results:any[]=[];let next=0;
+const entries=[...references],results: Array<{url: string; status?: number; classification: string; [key: string]: unknown}>=[];let next=0;
 await Promise.all(Array.from({length:4},async()=>{while(next<entries.length){
  const [url,rows]=entries[next++];
  try{

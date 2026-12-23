@@ -1,3 +1,4 @@
+import type { PriorSpellingReport } from './quality-report-types';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
@@ -13,8 +14,8 @@ const directory = 'reports/catalog-quality-2026-12';
 const target = path.join(directory, 'baseline.json');
 if (fs.existsSync(target)) throw new Error('Baseline already exists; retain it and create a separate progress checkpoint.');
 const hash = (value: unknown) => createHash('sha256').update(JSON.stringify(value)).digest('hex');
-const previous = JSON.parse(fs.readFileSync('reports/bengali-spelling-review.json', 'utf8'));
-const priorBySlug = new Map<string, any>(previous.records.map((r: any) => [r.slug, r]));
+const previous = JSON.parse(fs.readFileSync('reports/bengali-spelling-review.json', 'utf8')) as PriorSpellingReport;
+const priorBySlug = new Map(previous.records.map((r) => [r.slug, r]));
 const artifacts = publicationArtifacts();
 const artifactDrift = [...artifacts].filter(([file, content]) => !fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== content).map(([file]) => file);
 const groups = (key: (a: typeof articles[number]) => string) => {
@@ -42,4 +43,4 @@ const baseline={format:1,createdAt:new Date().toISOString(),commit:execFileSync(
 fs.mkdirSync(directory,{recursive:true});
 fs.writeFileSync(target,JSON.stringify(baseline,null,2)+'\n');
 fs.writeFileSync(path.join(directory,'ledger.json'),JSON.stringify({format:1,baseline:'baseline.json',owner:'archive editorial maintainer',records:records.map(({number,slug,title,url,textSha256,paragraphCount,review})=>({number,slug,title,url,baselineTextSha256:textSha256,paragraphCount,...review}))},null,2)+'\n');
-console.log(JSON.stringify({...baseline.counts,artifactDrift,duplicateTitleGroups:baseline.duplicateTitles.length,duplicateBodyGroups:baseline.duplicateBodies.length,sharedOriginalUrlGroups:baseline.sharedOriginalUrls.length,redirectProblems:baseline.redirectProblems.length,integrityFailures:records.filter(r=>Object.values(r.integrity).some(v=>!v)).map(r=>({slug:r.slug,...r.integrity})),search:search.map(({slugs,...r})=>r)},null,2));
+console.log(JSON.stringify({...baseline.counts,artifactDrift,duplicateTitleGroups:baseline.duplicateTitles.length,duplicateBodyGroups:baseline.duplicateBodies.length,sharedOriginalUrlGroups:baseline.sharedOriginalUrls.length,redirectProblems:baseline.redirectProblems.length,integrityFailures:records.filter(r=>Object.values(r.integrity).some(v=>!v)).map(r=>({slug:r.slug,...r.integrity})),search:search.map(({query,matches,indexMatchesCurrentPrefixContract})=>({query,matches,indexMatchesCurrentPrefixContract}))},null,2));
