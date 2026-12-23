@@ -1,5 +1,8 @@
+import {guides} from './guides';
 export const siteOrigin = 'https://zeauddinahmed.com';
 export const sitePages = [
+  {path:'/bibliography',title:'প্রকাশিত লেখার তালিকা | জিয়ার দৃষ্টিতে',description:'জিয়াউদ্দীন আহমেদের প্রকাশিত কলাম ও প্রবন্ধের কালানুক্রমিক তালিকা, প্রকাশনার নাম ও তারিখসহ।'},
+  ...guides.map(g=>({path:g.path,title:g.title+" | জিয়ার দৃষ্টিতে",description:g.intro})),
   {path:'/library',title:'আমার পাঠাগার | জিয়ার দৃষ্টিতে',description:'সংরক্ষিত লেখা, পড়ার ইতিহাস ও প্রিয় বিষয় এই ব্রাউজারে গুছিয়ে রাখুন।'},
   {path:'/explore',title:'সংকলন ও সময়রেখা | জিয়ার দৃষ্টিতে',description:'নির্বাচিত সংকলন, প্রকাশের সময়রেখা ও পরিসংখ্যান থেকে লেখা বেছে নিন।'},
   { path: '/', title: 'জিয়ার দৃষ্টিতে — সমাজ, সময় ও মানুষের কথা', description: 'জিয়াউদ্দীন আহমেদের প্রকাশিত বাংলা কলাম ও প্রবন্ধের যাচাইকৃত ডিজিটাল আর্কাইভ।' },

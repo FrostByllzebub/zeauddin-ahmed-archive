@@ -1,4 +1,5 @@
 'use client';
+import {Picks} from './research';
 import {useEffect,useState} from 'react';
 import {archiveMetadata} from '../lib/archiveMetadata';
 import {readReaderState,writeReaderState} from '../lib/reader-state';
@@ -18,7 +19,7 @@ export default function Library(){
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({saved,folders})],{type:'application/json'}));a.download='zea-bookmarks.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
  }
  const groups=[...new Set(saved.map(s=>data.folders[s]).filter(Boolean))];
- return <>
+ return <><Picks saved={saved} favorites={data.favorites}/>
  <p>পাঠের ইতিহাস ও পছন্দ এই ব্রাউজারেই থাকে। অন্য যন্ত্রে নিতে সংরক্ষিত লেখার তালিকা ডাউনলোড করুন।</p>
  <section><h2>সংরক্ষিত লেখা · {saved.length.toLocaleString('bn')}</h2>
  <details><summary>তালিকা আমদানি ও রপ্তানি</summary><div className="room-controls"><button onClick={download}>তালিকা ডাউনলোড</button>

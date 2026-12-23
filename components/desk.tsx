@@ -1,4 +1,6 @@
 'use client';
+import {IntakePanel,type Packet} from './intake-panel';
+import {confirmedVersions,type EditionInput} from '../lib/editorial-review';
 import {useEffect,useState} from 'react';
 import {archiveMetadata} from '../lib/archiveMetadata';
 import {topicNames,subjects} from '../lib/topics';
@@ -15,13 +17,28 @@ export default function Desk(){
  return <section className="desk">
  <h2>সম্পাদনা ও পাঠের প্রতিবেদন</h2>
  <p>{archiveMetadata.length.toLocaleString('bn')}টি লেখা · {topicNames.length.toLocaleString('bn')}টি বিষয় · <a href="/explore#charts">সংগ্রহের পরিসংখ্যান</a></p>
- <details><summary>পাঠের প্রবণতা · গত ২৮ দিন</summary><p>প্রতি দলে অন্তত ১০টি ঘটনা হলে দেখা যায়। একই ব্যক্তির একাধিক পাঠ থাকতে পারে।</p>
+ <Health/><details><summary>পাঠের প্রবণতা · গত ২৮ দিন</summary><p>প্রতি দলে অন্তত ১০টি ঘটনা হলে দেখা যায়। একই ব্যক্তির একাধিক পাঠ থাকতে পারে।</p>
  {!counts.length&&<p>পর্যাপ্ত তথ্য এখনও নেই।</p>}
  {Object.entries(popular).map(([t,n])=><p key={t}>{t} · {n.toLocaleString('bn')}</p>)}
  <ol>{counts.map(c=><li key={[c.page,c.device,c.metric].join(':')}>{archiveMetadata.find(a=>a.slug===c.page.slice(5))?.title} · {labels[c.metric]} · {c.device} · {c.count.toLocaleString('bn')}</li>)}</ol></details>
  <details><summary>নতুন লেখা ও সংশোধন</summary><Intake/></details></section>;
 }
+function Health(){
+ const [report,show]=useState<Record<string,string>>({});
+ async function read(file:File){
+  try{
+   if(file.size>2000000)throw Error();
+   const data=JSON.parse(await file.text());
+   if(data.format!=='desk-v3'||!data.report)throw Error();
+   show(Object.fromEntries(Object.entries(data.report).map(([k,v])=>[k,String(v)])));
+  }catch{show({'ত্রুটি':'সঠিক প্রতিবেদন বেছে নিন।'});}
+ }
+ return <details><summary>আর্কাইভের স্বাস্থ্য</summary><p>সর্বশেষ স্থানীয় report.json খুলুন। ড্যাশ মানে তথ্য পাওয়া যায়নি।</p>
+ <input type="file" aria-label="স্বাস্থ্য প্রতিবেদন" accept=".json" onChange={e=>{const f=e.target.files?.[0];if(f)void read(f);}}/>
+ {Object.entries(report).map(([k,v])=><p key={k}><strong>{k}</strong> · {v}</p>)}</details>;
+}
 function Intake(){
+ const [packet,put]=useState<Packet>(),[rows,update]=useState<EditionInput[]>([]);
  const [fields,change]=useState<Record<string,string>>({}),[checks,mark]=useState<string[]>([]),[decisions,vote]=useState<Record<number,boolean>>({});
  const field=(name:string,label:string,type='text')=><label key={name}>{label}<input type={type} value={fields[name]||''} onChange={e=>change({...fields,[name]:e.target.value})}/></label>;
  const text=(name:string,label:string)=><label>{label}<textarea rows={6} value={fields[name]||''} onChange={e=>{change({...fields,[name]:e.target.value});vote({});}}/></label>;
@@ -31,10 +48,15 @@ function Intake(){
  const review=draft.map((p,i)=>p===original[i]||decisions[i]?p:original[i]);
  const ready=original.length&&draft.length===original.length&&draft.every((p,i)=>p===original[i]||i in decisions);
  function download(){
-  const record={...fields,author:'জিয়াউদ্দীন আহমেদ',sourceType:'newspaper',sourceReference:fields.originalUrl,body:review,verificationStatus:'needs_review',rightsStatus:'hold',checks,decisions,matches:matches.map(a=>a.slug)};
+  const versions=confirmedVersions(rows);
+  const primary=versions.primary;
+  const changes=original.map((before,i)=>({before,after:review[i],accepted:decisions[i],paragraph:i+1})).filter((_,i)=>original[i]!==draft[i]);
+  const record={...fields,...(primary?{publishedAt:primary.date,publication:primary.publication,originalUrl:primary.url,publishedDateLabel:new Intl.DateTimeFormat('bn-BD',{dateStyle:'long',timeZone:'UTC'}).format(new Date(primary.date))}:{}),versions,packet,changes,reviewedAt:new Date().toISOString(),author:'জিয়াউদ্দীন আহমেদ',sourceType:'newspaper',sourceReference:primary?.url||fields.originalUrl,body:review,verificationStatus:'needs_review',rightsStatus:'hold',checks,decisions,matches:matches.map(a=>a.slug)};
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(record,null,2)],{type:'application/json'}));a.download='intake-review.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
  }
  return <><p>খসড়া শুধু খোলা পাতায় থাকে। বন্ধ করার আগে ফাইল রাখুন। প্রকাশের জন্য আলাদা অনুমোদন ও পরীক্ষা প্রয়োজন।</p>
+ <IntakePanel packet={packet} body={fields.revised||fields.original||''} rows={rows} update={update} load={(p,f)=>{put(p);change(f);vote({});mark([]);update([]);}}/>
+ <p>সিদ্ধান্তের অপেক্ষায় · {draft.filter((p,i)=>original[i]!==p&&!(i in decisions)).length}</p>
  <div className="room-grid">{field('title','শিরোনাম')}{field('workId','স্লাগ')}{field('publication','পত্রিকা')}{field('publishedAt','প্রকাশ','date')}{field('publishedDateLabel','বাংলায় তারিখ')}{field('originalUrl','মূল লিংক','url')}{field('sourceTextPath','মূল কপির অবস্থান')}{field('heroImage','প্রচ্ছদের ফাইল')}{field('heroCaption','চিত্রের বর্ণনা')}{field('imageCredit','চিত্রের কৃতিত্ব')}{field('evidenceNotes','প্রমাণ ও ব্যাকআপের বিবরণ')}<label>প্রধান বিষয়<select onChange={e=>change({...fields,topic:e.target.value})}><option value="">বেছে নিন</option>{topicNames.map(t=><option key={t}>{t}</option>)}</select></label></div>
  {matches.map(a=><p key={a.slug}>সম্ভাব্য পুনঃপ্রকাশ · <a href={'/articles/'+a.slug} target="_blank" rel="noreferrer">{a.title}</a></p>)}
  <div className="room-grid">{text('original','মূল লেখা · অনুচ্ছেদের মাঝে ফাঁকা লাইন')}{text('revised','সংশোধিত পাঠ')}</div>

@@ -1,4 +1,4 @@
-# Reading and editorial guide · v2
+# Reading and editorial guide · v3
 
 Archive maintainer · 2026-12-23
 
@@ -11,3 +11,19 @@ The assistant can select exact passages from a public work or compare literally 
 Daily performance_counts rows with a read/ prefix store a public article slug for opens, saves and end-of-text events. Empty search and assistant feedback counts carry no query, answer or identifier. The endpoint shares the existing bounded, rate-limited metrics path. Respect Do Not Track and Global Privacy Control. Reports require editor authorization and ten events per device, action and article over 28 calendar days. Counts can include repeat activity and are not unique reader totals. Existing performance histograms remain separate. Deletion runs on successful ingestion.
 
 The editorial desk is shown after an authorized metrics response. Original and revised paragraphs, comparison decisions, checklist and source references stay in the tab. Separate paragraphs with a blank line. Export before leaving. Exported drafts are private, marked hold and needs_review. Duplicate suggestions check titles and slugs. Use the weekly intake gate for authoritative checks. A checkbox does not publish, capture a website or prove a backup. Follow EDITORIAL_INTAKE_WORKFLOW.md for asset preservation, review, preview and release. Never commit private drafts, receipts or contact information.
+
+## Phase 3 · 2026-12-23 · archive maintainer
+
+Open /explore#guides for twelve topics and eight series. Keys in lib/guide.json use a Bengali topic or the first installment slug. Keep English labels stable because they form the URL. /bibliography lists published works by first date and includes additional editions. The weekly selection rotates through curated guides using the Dhaka calendar. The passport essay also appears under travel.
+
+Search supports a curated vocabulary of Roman spellings and equivalents, limited single-edit suggestions, double-quoted phrases, minus terms and inclusive edition dates. Exactness is after normalization. Exact phrase and exclusion searches require the server. Historical assistant results quote dated passages, with no inferred opinions. Run npm run evaluate:search for the 64-case regression set, plus the Phase 3 tests for mixed-script retrieval.
+
+Article research controls export RIS or BibTeX. Speech uses an installed local Bengali voice. The installable offline reader at /offline/read uses its own service worker scope and caches its five static assets. Selected text copies use device storage and must be refreshed manually by saving again. Delete copies in the offline reader. Browser storage clearing can remove them. Shared library fragments contain up to ten published bookmark slugs. The reader can inspect the link before sharing.
+
+Thirty symbolic illustrations in public/articles/illustrations use the Phase 2 palette. lib/pilot.json maps each image and alt text. Keep the original newspaper files in the preservation library. Never label generated art as publisher photography.
+
+## Capacity and operations
+
+The build checks all static article snapshots. Requests use the same application catalog and per-response nonce renderer. Only generated delivery copies of large PNG and WebP assets are optimized, with unchanged dimensions. Source maps stay local. The image cache uses content digests. Change its version if compression settings change. Production builds intentionally regenerate all pages to validate every route.
+
+Check output/capacity/latest.json after npm run build. The 1,000 and 1,250 row fixture indexes run only in memory. Forecasts depend on the asset mix and report a warning at 90 percent. They are neither hosted load tests nor guarantees. Real builds retain hard limits. Run node --import ./scripts/register-typescript.mjs scripts/desk-report.mjs after building in the preservation checkout. Load output/desk/report.json in the authorized dashboard. GitHub status uses the most recent completed workflow available via gh. A dash means unavailable. Inspect the timestamp, short SHA, and private pairs list before acting. The heuristic flags shared passages for human review. No work is merged automatically.

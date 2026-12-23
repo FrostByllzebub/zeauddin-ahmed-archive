@@ -534,5 +534,125 @@ export const articleImages: Record<string, { width: number; height: number }> = 
   "/articles/gonotantrik-nirbachon-cover.webp": {
     "width": 1672,
     "height": 941
+  },
+  "/articles/illustrations/01.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/02.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/03.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/04.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/05.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/06.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/07.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/08.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/09.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/10.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/11.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/12.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/13.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/14.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/15.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/16.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/17.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/18.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/19.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/20.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/21.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/22.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/23.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/24.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/25.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/26.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/27.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/28.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/29.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/illustrations/30.webp": {
+    "width": 612,
+    "height": 408
   }
 };

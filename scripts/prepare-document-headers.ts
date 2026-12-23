@@ -14,6 +14,13 @@ export function prepareDocumentHeaders(root=process.cwd()){
  const runtime=path.join(root,'.sites-runtime');fs.mkdirSync(runtime,{recursive:true});const stash=fs.mkdtempSync(path.join(runtime,'document-build-originals-'));
  const entries:string[]=[];let originalBytes=0,moduleBytes=0;
  for(const document of documents){const body=fs.readFileSync(document.file,'utf8');const digest=createHash('sha256').update(body).digest('hex');const name=createHash('sha256').update(document.route).update('\0').update(body).digest('hex').slice(0,24)+'.js';
+  if(document.route.startsWith('/articles/')){
+    // The application already contains the canonical text. Use its nonce-protected
+    // renderer after the static snapshot passed the complete publication gate.
+    entries.push(JSON.stringify(document.route)+':null');
+    fs.renameSync(document.file,path.join(stash,name+'.original'));
+    continue;
+  }
   const metaTag=body.match(/<meta http-equiv="Content-Security-Policy" content="([^"]*)">/);
   const meta=metaTag?.[1];
   if(document.type.startsWith('text/html'))assert(meta,'Document has no exact-script CSP: '+document.route);
@@ -41,9 +48,9 @@ function protect(values,url){
 export default {async fetch(request,env,ctx){
  const url=new URL(request.url),staging=url.origin===stagingOrigin;
  const clean=url.pathname==='/index.html'?'/':url.pathname.endsWith('.html')?url.pathname.slice(0,-5):null;
- if(clean&&documents[clean])return new Response(null,{status:301,headers:protect({...baseline,Location:clean+url.search},url)});
+ if(clean!==null&&clean&&Object.hasOwn(documents,clean))return new Response(null,{status:301,headers:protect({...baseline,Location:clean+url.search},url)});
  if(staging&&url.pathname==='/robots.txt')return new Response(request.method==='HEAD'?null:'User-agent: *\\nDisallow: /\\n',{status:['GET','HEAD'].includes(request.method)?200:405,headers:protect({...baseline,'Content-Type':'text/plain; charset=utf-8','Allow':'GET, HEAD'},url)});
- const load=documents[url.pathname];
+ const load=Object.hasOwn(documents,url.pathname)?documents[url.pathname]:null;
  if(!load||request.headers.has('RSC')||request.headers.get('Accept')?.includes('text/x-component'))return application.fetch(request,env,ctx);
  const data=(await load()).default;
  const headers=protect({...baseline,'Content-Type':data.type,'Content-Security-Policy':data.csp+(data.meta?"; frame-ancestors 'self' https://chatgpt.com https://*.chatgpt.com":''),'Cache-Control':url.pathname==='/admin'?'private, no-store':'public, must-revalidate, max-age=0','ETag':data.etag,'Vary':'RSC, Accept'},url);

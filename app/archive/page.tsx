@@ -14,6 +14,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "../../components/safe-link";
 import { archiveMetadata } from "../../lib/archiveMetadata";
 import { searchTokens } from "../../lib/search-normalization";
+import {parseLookup} from '../../lib/discovery';
 import { fetchArchiveJson,scoreArchiveRecord, matchingRecordIndexes, filterSearchRecords, loadSearchShard, readArchiveQuery, archiveUrl } from "../../lib/archive-search";
 import type { SearchRecord } from "../../lib/archive-search";
 
@@ -46,6 +47,8 @@ const crossYears = new Set(archiveMetadata.flatMap(a=>editions(a).filter(e=>e.pu
 function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
   const initialParams = new URLSearchParams(search);
   const initialQuery = readArchiveQuery(initialParams, publicationOptions);
+  const [from,setFrom]=useState(initialParams.get('from')||''),[to,setTo]=useState(initialParams.get('to')||'');
+  const [correct,setCorrect]=useState({raw:'',value:''});
   const initialTopic = initialParams.get("topic") ?? "";
   const [visibleCount,setVisibleCount] = useState(16);
   const nextResultFocus = useRef<number | null>(null);
@@ -59,10 +62,11 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
   const [loadedSearch, setLoadedSearch] = useState("");
   const [indexError, setIndexError] = useState(false);
   const [activeFilter, setActiveFilter] = useState({ publication: initialQuery.publication || allPublicationsLabel, year: initialQuery.year || allYearsLabel });
+  const lookup=(correct.raw===query&&correct.value)||parseLookup(query).text;
   const searchKey = JSON.stringify([query, activeFilter.year]);
   const resultsReady = loadedSearch === searchKey;
   const searchInputRef = useRef<HTMLInputElement>(null);
-  const hasFilters = Boolean(topic) || savedOnly || query.trim().length > 0 || activeFilter.publication !== allPublicationsLabel || activeFilter.year !== allYearsLabel;
+  const hasFilters = !!from||!!to|| Boolean(topic) || savedOnly || query.trim().length > 0 || activeFilter.publication !== allPublicationsLabel || activeFilter.year !== allYearsLabel;
 
   useEffect(() => {
     const update=()=>setSavedSlugs(readReaderState().saved);
@@ -80,17 +84,20 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
       const years=requestedYear==="all"?manifest.years:[requestedYear];
       if(years.some(year=>!manifest.years.includes(year)))throw new Error("Unknown archive year");
       const shards=await Promise.all(years.map(year=>loadSearchShard(year,manifest.revisions[year])));
-      return shards.flatMap(shard=>matchingRecordIndexes(shard,query).map(index=>shard.records[index]));
+      const parsed=parseLookup(query);
+      if(parsed.exclude.length||parsed.phrases.length)throw Error('Exact search needs a connection');
+      return shards.flatMap(shard=>matchingRecordIndexes(shard,parsed.text).map(index=>shard.records[index]));
     };
     const timer=setTimeout(()=>{
       void (async()=>{
         try{
           const params=new URLSearchParams({q:query});if(requestedYear!=="all")params.set("year",requestedYear);
-          const data=await fetchArchiveJson<{format:number;slugs:string[];total:number}>("/api/archive-search?"+params,{cache:"no-store",signal:controller.signal},12000);
+          const data=await fetchArchiveJson<{format:number;slugs:string[];total:number;correction?:string}>("/api/archive-search?"+params,{cache:"no-store",signal:controller.signal},12000);
           const metadata=new Map<string,(typeof archiveMetadata)[number]>(archiveMetadata.map(a=>[a.slug,a]));
           if(data.format!==1||!Array.isArray(data.slugs)||data.slugs.length>archiveMetadata.length||data.total!==data.slugs.length||new Set(data.slugs).size!==data.slugs.length||data.slugs.some(slug=>!metadata.has(slug)))throw new Error("Invalid search response");
           // The API already ranked full-text signals that this metadata does
           // not carry. Preserve its order instead of re-scoring partial data.
+          if(!cancelled)setCorrect({raw:query,value:data.correction||''});
           return data.slugs.map((slug,serverRank)=>({...metadata.get(slug)!,excerpt:"",serverRank}));
         }catch(error){
           if(cancelled)throw error;
@@ -107,9 +114,9 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
     const next = archiveUrl(query,
       activeFilter.publication === allPublicationsLabel ? "" : activeFilter.publication,
       activeFilter.year === allYearsLabel ? "" : activeFilter.year);
-    const url=new URL(next,window.location.origin); if(savedOnly) url.searchParams.set("saved","1"); if(topic) url.searchParams.set("topic",topic);
+    const url=new URL(next,window.location.origin); if(from)url.searchParams.set('from',from);if(to)url.searchParams.set('to',to);if(savedOnly) url.searchParams.set("saved","1"); if(topic) url.searchParams.set("topic",topic);
     window.history.replaceState(null, "",url.pathname+url.search);
-  }, [activeFilter, query, urlReady, savedOnly, topic]);
+  }, [activeFilter, query, urlReady, savedOnly, topic,from,to]);
 
   const publications = [...new Set(publicationOptions.map((article) => article.publication).filter(Boolean))].sort((a, b) => a.localeCompare(b, "bn-BD"));
   const years = [...new Set(publicationOptions.map((article) => article.publishedAt.slice(0, 4)).filter(Boolean))].sort().reverse();
@@ -124,6 +131,7 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
         return article ? { record, article, index:metadataOrder.get(record.slug)??index } : null;
       })
       .filter((item): item is { record: SearchRecord; article: (typeof archiveMetadata)[number]; index: number } => item !== null
+        && ((!from&&!to)||editions(item.article).some(e=>(!from||e.publishedAt>=from)&&(!to||e.publishedAt<=to)&&(activeFilter.publication===allPublicationsLabel||e.publication===activeFilter.publication)&&(activeFilter.year===allYearsLabel||e.publishedAt.slice(0,4)===activeFilter.year)))
         && (!topic || topicSlugs(topic).includes(item.article.slug))
         && (!savedOnly || savedSlugs.includes(item.article.slug))
       )
@@ -132,13 +140,13 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
           ? a.record.serverRank-b.record.serverRank
           : scoreArchiveRecord(b.record, query) - scoreArchiveRecord(a.record, query) || a.index - b.index
         : a.index - b.index);
-  }, [activeFilter, resultsReady, query, searchRecords, savedOnly, savedSlugs, topic]);
+  }, [activeFilter, resultsReady, query, searchRecords, savedOnly, savedSlugs, topic,from,to]);
 
   useEffect(()=>{
     if(!query.trim()||!resultsReady||indexError||filteredArticles.length)return;
     const timer=setTimeout(()=>engage('empty'),1800);return()=>clearTimeout(timer);
   },[query,resultsReady,indexError,filteredArticles.length]);
-  const filterKey = JSON.stringify([query, activeFilter, topic, savedOnly]);
+  const filterKey = JSON.stringify([query, activeFilter, topic, savedOnly,from,to]);
   const [previousFilter, setPreviousFilter] = useState(filterKey);
   if (previousFilter !== filterKey) {
     setPreviousFilter(filterKey);
@@ -156,9 +164,9 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
     let cancelled=false;const controller=new AbortController();
     const slugs=excerptSlugs.split(",");
     const batches=Array.from({length:Math.ceil(slugs.length/16)},(_,i)=>slugs.slice(i*16,(i+1)*16));
-    void Promise.all(batches.map(async batch=>{const params=new URLSearchParams({q:query.trim().slice(0,120),slugs:batch.join(",")});const response=await fetch("/api/search-excerpts?"+params,{signal:controller.signal});if(!response.ok)throw Error("Excerpt unavailable");return response.json() as Promise<Record<string,string>>;})).then(results=>{if(!cancelled)setExcerpts(Object.assign({},...results));}).catch(()=>{});
+    void Promise.all(batches.map(async batch=>{const params=new URLSearchParams({q:lookup.trim().slice(0,120),slugs:batch.join(",")});const response=await fetch("/api/search-excerpts?"+params,{signal:controller.signal});if(!response.ok)throw Error("Excerpt unavailable");return response.json() as Promise<Record<string,string>>;})).then(results=>{if(!cancelled)setExcerpts(Object.assign({},...results));}).catch(()=>{});
     return ()=>{cancelled=true;controller.abort();};
-  },[excerptSlugs,query]);
+  },[excerptSlugs,query,lookup]);
 
   const clearQuery = () => {
     setIndexError(false);
@@ -170,7 +178,7 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
     if (searchInputRef.current) searchInputRef.current.value = "";
     setIndexError(false);
     setQuery("");
-    setTopic("");
+    setTopic("");setFrom("");setTo("");
     setSavedOnly(false);
     setActiveFilter({ publication: allPublicationsLabel, year: allYearsLabel });
   };
@@ -186,6 +194,11 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
     </header><main id="main-content" tabIndex={-1}>
     <section className="page-wrap">
       <div className="page-heading archive-heading"><p className="eyebrow">{resultLabel}</p><h1><em>প্রকাশিত লেখার আর্কাইভ</em></h1></div>
+      <details className="research" open={!!from||!!to||undefined}><summary>তারিখ ও খোঁজার কৌশল</summary>
+      <div className="room-controls"><label>শুরু <input type="date" value={from} onChange={e=>setFrom(e.target.value)}/></label><label>শেষ <input type="date" value={to} onChange={e=>setTo(e.target.value)}/></label></div>
+      {from&&to&&from>to&&<p role="alert">শেষের তারিখটি শুরুর আগে।</p>}
+      <p>হুবহু বাক্যাংশের জন্য “বাংলাদেশ ব্যাংক” লিখুন। শব্দ বাদ দিতে লিখুন ব্যাংক -ঋণ। ইংরেজি হরফেও চেষ্টা করুন, যেমন khelapi rin।</p></details>
+      {lookup&&lookup!==query.trim()&&<p role="status">ফলাফল দেখানো হচ্ছে · {lookup}</p>}
       <div className="archive-toolbar" data-ready={urlReady} role="search" aria-label="আর্কাইভ অনুসন্ধান">
         <label className="sr-only" htmlFor="archive-search">বাংলায় খুঁজুন</label>
         <div className="archive-search-field">
@@ -200,7 +213,7 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
       {topic && <p className="topic-description">{topic} · এই বিষয়ের সব লেখা</p>}
       <label className="saved-filter"><input type="checkbox" checked={savedOnly} onChange={e=>setSavedOnly(e.target.checked)} /> শুধু সংরক্ষিত লেখা</label>
       <div className="sr-only" role="status" aria-live="polite">{loadingSearch ? "লেখাগুলো খোঁজা হচ্ছে" : resultLabel}</div>
-      {indexError ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">!</div><div><p className="eyebrow">সাময়িক সমস্যা</p><h2>সার্চ প্রস্তুত করা যাচ্ছে না</h2><p>পৃষ্ঠাটি পুনরায় লোড করে আবার চেষ্টা করুন।</p></div></div> : filteredArticles.length === 0 ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">০</div><div><p className="eyebrow">{loadingSearch ? "খোঁজা হচ্ছে" : "ফলাফল নেই"}</p><h2>{loadingSearch ? "লেখাগুলোতে শব্দটি খোঁজা হচ্ছে" : "এই খোঁজের সঙ্গে কোনো লেখা মেলেনি"}</h2><p>{loadingSearch ? "এক মুহূর্ত অপেক্ষা করুন।" : "অন্য শব্দ বা ফিল্টার দিয়ে আবার চেষ্টা করুন।"}</p></div></div> : <div className="archive-results" id="archive-results" aria-busy={loadingSearch}>{filteredArticles.slice(0,visibleCount).map(({ article, record }) => <article className="content-card" key={article.slug}><h2><Link className="archive-article-link" href={`/articles/${article.slug}`}>{queryActive ? highlight(record.title, query) : article.title}</Link></h2>{queryActive && (excerpts[article.slug] || record.excerpt) && <p className="search-excerpt">{highlight(excerpts[article.slug] || record.excerpt, query)}</p>}<div className="article-meta">{article.publication} · <time dateTime={exactPublicationDate(article)}>{article.publishedDateLabel}</time>{editions(article).slice(1).map(e=><span key={e.publication+e.publishedAt}> · {e.publication} ({e.publishedDateLabel})</span>)}</div></article>)}</div>}
+      {indexError ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">!</div><div><p className="eyebrow">সাময়িক সমস্যা</p><h2>সার্চ প্রস্তুত করা যাচ্ছে না</h2><p>পৃষ্ঠাটি পুনরায় লোড করে আবার চেষ্টা করুন।</p></div></div> : filteredArticles.length === 0 ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">০</div><div><p className="eyebrow">{loadingSearch ? "খোঁজা হচ্ছে" : "ফলাফল নেই"}</p><h2>{loadingSearch ? "লেখাগুলোতে শব্দটি খোঁজা হচ্ছে" : "এই খোঁজের সঙ্গে কোনো লেখা মেলেনি"}</h2><p>{loadingSearch ? "এক মুহূর্ত অপেক্ষা করুন।" : "ফিল্টার সরিয়ে দেখুন বা ব্যাংক, নির্বাচন, মুক্তিযুদ্ধ লিখে খুঁজুন।"}</p></div></div> : <div className="archive-results" id="archive-results" aria-busy={loadingSearch}>{filteredArticles.slice(0,visibleCount).map(({ article, record }) => <article className="content-card" key={article.slug}><h2><Link className="archive-article-link" href={`/articles/${article.slug}`}>{queryActive ? highlight(record.title, lookup) : article.title}</Link></h2>{queryActive && (excerpts[article.slug] || record.excerpt) && <p className="search-excerpt">{highlight(excerpts[article.slug] || record.excerpt, lookup)}</p>}<div className="article-meta">{article.publication} · <time dateTime={exactPublicationDate(article)}>{article.publishedDateLabel}</time>{editions(article).slice(1).map(e=><span key={e.publication+e.publishedAt}> · {e.publication} ({e.publishedDateLabel})</span>)}</div></article>)}</div>}
       {filteredArticles.length>visibleCount && <button className="archive-reset" type="button" aria-controls="archive-results" disabled={!urlReady} onClick={()=>{nextResultFocus.current=visibleCount;setVisibleCount(n=>n+16);}}>{queryActive?"আরও ফলাফল দেখুন":"আরও লেখা দেখুন"}</button>}
       <details className="archive-date-note"><summary>প্রকাশের তারিখ সম্পর্কে</summary><PublicationDateNotice /></details>
     </section>

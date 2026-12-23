@@ -1,3 +1,5 @@
+import {parseLookup,suggest} from '../lib/discovery';
+import {normalizeSearchText} from '../lib/search-normalization';
 import {editionText} from '../lib/editions';
 import {articles} from '../lib/articles';
 import {searchTokens} from '../lib/search-normalization';
@@ -23,9 +25,17 @@ export function handleArchiveSearch(request:Request){
  const url=new URL(request.url),query=url.searchParams.get('q')??'',year=url.searchParams.get('year')??'';
  if(!query.trim()||query.length>120||(year&&(!/^\d{4}$/.test(year)||!articles.some(a=>a.publishedAt.startsWith(year+'-')))))return new Response('Invalid search',{status:400,headers});
  const shard=publicIndex();
- const slugs=matchingRecordIndexes(shard,query).filter(i=>!year||shard.records[i].publishedAt.startsWith(year+'-'))
+ const {text,phrases,exclude}=parseLookup(query);
+ let ids=matchingRecordIndexes(shard,text);
+ const correction=ids.length||phrases.length||exclude.length?undefined:suggest(text);
+ if(correction)ids=matchingRecordIndexes(shard,parseLookup(correction).text);
+ const slugs=ids.filter(i=>{
+  if(!phrases.length&&!exclude.length)return true;
+  const a=articles[i],all=' '+normalizeSearchText([a.title,a.author,a.publication,editionText(a.slug),...a.body.flatMap(b=>b.paragraphs)].join(' '))+' ';
+  return phrases.every(p=>all.includes(' '+p+' '))&&!exclude.some(p=>all.includes(' '+p+' '));
+ }).filter(i=>!year||shard.records[i].publishedAt.startsWith(year+'-'))
   .map(index=>({record:shard.records[index],index}))
-  .sort((a,b)=>scoreArchiveRecord(b.record,query)-scoreArchiveRecord(a.record,query)||a.index-b.index)
+  .sort((a,b)=>scoreArchiveRecord(b.record,correction||text)-scoreArchiveRecord(a.record,correction||text)||a.index-b.index)
   .map(r=>r.record.slug);
- return new Response(JSON.stringify({format:1,slugs,total:slugs.length}),{headers});
+ return new Response(JSON.stringify({format:1,slugs,total:slugs.length,...(correction?{correction}:{})}),{headers});
 }

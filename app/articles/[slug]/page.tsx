@@ -63,7 +63,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         {subjects[article.slug].topics.map(topic=><Link key={topic} href={'/archive?topic='+encodeURIComponent(topic)}>{topic}</Link>)}
       </div>
       <SeriesNav slug={article.slug} />
-      <figure className="article-hero"><NativeImage src={heroImage} alt={cover?.alt ?? article.title} {...articleImages[heroImage]} /><figcaption className="sr-only">{cover?.disclosure ?? (article.heroCaption || article.title)}</figcaption></figure>
+      <figure className="article-hero"><NativeImage src={heroImage} alt={cover?.alt ?? article.title} {...(cover?{width:cover.width,height:cover.height}:articleImages[heroImage])} /><figcaption className={cover?"art-credit":"sr-only"}>{cover?.disclosure ?? (article.heroCaption || article.title)}</figcaption></figure>
       {article.archiveNote && <aside className="content-card" aria-label="সংরক্ষণ সম্পর্কিত তথ্য"><p>{article.archiveNote}</p></aside>}
       <ArticlePublicationHistory slug={article.slug} />
       <div className="content-columns"><div className="content-card article-body">

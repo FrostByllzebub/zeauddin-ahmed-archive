@@ -1,3 +1,4 @@
+import {translate} from '../lib/discovery';
 import {cited,scopedEvidence,comparison,selectYears} from './reading-evidence';
 import {admit, admissionResponse, boundedBytes, reserve, privateActor} from './abuse-policy';
 export {reserve} from './abuse-policy';
@@ -14,6 +15,7 @@ import {allowed,response,type MemoryEnv} from './memories';
 export type AssistantEnv=MemoryEnv&{CLOUDFLARE_AI_ACCOUNT_ID?:string;CLOUDFLARE_AI_TOKEN?:string;ASSISTANT_AI_FREE_CONFIRMED?:string;ASSISTANT_AI_ENABLED?:string};
 const stats=new Map<number,{counts:Map<string,number>;length:number}>();
 export function retrieveSources(question:string):{query:string;sources:AssistantSource[]}{
+  question=translate(question);
   const range=comparison(question);
   const {terms,year,query,unsupported}=assistantQuery(range?.subject??question);
   if(unsupported||!terms.length)return {query,sources:[]};
@@ -54,6 +56,7 @@ export async function handleArchiveAssistant(request:Request,env:AssistantEnv,up
   let question:string,scope='';
   try{const input=JSON.parse(await bounded(request,limits.bodyBytes));if(!input||typeof input!=='object'||Array.isArray(input)||Object.keys(input).some(k=>k!=='question'&&k!=='scope'))throw Error('shape');if(input.scope!==undefined){if(typeof input.scope!=='string'||!/^[a-z0-9-]{1,180}$/.test(input.scope))throw Error('scope');scope=input.scope;}question=typeof input.question==='string'?input.question.trim():'';if(question.length<2||question.length>limits.question)throw Error('question');}
   catch(error){if(error instanceof Error && 'status' in error)return admissionResponse(error);return response(request,{error:'২ থেকে ২৪০ অক্ষরের মধ্যে প্রশ্ন লিখুন।'},400);}
+  question=translate(question);
   if(containsContact(question))return response(request,{error:'ইমেইল, ফোন নম্বর বা ব্যক্তিগত তথ্য দেবেন না। শুধু প্রকাশিত লেখা নিয়ে প্রশ্ন করুন।'},400);
   const range=comparison(question);
   const parsed=assistantQuery(question),year=range?undefined:parsed.year;
