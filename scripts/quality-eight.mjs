@@ -1,3 +1,4 @@
+import {copyTen} from '../lib/phase-ten.ts';
 import {articles} from '../lib/articles.ts';
 import {editorialCovers} from '../lib/editorialCovers.ts';
 import {relatedArticles} from '../lib/related-articles.ts';
@@ -7,7 +8,7 @@ import assert from 'node:assert/strict';
 const json=f=>JSON.parse(fs.readFileSync(f));
 const decisions=json('reports/catalog-quality-2026-12/corrections.json'),pending=json('reports/phase8/review.json');
 const digest=v=>createHash('sha256').update(JSON.stringify(v)).digest('hex');
-const ledger=articles.map(a=>{
+const ledger=articles.map(row=>{const a=copyTen(row,true);
  const ps=a.body.flatMap(s=>s.paragraphs),all=ps.join('\n'),warnings=[];
  if(/https?:\/\/|[\w.]+@[\w.]+|^(?:প্রকাশ:|লেখক:|জিয়াউদ্দীন আহমেদ$)/m.test(all))warnings.push('contact or copied header');
  if(ps.some(p=>!p.trim()||p.trim()===a.title))warnings.push('empty or title');

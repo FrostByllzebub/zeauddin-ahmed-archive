@@ -48,5 +48,5 @@ test('monitor retries failures, refuses redirects, uses only read-only allowlist
     return new Response('<main id="main-content"><meta property="og:image" content="/cover.png">',{headers:{'Content-Type':'text/html','Content-Security-Policy':"default-src 'self'",'Strict-Transport-Security':'max-age=31536000','X-Content-Type-Options':'nosniff'}});
   };
   const report=await monitor({request,certificate:async()=> '2027-06-20T00:00:00Z',now,token:'synthetic-token',delay:async()=>{}});
-  assert.deepEqual(report.failures,['archive']);assert(!report.healthy);assert.equal(report.checks.length,19);assert(!JSON.stringify(report).includes('PRIVATE'));assert(methods.every(m=>m==='GET'||m==='HEAD'));assert.equal(failHome,-1);
+  assert.deepEqual(report.failures,['archive']);assert(!report.healthy);assert.equal(report.checks.length,22);assert(!JSON.stringify(report).includes('PRIVATE'));assert(methods.every(m=>m==='GET'||m==='HEAD'));assert.equal(failHome,-1);
 });

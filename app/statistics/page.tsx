@@ -1,5 +1,5 @@
 import SiteBrand from '../../components/site-brand';
-import Link from 'next/link';
+import Link from '../../components/safe-link';
 import {pageMetadata} from '../../lib/site-pages';
 import Statistics from '../../components/statistics';
 export const metadata=pageMetadata('/statistics');

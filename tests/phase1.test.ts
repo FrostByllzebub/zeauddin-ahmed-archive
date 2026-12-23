@@ -2,6 +2,7 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {articles,editorialRecords} from '../lib/articles';
+import {copyTen} from '../lib/phase-ten';
 import ledger from '../reports/phase1/cleanup-ledger.json' with {type:'json'};
 import series from '../lib/series.json' with {type:'json'};
 import {subjects,topicNames} from '../lib/topics';
@@ -11,7 +12,7 @@ test('every original and reading copy matches editorial review',()=>{
  const digest=(text:string[])=>createHash('sha256').update(text.join('\n\n')).digest('hex');
  for(const row of ledger) {
    assert.equal(digest(editorialRecords.find(a=>a.slug===row.slug)!.body[0].paragraphs),row.beforeSha256,row.slug);
-   assert.equal(digest(articles.find(a=>a.slug===row.slug)!.body[0].paragraphs),row.afterSha256,row.slug);
+   assert.equal(digest(copyTen(articles.find(a=>a.slug===row.slug)!,true).body[0].paragraphs),row.afterSha256,row.slug);
  }
 });
 test('subjects and series cover the complete catalog',()=>{

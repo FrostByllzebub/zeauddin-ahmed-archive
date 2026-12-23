@@ -14,6 +14,7 @@ export function isAssistantReply(value:unknown):value is AssistantReply{
 }
 export function containsContact(value:string){return /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i.test(value)||/[+০-৯\d][০-৯\d\s()-]{7,}[০-৯\d]/.test(value.replace(/(?:[১২][০-৯]{3}|[12]\d{3})\s*[-–]\s*(?:[১২][০-৯]{3}|[12]\d{3})/g,''));}
 export function evidenceOptions(source:Pick<AssistantSource,'excerpt'>){return passageSentences(source.excerpt).filter(text=>!containsContact(text)
+  && !/(?:এই|সেই|ওই) (?:মুক্তিযোদ্ধা|ব্যক্তি|নারী|পুরুষ|লেখক|নেতা)(?:[টিরকে]+)?(?:\s|[।,]|$)/u.test(text)
   && !/^(?:উল্লিখিত|উপরোক্ত|পূর্বোক্ত|এই দুটি|সেই দুটি|এ দুটির)/.test(text)
   && !/\?$|(?:কী|কেন|কেমন|কিভাবে|কীভাবে).*[!?]$/.test(text));}
 export function validatedAnswer(value:unknown,sources:AssistantSource[],question=''):string|null{
@@ -25,9 +26,9 @@ export function validatedAnswer(value:unknown,sources:AssistantSource[],question
     if(!selected||typeof selected!=='object'||Object.keys(selected).some(k=>!['source','passage'].includes(k))||!Number.isInteger(selected.source)||!Number.isInteger(selected.passage))return null;
     const source=sources.find(s=>s.id===selected.source);if(!source)return null;
     const quote=evidenceOptions(source)[selected.passage-1],key=selected.source+':'+selected.passage;
-    if(!quote||seen.has(key)||!/[\u0980-\u09ff]/.test(quote)||/[<>]|https?:|www\.|\]\(/i.test(quote))return null;
+    if(!quote||seen.has(key)||seen.has(quote.normalize())||!/[\u0980-\u09ff]/.test(quote)||/[<>]|https?:|www\.|\]\(/i.test(quote))return null;
     if(terms.length&&!terms.some(q=>searchTokens(quote).some(w=>w.startsWith(q))))return null;
-    seen.add(key);parts.push(`${source.title} (${source.date})-এ লেখা আছে: “${quote}” [${source.id}]`);
+    seen.add(quote.normalize());seen.add(key);parts.push(`${source.title} (${source.date})-এ লেখা আছে: “${quote}” [${source.id}]`);
   }
   const answer=parts.join('\n\n');return answer.length<=1600?answer:null;
 }

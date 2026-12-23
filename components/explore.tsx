@@ -1,4 +1,6 @@
 'use client';
+import {bookSize} from '../lib/phase-ten';
+import sizes from '../lib/book-bytes.json' with {type:'json'};
 import library from '../lib/reading-editions.json' with {type:'json'};
 import {guides} from '../lib/guides';
 import {useEffect,useState} from 'react';
@@ -52,7 +54,9 @@ export default function Explore(){
  return <>
  <section className="topic-seven"><h2>বছর ধরে পড়ুন</h2><div>{topicNames.map(t=><a key={t} href={'/explore?topic='+encodeURIComponent(t)}>{t}</a>)}</div>
  <button type="button" disabled={!today} onClick={()=>{const link=document.createElement('a');link.href='/articles/'+works[Math.floor(Math.random()*works.length)].slug;link.click();}}>যেকোনো একটি লেখা পড়ুন</button></section>
- <nav className="room-controls"><a href="#collections">সংকলন</a><a href="#guides">বিষয় ও ধারাবাহিক</a><a href="#past">ফিরে দেখা</a><a href="#timeline">সময়রেখা</a><a href="#books">বই</a><a href="/bibliography">লেখার তালিকা</a><a href="#charts">পরিসংখ্যান</a><a href={"/statistics"}>বিস্তারিত পরিসংখ্যান ↗</a></nav><section id="books" className="book-list"><h2>বাছাই করা কলামের বই</h2><p>অনলাইনে পড়ুন অথবা পিডিএফ ও ইপাব সংস্করণ নামিয়ে রাখুন।</p><ol>{library.books.map(b=><li key={b.id}><a href={'/books/'+b.id}>{b.title} ↗</a></li>)}</ol></section>
+ <nav className="room-controls"><a href="#collections">সংকলন</a><a href="#guides">বিষয় ও ধারাবাহিক</a><a href="#past">ফিরে দেখা</a><a href="#timeline">সময়রেখা</a><a href="#books">বই</a><a href="/bibliography">লেখার তালিকা</a><a href="#charts">পরিসংখ্যান</a><a href={"/statistics"}>বিস্তারিত পরিসংখ্যান ↗</a></nav><section id="books" className="book-list"><h2>বাছাই করা কলামের বই</h2><p>অনলাইনে পড়ুন অথবা পিডিএফ ও ইপাব সংস্করণ নামিয়ে রাখুন।</p><ol>{library.books.map(b=><li key={b.id}><a className="cover-ten" href={'/books/'+b.id}><NativeImage src={b.cover} width={612} height={408} loading="lazy" alt=""/><strong>{b.title}</strong></a>
+ <small>{b.slugs.length.toLocaleString('bn')}টি লেখা</small>
+ <div className="downloads-ten">{['pdf','epub'].map((format,i)=><a key={format} download href={'/editions/'+b.id+'.'+format} aria-label={b.title+' '+format.toUpperCase()}>{format.toUpperCase()} · {bookSize((sizes as Record<string,number[]>)[b.id][i])}</a>)}</div></li>)}</ol></section>
  <section id="collections"><h2>বিষয়ভিত্তিক সংকলন</h2>
  <div className="room-grid">{collections.map((c,i)=><a className="room-card" key={c.id} href={'/explore?collection='+c.id}>
  <NativeImage src={i===1?'/articles/2025-06-14-obosheshe-note-bazaare-esheche.webp':cover(c.topic)} width={612} height={408} loading="lazy" alt=""/>

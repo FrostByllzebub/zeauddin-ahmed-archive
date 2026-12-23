@@ -18,7 +18,7 @@ test('retain and remove a local paragraph note',async({page})=>{
 });
 test('reading room links to all eight books',async({page})=>{
  await page.goto('/explore');
- await expect(page.locator('#books li a')).toHaveCount(8);
+ await expect(page.locator('#books li a.cover-ten')).toHaveCount(8);
  await noOverflow(page);
 });
 

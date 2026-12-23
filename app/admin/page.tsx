@@ -19,9 +19,9 @@ export default function AdminPage() {
           অপেক্ষমাণ → পর্যালোচিত → প্রকাশিত। প্রতিটি সিদ্ধান্ত ব্যক্তিগত ইতিহাসে
           সংরক্ষিত থাকবে।
         </p>
-        <PrivateBackupTools />
-        <Desk/><AdminModerationDashboard />
-        <EditorialRequestQueue />
+        <div id="recovery"><PrivateBackupTools /></div>
+        <Desk/><div id="moderation"><AdminModerationDashboard /></div>
+        <div id="requests"><EditorialRequestQueue /></div>
         <p><a href="/api/maintenance/vitals">গত ২৮ দিনের পাঠগত গতি ও স্থিতিশীলতার প্রতিবেদন</a></p>
       </section>
       <footer className="site-footer">

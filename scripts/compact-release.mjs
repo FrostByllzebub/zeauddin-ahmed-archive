@@ -7,6 +7,19 @@ const cache='.sites-runtime/media-v2';
 fs.mkdirSync(cache,{recursive:true});
 const stash=fs.mkdtempSync('.sites-runtime/maps-');
 let saved=0;
+// Internal navigation uses regular document anchors. Preserve generated Flight copies
+// outside the deployable tree only where the full HTML route also exists.
+for(const dir of ['articles','guide','books']){
+ const base=path.join('dist/client',dir);
+ if(!fs.existsSync(base))continue;
+ for(const name of fs.readdirSync(base)){
+  if(!name.endsWith('.txt')||!fs.existsSync(path.join(base,name.slice(0,-4)+'.html')))continue;
+  const file=path.join(base,name);
+  if(!/^[a-f0-9]+:/.test(fs.readFileSync(file,'utf8')))continue;
+  fs.renameSync(file,path.join(stash,dir+'-'+name));
+  saved+=fs.statSync(path.join(stash,dir+'-'+name)).size;
+ }
+}
 for(const file of fs.readdirSync('dist/server',{recursive:true})){
  if(!file.endsWith('.map'))continue;
  const source=path.join('dist/server',file),dest=path.join(stash,file);

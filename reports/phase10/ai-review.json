@@ -1,0 +1,114 @@
+[
+  {
+    "question": "বাংলাদেশ ব্যাংক নিয়ে কী লিখেছেন?",
+    "verdict": "pass",
+    "reason": "Both selections address Bangladesh Bank. The first attributes a suspicion about media access to journalists and opposition leaders. The second gives the columnist’s assessment of oversight. This is a selection, not independent confirmation of a hacking incident.",
+    "references": [
+      {
+        "id": 1,
+        "slug": "2024-06-15-bangladesh-bank-e-sangbadikder-probesh-niye-bitorko",
+        "anchor": "p-1-3",
+        "quoted": true,
+        "exact": true
+      },
+      {
+        "id": 2,
+        "slug": "2021-01-22-adaloter-porjobekkhone-bangladesh-bank",
+        "anchor": "p-1-1",
+        "quoted": true,
+        "exact": true
+      },
+      {
+        "id": 3,
+        "slug": "2024-11-27-bangladesh-bank-officers-welfare-council-nirbachon",
+        "anchor": "p-1-1",
+        "quoted": false,
+        "exact": true
+      }
+    ]
+  },
+  {
+    "question": "মূল্যস্ফীতি নিয়ে কী লিখেছেন?",
+    "verdict": "pass",
+    "reason": "One passage describes government relief and the other gives the author’s causal interpretation. Both are relevant. For a more complete policy answer, the next sentence in [1] recommends expanding relief when necessary.",
+    "references": [
+      {
+        "id": 1,
+        "slug": "2024-02-10-mulyosphiti-kombe-kibhabe",
+        "anchor": "p-1-6",
+        "quoted": true,
+        "exact": true
+      },
+      {
+        "id": 2,
+        "slug": "2023-08-04-chapano-takay-mulyosphiti",
+        "anchor": "p-1-7",
+        "quoted": false,
+        "exact": true
+      },
+      {
+        "id": 3,
+        "slug": "2024-10-12-manush-mulyosfiti-theke-rokkha-pabe-kivabe",
+        "anchor": "p-1-12",
+        "quoted": true,
+        "exact": true
+      }
+    ]
+  },
+  {
+    "question": "মুক্তিযুদ্ধ নিয়ে লেখা খুঁজুন",
+    "verdict": "needs_context",
+    "reason": "The titles match the request to find writings and the quotations are exact. In [3] the phrase এই মুক্তিযোদ্ধা has no named antecedent in the answer. The preceding sentence names মোবাশ্বের হোসেন. The subsequent discussion of মহিউদ্দিন আহমেদ concerns a different person. Show the preceding sentence or choose a self-contained quote.",
+    "references": [
+      {
+        "id": 1,
+        "slug": "2022-02-26-muktijuddhe-shesob-songit-shubharthi",
+        "anchor": "p-1-1",
+        "quoted": true,
+        "exact": true
+      },
+      {
+        "id": 2,
+        "slug": "2023-03-23-muktijuddhe-parashoktigulor-bhumika",
+        "anchor": "p-1-4",
+        "quoted": false,
+        "exact": true
+      },
+      {
+        "id": 3,
+        "slug": "2023-02-18-bir-muktijoddhader-smorone",
+        "anchor": "p-1-4",
+        "quoted": true,
+        "exact": true
+      }
+    ]
+  },
+  {
+    "question": "রোহিঙ্গা নিয়ে কী লিখেছেন?",
+    "verdict": "pass",
+    "reason": "Both extracts address Rohingya displacement and armed conflict as discussed in those dated columns. The selection emphasizes ARSA and does not address repatriation in source [2]. The phrase গত বছরের অক্টোবরে is relative to the 2017 column, not today.",
+    "references": [
+      {
+        "id": 1,
+        "slug": "2017-09-05-udbastu-rohingya",
+        "anchor": "p-1-4",
+        "quoted": true,
+        "exact": true
+      },
+      {
+        "id": 2,
+        "slug": "2025-05-17-rohingya-der-prottaborton-adou-hobe-kina-shondeho",
+        "anchor": "p-1-2",
+        "quoted": false,
+        "exact": true
+      },
+      {
+        "id": 3,
+        "slug": "2021-12-25-rohinggader-shibire-htyakand",
+        "anchor": "p-1-3",
+        "quoted": true,
+        "exact": true
+      }
+    ]
+  }
+]

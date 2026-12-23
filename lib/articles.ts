@@ -4912,4 +4912,5 @@ export function getArticle(slug: string) {
 
 export const editorialRecords: ArchiveArticle[] = catalogSourceRecords.filter(article=>!consolidatedArticles[article.slug]).map(applyCatalogCleanup).map(applyCatalogProvenance).map(applyRecoveredPublisherSource).map(applyVerifiedArchivedSource).map(applyVerifiedLibrarySource).map(applyRecoveredPublicationDate).map(applyArticleSeriesTitle).map(applyOwnerPublicationCorrection);
 
-export const articles = editorialRecords.map(readingCopy);
+import {copyTen} from './phase-ten';
+export const articles = editorialRecords.map(readingCopy).map(a=>copyTen(a));

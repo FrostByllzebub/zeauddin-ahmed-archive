@@ -22,12 +22,15 @@ export default function Desk(){
  return <section className="desk">
  <h2>সম্পাদনা ও পাঠের প্রতিবেদন</h2>
  <p>{archiveMetadata.length.toLocaleString('bn')}টি লেখা · {topicNames.length.toLocaleString('bn')}টি বিষয় · <a href="/explore#charts">সংগ্রহের পরিসংখ্যান</a></p>
- <Board/><Health counts={counts}/><History/><details><summary>পাঠের প্রবণতা · গত ২৮ দিন</summary><p>প্রতি দলে অন্তত ১০টি ঘটনা হলে দেখা যায়। একই ব্যক্তির একাধিক পাঠ থাকতে পারে।</p>
+ <nav className="ten-desk" aria-label="সম্পাদনার বিভাগ">{[['health','আজকের অবস্থা'],['compose','নতুন লেখা'],['board','সম্পাদনা ও প্রকাশনা'],['recovery','সংরক্ষণ ও পুনরুদ্ধার'],['art-register','প্রচ্ছদ'],['moderation','স্মৃতির খাতা'],['requests','সংশোধনের অনুরোধ'],['trends','পরিসংখ্যান']].map(([id,t])=><a key={id} href={'#'+id} onClick={()=>{const el=document.getElementById(id);if(el instanceof HTMLDetailsElement)el.open=true;}}>{t}</a>)}</nav>
+ <div id="health"><Health counts={counts}/></div><div id="board"><Board/><History/></div>
+ <details id="art-register"><summary>প্রচ্ছদ পর্যালোচনা</summary><p>শিরোনাম বেছে নিয়ে মূল লেখায় প্রচ্ছদ ও বিকল্প পাঠ মিলিয়ে দেখুন।</p><CoverReview/></details>
+ <details id="trends"><summary>পাঠের প্রবণতা · গত ২৮ দিন</summary><p>প্রতি দলে অন্তত ১০টি ঘটনা হলে দেখা যায়। একই ব্যক্তির একাধিক পাঠ থাকতে পারে।</p>
  <Report counts={counts}/>{!counts.length&&<p>পর্যাপ্ত তথ্য এখনও নেই।</p>}
  {Object.entries(popular).map(([t,n])=><p key={t}>{t} · {n.toLocaleString('bn')}</p>)}
  <ol>{totals(counts).sort((a,b)=>(b.metrics.open||0)-(a.metrics.open||0)).slice(0,15).map(({slug,metrics})=><li key={slug}><a href={'/articles/'+slug}>{archiveMetadata.find(a=>a.slug===slug)?.title}</a> · {Object.entries(metrics).map(([k,n])=>labels[k]+' '+n.toLocaleString('bn')).join(' · ')}</li>)}</ol>
  <ol>{counts.map(c=><li key={[c.page,c.device,c.metric].join(':')}>{archiveMetadata.find(a=>a.slug===c.page.slice(5))?.title} · {labels[c.metric]||c.metric} · {c.device} · {c.count.toLocaleString('bn')}</li>)}</ol></details>
- <details><summary>নতুন লেখা ও সংশোধন</summary><Intake/></details></section>;
+ <details id="compose"><summary>নতুন লেখা ও সংশোধন</summary><Intake/></details></section>;
 }
 function Health({counts}:{counts:Count[]}){
  const [pending,review]=useState<{slug:string;paragraph:number;issue:string}[]>([]);
@@ -93,4 +96,10 @@ function Intake(){
  <details><summary>পাঠের পূর্বরূপ</summary><h3>{fields.title}</h3><p>{fields.publication} · {fields.publishedDateLabel}</p>{review.map((p,i)=><p key={i}>{p}</p>)}</details>
  {steps.map(step=><label key={step}><input type="checkbox" checked={checks.includes(step)} onChange={e=>mark(e.target.checked?[...checks,step]:checks.filter(c=>c!==step))}/>{step}</label>)}
  <button disabled={!ready} onClick={download}>পর্যালোচনার ফাইল রাখুন</button></>;
+}
+
+function CoverReview(){
+ const [slug,set]=useState('');
+ return <><label>প্রচ্ছদের লেখা<select value={slug} onChange={e=>set(e.target.value)}><option value="">বেছে নিন</option>{archiveMetadata.map(a=><option key={a.slug} value={a.slug}>{a.title}</option>)}</select></label>
+ {slug&&<a href={'/articles/'+slug}>প্রচ্ছদ ও লেখা দেখুন</a>}</>;
 }
