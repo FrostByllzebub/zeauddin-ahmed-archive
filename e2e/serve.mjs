@@ -26,6 +26,9 @@ const proxy=http.createServer((request,response)=>{
  if(request.url==='/__e2e/ready'){response.writeHead(ready?200:503);response.end(ready?'isolated-e2e':'starting');return;}
  const headers={...request.headers,host:'127.0.0.1:4174'};
  for(const key of Object.keys(headers))if(key.startsWith('oai-')||key==='cf-connecting-ip'||key==='authorization')delete headers[key];
+ // Synthetic network identity is scoped to disposable loopback tests, never app code.
+ const network=/(?:^|;\s*)e2e_network=([a-f0-9]{32})(?:;|$)/.exec(request.headers.cookie||'')?.[1];
+ if(network)headers['cf-connecting-ip']='2001:db8:'+network.slice(0,24).match(/.{4}/g).join(':');
  // Synthetic login is scoped to this test-only loopback proxy, never app code.
  if(/(?:^|;\s*)e2e_editor=1(?:;|$)/.test(request.headers.cookie||'')){
   headers['oai-authenticated-user-id']='synthetic-editor';headers['oai-authenticated-user-email']='editor@example.org';

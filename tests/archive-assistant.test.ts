@@ -21,8 +21,8 @@ test('retrieval handles natural Bengali questions, years and synonyms; citations
   assert.deepEqual(retrieveSources('অস্তিত্বহীনশব্দপরীক্ষা').sources,[]);assert.deepEqual(retrieveSources('কোন লেখা আছে').sources,[]);
   assert.deepEqual(retrieveSources('টাঁকশাল').sources.map(s=>s.slug),retrieveSources('টাকশাল').sources.map(s=>s.slug));
 });
-test('unconfigured/disabled AI uses useful honest search without reading private storage or calling a provider',async()=>{
-  const env={} as AssistantEnv;const call=async()=>{assert.fail('No provider call allowed');return new Response();};
+test('unconfigured/disabled AI uses honest search with abuse admission and no private story reads or provider calls',async t=>{
+  const {env}=fixture(t);env.ASSISTANT_AI_ENABLED='0';const call=async()=>{assert.fail('No provider call allowed');return new Response();};
   const response=await handleArchiveAssistant(request(),env,call,now),body=await response.json();assert(isAssistantReply(body));assert.equal(body.mode,'search');assert.equal(body.reason,'not_connected');assert(body.sources.length>0);
   const missing=await (await handleArchiveAssistant(request('অস্তিত্বহীনশব্দপরীক্ষা'),env,call,now)).json() as any;assert.equal(missing.reason,'no_match');
   const dated=await (await handleArchiveAssistant(request('২০২৩ ব্যাংকিং'),env,call,now)).json() as any;const params=new URL(dated.searchUrl,'https://example.org').searchParams;assert.equal(params.get('year'),'2023');assert.equal(params.get('q'),'ব্যাংকিং');
@@ -43,7 +43,7 @@ test('atomic daily reservations cap simultaneous provider attempts at 50 and sto
   const {env,sql}=fixture(t);let calls=0;const provider:typeof fetch=async()=>{calls++;return success();};
   const responses=await Promise.all(Array.from({length:80},(_,i)=>handleArchiveAssistant(request('ব্যাংকিং নিয়ে লেখা','192.0.2.'+(i+1)),env,provider,now)));
   assert.equal(calls,50);const bodies=await Promise.all(responses.map(r=>r.json())) as any[];assert.equal(bodies.filter(b=>b.mode==='ai').length,50);assert.equal(bodies.filter(b=>b.reason==='limit').length,30);
-  const rows=sql.prepare('SELECT * FROM memory_rate_limits').all();assert(rows.length<=101);const dump=JSON.stringify(rows);assert(!dump.includes('ব্যাংকিং'));assert(!dump.includes('192.0.2.'));
+  const rows=sql.prepare('SELECT * FROM memory_rate_limits').all();assert(rows.length<=322);const dump=JSON.stringify(rows);assert(!dump.includes('ব্যাংকিং'));assert(!dump.includes('192.0.2.'));
 });
 test('per-network hourly/day limits, UTC reset and failed providers never bypass the global budget',async t=>{
   const {env,sql}=fixture(t);let calls=0;const provider:typeof fetch=async()=>{calls++;return success();};
@@ -60,8 +60,27 @@ test('origin, body limits, contact details and unavailable quota storage fail cl
   const {env}=fixture(t);let calls=0;const provider:typeof fetch=async()=>{calls++;return success();};
   const cross=request();cross.headers.set('Origin','https://evil.example');assert.equal((await handleArchiveAssistant(cross,env,provider,now)).status,403);
   for(const q of ['a','x'.repeat(241),'আমি test@example.org'])assert.equal((await handleArchiveAssistant(request(q),env,provider,now)).status,400);
-  const giant=new Request(request(),{body:'x'.repeat(2000)});assert.equal((await handleArchiveAssistant(giant,env,provider,now)).status,400);
+  const giant=new Request(request(),{body:'x'.repeat(2000)});assert.equal((await handleArchiveAssistant(giant,env,provider,now)).status,413);
   const unavailable={...env,DB:{prepare(){throw Error('private connection data');}}} as unknown as AssistantEnv;
-  const body=await (await handleArchiveAssistant(request(),unavailable,provider,now)).json() as any;assert.equal(body.mode,'search');assert.equal(calls,0);assert(!JSON.stringify(body).includes('private connection data'));
+  const body=await (await handleArchiveAssistant(request(),unavailable,provider,now)).json() as any;assert.equal(body.error,'সেবা সাময়িকভাবে পাওয়া যাচ্ছে না। আপনার লেখা রেখে পরে চেষ্টা করুন।');assert.equal(calls,0);assert(!JSON.stringify(body).includes('private connection data'));
   const payload=inferencePayload('ব্যাংকিং',retrieveSources('ব্যাংকিং').sources);assert(new TextEncoder().encode(JSON.stringify(payload)).length<=assistantLimits.inputBytes);
+});
+
+test('denied inference clients never consume the remaining shared AI budget',async t=>{
+ const {env,sql}=fixture(t);let calls=0;const provider:typeof fetch=async()=>{calls++;return success();};
+ for(let i=0;i<12;i++)await handleArchiveAssistant(request(),env,provider,now);
+ assert.equal(calls,5);const key='assistant:ai:'+Math.floor(now/86400000);assert.equal(sql.prepare('SELECT count FROM memory_rate_limits WHERE key=?').get(key)?.count,5);
+});
+test('no-match and disabled AI traffic are admitted before retrieval and return usable Bengali limits',async t=>{
+ const {env}=fixture(t);env.ASSISTANT_AI_ENABLED='0';let calls=0;
+ const provider:typeof fetch=async()=>{calls++;return success();};
+ for(let i=0;i<30;i++)assert.equal((await handleArchiveAssistant(request('অস্তিত্বহীনপরীক্ষা'),env,provider,now)).status,200);
+ const limited=await handleArchiveAssistant(request('ব্যাংকিং'),env,provider,now);assert.equal(limited.status,429);assert.equal(limited.headers.get('Cache-Control'),'private, no-store');assert(Number(limited.headers.get('Retry-After'))>0);assert.equal(calls,0);
+ const missing=await handleArchiveAssistant(request(),{} as AssistantEnv,provider,now);assert.equal(missing.status,503);
+});
+test('invalid JSON shapes fail without provider calls or leaked error details',async t=>{
+ const {env}=fixture(t);let calls=0;const provider:typeof fetch=async()=>{calls++;return success();};
+ for(const body of ['null','[]','{"question":{},"extra":true}','bad JSON']){
+ const r=new Request(request(),{body});assert.equal((await handleArchiveAssistant(r,env,provider,now)).status,400);
+ }assert.equal(calls,0);
 });

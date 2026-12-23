@@ -188,3 +188,5 @@ For the Capitol Hill column, the owner confirmed 16 January 2021 online and 17 J
 New articles are appended to the quality ledger with `addedAfterBaseline` and an intake evidence checkpoint. The immutable December 2026 baseline is retained; progress reports distinguish its retained records from later additions and total ledger records. The intake duplicate gate reads both quoted and unquoted catalog keys, independent of record spacing.
 
 Search relevance and AI evidence selection are documented in [the quality runbook](docs/SEARCH_QUALITY.md), with a versioned 64-case benchmark (`npm run evaluate:search`). Provenance verification remains postponed.
+
+Public memory submissions and the archive assistant use atomic admission and resource budgets. See the [abuse protection runbook](docs/PUBLIC_ABUSE_PROTECTION.md) and [goal ledger](reports/public-abuse/GOAL.md) for limits, privacy, tests and incident response.

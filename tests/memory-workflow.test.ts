@@ -373,12 +373,12 @@ test("cross-origin writes and burst submissions are rejected without storing raw
     ).status,
     403,
   );
-  for (let i = 0; i < 10; i++) assert.equal((await submit(env)).status, 201);
+  for (let i = 0; i < 10; i++) assert.equal((await submit(env,{email:`person${i}@example.org`,story:valid.story+String(i)})).status, 201);
   assert.equal((await submit(env)).status, 429);
   const rows = sqlite.prepare("SELECT key FROM memory_rate_limits").all() as {
     key: string;
   }[];
-  assert.match(rows[0].key, /^[a-f0-9]{64}$/);
+  assert(!JSON.stringify(rows).includes("person")); assert(!JSON.stringify(rows).includes("unknown-network"));
 });
 test("state transitions do not restore contributor withdrawals or auto-publish", () => {
   assert.equal(transition("pending", "review", true), "reviewed");
@@ -395,4 +395,45 @@ test("editor routes accept opaque uppercase IDs from the Worker runtime", async 
     .prepare("UPDATE memory_submissions SET id=? WHERE id=?")
     .run(upper, r.id);
   assert.equal((await command(env, upper, "review")).status, 200);
+});
+
+test("malformed multipart, duplicate fields and non-image files never reach storage",async()=>{
+ const {env,sqlite,objects}=fixture();
+ const repeated=new FormData();for(const [k,v] of Object.entries({...valid,submissionKey:crypto.randomUUID()}))repeated.set(k,v);repeated.append('story','second story');
+ assert.equal((await handleMemoryRequest(request('/api/memories','POST',repeated),env)).status,400);
+ const bad=new FormData();bad.set('name',new Blob(['file']),'name.txt');
+ assert.equal((await handleMemoryRequest(request('/api/memories','POST',bad),env)).status,400);
+ assert.equal((await submit(env,{},new File(['<svg/>'],'x.svg',{type:'image/svg+xml'}))).status,400);
+ assert.equal((await handleMemoryRequest(request('/api/memories','POST','{}'),env)).status,415);
+ const malformed=new Request(base+'/api/memories',{method:'POST',headers:{Origin:base,'Content-Type':'multipart/form-data; boundary=wrong'},body:'broken'});
+ assert.equal((await handleMemoryRequest(malformed,env)).status,400);
+ assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM memory_submissions').get()?.n,0);assert.equal(objects.size,0);
+});
+test("failed image validation can be corrected; duplicate content and same-key retries remain distinct",async()=>{
+ const {env,sqlite}=fixture();const key=crypto.randomUUID();
+ const invalid=await submit(env,{consentPhoto:'true'},new File(['bad'],'bad.png',{type:'image/png'}),key);assert.equal(invalid.status,400);
+ const validResponse=await submit(env,{},undefined,key);assert.equal(validResponse.status,201);const receipt=await data(validResponse);
+ const retry=await data(await submit(env,{},undefined,key));assert.equal(retry.id,receipt.id);assert.equal(retry.code,receipt.code);
+ assert.equal((await submit(env)).status,409);assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM memory_submissions').get()?.n,1);
+});
+test("simultaneous same-story submissions commit one record and event",async()=>{
+ const {env,sqlite}=fixture();const results=await Promise.all([submit(env),submit(env)]);
+ assert.deepEqual(results.map(r=>r.status).sort(),[201,409]);
+ assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM memory_submissions').get()?.n,1);assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM memory_events').get()?.n,1);
+});
+test("invalid attempts are limited before body parsing and missing limiter storage fails closed",async()=>{
+ const {env,sqlite}=fixture();
+ for(let i=0;i<30;i++)assert.equal((await handleMemoryRequest(request('/api/memories','POST','{}'),env)).status,415);
+ const limited=await handleMemoryRequest(request('/api/memories','POST','{}'),env);assert.equal(limited.status,429);assert(Number(limited.headers.get('Retry-After'))>0);
+ assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM memory_submissions').get()?.n,0);
+ const broken={...env,DB:{prepare(){throw Error('private storage details');}}} as unknown as MemoryEnv;
+ const unavailable=await handleMemoryRequest(request('/api/memories','POST','{}'),broken);assert.equal(unavailable.status,503);assert(!(await unavailable.text()).includes('private storage details'));
+});
+test("daily contact and site-wide submission budgets cap accepted work",async()=>{
+ const {env,sqlite}=fixture();
+ for(let i=0;i<5;i++)assert.equal((await submit(env,{story:valid.story+i})).status,201);
+ assert.equal((await submit(env,{story:valid.story+'sixth'})).status,429);
+ const day=Math.floor(Date.now()/86400000);sqlite.prepare('INSERT INTO memory_rate_limits VALUES (?,100,?) ON CONFLICT(key) DO UPDATE SET count=100').run(`abuse:memory:accepted:${day}`,(day+2)*86400);
+ assert.equal((await submit(env,{email:'another@example.org',story:valid.story+'new'})).status,429);
+ assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM memory_submissions').get()?.n,5);
 });

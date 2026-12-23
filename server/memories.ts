@@ -1,3 +1,4 @@
+import {admit, admissionResponse, AdmissionError, boundedBytes, requireSlot, privateActor, abuseLimits, reservePhotoStorage} from './abuse-policy';
 import { sanitizePhoto } from "./photo-sanitizer";
 import { recoverQA } from "./qa-photo-recovery";
 import {isStaging} from './release-policy';
@@ -76,51 +77,18 @@ async function receiptCode(key: string, id: string) {
     .map((v) => v.toString(16).padStart(2, "0"))
     .join("");
 }
-async function boundedBody(request: Request) {
-  if (Number(request.headers.get("content-length") || 0) > MAX_BODY)
-    throw new Error("বড় ফাইল: সর্বোচ্চ ৫ MB ছবি দিন।");
-  let size = 0;
-  const reader = request.body?.getReader(),
-    chunks: Uint8Array[] = [];
-  if (reader) {
-    while (true) {
-      const { value, done } = await reader.read();
-      if (done) break;
-      size += value.length;
-      if (size > MAX_BODY) {
-        await reader.cancel();
-        throw new Error("বড় ফাইল: সর্বোচ্চ ৫ MB ছবি দিন।");
-      }
-      chunks.push(value);
-    }
-  }
-  const body = new Uint8Array(size);
-  let i = 0;
-  for (const c of chunks) {
-    body.set(c, i);
-    i += c.length;
-  }
-  return new Request(request.url, {
-    method: "POST",
-    headers: request.headers,
-    body,
-  });
+async function boundedBody(request: Request, max = MAX_BODY) {
+  return new Request(request.url, {method:'POST', headers:request.headers, body:await boundedBytes(request,max) as BodyInit});
 }
+// Existing callers (editorial requests and vitals) retain independent legacy buckets.
 export async function rate(request: Request, env: MemoryEnv, category: string) {
-  const hour = Math.floor(Date.now() / 3600000);
-  const key = await digest(
-    `${env.MEMORY_PRIVACY_KEY}:${request.headers.get("CF-Connecting-IP") || "unknown"}:${category}:${hour}`,
-  );
-  const count = await env.DB.prepare(
-    "INSERT INTO memory_rate_limits (key,count,expires_at) VALUES (?,1,?) ON CONFLICT(key) DO UPDATE SET count=count+1 RETURNING count",
-  )
-    .bind(key, (hour + 2) * 3600)
-    .first<{ count: number }>();
-  await env.DB.prepare("DELETE FROM memory_rate_limits WHERE expires_at < ?")
-    .bind(Math.floor(Date.now() / 1000))
-    .run();
-  return (count?.count || 100) <= (category === "submit" ? 10 : 30);
+  const hour=Math.floor(Date.now()/3600000), cap=category==='submit'?10:30;
+  const key=await digest(`${env.MEMORY_PRIVACY_KEY}:${request.headers.get('CF-Connecting-IP')||'unknown'}:${category}:${hour}`);
+  const count=await env.DB.prepare('INSERT INTO memory_rate_limits(key,count,expires_at) VALUES (?,1,?) ON CONFLICT(key) DO UPDATE SET count=count+1 WHERE count < ? RETURNING count').bind(key,(hour+2)*3600,cap).first<{count:number}>();
+  await env.DB.prepare('DELETE FROM memory_rate_limits WHERE expires_at < ?').bind(Math.floor(Date.now()/1000)).run();
+  return !!count && count.count<=cap;
 }
+const formFields = new Set(['name','publicName','email','phone','relationship','title','story','photoCaption','photoDate','attribution','consentStory','consentPhoto','consentContact','submissionKey','website','photo']);
 async function event(
   env: MemoryEnv,
   id: string,
@@ -205,7 +173,18 @@ export async function handleMemoryRequest(
           { error: "স্মৃতি জমাদান সাময়িকভাবে বন্ধ আছে। পরে চেষ্টা করুন।" },
           503,
         );
-      const form = await (await boundedBody(request)).formData();
+      try { await admit(request,env,'memory'); } catch(error) { return admissionResponse(error); }
+      if (!/^multipart\/form-data\s*;/i.test(request.headers.get('content-type') || ''))
+        return response(request,{error:'ফর্মটি এই পৃষ্ঠা থেকে জমা দিন।'},415);
+      let form: FormData;
+      try { form = await (await boundedBody(request)).formData(); }
+      catch(error) { return error instanceof AdmissionError ? admissionResponse(error) : response(request,{error:'ফর্মটি পড়া যায়নি। আবার চেষ্টা করুন।'},400); }
+      const seen = new Set<string>();
+      for (const [name,value] of form) {
+        if (!formFields.has(name) || seen.has(name) || (name !== 'photo' && typeof value !== 'string') || (name === 'photo' && !(value instanceof File)) || (typeof value === 'string' && value.length > 6000))
+          return response(request,{error:'ফর্মের ঘরগুলো ঠিক করে আবার চেষ্টা করুন।'},400);
+        seen.add(name);
+      }
       if (form.get("website"))
         return response(
           request,
@@ -224,7 +203,7 @@ export async function handleMemoryRequest(
           { error: "চিহ্নিত ঘরগুলো ঠিক করুন।", errors },
           400,
         );
-      if (!/^[a-f0-9-]{36}$/.test((input.submissionKey || "").toLowerCase()))
+      if (!/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/.test((input.submissionKey || "").toLowerCase()))
         return response(
           request,
           { error: "পৃষ্ঠাটি আবার খুলে চেষ্টা করুন।" },
@@ -246,12 +225,23 @@ export async function handleMemoryRequest(
           },
           200,
         );
-      if (!(await rate(request, env, "submit")))
-        return response(
-          request,
-          { error: "অনেকবার চেষ্টা করা হয়েছে। এক ঘণ্টা পরে আবার চেষ্টা করুন।" },
-          429,
-        );
+      const day=Math.floor(Date.now()/86400000), expires=(day+2)*86400;
+      const contentKey=await privateActor(env,'memory-content',JSON.stringify([input.email.trim().toLowerCase(),input.story.trim()]),day);
+      const contentLock=`abuse:memory:content:${day}:${contentKey}`;
+      const duplicateContent=await env.DB.prepare('SELECT count FROM memory_rate_limits WHERE key=?').bind(contentLock).first();
+      if(duplicateContent) return response(request,{error:'এই স্মৃতিটি ইতিমধ্যে জমা হয়েছে। প্রথম জমার রসিদ দেখুন।'},409);
+      // Existing receipt retries above remain safe even when accepted-submission quotas are full.
+      try {
+        const network=await privateActor(env,'memory-accepted',request.headers.get('CF-Connecting-IP')||'shared-unknown-network',day);
+        const hour=Math.floor(Date.now()/3600000);
+        await requireSlot(env,`abuse:memory:accepted:hour:${hour}:${network}`,10,(hour+2)*3600,'memory');
+        const contact=await privateActor(env,'memory-contact',input.email.trim().toLowerCase(),day);
+        await requireSlot(env,`abuse:memory:contact:${day}:${contact}`,abuseLimits.contactSubmissions,expires,'memory');
+        await requireSlot(env,`abuse:memory:accepted:${day}`,abuseLimits.submissions,expires,'memory');
+        if(hasPhoto) {
+          await requireSlot(env,`abuse:memory:photos:${day}`,abuseLimits.photos,expires,'memory');
+        }
+      } catch(error) { return admissionResponse(error); }
       let bytes: Uint8Array | undefined;
       if (hasPhoto) {
         if (file.size > MAX_FILE)
@@ -267,16 +257,8 @@ export async function handleMemoryRequest(
             { errors: { photo: "সঠিক JPG, PNG বা WebP ছবি দিন।" } },
             400,
           );
+        try { await reservePhotoStorage(env); } catch(error) { return admissionResponse(error); }
         try { bytes=await sanitizePhoto(bytes,file.type); } catch { return response(request,{errors:{photo:"ছবিটি পড়া যায়নি। সর্বোচ্চ ৪ মেগাপিক্সেলের JPG, PNG বা WebP ছবি দিন।"}},400); }
-        const usage = await env.DB.prepare(
-          "SELECT COALESCE(SUM(photo_bytes),0) AS total FROM memory_submissions",
-        ).first<{ total: number }>();
-        if ((usage?.total || 0) + bytes.byteLength > 9 * 1024 * 1024 * 1024)
-          return response(
-            request,
-            { error: "ছবি সংরক্ষণের জায়গা পূর্ণ। ছবি ছাড়া জমা দিন।" },
-            507,
-          );
       }
       const id = crypto.randomUUID(),
         code = await receiptCode(env.MEMORY_PRIVACY_KEY, id),
@@ -288,6 +270,8 @@ export async function handleMemoryRequest(
         });
       try {
         await env.DB.batch([
+          // D1 batch is transactional: concurrent copies commit one content lock and one submission.
+          env.DB.prepare('INSERT INTO memory_rate_limits(key,count,expires_at) VALUES (?,1,?)').bind(contentLock,expires),
           env.DB.prepare(
             "INSERT INTO memory_submissions (id,name,public_name,anonymous,email,phone,relationship,title,story,photo_key,photo_type,photo_bytes,photo_caption,photo_date,consent_story,consent_photo,consent_contact,status,token_hash,submission_key,created_at,updated_at) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,'pending',?,?,?,?)",
           ).bind(
@@ -332,6 +316,8 @@ export async function handleMemoryRequest(
             },
             200,
           );
+        if(await env.DB.prepare('SELECT count FROM memory_rate_limits WHERE key=?').bind(contentLock).first())
+          return response(request,{error:'এই স্মৃতিটি ইতিমধ্যে জমা হয়েছে। প্রথম জমার রসিদ দেখুন।'},409);
         throw error;
       }
       return response(
@@ -346,12 +332,14 @@ export async function handleMemoryRequest(
       );
     }
     if (path === "/api/memories/manage" && request.method === "POST") {
-      if (!(await rate(request, env, "manage")))
-        return response(request, { error: "পরে আবার চেষ্টা করুন।" }, 429);
-      const data = (await (await boundedBody(request)).json()) as Record<
-        string,
-        string
-      >;
+      try { await admit(request,env,'manage'); } catch(error) { return admissionResponse(error); }
+      if(!/^application\/json(?:\s*;|$)/i.test(request.headers.get('content-type')||''))return response(request,{error:'সঠিক ফরম্যাটে অনুরোধ পাঠান।'},415);
+      let data: Record<string,string>;
+      try {
+        const input=await (await boundedBody(request,8192)).json();
+        if(!input||typeof input!=='object'||Array.isArray(input)||Object.entries(input).some(([k,v])=>['id','code','action','message'].includes(k)&&typeof v!=='string'))throw Error('shape');
+        data=input as Record<string,string>;
+      } catch(error) { return error instanceof AdmissionError ? admissionResponse(error) : response(request,{error:'অনুরোধটি পড়া যায়নি। আবার চেষ্টা করুন।'},400); }
       const row = await env.DB.prepare(
         "SELECT id,status,token_hash FROM memory_submissions WHERE id=?",
       )
@@ -443,7 +431,7 @@ export async function handleMemoryRequest(
         return response(request, { events: rows.results });
       }
       if (request.method === "POST") {
-        const data = (await (await boundedBody(request)).json()) as Record<
+        const data = (await (await boundedBody(request, 32768)).json()) as Record<
           string,
           string
         >;
@@ -527,6 +515,7 @@ export async function handleMemoryRequest(
     }
     return response(request, { error: "Not found" }, 404);
   } catch (error) {
+    if(error instanceof AdmissionError) return admissionResponse(error);
     // The Worker records only a fixed route category/status, never error data.
     return response(
       request,

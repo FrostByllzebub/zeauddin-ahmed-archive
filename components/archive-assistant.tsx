@@ -56,7 +56,7 @@ export default function ArchiveAssistant(){
         <form onSubmit={submit} className="assistant-form" aria-busy={busy}>
           <label htmlFor="assistant-question">আপনার প্রশ্ন</label>
           <textarea ref={input} id="assistant-question" rows={2} maxLength={240} value={question} disabled={busy} onChange={e=>setQuestion(e.target.value)} placeholder="যেমন: ব্যাংকিং নিয়ে কী লিখেছেন?" aria-describedby={'assistant-privacy'+(error?' assistant-error':'')} aria-invalid={!!error} />
-          {error&&<p id="assistant-error" className="assistant-error" role="alert">{error}</p>}
+          {error&&<div id="assistant-error" className="assistant-error" role="alert"><p>{error}</p><a href={'/archive?q='+encodeURIComponent(question.trim())}>সরাসরি আর্কাইভে খুঁজুন</a></div>}
           <div className="assistant-actions"><button type="submit" disabled={busy}>প্রশ্ন পাঠান</button>{!!turns.length&&<button type="button" disabled={busy} onClick={()=>{setTurns([]);setQuestion('');setError('');input.current?.focus();}}>আলাপ মুছুন</button>}</div>
           <p id="assistant-privacy">ব্যক্তিগত তথ্য দেবেন না। AI চালু থাকলে প্রশ্ন ও নির্বাচিত প্রকাশিত অংশ Cloudflare-এ যায়। সাইট আলাপ সংরক্ষণ করে না। <a href="/policies#archive-assistant-privacy">ব্যবহার ও গোপনীয়তা</a></p>
         </form>

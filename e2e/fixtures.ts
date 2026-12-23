@@ -3,6 +3,7 @@ import type {Page} from '@playwright/test';
 export const article='/articles/2026-12-13-shotto-bola-kintu-baron';
 export const test=base.extend<{guard:void}>({
  guard:[async({context,page},use)=>{
+  await context.addCookies([{name:'e2e_network',value:crypto.randomUUID().replaceAll('-',''),url:'http://127.0.0.1:4173',sameSite:'Strict'}]);
   const external:string[]=[],errors:string[]=[];
   await context.route('**/*',async route=>{
    const url=new URL(route.request().url());
@@ -18,7 +19,7 @@ export {expect};
 export async function noOverflow(page:Page){expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);}
 export async function fillMemory(page:Page,title:string){
  await page.locator('#memory-name').fill('Synthetic Private Name');
- await page.locator('#memory-email').fill('synthetic-private@example.org');
+ await page.locator('#memory-email').fill('synthetic-private+'+crypto.randomUUID()+'@example.org');
  await page.locator('#memory-phone').fill('+12025550123');
  await page.locator('#memory-relationship').selectOption({label:'পাঠক'});
  await page.locator('#memory-title').fill(title);

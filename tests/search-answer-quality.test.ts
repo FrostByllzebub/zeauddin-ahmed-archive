@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {DatabaseSync} from 'node:sqlite';
 import {articles} from '../lib/articles';
 import {retrieveSources,handleArchiveAssistant,inferencePayload,type AssistantEnv} from '../server/archive-assistant';
 import {evidenceOptions,validatedAnswer,containsContact,type AssistantSource} from '../lib/assistant-policy';
@@ -19,8 +20,9 @@ test('frozen 64-case relevance set preserves positive targets and rejects judged
    const text=article.body.flatMap(p=>p.paragraphs).join(' ').replace(/\s+/g,' ');assert(text.includes(s.excerpt.replace(/\s+/g,' ')),c.id+' excerpt must be contiguous original prose');assert(evidenceOptions(s).length>0);}
  }
 });
-test('scope and missing evidence abstain before quota storage and never call the provider',async()=>{
- const env={MEMORY_PRIVACY_KEY:'synthetic',CLOUDFLARE_AI_ACCOUNT_ID:'a'.repeat(32),CLOUDFLARE_AI_TOKEN:'synthetic',ASSISTANT_AI_ENABLED:'1',ASSISTANT_AI_FREE_CONFIRMED:'1',DB:{prepare(){assert.fail('Unsupported requests must not reserve quota');}}} as unknown as AssistantEnv;
+test('scope and missing evidence use ingress admission but never reserve AI quota or call the provider',async t=>{
+ const sql=new DatabaseSync(':memory:');sql.exec('CREATE TABLE memory_rate_limits(key TEXT PRIMARY KEY,count INTEGER,expires_at INTEGER)');t.after(()=>sql.close());
+ const env={MEMORY_PRIVACY_KEY:'synthetic',CLOUDFLARE_AI_ACCOUNT_ID:'a'.repeat(32),CLOUDFLARE_AI_TOKEN:'synthetic',ASSISTANT_AI_ENABLED:'1',ASSISTANT_AI_FREE_CONFIRMED:'1',DB:{prepare(query:string){return {bind(...values:any[]){assert(!values.some(v=>typeof v==='string'&&v.startsWith('assistant:')),'Unsupported requests must not reserve inference quota');return {async first(){return sql.prepare(query).get(...values)||null;},async run(){return sql.prepare(query).run(...values);}};}};}}} as unknown as AssistantEnv;
  for(const c of fixture.cases.filter((c:any)=>c.kind==='unsupported')){const request=new Request('https://zeauddinahmed.com/api/archive-assistant',{method:'POST',headers:{Origin:'https://zeauddinahmed.com','Content-Type':'application/json'},body:JSON.stringify({question:c.question})});const reply=await (await handleArchiveAssistant(request,env,async()=>{assert.fail('No inference');})).json() as any;assert.equal(reply.mode,'search');assert.equal(reply.reason,'no_match');}
 });
 test('sentence selection favors local topic coverage and preserves complete negation and numbers',()=>{
