@@ -2,7 +2,7 @@
 
 Owner: archive maintainer. Reviewed and owner-authorized: 23 December 2026.
 
-The prepared Bengali author introduction replaces the About-page placeholder. The source notes distinguish Bengali study from the initial Economics enrolment, and employment dates from tenure in a particular rank. No family, contact, medical or private submission data is published.
+The prepared Bengali author introduction replaces the About-page placeholder. The source notes distinguish Bengali study from the initial Economics enrolment, and employment dates from tenure in a particular rank. The introduction excludes family, contact, medical and private submission data.
 
 The catalog remains at 506 works. Existing article bodies, slugs and main publication dates remain unchanged.
 
