@@ -247,6 +247,10 @@ export const articleImages: Record<string, { width: number; height: number }> = 
     "width": 1280,
     "height": 720
   },
+  "/articles/2026-12-19-pahare-barbar-roktopat-shanti-odhora-keno.webp": {
+    "width": 1600,
+    "height": 900
+  },
   "/articles/2026-12-22-taka-ekhon-thake-servere-kintu-serverer-talao-mojbut-noy.webp": {
     "width": 1600,
     "height": 900

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
-  "catalogArticles": 504,
+  "catalogArticles": 505,
   "articlesWithoutOriginalUrl": 276,
-  "knownPrimarySourceUrls": 228,
-  "checkedSourceUrls": 228,
-  "inventoriedPrimarySourceUrls": 228,
+  "knownPrimarySourceUrls": 229,
+  "checkedSourceUrls": 229,
+  "inventoriedPrimarySourceUrls": 229,
   "summary": {
-    "captured": 194,
+    "captured": 195,
     "article_not_visible": 34,
     "blocked": 0,
     "pending_capture": 0,
     "additionalPublicationsCaptured": 1
   },
-  "reconciledAt": "2026-12-23T06:16:26.050161+00:00",
+  "reconciledAt": "2026-12-23T06:40:39.483311+00:00",
   "captureDescription": "Source-faithful screenshots and visual PDFs of publisher pages. Article-region capture excludes unrelated infinite feeds where necessary. Not publisher-issued PDFs. Original URLs are retained even when unavailable.",
   "scope": "Canonical primary source outcomes plus separately retained verified additional publications. Pending capture is not captured or unavailable. catalogIdentity records current article metadata; historical capture fields and unchanged assets remain preserved.",
   "previousManifest": {
@@ -10856,6 +10856,50 @@
           "path": "preservation/originals/2026-12-22-taka-ekhon-thake-servere-kintu-serverer-talao-mojbut-noy/provenance-20261222.json",
           "bytes": 1974,
           "sha256": "2b614842f5141a036b5d898b37dcf7f12f9fa7008b3f1ed63ebd97d7b3fae243"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-19-pahare-barbar-roktopat-shanti-odhora-keno",
+      "url": "https://sangbad.net/news/25880/",
+      "resolvedUrl": "https://sangbad.net/news/25880/",
+      "status": "captured",
+      "checkedAt": "2026-12-23T06:40:39.483311+00:00",
+      "retriedAt": null,
+      "pdf": "preservation/originals/2026-12-19-pahare-barbar-roktopat-shanti-odhora-keno/source-20261219.pdf",
+      "screenshot": "preservation/originals/2026-12-19-pahare-barbar-roktopat-shanti-odhora-keno/source-20261219.png",
+      "captureType": "Unchanged full-page original publisher screenshot embedded in visual PDF; not a publisher-issued downloadable PDF or archive re-typesetting.",
+      "title": "পাহাড়ে বারবার রক্তপাত, শান্তি অধরা কেন?",
+      "publication": "সংবাদ",
+      "catalogIdentity": {
+        "title": "পাহাড়ে বারবার রক্তপাত, শান্তি অধরা কেন?",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "publication": "সংবাদ",
+        "onlineDate": "2026-12-19",
+        "publishedDateLabel": "১৯ ডিসেম্বর ২০২৬",
+        "printedDate": null
+      },
+      "provenance": "preservation/originals/2026-12-19-pahare-barbar-roktopat-shanti-odhora-keno/provenance-20261219.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2026-12-19-pahare-barbar-roktopat-shanti-odhora-keno/source-20261219.pdf",
+          "bytes": 1376405,
+          "sha256": "56b50e1df9cecf79a2ade031cde9596ddab54ce596935fe2af86da7c74db630e"
+        },
+        {
+          "path": "preservation/originals/2026-12-19-pahare-barbar-roktopat-shanti-odhora-keno/source-20261219.png",
+          "bytes": 1099446,
+          "sha256": "1e8ef5da1d863d3ea3e0cbbc162a13489e973e5fcc4149f1df716baeae0b4baf"
+        },
+        {
+          "path": "preservation/originals/2026-12-19-pahare-barbar-roktopat-shanti-odhora-keno/publisher-original.jpg",
+          "bytes": 107100,
+          "sha256": "411cc16652938ad2ef5f155d6e26ab42163928cea1a5353a854a6a50e8d43c2b"
+        },
+        {
+          "path": "preservation/originals/2026-12-19-pahare-barbar-roktopat-shanti-odhora-keno/provenance-20261219.json",
+          "bytes": 1838,
+          "sha256": "264fc97b2ce44ce5258de5af1ae483f4e0fc784516f2d7e457bb954b3d958927"
         }
       ]
     }

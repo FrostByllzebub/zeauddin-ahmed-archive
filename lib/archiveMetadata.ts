@@ -7,6 +7,13 @@ export const archiveMetadata = [
     "publishedDateLabel": "২২ ডিসেম্বর ২০২৬"
   },
   {
+    "slug": "2026-12-19-pahare-barbar-roktopat-shanti-odhora-keno",
+    "title": "পাহাড়ে বারবার রক্তপাত, শান্তি অধরা কেন?",
+    "publication": "সংবাদ",
+    "publishedAt": "2026-12-19",
+    "publishedDateLabel": "১৯ ডিসেম্বর ২০২৬"
+  },
+  {
     "slug": "2026-12-13-shotto-bola-kintu-baron",
     "title": "‘সত্য বলা কিন্তু বারণ’",
     "publication": "সংবাদ",
