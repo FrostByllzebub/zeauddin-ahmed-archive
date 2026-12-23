@@ -46,6 +46,6 @@ test('assistant displays cited AI response safely, remains usable at 320px and h
 test('assistant rate limit retains the question and provides an archive alternative',async({page})=>{
  await page.route('**/api/archive-assistant',route=>route.fulfill({status:429,headers:{'Retry-After':'60'},contentType:'application/json',body:JSON.stringify({error:'ব্যবহারের সীমা পূর্ণ হয়েছে। কিছুক্ষণ পরে আবার চেষ্টা করুন।'})}));
  await page.goto('/');await page.getByRole('button',{name:'লেখা সহায়ক',exact:true}).click();await page.getByRole('textbox',{name:'আপনার প্রশ্ন'}).fill('ব্যাংকিং নিয়ে লেখা');await page.getByRole('button',{name:'প্রশ্ন পাঠান',exact:true}).click();
- await expect(page.getByRole('alert')).toContainText('ব্যবহারের সীমা পূর্ণ হয়েছে');await expect(page.getByRole('textbox',{name:'আপনার প্রশ্ন'})).toHaveValue('ব্যাংকিং নিয়ে লেখা');await expect(page.getByRole('link',{name:'সরাসরি আর্কাইভে খুঁজুন'})).toHaveAttribute('href',/\/archive/);
+ await expect(page.getByRole('alert').filter({hasText:'ব্যবহারের সীমা পূর্ণ হয়েছে'})).toBeVisible();await expect(page.getByRole('textbox',{name:'আপনার প্রশ্ন'})).toHaveValue('ব্যাংকিং নিয়ে লেখা');await expect(page.getByRole('link',{name:'সরাসরি আর্কাইভে খুঁজুন'})).toHaveAttribute('href',/\/archive/);
  expect((await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze()).violations).toEqual([]);
 });
