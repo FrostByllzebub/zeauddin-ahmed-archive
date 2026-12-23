@@ -8,6 +8,13 @@ import {assistantSuggestions,containsContact,isAssistantReply,type AssistantRepl
 
 import {useHydrated} from "../hooks/use-hydrated";
 
+function CopyAnswer({reply}:{reply:AssistantReply}){
+ const [message,set]=useState('');
+ return <><button type="button" onClick={async()=>{
+  const refs=reply.sources.map(s=>'['+s.id+'] '+s.title+' · '+s.publication+' · '+s.date+'\n“'+s.excerpt+'”\nhttps://zeauddinahmed.com/articles/'+s.slug+(s.anchor?'#'+s.anchor:''));
+  try{await navigator.clipboard.writeText([reply.answer,...refs].join('\n\n'));set('কপি হয়েছে।');}catch{set('কপি করা যায়নি। লেখাটি নির্বাচন করে কপি করুন।');}
+ }}>সূত্রসহ কপি করুন</button><span role="status">{message}</span></>;
+}
 type Turn={question:string;reply:AssistantReply};
 export default function ArchiveAssistant(){
   const path=usePathname(),ready=useHydrated(),[open,setOpen]=useState(false),[question,setQuestion]=useState(''),[turns,setTurns]=useState<Turn[]>([]),[busy,setBusy]=useState(false),[error,setError]=useState('');
@@ -41,6 +48,7 @@ export default function ArchiveAssistant(){
    const last=turns.at(-1)?.reply.sources[0];
    if(path?.startsWith('/articles/')&&/^(এই লেখায়|এই লেখাতে|এই কলামে)/.test(question.trim())){void ask(question,path.split('/')[2]);return;}
    if(last&&/^(এই লেখা|এটি|এই কলাম|এটা|ওই লেখা)/.test(question.trim()))void ask(question,last.slug);
+   else if(last?.follow&&/^(এ বিষয়ে|এই বিষয়ে|এ নিয়ে).*(আর|অন্য)/.test(question.trim()))void ask(last.follow+' নিয়ে কোন পাঁচটি লেখা পড়ব?');
    else if(last?.follow&&/^(এ বিষয়ে|এই বিষয়ে|আরও|আরো|অন্য বছর|আগের বছর)/.test(question.trim()))void ask(last.follow+' নিয়ে সাল অনুযায়ী লেখাগুলো দেখান');
    else void ask(question);
   }
@@ -59,7 +67,7 @@ export default function ArchiveAssistant(){
           <button type="button" disabled={busy} onClick={()=>void ask('২০১৯ থেকে ২০২৬ মূল্যস্ফীতি তুলনা করুন')}>বিভিন্ন বছরে মূল্যস্ফীতি</button>{topic&&<button disabled={busy} onClick={()=>void ask(topic+' নিয়ে সাল অনুযায়ী লেখাগুলো দেখান')}>{topic} নিয়ে বিভিন্ন বছরের লেখা</button>}<ReadingList/>{assistantSuggestions.map(q=><button type="button" key={q} disabled={busy} onClick={()=>void ask(q)}>{q}</button>)}</div></div>}
           {turns.map((turn,index)=><section ref={index===turns.length-1?result:undefined} className="assistant-turn" key={index} aria-label={`প্রশ্ন ${index+1}`}>
             <p className="assistant-question">{turn.question}</p>
-            <div className="assistant-answer"><p className="assistant-mode">{turn.reply.mode==='ai'?'AI নির্বাচিত উদ্ধৃতি':'আর্কাইভ অনুসন্ধান'}</p><p>{turn.reply.answer}</p>
+            <div className="assistant-answer"><p className="assistant-mode">{turn.reply.mode==='ai'?'AI নির্বাচিত উদ্ধৃতি':'আর্কাইভ অনুসন্ধান'}</p><p>{turn.reply.answer}</p>{!!turn.reply.sources.length&&<><small>উদ্ধৃতিগুলো লেখকের নিজস্ব বক্তব্য। ঘটনার বিবরণ জানতে মূল লেখা পড়ুন।</small><CopyAnswer reply={turn.reply}/></>}
               {!!turn.reply.sources.length&&<ol className="assistant-sources" aria-label="উত্তরের সূত্র">{turn.reply.sources.map(s=><li key={s.id}>
                 <a href={'/articles/'+s.slug}><span>[{s.id}]</span> {s.title}</a><small>{s.publication} · {s.date}</small><p>“{s.excerpt}”</p>{s.anchor&&<Evidence slug={s.slug} anchor={s.anchor}/>}{s.anchor&&<a href={'/articles/'+s.slug+'#'+s.anchor}>মূল অনুচ্ছেদ →</a>}
               </li>)}</ol>}

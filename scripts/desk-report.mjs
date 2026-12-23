@@ -4,6 +4,7 @@ import {articles} from '../lib/articles.ts';
 import {normalizeSearchText} from '../lib/search-normalization.ts';
 import {checkArtifactSize} from './check-artifact-size.ts';
 const read=f=>JSON.parse(fs.readFileSync(f,'utf8'));
+const pending=read('reports/phase8/review.json');
 const index=read('public/source-preservation-status.json');
 const counts=new Map(),titles=new Set(),pairs=new Set();
 for(const a of articles){
@@ -51,6 +52,9 @@ const report={
  'সর্বশেষ অনুসন্ধান':queue?.checkedAt??'—',
  'উৎসের অবস্থা':queue?.health.map(h=>h.source+' '+h.status).join(' · ')??'—',
  'প্রতিবেদন':new Date().toISOString(),
+ 'ভাষা পর্যালোচনা বাকি':Object.values(pending).flat().length,
+ 'আগের প্রকাশনা যাচাই':'স্থগিত',
+ 'ফেসবুকের অপ্রাপ্য সংযুক্তি':3,
  'প্রকাশিত লেখা':articles.filter(a=>a.publicationStatus!=='unpublished').length,
  'অপ্রকাশিত':articles.filter(a=>a.publicationStatus==='unpublished').length,
  'একই শিরোনাম':articles.length-titles.size,
@@ -68,5 +72,5 @@ const report={
  'ব্রাউজার ও প্রবেশগম্যতা':status(/validat|browser|quality|archive ci/i)
 };
 fs.mkdirSync('output/desk',{recursive:true});
-fs.writeFileSync('output/desk/report.json',JSON.stringify({format:'desk-v3',report,gaps,pairs:[...pairs]},null,2));
+fs.writeFileSync('output/desk/report.json',JSON.stringify({format:'desk-v3',report,gaps,pending,pairs:[...pairs]},null,2));
 console.log(report);

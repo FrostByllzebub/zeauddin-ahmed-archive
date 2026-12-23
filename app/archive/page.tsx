@@ -14,6 +14,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "../../components/safe-link";
 import { archiveMetadata } from "../../lib/archiveMetadata";
 import { searchTokens } from "../../lib/search-normalization";
+import {hints} from '../../lib/lookup-eight';
 import {parseLookup} from '../../lib/discovery';
 import { fetchArchiveJson,scoreArchiveRecord, matchingRecordIndexes, filterSearchRecords, loadSearchShard, readArchiveQuery, archiveUrl } from "../../lib/archive-search";
 import type { SearchRecord } from "../../lib/archive-search";
@@ -228,6 +229,9 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
         <label className="filter-control"><span className="sr-only">বিষয়</span><select aria-label="বিষয়" disabled={!urlReady} value={topic} onChange={e=>{tag([]);setTopic(e.target.value);}}><option value="">সব বিষয়</option>{topicNames.map(t=><option key={t} value={t}>{t}</option>)}</select></label>
         {hasFilters && <button type="button" className="archive-reset" onClick={resetFilters}>সব মুছুন</button>}
       </div>
+      {query.trim()&&<aside className="hints-eight" aria-label="অনুসন্ধানের সহায়তা">
+      {hints(query).length>0&&<div>আরও খুঁজুন {hints(query).map(v=><button type="button" key={v} onClick={()=>{setIndexError(false);setQuery(v);searchInputRef.current?.focus();}}>{v}</button>)}</div>}
+      <details><summary>ফলাফল কীভাবে সাজানো হয়?</summary><p>শিরোনাম, বিষয় ও লেখার ভেতরে শব্দের মিল অনুযায়ী ফল সাজানো হয়। হুবহু বাক্যাংশ খুঁজতে উদ্ধৃতি চিহ্ন ব্যবহার করুন।</p></details></aside>}
       {topic && <p className="topic-description">{topic} · এই বিষয়ের সব লেখা</p>}
       <label className="saved-filter"><input type="checkbox" checked={savedOnly} onChange={e=>setSavedOnly(e.target.checked)} /> শুধু সংরক্ষিত লেখা</label>
       <div className="sr-only" role="status" aria-live="polite">{loadingSearch ? "লেখাগুলো খোঁজা হচ্ছে" : resultLabel}</div>

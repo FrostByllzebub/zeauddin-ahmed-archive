@@ -22,14 +22,26 @@ export default function Desk(){
  return <section className="desk">
  <h2>সম্পাদনা ও পাঠের প্রতিবেদন</h2>
  <p>{archiveMetadata.length.toLocaleString('bn')}টি লেখা · {topicNames.length.toLocaleString('bn')}টি বিষয় · <a href="/explore#charts">সংগ্রহের পরিসংখ্যান</a></p>
- <Board/><Health/><History/><details><summary>পাঠের প্রবণতা · গত ২৮ দিন</summary><p>প্রতি দলে অন্তত ১০টি ঘটনা হলে দেখা যায়। একই ব্যক্তির একাধিক পাঠ থাকতে পারে।</p>
+ <Board/><Health counts={counts}/><History/><details><summary>পাঠের প্রবণতা · গত ২৮ দিন</summary><p>প্রতি দলে অন্তত ১০টি ঘটনা হলে দেখা যায়। একই ব্যক্তির একাধিক পাঠ থাকতে পারে।</p>
  <Report counts={counts}/>{!counts.length&&<p>পর্যাপ্ত তথ্য এখনও নেই।</p>}
  {Object.entries(popular).map(([t,n])=><p key={t}>{t} · {n.toLocaleString('bn')}</p>)}
  <ol>{totals(counts).sort((a,b)=>(b.metrics.open||0)-(a.metrics.open||0)).slice(0,15).map(({slug,metrics})=><li key={slug}><a href={'/articles/'+slug}>{archiveMetadata.find(a=>a.slug===slug)?.title}</a> · {Object.entries(metrics).map(([k,n])=>labels[k]+' '+n.toLocaleString('bn')).join(' · ')}</li>)}</ol>
  <ol>{counts.map(c=><li key={[c.page,c.device,c.metric].join(':')}>{archiveMetadata.find(a=>a.slug===c.page.slice(5))?.title} · {labels[c.metric]||c.metric} · {c.device} · {c.count.toLocaleString('bn')}</li>)}</ol></details>
  <details><summary>নতুন লেখা ও সংশোধন</summary><Intake/></details></section>;
 }
-function Health(){
+function Health({counts}:{counts:Count[]}){
+ const [pending,review]=useState<{slug:string;paragraph:number;issue:string}[]>([]);
+ const [note,message]=useState('');
+ async function monthly(){
+  try{
+   const response=await fetch('/api/maintenance/vitals?period=month',{cache:'no-store'});
+   if(!response.ok)throw Error();
+   const rows=(await response.json() as {engagement:Count[]}).engagement;
+   if(!Array.isArray(rows))throw Error();
+   const now=new Date(),month=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth()-1,1)).toISOString().slice(0,7);
+   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({month,generated:now.toISOString(),currentSnapshot:report,previousMonthUTC:rows,last28Days:counts,pending,gaps},null,2)],{type:'application/json'}));a.download='archive-health-'+month+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);message('প্রতিবেদন তৈরি হয়েছে।');
+  }catch{message('প্রতিবেদন তৈরি করা যায়নি।');}
+ }
  const [gaps,list]=useState<{slug:string;issues:string[]}[]>([]);
  const [report,show]=useState<Record<string,string>>({});
  async function read(file:File){
@@ -37,12 +49,18 @@ function Health(){
    if(file.size>2000000)throw Error();
    const data=JSON.parse(await file.text());
    if(data.format!=='desk-v3'||!data.report)throw Error();
+   review(archiveMetadata.flatMap(a=>{
+    const issues=data.pending?.[a.slug];
+    return Array.isArray(issues)?issues.filter(i=>typeof i?.issue==='string'&&Number.isInteger(i.paragraph)).map(i=>({slug:a.slug,issue:i.issue,paragraph:i.paragraph})):[];
+   }));
    list(Array.isArray(data.gaps)?data.gaps.filter((g:{slug:string;issues:string[]})=>archiveMetadata.some(a=>a.slug===g?.slug)&&Array.isArray(g.issues)&&g.issues.every(x=>typeof x==='string')):[]);
    show(Object.fromEntries(Object.entries(data.report).map(([k,v])=>[k,String(v)])));
-  }catch{show({'ত্রুটি':'সঠিক প্রতিবেদন বেছে নিন।'});}
+  }catch{review([]);list([]);show({'ত্রুটি':'সঠিক প্রতিবেদন বেছে নিন।'});}
  }
  return <details><summary>আর্কাইভের স্বাস্থ্য</summary><p>সর্বশেষ স্থানীয় report.json খুলুন। ড্যাশ মানে তথ্য পাওয়া যায়নি।</p>
  <input type="file" aria-label="স্বাস্থ্য প্রতিবেদন" accept=".json" onChange={e=>{const f=e.target.files?.[0];if(f)void read(f);}}/>
+ <button disabled={!Object.keys(report).length||!!report['ত্রুটি']} onClick={monthly}>একত্রে মাসিক প্রতিবেদন নামান</button><span role="status">{note}</span>
+ {!!pending.length&&<details><summary>ভাষা পর্যালোচনা · {pending.length.toLocaleString('bn')}</summary><ol>{pending.map((p,i)=><li key={i}><a href={'/articles/'+p.slug}>{archiveMetadata.find(a=>a.slug===p.slug)?.title}</a> · অনুচ্ছেদ {p.paragraph.toLocaleString('bn')} · {p.issue}</li>)}</ol></details>}
  {!!gaps.length&&<details><summary>যেসব লেখায় কাজ বাকি</summary><ul className="ed-calendar">{gaps.map(g=><li key={g.slug}><a href={'/articles/'+g.slug}>{archiveMetadata.find(a=>a.slug===g.slug)?.title}</a> · {g.issues.join(' · ')}</li>)}</ul></details>}
  {Object.entries(report).map(([k,v])=><p key={k}><strong>{k}</strong> · {v}</p>)}</details>;
 }

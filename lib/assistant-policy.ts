@@ -8,6 +8,8 @@ export type AssistantReply={mode:'ai'|'search';answer:string;sources:AssistantSo
 export const assistantSuggestions=['ব্যাংকিং নিয়ে লেখা খুঁজুন','মূল্যস্ফীতি নিয়ে কী লিখেছেন?','মুক্তিযুদ্ধ নিয়ে লেখা খুঁজুন'];
 export function isAssistantReply(value:unknown):value is AssistantReply{
   if(!value||typeof value!=='object')return false;const r=value as AssistantReply;
+  if(!Array.isArray(r.sources)||r.sources.some((s,i)=>!s||s.id!==i+1))return false;
+  if(r.mode==='ai'&&typeof r.answer==='string'&&(!r.sources.length||[...r.answer.matchAll(/\[(\d+)\]/g)].some(m=>!r.sources[Number(m[1])-1])))return false;
   return ['ai','search'].includes(r.mode)&&typeof r.answer==='string'&&r.answer.length<=1600&&typeof r.searchUrl==='string'&&r.searchUrl.startsWith('/archive?')&&Array.isArray(r.sources)&&r.sources.length<=(r.mode==='search'?5:3)&&r.sources.every(s=>s&&typeof s==='object'&&(s.anchor===undefined||/^p-\d+-\d+$/.test(s.anchor))&&(s.follow===undefined||typeof s.follow==='string')&&Number.isInteger(s.id)&&s.id>=1&&s.id<=(r.mode==='search'?5:3)&&/^[a-z0-9-]{1,180}$/.test(s.slug)&&['title','publication','date','excerpt'].every(k=>typeof s[k as keyof AssistantSource]==='string'));
 }
 export function containsContact(value:string){return /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i.test(value)||/[+০-৯\d][০-৯\d\s()-]{7,}[০-৯\d]/.test(value.replace(/(?:[১২][০-৯]{3}|[12]\d{3})\s*[-–]\s*(?:[১২][০-৯]{3}|[12]\d{3})/g,''));}

@@ -1,0 +1,26 @@
+import {articles} from '../lib/articles.ts';
+import {editorialCovers} from '../lib/editorialCovers.ts';
+import {relatedArticles} from '../lib/related-articles.ts';
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+const json=f=>JSON.parse(fs.readFileSync(f));
+const decisions=json('reports/catalog-quality-2026-12/corrections.json'),pending=json('reports/phase8/review.json');
+const digest=v=>createHash('sha256').update(JSON.stringify(v)).digest('hex');
+const ledger=articles.map(a=>{
+ const ps=a.body.flatMap(s=>s.paragraphs),all=ps.join('\n'),warnings=[];
+ if(/https?:\/\/|[\w.]+@[\w.]+|^(?:প্রকাশ:|লেখক:|জিয়াউদ্দীন আহমেদ$)/m.test(all))warnings.push('contact or copied header');
+ if(ps.some(p=>!p.trim()||p.trim()===a.title))warnings.push('empty or title');
+ if(new Set(ps.map(p=>p.trim().normalize())).size!==ps.length)warnings.push('repeated paragraph');
+ if(/�|্্|[া-ৌ]{2,}|[ \t]+[।,!?]|[।,][।,]|।(?=[ঀ-৿])/u.test(all.normalize()))warnings.push('encoding or punctuation');
+ if(!/[।.?!’”।)৷…]$/u.test(all.trim()))warnings.push('check ending');
+ const image=editorialCovers[a.slug]?.src||a.heroImage;
+ assert(fs.existsSync('public'+image));
+ const related=relatedArticles(a.slug);
+ assert.equal(related.length,3);
+ return {slug:a.slug,paragraphs:ps.length,hash:digest([a.title,a.body]),changes:(decisions[a.slug]||[]).filter(e=>e.reason.startsWith('Phase 8')),review:pending[a.slug]?.length||0,warnings};
+});
+assert.equal(ledger.length,507);
+const report={scope:'Current reading copies. Automated text screening plus contextual review of flagged passages. No historical provenance decisions.',ledger};
+if(process.argv.includes('--write'))fs.writeFileSync('reports/phase8/ledger.json',JSON.stringify(report,null,2)+'\n');
+console.log(ledger.filter(a=>a.warnings.length).map(a=>[a.slug,a.warnings]).slice(0,10),ledger.length,ledger.filter(a=>a.warnings.length).length);
