@@ -2,5 +2,16 @@ import SiteBrand from "../../components/site-brand";
 import Link from "../../components/safe-link";
 
 export default function AboutPage() {
-  return <div className="site-shell"><header className="site-header"><SiteBrand /><nav aria-label="প্রধান নেভিগেশন"><Link href="/archive">আর্কাইভ</Link><Link href="/memories">স্মৃতির খাতা</Link><Link href="/about">পরিচিতি</Link></nav><Link className="header-action" href="/archive">আর্কাইভ <span aria-hidden="true">↗</span></Link></header><main id="main-content" tabIndex={-1}><section className="page-wrap"><div className="content-columns"><div className="content-card"><p className="eyebrow">লেখক পরিচিতি</p><h1 className="page-heading">জিয়াউদ্দীন আহমেদ</h1><p>জিয়াউদ্দীন আহমেদ একজন বাংলা সংবাদপত্রের কলাম লেখক। এই আর্কাইভে তাঁর প্রকাশিত লেখা, প্রকাশনার তথ্য এবং পাঠকের স্মৃতি ধীরে ধীরে যুক্ত করা হবে।</p><p>বিস্তারিত জীবনী, পেশাগত পটভূমি, ছবি বা নির্বাচিত প্রকাশনার তথ্য যাচাই করা উৎস ছাড়া এখানে যোগ করা হবে না। তথ্যের প্রতিটি অংশের পাশে তার প্রমাণ ও যাচাইয়ের অবস্থা রাখা হবে।</p></div><aside className="admin-card"><h2>তথ্য যোগ করতে চান?</h2><p>প্রকাশিত লেখার লিংক, স্ক্যান, PDF বা অনুমোদিত পাঠ থাকলে সম্পাদকীয় কর্মক্ষেত্রে উৎস হিসেবে যোগ করা যাবে।</p><Link className="button button-accent" href="/admin">সম্পাদকীয় কর্মক্ষেত্র <span aria-hidden="true">↗</span></Link></aside></div></section></main><footer className="site-footer"><span>জিয়ার দৃষ্টিতে</span><span><Link href="/policies">নীতি ও যোগাযোগ</Link></span></footer></div>;
+  return <div className="site-shell">
+    <header className="site-header"><SiteBrand /><nav aria-label="প্রধান নেভিগেশন"><Link href="/archive">আর্কাইভ</Link><Link href="/memories">স্মৃতির খাতা</Link><Link href="/about">পরিচিতি</Link></nav><Link className="header-action" href="/archive">আর্কাইভ <span aria-hidden="true">↗</span></Link></header>
+    <main id="main-content" tabIndex={-1}><section className="page-wrap"><div className="content-columns">
+      <article className="content-card" aria-labelledby="author-name"><p className="eyebrow">লেখক পরিচিতি</p><h1 id="author-name" className="page-heading">জিয়াউদ্দীন আহমেদ</h1>
+        <p>জিয়াউদ্দীন আহমেদ একজন কলামলেখক ও বাংলাদেশ ব্যাংকের সাবেক নির্বাহী পরিচালক। তিনি সিকিউরিটি প্রিন্টিং করপোরেশন (বাংলাদেশ) লিমিটেডের ব্যবস্থাপনা পরিচালক হিসেবেও দায়িত্ব পালন করেছেন। ঢাকা বিশ্ববিদ্যালয়ে বাংলা ভাষা ও সাহিত্য নিয়ে পড়াশোনা করেছেন। ব্যাংকিং পেশার দীর্ঘ অভিজ্ঞতা তাঁর অর্থনীতি ও আর্থিক খাতবিষয়ক লেখার একটি গুরুত্বপূর্ণ ভিত্তি।</p>
+        <p>অর্থনীতি ও রাজনীতির পাশাপাশি ইতিহাস, সংস্কৃতি এবং দৈনন্দিন জীবন তাঁর লেখার বিষয়। রাষ্ট্রের জবাবদিহি, মানবিক মর্যাদা, সামাজিক অসংগতি এবং মানুষ ও প্রাণীর প্রতি সহমর্মিতার প্রশ্ন ফিরে আসে তাঁর কলামে। ব্যক্তিগত স্মৃতি ও পরিচিত ঘটনার সঙ্গে বৃহত্তর সামাজিক প্রসঙ্গ মিলিয়ে তিনি সহজ, কথোপকথনধর্মী ভাষায় পাঠকের সঙ্গে সংযোগ তৈরি করেন। রসিকতা ও প্রশ্নের মধ্য দিয়েও উঠে আসে তাঁর পর্যবেক্ষণ।</p>
+        <p>সংবাদ, সাম্প্রতিক দেশকাল, বাংলাদেশ প্রতিদিন, দৈনিক বাংলা, প্রথম আলো, Views Bangladesh ও চরচাসহ বিভিন্ন প্রকাশনায় তাঁর লেখা প্রকাশিত হয়েছে।</p>
+      </article>
+      <aside className="admin-card" aria-labelledby="author-reading"><h2 id="author-reading">লেখায় সমাজ, সময় ও মানুষ</h2><p>অর্থনীতি, রাজনীতি, ইতিহাস, সংস্কৃতি ও জীবনের নানা প্রসঙ্গে তাঁর প্রকাশিত লেখা পড়ুন।</p><Link className="button button-accent" href="/archive">লেখার আর্কাইভ</Link><p><Link href="/memories">তাঁকে নিয়ে পাঠকের স্মৃতি</Link></p></aside>
+    </div></section></main>
+    <footer className="site-footer"><span>জিয়ার দৃষ্টিতে</span><span><Link href="/policies">নীতি ও যোগাযোগ</Link></span></footer>
+  </div>;
 }

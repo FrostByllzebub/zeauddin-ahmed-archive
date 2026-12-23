@@ -10,9 +10,9 @@
     "article_not_visible": 34,
     "blocked": 0,
     "pending_capture": 0,
-    "additionalPublicationsCaptured": 1
+    "additionalPublicationsCaptured": 2
   },
-  "reconciledAt": "2026-12-23T07:05:09.880871+00:00",
+  "reconciledAt": "2026-12-23",
   "captureDescription": "Source-faithful screenshots and visual PDFs of publisher pages. Article-region capture excludes unrelated infinite feeds where necessary. Not publisher-issued PDFs. Original URLs are retained even when unavailable.",
   "scope": "Canonical primary source outcomes plus separately retained verified additional publications. Pending capture is not captured or unavailable. catalogIdentity records current article metadata; historical capture fields and unchanged assets remain preserved.",
   "previousManifest": {
@@ -11005,6 +11005,103 @@
       "role": "additional-publication",
       "reconciliationEvidence": "reports/catalog-quality-2026-12/owner-edition-confirmation-178.json",
       "priorRecordedDate": "2023-08-04"
+    },
+    {
+      "slug": "2018-07-01-hyakarder-rajtb",
+      "url": "https://dailyasianage.com/news/281912/world-of-hackers",
+      "resolvedUrl": "https://dailyasianage.com/news/281912/world-of-hackers",
+      "status": "captured",
+      "checkedAt": "2026-12-23",
+      "publication": "The Asian Age",
+      "title": "World of Hackers",
+      "date": "2022-02-16",
+      "role": "additional-publication",
+      "pdf": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/source.pdf",
+      "screenshot": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/source.png",
+      "publisherImage": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/publisher-image.jpg",
+      "visibleText": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/visible-text.txt",
+      "provenance": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/provenance.json",
+      "captureType": "Original publisher webpage preserved as an unmodified full-page screenshot plus eight overlapping browser-viewport captures wrapped in a visual PDF. Overlap preserves text obscured by fixed advertising in a single view. Not a publisher-issued PDF or archive-site print.",
+      "catalogIdentity": {
+        "title": "হ্যাকারদের রাজত্ব",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "publication": "সংবাদ",
+        "onlineDate": "2018-07-01",
+        "publishedDateLabel": "১ জুলাই ২০১৮",
+        "printedDate": null
+      },
+      "assets": [
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/provenance.json",
+          "bytes": 2174,
+          "sha256": "66ebff63bbdda50eb0087d764d7fb6761ccb8dbdfa84c4fa5e42b1657f0d93ba"
+        },
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/publisher-image.jpg",
+          "bytes": 292540,
+          "sha256": "df718d03220f5a4dd8f7ab03c9e44042a24c2f2928a7dcccfb210a79c4940ccb"
+        },
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/source-viewport-01.png",
+          "bytes": 342154,
+          "sha256": "6ee6beca5527c1e85a426673d72e5d6ccd64c72ce1c707e371de01891f65fd12"
+        },
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/source-viewport-02.png",
+          "bytes": 289064,
+          "sha256": "d4247d32da464c9131a8b08f35433c7e1730af749b1b5631b6dd9f4c0413592e"
+        },
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/source-viewport-03.png",
+          "bytes": 329309,
+          "sha256": "784e337621377faa2f75d5ff46cd7a7985021b79ab5d0167d5d0d5162ffdca1f"
+        },
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/source-viewport-04.png",
+          "bytes": 336640,
+          "sha256": "cbd326a6e3f56509145280e8806967d56e92364a226fb3b202750595d631b0f8"
+        },
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/source-viewport-05.png",
+          "bytes": 336565,
+          "sha256": "bdab9aec08fe4a954e54631eb2606ea3ad36d276d70ef93c0b48356e4b626b0f"
+        },
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/source-viewport-06.png",
+          "bytes": 324132,
+          "sha256": "ea737bc1f9751c6a9009d41efb918ac14f9cc927d19146a6b6376fc61f7a3385"
+        },
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/source-viewport-07.png",
+          "bytes": 301605,
+          "sha256": "fab997fea6be016ccec0f9cc1e5cb905d5f03718469f621539d6204c06909165"
+        },
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/source-viewport-08.png",
+          "bytes": 252506,
+          "sha256": "826990b6f97337a2925b705fa932fbf20c99771ca02021b63cfec4b76dfaf1f4"
+        },
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/source.pdf",
+          "bytes": 2392271,
+          "sha256": "9a24b0827962b4192fe261f9b7e5db85254c82b4ce73dc3921c1f9937a6b09a9"
+        },
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/source.png",
+          "bytes": 1656516,
+          "sha256": "ed7c045ee1c76391cfd717b48008535107623e14385e59b6945cb16725a19a9e"
+        },
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/viewport-captures.json",
+          "bytes": 798,
+          "sha256": "716c3a974a29c995ba7aaf5835ff50a999efd1d1bdabcec0ec470d63e616f03e"
+        },
+        {
+          "path": "preservation/originals/2018-07-01-hyakarder-rajtb/editions/asian-age-2022-02-16/visible-text.txt",
+          "bytes": 18739,
+          "sha256": "19f6b007d374d6b3e2334c2db4629f9b9ca8896b8d9bf8b5f96c700e1651e4a1"
+        }
+      ]
     }
   ]
 }

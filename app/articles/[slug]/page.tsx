@@ -12,7 +12,7 @@ import { articleSourceLink } from "../../../lib/verified-archived-sources";
 import { articleDescription, socialImage, articleStructuredData,structuredDataJson } from "../../../lib/article-seo";
 import { exactPublicationDate } from "../../../lib/publication-dates";
 
-import { getRepublications } from "../../../lib/publication-history";
+import ArticlePublicationHistory from "../../../components/article-publication-history";
 
 export function generateStaticParams() {
   return [...articles.map((article) => ({ slug: article.slug })), ...(process.env.ARCHIVE_STATIC_EXPORT === "1" ? Object.keys(legacyArticleSlugs).map(slug => ({ slug })) : [])];
@@ -55,7 +55,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <div className="page-heading"><p className="eyebrow">{article.publication} · {article.publishedDateLabel}</p><h1>{article.title}</h1></div>
       <figure className="article-hero"><img src={heroImage} alt={cover?.alt ?? article.title} {...articleImages[heroImage]} /><figcaption className="sr-only">{cover?.disclosure ?? (article.heroCaption || article.title)}</figcaption></figure>
       {article.archiveNote && <aside className="content-card" aria-label="সংরক্ষণ সম্পর্কিত তথ্য"><p>{article.archiveNote}</p></aside>}
-      {getRepublications(article.slug).map(edition => <aside key={edition.originalUrl} className="content-card" aria-label="পুনঃপ্রকাশ সম্পর্কিত তথ্য"><p>একই লেখাটি <time dateTime={edition.publishedAt}>{edition.publishedDateLabel}</time> তারিখে {edition.publication}-এ <a href={edition.originalUrl} target="_blank" rel="noreferrer noopener">“{edition.title}”</a> শিরোনামে প্রকাশিত হয়েছে।</p></aside>)}
+      <ArticlePublicationHistory slug={article.slug} />
       <div className="content-columns"><div className="content-card article-body">
         {headings.length > 0 && <nav className="article-toc" aria-label="এই লেখার অংশসমূহ"><p className="eyebrow">লেখার অংশ</p><ol>{headings.map((section) => <li key={section.headingId}><a href={`#${section.headingId}`}>{section.heading}</a></li>)}</ol></nav>}
         {sections.map((section, index) => <section key={index}>{section.heading && <h2 id={section.headingId}>{section.heading}</h2>}{section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</section>)}

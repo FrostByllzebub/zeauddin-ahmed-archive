@@ -110,7 +110,7 @@ test('owner-confirmed newspaper editions keep the primary date distinct and pres
   assert.deepEqual(source, snapshot);
   assert.equal(exactPublicationDate(actual), '2023-07-31');
   assert.equal(actual.printedPublishedAt, undefined);
-  assert.deepEqual(getRepublications(source.slug), [{title: 'ছাপানো টাকায় মূল্যস্ফীতি', publication: 'দৈনিক বাংলা', publishedAt: '2023-08-01', publishedDateLabel: '১ আগস্ট ২০২৩', originalUrl: source.originalUrl}]);
+  assert.deepEqual(getRepublications(source.slug).filter(e => e.publication === 'দৈনিক বাংলা'), [{title: 'ছাপানো টাকায় মূল্যস্ফীতি', publication: 'দৈনিক বাংলা', publishedAt: '2023-08-01', publishedDateLabel: '১ আগস্ট ২০২৩', originalUrl: source.originalUrl}]);
   for (const field of ['title', 'author', 'publication', 'publishedAt', 'publishedDateLabel', 'printedPublishedAt', 'originalUrl'] as const) {
     assert.throws(() => applyRecoveredPublicationDate({...base, [field]: 'unverified'}), /source drift/);
   }

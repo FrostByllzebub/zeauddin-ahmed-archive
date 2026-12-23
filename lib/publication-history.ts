@@ -6,6 +6,10 @@ type Republication = {
   publishedAt: string;
   publishedDateLabel: string;
   originalUrl: string;
+  relationship?: "revised_english";
+  evidenceStatus?: "publisher_verified" | "author_announcement";
+  evidenceUrl?: string;
+  note?: string;
 };
 
 export function getRepublications(slug: string): Republication[] {

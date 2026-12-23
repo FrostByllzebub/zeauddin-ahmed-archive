@@ -1,0 +1,89 @@
+{
+  "reviewedAt": "2026-12-23",
+  "ownerAuthorization": "Owner approved publishing the prepared introduction and recording discovered publication versions using intake workflow.",
+  "catalogAction": "Link versions to existing works; no duplicate archive records, primary-date changes, or Bengali body edits.",
+  "findings": [
+    {
+      "id": "F1",
+      "type": "unrecorded_publication_version",
+      "title": "World of Hackers",
+      "publication": "The Asian Age",
+      "publishedAt": "2022-02-16",
+      "originalUrl": "https://dailyasianage.com/news/281912/world-of-hackers",
+      "facebookUrl": "https://www.facebook.com/zeauddinahmed.bitu/posts/pfbid0cY99Ycrc1RS28nChXxghtQHhGZuy563RuhyckTP7QiNqVpS8KX3jznigBEvs7as6l",
+      "relatedCatalogUrl": "https://zeauddinahmed.com/articles/2018-07-01-hyakarder-rajtb",
+      "evidence": "Primary publisher title/byline/date read; revised English counterpart, with additional recovery-litigation material.",
+      "action": "Prepare a linked English/revised edition under the same work relationship. Preserve original publisher captures during intake; do not replace the Bengali article."
+    },
+    {
+      "id": "F2",
+      "type": "additional_publication_lead",
+      "title": "আইএমএফ-এর ঋণ ও শর্ত",
+      "publication": "সংবাদ",
+      "publishedAt": "2023-02-25",
+      "printDateClaim": "2023-02-26",
+      "facebookUrl": "https://www.facebook.com/zeauddinahmed.bitu/posts/pfbid02B12sv3t3sSZCELznsNHN8Q2kQ562LkSEkWFhr2dv5on6PJZjKozcbpFxgTmmqXj9l",
+      "relatedCatalogUrl": "https://zeauddinahmed.com/articles/2023-03-09-imf-er-rin-o-shart",
+      "evidence": "Author explicitly announces Saturday online / Sunday print and supplies full text. Existing entry is Deshkal, 9 March 2023. Both Facebook manuscripts read.",
+      "action": "Record an additional Sangbad publication lead; obtain original publisher URL before treating it as independently verified. No primary-date changes in this audit."
+    },
+    {
+      "id": "F3",
+      "type": "additional_publication_lead",
+      "title": "ছাপানো টাকায় মূল্যস্ফীতি",
+      "publication": "সাম্প্রতিক দেশকাল",
+      "publishedAt": "2023-08-04",
+      "facebookUrl": "https://www.facebook.com/zeauddinahmed.bitu/posts/pfbid032j4526vQFdiAGgf6CKpnTccCo5hRotBCySjhpDPvwNc9Sk9AXSZm3BpiCBomc8X7l",
+      "relatedCatalogUrl": "https://zeauddinahmed.com/articles/2023-08-04-chapano-takay-mulyosphiti",
+      "evidence": "Author names Deshkal and supplies matching full text. Existing owner-confirmed Sangbad 31 July and Dainik Bangla 1 August records remain intact.",
+      "action": "Record a possible third publication with author-announcement evidence. Do not change the canonical publication date."
+    },
+    {
+      "id": "F4",
+      "type": "unconfirmed_republication_relationship",
+      "title": "2019 Money Day article — reported republication",
+      "publication": "প্রথম আলো",
+      "publishedAtClaim": "2023-03-04",
+      "facebookUrl": "https://www.facebook.com/zeauddinahmed.bitu/posts/pfbid06bUvBo4V5N8G5C544vWYHvaupiuyLjd3TNs6JVfR3MqQupDAm3QbjTCkdjxz5uzfl",
+      "relatedCatalogUrl": "https://zeauddinahmed.com/articles/2019-01-01-amader-tankshal",
+      "evidence": "Author reports republication; attachment unavailable. Connection to ‘আমাদের টাঁকশাল’ remains tentative.",
+      "action": "Keep as a lead. Do not assert exact title, publication date, or merge without the publisher page."
+    }
+  ],
+  "unavailableAttachments": [
+    {
+      "evidenceId": "FB-0267",
+      "status": "unresolved_unavailable_attachment",
+      "title": "সংবাদ সারাবেলা — ৪ জানুয়ারি ২০২২",
+      "facebookUrl": "https://www.facebook.com/zeauddinahmed.bitu/posts/pfbid0GnxsTShs8EGft2fET4xxPzW97dkJBQv1CxU2ooY961RY6D6azcS5j4bLte8bhv1zl",
+      "catalogTitle": "",
+      "catalogUrl": "",
+      "evidenceFiles": "batch-076.json; batch-079.json; batch-080.json; batch-081.json; detail-e1c781065880.json",
+      "basis": "Author announces a column; attachment is unavailable. Title and text not recovered. Cannot decide whether an existing work or an omission.",
+      "publisherUrls": ""
+    },
+    {
+      "evidenceId": "FB-0294",
+      "status": "unresolved_unavailable_attachment",
+      "title": "সাম্প্রতিক দেশকাল — ২৫ সেপ্টেম্বর ২০২১",
+      "facebookUrl": "https://www.facebook.com/zeauddinahmed.bitu/posts/pfbid0NRHRH1rT6WWnQnNseAkkyHLqB4XQMfA1iUvCzhUkHtpaAhJ2DDASaKYsXQgrDdZ4l",
+      "catalogTitle": "",
+      "catalogUrl": "",
+      "evidenceFiles": "batch-085.json; batch-086.json; detail-b02fcc0ddc5d.json",
+      "basis": "Author announces an Afghanistan/Taliban column; attachment unavailable. Possible relationship to existing Taliban column is not proven.",
+      "publisherUrls": ""
+    },
+    {
+      "evidenceId": "FB-0312",
+      "status": "unresolved_unavailable_attachment",
+      "title": "সাম্প্রতিক দেশকাল — ১৮ জুন ২০২১",
+      "facebookUrl": "https://www.facebook.com/zeauddinahmed.bitu/posts/pfbid055nZo41TbcRgeXZcLRaPogwRQzo77WdRDsikMKfaYBvH6E4p7bWLv4ttJr74paE7l",
+      "catalogTitle": "",
+      "catalogUrl": "",
+      "evidenceFiles": "batch-090.json; batch-093.json; batch-094.json; detail-04691765d374.json",
+      "basis": "Publication share remains visible; attachment unavailable and authorship/title not exposed. Do not count as a confirmed missing column.",
+      "publisherUrls": ""
+    }
+  ],
+  "provenanceAudit": "postponed"
+}
