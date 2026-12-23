@@ -1241,9 +1241,9 @@ export const archiveMetadata = [
   {
     "slug": "2023-03-09-imf-er-rin-o-shart",
     "title": "আইএমএফ-এর ঋণ ও শর্ত",
-    "publication": "সাম্প্রতিক দেশকাল",
-    "publishedAt": "2023-03-09",
-    "publishedDateLabel": "৯ মার্চ ২০২৩"
+    "publication": "সংবাদ",
+    "publishedAt": "2023-02-25",
+    "publishedDateLabel": "২৫ ফেব্রুয়ারি ২০২৩"
   },
   {
     "slug": "2023-03-04-raggingyer-day-kar",

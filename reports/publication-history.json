@@ -62,7 +62,8 @@
     ],
     "verification": {
       "ownerConfirmation": "catalog-quality-2026-12/owner-edition-confirmation-178.json",
-      "notes": "Matching same-author full secondary publisher text independently read. Owner confirms both newspaper dates. Primary original publisherURL not recovered."
+      "notes": "Matching same-author full secondary publisher text independently read. Owner confirms both newspaper dates. Primary original publisherURL not recovered.",
+      "latestOwnerConfirmation": "reports/earliest-publication-2026-12-23/confirmation.json"
     }
   },
   "2018-07-01-hyakarder-rajtb": {
@@ -81,17 +82,33 @@
     ]
   },
   "2023-03-09-imf-er-rin-o-shart": {
+    "primaryPublication": "সংবাদ",
+    "primaryPublishedAt": "2023-02-25",
+    "primaryPublishedDateLabel": "২৫ ফেব্রুয়ারি ২০২৩",
+    "primaryPrintedPublishedAt": "2023-02-26",
+    "primaryPrintedPublishedDateLabel": "২৬ ফেব্রুয়ারি ২০২৩",
+    "primaryEvidence": {
+      "title": "আইএমএফ-এর ঋণ ও শর্ত",
+      "publication": "সংবাদ",
+      "publishedAt": "2023-02-25",
+      "publishedDateLabel": "২৫ ফেব্রুয়ারি ২০২৩",
+      "originalUrl": "",
+      "evidenceStatus": "author_announcement",
+      "evidenceUrl": "https://www.facebook.com/zeauddinahmed.bitu/posts/pfbid02B12sv3t3sSZCELznsNHN8Q2kQ562LkSEkWFhr2dv5on6PJZjKozcbpFxgTmmqXj9l",
+      "note": "ঘোষণার সঙ্গে থাকা পূর্ণ পাণ্ডুলিপি মিলিয়ে এই প্রকাশনার উল্লেখ সংরক্ষণ করা হয়েছে। মূল প্রকাশক-পৃষ্ঠাটি এখনো স্বতন্ত্রভাবে যাচাই করা হয়নি।"
+    },
     "republications": [
       {
         "title": "আইএমএফ-এর ঋণ ও শর্ত",
-        "publication": "সংবাদ",
-        "publishedAt": "2023-02-25",
-        "publishedDateLabel": "২৫ ফেব্রুয়ারি ২০২৩",
-        "originalUrl": "",
-        "evidenceStatus": "author_announcement",
-        "evidenceUrl": "https://www.facebook.com/zeauddinahmed.bitu/posts/pfbid02B12sv3t3sSZCELznsNHN8Q2kQ562LkSEkWFhr2dv5on6PJZjKozcbpFxgTmmqXj9l",
-        "note": "ঘোষণার সঙ্গে থাকা পূর্ণ পাণ্ডুলিপি মিলিয়ে এই প্রকাশনার উল্লেখ সংরক্ষণ করা হয়েছে। মূল প্রকাশক-পৃষ্ঠাটি এখনো স্বতন্ত্রভাবে যাচাই করা হয়নি।"
+        "publication": "সাম্প্রতিক দেশকাল",
+        "publishedAt": "2023-03-09",
+        "publishedDateLabel": "৯ মার্চ ২০২৩",
+        "publishedTime": "11:57",
+        "originalUrl": "https://www.shampratikdeshkal.com/opinion/105683",
+        "evidenceStatus": "publisher_verified",
+        "evidenceUrl": "https://www.facebook.com/zeauddinahmed.bitu/posts/pfbid0ei4TvJ4kRP6Qfb6zjAf9Sexm8pheiy9KjskzUvRaVV8J2Hr2F4XyS6r4M9JCpEuPl"
       }
-    ]
+    ],
+    "ownerConfirmation": "reports/earliest-publication-2026-12-23/confirmation.json"
   }
 }

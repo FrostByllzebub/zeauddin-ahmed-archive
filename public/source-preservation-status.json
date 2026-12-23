@@ -1,8 +1,8 @@
 {
   "checkedAt": "2026-12-23",
   "catalogArticles": 506,
-  "originalUrls": 230,
-  "withoutOriginalUrl": 276,
+  "originalUrls": 229,
+  "withoutOriginalUrl": 277,
   "preserved": 197,
   "articleNotVisible": 34,
   "blocked": 0,
@@ -1121,14 +1121,6 @@
       "retriedAt": "2026-11-01T19:08:41.027Z"
     },
     {
-      "slug": "2023-03-09-imf-er-rin-o-shart",
-      "url": "https://www.shampratikdeshkal.com/opinion/105683",
-      "resolvedUrl": "https://www.shampratikdeshkal.com/opinion/105683",
-      "status": "captured",
-      "checkedAt": "2026-11-01T19:01:52.671Z",
-      "retriedAt": "2026-11-01T19:08:50.211Z"
-    },
-    {
       "slug": "2023-03-02-bhumikkhompo-mokabilay-desh-koto-prostut",
       "url": "https://www.dainikbangla.com.bd/opinion/14572/1677726293",
       "resolvedUrl": "https://www.dainikbangla.com.bd/opinion/14572/1677726293",
@@ -2138,7 +2130,7 @@
   "lastIncrementalUpdateAt": "2026-12-23T07:05:09.880871+00:00",
   "catalogSourceRecords": 507,
   "inventoriedUrls": 232,
-  "currentOriginalUrlsWithPreservationEntry": 230,
+  "currentOriginalUrlsWithPreservationEntry": 229,
   "currentOriginalUrlsWithoutPreservationEntry": 0,
   "inventoryScope": "Every primary publisher URL has an explicit outcome. Inventory coverage is distinct from capture completion. Existing unavailable/missing sources and postponed provenance verification are unchanged; this intake adds one verified captured original.",
   "summaryReconciledAt": "2026-12-13T13:35:50.940461+00:00",
@@ -2165,9 +2157,17 @@
       "publication": "The Asian Age",
       "date": "2022-02-16",
       "captureType": "Original publisher webpage preserved as an unmodified full-page screenshot plus eight overlapping browser-viewport captures wrapped in a visual PDF. Overlap preserves text obscured by fixed advertising in a single view. Not a publisher-issued PDF or archive-site print."
+    },
+    {
+      "slug": "2023-03-09-imf-er-rin-o-shart",
+      "url": "https://www.shampratikdeshkal.com/opinion/105683",
+      "resolvedUrl": "https://www.shampratikdeshkal.com/opinion/105683",
+      "status": "captured",
+      "checkedAt": "2026-11-01T19:01:52.671Z",
+      "retriedAt": "2026-11-01T19:08:50.211Z"
     }
   ],
   "pendingCapture": 0,
-  "capturedPrimarySources": 196,
-  "capturedAdditionalPublications": 2
+  "capturedPrimarySources": 195,
+  "capturedAdditionalPublications": 3
 }

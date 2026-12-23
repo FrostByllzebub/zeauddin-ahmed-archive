@@ -17,7 +17,6 @@ test('revised English edition is linked without replacing the Bengali work or da
 
 test('author-announced editions retain internal evidence without inventing publisher URLs', () => {
   for(const [slug,publication,date] of [
-    ['2023-03-09-imf-er-rin-o-shart','সংবাদ','2023-02-25'],
     ['2023-08-04-chapano-takay-mulyosphiti','সাম্প্রতিক দেশকাল','2023-08-04'],
   ]){
     const e=getRepublications(slug).find(e=>e.publication===publication)!;
@@ -27,7 +26,24 @@ test('author-announced editions retain internal evidence without inventing publi
     assert(e.evidenceUrl?.startsWith('https://www.facebook.com/zeauddinahmed.bitu/posts/'));
     assert(e.note?.includes('স্বতন্ত্রভাবে যাচাই করা হয়নি'));
   }
-  assert.equal(articles.find(a=>a.slug==='2023-03-09-imf-er-rin-o-shart')!.publishedAt,'2023-03-09');
+  assert.equal(articles.find(a=>a.slug==='2023-03-09-imf-er-rin-o-shart')!.publishedAt,'2023-02-25');
   assert.equal(articles.find(a=>a.slug==='2023-08-04-chapano-takay-mulyosphiti')!.publishedAt,'2023-07-31');
   assert.equal(articles.length,506);
+});
+
+test('earliest confirmed publication wins while later publisher captures and print dates remain distinct', () => {
+  const imf = articles.find(a=>a.slug==='2023-03-09-imf-er-rin-o-shart')!;
+  assert.equal(imf.publication,'সংবাদ');
+  assert.equal(imf.printedPublishedAt,'2023-02-26');
+  assert.equal(imf.originalUrl,'');
+  const edition=getRepublications(imf.slug);
+  assert.equal(edition.length,1);
+  assert.equal(edition[0].publication,'সাম্প্রতিক দেশকাল');
+  assert.equal(edition[0].publishedAt,'2023-03-09');
+  assert.equal(edition[0].originalUrl,'https://www.shampratikdeshkal.com/opinion/105683');
+  for(const slug of [imf.slug,'2023-08-04-chapano-takay-mulyosphiti']) {
+    const article=articles.find(a=>a.slug===slug)!;
+    assert.equal(article.publication,'সংবাদ');
+    assert(getRepublications(slug).every(e=>e.publishedAt>article.publishedAt));
+  }
 });

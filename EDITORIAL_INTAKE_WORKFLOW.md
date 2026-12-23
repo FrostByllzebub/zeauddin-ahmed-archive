@@ -64,6 +64,18 @@ The intake file is a staging record; it is not automatically published.
 - Keep a short evidence note explaining what was checked.
 - Do not infer missing facts from search snippets or secondary mentions.
 
+### Same column in multiple newspapers
+
+Owner: archive editorial maintainer. Owner instruction recorded: 2026-12-23.
+
+- Keep one canonical archive entry for the same column. Use the earliest confirmed publication as its primary newspaper and publication date, even when a later edition has stronger surviving publisher-page evidence.
+- Retain each other newspaper, its publication date and available original URL as an additional publication. Show a simple dated disclaimer on the article; do not import a duplicate column.
+- Keep online and printed publication dates separate. Compare confirmed online dates when available; do not silently substitute a print date for an unknown online date. Preserve the evidence basis and any unresolved edition distinction internally.
+- Preserve existing article URLs unless a separate reviewed redirect change is needed. Changing the primary newspaper/date does not require changing a stable slug.
+- Continue saving original publisher-page PDFs and screenshots whenever available, with reference-library backups. A missing publisher URL does not invalidate an explicitly owner-confirmed publication; retain the author announcement and confirmation as evidence without inventing a URL.
+
+Owner-confirmed example: “আইএমএফ-এর ঋণ ও শর্ত” has সংবাদ online publication on ২৫ ফেব্রুয়ারি ২০২৩ (Saturday), printed publication on ২৬ ফেব্রুয়ারি ২০২৩ (Sunday), and সাম্প্রতিক দেশকাল publication on ৯ মার্চ ২০২৩ at ১১:৫৭. The owner confirmed both editions using the author announcement and the preserved Deshkal publisher page. Under this rule, সংবাদ is the primary publication and the Deshkal edition belongs in the dated additional-publication disclaimer. Preserve the original author wording that the printed column would appear Sunday, alongside the owner's confirmation; do not describe that announcement as an independently recovered printed copy.
+
 ## 3. Review rights and source evidence
 
 Choose one explicit status before publication:

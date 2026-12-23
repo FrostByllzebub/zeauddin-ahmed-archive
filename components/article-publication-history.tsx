@@ -1,7 +1,12 @@
-import { getRepublications } from "../lib/publication-history";
+import { getPrimaryPrintEdition, getRepublications } from "../lib/publication-history";
 
 export default function ArticlePublicationHistory({ slug }: { slug: string }) {
-  return getRepublications(slug).map(edition => <aside
+  const print = getPrimaryPrintEdition(slug);
+  return <>
+    {print && <aside className="content-card" aria-label="মুদ্রিত সংস্করণের তথ্য"><p>
+      {print.publication} পত্রিকার মুদ্রিত সংস্করণে প্রকাশিত হয়েছে <time dateTime={print.publishedAt}>{print.publishedDateLabel}</time> তারিখে।
+    </p></aside>}
+    {getRepublications(slug).map(edition => <aside
     key={`${edition.publication}-${edition.publishedAt}-${edition.title}`}
     className="content-card" aria-label="পুনঃপ্রকাশ সম্পর্কিত তথ্য">
     {edition.evidenceStatus === "author_announcement" ? <p>
@@ -15,5 +20,6 @@ export default function ArticlePublicationHistory({ slug }: { slug: string }) {
     {edition.note && <p>{edition.note}</p>}
     {edition.evidenceUrl && <p><a href={edition.evidenceUrl} target="_blank" rel="noreferrer noopener">লেখকের প্রকাশ-ঘোষণা</a></p>}
     </>}
-  </aside>);
+  </aside>)}
+  </>;
 }

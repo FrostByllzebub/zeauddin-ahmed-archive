@@ -1,0 +1,37 @@
+{
+  "ownerInstruction": "Use the earliest confirmed newspaper publication as primary; retain other newspaper versions as dated disclaimers. Preserve stable URLs and all original evidence.",
+  "scope": [
+    "2023-03-09-imf-er-rin-o-shart",
+    "2023-08-04-chapano-takay-mulyosphiti"
+  ],
+  "imf": {
+    "onlinePublication": "সংবাদ",
+    "onlineDate": "2023-02-25",
+    "printedDate": "2023-02-26",
+    "printEvidence": "Owner explicitly accepts the author announcement: আজ শনিবার, ২৫ ফেব্রুয়ারি, ২০২৩; দৈনিক সংবাদের অনলাইনে আমার লেখা উপসম্পাদকীয়, প্রিন্টেড কলাম প্রকাশ হবে রবিবার।",
+    "additionalPublication": "সাম্প্রতিক দেশকাল",
+    "additionalDate": "2023-03-09",
+    "additionalLocalTime": "11:57",
+    "publisherUrl": "https://www.shampratikdeshkal.com/opinion/105683",
+    "missingPrimaryUrl": true
+  },
+  "inflation": {
+    "primaryPublication": "সংবাদ",
+    "primaryDate": "2023-07-31",
+    "evidence": "Previously saved Parliament Library prepared copy and explicit owner acceptance of this date; not a newspaper-issued PDF.",
+    "additionalPublications": [
+      {
+        "publication": "দৈনিক বাংলা",
+        "date": "2023-08-01",
+        "localTime": "09:58"
+      },
+      {
+        "publication": "সাম্প্রতিক দেশকাল",
+        "date": "2023-08-04",
+        "evidence": "Owner-confirmed author Facebook announcement; original publisher URL not recovered."
+      }
+    ]
+  },
+  "provenanceVerification": "postponed",
+  "unavailableAttachmentsFlagged": 3
+}

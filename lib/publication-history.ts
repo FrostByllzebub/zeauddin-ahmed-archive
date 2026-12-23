@@ -15,3 +15,10 @@ type Republication = {
 export function getRepublications(slug: string): Republication[] {
   return (history as Record<string, { republications: Republication[] }>)[slug]?.republications ?? [];
 }
+
+export function getPrimaryPrintEdition(slug: string) {
+  const entry = (history as Record<string, {primaryPublication?: string; primaryPrintedPublishedAt?: string; primaryPrintedPublishedDateLabel?: string}>)[slug];
+  return entry?.primaryPrintedPublishedAt && entry.primaryPrintedPublishedDateLabel
+    ? {publication: entry.primaryPublication, publishedAt: entry.primaryPrintedPublishedAt, publishedDateLabel: entry.primaryPrintedPublishedDateLabel}
+    : undefined;
+}

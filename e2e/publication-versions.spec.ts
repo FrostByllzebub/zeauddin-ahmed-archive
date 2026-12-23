@@ -13,7 +13,6 @@ test('approved author biography and revised English publication are readable',as
 
 test('additional publications use concise dated notices without empty publisher links',async({page})=>{
   for(const [slug,text] of [
-    ['2023-03-09-imf-er-rin-o-shart','এই লেখাটি ২৫ ফেব্রুয়ারি ২০২৩ তারিখে সংবাদ পত্রিকাতেও প্রকাশিত হয়েছে।'],
     ['2023-08-04-chapano-takay-mulyosphiti','এই লেখাটি ৪ আগস্ট ২০২৩ তারিখে সাম্প্রতিক দেশকাল পত্রিকাতেও প্রকাশিত হয়েছে।'],
   ]){
     await page.goto('/articles/'+slug);
@@ -43,4 +42,13 @@ test('owner-confirmed Deshkal attribution and cleaned June article are visible',
  await expect(body).not.toContainText('https://shampratikdeshkal.com/');
  await expect(body.locator('p').first()).toContainText('প্রাত্যহিক বিষয়গুলোকে');
  await expect(page.locator('a[href*="210647582"]')).toHaveCount(1);
+});
+
+test('earliest IMF edition and separate printed date retain a linked Deshkal disclaimer',async({page})=>{
+ await page.goto('/articles/2023-03-09-imf-er-rin-o-shart');
+ await expect(page.locator('main')).toContainText('২৫ ফেব্রুয়ারি ২০২৩');
+ await expect(page.getByRole('complementary',{name:'মুদ্রিত সংস্করণের তথ্য'})).toContainText('২৬ ফেব্রুয়ারি ২০২৩');
+ const edition=page.getByRole('complementary',{name:'পুনঃপ্রকাশ সম্পর্কিত তথ্য'});
+ await expect(edition).toContainText('৯ মার্চ ২০২৩ তারিখে সাম্প্রতিক দেশকাল');
+ await expect(edition.getByRole('link',{name:'“আইএমএফ-এর ঋণ ও শর্ত”'})).toHaveAttribute('href','https://www.shampratikdeshkal.com/opinion/105683');
 });
