@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "candidate": {
+    "githubCommit": "e032ac513fd842e66e02be9262a0af13ab2685cc",
+    "fingerprint": "318d257dbf4cf5b22fd37baabb1d185af547b385e7ebac1e90b8e162f1fa2d4b",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "payloadSHA256": "7501edcf7c4841b7aa512629250002f5f090baf1de185d37e1a578220477cc09"
+  },
+  "ci": {
+    "commit": "e032ac513fd842e66e02be9262a0af13ab2685cc",
+    "conclusion": "success",
+    "url": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51396635370"
+  },
+  "production": {
+    "projectId": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "previousVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_4ea53f87d5488191bcda69af20962183"
+  },
+  "staging": {
+    "projectId": "appgprj_6b2af3dc902881919d058dbd26f184d4",
+    "versionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_41c22057c8cc8191aa5685e5be7ba0ac",
+    "ownerOnly": true,
+    "syntheticOnly": true,
+    "fingerprint": "318d257dbf4cf5b22fd37baabb1d185af547b385e7ebac1e90b8e162f1fa2d4b",
+    "payloadSHA256": "7501edcf7c4841b7aa512629250002f5f090baf1de185d37e1a578220477cc09",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "checksPassed": true,
+    "deploymentId": "appgdep_6b2c0831e0b881918b372021f5acc1af"
+  },
+  "rollback": {
+    "rehearsed": true,
+    "dataPreserved": true,
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "fromVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_58934c4a92748191b12a2fd066a67a58",
+    "toVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_1f3d95df84008191abf156e95fcd855e",
+    "rollbackDeploymentId": "appgdep_6b2bc79b71bc81918da14d94fd2ffc3f",
+    "rollforwardDeploymentId": "appgdep_6b2bc7c2b2b08191b6ba230f9388efb1",
+    "verificationScope": "Verified hosted baseline/candidate fingerprints and unchanged complete retained synthetic D1 submission row including its object reference. No fresh R2 byte recovery check.",
+    "evidenceSource": "Same-schema storage evidence from reports/earliest-publication-2026-12-23/promotion.json. See hostedRehearsal for Phase 7."
+  },
+  "provenanceVerification": "postponed",
+  "hostedRehearsal": {
+    "fromVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_41c22057c8cc8191aa5685e5be7ba0ac",
+    "toVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_57ebb06c46f881919e5c7f8c77124a90",
+    "rollbackDeploymentId": "appgdep_6b2c081a32f081919d9e45bcb25f6595",
+    "restoreDeploymentId": "appgdep_6b2c0831e0b881918b372021f5acc1af",
+    "scope": "Checked prior identity, schema, protected article and restored candidate. Prior storage evidence retained separately."
+  }
+}
