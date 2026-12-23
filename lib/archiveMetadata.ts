@@ -1976,7 +1976,7 @@ export const archiveMetadata = [
   {
     "slug": "2021-09-25-taleban-shasne-shriya-ain",
     "title": "তালেবান শাসনে শরিয়া আইন",
-    "publication": "সংবাদ",
+    "publication": "সাম্প্রতিক দেশকাল",
     "publishedAt": "2021-09-25",
     "publishedDateLabel": "২৫ সেপ্টেম্বর ২০২১"
   },
@@ -2102,7 +2102,7 @@ export const archiveMetadata = [
   {
     "slug": "2021-06-18-atirikt-atirnjn",
     "title": "অতিরিক্ত-অতিরঞ্জন",
-    "publication": "সংবাদ",
+    "publication": "সাম্প্রতিক দেশকাল",
     "publishedAt": "2021-06-18",
     "publishedDateLabel": "১৮ জুন ২০২১"
   },

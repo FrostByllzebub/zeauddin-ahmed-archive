@@ -1,3 +1,4 @@
+import { applyOwnerPublicationCorrection } from './owner-publication-corrections';
 import generated2024CoverSlugs from "./generated2024CoverSlugs.json" with { type: "json" };
 import { applyArticleMaintenance } from "./article-maintenance";
 import { withOnlinePublicationDate } from "./publication-dates";
@@ -4865,4 +4866,4 @@ export function getArticle(slug: string) {
   return articles.find((article) => article.slug === slug);
 }
 
-export const articles: ArchiveArticle[] = catalogSourceRecords.filter(article=>!consolidatedArticles[article.slug]).map(applyCatalogCleanup).map(applyCatalogProvenance).map(applyRecoveredPublisherSource).map(applyVerifiedArchivedSource).map(applyVerifiedLibrarySource).map(applyRecoveredPublicationDate).map(applyArticleSeriesTitle);
+export const articles: ArchiveArticle[] = catalogSourceRecords.filter(article=>!consolidatedArticles[article.slug]).map(applyCatalogCleanup).map(applyCatalogProvenance).map(applyRecoveredPublisherSource).map(applyVerifiedArchivedSource).map(applyVerifiedLibrarySource).map(applyRecoveredPublicationDate).map(applyArticleSeriesTitle).map(applyOwnerPublicationCorrection);

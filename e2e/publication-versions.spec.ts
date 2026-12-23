@@ -24,3 +24,17 @@ test('additional publications use concise dated notices without empty publisher 
     await expect(page.locator('a[href=""]')).toHaveCount(0);
   }
 });
+
+
+test('owner-confirmed Deshkal attribution and cleaned June article are visible',async({page})=>{
+ for(const slug of ['2021-09-25-taleban-shasne-shriya-ain','2021-06-18-atirikt-atirnjn']){
+  await page.goto('/articles/'+slug);
+  await expect(page.locator('main')).toContainText('সাম্প্রতিক দেশকাল');
+ }
+ const body=page.locator('.article-body');
+ await expect(body.locator('p')).toHaveCount(7);
+ await expect(body).not.toContainText('আজ শুক্রবার, ১৮ জুন, ২০২১');
+ await expect(body).not.toContainText('https://shampratikdeshkal.com/');
+ await expect(body.locator('p').first()).toContainText('প্রাত্যহিক বিষয়গুলোকে');
+ await expect(page.locator('a[href*="210647582"]')).toHaveCount(1);
+});

@@ -11,6 +11,13 @@ const removed:Record<number,string>={
  12:'ahmedzeauddin0@gmail.com',
 };
 export function applyCatalogCleanup(article:ArchiveArticle):ArchiveArticle{
+ if(article.slug==='2021-06-18-atirikt-atirnjn'){
+  const paragraphs=article.body[0]?.paragraphs;
+  const opening=['আজ শুক্রবার, ১৮ জুন, ২০২১; সাপ্তাহিক ‘সাম্প্রতিক দেশকাল’ পত্রিকায় প্রকাশিত:','অতিরিক্ত-অতিরঞ্জন','জিয়াউদ্দীন আহমেদ'];
+  if(article.body.length!==1||paragraphs?.length!==11||opening.some((text,index)=>paragraphs[index]!==text)||paragraphs[10]!==article.originalUrl)throw Error('Owner-requested cleanup source changed '+article.slug);
+  return {...article,body:[{...article.body[0],paragraphs:paragraphs.slice(3,10)}]};
+ }
+
  if(article.slug==='2020-02-16-jngner-opr-astha-nei'){
   const paragraphs=article.body[0]?.paragraphs;
   const duplicate='ক্ষমতায় থেকে কোনো দলই হারতে চায় না; এটা শুধু ক্ষমতার মোহ নয়, নির্বাচনের পর নির্যাতনের শিকার হওয়ার আশঙ্কাও। কারণ নির্বাচনে হেরে গেলেই দলীয় নেতা-কর্মীদের ওপর নির্যাতন নেমে আসে। ক্ষমতায় এসেই তাদের নেতা-কর্মীদের ওপর অতীতের নির্যাতনের প্রতিশোধ তুলতে থাকে। এই প্রতিশোধস্পৃহা চক্রাকারে আবর্তিত হয় বলে এর কোন শেষ নেই।';
@@ -33,6 +40,17 @@ export function applyCatalogCleanup(article:ArchiveArticle):ArchiveArticle{
 
 // Audit overlays retain source coordinates even after the approved presentation cleanup.
 export function catalogSourceFieldToCurrentField(article:ArchiveArticle,field:string):string{
+ if(article.slug==='2021-06-18-atirikt-atirnjn'){
+  const match=/^body\.0\.paragraphs\.(\d+)$/.exec(field);
+  if(!match)return field;
+  const count=article.body[0]?.paragraphs.length;
+  if(article.body.length!==1||(count!==11&&count!==7))throw Error('Unknown cleanup shape '+article.slug);
+  if(count===11)return field;
+  const index=Number(match[1]);
+  if(index<3||index>9)throw Error('Copy edit targets removed source paragraph '+article.slug+'/'+index);
+  return `body.0.paragraphs.${index-3}`;
+ }
+
  if(article.slug==='2020-02-16-jngner-opr-astha-nei'){
   const match=/^body\.0\.paragraphs\.(\d+)$/.exec(field);
   if(!match)return field;

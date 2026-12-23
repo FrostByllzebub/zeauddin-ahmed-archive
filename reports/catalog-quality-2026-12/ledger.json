@@ -36358,7 +36358,7 @@
       "provenanceIssues": [
         {
           "field": "publication",
-          "status": "unresolved",
+          "status": "resolved",
           "owner": "archive owner / editorial maintainer",
           "issue": "Catalog publication is সংবাদ; recorded publisher URL and matching title/author/full text/date identify a সাম্প্রতিক দেশকাল edition. No matching সংবাদ edition verified.",
           "action": "Owner asked whether to use সাম্প্রতিক দেশকাল as main publication or retain সংবাদ primary and record Deshkal separately. Preserve primary attribution/date until resolved.",
@@ -36367,6 +36367,12 @@
             "publisherUrl": "https://shampratikdeshkal.com/opinion/news/210957828/তালেবান-শাসনে-শরিয়া-আইন",
             "publisherDate": "2021-09-25",
             "scope": "Full publisher text/title/author/date retrieved through web tool, cached crawl1.3years ago; direct request403. This confirms the Deshkal version, not whether an additional primary Sangbad edition existed."
+          },
+          "resolution": {
+            "basis": "Explicit owner confirmation: Both articles",
+            "publication": "সাম্প্রতিক দেশকাল",
+            "date": "2026-12-23",
+            "scope": "Owner attribution decision only; historical date/source verification remains postponed."
           }
         }
       ],
@@ -39112,7 +39118,7 @@
       "title": "অতিরিক্ত-অতিরঞ্জন",
       "url": "https://zeauddinahmed.com/articles/2021-06-18-atirikt-atirnjn",
       "baselineTextSha256": "488f3bca43ebe69bfa787e4ace116f93269316449f5d521b1f58fe04075d566e",
-      "paragraphCount": 11,
+      "paragraphCount": 7,
       "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
@@ -39121,47 +39127,31 @@
       "reviewedParagraphs": [
         {
           "field": "body.0.paragraphs.0",
-          "sha256": "0d85fcd1f2ebb91514658b70e0f26f2b789745e82c7150c3c4c525339fcbc359"
-        },
-        {
-          "field": "body.0.paragraphs.1",
-          "sha256": "d57e3c41650087e95a8ec799c1d860ea7c9a51dd071daf476acdbe5f2bc18897"
-        },
-        {
-          "field": "body.0.paragraphs.2",
-          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
-        },
-        {
-          "field": "body.0.paragraphs.3",
           "sha256": "cdf7c32dc5f24262b838bf1547a2b4ec48e877e7a2717b818f1aeb7c26dae44f"
         },
         {
-          "field": "body.0.paragraphs.4",
+          "field": "body.0.paragraphs.1",
           "sha256": "d3acf2677b5348f40801a831baba1ea8ac477648709a94d045d34a4237742e35"
         },
         {
-          "field": "body.0.paragraphs.5",
+          "field": "body.0.paragraphs.2",
           "sha256": "55338e5011a365aae1214b5ae84a1aafff569bb878dc44d329d40d94e7030609"
         },
         {
-          "field": "body.0.paragraphs.6",
+          "field": "body.0.paragraphs.3",
           "sha256": "bc288d6b5d5fc5f3f643767f6086e70366a41c3f164defc68408a39d89f9198f"
         },
         {
-          "field": "body.0.paragraphs.7",
+          "field": "body.0.paragraphs.4",
           "sha256": "cf5f4948815c715d84b6690992371b27c150becf427be80db5d615e183581b01"
         },
         {
-          "field": "body.0.paragraphs.8",
+          "field": "body.0.paragraphs.5",
           "sha256": "cfabf9731a7e6747f1da7141d1ed8d44ec60e3ff71e48617d5141ab06da05bf9"
         },
         {
-          "field": "body.0.paragraphs.9",
+          "field": "body.0.paragraphs.6",
           "sha256": "a6783f27bea6e55af33166b111922d1e00d28e59697944ad3066821c477c7ac3"
-        },
-        {
-          "field": "body.0.paragraphs.10",
-          "sha256": "f49d8f14347464a0358c05559523adfe4da079b94b8649bda009f98ea0d88aa8"
         }
       ],
       "changes": [
@@ -39225,13 +39215,19 @@
       "provenanceIssues": [
         {
           "id": "primary-publication-296",
-          "status": "awaiting-owner-confirmation",
+          "status": "resolved",
           "owner": "archive owner",
           "catalogPublication": "সংবাদ",
           "manuscriptPublication": "সাম্প্রতিক দেশকাল",
           "catalogDate": "2021-06-18",
           "sourceUrl": "https://shampratikdeshkal.com/opinion/news/210647582/%E0%A6%85%E0%A6%A4%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%85%E0%A6%A4%E0%A6%BF%E0%A6%B0%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%A8?fbclid=IwAR19F8f2vHAUaRBX-Tgdv0OTwiey_VfR2qccL5XvYXQJXOhk_kDrX_YDNnA",
-          "question": "Use সাম্প্রতিক দেশকাল as primary publication? Manuscript and stored URL support it but publisher body unavailable; no independent সংবাদ attribution verified."
+          "question": "Use সাম্প্রতিক দেশকাল as primary publication? Manuscript and stored URL support it but publisher body unavailable; no independent সংবাদ attribution verified.",
+          "resolution": {
+            "basis": "Explicit owner confirmation: Both articles",
+            "publication": "সাম্প্রতিক দেশকাল",
+            "date": "2026-12-23",
+            "scope": "Owner attribution decision only; historical date/source verification remains postponed."
+          }
         }
       ],
       "proofreadingEvidence": {
@@ -39265,6 +39261,17 @@
         "ids": [
           "P296.1"
         ]
+      },
+      "presentationCleanup": {
+        "ownerApproved": true,
+        "evidence": "../owner-publication-corrections-2026-12-23/ledger-update.json",
+        "removedSourceParagraphs": [
+          0,
+          1,
+          2,
+          10
+        ],
+        "substantiveParagraphsUnchanged": true
       }
     },
     {
