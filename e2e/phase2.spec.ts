@@ -4,6 +4,7 @@ test('collections, statistics and personal library work at reading widths',async
  await page.locator('.room-card').first().click();await expect(page.locator('.collection-intro')).toBeVisible();
  await page.locator('.reading-list a').first().click();
  await page.getByRole('button',{name:'সংরক্ষণ করুন',exact:true}).click();
+ await expect(page.getByRole('button',{name:'সংরক্ষিত',exact:true})).toHaveAttribute('aria-pressed','true');
  await page.getByRole('link',{name:'আমার পাঠাগার'}).click();
  await expect(page.locator('.shelf-row')).toHaveCount(1);await noOverflow(page);
  await page.getByPlaceholder('সংগ্রহের নাম').fill('পছন্দ');await page.getByPlaceholder('সংগ্রহের নাম').blur();

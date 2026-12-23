@@ -1,9 +1,11 @@
 'use client';
 import {useEffect,useState} from 'react';
+import {useHydrated} from '../hooks/use-hydrated';
 import series from '../lib/series.json' with {type:'json'};
 
 type Part={slug:string;title:string;paragraphs:string[]};
 export default function ReadingActions({title,citation,slug}:{title:string;citation:string;slug:string}){
+ const ready=useHydrated();
  const [focus,setFocus]=useState(false),[quote,setQuote]=useState(''),[anchor,setAnchor]=useState(''),[msg,note]=useState('');
  const [parts,show]=useState<Part[]>([]),[busy,pending]=useState(false);
  const url='https://zeauddinahmed.com/articles/'+slug;
@@ -43,9 +45,9 @@ export default function ReadingActions({title,citation,slug}:{title:string;citat
   catch{note('সব পর্ব খোলা যায়নি। আবার চেষ্টা করুন।');}finally{pending(false);}
  }
  return <div className="reading-actions">
- <div className="room-controls"><button aria-pressed={focus} onClick={()=>setFocus(!focus)}>{focus?'স্বাভাবিক পাঠ':'নিরিবিলি পাঠ'}</button>
+ <div className="room-controls"><button disabled={!ready} aria-pressed={focus} onClick={()=>setFocus(!focus)}>{focus?'স্বাভাবিক পাঠ':'নিরিবিলি পাঠ'}</button>
  <a href="/library">আমার পাঠাগার</a>
- {series.some(g=>g.includes(slug))&&<button disabled={busy} aria-expanded={!!parts.length} onClick={together}>{parts.length?'এক পর্বে ফিরুন':'সব পর্ব একসঙ্গে পড়ুন'}</button>}
+ {series.some(g=>g.includes(slug))&&<button disabled={!ready||busy} aria-expanded={!!parts.length} onClick={together}>{parts.length?'এক পর্বে ফিরুন':'সব পর্ব একসঙ্গে পড়ুন'}</button>}
  <details><summary>উদ্ধৃতি ও শেয়ার</summary>
  <p>{citation}</p><div className="room-controls"><button onClick={()=>copy(citation+' '+url)}>তথ্যসূত্র কপি</button>
  <a href={'https://wa.me/?text='+encodeURIComponent(title+' '+url)} target="_blank" rel="noopener noreferrer">WhatsApp</a>
