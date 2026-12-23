@@ -1,13 +1,13 @@
 {
   "target": 150,
-  "reviewed": 10,
+  "reviewed": 14,
   "summary": {
-    "attempts": 12,
-    "remaining": 140,
-    "passed": 6,
-    "needsContext": 4,
+    "attempts": 16,
+    "remaining": 136,
+    "passed": 9,
+    "needsContext": 5,
     "failed": 0,
-    "supported": 10,
+    "supported": 14,
     "searchFallbacks": 2
   },
   "initialReport": "ai-review.json",
@@ -162,6 +162,118 @@
           "id": 1,
           "slug": "2018-06-10-mrnnesha-iyaba",
           "anchor": "p-1-3",
+          "quoted": true,
+          "exact": true,
+          "metadata": true
+        }
+      ]
+    },
+    {
+      "id": "eight-311",
+      "question": "“ব্যাংকের দুরবস্থা থামানো যাচ্ছে না কেন” লেখাটি থেকে উদ্ধৃতি দিন",
+      "category": "quote",
+      "expectedCitation": true,
+      "digest": "fad36d86dce7715be06ad9097cb292664d4966e98abd6820d4da085a1b518f31",
+      "verdict": "pass",
+      "reason": "The requested November 2025 quotation reproduces the opening attribution to Governor Ahsan H. Mansur about the difficulty of finding managing directors. The following discussion of capacity building is consistent with it.",
+      "support": true,
+      "references": [
+        {
+          "id": 1,
+          "slug": "2025-11-22-bank-er-durobostha-thamano-jachche-na-keno",
+          "anchor": "p-1-1",
+          "quoted": true,
+          "exact": true,
+          "metadata": true
+        },
+        {
+          "id": 2,
+          "slug": "2025-11-22-bank-er-durobostha-thamano-jachche-na-keno",
+          "anchor": "p-1-4",
+          "quoted": false,
+          "exact": true,
+          "metadata": true
+        },
+        {
+          "id": 3,
+          "slug": "2025-11-22-bank-er-durobostha-thamano-jachche-na-keno",
+          "anchor": "p-1-8",
+          "quoted": false,
+          "exact": true,
+          "metadata": true
+        }
+      ]
+    },
+    {
+      "id": "eight-297",
+      "question": "“অন্তর্বর্তী সরকার: নাগরিকদের প্রত্যাশা কি পূরণ হবে?” কলামটি খুঁজুন",
+      "category": "lookup",
+      "expectedCitation": true,
+      "digest": "3f9ed4fa6c701cea486f7f1086a13b4a189fc9efea27a37278fc3424d86b6487",
+      "verdict": "pass",
+      "reason": "Both passages come from the requested February 2025 column. Paragraph 1 attributes charter expectations to Yunus and paragraph 9 retains the conditional argument about public expectations and election demands.",
+      "support": true,
+      "references": [
+        {
+          "id": 1,
+          "slug": "2025-02-02-ontorborti-shorkar-nagorikder-prottasha-ki-puron-hobe",
+          "anchor": "p-1-1",
+          "quoted": true,
+          "exact": true,
+          "metadata": true
+        },
+        {
+          "id": 2,
+          "slug": "2025-02-02-ontorborti-shorkar-nagorikder-prottasha-ki-puron-hobe",
+          "anchor": "p-1-8",
+          "quoted": false,
+          "exact": true,
+          "metadata": true
+        },
+        {
+          "id": 3,
+          "slug": "2025-02-02-ontorborti-shorkar-nagorikder-prottasha-ki-puron-hobe",
+          "anchor": "p-1-9",
+          "quoted": true,
+          "exact": true,
+          "metadata": true
+        }
+      ]
+    },
+    {
+      "id": "six-44",
+      "question": "taka অবমূল্যায়ন সম্পর্কে বলুন",
+      "category": "mixed",
+      "expectedCitation": true,
+      "digest": "8ad4ee983b58a80cef7eadd6a53f78b61be87f88cde58f2d0ab432adddede063",
+      "verdict": "pass",
+      "reason": "The mixed-language prompt retrieves the May 2024 column. Paragraph 4 gives a concrete example of depreciation, preserving both the quoted 117 taka exchange rate and 6.3 percent change with the historical date.",
+      "support": true,
+      "references": [
+        {
+          "id": 1,
+          "slug": "2024-05-18-takar-obomullayon-ki-joruri-chhilo",
+          "anchor": "p-1-4",
+          "quoted": true,
+          "exact": true,
+          "metadata": true
+        }
+      ]
+    },
+    {
+      "id": "six-37",
+      "question": "2024 সালের অগ্নিকন্যা সম্পর্কে কী লিখেছেন?",
+      "category": "topic",
+      "expectedCitation": true,
+      "digest": "8c52e033bd2f323e78b4cbc4e4fa2e952e458566dfd642bc06c78065daadc805",
+      "verdict": "needs_context",
+      "reason": "The 2024 column explains the epithet অগ্নিকন্যা in paragraph 2, but তার and তাকে have no named antecedent in the answer. The opening paragraph identifies মতিয়া চৌধুরী. Include an identifying passage alongside the explanation.",
+      "support": true,
+      "references": [
+        {
+          "id": 1,
+          "slug": "2024-10-26-biday-agnikonna",
+          "anchor": "p-1-2",
           "quoted": true,
           "exact": true,
           "metadata": true
