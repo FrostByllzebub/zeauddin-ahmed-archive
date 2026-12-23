@@ -15,3 +15,9 @@ Released dc6502e after GitHub run 51427462851 passed lint, locked dependency che
 Private backup and recovery 51426854142 succeeded. The independent public ZIP extraction verified 1,584 files. ZIP SHA-256 E64C5BEE422A423DF5693D4808ABD9D19E2964D49144E9DD2294A60A68A292BB. This public copy excludes the unpublished manuscript.
 
 Editorial queue open. The first ten questions are in questions.md. No changes to existing publication history, the three unavailable attachment flags or gallery status. Four live AI responses reviewed before release. All eight quotations matched. Three passed and one needed clearer context. Remaining 146 reviews scheduled on the owner device under the existing limits. Record future results separately. No conclusion about 150 answers until the live sample is complete.
+
+## Live review follow-up
+
+Six unique responses reviewed including the four before release. Four passed and two needed clearer attribution. Two search fallbacks excluded. The second attribution issue appears in eight-129. The editorial reviewer owns the remaining 144 assessments.
+
+From the original checkout, run `node reports/phase10/sample-live.mjs --dry-run` for the remaining budget. The scheduled sampler counts all attempts toward rolling limits of four per hour and sixteen per day. Local samples and individual assessments stay outside Git. Run `node --import ./scripts/register-typescript.mjs reports/phase10/check-live.mjs --detail` to check citations and identify pending decisions. Review against the paragraph and its surrounding text before recording a verdict. Use --export to refresh the public report after review.

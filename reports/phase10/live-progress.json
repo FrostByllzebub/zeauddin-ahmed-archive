@@ -1,0 +1,63 @@
+{
+  "target": 150,
+  "reviewed": 6,
+  "initialReport": "ai-review.json",
+  "excluded": [
+    "eight-268",
+    "eight-228"
+  ],
+  "reports": [
+    {
+      "id": "eight-232",
+      "question": "“নড়বড় লকডাউন” কলামটি খুঁজুন",
+      "digest": "e6b301f807d6468935c8aab6a6f289a0544e933238c2aae78b680b13d84c4b50",
+      "verdict": "pass",
+      "reason": "Both exact quotations identify the requested 7 June 2020 lockdown column, covering limits of long-term relief and the lifting of restrictions in Europe. All three excerpts match their dated paragraphs.",
+      "support": true,
+      "references": [
+        {
+          "id": 1,
+          "slug": "2020-06-07-ndbd-lkdaun",
+          "anchor": "p-1-1",
+          "quoted": true,
+          "exact": true,
+          "metadata": true
+        },
+        {
+          "id": 2,
+          "slug": "2020-06-07-ndbd-lkdaun",
+          "anchor": "p-1-2",
+          "quoted": true,
+          "exact": true,
+          "metadata": true
+        },
+        {
+          "id": 3,
+          "slug": "2020-06-07-ndbd-lkdaun",
+          "anchor": "p-1-6",
+          "quoted": false,
+          "exact": true,
+          "metadata": true
+        }
+      ]
+    },
+    {
+      "id": "eight-129",
+      "question": "২০২৫ সালের কলাম খুঁজুন: সর্বদলীয় ঐক্য",
+      "digest": "b8017bca5b37c49daad858f847ccfb817d1d7a2503ccf5316e32b0a32a49f445",
+      "verdict": "needs_context",
+      "reason": "The correct 22 August 2025 article and paragraph were cited. The standalone quote begins with তিনি. The preceding sentence identifies adviser সৈয়দা রিজওয়ানা হাসান. Include the attribution or select a self-contained sentence.",
+      "support": true,
+      "references": [
+        {
+          "id": 1,
+          "slug": "2025-08-22-shorbodoliyo-oikko-kore-pathor-khaowa-shesh-kore-tilao-khete-hobe",
+          "anchor": "p-1-8",
+          "quoted": true,
+          "exact": true,
+          "metadata": true
+        }
+      ]
+    }
+  ]
+}
