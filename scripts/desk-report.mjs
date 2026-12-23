@@ -40,6 +40,7 @@ const report={
  'সংরক্ষিত মূল ও অতিরিক্ত সংস্করণ':index.capturedPrimarySources+' + '+index.capturedAdditionalPublications,
  'সংরক্ষণের অপেক্ষায়':index.pendingCapture,
  'ফাইল যাচাই':assets??'—',
+ 'প্রকাশ্য পিডিএফ / স্ক্রিনশট':index.records.filter(a=>a.pdf).length+' / '+index.records.filter(a=>a.screenshot).length,
  'খোঁজ ও সহকারী পরীক্ষার সংখ্যা':quality.cases,
  'প্রথম তিন ফলে সাফল্য (খোঁজ / সহকারী)':quality.archiveRecallAt3*100+'% / '+quality.assistantRecallAt3*100+'%',
  'সার্ভার / মোট (MiB)':capacity.workerGzipMebibytes+' / '+capacity.mebibytes,

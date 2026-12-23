@@ -56,7 +56,7 @@ function Intake(){
  }
  return <><p>খসড়া শুধু খোলা পাতায় থাকে। বন্ধ করার আগে ফাইল রাখুন। প্রকাশের জন্য আলাদা অনুমোদন ও পরীক্ষা প্রয়োজন।</p>
  <IntakePanel packet={packet} body={fields.revised||fields.original||''} rows={rows} update={update} load={(p,f)=>{put(p);change(f);vote({});mark([]);update([]);}}/>
- <p>সিদ্ধান্তের অপেক্ষায় · {draft.filter((p,i)=>original[i]!==p&&!(i in decisions)).length}</p>
+ <label>সংশোধনের কারণ বা সম্পাদকের মন্তব্য<input value={fields.reason||''} onChange={e=>change({...fields,reason:e.target.value})}/></label><p>সিদ্ধান্তের অপেক্ষায় · {draft.filter((p,i)=>original[i]!==p&&!(i in decisions)).length}</p>
  <div className="room-grid">{field('title','শিরোনাম')}{field('workId','স্লাগ')}{field('publication','পত্রিকা')}{field('publishedAt','প্রকাশ','date')}{field('publishedDateLabel','বাংলায় তারিখ')}{field('originalUrl','মূল লিংক','url')}{field('sourceTextPath','মূল কপির অবস্থান')}{field('heroImage','প্রচ্ছদের ফাইল')}{field('heroCaption','চিত্রের বর্ণনা')}{field('imageCredit','চিত্রের কৃতিত্ব')}{field('evidenceNotes','প্রমাণ ও ব্যাকআপের বিবরণ')}<label>প্রধান বিষয়<select onChange={e=>change({...fields,topic:e.target.value})}><option value="">বেছে নিন</option>{topicNames.map(t=><option key={t}>{t}</option>)}</select></label></div>
  {matches.map(a=><p key={a.slug}>সম্ভাব্য পুনঃপ্রকাশ · <a href={'/articles/'+a.slug} target="_blank" rel="noreferrer">{a.title}</a></p>)}
  <div className="room-grid">{text('original','মূল লেখা · অনুচ্ছেদের মাঝে ফাঁকা লাইন')}{text('revised','সংশোধিত পাঠ')}</div>

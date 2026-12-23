@@ -2,7 +2,7 @@ import {brotliCompressSync,constants} from 'node:zlib';
 import fs from 'node:fs';import path from 'node:path';import {createHash} from 'node:crypto';import assert from 'node:assert/strict';
 import {baselineSecurityHeaders,contentPolicy} from '../server/security';
 // Sites' static-first router ignores _headers. Serve documents through the Worker,
-// retaining the exact prerendered bytes and per-page CSP instead of rendering again.
+// with hash-based CSP on static documents and nonce CSP on rendered articles.
 export function prepareDocumentHeaders(root=process.cwd()){
  const client=path.join(root,'dist/client'),server=path.join(root,'dist/server');
  assert(!fs.existsSync(path.join(server,'site-application.js')),'Rebuild before preparing document headers again');

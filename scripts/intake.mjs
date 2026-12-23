@@ -7,7 +7,7 @@ import {chromium} from 'playwright';
 import {articles} from '../lib/articles.ts';
 import {normalizeSearchText} from '../lib/search-normalization.ts';
 const [input,out,extra]=process.argv.slice(2);
-if(!input||!out||!path.isAbsolute(out)||path.resolve(out).toLowerCase().startsWith(process.cwd().toLowerCase()))throw Error('Specify a source and a new absolute private folder outside this checkout.');
+if(!input||!out||(!input.startsWith('https://')&&extra)||!path.isAbsolute(out)||path.resolve(out).toLowerCase().startsWith(process.cwd().toLowerCase()))throw Error('Specify a source and a new absolute private folder outside this checkout.');
 fs.mkdirSync(out,{mode:0o700});
 const save=(name,bytes)=>fs.writeFileSync(path.join(out,name),bytes,{flag:'wx',mode:0o600});
 const fields={verificationStatus:'needs_review',rightsStatus:'hold'};
@@ -59,6 +59,7 @@ async function capture(url){
  if(!img.ok()||!['jpeg','png','webp'].includes(type))throw Error();
  save('image.'+type,await img.body());
  }catch{notes.push('Review external or unavailable image manually.');}
+ if(!info.image)notes.push('No lead image metadata. Inspect the source manually.');
  if(!info.title||text.length<400)notes.push('Insufficient page text. Check for an unavailable page or interstitial.');
  return text;
  }finally{await browser.close();}

@@ -19,7 +19,7 @@ for (const file of fs.readdirSync('dist/client/articles',{recursive:true})){
  const dest=path.join('dist/client/articles',file);
  const bytes=fs.readFileSync(dest);
  if(bytes.length<250000)continue;
- const png=file.endsWith('.png');
+ const png=file.toLowerCase().endsWith('.png');
  const entry=path.join(cache,createHash('sha256').update(bytes).digest('hex'));
  if(!fs.existsSync(entry)){
   const img=sharp(bytes);

@@ -131,7 +131,7 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
         return article ? { record, article, index:metadataOrder.get(record.slug)??index } : null;
       })
       .filter((item): item is { record: SearchRecord; article: (typeof archiveMetadata)[number]; index: number } => item !== null
-        && ((!from&&!to)||editions(item.article).some(e=>(!from||e.publishedAt>=from)&&(!to||e.publishedAt<=to)&&(activeFilter.publication===allPublicationsLabel||e.publication===activeFilter.publication)&&(activeFilter.year===allYearsLabel||e.publishedAt.slice(0,4)===activeFilter.year)))
+        && ((!from&&!to)||editions(item.article).some(e=>!!exactPublicationDate(e)&&(!from||e.publishedAt>=from)&&(!to||e.publishedAt<=to)&&(activeFilter.publication===allPublicationsLabel||e.publication===activeFilter.publication)&&(activeFilter.year===allYearsLabel||e.publishedAt.slice(0,4)===activeFilter.year)))
         && (!topic || topicSlugs(topic).includes(item.article.slug))
         && (!savedOnly || savedSlugs.includes(item.article.slug))
       )
