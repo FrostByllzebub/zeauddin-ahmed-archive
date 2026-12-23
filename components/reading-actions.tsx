@@ -1,4 +1,5 @@
 'use client';
+import {Notebook} from './reading-path';
 import {Research} from './research';
 import {useEffect,useState} from 'react';
 import {useHydrated} from '../hooks/use-hydrated';
@@ -14,7 +15,7 @@ export default function ReadingActions({title,citation,slug}:{title:string;citat
   const select=()=>{
    const s=window.getSelection();if(!s?.rangeCount||s.isCollapsed)return;
    const range=s.getRangeAt(0);
-   const p=range.startContainer.parentElement?.closest('.article-body p[id]');
+   const p=(range.startContainer instanceof Element?range.startContainer:range.startContainer.parentElement)?.closest('.article-body p[id]');
    if(!p||!p.contains(range.endContainer))return;
    const value=s.toString().trim();if(!value)return;
    setQuote(value);setAnchor('#'+p.id);note('');
@@ -55,11 +56,11 @@ export default function ReadingActions({title,citation,slug}:{title:string;citat
  <a href={'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url)} target="_blank" rel="noopener noreferrer">Facebook</a></div>
  <p>একটি অনুচ্ছেদের অংশ নির্বাচন করে এখানে ফিরুন।</p>
  </details></div>
- {quote&&<aside className="quote-dock"><div className="room-controls">
+ <Notebook key={slug} slug={slug} quote={quote} anchor={anchor} close={()=>setQuote('')}><div className="room-controls">
  <button onClick={()=>copy('“'+quote+'” — '+citation+' '+url+anchor)}>উদ্ধৃতি কপি</button>
  <button onClick={()=>copy(url+anchor)}>অনুচ্ছেদের লিংক</button>
  <button onClick={card}>কার্ড ডাউনলোড</button><button onClick={()=>setQuote('')}>বন্ধ</button>
- </div></aside>}
+ </div></Notebook>
  <div aria-live="polite">{msg}</div>
  {parts.length>0&&<div className="combined">{parts.map(part=><section key={part.slug}><h2><a href={'/articles/'+part.slug}>{part.title}</a></h2>{part.paragraphs.map((p,i)=><p key={i}>{p}</p>)}</section>)}</div>}
  </div>;

@@ -1,0 +1,15 @@
+.book-list,.reading-path,.local-memos{margin-block:1.4rem;padding:clamp(14px,3vw,30px);border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.book-list ol,.parallel-text{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1rem;list-style:none;padding:0}
+.book-list li,.reading-path li{border-bottom:1px solid var(--line);padding-block:.7rem}
+.reading-path summary,.local-memos summary{cursor:pointer;font-size:1.16rem;font-weight:600}
+.reading-path[open] summary,.local-memos[open] summary{margin-bottom:1rem}
+.reading-path ol{max-height:18rem;overflow:auto;padding-inline-start:1.8rem;list-style:bengali}
+.parallel-text section{min-width:0;padding:.85rem;max-height:62vh;overflow:auto;border:1px solid var(--line);line-height:1.8}
+.parallel-text h3{font-size:1.3rem}
+.reader-mark{background:rgba(229,164,44,.19);box-shadow:inset 3px 0 #ba642d;padding-inline:10px}
+.memo-editor{display:flex;flex-wrap:wrap;align-items:end;gap:.5rem}
+.memo-editor input,.reading-path select,.research select{display:block;background:var(--surface);color:var(--ink);max-width:100%;padding:.45rem;border:1px solid var(--line);font:inherit}
+.memo-editor button,.local-memos button,.reading-path button{font:inherit;padding:8px;color:var(--ink);background:var(--surface);border:1px solid var(--line);cursor:pointer}
+.local-memos,.reading-path,.quote-dock{overflow-wrap:anywhere}
+.quote-dock{max-height:62vh;overflow:auto}
+@media print{.reading-path,.local-memos,.memo-editor{display:none}.reader-mark{box-shadow:none;background:none}}

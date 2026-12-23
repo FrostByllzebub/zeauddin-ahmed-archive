@@ -10,7 +10,7 @@ import {topicNames,subjects} from '../lib/topics';
 import {normalizeSearchText} from '../lib/search-normalization';
 import {editions} from '../lib/editions';
 type Count={page:string;metric:string;device:string;count:number};
-const labels:Record<string,string>={open:'খুলেছেন',finish:'শেষ পর্যন্ত',save:'সংরক্ষণ',empty:'ফলাফল নেই',useful:'সহায়ক',miss:'সহায়ক নয়'};
+const labels:Record<string,string>={open:'খুলেছেন',finish:'শেষ পর্যন্ত',save:'সংরক্ষণ',empty:'ফলাফল নেই',useful:'সহায়ক',miss:'সহায়ক নয়',noanswer:'সূত্র মেলেনি'};
 const steps=['মূল কপি সংরক্ষণ','প্রকাশ ও অধিকার যাচাই','পিডিএফ ও স্ক্রিনশট','বানান ও যতিচিহ্ন','প্রচ্ছদ পর্যালোচনা','সম্পাদকের অনুমোদন','স্টেজিং পরীক্ষা','প্রকাশ','ব্যাকআপ ও যাচাই'];
 export default function Desk(){
  const [counts,set]=useState<Count[]>();

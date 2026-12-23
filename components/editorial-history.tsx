@@ -10,7 +10,10 @@ export function History(){
     if(data.checkedAt&&Array.isArray(data.pending)){
      for(const h of data.health)lines.push([data.checkedAt,h.source,h.status,h.checked].join(' · '));
      lines.push('অপেক্ষায় · '+data.pending.length);
-     for(const code of data.pending)lines.push(String(code));
+     for(const code of data.pending){
+      const item=data.details?.find((d:{code:string})=>d.code===code);
+      lines.push([code,item?.source,item?.title,item?.kind,item?.capture,item?.matches?.join(', ')].filter(Boolean).join(' · '));
+     }
     }else if(data.reviewedAt&&Array.isArray(data.changes)){
      for(const c of data.changes)lines.push([data.title,data.reviewedAt,data.reason,c.paragraph,c.accepted?'গৃহীত':'বাতিল',c.before,'→',c.proposed??c.after].join(' · '));
     }else throw Error();

@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
 import {createHash} from 'node:crypto';
-const cache='.sites-runtime/media-v1';
+const cache='.sites-runtime/media-v2';
 fs.mkdirSync(cache,{recursive:true});
 const stash=fs.mkdtempSync('.sites-runtime/maps-');
 let saved=0;
@@ -18,13 +18,13 @@ for (const file of fs.readdirSync('dist/client/articles',{recursive:true})){
  if(!/\.(png|webp)$/i.test(file))continue;
  const dest=path.join('dist/client/articles',file);
  const bytes=fs.readFileSync(dest);
- if(bytes.length<250000)continue;
+ if(bytes.length<90000)continue;
  const png=file.toLowerCase().endsWith('.png');
  const entry=path.join(cache,createHash('sha256').update(bytes).digest('hex'));
  if(!fs.existsSync(entry)){
   const img=sharp(bytes);
   if((await img.metadata()).pages>1)continue;
-  const result=await (png?img.png({palette:true,colours:256,effort:4}):img.webp({quality:80})).toBuffer();
+  const result=await (png?img.png({palette:true,colours:160,effort:4}):img.webp({quality:72})).toBuffer();
   fs.writeFileSync(entry,result);
  }
  const compact=fs.readFileSync(entry);

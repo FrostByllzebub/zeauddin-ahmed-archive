@@ -20,7 +20,7 @@ export default async function Book({params}:Props){
  <main id="main-content" tabIndex={-1} className="reading-room guide book">
  <div className="guide-lead"><div><small>জিয়াউদ্দীন আহমেদ · নির্বাচিত কলাম</small><h1>{b.title}</h1><p>{b.intro}</p>
  <nav className="room-controls"><a href="#toc">সূচিপত্র</a>{['PDF','EPUB'].map(f=><a key={f} download href={'/editions/'+id+'.'+f.toLowerCase()}>{f} ডাউনলোড ↓</a>)}</nav></div>
- <figure><NativeImage src={'/subjects/'+(id==='history'?'07':'02')+'.webp'} width={612} height={408} alt=""/><figcaption className="art-credit">আর্কাইভের জন্য এআই দিয়ে তৈরি প্রতীকী প্রচ্ছদ</figcaption></figure></div>
+ <figure><NativeImage src={b.cover} width={612} height={408} alt=""/><figcaption className="art-credit">আর্কাইভের জন্য এআই দিয়ে তৈরি প্রতীকী প্রচ্ছদ</figcaption></figure></div>
  <div className="book-pages"><h2 id="toc">সূচিপত্র</h2><ol>{works.map((a,i)=><li key={a!.slug}><a href={'#c'+i}>{a!.title}</a></li>)}</ol>
  {works.map((a,i)=><section id={'c'+i} key={a!.slug}><h2>{a!.title}</h2><small>{editions(a!).map(e=>e.publication+' · '+e.publishedDateLabel).join(' / ')}</small>
  {a!.body.map((s,j)=><div key={j}>{s.heading&&<h3>{s.heading}</h3>}{s.paragraphs.map((p,k)=><p key={k}>{p}</p>)}</div>)}

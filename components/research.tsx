@@ -7,6 +7,7 @@ import {guides} from '../lib/guides';
 
 const published=archiveMetadata.filter(a=>a.publication!=='অপ্রকাশিত পাণ্ডুলিপি');
 export function Research({slug,citation}:{slug:string;citation:string}){
+ const [speed,rate]=useState(1),[paused,pause]=useState(false);
  const [message,set]=useState(''),[speaking,speak]=useState(false);
  useEffect(()=>()=>{window.speechSynthesis?.cancel();},[]);
  const work=published.find(a=>a.slug===slug);
@@ -38,16 +39,17 @@ export function Research({slug,citation}:{slug:string;citation:string}){
  }
  function listen(){
   const synth=window.speechSynthesis;
-  if(speaking){synth.cancel();speak(false);return;}
+  if(speaking){synth.cancel();pause(false);speak(false);return;}
   const voice=synth?.getVoices().find(v=>/^bn\b/i.test(v.lang)&&v.localService);
   if(!voice){set('এই যন্ত্রে বাংলা কণ্ঠ পাওয়া যায়নি।');return;}
   set('');speak(true);
   const chunks=paragraphs().flatMap(p=>p.match(/[^।!?]+[।!?]*/g)||[]);
-  const next=()=>{if(!chunks.length){speak(false);return;}const u=new SpeechSynthesisUtterance(chunks.shift());u.lang=voice.lang;u.voice=voice;u.onend=next;u.onerror=()=>speak(false);synth.speak(u);};
+  const next=()=>{if(!chunks.length){speak(false);return;}const u=new SpeechSynthesisUtterance(chunks.shift());u.lang=voice.lang;u.voice=voice;u.rate=speed;u.onend=next;u.onerror=()=>speak(false);synth.speak(u);};
   next();
  }
  return <details className="research"><summary>শুনুন, অফলাইনে রাখুন ও তথ্যসূত্র নিন</summary><div className="room-controls">
- <button onClick={listen}>{speaking?'থামুন':'শুনুন'}</button><button onClick={offline}>অফলাইনে রাখুন</button><a href="/offline/read">অফলাইন পাঠাগার</a>
+ <label>পাঠের গতি <select disabled={speaking} value={speed} onChange={e=>rate(Number(e.target.value))}>{[0.75,1,1.25,1.5].map(n=><option key={n} value={n}>{n.toLocaleString('bn')}×</option>)}</select></label>
+ {speaking&&<button onClick={()=>{if(paused)window.speechSynthesis.resume();else window.speechSynthesis.pause();pause(!paused);}}>{paused?'আবার শুনুন':'বিরতি'}</button>}<button onClick={listen}>{speaking?'থামুন':'শুনুন'}</button><button onClick={offline}>অফলাইনে রাখুন</button><a href="/offline/read">অফলাইন পাঠাগার</a>
  <button onClick={()=>download(false)}>BibTeX</button><button onClick={()=>download(true)}>RIS</button></div><p role="status">{message}</p>
  <nav className="room-controls">{guides.filter(g=>g.parts?.includes(slug)||subjects[slug]?.topics.includes(g.key)).map(g=><a key={g.id} href={g.path}>{g.title}</a>)}</nav></details>;
 }

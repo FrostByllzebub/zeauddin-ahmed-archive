@@ -2,6 +2,7 @@
 import {useEffect,useRef,useState,type FormEvent} from 'react';
 import {engage} from '../lib/engage';
 import {usePathname} from 'next/navigation';
+import {subjects} from '../lib/topics';
 import {assistantSuggestions,containsContact,isAssistantReply,type AssistantReply} from '../lib/assistant-policy';
 
 import {useHydrated} from "../hooks/use-hydrated";
@@ -28,6 +29,7 @@ export default function ArchiveAssistant(){
       const response=await fetch('/api/archive-assistant',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:text,scope}),signal:controller.signal});
       const reply=await response.json();if(!response.ok)throw Error(reply&&typeof reply==='object'&&'error' in reply&&typeof reply.error==='string'?reply.error:'এখন উত্তর পাওয়া যাচ্ছে না।');
       if(!isAssistantReply(reply))throw Error('উত্তর পাওয়া যায়নি। আর্কাইভে খুঁজুন বা আবার চেষ্টা করুন।');
+      if(!reply.sources.length)engage('noanswer');
       setTurns(old=>[...old.slice(-5),{question:text,reply}]);setQuestion('');
     }catch(e){if(!controller.signal.aborted)setError(e instanceof Error?e.message:'সংযোগ পাওয়া যায়নি। আবার চেষ্টা করুন।');else if(dialog.current?.open)setError('উত্তর আসতে দেরি হচ্ছে। আবার চেষ্টা করুন বা আর্কাইভে খুঁজুন।');}
     finally{clearTimeout(timer);setBusy(false);pending.current=null;}
@@ -36,9 +38,11 @@ export default function ArchiveAssistant(){
    e.preventDefault();
    const last=turns.at(-1)?.reply.sources[0];
    if(last&&/^(এই লেখা|এটি|এই কলাম|এটা|ওই লেখা)/.test(question.trim()))void ask(question,last.slug);
+   else if(last?.follow&&/^(আরও|আরো|অন্য বছর|আগের বছর)/.test(question.trim()))void ask(last.follow+' নিয়ে সাল অনুযায়ী লেখাগুলো দেখান');
    else void ask(question);
   }
   if(hidden)return null;
+  const topic=path?.startsWith('/articles/')?subjects[path.split('/')[2]]?.keywords[0]:null;
   return <>
     <button ref={launcher} type="button" className="assistant-launcher" disabled={!ready} aria-busy={!ready} aria-haspopup="dialog" aria-expanded={open} aria-controls={open?'archive-assistant':undefined} onClick={()=>setOpen(true)}>
       <svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="M20 11a8 8 0 0 1-8 8H5l-3 3V11a9 9 0 0 1 18 0Z"/><path d="M7 9h8M7 13h5"/></svg><span>লেখা সহায়ক</span>
@@ -49,7 +53,7 @@ export default function ArchiveAssistant(){
         <div ref={conversation} className="assistant-conversation" tabIndex={0} aria-label="কথোপকথন">
           <p id="assistant-description" className="assistant-intro">আমি প্রকাশিত লেখা খুঁজতে সাহায্য করি। AI মূল লেখা থেকে প্রাসঙ্গিক উদ্ধৃতি বেছে দেয়—লিংক থেকে পুরো প্রসঙ্গ মিলিয়ে নিন। এটি লেখকের হয়ে কথা বলে না।</p>
           {!turns.length&&<div className="assistant-welcome"><h3>কোন বিষয়ে পড়তে চান?</h3><p>বিষয়টি লিখুন, অথবা একটি প্রশ্ন বেছে নিন।</p><div className="assistant-suggestions">{path?.startsWith('/articles/')&&<button type="button" disabled={busy} onClick={()=>void ask('এই লেখার মূল বক্তব্য',path.split('/')[2])}>এই লেখার মূল বক্তব্য</button>}
-          <button type="button" disabled={busy} onClick={()=>void ask('২০১৯ থেকে ২০২৬ মূল্যস্ফীতি তুলনা করুন')}>বিভিন্ন বছরে মূল্যস্ফীতি</button>{assistantSuggestions.map(q=><button type="button" key={q} disabled={busy} onClick={()=>void ask(q)}>{q}</button>)}</div></div>}
+          <button type="button" disabled={busy} onClick={()=>void ask('২০১৯ থেকে ২০২৬ মূল্যস্ফীতি তুলনা করুন')}>বিভিন্ন বছরে মূল্যস্ফীতি</button>{topic&&<button disabled={busy} onClick={()=>void ask(topic+' নিয়ে সাল অনুযায়ী লেখাগুলো দেখান')}>{topic} নিয়ে বিভিন্ন বছরের লেখা</button>}{assistantSuggestions.map(q=><button type="button" key={q} disabled={busy} onClick={()=>void ask(q)}>{q}</button>)}</div></div>}
           {turns.map((turn,index)=><section ref={index===turns.length-1?result:undefined} className="assistant-turn" key={index} aria-label={`প্রশ্ন ${index+1}`}>
             <p className="assistant-question">{turn.question}</p>
             <div className="assistant-answer"><p className="assistant-mode">{turn.reply.mode==='ai'?'AI নির্বাচিত উদ্ধৃতি':'আর্কাইভ অনুসন্ধান'}</p><p>{turn.reply.answer}</p>

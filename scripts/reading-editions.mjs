@@ -16,7 +16,7 @@ try{
  const page=await browser.newPage();
  const works=b.slugs.map(getArticle);
  if(works.some(a=>!a||a.rightsStatus!=='full_text_permitted'||a.publicationStatus==='unpublished'))throw Error('Check rights');
- const jpg=await sharp('public/subjects/'+(b.id==='banking'?'02':'07')+'.webp').jpeg({quality:90}).toBuffer();
+ const jpg=await sharp('public'+b.cover).jpeg({quality:90}).toBuffer();
  const toc=works.map((a,i)=>'<li><a href="#c'+i+'">'+esc(a.title)+'</a></li>').join('');
  const body='<section class="cover"><small>জিয়ার দৃষ্টিতে • নির্বাচিত কলাম</small><h1>'+b.title+'</h1><p>'+author+'</p><img src="cover.jpg" alt="প্রতীকী চিত্র"/></section>'+
  '<section id="toc"><h2>সূচিপত্র</h2><p>'+b.intro+'</p><ol>'+toc+'</ol><small>প্রথম প্রকাশ ও পুনঃপ্রকাশের তথ্য প্রতিটি লেখার সঙ্গে দেওয়া হয়েছে। প্রচ্ছদটি আর্কাইভের জন্য এআই দিয়ে তৈরি।</small></section>'+

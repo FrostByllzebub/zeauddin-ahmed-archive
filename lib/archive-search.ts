@@ -48,12 +48,20 @@ export function matchingRecordIndexes(shard: SearchShard, query: string) {
   const tokens = [...new Set(searchTokens(query))];
   if (!tokens.length) return [];
   let vocabulary=publicVocabulary.get(shard);if(!vocabulary){vocabulary=Object.keys(shard.postings).sort();publicVocabulary.set(shard,vocabulary);}
-  const sets=tokens.map(token=>{
-    let low=0,high=vocabulary!.length;while(low<high){const mid=(low+high)>>>1;if(vocabulary![mid]<token)low=mid+1;else high=mid;}
-    const found=new Set<number>();for(let i=low;i<vocabulary!.length&&vocabulary![i].startsWith(token);i++)for(const id of shard.postings[vocabulary![i]])found.add(id);
-    return found;
-  }).sort((a,b)=>a.size-b.size);
-  return [...sets[0]].filter(index=>sets.every(set=>set.has(index))).sort((a,b)=>a-b);
+  // One counter per record. Only advance once per distinct query term.
+  const matched=new Uint32Array(shard.records.length);
+  for(const [step,token] of tokens.entries()){
+    let low=0,high=vocabulary.length;
+    while(low<high){const mid=(low+high)>>>1;if(vocabulary[mid]<token)low=mid+1;else high=mid;}
+    let hits=0;
+    for(let i=low;i<vocabulary.length&&vocabulary[i].startsWith(token);i++){
+      for(const id of shard.postings[vocabulary[i]])if(matched[id]===step){matched[id]++;hits++;}
+    }
+    if(!hits)return [];
+  }
+  const result:number[]=[];
+  matched.forEach((n,i)=>{if(n===tokens.length)result.push(i);});
+  return result;
 }
 
 export function filterSearchRecords(records: SearchRecord[], publication = '', year = '') {

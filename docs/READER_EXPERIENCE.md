@@ -32,3 +32,11 @@ Check output/capacity/latest.json after npm run build. The 1,000 and 1,250 row f
 ## Phase 4 · Editorial and reader tools
 The archive maintainer curates the latest-column feature, selected readings, ten timeline entries and reading editions in lib/reading-editions.json. The years mark publication. After editing included works or changing permissions, recheck distribution rights and regenerate permitted downloads with Node, Playwright Chromium and Python via `node --import ./scripts/register-typescript.mjs scripts/reading-editions.mjs`. Check the contents, links, Bengali rendering and publication details before release. The build blocks unpublished or restricted selections.
 The assistant supports quoted titles and session follow-ups. The evaluation adds 96 title lookups to the prior 64 cases. It measures retrieval and abstention. The desk groups eligible reading events after the ten-event privacy threshold. Monthly reports include local discovery health where available.
+
+## Phase 5 · Reading and recovery
+
+The maintainer owns this process. Use the normal npm build, which assembles the verified compressed reading catalog before Vinext runs. Rebuild after every source change. Content-addressed caches are disposable. The source manuscripts stay in Git. Monitor output/capacity/latest.json before release.
+
+Open /explore#books for eight books. After editing a selected work, regenerate the editions. On article pages select a quotation to annotate its paragraph. Notes are device-local and may disappear when clearing browser storage. Readers can remove individual notes. Shared keywords generate chronological paths. The comparison opens the public text in two panes. Name links use literal mentions only. No position or relationship is inferred. Audio depends on a local Bengali voice.
+
+For an independent public reading export run `node --import ./scripts/register-typescript.mjs scripts/portable-library.mjs <new-directory>`. Zip that directory, unpack into an empty directory, compare SHA-256 for every entry in manifest.json, and open index.html offline. Retain the ZIP privately. Only permitted published reading copies, covers, books and catalog data are included. Use Git for application restoration and the separate encrypted backup workflow for private data.

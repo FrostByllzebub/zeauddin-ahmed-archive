@@ -10,6 +10,7 @@ import {key,cleanURL,isByline,label} from '../lib/discovery-rules.ts';
 import {propose} from '../lib/editorial-suggestions.ts';
 import {proofHints} from '../lib/editorial-review.ts';
 const folder=process.argv[2];
+const listingsOnly=process.argv.includes('--publishers-only');
 if(!folder||!path.isAbsolute(folder)||folder.toLowerCase().startsWith(process.cwd().toLowerCase()))throw Error('Provide a private absolute path outside the checkout');
 fs.mkdirSync(folder,{recursive:true,mode:0o700});
 const sources=[
@@ -42,8 +43,17 @@ async function visit(url){
 function store(item){
  const code=id(item.url);
  const dest=path.join(folder,code);
- if(fs.existsSync(path.join(dest,'candidate.json')))return false;
+ if(fs.existsSync(path.join(dest,'candidate.json'))){
+  const file=path.join(dest,'expanded.json');
+  const previous=JSON.parse(fs.readFileSync(path.join(dest,'candidate.json')));
+  if(item.source==='Facebook'&&/See more|আরও দেখুন/.test(previous.body)&&!/See more|আরও দেখুন/.test(item.body)&&item.body.length>previous.body.length&&!fs.existsSync(file)&&!fs.existsSync(path.join(dest,'reviewed.json'))){
+   fs.writeFileSync(file,JSON.stringify({...item,...label(item.title,item.body,corpus),status:'needs_review',rightsStatus:'hold'}),{flag:'wx',mode:0o600});
+   queue.push({code,source:item.source,kind:'expanded'});return true;
+  }
+  return false;
+ }
  const result={...item,...label(item.title,item.body,corpus),hints:proofHints(item.body),status:'needs_review',rightsStatus:'hold'};
+ if(listingsOnly){queue.push({code,source:item.source,kind:result.kind});return true;}
  if(item.source!=='Facebook'&&!fs.existsSync(dest)){
   const proc=spawnSync(process.execPath,['--import','./scripts/register-typescript.mjs','scripts/intake.mjs',item.url,dest],{timeout:70000,stdio:'ignore'});
   result.capture=proc.status===0?'review-required':'capture-pending';
@@ -55,6 +65,7 @@ function store(item){
 }
 const links=[];
 try{
+ if(!listingsOnly){
  const fb={source:'Facebook',checked:0,added:0};
  try{
   await visit('https://www.facebook.com/zeauddinahmed.bitu');
@@ -80,6 +91,17 @@ try{
    const refs=post.links.map(x=>new URL(x)).map(x=>cleanURL(x.hostname==='l.facebook.com'?x.searchParams.get('u'):x.href)).filter(x=>x&&sources.some(([,home,re])=>same(home,x)&&re.test(new URL(x).pathname)));
    links.push(...refs);
    if(refs.some(x=>known.has(key(x)))||known.has(key(url)))continue;
+   if(/See more|আরও দেখুন/.test(post.text)&&new URL(url).hostname==='www.facebook.com'){
+    try{
+     await visit(url);
+     const first=messages.first();
+     const more=first.getByText(/^(See more|আরও দেখুন)$/).first();
+     if(await more.isVisible())await more.click({timeout:1800});
+     const longer=await first.innerText({timeout:1800});
+     const prefix=post.text.split(/See more|আরও দেখুন/)[0].trim().slice(0,60);
+     if(prefix.length>=20&&longer.startsWith(prefix)&&longer.length>post.text.length)post.text=longer;
+    }catch{fb.incomplete=(fb.incomplete||0)+1;}
+   }
    if(/আমার (?:লেখা|কলাম)|উপসম্পাদকীয়|চরচা|দেশকাল|দৈনিক সংবাদ/.test(post.text)||refs.length){
     const title=post.text.split('\n').map(s=>s.trim()).filter(Boolean)[1]||'';
     if(/See more|আরও দেখুন/.test(post.text)){
@@ -95,6 +117,7 @@ try{
   fb.status=fb.checked?'visible-sample':'no-visible-posts';
  }catch{fb.status='unavailable';}
  health.push(fb);
+ }
  for(const [source,home,re] of sources){
  const h={source,checked:0,added:0,failed:0,known:0};health.push(h);
  let listed=[];
@@ -102,6 +125,13 @@ try{
   await visit(home);
   listed=await page.evaluate(()=>Array.from(document.links,a=>a.href));
  }catch{h.status='unavailable';}
+ if(!listed.some(x=>{try{return re.test(new URL(x).pathname);}catch{return false;}})&&['Deshkal','BDPratidin'].includes(source)){
+  try{
+   await visit(new URL('/',home).href);
+   listed=await page.evaluate(()=>Array.from(document.links,a=>a.href));
+   if(listed.some(x=>re.test(new URL(x).pathname)))h.status='homepage-sample';
+  }catch{h.status='unavailable';}
+ }
  const urls=[...new Set([...links,...listed].map(cleanURL).filter(x=>x&&same(home,x)&&re.test(new URL(x).pathname)))].slice(0,source==='Sangbad'||source==='Chaarcha'||source==='Deshkal'?16:6);
  if(!urls.length){h.status??='no-listing';continue;}
  for(const url of urls){
@@ -133,6 +163,9 @@ for(const dir of fs.readdirSync(folder).filter(x=>/^[a-f0-9]{24}$/.test(x))){
 }
 const pending=fs.readdirSync(folder).filter(name=>/^[a-f0-9]{24}$/.test(name)&&fs.existsSync(path.join(folder,name,'candidate.json'))&&!fs.existsSync(path.join(folder,name,'reviewed.json')));
 const checkedAt=new Date().toISOString();
-fs.writeFileSync(path.join(folder,'queue.json'),JSON.stringify({checkedAt,queue,health,pending},null,2));
+fs.writeFileSync(path.join(folder,'queue.json'),JSON.stringify({checkedAt,queue,health,pending,details:pending.map(code=>{
+ const {source,title,kind,capture,matches}=JSON.parse(fs.readFileSync(path.join(folder,code,'candidate.json')));
+ return {code,source,title,kind,capture,matches:matches?.map(m=>m.slug)};
+ })},null,2));
 console.log(JSON.stringify({checkedAt,health,candidates:queue.length}));
 if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,['## Public column watch','Review required: '+queue.length,...health.map(h=>'- '+h.source+' — '+h.status+' · checked '+h.checked+' · new '+h.added),'Partial or unavailable sources require manual review. No public posting.'].join('\n')+'\n');

@@ -1,3 +1,4 @@
+import fs from "node:fs";
 import vinext from "vinext";
 import { defineConfig } from "vite";
 import hostingConfig from "./.openai/hosting.json";
@@ -56,6 +57,9 @@ export default defineConfig(async () => {
       ...(isCodexSeatbeltSandbox ? { watch: { useFsEvents: false, usePolling: true } } : {}),
     },
     plugins: [
+      {name:'reading-catalog',apply:'build',enforce:'pre',load(id:string){
+        if(id.replaceAll('\\','/').endsWith('/lib/articles.ts'))return fs.readFileSync('.sites-runtime/catalog-v1/runtime.js','utf8');
+      }},
       vinext(),
       sites({ mockAuth: !managedLinux }),
       cloudflare({

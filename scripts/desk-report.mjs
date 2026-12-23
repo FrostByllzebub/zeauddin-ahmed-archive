@@ -31,7 +31,10 @@ const jobs=runs.status===0?JSON.parse(runs.stdout).filter(x=>x.conclusion):[];
 const status=re=>{const j=jobs.find(x=>re.test(x.workflowName));return j?j.conclusion+' · '+j.createdAt+' · '+j.headSha.slice(0,7):'—';};
 const sitemap=fs.readFileSync('public/sitemap.xml','utf8');
 const queue=fs.existsSync('../discovery-private/queue.json')?read('../discovery-private/queue.json'):null;
+const projections=fs.existsSync('output/capacity/latest.json')?read('output/capacity/latest.json').cases:[];
 const report={
+ 'প্রকাশযোগ্য বই':read('lib/reading-editions.json').books.length,
+ 'সম্ভাব্য আকার (MiB)':projections.map(c=>c.count+' → '+c.estimatedPayloadMiB).join(' · ')||'—',
  'নতুন লেখার পর্যালোচনা বাকি':queue?.pending.length??'—',
  'সর্বশেষ অনুসন্ধান':queue?.checkedAt??'—',
  'উৎসের অবস্থা':queue?.health.map(h=>h.source+' '+h.status).join(' · ')??'—',
