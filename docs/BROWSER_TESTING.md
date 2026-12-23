@@ -2,6 +2,8 @@
 
 Owner: website maintainer. Scope: reader/editor interactions, responsive layout and automatically detectable accessibility regressions. Provenance verification remains postponed.
 
+The 656 browser cases run sequentially across four projects. Allow up to 18 minutes for the full suite within the 30-minute CI job. Each test still has 45 seconds and zero retries. If a suite deadline interrupts a test, inspect the trace and rerun the entire suite before treating it as passed.
+
 ## Run locally
 
 Use the locked development dependencies, Node >=22.13 and the browser versions paired with the pinned Playwright package:
