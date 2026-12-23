@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-12-23T13:13:28.649Z",
+  "release": {
+    "format": 1,
+    "fingerprint": "b72ed145a3b2b5c457867e597a7de06ed97462a5aa5fbfd66d4d1e7c0b74ba80",
+    "files": 836,
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "environment": "production",
+    "catalogRevision": "6fb74c1b80fe1108d79b5483c8f8dba3caed1850107e479c2310a92c430a73c0"
+  },
+  "checks": [
+    {
+      "slug": "2023-03-09-imf-er-rin-o-shart",
+      "status": 200,
+      "datesAndDisclaimerVerified": true
+    },
+    {
+      "slug": "2023-08-04-chapano-takay-mulyosphiti",
+      "status": 200,
+      "datesAndDisclaimerVerified": true
+    }
+  ],
+  "version": 336,
+  "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_74bc6f517fa48191b5a06b03662d88ed",
+  "deploymentId": "appgdep_6b2bc89077d08191852eb43d0628384e",
+  "sourceCommit": "22209a4d548910a763d226d452300cb7c552471d",
+  "githubCodeCommit": "83e0d33638390b5d5c0c08f03b1cb874ae8f2efd",
+  "browserVisualDatesVerified": true,
+  "initialPropagation": "Initial post-deploy HTTP probes alternated with the previous release. Both normal article paths and release identity converged and passed on the final check.",
+  "provenanceVerification": "postponed",
+  "unavailableAttachmentsFlagged": 3
+}

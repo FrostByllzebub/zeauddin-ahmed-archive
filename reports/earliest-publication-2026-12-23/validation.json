@@ -1,0 +1,38 @@
+{
+  "allOriginalCaptureHashesUnchanged": true,
+  "imfDeshkalAssets": [
+    {
+      "path": "preservation/originals/2023-03-09-imf-er-rin-o-shart/source.jpg",
+      "bytes": 1004634,
+      "sha256": "f5f5c713b58db890f802eedd3064d60b809e25c8924770cf8e7400c3b571d7a0"
+    },
+    {
+      "path": "preservation/originals/2023-03-09-imf-er-rin-o-shart/source.pdf",
+      "bytes": 1257650,
+      "sha256": "506f4009c0e2363b2cdd6b5f49c2ddd00eb46c764c3874bce4ca3a1d3429b2e7"
+    },
+    {
+      "path": "preservation/originals/2023-03-09-imf-er-rin-o-shart/visible-text.txt",
+      "bytes": 25102,
+      "sha256": "2144912aef6f864dcfcfa8193361f9e3b6ddf1548d33c30461c9ad320870ca0e"
+    }
+  ],
+  "checks": {
+    "unitTests": 159,
+    "localBrowserChecks": 16,
+    "repository": "passed",
+    "lint": "passed",
+    "build": "passed",
+    "githubCIBrowserChecks": 140,
+    "ci": "passed"
+  },
+  "provenanceVerification": "postponed",
+  "unavailableAttachmentsFlagged": 3,
+  "staging": {
+    "hostedChecks": 13,
+    "articleDateAndDisclaimerChecks": 2,
+    "rollbackRehearsed": true,
+    "completeSyntheticSubmissionRowUnchangedAcrossCandidateRollbackAndRollforward": true,
+    "r2ByteRecoveryRepeated": false
+  }
+}
