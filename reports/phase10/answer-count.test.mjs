@@ -1,3 +1,4 @@
+import {checkAnswer} from './check-answer.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {budgetFor,digest,classify,reviewed} from './answer-count.mjs';
@@ -19,4 +20,22 @@ test('Require individual reason, matching answer and evidence for a pass',()=>{
  assert.ok(reviewed(r,row,true));
  assert.equal(reviewed(r,row,false),false);
  for(const change of [{reason:' '},{digest:'old'},{id:'other'},{question:'other'},{verdict:'pending'}])assert.equal(reviewed({...r,...change},row,true),false);
+});
+
+const source={id:1,title:'শিরোনাম',date:'১ মে',publication:'সংবাদ',slug:'test',anchor:'p-1-1',excerpt:'একটি কথা। আরেকটি কথা।'};
+const catalog=new Map([['test',{title:source.title,publication:source.publication,publishedDateLabel:source.date,body:[{paragraphs:[source.excerpt]}]}]]);
+const line='শিরোনাম (১ মে)-এ লেখা আছে: “একটি কথা।” [1]';
+const verify=(answer,sources=[source])=>checkAnswer({answer,sources},catalog).support;
+test('Check every line including attribution, citation number and original wording',()=>{
+ assert.equal(verify(line),true);
+ assert.equal(verify(line+'\n\n'+line.replace('একটি','আরেকটি')),true);
+ for(const invalid of [line+' unsupported',line+'\n\nunsupported',line+'\n\n'+line,line.replace('মে','জুন'),line.replace('একটি','অন্য'),line.replace('[1]','[2]')]){
+  assert.equal(verify(invalid),false);
+ }
+});
+test('Reject ambiguous IDs, broken paragraph links and misleading source data',()=>{
+ assert.equal(verify(line,[source,source]),false);
+ for(const changes of [{anchor:'p-1-2'},{slug:'wrong'},{excerpt:'একটি কথা। ভুল।'},{publication:'ভুল'}]){
+  assert.equal(verify(line,[{...source,...changes}]),false);
+ }
 });

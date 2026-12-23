@@ -1,22 +1,26 @@
 // Corroboration for an independent reader. This never assigns editorial verdicts.
+import assert from 'node:assert/strict';
+import {checkAnswer} from './check-answer.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {articles} from '../../lib/articles.ts';
 import {inventory,digest,reviewed} from './answer-count.mjs';
 const {unique,excluded,seed,count,attempts}=inventory();
 const catalog=new Map(articles.map(a=>[a.slug,a]));
+const baseline=JSON.parse(fs.readFileSync('../phase10-live/baseline.json'));
+const keys=JSON.parse(fs.readFileSync(new URL('baseline-digests.json',import.meta.url)));
+assert.equal(baseline.length,seed.length);
+for(const [i,reply] of baseline.entries()){
+ const review=seed[i];
+ assert(reply.mode==='ai'&&reply.question===review.question&&digest(reply.answer)===keys[i].digest);
+ const {refs,support}=checkAnswer(reply,catalog);
+ assert(support&&review.reason.trim()&&['pass','needs_context','fail'].includes(review.verdict));
+ assert.deepEqual(refs.map(({id,slug,anchor,quoted,exact})=>({id,slug,anchor,quoted,exact})),review.references);
+}
 const reports=[],pending=[];
 for(const row of unique){
- const {answer,sources}=row.reply;
- const quotes=[...answer.matchAll(/“(.+?)” \[(\d+)\]/gu)];
- const refs=sources.map(s=>{
-  const a=catalog.get(s.slug),match=/^p-(\d+)-(\d+)$/.exec(s.anchor);
-  const text=match&&a?.body[Number(match[1])-1]?.paragraphs[Number(match[2])-1];
-  const cited=quotes.filter(m=>Number(m[2])===s.id);
-  const exact=!!text&&!!s.excerpt&&text.includes(s.excerpt)&&cited.every(m=>s.excerpt.includes(m[1]));
-  return {id:s.id,slug:s.slug,anchor:s.anchor,quoted:!!cited.length,exact,metadata:a?.title===s.title&&a?.publishedDateLabel===s.date&&a?.publication===s.publication};
- });
- const support=quotes.length>0&&quotes.every(q=>refs.some(r=>r.id===Number(q[2])&&r.exact))&&refs.every(r=>r.exact&&r.metadata);
+ const {answer}=row.reply;
+ const {refs,support}=checkAnswer(row.reply,catalog);
  const file=path.resolve('../phase10-live-reviewed',row.id+'.json');
  const review=fs.existsSync(file)?JSON.parse(fs.readFileSync(file)):null;
  const hash=digest(answer);
@@ -24,7 +28,7 @@ for(const row of unique){
  if(!done)pending.push(row.id);
  reports.push({id:row.id,question:row.question,digest:hash,verdict:done?review.verdict:'pending',reason:done?review.reason:'',support,references:refs});
 }
-console.log(JSON.stringify({attempts:attempts.length,excluded,uniqueIncludingSeed:count,reviewed:count-pending.length,pending,unsupported:reports.filter(r=>!r.support).map(r=>r.id)}));
+console.log(JSON.stringify({baselineVerified:baseline.length,attempts:attempts.length,excluded,uniqueIncludingSeed:count,reviewed:count-pending.length,pending,unsupported:reports.filter(r=>!r.support).map(r=>r.id)}));
 if(process.argv.includes('--detail'))console.log(JSON.stringify(reports,null,2));
 if(process.argv.includes('--export')){
  if(pending.length)throw Error('Independent review incomplete');
