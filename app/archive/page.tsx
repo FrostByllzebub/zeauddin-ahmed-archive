@@ -1,6 +1,6 @@
 "use client";
 
-import {engage} from '../../lib/engage';
+import {engage,popularTerms} from '../../lib/engage';
 import { useHydrated } from "../../hooks/use-hydrated";
 import { topicNames, topicSlugs } from "../../lib/topics";
 import { readReaderState } from "../../lib/reader-state";
@@ -154,6 +154,12 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
   useEffect(()=>{
     if(!query.trim()||!resultsReady||indexError||filteredArticles.length)return;
     const timer=setTimeout(()=>engage('empty'),1800);return()=>clearTimeout(timer);
+  },[query,resultsReady,indexError,filteredArticles.length]);
+  useEffect(()=>{
+    const key=popularTerms.find(t=>t.normalize()===query.trim().normalize());
+    if(!key||!resultsReady||indexError)return;
+    const timer=setTimeout(()=>engage(filteredArticles.length?'search':'zero',String(popularTerms.indexOf(key))),1800);
+    return()=>clearTimeout(timer);
   },[query,resultsReady,indexError,filteredArticles.length]);
   const filterKey = JSON.stringify([query, activeFilter, topic, savedOnly,from,to,picked,tags]);
   const [previousFilter, setPreviousFilter] = useState(filterKey);

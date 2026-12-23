@@ -30,6 +30,7 @@ export default function ArchiveAssistant(){
       const response=await fetch('/api/archive-assistant',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:text,scope}),signal:controller.signal});
       const reply=await response.json();if(!response.ok)throw Error(reply&&typeof reply==='object'&&'error' in reply&&typeof reply.error==='string'?reply.error:'এখন উত্তর পাওয়া যাচ্ছে না।');
       if(!isAssistantReply(reply))throw Error('উত্তর পাওয়া যায়নি। আর্কাইভে খুঁজুন বা আবার চেষ্টা করুন।');
+      engage(scope?'passage':/তুলনা|সাল অনুযায়ী|পার্থক্য/.test(text)?'compare':/সারাংশ|মূল বক্তব্য/.test(text)?'summary':'lookup');
       if(!reply.sources.length)engage(/তুলনা|সাল অনুযায়ী/.test(text)?'noComparison':scope?'noPassage':'noanswer');
       setTurns(old=>[...old.slice(-5),{question:text,reply}]);setQuestion('');
     }catch(e){if(!controller.signal.aborted)setError(e instanceof Error?e.message:'সংযোগ পাওয়া যায়নি। আবার চেষ্টা করুন।');else if(dialog.current?.open)setError('উত্তর আসতে দেরি হচ্ছে। আবার চেষ্টা করুন বা আর্কাইভে খুঁজুন।');}
@@ -40,7 +41,7 @@ export default function ArchiveAssistant(){
    const last=turns.at(-1)?.reply.sources[0];
    if(path?.startsWith('/articles/')&&/^(এই লেখায়|এই লেখাতে|এই কলামে)/.test(question.trim())){void ask(question,path.split('/')[2]);return;}
    if(last&&/^(এই লেখা|এটি|এই কলাম|এটা|ওই লেখা)/.test(question.trim()))void ask(question,last.slug);
-   else if(last?.follow&&/^(আরও|আরো|অন্য বছর|আগের বছর)/.test(question.trim()))void ask(last.follow+' নিয়ে সাল অনুযায়ী লেখাগুলো দেখান');
+   else if(last?.follow&&/^(এ বিষয়ে|এই বিষয়ে|আরও|আরো|অন্য বছর|আগের বছর)/.test(question.trim()))void ask(last.follow+' নিয়ে সাল অনুযায়ী লেখাগুলো দেখান');
    else void ask(question);
   }
   if(hidden)return null;

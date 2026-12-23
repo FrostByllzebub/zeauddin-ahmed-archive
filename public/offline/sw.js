@@ -1,4 +1,4 @@
-const name='zea-offline-v1';
+const name='zea-offline-v2';
 const files=['/offline/read','/offline/reader.js','/offline/reader.css','/offline/pen-192.png','/offline/pen-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(name).then(cache=>cache.addAll(files))));
 self.addEventListener('fetch',event=>{

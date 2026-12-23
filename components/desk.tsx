@@ -1,4 +1,5 @@
 'use client';
+import {Studio,Report} from './studio';
 import {Board,Compare} from './editorial-board';
 import {History} from './editorial-history';
 import {propose} from '../lib/editorial-suggestions';
@@ -22,10 +23,10 @@ export default function Desk(){
  <h2>সম্পাদনা ও পাঠের প্রতিবেদন</h2>
  <p>{archiveMetadata.length.toLocaleString('bn')}টি লেখা · {topicNames.length.toLocaleString('bn')}টি বিষয় · <a href="/explore#charts">সংগ্রহের পরিসংখ্যান</a></p>
  <Board/><Health/><History/><details><summary>পাঠের প্রবণতা · গত ২৮ দিন</summary><p>প্রতি দলে অন্তত ১০টি ঘটনা হলে দেখা যায়। একই ব্যক্তির একাধিক পাঠ থাকতে পারে।</p>
- {!counts.length&&<p>পর্যাপ্ত তথ্য এখনও নেই।</p>}
+ <Report counts={counts}/>{!counts.length&&<p>পর্যাপ্ত তথ্য এখনও নেই।</p>}
  {Object.entries(popular).map(([t,n])=><p key={t}>{t} · {n.toLocaleString('bn')}</p>)}
  <ol>{totals(counts).sort((a,b)=>(b.metrics.open||0)-(a.metrics.open||0)).slice(0,15).map(({slug,metrics})=><li key={slug}><a href={'/articles/'+slug}>{archiveMetadata.find(a=>a.slug===slug)?.title}</a> · {Object.entries(metrics).map(([k,n])=>labels[k]+' '+n.toLocaleString('bn')).join(' · ')}</li>)}</ol>
- <ol>{counts.map(c=><li key={[c.page,c.device,c.metric].join(':')}>{archiveMetadata.find(a=>a.slug===c.page.slice(5))?.title} · {labels[c.metric]} · {c.device} · {c.count.toLocaleString('bn')}</li>)}</ol></details>
+ <ol>{counts.map(c=><li key={[c.page,c.device,c.metric].join(':')}>{archiveMetadata.find(a=>a.slug===c.page.slice(5))?.title} · {labels[c.metric]||c.metric} · {c.device} · {c.count.toLocaleString('bn')}</li>)}</ol></details>
  <details><summary>নতুন লেখা ও সংশোধন</summary><Intake/></details></section>;
 }
 function Health(){
@@ -63,6 +64,7 @@ function Intake(){
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(record,null,2)],{type:'application/json'}));a.download='intake-review.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
  }
  return <><p>খসড়া শুধু খোলা পাতায় থাকে। বন্ধ করার আগে ফাইল রাখুন। প্রকাশের জন্য আলাদা অনুমোদন ও পরীক্ষা প্রয়োজন।</p>
+ <Studio fields={fields} restore={f=>{change(f);vote({});mark([]);update([]);put(undefined);}}/>
  <IntakePanel packet={packet} body={fields.revised||fields.original||''} rows={rows} update={update} load={(p,f)=>{put(p);change(f);vote({});mark([]);update([]);}}/>
  <button type="button" disabled={!fields.original} onClick={()=>{change({...fields,revised:propose(fields.revised||fields.original)});vote({});mark([]);}}>খসড়ায় বানান ও যতিচিহ্নের প্রস্তাব দেখুন</button>
  <label>সংশোধনের কারণ বা সম্পাদকের মন্তব্য<input value={fields.reason||''} onChange={e=>change({...fields,reason:e.target.value})}/></label><p>সিদ্ধান্তের অপেক্ষায় · {draft.filter((p,i)=>original[i]!==p&&!(i in decisions)).length}</p>

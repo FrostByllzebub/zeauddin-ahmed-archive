@@ -22,7 +22,9 @@ export default function ArticleReadingTools({ title }: ArticleReadingToolsProps)
     const initial=readReaderState();
     const body=document.querySelector<HTMLElement>(".article-body");
     const prior=shelf().history.find(x=>x.slug===slug);
-    if(window.location.hash==='#continue-reading' && body){
+    let auto=false;
+    try{auto=!location.hash&&localStorage.getItem('zea-auto')==='on'&&!!prior&&prior.progress>.04&&prior.progress<.96;}catch{}
+    if((auto||window.location.hash==='#continue-reading') && body){
       const resume=prior?.progress??(initial.last?.slug===slug?initial.last.progress:0);
       requestAnimationFrame(()=>{
         const p=prior?.paragraph?document.getElementById(prior.paragraph):null;

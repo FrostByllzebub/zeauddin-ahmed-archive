@@ -1494,5 +1494,541 @@ export const articleImages: Record<string, { width: number; height: number }> = 
   "/articles/phase6-art/75.webp": {
     "width": 612,
     "height": 408
+  },
+  "/articles/phase7-art/001.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/002.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/003.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/004.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/005.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/006.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/007.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/008.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/009.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/010.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/011.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/012.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/013.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/014.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/015.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/016.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/017.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/018.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/019.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/020.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/021.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/022.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/023.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/024.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/025.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/026.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/027.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/028.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/029.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/030.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/031.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/032.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/033.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/034.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/035.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/036.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/037.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/038.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/039.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/040.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/041.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/042.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/043.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/044.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/045.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/046.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/047.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/048.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/049.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/050.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/051.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/052.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/053.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/054.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/055.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/056.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/057.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/058.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/059.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/060.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/061.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/062.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/063.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/064.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/065.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/066.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/067.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/068.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/069.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/070.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/071.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/072.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/073.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/074.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/075.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/076.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/077.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/078.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/079.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/080.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/081.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/082.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/083.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/084.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/085.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/086.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/087.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/088.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/089.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/090.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/091.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/092.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/093.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/094.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/095.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/096.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/097.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/098.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/099.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/100.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/101.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/102.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/103.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/104.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/105.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/106.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/107.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/108.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/109.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/110.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/111.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/112.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/113.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/114.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/115.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/116.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/117.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/118.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/119.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/120.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/121.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/122.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/123.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/124.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/125.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/126.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/127.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/128.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/129.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/130.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/131.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/132.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/133.webp": {
+    "width": 612,
+    "height": 408
+  },
+  "/articles/phase7-art/134.webp": {
+    "width": 612,
+    "height": 408
   }
 };

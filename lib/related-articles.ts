@@ -16,7 +16,15 @@ export function relatedArticles(slug:string) {
  const saved=cache.get(slug);if(saved)return saved;
  const current=articles.find(a=>a.slug===slug);if(!current)return [];
  const all=articleVectors(),vector=all.get(slug)!;const topic=subjects[slug]?.topics[0];
- const ranked=articles.filter(a=>a.slug!==slug && a.publicationStatus!=='unpublished').map(article=>({article,score:(topic && subjects[article.slug]?.topics.includes(topic) ? 0.18 : 0)+[...vector].reduce((sum,[term,weight])=>sum+weight*(all.get(article.slug)!.get(term)||0),0)})).filter(a=>a.score>0).sort((a,b)=>b.score-a.score || b.article.publishedAt.localeCompare(a.article.publishedAt)).slice(0,3).map(a=>a.article);
+ const ranked=articles.filter(a=>a.slug!==slug && a.publicationStatus!=='unpublished').map(article=>({article,score:(topic && subjects[article.slug]?.topics.includes(topic) ? 0.18 : 0)+[...vector].reduce((sum,[term,weight])=>sum+weight*(all.get(article.slug)!.get(term)||0),0)})).filter(a=>a.score>0).sort((a,b)=>b.score-a.score || b.article.publishedAt.localeCompare(a.article.publishedAt)).map(a=>a.article);
+ const cross=ranked.find(a=>a.publishedAt.slice(0,4)!==current.publishedAt.slice(0,4)&&sharedTerms(slug,a.slug).length);
+ if(cross&&!ranked.slice(0,3).includes(cross)) ranked.splice(2,0,cross);
+ ranked.splice(3);
  for(const candidate of startingSlugs){if(ranked.length===3)break;const article=articles.find(a=>a.slug===candidate);if(article && candidate!==slug && !ranked.includes(article))ranked.push(article);}
  cache.set(slug,ranked);return ranked;
+}
+
+export function sharedTerms(from:string,to:string){
+ const all=articleVectors(),other=all.get(to);
+ return [...(all.get(from)??[])].filter(([t])=>other?.has(t)).sort(([a,av],[b,bv])=>bv*(other?.get(b)||0)-av*(other?.get(a)||0)).slice(0,2).map(([t])=>t);
 }

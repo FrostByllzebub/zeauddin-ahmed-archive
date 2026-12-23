@@ -41,9 +41,9 @@ export function scopedEvidence(slug:string,question=''){
 }
 export function comparison(question:string){
  const q=normalizeSearchText(question);
- if(!/সাল অনুযায়ী|প্রকাশের ক্রমে|তুলনা|বিভিন্ন সময়|পরিবর্তিত|পরিবর্তন হয়েছে/.test(q))return null;
+ if(!/সাল অনুযায়ী|প্রকাশের ক্রমে|পার্থক্য|তুলনা|বিভিন্ন সময়|পরিবর্তিত|পরিবর্তন হয়েছে/.test(q))return null;
  const years=(q.match(/\b(?:19|20)\d{2}\b/g)||[]).map(Number);
- const subject=q.replace(/\b(?:19|20)\d{2}\b/g,' ').replace(/(?:সাল অনুযায়ী|প্রকাশের ক্রমে|দেখান|থেকে|সালের|মধ্যে|বিভিন্ন সময়ে|লেখকের|বক্তব্য|কীভাবে|পরিবর্তিত|পরিবর্তন হয়েছে|হয়েছে|তুলনা|করুন|সময় ধরে|নিয়ে|লেখাগুলো|করুন)/g,' ').trim();
+ const subject=q.replace(/\b(?:19|20)\d{2}\b/g,' ').replace(/(?:সাল অনুযায়ী|প্রকাশের ক্রমে|পার্থক্য|সালে |মতামতের|বক্তব্যের|দেখান|থেকে|সালের|মধ্যে|বিভিন্ন সময়ে|লেখকের|বক্তব্য|কীভাবে|পরিবর্তিত|পরিবর্তন হয়েছে|হয়েছে|তুলনা|করুন|সময় ধরে|নিয়ে|লেখাগুলো|করুন)/g,' ').trim();
  return {subject,start:years.length?Math.min(...years):0,end:years.length?Math.max(...years):9999};
 }
 export function selectYears<T extends {id:number}>(ranked:T[],works:ArchiveArticle[],range:{start:number;end:number}){

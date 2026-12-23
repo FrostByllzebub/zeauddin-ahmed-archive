@@ -2,12 +2,23 @@
 import {useEffect,useState} from 'react';
 import {readReaderState,writeReaderState,type ReaderState} from '../lib/reader-state';
 export default function ReaderPreferences({controls=true}:{controls?:boolean}){
+ const [gap,spacing]=useState('1'),[auto,resume]=useState(false);
+ function option(key:string,value:string){
+  if(key==='gap'){spacing(value);document.documentElement.style.setProperty('--seven-gap',value+'em');}
+  else resume(value==='on');
+  try{localStorage.setItem('zea-'+key,value);}catch{}
+ }
  const [state,set]=useState<ReaderState>();
  useEffect(()=>{
   const update=()=>{const s=readReaderState();set(s);const root=document.documentElement;
    root.dataset.readerTheme=s.theme;root.style.setProperty('--reader-size',s.size+'px');
    root.style.setProperty('--reading-leading',String(s.spacing||1.85));
-   root.style.setProperty('--reading-width',String(s.width||760)+'px');};
+   root.style.setProperty('--reading-width',String(s.width||760)+'px');
+  try{
+   const value=localStorage.getItem('zea-gap');
+   if(value&&['0.65','1','1.6'].includes(value)){spacing(value);document.documentElement.style.setProperty('--seven-gap',value+'em');}
+   resume(localStorage.getItem('zea-auto')==='on');
+  }catch{} };
   update();window.addEventListener('reader-change',update);window.addEventListener('storage',update);
   return()=>{window.removeEventListener('reader-change',update);window.removeEventListener('storage',update);};
  },[]);
@@ -19,5 +30,8 @@ export default function ReaderPreferences({controls=true}:{controls?:boolean}){
  <label>লেখার প্রস্থ <select value={state.width||760} onChange={e=>change({width:Number(e.target.value)})}><option value="540">সরু</option><option value="650">মাঝারি</option><option value="760">প্রশস্ত</option></select></label>
  <button type="button" aria-pressed={state.theme==='night'} onClick={()=>change({theme:state.theme==='night'?'paper':'night'})}>রাতের রং</button>
  <button type="button" aria-pressed={state.theme==='sepia'} onClick={()=>change({theme:state.theme==='sepia'?'paper':'sepia'})}>সেপিয়া</button>
+ <label>অনুচ্ছেদের ফাঁক<select value={gap} onChange={e=>option('gap',e.target.value)}><option value="0.65">কম</option><option value="1">স্বাভাবিক</option><option value="1.6">বেশি</option></select></label>
+ <label><input type="checkbox" checked={auto} onChange={e=>option('auto',e.target.checked?'on':'off')}/> আবার খুললে আগের জায়গা থেকে পড়ুন</label>
+ <button type="button" onClick={()=>window.print()}>প্রিন্ট করুন</button>
  <p>এই ব্রাউজারেই আপনার পছন্দ ও সংরক্ষিত লেখার তালিকা থাকে।</p></div></details>;
 }

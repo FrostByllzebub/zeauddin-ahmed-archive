@@ -23,13 +23,21 @@ function Chart({label,values,param}:{label:string;values:[string,number][];param
  return <div><h3>{label}</h3>{values.map(([name,count])=><a className="chart-row" key={name} href={'/archive?'+new URLSearchParams({[param]:name})}><span>{param==='year'?Number(name).toLocaleString('bn',{useGrouping:false}):name}</span><span>{bn(count)}</span><i style={{width:count/peak*100+'%'}}/></a>)}</div>;
 }
 export default function Explore(){
+ const [topic,pick]=useState('');
  const [today,setToday]=useState(''),[year,select]=useState<string>(years[0]),[id,choose]=useState('');
  useEffect(()=>{
- const sync=()=>{const p=new URLSearchParams(location.search);choose(p.get('collection')||'');if(years.includes(p.get('year')||''))select(p.get('year')!);};
+ const sync=()=>{const p=new URLSearchParams(location.search);pick(p.get('topic')||'');choose(p.get('collection')||'');if(years.includes(p.get('year')||''))select(p.get('year')!);};
  sync();window.addEventListener('popstate',sync);
  const clock=setTimeout(()=>setToday(new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Dhaka'}).format(new Date())),0);
  return()=>{clearTimeout(clock);window.removeEventListener('popstate',sync);};
  },[]);
+ if(topicNames.includes(topic)){
+  const items=works.filter(w=>topicSlugs(topic).includes(w.slug)).sort((a,b)=>a.publishedAt.localeCompare(b.publishedAt));
+  return <section className="topic-seven"><a href="/explore">সব বিষয়</a><h2>{topic}</h2>
+  <a href={'/archive?topic='+encodeURIComponent(topic)}>এই বিষয়ে খুঁজুন · {bn(items.length)}টি লেখা</a>
+  {years.slice().reverse().map(y=>{const list=items.filter(w=>w.publishedAt.startsWith(y));return list.length?<details key={y}><summary>{Number(y).toLocaleString('bn',{useGrouping:false})} · {bn(list.length)}টি লেখা</summary><Rows items={list}/></details>:null;})}
+  </section>;
+ }
  const selected=collections.find(c=>c.id===id);
  if(selected)return <section className="collection-intro"><a href="/explore">← সব সংকলন</a>
  <h2>{selected.title}</h2><p>{selected.intro}</p><p>{bn(selected.slugs.length)}টি লেখা · প্রস্তাবিত পাঠক্রম</p>
@@ -42,6 +50,8 @@ export default function Explore(){
  const byTopic=topicNames.map(t=>works.filter(w=>topicSlugs(t).includes(w.slug)));
  const pair=byTopic[(Number(today.slice(-2))||0)%topicNames.length].filter(w=>exactPublicationDate(w));
  return <>
+ <section className="topic-seven"><h2>বছর ধরে পড়ুন</h2><div>{topicNames.map(t=><a key={t} href={'/explore?topic='+encodeURIComponent(t)}>{t}</a>)}</div>
+ <button type="button" disabled={!today} onClick={()=>{const link=document.createElement('a');link.href='/articles/'+works[Math.floor(Math.random()*works.length)].slug;link.click();}}>যেকোনো একটি লেখা পড়ুন</button></section>
  <nav className="room-controls"><a href="#collections">সংকলন</a><a href="#guides">বিষয় ও ধারাবাহিক</a><a href="#past">ফিরে দেখা</a><a href="#timeline">সময়রেখা</a><a href="#books">বই</a><a href="/bibliography">লেখার তালিকা</a><a href="#charts">পরিসংখ্যান</a><a href={"/statistics"}>বিস্তারিত পরিসংখ্যান ↗</a></nav><section id="books" className="book-list"><h2>বাছাই করা কলামের বই</h2><p>অনলাইনে পড়ুন অথবা পিডিএফ ও ইপাব সংস্করণ নামিয়ে রাখুন।</p><ol>{library.books.map(b=><li key={b.id}><a href={'/books/'+b.id}>{b.title} ↗</a></li>)}</ol></section>
  <section id="collections"><h2>বিষয়ভিত্তিক সংকলন</h2>
  <div className="room-grid">{collections.map((c,i)=><a className="room-card" key={c.id} href={'/explore?collection='+c.id}>

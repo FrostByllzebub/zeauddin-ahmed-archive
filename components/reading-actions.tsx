@@ -59,6 +59,7 @@ export default function ReadingActions({title,citation,slug}:{title:string;citat
  </details></div>
  <Notebook key={slug} slug={slug} quote={quote} anchor={anchor} close={()=>setQuote('')}><div className="room-controls">
  <button onClick={()=>copy('“'+quote+'” — '+citation+' '+url+anchor)}>উদ্ধৃতি কপি</button>
+ <button onClick={()=>copy(url+anchor+':~:text='+encodeURIComponent(quote).replaceAll('-','%2D'))}>উদ্ধৃতির লিংক</button>
  <button onClick={()=>copy(url+anchor)}>অনুচ্ছেদের লিংক</button>
  <button onClick={card}>কার্ড ডাউনলোড</button><button onClick={()=>setQuote('')}>বন্ধ</button>
  </div></Notebook>

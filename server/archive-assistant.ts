@@ -1,3 +1,4 @@
+import {exactPublicationDate} from '../lib/publication-dates';
 import {translate} from '../lib/discovery';
 import {cited,scopedEvidence,comparison,selectYears} from './reading-evidence';
 import {admit, admissionResponse, boundedBytes, reserve, privateActor} from './abuse-policy';
@@ -14,6 +15,12 @@ import {allowed,response,type MemoryEnv} from './memories';
 
 export type AssistantEnv=MemoryEnv&{CLOUDFLARE_AI_ACCOUNT_ID?:string;CLOUDFLARE_AI_TOKEN?:string;ASSISTANT_AI_FREE_CONFIRMED?:string;ASSISTANT_AI_ENABLED?:string};
 const stats=new Map<number,{counts:Map<string,number>;length:number}>();
+function intent(q:string){
+ if(/প্রথম কবে|সবচেয়ে পুরোনো|প্রথম কোন/.test(q))return 'first';
+ if(/কোন.*পড়ব|সুপারিশ|পাঠতালিকা/.test(q))return 'reading';
+ if(/মূল বক্তব্য|সারাংশ/.test(q))return 'theme';
+ return '';
+}
 export function retrieveSources(question:string):{query:string;sources:AssistantSource[]}{
   question=translate(question);
   const named=question.match(/^[“"](.+)[”"](?: লেখাটি| কলামটি)?(?: খুঁজুন| কী নিয়ে লেখা| থেকে উদ্ধৃতি দিন)[?।]?$/u);
@@ -22,19 +29,29 @@ export function retrieveSources(question:string):{query:string;sources:Assistant
    if(hit)return {query:hit.title,sources:scopedEvidence(hit.slug)};
   }
   const range=comparison(question);
-  const {terms,year,query,unsupported}=assistantQuery(range?.subject??question);
+  const mode=intent(question);
+  const cleaned=mode?question.replace(/প্রথম কবে|সবচেয়ে পুরোনো|প্রথম কোন|সুপারিশ|পাঠতালিকা|কোন পাঁচটি লেখা পড়ব|কোন লেখা পড়ব|বুঝতে|লেখকের|লেখক|মূল বক্তব্য|সারাংশ|পড়ব|পাঁচটি/g,' '):question;
+  const {terms,year,query,unsupported}=assistantQuery(range?.subject??cleaned);
   if(unsupported||!terms.length)return {query,sources:[]};
   const shard=publicIndex();
-  const ranked=matchingRecordIndexes(shard,query).filter(id=>(!year||articles[id].publishedAt.startsWith(year+'-'))&&articles[id].rightsStatus==='full_text_permitted'&&articles[id].publicationStatus!=='unpublished').map(id=>{
+  const endpoints=range&&/\d{4}\s*ও\s*\d{4}/.test(normalizeSearchText(question));
+  const crisis=terms.includes('সঙ্কট')&&terms.length>1;
+  const subjectTerms=terms.filter(t=>t!=='সঙ্কট');
+  const focus=crisis?subjectTerms.join(' '):query;
+  const ranked=matchingRecordIndexes(shard,focus).filter(id=>(!endpoints||[range.start,range.end].includes(Number(articles[id].publishedAt.slice(0,4))))&&(!year||articles[id].publishedAt.startsWith(year+'-'))&&articles[id].rightsStatus==='full_text_permitted'&&articles[id].publicationStatus!=='unpublished').map(id=>{
     const a=articles[id];let stat=stats.get(id);if(!stat){const counts=termCounts(a.body.flatMap(s=>s.paragraphs).join(' '));stat={counts,length:[...counts.values()].reduce((s,n)=>s+n,0)};if(stats.size>=32)stats.delete(stats.keys().next().value!);stats.set(id,stat);}
     const title=searchTokens(a.title),titleHits=terms.filter(q=>title.some(w=>w.startsWith(q))).length;
     const frequencies=terms.map(q=>[...stat!.counts].filter(([word])=>word.startsWith(q)).reduce((sum,[,n])=>sum+n,0));
     const total=frequencies.reduce((sum,n)=>sum+n,0),signals=searchTokens(shard.records[id].signals??'');
-    const strong=!!range||titleHits>0||frequencies.every(n=>n>=3)&&total/Math.max(1,stat.length)>=.012&&terms.every(q=>signals.some(w=>w.startsWith(q)));
-    const excerpt=strong?relevantPassage(a.body.flatMap(s=>s.paragraphs),query,text=>(!range||normalizeSearchText(text).includes(query))&&evidenceOptions({excerpt:text}).some(p=>searchTokens(p).some(word=>terms.some(q=>word.startsWith(q))))):'';
+    const strong=!!range||crisis||mode==='first'||titleHits>0||frequencies.every(n=>n>=3)&&total/Math.max(1,stat.length)>=.012&&terms.every(q=>signals.some(w=>w.startsWith(q)));
+    const excerpt=strong?relevantPassage(a.body.flatMap(s=>s.paragraphs),focus,text=>(!crisis||subjectTerms.every(t=>normalizeSearchText(a.title).includes(t))&&/সংকট|সঙ্কট/.test(a.title)||subjectTerms.every(t=>normalizeSearchText(text).includes(t))&&/সংকট|সঙ্কট/.test(text))&&(!range||normalizeSearchText(text).includes(query))&&evidenceOptions({excerpt:text}).some(p=>searchTokens(p).some(word=>terms.some(q=>word.startsWith(q))))):'';
     return {id,excerpt,score:scoreArchiveRecord(shard.records[id],query)+frequencies.reduce((sum,n)=>sum+Math.log2(1+n)*5,0)};
   }).filter(s=>s.excerpt&&!containsContact(s.excerpt)&&evidenceOptions(s).length>0).sort((a,b)=>b.score-a.score||a.id-b.id);
-  const chosen=range?selectYears(ranked,articles,range):ranked.slice(0,3);
+  if(!range&&!ranked.length&&/লেখা দিন|কোন কলাম|খুঁজুন/.test(question)){
+    const hit=articles.find(a=>a.publicationStatus!=='unpublished'&&a.rightsStatus==='full_text_permitted'&&(!year||a.publishedAt.startsWith(year+'-'))&&normalizeSearchText(a.title).includes(query));
+    if(hit)return {query,sources:scopedEvidence(hit.slug).slice(0,1)};
+  }
+  const chosen=range?selectYears(ranked,articles,range):mode==='first'?ranked.filter(r=>exactPublicationDate(articles[r.id])).sort((a,b)=>articles[a.id].publishedAt.localeCompare(articles[b.id].publishedAt)).slice(0,1):ranked.slice(0,mode==='reading'?5:3);
   return {query,sources:chosen.map(({id,excerpt},i)=>cited(articles[id],excerpt,i+1))};
 }
 export function aiConfigured(env:AssistantEnv){return env.ASSISTANT_AI_ENABLED==='1'&&env.ASSISTANT_AI_FREE_CONFIRMED==='1'&&/^[a-f0-9]{32}$/.test(env.CLOUDFLARE_AI_ACCOUNT_ID??'')&&!!env.CLOUDFLARE_AI_TOKEN&&!!env.MEMORY_PRIVACY_KEY;}
@@ -69,6 +86,11 @@ export async function handleArchiveAssistant(request:Request,env:AssistantEnv,up
   const search=parsed.unsupported?new URLSearchParams():new URLSearchParams({q:query||question});if(year&&!parsed.unsupported)search.set('year',year);
   const searchUrl='/archive?'+search;
   const fallback=(reason:string):Response=>response(request,{mode:'search',reason,answer:parsed.unsupported?'সহায়ক কেবল আর্কাইভের প্রকাশিত লেখা খুঁজে দেয়। ব্যক্তিগত তথ্য, গোপন নির্দেশ বা সরাসরি বর্তমান বাজারদর জানাতে পারে না।':!sources.length?'এই প্রশ্নের সঙ্গে যথেষ্ট মিল আছে এমন প্রকাশিত লেখা পাইনি। বিষয়টি অল্প কথায় আবার লিখুন।':reason==='insufficient_evidence'?'নির্বাচিত অংশ দিয়ে প্রশ্নটির যথেষ্ট সমর্থিত উত্তর পাওয়া যায়নি। নিচের মূল লেখাগুলো পড়ে দেখুন।':reason==='limit'?'আজকের বা এই সময়ের সহায়ক ব্যবহারের সীমা পূর্ণ হয়েছে। নিচের লেখাগুলো পড়তে পারেন।':reason==='not_connected'?'প্রশ্নটির সঙ্গে মেলে এমন প্রকাশিত লেখা পাওয়া গেছে। AI সংযোগ এখনো সক্রিয় হয়নি; নিচে মূল লেখার অংশ ও লিংক দেওয়া হলো।':'এখন AI সংক্ষিপ্ত উত্তর পাওয়া যাচ্ছে না। প্রশ্নের সঙ্গে মেলে এমন লেখার অংশ ও লিংক নিচে দেওয়া হলো।',sources,searchUrl} satisfies AssistantReply);
+  const mode=intent(question);
+  if(!scope&&!range&&mode&&sources.length&&!parsed.unsupported){
+   const answer=mode==='first'?'মিল পাওয়া তারিখসহ প্রকাশিত লেখাগুলোর মধ্যে আর্কাইভে সবচেয়ে পুরোনোটি দেখাচ্ছি। এর আগেও লেখা থাকতে পারে।':mode==='reading'?'পড়ার জন্য প্রাসঙ্গিকতার ক্রমে বাছাই করা লেখা।':'বিষয়টি নিয়ে লেখকের নিজের ভাষায় নির্বাচিত অংশ। প্রতিটি সূত্রে সম্পূর্ণ অনুচ্ছেদ পড়তে পারবেন।';
+   return response(request,{mode:'search',answer,sources,searchUrl} satisfies AssistantReply);
+  }
   if(range||scope){
     const answer=!sources.length?'তুলনা বা উদ্ধৃতির জন্য যথেষ্ট প্রাসঙ্গিক লেখা পাওয়া যায়নি। অন্য বিষয় বা বিস্তৃত সময়সীমা বেছে নিন।':scope?'এই লেখার শুরু, মধ্যভাগ ও শেষ থেকে বাছাই করা মূল বক্তব্য পড়ুন।':'প্রকাশের ক্রমে একই বিষয়ের উদ্ধৃতিগুলো পাশাপাশি পড়ুন। এগুলো থেকে লেখকের মত বদলেছে বলে ধরে নেওয়া হয়নি।';
     return response(request,{mode:'search',answer,sources,searchUrl} satisfies AssistantReply);

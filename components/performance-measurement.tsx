@@ -1,7 +1,9 @@
 "use client";
+import {engage} from '../lib/engage';
 import { useEffect } from 'react';
 export default function PerformanceMeasurement() {
  useEffect(()=>{
+  if(document.querySelector('meta[name="robots"][content*="noindex"]')&&document.title.includes('404'))engage('broken');
   const path=window.location.pathname;const page=path==='/'?'home':path==='/archive'?'archive':path.startsWith('/articles/')?'article':null;
   if(!page || navigator.doNotTrack==='1' || (navigator as Navigator & {globalPrivacyControl?:boolean}).globalPrivacyControl)return;
   let active=true;const reported=new Set<string>();

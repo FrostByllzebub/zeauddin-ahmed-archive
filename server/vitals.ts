@@ -7,7 +7,10 @@ export async function handleVitals(request:Request,env:MemoryEnv) {
   if(!isEditor(request,env))return response(request,{error:'Forbidden'},403);
   const rows=await env.DB.prepare("SELECT page,device,metric,bucket,SUM(count) AS count FROM performance_counts WHERE page NOT LIKE 'read/%' AND day>=? GROUP BY page,device,metric,bucket").bind(new Date(Date.now()-28*86400000).toISOString().slice(0,10)).all<{page:string;device:string;metric:keyof typeof metricSteps;bucket:number;count:number}>();
   const groups=new Map<string,typeof rows.results>();for(const row of rows.results){const key=[row.page,row.device,row.metric].join(':');groups.set(key,[...(groups.get(key)||[]),row]);}
-  const engagement=await env.DB.prepare("SELECT page,device,metric,SUM(count) AS count FROM performance_counts WHERE page LIKE 'read/%' AND day>=? GROUP BY page,device,metric HAVING SUM(count)>=10 ORDER BY count DESC").bind(new Date(Date.now()-27*86400000).toISOString().slice(0,10)).all();
+  const month=new URL(request.url).searchParams.get('period')==='month',now=new Date();
+  const start=month?Date.UTC(now.getUTCFullYear(),now.getUTCMonth()-1,1):Date.now()-27*86400000;
+  const end=month?Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),1):Date.now()+86400000;
+  const engagement=await env.DB.prepare("SELECT page,device,metric,SUM(count) AS count FROM performance_counts WHERE page LIKE 'read/%' AND day>=? AND day<? GROUP BY page,device,metric HAVING SUM(count)>=10 ORDER BY count DESC").bind(new Date(start).toISOString().slice(0,10),new Date(end).toISOString().slice(0,10)).all();
   return response(request,{engagement:engagement.results,periodDays:28,minimumSamples:20,method:'histogram upper bound at the 75th percentile',reports:[...groups].map(([group,values])=>({group,...percentile75(values,metricSteps[values[0].metric])}))});
  }
  if(request.method!=='POST')return response(request,{error:'Method not allowed'},405);
