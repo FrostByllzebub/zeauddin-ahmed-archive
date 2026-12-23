@@ -9,6 +9,7 @@ for(const book of books)test('shelf links and cover '+book.id,async({page})=>{
  await expect(card.locator('img')).toHaveAttribute('src',book.cover);
  await expect(card.locator('a[download]')).toHaveCount(2);
  await expect(card.locator('a[download]').first()).toContainText('মেগাবাইট');
+ for(const link of await card.locator('a[download]').all())await expect(link).toHaveAccessibleName((await link.innerText())+' · '+book.title);
  await noOverflow(page);
 });
 for(const item of archiveMetadata.filter((_,i)=>i%31===0))test('easy reading '+item.slug,async({page})=>{
