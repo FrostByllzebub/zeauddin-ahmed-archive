@@ -34,5 +34,18 @@ console.log(JSON.stringify({baselineVerified:baseline.length,attempts:attempts.l
 if(process.argv.includes('--detail'))console.log(JSON.stringify(reports,null,2));
 if(process.argv.includes('--export')){
  if(pending.length)throw Error('Independent review incomplete');
- fs.writeFileSync('reports/phase10/live-progress.json',JSON.stringify({target:150,reviewed:seed.length+reports.length,initialReport:'ai-review.json',excluded,reports},null,2)+'\n');
+ const reviewedRows=[...seed,...reports];
+ const tally=verdict=>reviewedRows.filter(r=>r.verdict===verdict).length;
+ const summary={
+  attempts:baseline.length+attempts.length,
+  remaining:150-reviewedRows.length,
+  passed:tally('pass'),
+  needsContext:tally('needs_context'),
+  failed:tally('fail'),
+  supported:seed.length+reports.filter(r=>r.support).length,
+  searchFallbacks:attempts.filter(a=>a.reply?.mode==='search').length
+ };
+ assert.equal(summary.attempts,reviewedRows.length+excluded.length);
+ assert.equal(summary.passed+summary.needsContext+summary.failed,reviewedRows.length);
+ fs.writeFileSync('reports/phase10/live-progress.json',JSON.stringify({target:150,reviewed:reviewedRows.length,summary,initialReport:'ai-review.json',excluded,reports},null,2)+'\n');
 }

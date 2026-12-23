@@ -18,7 +18,7 @@ Editorial queue open. The first ten questions are in questions.md. No changes to
 
 ## Live review follow-up
 
-Six unique responses reviewed including the four before release. Four passed and two needed clearer attribution. Two search fallbacks excluded. The second attribution issue appears in eight-129. The editorial reviewer owns the remaining 144 assessments.
+The [review ledger](live-progress.json) tracks independent verdicts and citation support separately. The maintainer owns the remaining reviews. At ten responses all citations matched, six answers passed and four needed context. Two search fallbacks were excluded. The review found two unclear references, a claim without the author's immediately following expression of doubt (eight-340), and an incident selected in place of a definition (seven-238). Check the surrounding sentences for these risks even when the quotation and attribution match exactly.
 
 From the original checkout, run `node reports/phase10/sample-live.mjs --dry-run` for the remaining budget. The scheduled sampler counts all attempts toward rolling limits of four per hour and sixteen per day. Local samples (including the first four in `../phase10-live/baseline.json`) and individual working assessments stay outside Git. The checker compares each full answer line, including displayed title, date, quotation and citation number, against its source. A missing or changed baseline stops verification. Run `node --import ./scripts/register-typescript.mjs reports/phase10/check-live.mjs --detail` to check citations and identify pending decisions. Review against the paragraph and its surrounding text before recording a verdict. Use --export to refresh the public report after review.
 
