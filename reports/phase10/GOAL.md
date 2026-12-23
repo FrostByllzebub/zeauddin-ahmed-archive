@@ -7,3 +7,11 @@ Archive maintainer · baseline v345. Postpone historical provenance work. Keep a
 - Cover inventory has 507 unique paths. 132 title-based descriptions require individual visual review before any replacements. The pilot remains separate. No mass change approved.
 - Easy reading persists locally. Bookshelf byte counts are covered by tests. Cover review, intake, calendar, moderation, reports and recovery have direct links in the existing editorial area. SEO and internal link checks run on prerendered output. No external search console claim.
 - 1,024 retrieval queries plus 1,518 paragraph checks. The independent live model audit has a separate 150-answer target. See ai-review.json for the first four. Standalone context filtering tightened following review. Continue via sample-live.mjs from the repository root with the same client, maximum four attempts per batch and sixteen per rolling day. Stop on limits. No quota changes.
+
+## Production v346 · 23 December 2026
+
+Released dc6502e after GitHub run 51427462851 passed lint, locked dependency checks, 410 unit and 656 browser tests. A scoped mobile Axe run caught a missing size in accessible download names. The corrected reader and shelf passed the 320-pixel checks. Browser emulation only. Rehearsed protected staging v27 to v25 and back, verifying both identities, schema and restored routes. All 22 production checks passed. Verified 507 article routes and images, annual and book downloads, both spelling changes, reader controls and SEO. 19,585 rendered links had zero broken paths and no orphan articles. Current size 85.2 MiB. Forecast at 1,250 entries 171.83 MiB.
+
+Private backup and recovery 51426854142 succeeded. The independent public ZIP extraction verified 1,584 files. ZIP SHA-256 E64C5BEE422A423DF5693D4808ABD9D19E2964D49144E9DD2294A60A68A292BB. This public copy excludes the unpublished manuscript.
+
+Editorial queue open. The first ten questions are in questions.md. No changes to existing publication history, the three unavailable attachment flags or gallery status. Four live AI responses reviewed before release. All eight quotations matched. Three passed and one needed clearer context. Remaining 146 reviews scheduled on the owner device under the existing limits. Record future results separately. No conclusion about 150 answers until the live sample is complete.
