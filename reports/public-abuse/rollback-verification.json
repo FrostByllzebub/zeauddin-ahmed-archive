@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "observations": [
+    {
+      "checkedAt": "2026-12-23T05:07:36.064Z",
+      "environment": "staging",
+      "fingerprint": "a344dcec718507824c2e5e17d90078f6404928b8e88d50a876f115667008704c",
+      "rows": 1,
+      "status": "withdrawn",
+      "objects": [
+        {
+          "bytes": 36,
+          "sha256": "350ad552e3b50080ba5dbc63e7a0486e44d242eb10db4b86ad53d75b4f3432c3"
+        }
+      ],
+      "publicMemories": 0,
+      "syntheticOnly": true
+    },
+    {
+      "checkedAt": "2026-12-23T05:08:28.249Z",
+      "environment": "staging",
+      "fingerprint": "6ca7267e01f9dc7111fcd969c8fb8f458bc162c4f3f5fc4c11c307d0c2d50aaa",
+      "rows": 1,
+      "status": "withdrawn",
+      "objects": [
+        {
+          "bytes": 36,
+          "sha256": "350ad552e3b50080ba5dbc63e7a0486e44d242eb10db4b86ad53d75b4f3432c3"
+        }
+      ],
+      "publicMemories": 0,
+      "syntheticOnly": true
+    },
+    {
+      "checkedAt": "2026-12-23T05:09:17.989Z",
+      "environment": "staging",
+      "fingerprint": "a344dcec718507824c2e5e17d90078f6404928b8e88d50a876f115667008704c",
+      "rows": 1,
+      "status": "withdrawn",
+      "objects": [
+        {
+          "bytes": 36,
+          "sha256": "350ad552e3b50080ba5dbc63e7a0486e44d242eb10db4b86ad53d75b4f3432c3"
+        }
+      ],
+      "publicMemories": 0,
+      "syntheticOnly": true
+    }
+  ],
+  "scope": "Actual staging v5 to saved v4 to v5; no database restore, object deletion or new submission."
+}

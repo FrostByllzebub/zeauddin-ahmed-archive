@@ -1,0 +1,69 @@
+{
+  "format": 1,
+  "status": "complete",
+  "date": "2026-12-23",
+  "provenanceVerification": "postponed",
+  "production": {
+    "version": 327,
+    "id": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_b7e523498cb48191989e73b22f8633de",
+    "source": "29694485d50de5b3a3b4fdb256a3e6116e4925a5",
+    "archiveHash": "sha256:f5ca22d8de89f4e1dd6eed295633785686d131f060e194f6b8f2ee5180f373c4",
+    "deployment": "appgdep_6b2b58117d6c8191bb6a9e7ddeb794f2",
+    "status": "succeeded",
+    "environmentRevision": 3,
+    "previousRetainedVersion": 326
+  },
+  "staging": {
+    "version": 5,
+    "id": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_ab919e438bec81919566f009dc44e857",
+    "source": "c1f0aa382a9e36613c49212599e5f4d0f8d474d0",
+    "archiveHash": "sha256:9c56572779e54c7ff25f1998d4feae1ec9ff42d06b46ea2d10f9d37d4b7e8335",
+    "audience": {
+      "mode": "custom",
+      "users": [
+        {
+          "role": "owner",
+          "pending": false
+        }
+      ],
+      "groups": 0,
+      "editors": 0
+    },
+    "environmentRevision": 2,
+    "independentStorage": true,
+    "syntheticOnly": true,
+    "exportTokenRotated": true,
+    "receiptPrivacyKeyPreserved": true,
+    "rateLimitTestWindowsRetained": true
+  },
+  "githubRuntimeCommit": "7fc55423e8f580d33f143e725bc3ec63a30849be",
+  "ciRun": 51252666599,
+  "monitorRun": 51254013044,
+  "tests": 153,
+  "browserJourneys": 116,
+  "hostedReleaseChecks": 13,
+  "hostedAbuseChecks": 10,
+  "sourceFingerprint": "a344dcec718507824c2e5e17d90078f6404928b8e88d50a876f115667008704c",
+  "payloadFingerprint": "0dbe06a3645aae0c6472160a647318202d1cf92bd3a926a7cd710d4ad3a04610",
+  "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+  "schemaChanged": false,
+  "productionDataSafety": {
+    "existingRecords": 1,
+    "currentRecords": 1,
+    "existingRowsUnchanged": true,
+    "noStagingFixture": true,
+    "truncated": false
+  },
+  "abuseMonitoring": {
+    "checked": true,
+    "eventsReturned": 91,
+    "limitedMilestoneObserved": true,
+    "scope": "Private staging native Worker logs; no raw events retained in public reports."
+  },
+  "rollback": {
+    "rehearsed": true,
+    "scope": "Real staging saved v5 to v4 to v5; one withdrawn synthetic row and identical 36-byte photo preserved. No production rollback or database restore."
+  },
+  "limits": "See docs/PUBLIC_ABUSE_PROTECTION.md; atomic application budgets and honeypot, not a claim of volumetric DDoS prevention or human identity verification.",
+  "closure": "Documentation-only commits follow the deployed runtime source; no second runtime deployment required."
+}

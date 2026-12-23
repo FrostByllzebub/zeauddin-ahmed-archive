@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2026-12-23T05:09:32.656Z",
+  "fingerprint": "a344dcec718507824c2e5e17d90078f6404928b8e88d50a876f115667008704c",
+  "origin": "https://zeauddin-archive-staging.tanvir1990.chatgpt.site",
+  "passed": true,
+  "checks": [
+    {
+      "name": "assistant_cross_origin",
+      "passed": true,
+      "status": 403
+    },
+    {
+      "name": "memory_wrong_media",
+      "passed": true,
+      "status": 415
+    },
+    {
+      "name": "memory_malformed_multipart",
+      "passed": true,
+      "status": 400
+    },
+    {
+      "name": "duplicate_form_fields",
+      "passed": true,
+      "status": 400
+    },
+    {
+      "name": "memory_streamed_size",
+      "passed": true,
+      "status": 413
+    },
+    {
+      "name": "assistant_null_json",
+      "passed": true,
+      "status": 400
+    },
+    {
+      "name": "assistant_body_size",
+      "passed": true,
+      "status": 413
+    },
+    {
+      "name": "/api/memories:real_network_limit",
+      "passed": true,
+      "status": 429
+    },
+    {
+      "name": "/api/archive-assistant:real_network_limit",
+      "passed": true,
+      "status": 429
+    },
+    {
+      "name": "reading_stays_available",
+      "passed": true,
+      "status": 200
+    }
+  ],
+  "scope": "Private staging only. Invalid requests/counters; no stories, photos, contacts, editor identity or provider calls submitted. Rate windows intentionally left intact."
+}
