@@ -3,6 +3,8 @@ import {performance} from 'node:perf_hooks';
 import {retrieveSources} from '../server/archive-assistant';
 import {handleArchiveSearch} from '../server/archive-search';
 const fixture=JSON.parse(fs.readFileSync('reports/search-answer-quality/evaluation-set.json','utf8'));
+const expansion=JSON.parse(fs.readFileSync('reports/phase4/questions.json','utf8'));
+fixture.cases.push(...expansion);fixture.version=3;
 const checks=[];const times:number[]=[];
 for(const c of fixture.cases){
  const started=performance.now(),found=retrieveSources(c.question).sources;times.push(performance.now()-started);

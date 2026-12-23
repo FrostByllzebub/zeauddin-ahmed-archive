@@ -16,6 +16,11 @@ export type AssistantEnv=MemoryEnv&{CLOUDFLARE_AI_ACCOUNT_ID?:string;CLOUDFLARE_
 const stats=new Map<number,{counts:Map<string,number>;length:number}>();
 export function retrieveSources(question:string):{query:string;sources:AssistantSource[]}{
   question=translate(question);
+  const named=question.match(/^[“"](.+)[”"](?: লেখাটি| কলামটি)?(?: খুঁজুন| কী নিয়ে লেখা| থেকে উদ্ধৃতি দিন)[?।]?$/u);
+  if(named&&!assistantQuery(question).unsupported&&!containsContact(question)){
+   const hit=articles.find(a=>a.publicationStatus!=='unpublished'&&a.rightsStatus==='full_text_permitted'&&normalizeSearchText(a.title)===normalizeSearchText(named[1]));
+   if(hit)return {query:hit.title,sources:scopedEvidence(hit.slug)};
+  }
   const range=comparison(question);
   const {terms,year,query,unsupported}=assistantQuery(range?.subject??question);
   if(unsupported||!terms.length)return {query,sources:[]};

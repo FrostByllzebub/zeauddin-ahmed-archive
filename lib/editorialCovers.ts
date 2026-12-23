@@ -1,7 +1,9 @@
+import artwork from './phase4-art.json' with {type:'json'};
 import pilot from './pilot.json' with {type:'json'};
 export type EditorialCover = { src: string; alt: string; width: number; height: number; disclosure: string };
 
 export const editorialCovers: Record<string, EditorialCover> = {
+  ...Object.fromEntries(Object.entries(artwork).map(([slug,image])=>[slug,{...image,width:612,height:408,disclosure:'আর্কাইভের জন্য AI দিয়ে তৈরি প্রতীকী সম্পাদকীয় চিত্র'}])),
   ...Object.fromEntries(Object.entries(pilot).map(([slug,image])=>[slug,{...image,src:'/articles'+image.src,width:612,height:408,disclosure:'আর্কাইভের জন্য AI দিয়ে তৈরি প্রতীকী সম্পাদকীয় চিত্র'}])),
   "2026-09-01-bidyut-jay-ashe-jobab-thake-na": {
     "src": "/articles/editorial-gouache-v1/2026-09-01-bidyut-jay-ashe-jobab-thake-na.webp",

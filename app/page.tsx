@@ -1,3 +1,6 @@
+import editions from '../lib/reading-editions.json' with {type:'json'};
+import {editorialCovers} from '../lib/editorialCovers';
+import {guides} from '../lib/guides';
 import { topicNames, startingSlugs } from "../lib/topics";
 import NativeImage from '../components/native-image';
 import {articleImages} from '../lib/articleImages';
@@ -16,6 +19,7 @@ function excerpt(article: (typeof articles)[number]) {
 
 export default function Home() {
   const [latest,...recentArticles] = articles.filter(a=>a.publicationStatus!=='unpublished').sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.title.localeCompare(b.title, "bn")).slice(0, 4);
+  const cover=editorialCovers[latest.slug];
   return <div className="site-shell home-page">
     <header className="site-header">
       <SiteBrand />
@@ -31,25 +35,28 @@ export default function Home() {
         </form>
       </div>
     </section>
-    <ReaderShelf />
+
     <section className="lead-column" aria-labelledby="latest-title">
-      <NativeImage src={latest.heroImage} alt="" {...articleImages[latest.heroImage]} />
-      <div><p className="home-article-meta">সর্বশেষ লেখা · {latest.publication} · {latest.publishedDateLabel}</p>
+      <figure><NativeImage src={cover?.src||latest.heroImage} alt={cover?.alt||''} {...articleImages[cover?.src||latest.heroImage]} />{cover&&<figcaption>{cover.disclosure}</figcaption>}</figure>
+      <div><p className="home-article-meta"><strong>সর্বশেষ কলাম</strong> · {latest.publication} · {latest.publishedDateLabel}</p>
       <h2 id="latest-title"><Link href={'/articles/'+latest.slug}>{latest.title}</Link></h2>
       <p className="home-article-excerpt">{excerpt(latest)}</p>
       <Link className="text-link" href={'/articles/'+latest.slug}>সম্পূর্ণ লেখা পড়ুন →</Link></div>
     </section>
+    <ReaderShelf />
     <section className="home-recent" aria-labelledby="home-recent-title">
-      <header className="home-section-header"><div><p className="home-collection-count">সংগ্রহে {articles.length.toLocaleString("bn-BD")}টি লেখা</p><h2 id="home-recent-title">সাম্প্রতিক লেখা</h2></div><Link className="text-link" href="/archive">সব লেখা দেখুন <span aria-hidden="true">↗</span></Link></header>
+      <header className="home-section-header"><div><p className="home-collection-count">সংগ্রহে {articles.length.toLocaleString("bn-BD")}টি লেখা</p><h2 id="home-recent-title">আরও সাম্প্রতিক লেখা</h2></div><Link className="text-link" href="/archive">সব লেখা দেখুন <span aria-hidden="true">↗</span></Link></header>
       <div className="home-recent-grid">{recentArticles.map(article => <article className="home-recent-item" key={article.slug}>
         <p className="home-article-meta"><span>{article.publication}</span><span aria-hidden="true"> · </span><time dateTime={article.publishedAt}>{article.publishedDateLabel}</time></p>
         <h3><Link href={`/articles/${article.slug}`}>{article.title}<span className="home-article-arrow" aria-hidden="true">↗</span></Link></h3>
         <p className="home-article-excerpt">{excerpt(article)}</p>
       </article>)}</div>
     </section>
-    <section className="home-topics" aria-label="বিষয় ধরে নির্বাচিত লেখা"><h2>বিষয় ধরে পড়ুন</h2><div className="topic-links">{topicNames.map(topic=><Link key={topic} href={`/archive?topic=${encodeURIComponent(topic)}`}>{topic}</Link>)}</div></section>
-    <section className="home-starting" aria-labelledby="starting-title"><h2 id="starting-title">পড়া শুরু করতে পারেন</h2><div className="home-recent-grid">{startingSlugs.map(slug=>articles.find(a=>a.slug===slug)).filter(a=>a!==undefined).map(a=><article className="home-recent-item" key={a.slug}><h3><Link href={`/articles/${a.slug}`}>{a.title}</Link></h3><p className="home-article-meta">{a.publication} · {a.publishedDateLabel}</p></article>)}</div></section>
+    <section className="issues"><header className="home-section-header"><h2>পাঠসংকলন</h2><Link className="text-link" href="/explore">সব সংকলন ↗</Link></header><div className="issue-grid">{editions.books.map(b=><Link className="issue-card" href={'/books/'+b.id} key={b.id}><NativeImage src={'/subjects/'+(b.id==='banking'?'02':'07')+'.webp'} width={612} height={408} loading="lazy" alt=""/><div><small>সাতটি কলাম · পিডিএফ ও ইপাব</small><h3>{b.title} ↗</h3></div></Link>)}</div></section>
+    <section className="home-topics" aria-label="বিষয় ধরে নির্বাচিত লেখা"><h2>বিষয় ধরে পড়ুন</h2><div className="topic-links">{topicNames.map(topic=><Link key={topic} href={guides.find(g=>g.topic===topic)!.path}>{topic}</Link>)}</div></section>
+    <section className="home-starting" aria-labelledby="starting-title"><h2 id="starting-title">নির্বাচিত কলাম</h2><div className="home-recent-grid">{startingSlugs.map(slug=>articles.find(a=>a.slug===slug)).filter(a=>a!==undefined).map(a=><article className="home-recent-item" key={a.slug}><NativeImage src={'/subjects/'+String(guides.find(g=>g.topic&&g.picks.includes(a.slug))?.art||startingSlugs.indexOf(a.slug)+1).padStart(2,'0')+'.webp'} width={612} height={408} loading="lazy" alt=""/><h3><Link href={`/articles/${a.slug}`}>{a.title}</Link></h3><p className="home-article-meta">{a.publication} · {a.publishedDateLabel}</p></article>)}</div></section>
     <Rediscover />
+    <aside className="writer-note"><h2>লেখক পরিচিতি</h2><p>ব্যাংকিং ও নোট মুদ্রণের কর্মজীবন থেকে সমাজ, সংস্কৃতি ও রাষ্ট্রের নানা প্রশ্ন। নির্বাচিত লেখায় ফিরে দেখুন জিয়াউদ্দীন আহমেদের এক দশক।</p><Link href="/about#years-title" className="text-link">সময়রেখা দেখুন →</Link></aside>
     </main><footer className="site-footer"><span>জিয়ার দৃষ্টিতে</span><span>© ২০২৬ · <Link href="/policies">নীতি ও যোগাযোগ</Link></span></footer>
   </div>;
 }

@@ -15,10 +15,21 @@ assert(directory && fs.existsSync(directory), 'A real built HTML directory is re
 const decode = (s: string) => s.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&#x27;', "'").replaceAll('&lt;', '<').replaceAll('&gt;', '>');
 const routes = [...sitePages.map(page => ({ route: page.path, title: page.title })),
   ...articles.map(article => ({ route: `/articles/${article.slug}`, title: `${article.title} | জিয়ার দৃষ্টিতে` }))];
+const destinations=new Set<string>(routes.map(r=>r.route));
+destinations.add('/admin');
 for (const { route, title } of routes) {
   const file = path.join(directory, route === '/' ? 'index.html' : route.slice(1) + '.html');
   assert(fs.existsSync(file), `Missing built route: ${route}`);
   const html = fs.readFileSync(file, 'utf8');
+  for(const [,target] of html.matchAll(/<a\b[^>]*?\bhref="(\/[^"]*)"/g)){
+    const url=new URL(decode(target),siteOrigin);
+    if(url.origin!==new URL(siteOrigin).origin)continue;
+    const to=url.pathname.replace(/\/$/,'')||'/';
+    if(destinations.has(to))continue;
+    const local=path.join(directory,to);
+    assert(fs.existsSync(local)||fs.existsSync(local+'.html'),'Missing internal link '+route+' to '+to);
+    destinations.add(to);
+  }
   const mainTags=[...html.matchAll(/<main\b[^>]*>/g)];
   assert.equal(mainTags.length,1,`Exactly one main landmark required: ${route}`);
   assert(/id="main-content"/.test(mainTags[0][0])&&/tabindex="-1"/.test(mainTags[0][0]),`Skip link must target the focusable main landmark: ${route}`);

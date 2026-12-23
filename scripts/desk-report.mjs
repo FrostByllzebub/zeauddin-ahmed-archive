@@ -30,7 +30,11 @@ const runs=spawnSync('gh',['run','list','--repo','FrostByllzebub/zeauddin-ahmed-
 const jobs=runs.status===0?JSON.parse(runs.stdout).filter(x=>x.conclusion):[];
 const status=re=>{const j=jobs.find(x=>re.test(x.workflowName));return j?j.conclusion+' · '+j.createdAt+' · '+j.headSha.slice(0,7):'—';};
 const sitemap=fs.readFileSync('public/sitemap.xml','utf8');
+const queue=fs.existsSync('../discovery-private/queue.json')?read('../discovery-private/queue.json'):null;
 const report={
+ 'নতুন লেখার পর্যালোচনা বাকি':queue?.pending.length??'—',
+ 'সর্বশেষ অনুসন্ধান':queue?.checkedAt??'—',
+ 'উৎসের অবস্থা':queue?.health.map(h=>h.source+' '+h.status).join(' · ')??'—',
  'প্রতিবেদন':new Date().toISOString(),
  'প্রকাশিত লেখা':articles.filter(a=>a.publicationStatus!=='unpublished').length,
  'অপ্রকাশিত':articles.filter(a=>a.publicationStatus==='unpublished').length,

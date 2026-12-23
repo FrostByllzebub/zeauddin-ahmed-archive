@@ -4,6 +4,7 @@ import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {chromium} from 'playwright';
+import {propose} from '../lib/editorial-suggestions.ts';
 import {articles} from '../lib/articles.ts';
 import {normalizeSearchText} from '../lib/search-normalization.ts';
 const [input,out,extra]=process.argv.slice(2);
@@ -77,5 +78,5 @@ const matches=articles.map(a=>{
  return {slug:a.slug,score:n/Math.max(1,Math.min(words.size,mine.size)),title:a.title};
 }).filter(m=>m.score>=.25||normalizeSearchText(m.title)===normalizeSearchText(fields.title||'')).sort((a,b)=>b.score-a.score).slice(0,10);
 const files=fs.readdirSync(out).map(name=>({name,sha256:createHash('sha256').update(fs.readFileSync(path.join(out,name))).digest('hex')}));
-save('review.json',JSON.stringify({...fields,format:'intake-v3',original,revised:published&&extra?published:original,sourceTextPath:path.join(out,'original.txt'),matches,files,notes},null,2));
+save('review.json',JSON.stringify({...fields,format:'intake-v3',original,revised:published&&extra?published:propose(original),sourceTextPath:path.join(out,'original.txt'),matches,files,notes},null,2));
 console.log('Private review packet saved. Check all files before approval.',matches.length,'candidates.',notes.length,'warnings.');

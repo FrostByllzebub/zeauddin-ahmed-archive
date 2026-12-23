@@ -1,3 +1,4 @@
+import history from '../../lib/reading-editions.json' with {type:'json'};
 import {getArticle} from '../../lib/articles';
 import {startingSlugs} from '../../lib/topics';
 import SiteBrand from "../../components/site-brand";
@@ -13,7 +14,8 @@ export default function AboutPage() {
         <p>সংবাদ, সাম্প্রতিক দেশকাল, বাংলাদেশ প্রতিদিন, দৈনিক বাংলা, প্রথম আলো, Views Bangladesh, সংবাদ সারাবেলা ও চরচাসহ বিভিন্ন প্রকাশনায় তাঁর লেখা প্রকাশিত হয়েছে।</p>
       </article>
       <aside className="admin-card" aria-labelledby="author-reading"><a className="text-link" href="/bibliography">প্রকাশিত লেখার তালিকা →</a><h2 id="author-reading">লেখায় সমাজ, সময় ও মানুষ</h2><ul className="author-picks">{startingSlugs.slice(0,3).map(slug=><li key={slug}><Link href={'/articles/'+slug}>{getArticle(slug)?.title}</Link></li>)}</ul><Link className="button button-accent" href="/archive">লেখার আর্কাইভ</Link><p><Link href="/memories">তাঁকে নিয়ে পাঠকের স্মৃতি</Link></p></aside>
-    </div></section></main>
+    </div></section><section className="author-years" aria-labelledby="years-title"><h2 id="years-title">লেখায় লেখায় সময়রেখা</h2><p>বছরগুলো নির্বাচিত কলাম প্রকাশের সময় নির্দেশ করে।</p>
+ <ol>{history.timeline.map(t=><li key={t.slug}><strong>{t.label}</strong><div><p>{t.text}</p><Link className="text-link" href={'/articles/'+t.slug}>{getArticle(t.slug)?.title} ↗</Link></div></li>)}</ol></section></main>
     <footer className="site-footer"><span>জিয়ার দৃষ্টিতে</span><span><Link href="/policies">নীতি ও যোগাযোগ</Link></span></footer>
   </div>;
 }

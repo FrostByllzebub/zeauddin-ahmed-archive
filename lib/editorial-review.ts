@@ -1,3 +1,4 @@
+import {auditParagraphs} from './editorial-suggestions';
 export type EditionInput={publication:string;date:string;url:string;confirmed:boolean};
 export function confirmedVersions(items:EditionInput[]){
  const confirmed=items.filter(e=>e.confirmed&&e.publication.trim()&&/^\d{4}-\d\d-\d\d$/.test(e.date)&&Number.isFinite(Date.parse(e.date))&&new Date(e.date).toISOString().slice(0,10)===e.date).sort((a,b)=>a.date.localeCompare(b.date));
@@ -12,5 +13,5 @@ export function proofHints(text:string){
  [/না\s+(?:দেওয়া|করা|বলা)\s+হয়নি|না থাকবে না/u,'দ্বৈত নাকরণ'],
  [/https?:\/\/|[\w.+-]+@[\w.-]+/u,'লিংক বা যোগাযোগের তথ্য']
  ];
- return text.split(/\n\s*\n/).flatMap((p,i)=>rules.filter(([r])=>r.test(p.normalize('NFC').replace(/য়/g,'য়'))).map(([,why])=>({paragraph:i+1,why})));
+ return auditParagraphs(text).concat(text.split(/\n\s*\n/).flatMap((p,i)=>rules.filter(([r])=>r.test(p.normalize('NFC').replace(/য়/g,'য়'))).map(([,why])=>({paragraph:i+1,why}))));
 }

@@ -32,7 +32,12 @@ export default function ArchiveAssistant(){
     }catch(e){if(!controller.signal.aborted)setError(e instanceof Error?e.message:'সংযোগ পাওয়া যায়নি। আবার চেষ্টা করুন।');else if(dialog.current?.open)setError('উত্তর আসতে দেরি হচ্ছে। আবার চেষ্টা করুন বা আর্কাইভে খুঁজুন।');}
     finally{clearTimeout(timer);setBusy(false);pending.current=null;}
   }
-  function submit(e:FormEvent){e.preventDefault();void ask(question);}
+  function submit(e:FormEvent){
+   e.preventDefault();
+   const last=turns.at(-1)?.reply.sources[0];
+   if(last&&/^(এই লেখা|এটি|এই কলাম|এটা|ওই লেখা)/.test(question.trim()))void ask(question,last.slug);
+   else void ask(question);
+  }
   if(hidden)return null;
   return <>
     <button ref={launcher} type="button" className="assistant-launcher" disabled={!ready} aria-busy={!ready} aria-haspopup="dialog" aria-expanded={open} aria-controls={open?'archive-assistant':undefined} onClick={()=>setOpen(true)}>
@@ -51,7 +56,10 @@ export default function ArchiveAssistant(){
               {!!turn.reply.sources.length&&<ol className="assistant-sources" aria-label="উত্তরের সূত্র">{turn.reply.sources.map(s=><li key={s.id}>
                 <a href={'/articles/'+s.slug}><span>[{s.id}]</span> {s.title}</a><small>{s.publication} · {s.date}</small><p>“{s.excerpt}”</p>{s.anchor&&<a href={'/articles/'+s.slug+'#'+s.anchor}>মূল অনুচ্ছেদ →</a>}
               </li>)}</ol>}
-              <div className="assistant-suggestions">{turn.reply.sources[0]?.follow&&<button disabled={busy} onClick={()=>void ask(turn.reply.sources[0].follow!+' নিয়ে লেখা খুঁজুন')}>{turn.reply.sources[0].follow} নিয়ে আরও পড়ুন</button>}
+              <div className="assistant-suggestions">
+              {turn.reply.sources[0]&&<button disabled={busy} onClick={()=>void ask('এই লেখার মূল বক্তব্য',turn.reply.sources[0].slug)}>প্রথম লেখার মূল বক্তব্য</button>}
+              {turn.reply.sources[0]?.follow&&<button disabled={busy} onClick={()=>void ask(turn.reply.sources[0].follow+' বিভিন্ন সময়ে তুলনা করুন')}>সময়ের সঙ্গে তুলনা</button>}
+              {turn.reply.sources[0]?.follow&&<button disabled={busy} onClick={()=>void ask(turn.reply.sources[0].follow!+' নিয়ে লেখা খুঁজুন')}>{turn.reply.sources[0].follow} নিয়ে আরও পড়ুন</button>}
               <button onClick={e=>{engage('useful');e.currentTarget.disabled=true;}}>সহায়ক হয়েছে</button><button onClick={e=>{engage('miss');e.currentTarget.disabled=true;}}>সহায়ক হয়নি</button></div>
               <a className="assistant-search-link" href={turn.reply.searchUrl}>আর্কাইভে আরও খুঁজুন</a>
             </div>

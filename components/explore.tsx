@@ -41,7 +41,7 @@ export default function Explore(){
  const byTopic=topicNames.map(t=>works.filter(w=>topicSlugs(t).includes(w.slug)));
  const pair=byTopic[(Number(today.slice(-2))||0)%topicNames.length].filter(w=>exactPublicationDate(w));
  return <>
- <nav className="room-controls"><a href="#collections">সংকলন</a><a href="#guides">বিষয় ও ধারাবাহিক</a><a href="#past">ফিরে দেখা</a><a href="#timeline">সময়রেখা</a><a href="/bibliography">লেখার তালিকা</a><a href="#charts">পরিসংখ্যান</a></nav>
+ <nav className="room-controls"><a href="#collections">সংকলন</a><a href="#guides">বিষয় ও ধারাবাহিক</a><a href="#past">ফিরে দেখা</a><a href="#timeline">সময়রেখা</a>{[['banking','ব্যাংক ও আস্থা'],['history','একাত্তর']].map(([id,title])=><a key={id} href={'/books/'+id}>{title}</a>)}<a href="/bibliography">লেখার তালিকা</a><a href="#charts">পরিসংখ্যান</a></nav>
  <section id="collections"><h2>বিষয়ভিত্তিক সংকলন</h2>
  <div className="room-grid">{collections.map((c,i)=><a className="room-card" key={c.id} href={'/explore?collection='+c.id}>
  <NativeImage src={i===1?'/articles/2025-06-14-obosheshe-note-bazaare-esheche.webp':cover(c.topic)} width={612} height={408} loading="lazy" alt=""/>

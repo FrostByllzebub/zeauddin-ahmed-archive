@@ -1,0 +1,28 @@
+.home-page .home-hero{padding-block:clamp(24px,4vw,48px);gap:clamp(24px,4vw,68px)}
+.home-page .home-hero h1{font-size:clamp(34px,4.35vw,60px)}
+.home-page .lead-column{padding-block:clamp(24px,4vw,48px);grid-template-columns:1.14fr 1fr;border-bottom:1px solid var(--line)}
+.lead-column figure{margin:0}.lead-column figcaption,.issue-card small{color:var(--muted);font-size:.94rem;line-height:1.6}
+.lead-column strong,.author-years strong{color:var(--accent)}
+.lead-column .home-article-meta{margin-bottom:1rem}
+.home-page .lead-column img,.home-starting img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;height:auto}
+.home-starting img{margin:0 0 1.1rem}
+.home-page .reader-shelf{padding-block:18px;margin:0;display:flex;gap:12px 24px;flex-wrap:wrap}
+.issues,.writer-note,.author-years{padding:clamp(26px,4vw,50px) 0;border-top:1px solid var(--line)}
+.issue-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:1.5rem}
+.issue-card{display:grid;align-items:center;grid-template-columns:39% 1fr;background:var(--surface);border:1px solid var(--line);color:var(--ink);overflow:hidden}
+.issue-card img{width:100%;height:100%;object-fit:cover}
+.issue-card div{padding:1.35rem}
+.issue-card h3,.writer-note h2,.author-years h2{font:500 clamp(1.45rem,2.2vw,2rem)/1.45 var(--serif,serif);margin:.25rem 0}
+.writer-note{display:grid;grid-template-columns:1fr 2fr auto;align-items:center;gap:2rem}
+.writer-note p,.author-years p{font-size:1.14rem;line-height:1.85}
+.author-years{max-width:940px;margin:auto}
+.author-years li{display:grid;grid-template-columns:1fr 2fr;gap:2rem;padding-block:22px;border-bottom:1px solid var(--line);font-size:1.18rem}
+.author-years ol{margin:1.5rem 0 0;padding:0}
+.book-pages{max-width:40rem;margin:2rem auto}
+.book-pages section{border-top:1px solid var(--line);padding:1.5rem 0}
+.book-pages section p{font-size:1.25rem;line-height:1.9;margin-top:1.2rem}
+.book-pages nav{margin-top:2rem}
+.book figure{margin:0}
+@media(prefers-reduced-motion:no-preference){.issue-card{transition:border-color .18s,transform .18s}.issue-card:hover{border-color:var(--accent);transform:translateY(-2px)}}
+@media(max-width:840px){.home-page .lead-column,.issue-grid,.writer-note,.author-years li{grid-template-columns:1fr;gap:1rem}.issue-card div{padding:1rem}.issue-card small{font-size:.86rem}.issue-card h3{font-size:1.3rem}.home-page .lead-column h2{font-size:1.85rem}.home-page .home-hero h1{font-size:clamp(1.95rem,7.8vw,2.55rem)}}
+@media print{.book-pages section{break-before:page}.book nav{display:none}}
