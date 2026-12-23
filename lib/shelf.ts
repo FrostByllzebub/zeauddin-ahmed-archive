@@ -7,7 +7,7 @@ export function parseShelf(value:string|null):Shelf{
  try{
  const s=JSON.parse(value||'{}');
  const valid=(x:unknown):x is string=>typeof x==='string'&&/^[a-z0-9-]{1,180}$/.test(x);
- const history:Position[]=Array.isArray(s.history)?s.history.filter((x:Position)=>valid(x?.slug)&&Number.isFinite(x.progress)&&x.progress>=0&&x.progress<=1).slice(0,507).map((x:Position)=>({slug:x.slug,progress:x.progress,paragraph:/^p-\d+-\d+$/.test(x.paragraph||'')?x.paragraph:undefined,offset:Number.isFinite(x.offset)?Math.max(0,Math.min(1,x.offset!)):0})):[];
+ const history:Position[]=Array.isArray(s.history)?s.history.filter((x:Position)=>valid(x?.slug)&&Number.isFinite(x.progress)&&x.progress>=0&&x.progress<=1).slice(0,1250).map((x:Position)=>({slug:x.slug,progress:x.progress,paragraph:/^p-\d+-\d+$/.test(x.paragraph||'')?x.paragraph:undefined,offset:Number.isFinite(x.offset)?Math.max(0,Math.min(1,x.offset!)):0})):[];
  const folders=Object.fromEntries(Object.entries(s.folders||{}).filter(([k,v])=>valid(k)&&typeof v==='string'&&v.length<=40).slice(0,100));
  const favorites=Array.isArray(s.favorites)?s.favorites.filter((v:unknown)=>typeof v==='string'&&v.length<60).slice(0,12):[];
  return {history,folders:folders as Record<string,string>,favorites};
@@ -16,7 +16,7 @@ export function parseShelf(value:string|null):Shelf{
 export function shelf(){try{return parseShelf(localStorage.getItem(key));}catch{return parseShelf(null);}}
 export function storeShelf(s:Shelf){try{localStorage.setItem(key,JSON.stringify(s));return true;}catch{return false;}}
 export function remember(item:Position){
- const s=shelf();s.history=[item,...s.history.filter(x=>x.slug!==item.slug)].slice(0,507);return storeShelf(s);
+ const s=shelf();s.history=[item,...s.history.filter(x=>x.slug!==item.slug)].slice(0,1250);return storeShelf(s);
 }
 export function importBookmarks(raw:string,known:Set<string>,current:string[]){
  if(raw.length>64000)throw Error();

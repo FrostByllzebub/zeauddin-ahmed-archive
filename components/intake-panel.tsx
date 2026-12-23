@@ -23,7 +23,7 @@ export function IntakePanel({load,packet,rows,update,body}:{load:(p:Packet,field
  function replace(i:number,value:Partial<EditionInput>){update(rows.map((row,j)=>j===i?{...row,...value}:row));}
  return <><label>ব্যক্তিগত পর্যালোচনা ফাইল<input type="file" accept=".json" onChange={e=>{const f=e.target.files?.[0];if(f)void open(f);e.target.value='';}}/></label>
  <p role="status">{error}</p>{packet&&<><p>{packet.author} · {packet.publishedAt} · {packet.files.length}টি ফাইল</p>
- {packet.notes.map((n,i)=><p key={i}>{n}</p>)}{packet.matches.map(m=><p key={m.slug}>পাঠের মিল · <a href={'/articles/'+m.slug}>{archiveMetadata.find(a=>a.slug===m.slug)?.title}</a> ({Math.round(m.score*100)}%)</p>)}</>}
+ {packet.notes.some(n=>n.startsWith("HOLD")||n.startsWith("Insufficient"))&&<p role="alert">প্রকাশ স্থগিত রাখুন। মূল পাতা, পিডিএফ ও ছবি আবার পরীক্ষা করুন।</p>}{packet.notes.map((n,i)=><p key={i}>{n}</p>)}{packet.matches.map(m=><p key={m.slug}>পাঠের মিল · <a href={'/articles/'+m.slug}>{archiveMetadata.find(a=>a.slug===m.slug)?.title}</a> ({Math.round(m.score*100)}%)</p>)}</>}
  <details><summary>বানান ও বাক্য পরীক্ষা · {hints.length}</summary>{hints.map(h=><p key={h.paragraph+h.why}>অনুচ্ছেদ {h.paragraph} · {h.why}</p>)}</details>
  <details><summary>একাধিক প্রকাশনা</summary><p>মূলটিসহ প্রতিটি সংস্করণ যোগ করুন। প্রথম নিশ্চিত তারিখটি প্রাধান্য পাবে।</p>
  {rows.map((r,i)=><fieldset key={i}><legend>সংস্করণ {i+1}</legend>

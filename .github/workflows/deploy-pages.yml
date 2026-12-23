@@ -32,6 +32,11 @@ jobs:
         run: npm run lint
       - name: Validate catalog, tests, types and production build
         run: npm run build
+      - name: Check evidence retrieval and independent portable restore
+        run: |
+          node --import ./scripts/register-typescript.mjs scripts/evaluate-nine.mjs
+          node --import ./scripts/register-typescript.mjs scripts/portable-library.mjs output/phase9
+          node scripts/verify-snapshot.mjs output/phase9
       - name: Cache pinned browser engines
         uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
         with:

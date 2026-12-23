@@ -61,7 +61,10 @@ async function capture(url){
  save('image.'+type,await img.body());
  }catch{notes.push('Review external or unavailable image manually.');}
  if(!info.image)notes.push('No lead image metadata. Inspect the source manually.');
- if(!info.title||text.length<400)notes.push('Insufficient page text. Check for an unavailable page or interstitial.');
+ const pdf=fs.readFileSync(path.join(out,'publisher.pdf')),jpg=fs.readFileSync(path.join(out,'publisher.jpg'));
+ const valid=pdf.length>5000&&pdf.subarray(0,5).toString()==='%PDF-'&&pdf.subarray(-128).includes('%%EOF')&&jpg.length>5000&&jpg.readUInt16BE(0)===65496&&jpg.readUInt16BE(jpg.length-2)===65497;
+ if(!valid||/access denied|just a moment|captcha|page not found|403 forbidden|খুঁজে পাওয়া যায়নি/i.test(info.title||''))notes.push('HOLD — incomplete capture or error page. Preserve the evidence and recapture before approval.');
+ if(!info.title||text.trim().length<400)notes.push('Insufficient page text. Check for an unavailable page or interstitial.');
  return text;
  }finally{await browser.close();}
 }

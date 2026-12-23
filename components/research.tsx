@@ -49,7 +49,7 @@ export function Research({slug,citation}:{slug:string;citation:string}){
  }
  return <details className="research"><summary>শুনুন, অফলাইনে রাখুন ও তথ্যসূত্র নিন</summary><div className="room-controls">
  <label>পাঠের গতি <select disabled={speaking} value={speed} onChange={e=>rate(Number(e.target.value))}>{[0.75,1,1.25,1.5].map(n=><option key={n} value={n}>{n.toLocaleString('bn')}×</option>)}</select></label>
- {speaking&&<button onClick={()=>{if(paused)window.speechSynthesis.resume();else window.speechSynthesis.pause();pause(!paused);}}>{paused?'আবার শুনুন':'বিরতি'}</button>}<button onClick={listen}>{speaking?'থামুন':'শুনুন'}</button><button onClick={offline}>অফলাইনে রাখুন</button><a href="/offline/read">অফলাইন পাঠাগার</a>
+ {speaking&&<button onClick={()=>{if(paused)window.speechSynthesis.resume();else window.speechSynthesis.pause();pause(!paused);}}>{paused?'আবার শুনুন':'বিরতি'}</button>}<button onClick={listen}>{speaking?'থামুন':'শুনুন'}</button><button onClick={offline}>অফলাইনে রাখুন</button><a href={"/explore?compare="+slug+"#compare"}>অন্য লেখার সঙ্গে তুলনা</a><a href="/offline/read">অফলাইন পাঠাগার</a>
  <button onClick={()=>download(false)}>BibTeX</button><button onClick={()=>download(true)}>RIS</button></div><p role="status">{message}</p>
  <nav className="room-controls">{guides.filter(g=>g.parts?.includes(slug)||subjects[slug]?.topics.includes(g.key)).map(g=><a key={g.id} href={g.path}>{g.title}</a>)}</nav></details>;
 }

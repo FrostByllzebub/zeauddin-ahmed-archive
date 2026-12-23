@@ -133,6 +133,7 @@ function validate(record, existing) {
   if (record?.publishedAt && !/^\d{4}-\d{2}-\d{2}$/.test(record.publishedAt)) errors.push("publishedAt must use YYYY-MM-DD");
   if (record?.rightsStatus === "full_text_permitted" && !String(record?.evidenceNotes ?? "").trim()) errors.push("full_text_permitted requires evidenceNotes");
   if (!["full_text_permitted", "excerpt_only", "metadata_only", "hold"].includes(record?.rightsStatus)) errors.push("rightsStatus is not recognized");
+  if (record?.captureReview === "blocked" || record?.packet?.notes?.some?.(n => typeof n === "string" && /^(HOLD|Insufficient)/.test(n))) errors.push("Incomplete publisher capture. Recapture and review before release.");
   if (record?.verificationStatus !== "verified") warnings.push("verificationStatus is not verified; do not publish yet");
   if (!Array.isArray(record?.body) || record.body.filter((item) => String(item).trim()).length === 0) errors.push("body must contain the complete article text");
   if (!String(record?.heroImage ?? "").trim() || !String(record?.heroCaption ?? "").trim() || !String(record?.imageCredit ?? "").trim()) errors.push("heroImage, heroCaption, and imageCredit are required");

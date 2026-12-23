@@ -1,0 +1,28 @@
+name: Annual public reading copy
+on:
+  schedule:
+    - cron: '19 5 1 1 *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm run build
+      - run: node --import ./scripts/register-typescript.mjs scripts/portable-library.mjs output/reading
+      - run: node scripts/verify-snapshot.mjs output/reading
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: public-reading-${{ github.run_id }}
+          path: output/reading
+          retention-days: 30
+          if-no-files-found: error

@@ -3,7 +3,7 @@ import {Picks} from './research';
 import {useEffect,useState} from 'react';
 import {archiveMetadata} from '../lib/archiveMetadata';
 import {readReaderState,writeReaderState} from '../lib/reader-state';
-import {shelf,storeShelf,importBookmarks,type Shelf} from '../lib/shelf';
+import {parseShelf,shelf,storeShelf,importBookmarks,type Shelf} from '../lib/shelf';
 import {topicNames} from '../lib/topics';
 const titles=new Map<string,string>(archiveMetadata.map(a=>[a.slug,a.title]));
 export default function Library(){
@@ -38,6 +38,15 @@ export default function Library(){
  const active=data.favorites.includes(t);return <button key={t} aria-pressed={active} onClick={()=>commit({...data,favorites:active?data.favorites.filter(v=>v!==t):[...data.favorites,t]})}>{t}</button>;
  })}</div>{data.favorites.map(t=><p key={t}><a href={'/archive?topic='+encodeURIComponent(t)}>{t} নিয়ে পড়ুন →</a></p>)}</section>
  <section><h2>সম্প্রতি পড়েছেন</h2>
+ <details className="nine"><summary>পাঠের ইতিহাস অন্য যন্ত্রে নিন</summary><p>ফাইলে লেখার পরিচয় ও পাঠের অবস্থান থাকে। এটি ব্যক্তিগত রাখুন। আমদানি করলে বর্তমান ইতিহাস বদলে যাবে।</p>
+ <button disabled={!data.history.length} onClick={()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,history:data.history})],{type:'application/json'}));a.download='reading-history.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}}>ইতিহাস ডাউনলোড</button>
+ <label>ইতিহাস আমদানি <input type="file" accept=".json" onChange={async e=>{
+ const f=e.target.files?.[0];e.target.value='';if(!f)return;
+ try{if(f.size>500000)throw Error();const raw=await f.text(),v=JSON.parse(raw),h=parseShelf(raw).history;
+ if(v.version!==1||!h.length||h.length!==v.history.length||h.some(x=>!titles.has(x.slug))||new Set(h.map(x=>x.slug)).size!==h.length)throw Error();
+ if(confirm('বর্তমান ইতিহাস বদলাবেন?'))commit({...shelf(),history:h},readReaderState().saved);
+ }catch{note('ইতিহাসের ফাইলটি সঠিক নয়।');}
+ }}/></label></details>
  {!data.history.length?<p>এখনও কোনো পাঠের ইতিহাস নেই।</p>:<button onClick={()=>{if(confirm('পাঠের সমস্ত ইতিহাস মুছবেন?'))commit({...data,history:[]});}}>ইতিহাস মুছুন</button>}
  {[false,true].map(done=><div key={String(done)}><h3>{done?'পড়া শেষ করেছেন':'যেখানে থেমেছিলেন'}</h3>
  {data.history.filter(h=>(h.progress>=.98)===done&&titles.has(h.slug)).map(h=><div className="shelf-row" key={h.slug}>

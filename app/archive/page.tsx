@@ -211,7 +211,7 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
     </header><main id="main-content" tabIndex={-1}>
     <section className="page-wrap">
       <div className="page-heading archive-heading"><p className="eyebrow">{resultLabel}</p><h1><em>প্রকাশিত লেখার আর্কাইভ</em></h1></div>
-      <details className="research" open={!!from||!!to||undefined}><summary>তারিখ ও খোঁজার কৌশল</summary>
+      <details className="research" open={!!from||!!to||undefined}><summary>তারিখ ও খোঁজার কৌশল</summary><a href="/explore?compare=#compare">একাধিক বছর ও সংকলনে খুঁজুন</a>
       <div className="room-controls"><label>শুরু <input type="date" value={from} onChange={e=>setFrom(e.target.value)}/></label><label>শেষ <input type="date" value={to} onChange={e=>setTo(e.target.value)}/></label></div>
       {from&&to&&from>to&&<p role="alert">শেষের তারিখটি শুরুর আগে।</p>}
       <p>হুবহু বাক্যাংশের জন্য “বাংলাদেশ ব্যাংক” লিখুন। শব্দ বাদ দিতে লিখুন ব্যাংক -ঋণ। ইংরেজি হরফেও চেষ্টা করুন, যেমন khelapi rin।</p></details>

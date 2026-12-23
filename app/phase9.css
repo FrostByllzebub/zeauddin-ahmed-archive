@@ -1,0 +1,22 @@
+.nine{margin:1.25rem 0;padding:1rem clamp(.75rem,2vw,1.6rem);border-block:1px solid var(--line);line-height:1.8;overflow-wrap:anywhere;text-align:left}
+.nine summary{cursor:pointer;min-height:44px;padding:.6rem 0}
+.nine>summary{font-size:1.25rem;font-weight:600}
+.nine button,.nine select,.nine input:not([type=checkbox]){background:transparent;color:inherit;font:inherit;border:1px solid currentColor;min-height:44px;padding:.42rem .8rem;max-width:100%;min-width:0}
+.nine button,.nine label{cursor:pointer}
+.nine button:disabled{opacity:.58;cursor:default}
+.nine button:hover:not(:disabled),.nine button[aria-pressed=true],.nine form button{background:#993e2b;color:#fff}
+.nine label{display:inline-flex;gap:.55rem;align-items:center;margin-right:1rem;min-height:44px;max-width:100%;flex-wrap:wrap}
+.nine fieldset{min-width:0;padding:.6rem;border:1px solid var(--line)}
+.nine :focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.line-nine{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}
+.line-nine>input{flex:1 1 16rem}
+.choices-nine{max-height:19rem;overflow:auto;padding:.4rem}
+.choices-nine label{display:flex;flex-wrap:nowrap;border-bottom:1px solid var(--line)}
+.nine input[type=checkbox]{width:1.2rem;height:1.2rem;flex:none;accent-color:#973a27}
+.grid-nine{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.5rem;margin:1.25rem auto}
+.grid-nine article{border-top:3px solid #b45238;padding:1rem 0;min-width:0}
+.grid-nine h3{font-size:1.35rem;line-height:1.55;margin:.5rem 0}
+.grid-nine blockquote{font-size:1.125rem;margin:.75rem 0;max-width:38em;line-height:1.9}
+.grid-nine blockquote a,.nine a{text-decoration:underline;text-underline-offset:.25em}
+.article-body p:target{scroll-margin-top:5rem;box-shadow:inset 3px 0 #bd593b;padding-inline-start:.8em}
+@media print{.nine form,.nine button,.nine details,.nine summary,.nine [role=status]{display:none}.grid-nine{display:block}.article-body p{orphans:3;widows:3}.grid-nine blockquote a:after{content:" (" attr(href) ")";font-size:9pt}}

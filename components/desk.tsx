@@ -12,7 +12,7 @@ import {topicNames,subjects} from '../lib/topics';
 import {normalizeSearchText} from '../lib/search-normalization';
 import {editions} from '../lib/editions';
 type Count={page:string;metric:string;device:string;count:number};
-const labels:Record<string,string>={open:'খুলেছেন',finish:'শেষ পর্যন্ত',save:'সংরক্ষণ',empty:'ফলাফল নেই',useful:'সহায়ক',miss:'সহায়ক নয়',noanswer:'সূত্র মেলেনি',noComparison:'তুলনার সূত্র মেলেনি',noPassage:'লেখায় উত্তর মেলেনি'};
+const labels:Record<string,string>={bookDownload:'বই ডাউনলোডের অনুরোধ',compareRead:'তুলনা থেকে পাঠ',open:'খুলেছেন',finish:'শেষ পর্যন্ত',save:'সংরক্ষণ',empty:'ফলাফল নেই',useful:'সহায়ক',miss:'সহায়ক নয়',noanswer:'সূত্র মেলেনি',noComparison:'তুলনার সূত্র মেলেনি',noPassage:'লেখায় উত্তর মেলেনি'};
 const steps=['মূল কপি সংরক্ষণ','প্রকাশ ও অধিকার যাচাই','পিডিএফ ও স্ক্রিনশট','বানান ও যতিচিহ্ন','প্রচ্ছদ পর্যালোচনা','সম্পাদকের অনুমোদন','স্টেজিং পরীক্ষা','প্রকাশ','ব্যাকআপ ও যাচাই'];
 export default function Desk(){
  const [counts,set]=useState<Count[]>();
@@ -78,7 +78,7 @@ function Intake(){
   const versions=confirmedVersions(rows);
   const primary=versions.primary;
   const changes=original.map((before,i)=>({before,proposed:draft[i],after:review[i],accepted:decisions[i],paragraph:i+1})).filter((_,i)=>original[i]!==draft[i]);
-  const record={...fields,...(primary?{publishedAt:primary.date,publication:primary.publication,originalUrl:primary.url,publishedDateLabel:new Intl.DateTimeFormat('bn-BD',{dateStyle:'long',timeZone:'UTC'}).format(new Date(primary.date))}:{}),versions,packet,changes,reviewedAt:new Date().toISOString(),author:'জিয়াউদ্দীন আহমেদ',sourceType:'newspaper',sourceReference:primary?.url||fields.originalUrl,body:review,verificationStatus:'needs_review',rightsStatus:'hold',checks,decisions,matches:matches.map(a=>a.slug)};
+  const record={...fields,captureReview:packet?.notes.some(n=>n.startsWith('HOLD')||n.startsWith('Insufficient'))?'blocked':'manual',...(primary?{publishedAt:primary.date,publication:primary.publication,originalUrl:primary.url,publishedDateLabel:new Intl.DateTimeFormat('bn-BD',{dateStyle:'long',timeZone:'UTC'}).format(new Date(primary.date))}:{}),versions,packet,changes,reviewedAt:new Date().toISOString(),author:'জিয়াউদ্দীন আহমেদ',sourceType:'newspaper',sourceReference:primary?.url||fields.originalUrl,body:review,verificationStatus:'needs_review',rightsStatus:'hold',checks,decisions,matches:matches.map(a=>a.slug)};
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(record,null,2)],{type:'application/json'}));a.download='intake-review.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
  }
  return <><p>খসড়া শুধু খোলা পাতায় থাকে। বন্ধ করার আগে ফাইল রাখুন। প্রকাশের জন্য আলাদা অনুমোদন ও পরীক্ষা প্রয়োজন।</p>
