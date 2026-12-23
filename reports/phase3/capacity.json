@@ -1,0 +1,30 @@
+{
+  "build": {
+    "files": 1024,
+    "bytes": 118771164,
+    "workerGzipBytes": 4244434,
+    "workerGzipMebibytes": 4.05,
+    "mebibytes": 113.3
+  },
+  "cases": [
+    {
+      "count": 1000,
+      "terms": 42974,
+      "postings": 678643,
+      "estimatedWorkerMiB": 6.55,
+      "estimatedPayloadMiB": 170.78,
+      "warning": false,
+      "overBudget": false
+    },
+    {
+      "count": 1250,
+      "terms": 42974,
+      "postings": 841912,
+      "estimatedWorkerMiB": 7.8,
+      "estimatedPayloadMiB": 199.88,
+      "warning": true,
+      "overBudget": false
+    }
+  ],
+  "model": "In-memory search simulations. Forecast assumes 48 KiB per additional image, 40 KiB RSC and 10 KiB index per work. No synthetic publication."
+}
