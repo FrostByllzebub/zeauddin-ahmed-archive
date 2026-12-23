@@ -36253,7 +36253,7 @@
       "title": "তালেবান শাসনে শরিয়া আইন",
       "url": "https://zeauddinahmed.com/articles/2021-09-25-taleban-shasne-shriya-ain",
       "baselineTextSha256": "0914b214c44226583595b699892c2e8a755bcb545781d9931b44171525b31bdd",
-      "paragraphCount": 16,
+      "paragraphCount": 9,
       "identity": "verified-with-documented-unknowns",
       "datesAndProvenance": "pending",
       "sourceAvailability": "verified-with-documented-unknowns",
@@ -36262,67 +36262,39 @@
       "reviewedParagraphs": [
         {
           "field": "body.0.paragraphs.0",
-          "sha256": "d0df2fddb28d613106d4f7c98481193f3d387479de55690ed44fdeb60cbc41be"
-        },
-        {
-          "field": "body.0.paragraphs.1",
-          "sha256": "b0b4745b0a326e62d4109923447b8b11b15a68b0e66f85acc97fc476aad86ede"
-        },
-        {
-          "field": "body.0.paragraphs.2",
-          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
-        },
-        {
-          "field": "body.0.paragraphs.3",
           "sha256": "383de0cf1854585529d9deee4ec9802ee6ea2ab6c6857eeb5e71daec05b669b6"
         },
         {
-          "field": "body.0.paragraphs.4",
+          "field": "body.0.paragraphs.1",
           "sha256": "b6f79591da19fc257518363bfe64acdedc6b5cad3f285a6c4ccc5d8befe64b83"
         },
         {
-          "field": "body.0.paragraphs.5",
+          "field": "body.0.paragraphs.2",
           "sha256": "04eb848e7448ec802bb4aa083cc80cfac2621db24b653ba8b38c03d36c594ec2"
         },
         {
-          "field": "body.0.paragraphs.6",
+          "field": "body.0.paragraphs.3",
           "sha256": "0693274d17813cc4b8cfa8b0c20e5993eba9410710ca9dd184161f47ee5c9c23"
         },
         {
-          "field": "body.0.paragraphs.7",
+          "field": "body.0.paragraphs.4",
           "sha256": "673d7764b4b286b08ba89927cdef9b467286f8042c0bed7b8e68a3e0420f713f"
         },
         {
-          "field": "body.0.paragraphs.8",
+          "field": "body.0.paragraphs.5",
           "sha256": "55d80f84e5ce8893253bb8211eea642356e09d975756b6b56ce4c08863c5aade"
         },
         {
-          "field": "body.0.paragraphs.9",
+          "field": "body.0.paragraphs.6",
           "sha256": "67dfe729d90d13e6f9a05249fe8560dea5212729112fa537aaabd36d09be38a3"
         },
         {
-          "field": "body.0.paragraphs.10",
+          "field": "body.0.paragraphs.7",
           "sha256": "b7623a6ac5a12145e4c5b32c1420ebb8b115cdf6d8ded5acbdb226de47492367"
         },
         {
-          "field": "body.0.paragraphs.11",
+          "field": "body.0.paragraphs.8",
           "sha256": "2dbd1a27fb22432f10f53a6c3eef51843996c1c0409564b160b4a9ac917d20c5"
-        },
-        {
-          "field": "body.0.paragraphs.12",
-          "sha256": "e75bb1b593ea77411bdcbedee002579bb2ca7018c644809f3917f8fddf480d36"
-        },
-        {
-          "field": "body.0.paragraphs.13",
-          "sha256": "9cd59c2a33262cc84d24f6333a4a41225bbef89cd2574454a148c2e255570b08"
-        },
-        {
-          "field": "body.0.paragraphs.14",
-          "sha256": "787dc52ce30b7fe6f5ae8f3e4ecee9f23c636b93349c91e21793be7023eb1a95"
-        },
-        {
-          "field": "body.0.paragraphs.15",
-          "sha256": "686c6f813f3dd209e6fc139fe4c185fb3d0109157b1f4ccec565b1eb29349c51"
         }
       ],
       "changes": [
@@ -36407,6 +36379,20 @@
         "ids": [
           "P278.1"
         ]
+      },
+      "presentationCleanup": {
+        "ownerApproved": true,
+        "removedSourceParagraphs": [
+          0,
+          1,
+          2,
+          12,
+          13,
+          14,
+          15
+        ],
+        "substantiveParagraphsUnchanged": true,
+        "evidence": "../taleban-presentation-cleanup-2026-12-23/cleanup.json"
       }
     },
     {

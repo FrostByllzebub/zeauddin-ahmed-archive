@@ -11,6 +11,13 @@ const removed:Record<number,string>={
  12:'ahmedzeauddin0@gmail.com',
 };
 export function applyCatalogCleanup(article:ArchiveArticle):ArchiveArticle{
+ if(article.slug==='2021-09-25-taleban-shasne-shriya-ain'){
+  const paragraphs=article.body[0]?.paragraphs;
+  const removed:Record<number,string>={0:'প্রকাশ: ২৫ সেপ্টেম্বর ২০২১, ১১:৫৬ এএম',1:'তালেবান শাসনে শরিয়া আইন',2:'জিয়াউদ্দীন আহমেদ',12:'জিয়াউদ্দীন আহমেদ',13:'সাবেক নির্বাহী পরিচালক',14:'বাংলাদেশ ব্যাংক',15:article.originalUrl};
+  if(article.body.length!==1||paragraphs?.length!==16||Object.entries(removed).some(([index,text])=>paragraphs[Number(index)]!==text))throw Error('Owner-requested cleanup source changed '+article.slug);
+  return {...article,body:[{...article.body[0],paragraphs:paragraphs.slice(3,12)}]};
+ }
+
  if(article.slug==='2021-06-18-atirikt-atirnjn'){
   const paragraphs=article.body[0]?.paragraphs;
   const opening=['আজ শুক্রবার, ১৮ জুন, ২০২১; সাপ্তাহিক ‘সাম্প্রতিক দেশকাল’ পত্রিকায় প্রকাশিত:','অতিরিক্ত-অতিরঞ্জন','জিয়াউদ্দীন আহমেদ'];
@@ -40,6 +47,17 @@ export function applyCatalogCleanup(article:ArchiveArticle):ArchiveArticle{
 
 // Audit overlays retain source coordinates even after the approved presentation cleanup.
 export function catalogSourceFieldToCurrentField(article:ArchiveArticle,field:string):string{
+ if(article.slug==='2021-09-25-taleban-shasne-shriya-ain'){
+  const match=/^body\.0\.paragraphs\.(\d+)$/.exec(field);
+  if(!match)return field;
+  const count=article.body[0]?.paragraphs.length;
+  if(article.body.length!==1||(count!==16&&count!==9))throw Error('Unknown cleanup shape '+article.slug);
+  if(count===16)return field;
+  const index=Number(match[1]);
+  if(index<3||index>11)throw Error('Copy edit targets removed source paragraph '+article.slug+'/'+index);
+  return `body.0.paragraphs.${index-3}`;
+ }
+
  if(article.slug==='2021-06-18-atirikt-atirnjn'){
   const match=/^body\.0\.paragraphs\.(\d+)$/.exec(field);
   if(!match)return field;

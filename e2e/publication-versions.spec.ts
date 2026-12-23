@@ -30,6 +30,12 @@ test('owner-confirmed Deshkal attribution and cleaned June article are visible',
  for(const slug of ['2021-09-25-taleban-shasne-shriya-ain','2021-06-18-atirikt-atirnjn']){
   await page.goto('/articles/'+slug);
   await expect(page.locator('main')).toContainText('সাম্প্রতিক দেশকাল');
+  if(slug.startsWith('2021-09')){
+   await expect(page.locator('.article-body p')).toHaveCount(9);
+   await expect(page.locator('.article-body')).not.toContainText('প্রকাশ: ২৫ সেপ্টেম্বর ২০২১');
+   await expect(page.locator('.article-body')).not.toContainText('সাবেক নির্বাহী পরিচালক');
+   await expect(page.locator('a[href*="210957828"]')).toHaveCount(1);
+  }
  }
  const body=page.locator('.article-body');
  await expect(body.locator('p')).toHaveCount(7);
