@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-12-23T10:16:43.701741+00:00",
+  "productionVersion": 332,
+  "sourceCommit": "a345b431e48f7e1b57516e1677628aeece112a46",
+  "githubCodeCommit": "a425da23dae2857dd1d8d6572447d4794115aca1",
+  "deploymentId": "appgdep_6b2b9f66f3ec8191bb0265bc9069e9bd",
+  "deploymentStatus": "succeeded",
+  "url": "https://zeauddinahmed.com",
+  "identity": {
+    "format": 1,
+    "fingerprint": "e8a3b01e5b236505c0935dccb90fbdb2d7bbab67ae5eb28f6fb774897c85309a",
+    "files": 834,
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "environment": "production",
+    "catalogRevision": "28d2d881e8f26382d468fec46416d47261a3f5df9c74f37f3d867619d14b7602"
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "contentPresent": true
+    },
+    {
+      "path": "/archive",
+      "status": 200,
+      "contentPresent": true
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "contentPresent": true
+    },
+    {
+      "path": "/memories",
+      "status": 200,
+      "contentPresent": true
+    },
+    {
+      "path": "/policies",
+      "status": 200,
+      "contentPresent": true
+    },
+    {
+      "path": "/articles/2026-12-13-shotto-bola-kintu-baron",
+      "status": 200,
+      "contentPresent": true
+    }
+  ],
+  "healthPassed": true,
+  "bengaliSearchPassed": true,
+  "productionEnvironmentRevision": 3,
+  "provenanceVerification": "postponed",
+  "unavailableAttachmentsFlagged": 3,
+  "liveBrowserPaginationVerified": true
+}

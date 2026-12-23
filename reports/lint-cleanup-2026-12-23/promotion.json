@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "candidate": {
+    "githubCommit": "a425da23dae2857dd1d8d6572447d4794115aca1",
+    "fingerprint": "e8a3b01e5b236505c0935dccb90fbdb2d7bbab67ae5eb28f6fb774897c85309a",
+    "payloadSHA256": "ee10a18840c343177a867a6f1b6d8dd562477af9ee8594321e8edf8c083e4a92",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b"
+  },
+  "ci": {
+    "commit": "a425da23dae2857dd1d8d6572447d4794115aca1",
+    "conclusion": "success",
+    "url": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51305128307"
+  },
+  "production": {
+    "projectId": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "previousVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_0ec553e994f48191b411e01781a01a3f"
+  },
+  "staging": {
+    "projectId": "appgprj_6b2af3dc902881919d058dbd26f184d4",
+    "versionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_fcf03e3a2ce881918a7ade6d638149b9",
+    "ownerOnly": true,
+    "syntheticOnly": true,
+    "fingerprint": "e8a3b01e5b236505c0935dccb90fbdb2d7bbab67ae5eb28f6fb774897c85309a",
+    "payloadSHA256": "ee10a18840c343177a867a6f1b6d8dd562477af9ee8594321e8edf8c083e4a92",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "checksPassed": true
+  },
+  "rollback": {
+    "rehearsed": true,
+    "dataPreserved": true,
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "fromVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_fcf03e3a2ce881918a7ade6d638149b9",
+    "toVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_3ba6268514f081919abb598aecd11656",
+    "rollbackDeploymentId": "appgdep_6b2b9e14fb1481919f62d057b6ac3963",
+    "rollforwardDeploymentId": "appgdep_6b2b9e4aa550819199fe9ff96248e709",
+    "verificationScope": "Hosted baseline and restored candidate fingerprints verified. Complete synthetic D1 submission row including its object reference unchanged before rollback, after rollback and after restoration; schema unchanged. No production data reads, restores or storage changes. No new R2 object-byte recovery check claimed."
+  },
+  "provenanceVerification": "postponed"
+}
