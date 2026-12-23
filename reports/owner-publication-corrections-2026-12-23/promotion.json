@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "candidate": {
+    "githubCommit": "2e601629252206fcf84d884baca98acf29be0ea3",
+    "fingerprint": "5fdfc30d60478d06c7076f744884de4e40407344e707f180f1d89928c990b562",
+    "payloadSHA256": "26f7b5a9b47a772b8ab1f2ce626c469a362898f5bdabe7e7410ceae0efe0e4ad",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b"
+  },
+  "ci": {
+    "commit": "2e601629252206fcf84d884baca98acf29be0ea3",
+    "conclusion": "success",
+    "url": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51325277574"
+  },
+  "production": {
+    "projectId": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "previousVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_59057192583c8191af90a8297b31078b"
+  },
+  "staging": {
+    "projectId": "appgprj_6b2af3dc902881919d058dbd26f184d4",
+    "versionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_78f915ec34648191bc7648a53a2142ee",
+    "ownerOnly": true,
+    "syntheticOnly": true,
+    "fingerprint": "5fdfc30d60478d06c7076f744884de4e40407344e707f180f1d89928c990b562",
+    "payloadSHA256": "26f7b5a9b47a772b8ab1f2ce626c469a362898f5bdabe7e7410ceae0efe0e4ad",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "checksPassed": true
+  },
+  "rollback": {
+    "rehearsed": true,
+    "dataPreserved": true,
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "fromVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_78f915ec34648191bc7648a53a2142ee",
+    "toVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_a01e6fbca7888191a678661eace45570",
+    "rollbackDeploymentId": "appgdep_6b2bb70b9a0c8191a2d329394a7c8883",
+    "rollforwardDeploymentId": "appgdep_6b2bb759be708191b6a65e86da85fa35",
+    "verificationScope": "Hosted baseline/candidate identity and complete retained synthetic D1 submission row including object reference unchanged. Stale private audience token was refreshed before successful baseline verification. No new R2 byte recovery check."
+  },
+  "provenanceVerification": "postponed"
+}

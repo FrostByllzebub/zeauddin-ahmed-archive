@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "commit": "2e601629252206fcf84d884baca98acf29be0ea3",
+  "fingerprint": "5fdfc30d60478d06c7076f744884de4e40407344e707f180f1d89928c990b562",
+  "files": 836,
+  "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+  "ciPayloadSHA256": "2a6f60104243cd7e885f1f2efdd2f5a5db7769d422a2bec71c834c2830f4d986",
+  "checks": {
+    "lint": true,
+    "repository": true,
+    "dependencies": true,
+    "buildTestsTypes": true,
+    "browser": true
+  }
+}

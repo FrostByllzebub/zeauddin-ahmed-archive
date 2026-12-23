@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-12-23T12:00:13.793576+00:00",
+  "version": 334,
+  "sourceCommit": "d71aadaf22f6095129648384a60d6b39ca1d38e9",
+  "githubCodeCommit": "2e601629252206fcf84d884baca98acf29be0ea3",
+  "deploymentId": "appgdep_6b2bb790eb8c8191a89f52f653b03676",
+  "checks": [
+    {
+      "slug": "2021-06-18-atirikt-atirnjn",
+      "liveDeshkalAttribution": true,
+      "JuneCleanupAndOriginalUrlRetained": true
+    },
+    {
+      "slug": "2021-09-25-taleban-shasne-shriya-ain",
+      "liveDeshkalAttribution": true,
+      "JuneCleanupAndOriginalUrlRetained": false
+    }
+  ],
+  "lint": "zero errors/warnings",
+  "unitTestsPassed": 157,
+  "browserJourneysPassed": 136,
+  "focusedLocalBrowserChecksPassed": 3,
+  "preservedAssetsVerified": 690,
+  "unavailableAttachmentsFlagged": 3,
+  "provenanceVerification": "postponed",
+  "historicalLedgerLimitation": "Pre-existing coverage gap: 503 active rows for 506 catalog works; broader audit not resumed.",
+  "identity": {
+    "format": 1,
+    "fingerprint": "5fdfc30d60478d06c7076f744884de4e40407344e707f180f1d89928c990b562",
+    "files": 836,
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "environment": "production",
+    "catalogRevision": "23a41b319b1fba0a86a6bba8a2e75cc769d517e1ea63bcc504767bbd2e917947"
+  }
+}
