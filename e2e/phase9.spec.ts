@@ -35,6 +35,7 @@ test('shared comparison evidence',async({page})=>{
  const ids=archiveMetadata.slice(0,2).map(a=>a.slug);
  await page.goto('/explore?compare='+ids.join('&compare=')+'#compare');
  await expect(page.locator('#compare blockquote a')).toHaveCount(2);
+ await expect(page.locator('#compare').getByRole('heading',{level:2})).toHaveCount(1);
  await expect(page.locator('#compare blockquote a').first()).toHaveAttribute('href',/\#p-\d+-\d+/);
 });
 test('contact data held locally',async({page})=>{

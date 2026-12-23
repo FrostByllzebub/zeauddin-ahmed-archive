@@ -83,7 +83,7 @@ export default function CompareNine(){
  <button disabled={busy} onClick={()=>{type('');query('');list(undefined);mark([]);select([]);pick([]);choose('');start('');end('');say('');history.replaceState(null,'','/explore#compare');}}>সব মুছুন</button></div>
  {!!rows.length&&<details><summary>নিজে বেছে নিন ({selected.length.toLocaleString('bn')}/৩)</summary>
  <div className="choices-nine">{open&&rows.map(a=><label key={a.slug}><input type="checkbox" disabled={selected.length>=3&&!chosen.includes(a.slug)} checked={chosen.includes(a.slug)} onChange={()=>mark(chosen.includes(a.slug)?chosen.filter(x=>x!==a.slug):[...chosen,a.slug])}/>{a.publishedDateLabel} · {a.title}</label>)}</div></details>}
- {!!selected.length&&<><p>{q?'মিলে যাওয়া বাক্য':'প্রথম অনুচ্ছেদ'} · এগুলো লেখকের বক্তব্য। সময়ের ব্যবধানে মত বদলেছে কি না, পূর্ণ লেখা পড়ে দেখুন।</p>
+ {!!selected.length&&<><h2 className="sr-only">বাছাই করা লেখার তুলনা</h2><p>{q?'মিলে যাওয়া বাক্য':'প্রথম অনুচ্ছেদ'} · এগুলো লেখকের বক্তব্য। সময়ের ব্যবধানে মত বদলেছে কি না, পূর্ণ লেখা পড়ে দেখুন।</p>
  <a href={link}>এই তুলনার স্থায়ী লিংক</a>
  <div className="grid-nine">{selected.map(a=><Extract key={a.slug+':'+q} work={a} q={q}/>)}</div></>}
  </details>;
