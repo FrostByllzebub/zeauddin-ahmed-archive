@@ -243,6 +243,10 @@ export const articleImages: Record<string, { width: number; height: number }> = 
     "width": 1280,
     "height": 720
   },
+  "/articles/2026-12-10-moodys-er-ray-bank-khat-very-weak-plus-chikitsa-kothay.webp": {
+    "width": 1600,
+    "height": 900
+  },
   "/articles/2026-12-13-shotto-bola-kintu-baron.jpg": {
     "width": 1280,
     "height": 720

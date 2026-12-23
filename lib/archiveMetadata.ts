@@ -21,6 +21,13 @@ export const archiveMetadata = [
     "publishedDateLabel": "১৩ ডিসেম্বর ২০২৬"
   },
   {
+    "slug": "2026-12-10-moodys-er-ray-bank-khat-very-weak-plus-chikitsa-kothay",
+    "title": "মুডিসের রায়: ব্যাংক খাত ‘ভেরি উইক প্লাস’, চিকিৎসা কোথায়?",
+    "publication": "চরচা",
+    "publishedAt": "2026-12-10",
+    "publishedDateLabel": "১০ ডিসেম্বর ২০২৬"
+  },
+  {
     "slug": "2026-12-06-islamabade-dariye-itihasher-kon-path-dilen-speaker",
     "title": "ইসলামাবাদে দাঁড়িয়ে ইতিহাসের কোন পাঠ দিলেন স্পিকার?",
     "publication": "সংবাদ",

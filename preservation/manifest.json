@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
-  "catalogArticles": 505,
+  "catalogArticles": 506,
   "articlesWithoutOriginalUrl": 276,
-  "knownPrimarySourceUrls": 229,
-  "checkedSourceUrls": 229,
-  "inventoriedPrimarySourceUrls": 229,
+  "knownPrimarySourceUrls": 230,
+  "checkedSourceUrls": 230,
+  "inventoriedPrimarySourceUrls": 230,
   "summary": {
-    "captured": 195,
+    "captured": 196,
     "article_not_visible": 34,
     "blocked": 0,
     "pending_capture": 0,
     "additionalPublicationsCaptured": 1
   },
-  "reconciledAt": "2026-12-23T06:40:39.483311+00:00",
+  "reconciledAt": "2026-12-23T07:05:09.880871+00:00",
   "captureDescription": "Source-faithful screenshots and visual PDFs of publisher pages. Article-region capture excludes unrelated infinite feeds where necessary. Not publisher-issued PDFs. Original URLs are retained even when unavailable.",
   "scope": "Canonical primary source outcomes plus separately retained verified additional publications. Pending capture is not captured or unavailable. catalogIdentity records current article metadata; historical capture fields and unchanged assets remain preserved.",
   "previousManifest": {
@@ -10900,6 +10900,50 @@
           "path": "preservation/originals/2026-12-19-pahare-barbar-roktopat-shanti-odhora-keno/provenance-20261219.json",
           "bytes": 1838,
           "sha256": "264fc97b2ce44ce5258de5af1ae483f4e0fc784516f2d7e457bb954b3d958927"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-10-moodys-er-ray-bank-khat-very-weak-plus-chikitsa-kothay",
+      "url": "https://www.chaarcha.com/thoughts/chkaxgg067f9",
+      "resolvedUrl": "https://www.chaarcha.com/thoughts/chkaxgg067f9",
+      "status": "captured",
+      "checkedAt": "2026-12-23T07:05:09.880871+00:00",
+      "retriedAt": null,
+      "pdf": "preservation/originals/2026-12-10-moodys-er-ray-bank-khat-very-weak-plus-chikitsa-kothay/source-20261210.pdf",
+      "screenshot": "preservation/originals/2026-12-10-moodys-er-ray-bank-khat-very-weak-plus-chikitsa-kothay/source-20261210.png",
+      "captureType": "Unchanged full-page original publisher screenshot embedded in visual PDF; not a publisher-issued downloadable PDF or archive re-typesetting.",
+      "title": "মুডিসের রায়: ব্যাংক খাত ‘ভেরি উইক প্লাস’, চিকিৎসা কোথায়?",
+      "publication": "চরচা",
+      "catalogIdentity": {
+        "title": "মুডিসের রায়: ব্যাংক খাত ‘ভেরি উইক প্লাস’, চিকিৎসা কোথায়?",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "publication": "চরচা",
+        "onlineDate": "2026-12-10",
+        "publishedDateLabel": "১০ ডিসেম্বর ২০২৬",
+        "printedDate": null
+      },
+      "provenance": "preservation/originals/2026-12-10-moodys-er-ray-bank-khat-very-weak-plus-chikitsa-kothay/provenance-20261210.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2026-12-10-moodys-er-ray-bank-khat-very-weak-plus-chikitsa-kothay/source-20261210.pdf",
+          "bytes": 1407223,
+          "sha256": "d3400d2cbae87eefd94ce6d828e607e2b44b89cc61d85063bf8dc58b339bce17"
+        },
+        {
+          "path": "preservation/originals/2026-12-10-moodys-er-ray-bank-khat-very-weak-plus-chikitsa-kothay/source-20261210.png",
+          "bytes": 1124006,
+          "sha256": "625c26d930c07fec3458e6900d0f974afe91dd46f9e219c05ee8f8a320375258"
+        },
+        {
+          "path": "preservation/originals/2026-12-10-moodys-er-ray-bank-khat-very-weak-plus-chikitsa-kothay/publisher-original.webp",
+          "bytes": 229314,
+          "sha256": "043a3f596e66862a834eefe71da2946df45e17dc4f18d44fcf2a49d12b3029d2"
+        },
+        {
+          "path": "preservation/originals/2026-12-10-moodys-er-ray-bank-khat-very-weak-plus-chikitsa-kothay/provenance-20261210.json",
+          "bytes": 1998,
+          "sha256": "7e15ee73eb2d453648c8c67a1cb95299c63dd9ddf7bc2325e3134f3f7bfe22d4"
         }
       ]
     }
