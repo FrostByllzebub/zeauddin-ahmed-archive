@@ -1,5 +1,6 @@
 import {normalizeSearchText} from './search-normalization';
 const terms:Record<string,string>={
+ 'mudrasphiti':'মূল্যস্ফীতি','banking sector':'ব্যাংকিং খাত','muktijoddha':'মুক্তিযোদ্ধা','shongbad':'সংবাদ','rin khelapi':'ঋণ খেলাপি','নিরবাচন':'নির্বাচন','বাংলাদশ':'বাংলাদেশ',
  'khelapi rin':'খেলাপি ঋণ','khelapi reen':'খেলাপি ঋণ','bad loans':'খেলাপি ঋণ','খেলাপী ঋণ':'খেলাপি ঋণ','মূল্যস্ফিতি':'মূল্যস্ফীতি','মুদ্রাস্ফীতি':'মূল্যস্ফীতি',
  'bangladesh bank':'বাংলাদেশ ব্যাংক','bangladesh':'বাংলাদেশ','ব্যাঙ্ক':'ব্যাংক','banking':'ব্যাংকিং','bank':'ব্যাংক','taka':'টাকা','nirbachon':'নির্বাচন','election':'নির্বাচন','inflation':'মূল্যস্ফীতি','mullosfiti':'মূল্যস্ফীতি','muktijuddho':'মুক্তিযুদ্ধ','muktijuddo':'মুক্তিযুদ্ধ','mujib':'মুজিব','hasina':'হাসিনা','rohingya':'রোহিঙ্গা','india':'ভারত','palestine':'ফিলিস্তিন','গাজা উপত্যকা':'গাজা উপত্যকা','gaza':'গাজা','pakistan':'পাকিস্তান','china':'চীন','america':'আমেরিকা','imf':'আইএমএফ','united nations':'জাতিসংঘ','dollar':'ডলার','budget':'বাজেট','corruption':'দুর্নীতি','durniti':'দুর্নীতি','rajniti':'রাজনীতি','orthoniti':'অর্থনীতি','dhaka':'ঢাকা','sangbad':'সংবাদ','deshkal':'দেশকাল','বাংগলাদেশ':'বাংলাদেশ'};
 const sorted=Object.keys(terms).sort((a,b)=>b.length-a.length);

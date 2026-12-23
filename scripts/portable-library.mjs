@@ -38,7 +38,9 @@ for(const b of books){
   put(file,fs.readFileSync('public/'+file));
  }
 }
+put('bibliography.csv',fs.readFileSync('public/bibliography.csv'));
+put('biography.pdf',fs.readFileSync('public/biography.pdf'));
 put('catalog.json',JSON.stringify(catalog));
-put('index.html',page('জিয়ার দৃষ্টিতে',books.map(b=>'<p>'+esc(b.title)+' · <a href="editions/'+b.id+'.pdf">PDF</a> · <a href="editions/'+b.id+'.epub">EPUB</a></p>').join('')+'<ol>'+catalog.map(c=>'<li><a href="'+c.slug+'.html">'+esc(c.title)+'</a> · '+esc(c.versions)+'</li>').join('')+'</ol>'));
+put('index.html',page('জিয়ার দৃষ্টিতে','<p><a href="biography.pdf">লেখক পরিচিতি</a> · <a href="bibliography.csv">গ্রন্থপঞ্জি</a> · <a href="catalog.json">JSON</a></p>'+books.map(b=>'<p>'+esc(b.title)+' · <a href="editions/'+b.id+'.pdf">PDF</a> · <a href="editions/'+b.id+'.epub">EPUB</a></p>').join('')+'<ol>'+catalog.map(c=>'<li><a href="'+c.slug+'.html">'+esc(c.title)+'</a> · '+esc(c.versions)+'</li>').join('')+'</ol>'));
 put('manifest.json',JSON.stringify(files,null,2));
 console.log('Portable archive',catalog.length,'works',books.length,'books');

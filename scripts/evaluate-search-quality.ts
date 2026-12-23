@@ -4,7 +4,7 @@ import {retrieveSources} from '../server/archive-assistant';
 import {handleArchiveSearch} from '../server/archive-search';
 const fixture=JSON.parse(fs.readFileSync('reports/search-answer-quality/evaluation-set.json','utf8'));
 const expansion=JSON.parse(fs.readFileSync('reports/phase4/questions.json','utf8'));
-fixture.cases.push(...expansion,...JSON.parse(fs.readFileSync('reports/phase5/questions.json','utf8')));fixture.version=4;
+fixture.cases.push(...expansion,...JSON.parse(fs.readFileSync('reports/phase5/questions.json','utf8')));fixture.cases.push(...JSON.parse(fs.readFileSync('reports/phase6/questions.json','utf8')));fixture.version=5;
 const checks=[];const times:number[]=[];
 for(const c of fixture.cases){
  const started=performance.now(),found=retrieveSources(c.question).sources;times.push(performance.now()-started);

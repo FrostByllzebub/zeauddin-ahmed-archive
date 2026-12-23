@@ -7,7 +7,7 @@ export default function Bibliography(){
  const works=archiveMetadata.filter(a=>a.publication!=='অপ্রকাশিত পাণ্ডুলিপি').sort((a,b)=>a.publishedAt.localeCompare(b.publishedAt));
  const years=[...new Set(works.map(a=>a.publishedAt.slice(0,4)))];
  return <div className="site-shell"><header className="site-header"><SiteBrand/><nav><a href="/archive">আর্কাইভ</a><a href="/explore">সংকলন</a></nav></header>
- <main id="main-content" tabIndex={-1} className="reading-room guide"><h1>প্রকাশিত লেখার তালিকা</h1>
+ <main id="main-content" tabIndex={-1} className="reading-room guide"><h1>প্রকাশিত লেখার তালিকা</h1><nav className="room-controls"><a download href="/bibliography.csv">তালিকা নামান (CSV)</a><a href={'/statistics'}>পরিসংখ্যান ↗</a></nav>
  <p>জিয়াউদ্দীন আহমেদ · {works.length.toLocaleString('bn')}টি লেখা। প্রথম প্রকাশের বছর অনুযায়ী সাজানো।</p>
  <nav className="room-controls" aria-label="প্রকাশের বছর">{years.map(y=><a key={y} href={'#y'+y}>{Number(y).toLocaleString('bn',{useGrouping:false})}</a>)}</nav>
  {years.map(y=><section id={'y'+y} key={y}><h2>{Number(y).toLocaleString('bn',{useGrouping:false})}</h2><ol>{works.filter(a=>a.publishedAt.startsWith(y)).map(a=><li key={a.slug}><a href={'/articles/'+a.slug}>{a.title}</a><small>{a.publication} · {a.publishedDateLabel}{editions(a).slice(1).map(e=>' · '+e.publication+' ('+e.publishedDateLabel+')').join('')}</small></li>)}</ol><a href="#main-content">শুরুতে ফিরুন ↑</a></section>)}</main>

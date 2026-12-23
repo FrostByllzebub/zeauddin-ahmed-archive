@@ -32,7 +32,19 @@ const status=re=>{const j=jobs.find(x=>re.test(x.workflowName));return j?j.concl
 const sitemap=fs.readFileSync('public/sitemap.xml','utf8');
 const queue=fs.existsSync('../discovery-private/queue.json')?read('../discovery-private/queue.json'):null;
 const projections=fs.existsSync('output/capacity/latest.json')?read('output/capacity/latest.json').cases:[];
+const media=read('lib/reading-stats.json');
+const gaps=articles.filter(a=>a.publicationStatus!=='unpublished').flatMap(a=>{
+ const issues=[],record=index.records.find(r=>r.slug===a.slug);
+ if(media.find(r=>r.slug===a.slug)?.cover==='default')issues.push('প্রতীকী প্রচ্ছদ বাকি');
+ if(!a.publication||!a.publishedAt||a.publishedDateLabel.includes('অনির্দিষ্ট'))issues.push('প্রকাশনার তথ্য');
+ if(!record?.pdf||!record?.screenshot)issues.push('প্রকাশকের সংরক্ষিত কপি দেখুন');
+ return issues.length?[{slug:a.slug,issues}]:[];
+});
 const report={
+ 'গত সাত দিনে প্রকাশিত':articles.filter(a=>a.publicationStatus!=='unpublished'&&Date.now()-Date.parse(a.publishedAt)>=0&&Date.now()-Date.parse(a.publishedAt)<604800000).length,
+ 'সম্ভাব্য মিল':pairs.size,
+ 'প্রকাশনার তথ্য অসম্পূর্ণ':articles.filter(a=>!a.publication||!a.publishedAt||a.publishedDateLabel.includes('অনির্দিষ্ট')).length,
+ 'পিডিএফ বা স্ক্রিনশট অনুপস্থিত':index.records.filter(r=>!r.pdf||!r.screenshot).length,
  'প্রকাশযোগ্য বই':read('lib/reading-editions.json').books.length,
  'সম্ভাব্য আকার (MiB)':projections.map(c=>c.count+' → '+c.estimatedPayloadMiB).join(' · ')||'—',
  'নতুন লেখার পর্যালোচনা বাকি':queue?.pending.length??'—',
@@ -56,5 +68,5 @@ const report={
  'ব্রাউজার ও প্রবেশগম্যতা':status(/validat|browser|quality|archive ci/i)
 };
 fs.mkdirSync('output/desk',{recursive:true});
-fs.writeFileSync('output/desk/report.json',JSON.stringify({format:'desk-v3',report,pairs:[...pairs]},null,2));
+fs.writeFileSync('output/desk/report.json',JSON.stringify({format:'desk-v3',report,gaps,pairs:[...pairs]},null,2));
 console.log(report);

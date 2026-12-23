@@ -18,6 +18,8 @@ import {parseLookup} from '../../lib/discovery';
 import { fetchArchiveJson,scoreArchiveRecord, matchingRecordIndexes, filterSearchRecords, loadSearchShard, readArchiveQuery, archiveUrl } from "../../lib/archive-search";
 import type { SearchRecord } from "../../lib/archive-search";
 
+import {SearchTools} from '../../components/research-search';
+import {researchQuery} from '../../lib/research-query';
 const allPublicationsLabel = "সব প্রকাশনা";
 const allYearsLabel = "সব বছর";
 const bengaliDigits = "০১২৩৪৫৬৭৮৯";
@@ -47,7 +49,8 @@ const crossYears = new Set(archiveMetadata.flatMap(a=>editions(a).filter(e=>e.pu
 function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
   const initialParams = new URLSearchParams(search);
   const initialQuery = readArchiveQuery(initialParams, publicationOptions);
-  const [from,setFrom]=useState(initialParams.get('from')||''),[to,setTo]=useState(initialParams.get('to')||'');
+  const initialWords=researchQuery(initialQuery.query,publicationOptions.map(e=>e.publication));
+  const [from,setFrom]=useState(initialParams.get('from')||initialWords?.from||''),[to,setTo]=useState(initialParams.get('to')||initialWords?.to||'');
   const [correct,setCorrect]=useState({raw:'',value:''});
   const initialTopic = initialParams.get("topic") ?? "";
   const [visibleCount,setVisibleCount] = useState(16);
@@ -57,16 +60,20 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
   const [savedOnly,setSavedOnly] = useState(initialParams.get("saved") === "1");
   const [savedSlugs,setSavedSlugs] = useState<string[]>(() => ready ? readReaderState().saved : []);
   const urlReady = ready;
-  const [query, setQuery] = useState(initialQuery.query);
+  const interpreted=initialWords;
+  const [query,setQuery]=useState(interpreted?.q??initialQuery.query);
+  const [picked,pick]=useState(initialParams.getAll('paper').filter(p=>publicationOptions.some(e=>e.publication===p)));
+  const [tags,tag]=useState(initialParams.getAll('subject').filter(t=>topicNames.some(x=>x===t)));
+  const natural=researchQuery(query,publicationOptions.map(e=>e.publication));
   const [searchRecords, setSearchRecords] = useState<SearchRecord[]>([]);
   const [loadedSearch, setLoadedSearch] = useState("");
   const [indexError, setIndexError] = useState(false);
-  const [activeFilter, setActiveFilter] = useState({ publication: initialQuery.publication || allPublicationsLabel, year: initialQuery.year || allYearsLabel });
+  const [activeFilter, setActiveFilter] = useState({ publication: initialQuery.publication || interpreted?.paper || allPublicationsLabel, year: initialQuery.year || allYearsLabel });
   const lookup=(correct.raw===query&&correct.value)||parseLookup(query).text;
   const searchKey = JSON.stringify([query, activeFilter.year]);
   const resultsReady = loadedSearch === searchKey;
   const searchInputRef = useRef<HTMLInputElement>(null);
-  const hasFilters = !!from||!!to|| Boolean(topic) || savedOnly || query.trim().length > 0 || activeFilter.publication !== allPublicationsLabel || activeFilter.year !== allYearsLabel;
+  const hasFilters = !!picked.length||!!tags.length|| !!from||!!to|| Boolean(topic) || savedOnly || query.trim().length > 0 || activeFilter.publication !== allPublicationsLabel || activeFilter.year !== allYearsLabel;
 
   useEffect(() => {
     const update=()=>setSavedSlugs(readReaderState().saved);
@@ -115,8 +122,9 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
       activeFilter.publication === allPublicationsLabel ? "" : activeFilter.publication,
       activeFilter.year === allYearsLabel ? "" : activeFilter.year);
     const url=new URL(next,window.location.origin); if(from)url.searchParams.set('from',from);if(to)url.searchParams.set('to',to);if(savedOnly) url.searchParams.set("saved","1"); if(topic) url.searchParams.set("topic",topic);
+    picked.forEach(p=>url.searchParams.append('paper',p));tags.forEach(t=>url.searchParams.append('subject',t));
     window.history.replaceState(null, "",url.pathname+url.search);
-  }, [activeFilter, query, urlReady, savedOnly, topic,from,to]);
+  }, [activeFilter, query, urlReady, savedOnly, topic,from,to,picked,tags]);
 
   const publications = [...new Set(publicationOptions.map((article) => article.publication).filter(Boolean))].sort((a, b) => a.localeCompare(b, "bn-BD"));
   const years = [...new Set(publicationOptions.map((article) => article.publishedAt.slice(0, 4)).filter(Boolean))].sort().reverse();
@@ -131,7 +139,8 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
         return article ? { record, article, index:metadataOrder.get(record.slug)??index } : null;
       })
       .filter((item): item is { record: SearchRecord; article: (typeof archiveMetadata)[number]; index: number } => item !== null
-        && ((!from&&!to)||editions(item.article).some(e=>!!exactPublicationDate(e)&&(!from||e.publishedAt>=from)&&(!to||e.publishedAt<=to)&&(activeFilter.publication===allPublicationsLabel||e.publication===activeFilter.publication)&&(activeFilter.year===allYearsLabel||e.publishedAt.slice(0,4)===activeFilter.year)))
+        && ((!picked.length&&!from&&!to)||editions(item.article).some(e=>(!picked.length||picked.includes(e.publication))&&((!from&&!to)||!!exactPublicationDate(e))&&(!from||e.publishedAt>=from)&&(!to||e.publishedAt<=to)&&(activeFilter.publication===allPublicationsLabel||e.publication===activeFilter.publication)&&(activeFilter.year===allYearsLabel||e.publishedAt.slice(0,4)===activeFilter.year)))
+        && (!tags.length||tags.some(t=>topicSlugs(t).includes(item.article.slug)))
         && (!topic || topicSlugs(topic).includes(item.article.slug))
         && (!savedOnly || savedSlugs.includes(item.article.slug))
       )
@@ -140,13 +149,13 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
           ? a.record.serverRank-b.record.serverRank
           : scoreArchiveRecord(b.record, query) - scoreArchiveRecord(a.record, query) || a.index - b.index
         : a.index - b.index);
-  }, [activeFilter, resultsReady, query, searchRecords, savedOnly, savedSlugs, topic,from,to]);
+  }, [activeFilter, resultsReady, query, searchRecords, savedOnly, savedSlugs, topic,from,to,picked,tags]);
 
   useEffect(()=>{
     if(!query.trim()||!resultsReady||indexError||filteredArticles.length)return;
     const timer=setTimeout(()=>engage('empty'),1800);return()=>clearTimeout(timer);
   },[query,resultsReady,indexError,filteredArticles.length]);
-  const filterKey = JSON.stringify([query, activeFilter, topic, savedOnly,from,to]);
+  const filterKey = JSON.stringify([query, activeFilter, topic, savedOnly,from,to,picked,tags]);
   const [previousFilter, setPreviousFilter] = useState(filterKey);
   if (previousFilter !== filterKey) {
     setPreviousFilter(filterKey);
@@ -178,10 +187,11 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
     if (searchInputRef.current) searchInputRef.current.value = "";
     setIndexError(false);
     setQuery("");
-    setTopic("");setFrom("");setTo("");
+    pick([]);tag([]);setTopic("");setFrom("");setTo("");
     setSavedOnly(false);
     setActiveFilter({ publication: allPublicationsLabel, year: allYearsLabel });
   };
+  const applyRequest=()=>{if(!natural)return;resetFilters();setQuery(natural.q);setFrom(natural.from);setTo(natural.to);setActiveFilter({publication:natural.paper||allPublicationsLabel,year:allYearsLabel});};
   const loadingSearch = Boolean(query.trim()) && !resultsReady && !indexError;
   const resultLabel = loadingSearch ? "লেখাগুলো খোঁজা হচ্ছে" : hasFilters ? `এই খোঁজে ${filteredArticles.length.toLocaleString("bn-BD")} লেখা` : `সূচি · ${archiveMetadata.length.toLocaleString("bn-BD")} লেখা`;
   const queryActive = Boolean(query.trim());
@@ -198,16 +208,18 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
       <div className="room-controls"><label>শুরু <input type="date" value={from} onChange={e=>setFrom(e.target.value)}/></label><label>শেষ <input type="date" value={to} onChange={e=>setTo(e.target.value)}/></label></div>
       {from&&to&&from>to&&<p role="alert">শেষের তারিখটি শুরুর আগে।</p>}
       <p>হুবহু বাক্যাংশের জন্য “বাংলাদেশ ব্যাংক” লিখুন। শব্দ বাদ দিতে লিখুন ব্যাংক -ঋণ। ইংরেজি হরফেও চেষ্টা করুন, যেমন khelapi rin।</p></details>
+      {ready&&<SearchTools papers={publications} topics={topicNames} active={hasFilters} picked={picked} tags={tags} update={v=>{pick(v);setActiveFilter(a=>({...a,publication:allPublicationsLabel}));}} tag={v=>{tag(v);setTopic('');}}/>}
+      {natural&&<button onClick={applyRequest}>প্রশ্ন অনুযায়ী খুঁজুন · {natural.q} {natural.paper} {natural.from} {natural.to}</button>}
       {lookup&&lookup!==query.trim()&&<p role="status">ফলাফল দেখানো হচ্ছে · {lookup}</p>}
       <div className="archive-toolbar" data-ready={urlReady} role="search" aria-label="আর্কাইভ অনুসন্ধান">
         <label className="sr-only" htmlFor="archive-search">বাংলায় খুঁজুন</label>
         <div className="archive-search-field">
-          <input ref={searchInputRef} id="archive-search" disabled={!urlReady} type="search" inputMode="search" aria-label="শিরোনাম বা বিষয় দিয়ে খুঁজুন" placeholder="শিরোনাম বা বিষয় দিয়ে খুঁজুন…" value={query} onChange={(event) => { setIndexError(false); setQuery(event.target.value); }} onKeyDown={(event) => { if (event.key === "Escape" && query) { event.preventDefault(); clearQuery(); } }} />
+          <input ref={searchInputRef} id="archive-search" disabled={!urlReady} type="search" inputMode="search" aria-label="শিরোনাম বা বিষয় দিয়ে খুঁজুন" placeholder="শিরোনাম বা বিষয় দিয়ে খুঁজুন…" value={query} onChange={(event) => { setIndexError(false); setQuery(event.target.value); }} onKeyDown={(event) => { if(event.key==="Enter"&&natural&&!event.nativeEvent.isComposing){event.preventDefault();applyRequest();} if (event.key === "Escape" && query) { event.preventDefault(); clearQuery(); } }} />
           {query && <button type="button" className="archive-search-clear" aria-label="খোঁজার শব্দ মুছুন" onClick={clearQuery}><span aria-hidden="true">×</span></button>}
         </div>
-        <label className="filter-control"><span className="sr-only">প্রকাশনা</span><select disabled={!urlReady} aria-label="প্রকাশনা" value={activeFilter.publication} onChange={(event) => setActiveFilter((current) => ({ ...current, publication: event.target.value }))}><option value={allPublicationsLabel}>{allPublicationsLabel}</option>{publications.map((publication) => <option key={publication} value={publication}>{publication}</option>)}</select></label>
+        <label className="filter-control"><span className="sr-only">প্রকাশনা</span><select disabled={!urlReady} aria-label="প্রকাশনা" value={activeFilter.publication} onChange={(event) => {pick([]);setActiveFilter((current) => ({ ...current, publication: event.target.value }));}}><option value={allPublicationsLabel}>{allPublicationsLabel}</option>{publications.map((publication) => <option key={publication} value={publication}>{publication}</option>)}</select></label>
         <label className="filter-control"><span className="sr-only">বছর</span><select disabled={!urlReady} aria-label="বছর" value={activeFilter.year} onChange={(event) => setActiveFilter((current) => ({ ...current, year: event.target.value }))}><option value={allYearsLabel}>{allYearsLabel}</option>{years.map((year) => <option key={year} value={year}>{displayYear(year)}</option>)}</select></label>
-        <label className="filter-control"><span className="sr-only">বিষয়</span><select aria-label="বিষয়" disabled={!urlReady} value={topic} onChange={e=>setTopic(e.target.value)}><option value="">সব বিষয়</option>{topicNames.map(t=><option key={t} value={t}>{t}</option>)}</select></label>
+        <label className="filter-control"><span className="sr-only">বিষয়</span><select aria-label="বিষয়" disabled={!urlReady} value={topic} onChange={e=>{tag([]);setTopic(e.target.value);}}><option value="">সব বিষয়</option>{topicNames.map(t=><option key={t} value={t}>{t}</option>)}</select></label>
         {hasFilters && <button type="button" className="archive-reset" onClick={resetFilters}>সব মুছুন</button>}
       </div>
       {topic && <p className="topic-description">{topic} · এই বিষয়ের সব লেখা</p>}

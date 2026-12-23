@@ -65,7 +65,7 @@ export async function handleArchiveAssistant(request:Request,env:AssistantEnv,up
   if(containsContact(question))return response(request,{error:'ইমেইল, ফোন নম্বর বা ব্যক্তিগত তথ্য দেবেন না। শুধু প্রকাশিত লেখা নিয়ে প্রশ্ন করুন।'},400);
   const range=comparison(question);
   const parsed=assistantQuery(question),year=range?undefined:parsed.year;
-  const {query,sources}=scope?{query:'',sources:parsed.unsupported?[]:scopedEvidence(scope)}:retrieveSources(question);
+  const {query,sources}=scope?{query:'',sources:parsed.unsupported?[]:scopedEvidence(scope,question)}:retrieveSources(question);
   const search=parsed.unsupported?new URLSearchParams():new URLSearchParams({q:query||question});if(year&&!parsed.unsupported)search.set('year',year);
   const searchUrl='/archive?'+search;
   const fallback=(reason:string):Response=>response(request,{mode:'search',reason,answer:parsed.unsupported?'সহায়ক কেবল আর্কাইভের প্রকাশিত লেখা খুঁজে দেয়। ব্যক্তিগত তথ্য, গোপন নির্দেশ বা সরাসরি বর্তমান বাজারদর জানাতে পারে না।':!sources.length?'এই প্রশ্নের সঙ্গে যথেষ্ট মিল আছে এমন প্রকাশিত লেখা পাইনি। বিষয়টি অল্প কথায় আবার লিখুন।':reason==='insufficient_evidence'?'নির্বাচিত অংশ দিয়ে প্রশ্নটির যথেষ্ট সমর্থিত উত্তর পাওয়া যায়নি। নিচের মূল লেখাগুলো পড়ে দেখুন।':reason==='limit'?'আজকের বা এই সময়ের সহায়ক ব্যবহারের সীমা পূর্ণ হয়েছে। নিচের লেখাগুলো পড়তে পারেন।':reason==='not_connected'?'প্রশ্নটির সঙ্গে মেলে এমন প্রকাশিত লেখা পাওয়া গেছে। AI সংযোগ এখনো সক্রিয় হয়নি; নিচে মূল লেখার অংশ ও লিংক দেওয়া হলো।':'এখন AI সংক্ষিপ্ত উত্তর পাওয়া যাচ্ছে না। প্রশ্নের সঙ্গে মেলে এমন লেখার অংশ ও লিংক নিচে দেওয়া হলো।',sources,searchUrl} satisfies AssistantReply);

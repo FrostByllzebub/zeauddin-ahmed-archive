@@ -2,6 +2,7 @@ import {guides} from './guides';
 import editions from './reading-editions.json' with {type:'json'};
 export const siteOrigin = 'https://zeauddinahmed.com';
 export const sitePages = [
+  {path:'/statistics',title:'লেখালেখির পরিসংখ্যান | জিয়ার দৃষ্টিতে',description:'প্রকাশকাল, পত্রিকা ও বিষয় ধরে নির্বাচিত লেখা দেখুন।'},
   ...editions.books.map(b=>({path:'/books/'+b.id,title:b.title+' | জিয়ার দৃষ্টিতে',description:b.intro})),
   {path:'/bibliography',title:'প্রকাশিত লেখার তালিকা | জিয়ার দৃষ্টিতে',description:'জিয়াউদ্দীন আহমেদের প্রকাশিত কলাম ও প্রবন্ধের কালানুক্রমিক তালিকা, প্রকাশনার নাম ও তারিখসহ।'},
   ...guides.map(g=>({path:g.path,title:g.title+" | জিয়ার দৃষ্টিতে",description:g.intro})),

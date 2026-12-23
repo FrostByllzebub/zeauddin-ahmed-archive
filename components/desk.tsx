@@ -1,4 +1,5 @@
 'use client';
+import {Board,Compare} from './editorial-board';
 import {History} from './editorial-history';
 import {propose} from '../lib/editorial-suggestions';
 import {totals} from '../lib/reader-insights';
@@ -10,7 +11,7 @@ import {topicNames,subjects} from '../lib/topics';
 import {normalizeSearchText} from '../lib/search-normalization';
 import {editions} from '../lib/editions';
 type Count={page:string;metric:string;device:string;count:number};
-const labels:Record<string,string>={open:'খুলেছেন',finish:'শেষ পর্যন্ত',save:'সংরক্ষণ',empty:'ফলাফল নেই',useful:'সহায়ক',miss:'সহায়ক নয়',noanswer:'সূত্র মেলেনি'};
+const labels:Record<string,string>={open:'খুলেছেন',finish:'শেষ পর্যন্ত',save:'সংরক্ষণ',empty:'ফলাফল নেই',useful:'সহায়ক',miss:'সহায়ক নয়',noanswer:'সূত্র মেলেনি',noComparison:'তুলনার সূত্র মেলেনি',noPassage:'লেখায় উত্তর মেলেনি'};
 const steps=['মূল কপি সংরক্ষণ','প্রকাশ ও অধিকার যাচাই','পিডিএফ ও স্ক্রিনশট','বানান ও যতিচিহ্ন','প্রচ্ছদ পর্যালোচনা','সম্পাদকের অনুমোদন','স্টেজিং পরীক্ষা','প্রকাশ','ব্যাকআপ ও যাচাই'];
 export default function Desk(){
  const [counts,set]=useState<Count[]>();
@@ -20,7 +21,7 @@ export default function Desk(){
  return <section className="desk">
  <h2>সম্পাদনা ও পাঠের প্রতিবেদন</h2>
  <p>{archiveMetadata.length.toLocaleString('bn')}টি লেখা · {topicNames.length.toLocaleString('bn')}টি বিষয় · <a href="/explore#charts">সংগ্রহের পরিসংখ্যান</a></p>
- <Health/><History/><details><summary>পাঠের প্রবণতা · গত ২৮ দিন</summary><p>প্রতি দলে অন্তত ১০টি ঘটনা হলে দেখা যায়। একই ব্যক্তির একাধিক পাঠ থাকতে পারে।</p>
+ <Board/><Health/><History/><details><summary>পাঠের প্রবণতা · গত ২৮ দিন</summary><p>প্রতি দলে অন্তত ১০টি ঘটনা হলে দেখা যায়। একই ব্যক্তির একাধিক পাঠ থাকতে পারে।</p>
  {!counts.length&&<p>পর্যাপ্ত তথ্য এখনও নেই।</p>}
  {Object.entries(popular).map(([t,n])=><p key={t}>{t} · {n.toLocaleString('bn')}</p>)}
  <ol>{totals(counts).sort((a,b)=>(b.metrics.open||0)-(a.metrics.open||0)).slice(0,15).map(({slug,metrics})=><li key={slug}><a href={'/articles/'+slug}>{archiveMetadata.find(a=>a.slug===slug)?.title}</a> · {Object.entries(metrics).map(([k,n])=>labels[k]+' '+n.toLocaleString('bn')).join(' · ')}</li>)}</ol>
@@ -28,17 +29,20 @@ export default function Desk(){
  <details><summary>নতুন লেখা ও সংশোধন</summary><Intake/></details></section>;
 }
 function Health(){
+ const [gaps,list]=useState<{slug:string;issues:string[]}[]>([]);
  const [report,show]=useState<Record<string,string>>({});
  async function read(file:File){
   try{
    if(file.size>2000000)throw Error();
    const data=JSON.parse(await file.text());
    if(data.format!=='desk-v3'||!data.report)throw Error();
+   list(Array.isArray(data.gaps)?data.gaps.filter((g:{slug:string;issues:string[]})=>archiveMetadata.some(a=>a.slug===g?.slug)&&Array.isArray(g.issues)&&g.issues.every(x=>typeof x==='string')):[]);
    show(Object.fromEntries(Object.entries(data.report).map(([k,v])=>[k,String(v)])));
   }catch{show({'ত্রুটি':'সঠিক প্রতিবেদন বেছে নিন।'});}
  }
  return <details><summary>আর্কাইভের স্বাস্থ্য</summary><p>সর্বশেষ স্থানীয় report.json খুলুন। ড্যাশ মানে তথ্য পাওয়া যায়নি।</p>
  <input type="file" aria-label="স্বাস্থ্য প্রতিবেদন" accept=".json" onChange={e=>{const f=e.target.files?.[0];if(f)void read(f);}}/>
+ {!!gaps.length&&<details><summary>যেসব লেখায় কাজ বাকি</summary><ul className="ed-calendar">{gaps.map(g=><li key={g.slug}><a href={'/articles/'+g.slug}>{archiveMetadata.find(a=>a.slug===g.slug)?.title}</a> · {g.issues.join(' · ')}</li>)}</ul></details>}
  {Object.entries(report).map(([k,v])=><p key={k}><strong>{k}</strong> · {v}</p>)}</details>;
 }
 function Intake(){
@@ -65,7 +69,7 @@ function Intake(){
  <div className="room-grid">{field('title','শিরোনাম')}{field('workId','স্লাগ')}{field('publication','পত্রিকা')}{field('publishedAt','প্রকাশ','date')}{field('publishedDateLabel','বাংলায় তারিখ')}{field('originalUrl','মূল লিংক','url')}{field('sourceTextPath','মূল কপির অবস্থান')}{field('heroImage','প্রচ্ছদের ফাইল')}{field('heroCaption','চিত্রের বর্ণনা')}{field('imageCredit','চিত্রের কৃতিত্ব')}{field('evidenceNotes','প্রমাণ ও ব্যাকআপের বিবরণ')}<label>প্রধান বিষয়<select onChange={e=>change({...fields,topic:e.target.value})}><option value="">বেছে নিন</option>{topicNames.map(t=><option key={t}>{t}</option>)}</select></label></div>
  {matches.map(a=><p key={a.slug}>সম্ভাব্য পুনঃপ্রকাশ · <a href={'/articles/'+a.slug} target="_blank" rel="noreferrer">{a.title}</a></p>)}
  <div className="room-grid">{text('original','মূল লেখা · অনুচ্ছেদের মাঝে ফাঁকা লাইন')}{text('revised','সংশোধিত পাঠ')}</div>
- {original.length!==draft.length?<p>দুই পাঠে অনুচ্ছেদের সংখ্যা মিলিয়ে নিন।</p>:draft.map((p,i)=>original[i]!==p&&<fieldset key={i}><legend>অনুচ্ছেদ {i+1}</legend><p>{original[i]}</p><p>{p}</p>{[true,false].map(yes=><button key={String(yes)} aria-pressed={decisions[i]===yes} onClick={()=>vote({...decisions,[i]:yes})}>{yes?'সংশোধন গ্রহণ':'মূল পাঠ রাখুন'}</button>)}</fieldset>)}
+ {original.length!==draft.length?<p>দুই পাঠে অনুচ্ছেদের সংখ্যা মিলিয়ে নিন।</p>:draft.map((p,i)=>original[i]!==p&&<fieldset key={i}><legend>অনুচ্ছেদ {i+1}</legend><Compare before={original[i]} after={p}/>{[true,false].map(yes=><button key={String(yes)} aria-pressed={decisions[i]===yes} onClick={()=>vote({...decisions,[i]:yes})}>{yes?'সংশোধন গ্রহণ':'মূল পাঠ রাখুন'}</button>)}</fieldset>)}
  <details><summary>পাঠের পূর্বরূপ</summary><h3>{fields.title}</h3><p>{fields.publication} · {fields.publishedDateLabel}</p>{review.map((p,i)=><p key={i}>{p}</p>)}</details>
  {steps.map(step=><label key={step}><input type="checkbox" checked={checks.includes(step)} onChange={e=>mark(e.target.checked?[...checks,step]:checks.filter(c=>c!==step))}/>{step}</label>)}
  <button disabled={!ready} onClick={download}>পর্যালোচনার ফাইল রাখুন</button></>;

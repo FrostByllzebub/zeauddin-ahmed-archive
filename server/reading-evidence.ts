@@ -3,6 +3,7 @@ import {subjects} from '../lib/topics';
 import {containsContact,evidenceOptions,type AssistantSource} from '../lib/assistant-policy';
 import {relevantPassage} from '../lib/search-excerpt';
 import {exactPublicationDate} from '../lib/publication-dates';
+import {assistantQuery} from '../lib/assistant-query';
 import {normalizeSearchText} from '../lib/search-normalization';
 
 export function cited(a:ArchiveArticle,excerpt:string,id:number):AssistantSource{
@@ -14,10 +15,23 @@ export function cited(a:ArchiveArticle,excerpt:string,id:number):AssistantSource
  }
  return {id,slug:a.slug,title:a.title,publication:a.publication,date:a.publishedDateLabel,excerpt,anchor,follow:subjects[a.slug]?.keywords[0]};
 }
-export function scopedEvidence(slug:string){
+export function scopedEvidence(slug:string,question=''){
  const a=getArticle(slug);
  if(!a||a.publicationStatus==='unpublished'||a.rightsStatus!=='full_text_permitted')return [];
  const paragraphs=a.body.flatMap(s=>s.paragraphs);
+ if(question&&!/মূল বক্তব্য|সারসংক্ষেপ|সারাংশ/.test(question)){
+  const request=assistantQuery(question.replace(/এই লেখায়|এই লেখাতে|এই কলামে|কী বলেছেন|কী বলা হয়েছে|কী আছে|বলেছেন|বলা হয়েছে|লেখকের|মতামত/g,' '));
+  if(request.unsupported)return [];
+  if(request.terms.length){
+   const results:string[]=[];
+   for(const paragraph of paragraphs){
+    const excerpt=relevantPassage([paragraph],request.query,s=>!containsContact(s)&&request.terms.every(t=>normalizeSearchText(s).includes(t))&&evidenceOptions({excerpt:s}).length>0);
+    if(excerpt&&!results.includes(excerpt))results.push(excerpt);
+    if(results.length===3)break;
+   }
+   return results.map((p,i)=>cited(a,p,i+1));
+  }
+ }
  const focus=subjects[slug]?.keywords.join(' ')||a.title;
  const selected=[paragraphs.slice(0,1),paragraphs.slice(1,-1),paragraphs.slice(-1)].map(group=>{
   const usable=(s:string)=>!containsContact(s)&&evidenceOptions({excerpt:s}).length>0;

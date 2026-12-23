@@ -1,4 +1,5 @@
 'use client';
+import {InText} from './reading-research';
 import {Notebook} from './reading-path';
 import {Research} from './research';
 import {useEffect,useState} from 'react';
@@ -50,7 +51,7 @@ export default function ReadingActions({title,citation,slug}:{title:string;citat
  <div className="room-controls"><button disabled={!ready} aria-pressed={focus} onClick={()=>setFocus(!focus)}>{focus?'স্বাভাবিক পাঠ':'নিরিবিলি পাঠ'}</button>
  <a href="/library">আমার পাঠাগার</a>
  {series.some(g=>g.includes(slug))&&<button disabled={!ready||busy} aria-expanded={!!parts.length} onClick={together}>{parts.length?'এক পর্বে ফিরুন':'সব পর্ব একসঙ্গে পড়ুন'}</button>}
- <Research slug={slug} citation={citation}/><details><summary>উদ্ধৃতি ও শেয়ার</summary>
+ <InText/><Research slug={slug} citation={citation}/><details><summary>উদ্ধৃতি ও শেয়ার</summary>
  <p>{citation}</p><div className="room-controls"><button onClick={()=>copy(citation+' '+url)}>তথ্যসূত্র কপি</button>
  <a href={'https://wa.me/?text='+encodeURIComponent(title+' '+url)} target="_blank" rel="noopener noreferrer">WhatsApp</a>
  <a href={'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url)} target="_blank" rel="noopener noreferrer">Facebook</a></div>

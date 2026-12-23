@@ -15,6 +15,7 @@ if (process.env.REQUIRE_SOURCE_PRESERVATION === '1' || fs.existsSync('preservati
   run('scripts/validate-source-preservation.mjs');
 }
 run('scripts/generate-publication.ts');
+run('scripts/public-bibliography.mjs');
 run('scripts/validate-website.ts');
 const identity=spawnSync(process.execPath,['scripts/generate-release-build.mjs'],{stdio:'inherit'});
 if(identity.status!==0)process.exit(identity.status??1);

@@ -40,3 +40,9 @@ The maintainer owns this process. Use the normal npm build, which assembles the 
 Open /explore#books for eight books. After editing a selected work, regenerate the editions. On article pages select a quotation to annotate its paragraph. Notes are device-local and may disappear when clearing browser storage. Readers can remove individual notes. Shared keywords generate chronological paths. The comparison opens the public text in two panes. Name links use literal mentions only. No position or relationship is inferred. Audio depends on a local Bengali voice.
 
 For an independent public reading export run `node --import ./scripts/register-typescript.mjs scripts/portable-library.mjs <new-directory>`. Zip that directory, unpack into an empty directory, compare SHA-256 for every entry in manifest.json, and open index.html offline. Retain the ZIP privately. Only permitted published reading copies, covers, books and catalog data are included. Use Git for application restoration and the separate encrypted backup workflow for private data.
+
+## Phase 6
+
+The archive accepts Bengali date ranges and publication requests through Enter or the suggested action. Multiple selections are alternatives within a category and intersections across categories. Saved searches, paragraph notes and favorites are local. Clear them before sharing a device. The assistant expands published passages and reports missing answers only in aggregate categories. Its ranking evaluation tests retrieval and abstention, not generated prose.
+
+Publication charts use exact primary dates on entries explicitly marked verified in the existing quality ledger. Counts of topics, literal mentions and words cover published text and exclude the unpublished record. Mention counts describe columns mentioning a term, not total occurrences. See FAMILY_HANDBOOK.md for continuity.
