@@ -1,0 +1,46 @@
+'use client';
+import {useEffect,useState} from 'react';
+import {archiveMetadata} from '../lib/archiveMetadata';
+import {readReaderState,writeReaderState} from '../lib/reader-state';
+import {shelf,storeShelf,importBookmarks,type Shelf} from '../lib/shelf';
+import {topicNames} from '../lib/topics';
+const titles=new Map<string,string>(archiveMetadata.map(a=>[a.slug,a.title]));
+export default function Library(){
+ const [data,set]=useState<Shelf>({history:[],favorites:[],folders:{}});
+ const [saved,setSaved]=useState<string[]>([]),[message,note]=useState(''),[group,filter]=useState('');
+ useEffect(()=>{const sync=()=>{const s=shelf(),r=readReaderState();if(!s.history.length&&r.last)s.history=[r.last];set(s);setSaved(r.saved);};sync();window.addEventListener('storage',sync);return()=>window.removeEventListener('storage',sync);},[]);
+ function commit(next:Shelf,marks=saved){
+  if(!storeShelf(next)||!writeReaderState({...readReaderState(),saved:marks,last:next.history[0]?{...next.history[0],title:titles.get(next.history[0].slug)||''}:undefined})){note('এই ব্রাউজারে সংরক্ষণ করা যাচ্ছে না।');return;}
+  set(next);setSaved(marks);note('পরিবর্তন সংরক্ষিত হয়েছে।');
+ }
+ function download(){
+  const folders=Object.fromEntries(saved.map(s=>[s,data.folders[s]]));
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({saved,folders})],{type:'application/json'}));a.download='zea-bookmarks.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+ }
+ const groups=[...new Set(saved.map(s=>data.folders[s]).filter(Boolean))];
+ return <>
+ <p>পাঠের ইতিহাস ও পছন্দ এই ব্রাউজারেই থাকে। অন্য যন্ত্রে নিতে সংরক্ষিত লেখার তালিকা ডাউনলোড করুন।</p>
+ <section><h2>সংরক্ষিত লেখা · {saved.length.toLocaleString('bn')}</h2>
+ <details><summary>তালিকা আমদানি ও রপ্তানি</summary><div className="room-controls"><button onClick={download}>তালিকা ডাউনলোড</button>
+ <label>তালিকা যোগ করুন <input type="file" accept=".json" onChange={async e=>{
+ const file=e.target.files?.[0];e.target.value='';if(!file)return;
+ try{if(file.size>64000)throw Error();const v=importBookmarks(await file.text(),new Set(titles.keys()),saved);
+ commit({...data,folders:{...v.folders,...data.folders}},v.saved);}
+ catch{note('সঠিক তালিকা দিন। সর্বোচ্চ ১০০টি লেখা রাখা যায়।');}
+ }}/></label></div></details><p role="status">{message}</p>
+ {groups.length>0&&<label>সংগ্রহ <select value={groups.includes(group)?group:''} onChange={e=>filter(e.target.value)}><option value="">সব সংগ্রহ</option>{groups.map(g=><option key={g}>{g}</option>)}</select></label>}
+ {!saved.length&&<a href="/archive">আর্কাইভ থেকে লেখা বেছে নিয়ে ‘সংরক্ষণ করুন’ চাপুন →</a>}
+ {saved.filter(s=>!groups.includes(group)||data.folders[s]===group).map(s=><div className="shelf-row" key={s}><a href={'/articles/'+s}>{titles.get(s)}</a>
+ <input aria-label={'সংগ্রহের নাম · '+titles.get(s)} placeholder="সংগ্রহের নাম" maxLength={40} defaultValue={data.folders[s]||''} onBlur={e=>commit({...data,folders:{...data.folders,[s]:e.target.value.trim()}})}/>
+ <button onClick={()=>commit(data,saved.filter(x=>x!==s))}>সরান</button></div>)}</section>
+ <section><h2>প্রিয় বিষয়</h2><div className="room-controls">{topicNames.map(t=>{
+ const active=data.favorites.includes(t);return <button key={t} aria-pressed={active} onClick={()=>commit({...data,favorites:active?data.favorites.filter(v=>v!==t):[...data.favorites,t]})}>{t}</button>;
+ })}</div>{data.favorites.map(t=><p key={t}><a href={'/archive?topic='+encodeURIComponent(t)}>{t} নিয়ে পড়ুন →</a></p>)}</section>
+ <section><h2>সম্প্রতি পড়েছেন</h2>
+ {!data.history.length?<p>এখনও কোনো পাঠের ইতিহাস নেই।</p>:<button onClick={()=>{if(confirm('পাঠের সমস্ত ইতিহাস মুছবেন?'))commit({...data,history:[]});}}>ইতিহাস মুছুন</button>}
+ {[false,true].map(done=><div key={String(done)}><h3>{done?'পড়া শেষ করেছেন':'যেখানে থেমেছিলেন'}</h3>
+ {data.history.filter(h=>(h.progress>=.98)===done&&titles.has(h.slug)).map(h=><div className="shelf-row" key={h.slug}>
+ <a href={'/articles/'+h.slug+(done?'':'#continue-reading')}>{titles.get(h.slug)}</a><span>{Math.round(h.progress*100).toLocaleString('bn')}%</span>
+ <button onClick={()=>commit({...data,history:data.history.filter(x=>x.slug!==h.slug)})}>ইতিহাস থেকে সরান</button></div>)}</div>)}</section>
+ </>;
+}

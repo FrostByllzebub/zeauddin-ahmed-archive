@@ -2,6 +2,8 @@
 
 import { readReaderState, writeReaderState } from "../lib/reader-state";
 import { useSavedArticle } from "../hooks/use-saved-article";
+import {remember,shelf} from '../lib/shelf';
+import {engage} from '../lib/engage';
 import ReaderPreferences from "./reader-preferences";
 import { useEffect, useState } from "react";
 
@@ -17,28 +19,40 @@ export default function ArticleReadingTools({ title }: ArticleReadingToolsProps)
     const slug=window.location.pathname.split("/").pop()!;
     const initial=readReaderState();
     const body=document.querySelector<HTMLElement>(".article-body");
-    if (window.location.hash === "#continue-reading" && initial.last?.slug === slug && body) {
-      const resume=initial.last.progress;
-      requestAnimationFrame(()=>window.scrollTo({top: body.offsetTop + resume * Math.max(0,body.offsetHeight-window.innerHeight)}));
+    const prior=shelf().history.find(x=>x.slug===slug);
+    if(window.location.hash==='#continue-reading' && body){
+      const resume=prior?.progress??(initial.last?.slug===slug?initial.last.progress:0);
+      requestAnimationFrame(()=>{
+        const p=prior?.paragraph?document.getElementById(prior.paragraph):null;
+        window.scrollTo({top:p?window.scrollY+p.getBoundingClientRect().top+(prior?.offset||0)*p.offsetHeight:body.offsetTop+resume*Math.max(0,body.offsetHeight-window.innerHeight)});
+      });
     }
+    let completed=false;
+    engage('open',slug);
     let previous=0;
-    const update = () => {
+    const update = (flush=false) => {
       const scrollable = document.documentElement.scrollHeight - window.innerHeight;
       setProgress(scrollable > 0 ? Math.round(Math.min(100, Math.max(0, (window.scrollY / scrollable) * 100))) : 100);
       setShowTop(window.scrollY > 520);
-      if (body && window.scrollY >= body.offsetTop && Date.now()-previous > 1200) {
+      if (body && body.offsetHeight>0 && window.scrollY >= body.offsetTop && (flush||Date.now()-previous > 600||body.getBoundingClientRect().bottom<=window.innerHeight&&!completed)) {
         previous=Date.now(); const fraction=Math.max(0,Math.min(1,(window.scrollY-body.offsetTop)/Math.max(1,body.offsetHeight-window.innerHeight)));
+        const p=Array.from(body.querySelectorAll('p[id]')).find(x=>x.getBoundingClientRect().bottom>0);
+        remember({slug,progress:fraction,paragraph:p?.id,offset:p?Math.max(0,-p.getBoundingClientRect().top/Math.max(1,p.getBoundingClientRect().height)):0});
         writeReaderState({...readReaderState(),last:{slug,title,progress:fraction}});
+        if(fraction>=.98&&!completed){completed=true;engage('finish',slug);}
       }
     };
     let frame=0;
     const schedule=()=>{if(!frame)frame=requestAnimationFrame(()=>{frame=0;update();});};
+    const flush=()=>update(true);
+    window.addEventListener('pagehide',flush);
     schedule();
     window.addEventListener("scroll", schedule, { passive: true });
     window.addEventListener("resize", schedule);
     return () => {
       window.removeEventListener("scroll", schedule);
       window.removeEventListener("resize", schedule);
+      window.removeEventListener('pagehide',flush);
       cancelAnimationFrame(frame);
     };
   }, [title]);
@@ -77,7 +91,7 @@ export default function ArticleReadingTools({ title }: ArticleReadingToolsProps)
     <div className="reading-progress" aria-hidden="true"><span style={{ width: `${progress}%` }} /></div>
     <ReaderPreferences />
     <div className="article-tools" aria-label="লেখা ব্যবহারের সরঞ্জাম">
-      <button type="button" aria-pressed={saved} onClick={() => { const state=readReaderState();const slug=window.location.pathname.split("/").pop()!; const next=!state.saved.includes(slug); if (next && state.saved.length>=100) { announce("সর্বোচ্চ ১০০টি লেখা সংরক্ষণ করা যায়");return; } if(writeReaderState({...state,saved:next?[slug,...state.saved]:state.saved.filter(s=>s!==slug)})) { announce(next?"লেখাটি সংরক্ষিত হয়েছে":"সংরক্ষণ সরানো হয়েছে"); } else announce("এই ব্রাউজারে সংরক্ষণ করা যাচ্ছে না"); }}>{saved?"সংরক্ষিত":"সংরক্ষণ করুন"}</button>
+      <button type="button" aria-pressed={saved} onClick={() => { const state=readReaderState();const slug=window.location.pathname.split("/").pop()!; const next=!state.saved.includes(slug); if (next && state.saved.length>=100) { announce("সর্বোচ্চ ১০০টি লেখা সংরক্ষণ করা যায়");return; } if(writeReaderState({...state,saved:next?[slug,...state.saved]:state.saved.filter(s=>s!==slug)})) { if(next)engage('save',slug);announce(next?"লেখাটি সংরক্ষিত হয়েছে":"সংরক্ষণ সরানো হয়েছে"); } else announce("এই ব্রাউজারে সংরক্ষণ করা যাচ্ছে না"); }}>{saved?"সংরক্ষিত":"সংরক্ষণ করুন"}</button>
       <button type="button" onClick={() => window.print()}>প্রিন্ট</button>
       <button type="button" onClick={() => void copyArticle()}>কপি</button>
       <button type="button" onClick={() => void shareArticle()}>শেয়ার</button>

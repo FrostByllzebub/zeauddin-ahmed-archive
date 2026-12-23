@@ -1,0 +1,47 @@
+html[data-reader-theme=sepia]{--paper:#f1e2c2;--surface:#faf0d9;--ink:#36261d;--muted:#614c3a;--line:#c6ab86;--accent:#963e29;background:var(--paper);color:var(--ink)}
+html[data-reader-theme=sepia] body{background:var(--paper)}
+.reading-room,.desk,.reading-actions{overflow-wrap:anywhere;min-width:0}
+.reading-room{padding:48px 0 90px;font:19px/1.72 var(--serif)}
+.reading-room h1{font:500 clamp(36px,5vw,66px)/1.26 var(--serif);margin:0 0 24px}
+.reading-room h2,.desk h2,.combined h2{font:500 clamp(26px,3vw,38px)/1.35 var(--serif);margin:0 0 20px}
+.reading-room h3{font-size:22px;margin:24px 0 12px}
+.reading-room section,.desk{padding:32px 0;border-top:1px solid var(--line);margin-top:22px}
+.room-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,268px),1fr));gap:30px 22px;align-items:start}
+.room-card{display:grid;gap:7px}
+.room-card strong{font-size:23px;font-weight:500;line-height:1.4}
+.room-card:hover strong,.reading-room a:hover{color:var(--accent);text-decoration:underline}
+.room-grid img{display:block;width:100%;height:auto;border-radius:2px;margin-bottom:6px}
+.reading-room small{display:block;color:var(--muted);font-size:16px}
+.room-controls,.shelf-row{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap}
+.shelf-row{padding:16px 0;border-bottom:1px solid var(--line)}
+.shelf-row a{flex:1 1 240px}
+.room-controls a,.reading-actions summary,.reading-room summary,.desk summary{cursor:pointer;text-decoration:underline;text-underline-offset:5px;padding:10px 0;min-height:44px}
+:is(.reading-room,.desk,.reading-actions) :is(input,textarea,select,button){border:1px solid var(--line);color:var(--ink);background:var(--surface);font:inherit;padding:8px 12px;min-height:44px;max-width:100%;min-width:0}
+:is(.reading-room,.desk,.reading-actions) button{cursor:pointer}
+:is(.reading-room,.desk,.reading-actions) button[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 -3px var(--accent);font-weight:bold}
+:is(.reading-room,.desk) label{display:grid;gap:6px;margin:8px 0;min-width:0;max-width:100%}
+.desk label:has([type=checkbox]){display:flex;align-items:center}
+.desk fieldset{min-width:0;margin:18px 0}
+.desk button:disabled{opacity:.6;cursor:default}
+.collection-intro,.reading-list{max-width:760px}
+.reading-list{padding-inline-start:26px}
+.reading-list li{padding:14px 0;border-bottom:1px solid var(--line);font-size:22px}
+.chart-row{position:relative;display:flex;justify-content:space-between;gap:8px;padding:11px 0}
+.chart-row i{position:absolute;bottom:0;left:0;height:3px;background:var(--accent)}
+.reading-actions{font:16px/1.6 var(--serif);margin:8px 0 18px}
+.reading-actions details[open]{flex-basis:100%}
+.quote-dock{position:fixed;z-index:1000;bottom:12px;left:3%;max-width:94%;padding:12px;background:var(--surface);box-shadow:0 6px 32px #1113}
+.reading-actions:has(.combined)~*{display:none}
+.combined,.article-page .article-body p[id]{max-width:var(--reading-width,760px);margin-inline:auto;font-size:var(--reader-size,20px);line-height:var(--reading-leading,1.85)}
+.combined{margin:40px auto}
+.combined p{margin:0 0 1.3em}
+.quiet :is(.site-header,.site-footer,.assistant-launcher,.article-breadcrumb,.article-hero,.article-page .admin-card,.related-reading,.article-neighbors){display:none}
+.quiet .content-columns{display:block}
+.quiet .reading-actions>.room-controls>button:first-child{position:fixed;top:10px;right:10px;z-index:90}
+@media(max-width:650px){.reading-room{padding:28px 0 65px}.room-controls{gap:6px 12px}.reading-room section{padding:23px 0}.room-card strong{font-size:21px}.room-grid{gap:20px}}
+@media print{.reading-actions>.room-controls,.quote-dock,.series-line,.reading-context,.assistant-launcher,.reading-progress{display:none!important}.combined h2{break-after:avoid}.article-page .article-body p[id],.combined p{font-size:13pt;line-height:1.6;orphans:3;widows:3}}
+
+.rediscover{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;padding:32px 0;border-top:1px solid var(--line)}
+.rediscover h2{font:500 clamp(24px,3vw,36px)/1.35 var(--serif);flex:1 1 320px}
+.rediscover p{margin:10px 0 0}
+.room-card img{aspect-ratio:3/2;object-fit:cover}

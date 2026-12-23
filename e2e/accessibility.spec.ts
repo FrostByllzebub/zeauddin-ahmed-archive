@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright';
 import {test,expect,article,noOverflow} from './fixtures';
-for(const route of ['/','/archive',article,'/memories','/about','/policies','/admin'])test('WCAG automated checks '+route,async({page})=>{
+for(const route of ['/','/archive','/explore','/library',article,'/memories','/about','/policies','/admin'])test('WCAG automated checks '+route,async({page})=>{
  await page.goto(route);await expect(page.locator('h1')).toBeVisible();
  if(route==='/memories')await expect(page.getByRole('button',{name:/আগে দেখে নিন/})).toBeEnabled();
  if(route==='/admin')await expect(page.getByRole('heading',{name:'সম্পাদকের সাইন-ইন প্রয়োজন'})).toBeVisible();

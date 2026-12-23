@@ -1,0 +1,45 @@
+'use client';
+import {useEffect,useState} from 'react';
+import {archiveMetadata} from '../lib/archiveMetadata';
+import {topicNames,subjects} from '../lib/topics';
+import {normalizeSearchText} from '../lib/search-normalization';
+import {editions} from '../lib/editions';
+type Count={page:string;metric:string;device:string;count:number};
+const labels:Record<string,string>={open:'খুলেছেন',finish:'শেষ পর্যন্ত',save:'সংরক্ষণ',empty:'ফলাফল নেই',useful:'সহায়ক',miss:'সহায়ক নয়'};
+const steps=['মূল কপি সংরক্ষণ','প্রকাশ ও অধিকার যাচাই','পিডিএফ ও স্ক্রিনশট','বানান ও যতিচিহ্ন','প্রচ্ছদ পর্যালোচনা','সম্পাদকের অনুমোদন','স্টেজিং পরীক্ষা','প্রকাশ','ব্যাকআপ ও যাচাই'];
+export default function Desk(){
+ const [counts,set]=useState<Count[]>();
+ useEffect(()=>{const c=new AbortController();fetch('/api/maintenance/vitals',{cache:'no-store',signal:c.signal}).then(async r=>{if(r.ok){const v=await r.json() as {engagement:Count[]};if(Array.isArray(v.engagement))set(v.engagement);}}).catch(()=>{});return()=>c.abort();},[]);
+ if(!counts)return null;
+ const popular=counts.filter(c=>c.metric==='open').reduce<Record<string,number>>((acc,c)=>{const t=subjects[c.page.slice(5)]?.topics[0];if(t)acc[t]=(acc[t]||0)+c.count;return acc;},{});
+ return <section className="desk">
+ <h2>সম্পাদনা ও পাঠের প্রতিবেদন</h2>
+ <p>{archiveMetadata.length.toLocaleString('bn')}টি লেখা · {topicNames.length.toLocaleString('bn')}টি বিষয় · <a href="/explore#charts">সংগ্রহের পরিসংখ্যান</a></p>
+ <details><summary>পাঠের প্রবণতা · গত ২৮ দিন</summary><p>প্রতি দলে অন্তত ১০টি ঘটনা হলে দেখা যায়। একই ব্যক্তির একাধিক পাঠ থাকতে পারে।</p>
+ {!counts.length&&<p>পর্যাপ্ত তথ্য এখনও নেই।</p>}
+ {Object.entries(popular).map(([t,n])=><p key={t}>{t} · {n.toLocaleString('bn')}</p>)}
+ <ol>{counts.map(c=><li key={[c.page,c.device,c.metric].join(':')}>{archiveMetadata.find(a=>a.slug===c.page.slice(5))?.title} · {labels[c.metric]} · {c.device} · {c.count.toLocaleString('bn')}</li>)}</ol></details>
+ <details><summary>নতুন লেখা ও সংশোধন</summary><Intake/></details></section>;
+}
+function Intake(){
+ const [fields,change]=useState<Record<string,string>>({}),[checks,mark]=useState<string[]>([]),[decisions,vote]=useState<Record<number,boolean>>({});
+ const field=(name:string,label:string,type='text')=><label key={name}>{label}<input type={type} value={fields[name]||''} onChange={e=>change({...fields,[name]:e.target.value})}/></label>;
+ const text=(name:string,label:string)=><label>{label}<textarea rows={6} value={fields[name]||''} onChange={e=>{change({...fields,[name]:e.target.value});vote({});}}/></label>;
+ const parts=(t='')=>t.trim()?t.trim().split(/\n\s*\n/):[];
+ const original=parts(fields.original),draft=parts(fields.revised||fields.original);
+ const matches=archiveMetadata.filter(a=>editions(a).some(e=>fields.title&&normalizeSearchText(e.title)===normalizeSearchText(fields.title))||a.slug===fields.workId);
+ const review=draft.map((p,i)=>p===original[i]||decisions[i]?p:original[i]);
+ const ready=original.length&&draft.length===original.length&&draft.every((p,i)=>p===original[i]||i in decisions);
+ function download(){
+  const record={...fields,author:'জিয়াউদ্দীন আহমেদ',sourceType:'newspaper',sourceReference:fields.originalUrl,body:review,verificationStatus:'needs_review',rightsStatus:'hold',checks,decisions,matches:matches.map(a=>a.slug)};
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(record,null,2)],{type:'application/json'}));a.download='intake-review.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+ }
+ return <><p>খসড়া শুধু খোলা পাতায় থাকে। বন্ধ করার আগে ফাইল রাখুন। প্রকাশের জন্য আলাদা অনুমোদন ও পরীক্ষা প্রয়োজন।</p>
+ <div className="room-grid">{field('title','শিরোনাম')}{field('workId','স্লাগ')}{field('publication','পত্রিকা')}{field('publishedAt','প্রকাশ','date')}{field('publishedDateLabel','বাংলায় তারিখ')}{field('originalUrl','মূল লিংক','url')}{field('sourceTextPath','মূল কপির অবস্থান')}{field('heroImage','প্রচ্ছদের ফাইল')}{field('heroCaption','চিত্রের বর্ণনা')}{field('imageCredit','চিত্রের কৃতিত্ব')}{field('evidenceNotes','প্রমাণ ও ব্যাকআপের বিবরণ')}<label>প্রধান বিষয়<select onChange={e=>change({...fields,topic:e.target.value})}><option value="">বেছে নিন</option>{topicNames.map(t=><option key={t}>{t}</option>)}</select></label></div>
+ {matches.map(a=><p key={a.slug}>সম্ভাব্য পুনঃপ্রকাশ · <a href={'/articles/'+a.slug} target="_blank" rel="noreferrer">{a.title}</a></p>)}
+ <div className="room-grid">{text('original','মূল লেখা · অনুচ্ছেদের মাঝে ফাঁকা লাইন')}{text('revised','সংশোধিত পাঠ')}</div>
+ {original.length!==draft.length?<p>দুই পাঠে অনুচ্ছেদের সংখ্যা মিলিয়ে নিন।</p>:draft.map((p,i)=>original[i]!==p&&<fieldset key={i}><legend>অনুচ্ছেদ {i+1}</legend><p>{original[i]}</p><p>{p}</p>{[true,false].map(yes=><button key={String(yes)} aria-pressed={decisions[i]===yes} onClick={()=>vote({...decisions,[i]:yes})}>{yes?'সংশোধন গ্রহণ':'মূল পাঠ রাখুন'}</button>)}</fieldset>)}
+ <details><summary>পাঠের পূর্বরূপ</summary><h3>{fields.title}</h3><p>{fields.publication} · {fields.publishedDateLabel}</p>{review.map((p,i)=><p key={i}>{p}</p>)}</details>
+ {steps.map(step=><label key={step}><input type="checkbox" checked={checks.includes(step)} onChange={e=>mark(e.target.checked?[...checks,step]:checks.filter(c=>c!==step))}/>{step}</label>)}
+ <button disabled={!ready} onClick={download}>পর্যালোচনার ফাইল রাখুন</button></>;
+}

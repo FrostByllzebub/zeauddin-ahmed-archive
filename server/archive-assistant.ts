@@ -1,7 +1,8 @@
+import {cited,scopedEvidence,comparison,selectYears} from './reading-evidence';
 import {admit, admissionResponse, boundedBytes, reserve, privateActor} from './abuse-policy';
 export {reserve} from './abuse-policy';
 import {articles} from '../lib/articles';
-import {searchTokens} from '../lib/search-normalization';
+import {normalizeSearchText,searchTokens} from '../lib/search-normalization';
 import {matchingRecordIndexes,scoreArchiveRecord} from '../lib/archive-search';
 import {relevantPassage} from '../lib/search-excerpt';
 import {assistantQuery} from '../lib/assistant-query';
@@ -13,7 +14,8 @@ import {allowed,response,type MemoryEnv} from './memories';
 export type AssistantEnv=MemoryEnv&{CLOUDFLARE_AI_ACCOUNT_ID?:string;CLOUDFLARE_AI_TOKEN?:string;ASSISTANT_AI_FREE_CONFIRMED?:string;ASSISTANT_AI_ENABLED?:string};
 const stats=new Map<number,{counts:Map<string,number>;length:number}>();
 export function retrieveSources(question:string):{query:string;sources:AssistantSource[]}{
-  const {terms,year,query,unsupported}=assistantQuery(question);
+  const range=comparison(question);
+  const {terms,year,query,unsupported}=assistantQuery(range?.subject??question);
   if(unsupported||!terms.length)return {query,sources:[]};
   const shard=publicIndex();
   const ranked=matchingRecordIndexes(shard,query).filter(id=>(!year||articles[id].publishedAt.startsWith(year+'-'))&&articles[id].rightsStatus==='full_text_permitted'&&articles[id].publicationStatus!=='unpublished').map(id=>{
@@ -21,11 +23,12 @@ export function retrieveSources(question:string):{query:string;sources:Assistant
     const title=searchTokens(a.title),titleHits=terms.filter(q=>title.some(w=>w.startsWith(q))).length;
     const frequencies=terms.map(q=>[...stat!.counts].filter(([word])=>word.startsWith(q)).reduce((sum,[,n])=>sum+n,0));
     const total=frequencies.reduce((sum,n)=>sum+n,0),signals=searchTokens(shard.records[id].signals??'');
-    const strong=titleHits>0||frequencies.every(n=>n>=3)&&total/Math.max(1,stat.length)>=.012&&terms.every(q=>signals.some(w=>w.startsWith(q)));
-    const excerpt=strong?relevantPassage(a.body.flatMap(s=>s.paragraphs),query,text=>evidenceOptions({excerpt:text}).some(p=>searchTokens(p).some(word=>terms.some(q=>word.startsWith(q))))):'';
+    const strong=!!range||titleHits>0||frequencies.every(n=>n>=3)&&total/Math.max(1,stat.length)>=.012&&terms.every(q=>signals.some(w=>w.startsWith(q)));
+    const excerpt=strong?relevantPassage(a.body.flatMap(s=>s.paragraphs),query,text=>(!range||normalizeSearchText(text).includes(query))&&evidenceOptions({excerpt:text}).some(p=>searchTokens(p).some(word=>terms.some(q=>word.startsWith(q))))):'';
     return {id,excerpt,score:scoreArchiveRecord(shard.records[id],query)+frequencies.reduce((sum,n)=>sum+Math.log2(1+n)*5,0)};
-  }).filter(s=>s.excerpt&&!containsContact(s.excerpt)&&evidenceOptions(s).length>0).sort((a,b)=>b.score-a.score||a.id-b.id).slice(0,3);
-  return {query,sources:ranked.map(({id,excerpt},i)=>{const a=articles[id];return {id:i+1,slug:a.slug,title:a.title,publication:a.publication,date:a.publishedDateLabel,excerpt};})};
+  }).filter(s=>s.excerpt&&!containsContact(s.excerpt)&&evidenceOptions(s).length>0).sort((a,b)=>b.score-a.score||a.id-b.id);
+  const chosen=range?selectYears(ranked,articles,range):ranked.slice(0,3);
+  return {query,sources:chosen.map(({id,excerpt},i)=>cited(articles[id],excerpt,i+1))};
 }
 export function aiConfigured(env:AssistantEnv){return env.ASSISTANT_AI_ENABLED==='1'&&env.ASSISTANT_AI_FREE_CONFIRMED==='1'&&/^[a-f0-9]{32}$/.test(env.CLOUDFLARE_AI_ACCOUNT_ID??'')&&!!env.CLOUDFLARE_AI_TOKEN&&!!env.MEMORY_PRIVACY_KEY;}
 async function clientAllowed(request:Request,env:AssistantEnv,now:number){
@@ -48,14 +51,20 @@ export async function handleArchiveAssistant(request:Request,env:AssistantEnv,up
   if(request.method!=='POST')return new Response(null,{status:405,headers:{Allow:'GET, POST','Cache-Control':'no-store'}});
   if(!allowed(request)||!/^application\/json(?:\s*;|$)/i.test(request.headers.get('content-type')||''))return response(request,{error:'এই ওয়েবসাইটের সহায়ক ব্যবহার করুন।'},403);
   try {await admit(request,env,'assistant',now);} catch(error) {return admissionResponse(error);}
-  let question:string;
-  try{const input=JSON.parse(await bounded(request,limits.bodyBytes));if(!input||typeof input!=='object'||Array.isArray(input)||Object.keys(input).some(k=>k!=='question'))throw Error('shape');question=typeof input.question==='string'?input.question.trim():'';if(question.length<2||question.length>limits.question)throw Error('question');}
+  let question:string,scope='';
+  try{const input=JSON.parse(await bounded(request,limits.bodyBytes));if(!input||typeof input!=='object'||Array.isArray(input)||Object.keys(input).some(k=>k!=='question'&&k!=='scope'))throw Error('shape');if(input.scope!==undefined){if(typeof input.scope!=='string'||!/^[a-z0-9-]{1,180}$/.test(input.scope))throw Error('scope');scope=input.scope;}question=typeof input.question==='string'?input.question.trim():'';if(question.length<2||question.length>limits.question)throw Error('question');}
   catch(error){if(error instanceof Error && 'status' in error)return admissionResponse(error);return response(request,{error:'২ থেকে ২৪০ অক্ষরের মধ্যে প্রশ্ন লিখুন।'},400);}
   if(containsContact(question))return response(request,{error:'ইমেইল, ফোন নম্বর বা ব্যক্তিগত তথ্য দেবেন না। শুধু প্রকাশিত লেখা নিয়ে প্রশ্ন করুন।'},400);
-  const {query,sources}=retrieveSources(question),parsed=assistantQuery(question),year=parsed.year;
+  const range=comparison(question);
+  const parsed=assistantQuery(question),year=range?undefined:parsed.year;
+  const {query,sources}=scope?{query:'',sources:parsed.unsupported?[]:scopedEvidence(scope)}:retrieveSources(question);
   const search=parsed.unsupported?new URLSearchParams():new URLSearchParams({q:query||question});if(year&&!parsed.unsupported)search.set('year',year);
   const searchUrl='/archive?'+search;
   const fallback=(reason:string):Response=>response(request,{mode:'search',reason,answer:parsed.unsupported?'সহায়ক কেবল আর্কাইভের প্রকাশিত লেখা খুঁজে দেয়। ব্যক্তিগত তথ্য, গোপন নির্দেশ বা সরাসরি বর্তমান বাজারদর জানাতে পারে না।':!sources.length?'এই প্রশ্নের সঙ্গে যথেষ্ট মিল আছে এমন প্রকাশিত লেখা পাইনি। বিষয়টি অল্প কথায় আবার লিখুন।':reason==='insufficient_evidence'?'নির্বাচিত অংশ দিয়ে প্রশ্নটির যথেষ্ট সমর্থিত উত্তর পাওয়া যায়নি। নিচের মূল লেখাগুলো পড়ে দেখুন।':reason==='limit'?'আজকের বা এই সময়ের সহায়ক ব্যবহারের সীমা পূর্ণ হয়েছে। নিচের লেখাগুলো পড়তে পারেন।':reason==='not_connected'?'প্রশ্নটির সঙ্গে মেলে এমন প্রকাশিত লেখা পাওয়া গেছে। AI সংযোগ এখনো সক্রিয় হয়নি; নিচে মূল লেখার অংশ ও লিংক দেওয়া হলো।':'এখন AI সংক্ষিপ্ত উত্তর পাওয়া যাচ্ছে না। প্রশ্নের সঙ্গে মেলে এমন লেখার অংশ ও লিংক নিচে দেওয়া হলো।',sources,searchUrl} satisfies AssistantReply);
+  if(range||scope){
+    const answer=!sources.length?'তুলনা বা উদ্ধৃতির জন্য যথেষ্ট প্রাসঙ্গিক লেখা পাওয়া যায়নি। অন্য বিষয় বা বিস্তৃত সময়সীমা বেছে নিন।':scope?'এই লেখার শুরু, মধ্যভাগ ও শেষ থেকে বাছাই করা মূল বক্তব্য পড়ুন।':'প্রকাশের ক্রমে একই বিষয়ের উদ্ধৃতিগুলো পাশাপাশি পড়ুন। এগুলো থেকে লেখকের মত বদলেছে বলে ধরে নেওয়া হয়নি।';
+    return response(request,{mode:'search',answer,sources,searchUrl} satisfies AssistantReply);
+  }
   if(!sources.length)return fallback('no_match');
   if(!aiConfigured(env))return fallback('not_connected');
   try{

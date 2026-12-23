@@ -1,3 +1,4 @@
+import Desk from '../../components/desk';
 import PrivateBackupTools from "../../components/private-backup-tools";
 import SiteBrand from "../../components/site-brand";
 import { AdminModerationDashboard } from "../../components/admin-moderation-dashboard";
@@ -19,7 +20,7 @@ export default function AdminPage() {
           সংরক্ষিত থাকবে।
         </p>
         <PrivateBackupTools />
-        <AdminModerationDashboard />
+        <Desk/><AdminModerationDashboard />
         <EditorialRequestQueue />
         <p><a href="/api/maintenance/vitals">গত ২৮ দিনের পাঠগত গতি ও স্থিতিশীলতার প্রতিবেদন</a></p>
       </section>

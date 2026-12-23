@@ -1,6 +1,7 @@
 import { topicNames, startingSlugs } from "../lib/topics";
 import NativeImage from '../components/native-image';
 import {articleImages} from '../lib/articleImages';
+import Rediscover from '../components/rediscover';
 import ReaderShelf from "../components/reader-shelf";
 import SiteBrand from "../components/site-brand";
 import Link from "../components/safe-link";
@@ -48,6 +49,7 @@ export default function Home() {
     </section>
     <section className="home-topics" aria-label="বিষয় ধরে নির্বাচিত লেখা"><h2>বিষয় ধরে পড়ুন</h2><div className="topic-links">{topicNames.map(topic=><Link key={topic} href={`/archive?topic=${encodeURIComponent(topic)}`}>{topic}</Link>)}</div></section>
     <section className="home-starting" aria-labelledby="starting-title"><h2 id="starting-title">পড়া শুরু করতে পারেন</h2><div className="home-recent-grid">{startingSlugs.map(slug=>articles.find(a=>a.slug===slug)).filter(a=>a!==undefined).map(a=><article className="home-recent-item" key={a.slug}><h3><Link href={`/articles/${a.slug}`}>{a.title}</Link></h3><p className="home-article-meta">{a.publication} · {a.publishedDateLabel}</p></article>)}</div></section>
+    <Rediscover />
     </main><footer className="site-footer"><span>জিয়ার দৃষ্টিতে</span><span>© ২০২৬ · <Link href="/policies">নীতি ও যোগাযোগ</Link></span></footer>
   </div>;
 }

@@ -1,5 +1,6 @@
 "use client";
 import {useEffect,useRef,useState,type FormEvent} from 'react';
+import {engage} from '../lib/engage';
 import {usePathname} from 'next/navigation';
 import {assistantSuggestions,containsContact,isAssistantReply,type AssistantReply} from '../lib/assistant-policy';
 
@@ -17,14 +18,14 @@ export default function ArchiveAssistant(){
   },[open]);
   useEffect(()=>()=>pending.current?.abort(),[]);
   useEffect(()=>{if(open&&turns.length&&result.current&&conversation.current){const parent=conversation.current;parent.scrollTop+=result.current.getBoundingClientRect().top-parent.getBoundingClientRect().top-12;}},[turns,open]);
-  async function ask(value:string){
+  async function ask(value:string,scope?:string){
     if(busy)return;const text=value.trim();setError('');
     if(text.length<2||text.length>240){setError('২ থেকে ২৪০ অক্ষরের মধ্যে প্রশ্ন লিখুন।');input.current?.focus();return;}
     if(containsContact(text)){setError('ইমেইল, ফোন নম্বর বা ব্যক্তিগত তথ্য দেবেন না।');input.current?.focus();return;}
     const controller=new AbortController();pending.current=controller;setBusy(true);
     const timer=setTimeout(()=>controller.abort(),25000);
     try{
-      const response=await fetch('/api/archive-assistant',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:text}),signal:controller.signal});
+      const response=await fetch('/api/archive-assistant',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:text,scope}),signal:controller.signal});
       const reply=await response.json();if(!response.ok)throw Error(reply&&typeof reply==='object'&&'error' in reply&&typeof reply.error==='string'?reply.error:'এখন উত্তর পাওয়া যাচ্ছে না।');
       if(!isAssistantReply(reply))throw Error('উত্তর পাওয়া যায়নি। আর্কাইভে খুঁজুন বা আবার চেষ্টা করুন।');
       setTurns(old=>[...old.slice(-5),{question:text,reply}]);setQuestion('');
@@ -42,13 +43,16 @@ export default function ArchiveAssistant(){
         <header className="assistant-header"><div><h2 id="assistant-title">লেখা সহায়ক</h2><p>প্রশ্ন থেকে প্রকাশিত লেখায়</p></div><button type="button" className="assistant-close" aria-label="সহায়ক বন্ধ করুন" onClick={()=>setOpen(false)}>×</button></header>
         <div ref={conversation} className="assistant-conversation" tabIndex={0} aria-label="কথোপকথন">
           <p id="assistant-description" className="assistant-intro">আমি প্রকাশিত লেখা খুঁজতে সাহায্য করি। AI মূল লেখা থেকে প্রাসঙ্গিক উদ্ধৃতি বেছে দেয়—লিংক থেকে পুরো প্রসঙ্গ মিলিয়ে নিন। এটি লেখকের হয়ে কথা বলে না।</p>
-          {!turns.length&&<div className="assistant-welcome"><h3>কোন বিষয়ে পড়তে চান?</h3><p>বিষয়টি লিখুন, অথবা একটি প্রশ্ন বেছে নিন।</p><div className="assistant-suggestions">{assistantSuggestions.map(q=><button type="button" key={q} disabled={busy} onClick={()=>void ask(q)}>{q}</button>)}</div></div>}
+          {!turns.length&&<div className="assistant-welcome"><h3>কোন বিষয়ে পড়তে চান?</h3><p>বিষয়টি লিখুন, অথবা একটি প্রশ্ন বেছে নিন।</p><div className="assistant-suggestions">{path?.startsWith('/articles/')&&<button type="button" disabled={busy} onClick={()=>void ask('এই লেখার মূল বক্তব্য',path.split('/')[2])}>এই লেখার মূল বক্তব্য</button>}
+          <button type="button" disabled={busy} onClick={()=>void ask('২০১৯ থেকে ২০২৬ মূল্যস্ফীতি তুলনা করুন')}>বিভিন্ন বছরে মূল্যস্ফীতি</button>{assistantSuggestions.map(q=><button type="button" key={q} disabled={busy} onClick={()=>void ask(q)}>{q}</button>)}</div></div>}
           {turns.map((turn,index)=><section ref={index===turns.length-1?result:undefined} className="assistant-turn" key={index} aria-label={`প্রশ্ন ${index+1}`}>
             <p className="assistant-question">{turn.question}</p>
             <div className="assistant-answer"><p className="assistant-mode">{turn.reply.mode==='ai'?'AI নির্বাচিত উদ্ধৃতি':'আর্কাইভ অনুসন্ধান'}</p><p>{turn.reply.answer}</p>
-              {!!turn.reply.sources.length&&<ol className="assistant-sources" aria-label="উত্তরের সূত্র">{turn.reply.sources.map(s=><li key={s.slug}>
-                <a href={'/articles/'+s.slug}><span>[{s.id}]</span> {s.title}</a><small>{s.publication} · {s.date}</small><p>“{s.excerpt}”</p>
+              {!!turn.reply.sources.length&&<ol className="assistant-sources" aria-label="উত্তরের সূত্র">{turn.reply.sources.map(s=><li key={s.id}>
+                <a href={'/articles/'+s.slug}><span>[{s.id}]</span> {s.title}</a><small>{s.publication} · {s.date}</small><p>“{s.excerpt}”</p>{s.anchor&&<a href={'/articles/'+s.slug+'#'+s.anchor}>মূল অনুচ্ছেদ →</a>}
               </li>)}</ol>}
+              <div className="assistant-suggestions">{turn.reply.sources[0]?.follow&&<button disabled={busy} onClick={()=>void ask(turn.reply.sources[0].follow!+' নিয়ে লেখা খুঁজুন')}>{turn.reply.sources[0].follow} নিয়ে আরও পড়ুন</button>}
+              <button onClick={e=>{engage('useful');e.currentTarget.disabled=true;}}>সহায়ক হয়েছে</button><button onClick={e=>{engage('miss');e.currentTarget.disabled=true;}}>সহায়ক হয়নি</button></div>
               <a className="assistant-search-link" href={turn.reply.searchUrl}>আর্কাইভে আরও খুঁজুন</a>
             </div>
           </section>)}

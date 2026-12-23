@@ -24,6 +24,8 @@ Preserve earlier captures and manifest history when reconciling publication date
 
 ## 1. Create an intake record
 
+The optional private review desk is documented in [the reader and editorial guide](docs/READER_EXPERIENCE.md). Export the local review packet before leaving the page. Record owner approval, source evidence and rights separately before the intake check. The export alone does not grant publication rights.
+
 ### Bengali spelling and punctuation review
 
 Owner: archive editorial maintainer. Started: 2026-10-12. Scope: spelling and punctuation only, preserving factual claims, numerical text, author voice and paragraph boundaries.

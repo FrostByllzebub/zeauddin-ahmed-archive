@@ -1,0 +1,64 @@
+'use client';
+import {useEffect,useState} from 'react';
+import {archiveMetadata} from '../lib/archiveMetadata';
+import {topicNames,topicSlugs} from '../lib/topics';
+import collections from '../lib/collections.json' with {type:'json'};
+import {editions} from '../lib/editions';
+import {exactPublicationDate} from '../lib/publication-dates';
+import NativeImage from './native-image';
+
+const works=archiveMetadata.filter(a=>a.publication!=='অপ্রকাশিত পাণ্ডুলিপি');
+type Work=typeof works[number];
+const appearances=works.flatMap(a=>editions(a));
+const years=[...new Set(works.map(a=>a.publishedAt.slice(0,4)))].sort().reverse();
+const bn=(n:number)=>n.toLocaleString('bn');
+const cover=(topic:string)=>'/subjects/'+String(topicNames.indexOf(topic)+1).padStart(2,'0')+'.webp';
+function Rows({items}:{items:readonly Work[]}){
+ return <ol className="reading-list">{items.map(w=><li key={w.slug}><a href={'/articles/'+w.slug}>{w.title}</a><small>{w.publication} · {w.publishedDateLabel}</small></li>)}</ol>;
+}
+function Chart({label,values,param}:{label:string;values:[string,number][];param:string}){
+ const peak=Math.max(...values.map(x=>x[1]));
+ return <div><h3>{label}</h3>{values.map(([name,count])=><a className="chart-row" key={name} href={'/archive?'+new URLSearchParams({[param]:name})}><span>{param==='year'?Number(name).toLocaleString('bn',{useGrouping:false}):name}</span><span>{bn(count)}</span><i style={{width:count/peak*100+'%'}}/></a>)}</div>;
+}
+export default function Explore(){
+ const [today,setToday]=useState(''),[year,select]=useState<string>(years[0]),[id,choose]=useState('');
+ useEffect(()=>{
+ const sync=()=>{const p=new URLSearchParams(location.search);choose(p.get('collection')||'');if(years.includes(p.get('year')||''))select(p.get('year')!);};
+ sync();window.addEventListener('popstate',sync);
+ const clock=setTimeout(()=>setToday(new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Dhaka'}).format(new Date())),0);
+ return()=>{clearTimeout(clock);window.removeEventListener('popstate',sync);};
+ },[]);
+ const selected=collections.find(c=>c.id===id);
+ if(selected)return <section className="collection-intro"><a href="/explore">← সব সংকলন</a>
+ <h2>{selected.title}</h2><p>{selected.intro}</p><p>{bn(selected.slugs.length)}টি লেখা · প্রস্তাবিত পাঠক্রম</p>
+ <Rows items={selected.slugs.map(slug=>works.find(a=>a.slug===slug)!)}/></section>;
+ const past=works.filter(a=>today&&exactPublicationDate(a)&&a.publishedAt.slice(0,4)<today.slice(0,4));
+ const exact=past.filter(a=>a.publishedAt.slice(5)===today.slice(5));
+ const month=past.filter(a=>a.publishedAt.slice(5,7)===today.slice(5,7)&&!exact.includes(a));
+ const five=month.filter(a=>Number(a.publishedAt.slice(0,4))===Number(today.slice(0,4))-5);
+ const annual=works.filter(a=>a.publishedAt.startsWith(year+'-'));
+ const byTopic=topicNames.map(t=>works.filter(w=>topicSlugs(t).includes(w.slug)));
+ const pair=byTopic[(Number(today.slice(-2))||0)%topicNames.length].filter(w=>exactPublicationDate(w));
+ return <>
+ <nav className="room-controls"><a href="#collections">সংকলন</a><a href="#past">ফিরে দেখা</a><a href="#timeline">সময়রেখা</a><a href="#charts">পরিসংখ্যান</a></nav>
+ <section id="collections"><h2>বিষয়ভিত্তিক সংকলন</h2>
+ <div className="room-grid">{collections.map((c,i)=><a className="room-card" key={c.id} href={'/explore?collection='+c.id}>
+ <NativeImage src={i===1?'/articles/2025-06-14-obosheshe-note-bazaare-esheche.webp':cover(c.topic)} width={612} height={408} loading="lazy" alt=""/>
+ <small>{bn(c.slugs.length)}টি লেখা</small><strong>{c.title} ↗</strong></a>)}</div></section>
+ <section id="past"><h2>ফিরে দেখা</h2>
+ {exact.length>0&&<><h3>আজকের দিনে</h3><Rows items={exact}/></>}
+ {five.length>0&&<><h3>পাঁচ বছর আগে এই মাসে</h3><Rows items={five.slice(0,3)}/></>}
+ {!!month.length&&<><h3>এই মাসে অতীতে</h3><Rows items={month.filter(a=>!five.includes(a)).slice(0,4)}/></>}
+ {pair.length>1&&<><h3>তখন ও এখন · {topicNames[(Number(today.slice(-2))||0)%topicNames.length]}</h3><Rows items={[pair[pair.length-1],pair[0]]}/></>}</section>
+ <section id="timeline"><h2>প্রকাশের সময়রেখা</h2><div className="room-controls">{years.map(y=><button key={y} aria-pressed={y===year} onClick={()=>{select(y);history.replaceState(null,'','/explore?year='+y+'#timeline');}}>{Number(y).toLocaleString('bn',{useGrouping:false})}</button>)}</div>
+ <p>{bn(annual.length)}টি লেখা · প্রধান প্রকাশের তারিখ অনুযায়ী</p>
+ {Array.from({length:13},(_,m)=>{const items=annual.filter(w=>exactPublicationDate(w)?Number(w.publishedAt.slice(5,7))===m:m===0);
+ return items.length?<details key={year+m}><summary>{m?new Date(2000,m-1,1).toLocaleString('bn',{month:'long'}):'তারিখ অনির্দিষ্ট'} · {bn(items.length)}</summary><Rows items={items}/></details>:null;})}</section>
+ <section id="charts"><h2>এক নজরে সংগ্রহ</h2><p>{bn(works.length)}টি প্রকাশিত লেখা · পুনঃপ্রকাশসহ {bn(appearances.length)}টি প্রকাশনা। একটি লেখা একাধিক বিষয়ে থাকতে পারে।</p>
+ <div className="room-grid">
+ <Chart label="বছর অনুযায়ী প্রকাশ" param="year" values={[...new Set(appearances.map(e=>e.publishedAt.slice(0,4)))].sort().reverse().map(y=>[y,appearances.filter(a=>a.publishedAt.startsWith(y)).length])}/>
+ <Chart label="পত্রিকা অনুযায়ী প্রকাশ" param="publication" values={[...new Set(appearances.map(e=>e.publication))].map(p=>[p,appearances.filter(e=>e.publication===p).length])}/>
+ <Chart label="বিষয় অনুযায়ী লেখা" param="topic" values={topicNames.map((t,i)=>[t,byTopic[i].length])}/></div>
+ <details><summary>বিষয়ের প্রচ্ছদ · ১২টি চিত্র</summary><p>আর্কাইভের জন্য এআই দিয়ে তৈরি প্রতীকী চিত্র।</p><div className="room-grid">{topicNames.map(t=><a key={t} href={'/archive?topic='+encodeURIComponent(t)}><NativeImage alt="" src={cover(t)} width={612} height={408} loading="lazy"/>{t}</a>)}</div></details></section>
+ </>;
+}
