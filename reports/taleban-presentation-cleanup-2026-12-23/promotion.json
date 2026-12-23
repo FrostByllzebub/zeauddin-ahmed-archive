@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "candidate": {
+    "githubCommit": "068abb984a83f2b0ef12bdd987f464f3de67daaa",
+    "fingerprint": "1791fb3f0fddb57b0b6c79cc16c1ac7f975c44668e3f884e139f935e82a917eb",
+    "payloadSHA256": "b6a530d5362eee9cca511613cf9aead67b2b27313a93b4c360f1de2acc308deb",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b"
+  },
+  "ci": {
+    "commit": "068abb984a83f2b0ef12bdd987f464f3de67daaa",
+    "conclusion": "success",
+    "url": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51327627291"
+  },
+  "production": {
+    "projectId": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "previousVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_9c1e0fecec048191b048efa6b952880f"
+  },
+  "staging": {
+    "projectId": "appgprj_6b2af3dc902881919d058dbd26f184d4",
+    "versionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_1f3d95df84008191abf156e95fcd855e",
+    "ownerOnly": true,
+    "syntheticOnly": true,
+    "fingerprint": "1791fb3f0fddb57b0b6c79cc16c1ac7f975c44668e3f884e139f935e82a917eb",
+    "payloadSHA256": "b6a530d5362eee9cca511613cf9aead67b2b27313a93b4c360f1de2acc308deb",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "checksPassed": true
+  },
+  "rollback": {
+    "rehearsed": true,
+    "dataPreserved": true,
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "fromVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_1f3d95df84008191abf156e95fcd855e",
+    "toVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_78f915ec34648191bc7648a53a2142ee",
+    "rollbackDeploymentId": "appgdep_6b2bba5347c08191b3fc1092c3a3c34a",
+    "rollforwardDeploymentId": "appgdep_6b2bba8322788191acb8531ce0c51769",
+    "verificationScope": "Verified hosted baseline/candidate fingerprints and unchanged complete retained synthetic D1 submission row including its object reference. No fresh R2 byte recovery check."
+  },
+  "provenanceVerification": "postponed"
+}
