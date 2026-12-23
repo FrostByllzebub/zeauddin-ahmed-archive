@@ -28,7 +28,7 @@ test('author-announced editions retain internal evidence without inventing publi
   }
   assert.equal(articles.find(a=>a.slug==='2023-03-09-imf-er-rin-o-shart')!.publishedAt,'2023-02-25');
   assert.equal(articles.find(a=>a.slug==='2023-08-04-chapano-takay-mulyosphiti')!.publishedAt,'2023-07-31');
-  assert.equal(articles.length,506);
+  assert.equal(articles.length,507);
 });
 
 test('earliest confirmed publication wins while later publisher captures and print dates remain distinct', () => {

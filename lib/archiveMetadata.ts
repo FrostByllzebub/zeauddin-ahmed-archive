@@ -1841,6 +1841,13 @@ export const archiveMetadata = [
     "publishedDateLabel": "৬ জানুয়ারি ২০২২"
   },
   {
+    "slug": "2022-01-04-bijoyer-50-bochor",
+    "title": "বিজয়ের ৫০ বছর",
+    "publication": "সংবাদ সারাবেলা",
+    "publishedAt": "2022-01-04",
+    "publishedDateLabel": "৪ জানুয়ারি ২০২২"
+  },
+  {
     "slug": "2022-01-02-meyeti-sotti-kharap",
     "title": "‘মেয়েটি সত্যিই খারাপ’",
     "publication": "সংবাদ",

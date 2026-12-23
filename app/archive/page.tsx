@@ -38,9 +38,13 @@ export default function ArchivePage() {
   return <ArchiveContent key={String(ready)} ready={ready} search={ready ? window.location.search : ""} />;
 }
 
+import { editions } from '../../lib/editions';
+const publicationOptions = archiveMetadata.flatMap(record=>editions(record));
+const crossYears = new Set(archiveMetadata.flatMap(a=>editions(a).filter(e=>e.publishedAt.slice(0,4)!==a.publishedAt.slice(0,4)).map(e=>e.publishedAt.slice(0,4))));
+
 function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
   const initialParams = new URLSearchParams(search);
-  const initialQuery = readArchiveQuery(initialParams, archiveMetadata);
+  const initialQuery = readArchiveQuery(initialParams, publicationOptions);
   const initialTopic = initialParams.get("topic") ?? "";
   const [visibleCount,setVisibleCount] = useState(16);
   const nextResultFocus = useRef<number | null>(null);
@@ -68,7 +72,7 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
   useEffect(() => {
     if (!query.trim() || indexError) return;
     let cancelled = false;
-    const requestedYear = activeFilter.year === allYearsLabel ? "all" : activeFilter.year;
+    const requestedYear = crossYears.has(activeFilter.year) || activeFilter.year === allYearsLabel ? "all" : activeFilter.year;
     const controller=new AbortController();
     const legacySearch=async()=>{
       const manifest=await fetchArchiveJson<{years:string[];revisions:Record<string,string>}>("/search-manifest.json",{cache:"no-cache",signal:controller.signal});
@@ -106,8 +110,8 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
     window.history.replaceState(null, "",url.pathname+url.search);
   }, [activeFilter, query, urlReady, savedOnly, topic]);
 
-  const publications = [...new Set(archiveMetadata.map((article) => article.publication).filter(Boolean))].sort((a, b) => a.localeCompare(b, "bn-BD"));
-  const years = [...new Set(archiveMetadata.map((article) => article.publishedAt.slice(0, 4)).filter(Boolean))].sort().reverse();
+  const publications = [...new Set(publicationOptions.map((article) => article.publication).filter(Boolean))].sort((a, b) => a.localeCompare(b, "bn-BD"));
+  const years = [...new Set(publicationOptions.map((article) => article.publishedAt.slice(0, 4)).filter(Boolean))].sort().reverse();
   const filteredArticles = useMemo(() => {
     const queryActive = Boolean(query.trim());
     if (queryActive && !resultsReady) return [];
@@ -121,8 +125,6 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
       .filter((item): item is { record: SearchRecord; article: (typeof archiveMetadata)[number]; index: number } => item !== null
         && (!topic || topicSlugs(topic).includes(item.article.slug))
         && (!savedOnly || savedSlugs.includes(item.article.slug))
-        && (activeFilter.publication === allPublicationsLabel || item.article.publication === activeFilter.publication)
-        && (activeFilter.year === allYearsLabel || item.article.publishedAt.startsWith(activeFilter.year)),
       )
       .sort((a, b) => queryActive
         ? a.record.serverRank!==undefined&&b.record.serverRank!==undefined
@@ -190,10 +192,10 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
         <label className="filter-control"><span className="sr-only">বিষয়</span><select aria-label="বিষয়" disabled={!urlReady} value={topic} onChange={e=>setTopic(e.target.value)}><option value="">সব বিষয়</option>{topicNames.map(t=><option key={t} value={t}>{t}</option>)}</select></label>
         {hasFilters && <button type="button" className="archive-reset" onClick={resetFilters}>সব মুছুন</button>}
       </div>
-      {topic && <p className="topic-description">এই বিষয়ে নির্বাচিত লেখা। সম্পূর্ণ সংগ্রহের জন্য সব বিষয় দেখুন।</p>}
+      {topic && <p className="topic-description">{topic} · এই বিষয়ের সব লেখা</p>}
       <label className="saved-filter"><input type="checkbox" checked={savedOnly} onChange={e=>setSavedOnly(e.target.checked)} /> শুধু সংরক্ষিত লেখা</label>
       <div className="sr-only" role="status" aria-live="polite">{loadingSearch ? "লেখাগুলো খোঁজা হচ্ছে" : resultLabel}</div>
-      {indexError ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">!</div><div><p className="eyebrow">সাময়িক সমস্যা</p><h2>সার্চ প্রস্তুত করা যাচ্ছে না</h2><p>পৃষ্ঠাটি পুনরায় লোড করে আবার চেষ্টা করুন।</p></div></div> : filteredArticles.length === 0 ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">০</div><div><p className="eyebrow">{loadingSearch ? "খোঁজা হচ্ছে" : "ফলাফল নেই"}</p><h2>{loadingSearch ? "লেখাগুলোতে শব্দটি খোঁজা হচ্ছে" : "এই খোঁজের সঙ্গে কোনো লেখা মেলেনি"}</h2><p>{loadingSearch ? "এক মুহূর্ত অপেক্ষা করুন।" : "অন্য শব্দ বা ফিল্টার দিয়ে আবার চেষ্টা করুন।"}</p></div></div> : <div className="archive-results" id="archive-results" aria-busy={loadingSearch}>{filteredArticles.slice(0,visibleCount).map(({ article, record }) => <article className="content-card" key={article.slug}><h2><Link className="archive-article-link" href={`/articles/${article.slug}`}>{queryActive ? highlight(record.title, query) : article.title}</Link></h2>{queryActive && (excerpts[article.slug] || record.excerpt) && <p className="search-excerpt">{highlight(excerpts[article.slug] || record.excerpt, query)}</p>}<div className="article-meta"><time dateTime={exactPublicationDate(article)}>{article.publishedDateLabel}</time></div></article>)}</div>}
+      {indexError ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">!</div><div><p className="eyebrow">সাময়িক সমস্যা</p><h2>সার্চ প্রস্তুত করা যাচ্ছে না</h2><p>পৃষ্ঠাটি পুনরায় লোড করে আবার চেষ্টা করুন।</p></div></div> : filteredArticles.length === 0 ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">০</div><div><p className="eyebrow">{loadingSearch ? "খোঁজা হচ্ছে" : "ফলাফল নেই"}</p><h2>{loadingSearch ? "লেখাগুলোতে শব্দটি খোঁজা হচ্ছে" : "এই খোঁজের সঙ্গে কোনো লেখা মেলেনি"}</h2><p>{loadingSearch ? "এক মুহূর্ত অপেক্ষা করুন।" : "অন্য শব্দ বা ফিল্টার দিয়ে আবার চেষ্টা করুন।"}</p></div></div> : <div className="archive-results" id="archive-results" aria-busy={loadingSearch}>{filteredArticles.slice(0,visibleCount).map(({ article, record }) => <article className="content-card" key={article.slug}><h2><Link className="archive-article-link" href={`/articles/${article.slug}`}>{queryActive ? highlight(record.title, query) : article.title}</Link></h2>{queryActive && (excerpts[article.slug] || record.excerpt) && <p className="search-excerpt">{highlight(excerpts[article.slug] || record.excerpt, query)}</p>}<div className="article-meta">{article.publication} · <time dateTime={exactPublicationDate(article)}>{article.publishedDateLabel}</time>{editions(article).slice(1).map(e=><span key={e.publication+e.publishedAt}> · {e.publication} ({e.publishedDateLabel})</span>)}</div></article>)}</div>}
       {filteredArticles.length>visibleCount && <button className="archive-reset" type="button" aria-controls="archive-results" disabled={!urlReady} onClick={()=>{nextResultFocus.current=visibleCount;setVisibleCount(n=>n+16);}}>{queryActive?"আরও ফলাফল দেখুন":"আরও লেখা দেখুন"}</button>}
       <details className="archive-date-note"><summary>প্রকাশের তারিখ সম্পর্কে</summary><PublicationDateNotice /></details>
     </section>

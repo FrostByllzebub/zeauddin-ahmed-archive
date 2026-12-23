@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {articles,catalogSourceRecords} from '../lib/articles';
+// These assertions cover the manuscript before presentation trimming.
+import {editorialRecords as articles,catalogSourceRecords} from '../lib/articles';
 import {applyCatalogCleanup,catalogSourceFieldToCurrentField} from '../lib/catalog-cleanup';
 import {applyCatalogCopyEdits,restoreCatalogCopyEdits} from '../lib/catalog-copy-edits';
 

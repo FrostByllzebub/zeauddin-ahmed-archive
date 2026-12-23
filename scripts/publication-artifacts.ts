@@ -1,3 +1,4 @@
+import {editionText} from '../lib/editions';
 import { retiredSitePaths } from "../lib/site-redirects";
 import { createHash } from 'node:crypto';
 import { articles } from '../lib/articles';
@@ -26,7 +27,7 @@ export function publicationArtifacts() {
     const tokens=searchTokens(body);
     shard.records.push({ slug: article.slug, title: article.title, publication: article.publication, publishedAt: article.publishedAt,
       publishedDateLabel: article.publishedDateLabel, excerpt: body.replace(/\s+/g, ' ').trim().slice(0, 260), signals:signalsFromTokens(tokens) });
-    for (const term of new Set([...searchTokens([article.title, article.author, article.publication].join(' ')),...tokens])) {
+    for (const term of new Set([...searchTokens([article.title, article.author, article.publication, editionText(article.slug)].join(' ')),...tokens])) {
       (shard.postings[term] ??= []).push(index);
     }
     shards.set(year, shard);

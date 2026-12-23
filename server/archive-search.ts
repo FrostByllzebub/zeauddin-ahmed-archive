@@ -1,3 +1,4 @@
+import {editionText} from '../lib/editions';
 import {articles} from '../lib/articles';
 import {searchTokens} from '../lib/search-normalization';
 import {matchingRecordIndexes,scoreArchiveRecord,type SearchShard} from '../lib/archive-search';
@@ -12,7 +13,7 @@ export function publicIndex(){
  for(const a of articles){
   const index=shard.records.length,body=a.body.flatMap(s=>[s.heading??'',...s.paragraphs]).join(' '),tokens=searchTokens(body);
   shard.records.push({slug:a.slug,title:a.title,publication:a.publication,publishedAt:a.publishedAt,publishedDateLabel:a.publishedDateLabel,excerpt:body.replace(/\s+/g,' ').trim().slice(0,260),signals:signalsFromTokens(tokens)});
-  for(const token of new Set([...searchTokens([a.title,a.author,a.publication].join(' ')),...tokens]))(shard.postings[token]??=[]).push(index);
+  for(const token of new Set([...searchTokens([a.title,a.author,a.publication,editionText(a.slug)].join(' ')),...tokens]))(shard.postings[token]??=[]).push(index);
  }
  cached=shard;return shard;
 }

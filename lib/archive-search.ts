@@ -1,3 +1,4 @@
+import {matchesEdition} from './editions';
 import { searchTokens,normalizeSearchText } from './search-normalization';
 
 export type SearchRecord = { slug: string; title: string; publication: string; publishedAt: string; publishedDateLabel: string; excerpt: string; signals?:string; serverRank?:number };
@@ -56,8 +57,7 @@ export function matchingRecordIndexes(shard: SearchShard, query: string) {
 }
 
 export function filterSearchRecords(records: SearchRecord[], publication = '', year = '') {
-  return records.filter(record => (!publication || record.publication === publication)
-    && (!year || record.publishedAt.startsWith(year + '-')));
+  return records.filter(record => matchesEdition(record,publication,year));
 }
 
 // Immutable shard revisions keep CDN caches useful without serving old postings.

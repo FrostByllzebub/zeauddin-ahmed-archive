@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
-import {articles, catalogSourceRecords} from '../lib/articles';
+// These assertions cover the manuscript before presentation trimming.
+import {editorialRecords as articles, catalogSourceRecords} from '../lib/articles';
 import {applyCatalogCleanup} from '../lib/catalog-cleanup';
 import {applyCatalogProvenance} from '../lib/catalog-provenance';
 import {applyRecoveredPublisherSource} from '../lib/recovered-publisher-sources';

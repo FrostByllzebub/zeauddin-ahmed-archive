@@ -157,3 +157,12 @@ pdf_status
 ## Weekly operating rule
 
 For each new column, keep the intake JSON, source evidence, image provenance, PDF decision, and review result together. A missing URL or missing PDF is a documented follow-up item, not a reason to block unrelated verified records. Never publish a duplicate merely because it came from a different discovery channel.
+## Phase 1 reader presentation and discovery
+
+Owner: archive maintainer. Introduced 2026-12-23.
+
+Keep every full source intact. Review detached announcements, signatures, biographies and duplicated extracts separately from prose. Record any paragraph exclusions in lib/trim-indices.json against the first section of the editorial record and check both SHA-256 values in reports/phase1/cleanup-ledger.json whenever underlying copy changes. Hash UTF-8 paragraphs joined with two line breaks. Recheck the actual boundary text before updating hashes.
+
+Assign one primary and up to two secondary subjects and three to six Bengali keywords in lib/classification.json for each work. Add confirmed numbered parts to lib/series.json in reading order, preserving actual titles and URLs. Keep subject membership separate from curated starter selections. Register dated editions in reports/publication-history.json so readers can find the same canonical work by alternate title, publisher and year.
+
+Retain the original PDF print, screenshot, private source artwork and source URL records separately from editorial artwork. A recovered publisher page does not change the availability of a Facebook attachment. Broader provenance verification remains postponed.

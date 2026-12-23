@@ -1,3 +1,5 @@
+import series from '../../../lib/series.json' with {type:'json'};
+import {subjects} from '../../../lib/topics';
 import NativeImage from "../../../components/native-image";
 import { relatedArticles } from "../../../lib/related-articles";
 import SiteBrand from "../../../components/site-brand";
@@ -54,12 +56,17 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <ArticleReadingTools title={article.title} />
       <nav className="article-breadcrumb" aria-label="লেখার অবস্থান"><Link href="/archive">← আর্কাইভে ফিরুন</Link><span aria-hidden="true">/</span><span aria-current="page">{article.title}</span></nav>
       <div className="page-heading"><p className="eyebrow">{article.publication} · {article.publishedDateLabel}</p><h1>{article.title}</h1></div>
+      <div className="reading-context">
+        <span>প্রায় {Math.ceil(article.body.flatMap(s=>s.paragraphs).join(' ').trim().split(/\s+/).length/175).toLocaleString('bn-BD')} মিনিটের পাঠ</span>
+        {subjects[article.slug].topics.map(topic=><Link key={topic} href={'/archive?topic='+encodeURIComponent(topic)}>{topic}</Link>)}
+      </div>
+      <SeriesNav slug={article.slug} />
       <figure className="article-hero"><NativeImage src={heroImage} alt={cover?.alt ?? article.title} {...articleImages[heroImage]} /><figcaption className="sr-only">{cover?.disclosure ?? (article.heroCaption || article.title)}</figcaption></figure>
       {article.archiveNote && <aside className="content-card" aria-label="সংরক্ষণ সম্পর্কিত তথ্য"><p>{article.archiveNote}</p></aside>}
       <ArticlePublicationHistory slug={article.slug} />
       <div className="content-columns"><div className="content-card article-body">
         {headings.length > 0 && <nav className="article-toc" aria-label="এই লেখার অংশসমূহ"><p className="eyebrow">লেখার অংশ</p><ol>{headings.map((section) => <li key={section.headingId}><a href={`#${section.headingId}`}>{section.heading}</a></li>)}</ol></nav>}
-        {sections.map((section, index) => <section key={index}>{section.heading && <h2 id={section.headingId}>{section.heading}</h2>}{section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</section>)}
+        {sections.map((section, index) => <section key={index}>{section.heading && <h2 id={section.headingId}>{section.heading}</h2>}{section.paragraphs.map((paragraph,position) => <p key={position} id={`p-${index+1}-${position+1}`}>{paragraph}</p>)}</section>)}
       </div><aside className="admin-card" aria-label="লেখাটির পরিচিতি"><p className="eyebrow">লেখাটির পরিচিতি</p><dl><div><dt>প্রকাশনা</dt><dd>{article.publication}</dd></div><div><dt>লেখক</dt><dd>{article.author}</dd></div><div><dt>{article.publicationStatus === "unpublished" ? "পাণ্ডুলিপি প্রাপ্তির তারিখ" : "প্রকাশের তারিখ"}</dt><dd><time dateTime={article.publicationStatus === "unpublished" ? article.publishedAt : exactPublicationDate(article)}>{article.publishedDateLabel}</time></dd></div>{!article.hideOriginalSource && (sourceUrl || article.sourceEditions?.length) && <div><dt>মূল উৎস</dt><dd>{article.sourceEditions?.length ? <div className="source-editions">{article.sourceEditions.map(edition => <a key={edition.url} href={edition.url} lang={edition.language} target="_blank" rel="noreferrer noopener" aria-label={`${edition.language === "bn" ? "বাংলা সংস্করণ" : "English edition"}: ${edition.title}`}>{edition.language === "bn" ? "বাংলা সংস্করণ" : "English edition"}</a>)}</div> : sourceUrl && <a href={sourceUrl} target="_blank" rel="noreferrer noopener" aria-label={`${sourceLink?.label ?? "মূল পাতা"} খুলুন: ${article.title}`}>{sourceLink?.label} <span aria-hidden="true">↗</span></a>}</dd></div>}</dl></aside></div>
       {relatedArticles(article.slug).length > 0 && <section className="related-reading" aria-labelledby="related-title"><h2 id="related-title">আরও পড়তে পারেন</h2><ul>{relatedArticles(article.slug).map(a=><li key={a.slug}><Link href={`/articles/${a.slug}`}>{a.title}</Link></li>)}</ul></section>}
       <nav className="article-neighbors" aria-label="লেখা পরিবর্তন"><div>{olderArticle && <><span className="eyebrow">আগের লেখা</span><Link href={`/articles/${olderArticle.slug}`}>← {olderArticle.title}</Link></>}</div><div>{newerArticle && <><span className="eyebrow">পরের লেখা</span><Link href={`/articles/${newerArticle.slug}`}>{newerArticle.title} →</Link></>}</div></nav>
@@ -67,4 +74,15 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: structuredDataJson(structuredData) }} />
     </main><footer className="site-footer"><span>জিয়ার দৃষ্টিতে</span><span><Link href="/policies">কপিরাইট ও যোগাযোগ</Link></span></footer>
   </div>;
+}
+
+function SeriesNav({slug}:{slug:string}) {
+  const parts=series.find(group=>group.includes(slug));
+  if(!parts) return null;
+  return <nav className="series-line" aria-label="ধারাবাহিক লেখা">
+    <strong>ধারাবাহিক লেখা</strong>
+    {parts.map((part,i)=><Link key={part} href={'/articles/'+part} aria-current={part===slug?'page':undefined}>
+      পর্ব {(i+1).toLocaleString('bn-BD')}
+    </Link>)}
+  </nav>;
 }

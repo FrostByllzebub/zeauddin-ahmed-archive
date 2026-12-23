@@ -1,3 +1,4 @@
+import {editionText,matchesEdition} from '../lib/editions';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -83,7 +84,7 @@ export function validateWebsite() {
   assert.deepEqual(archiveMetadata.map(article => article.slug), articles.map(article => article.slug));
   const expectedShardFiles = new Set(manifest.years.map((year: string) => year + '.json'));
   for (const file of fs.readdirSync('public/search-shards')) assert(expectedShardFiles.has(file), `Unreferenced search shard: ${file}; review before removing`);
-  const sourceTexts = articles.map(article => searchTokens([article.title, article.author, article.publication,
+  const sourceTexts = articles.map(article => searchTokens([article.title, article.author, article.publication, editionText(article.slug),
     ...article.body.flatMap(section => [section.heading ?? '', ...section.paragraphs])].join(' ')));
   for (const query of ['বাংলাদেশ ব্যাংক', 'ইসরাইল', 'অর্থনীতি', 'যুদ্ধ', '২০২৬', 'zzzznosuchword']) {
     const tokens = searchTokens(query);
@@ -93,7 +94,7 @@ export function validateWebsite() {
     if (query === 'বাংলাদেশ ব্যাংক') assert(found.length > 0, 'Bengali bank search must have results');
     for (const year of manifest.years) for (const publication of new Set(articles.map(article => article.publication))) {
       assert.deepEqual(filterSearchRecords(found, publication, year).map(record => record.slug).sort(),
-        articles.filter(article => expected.includes(article.slug) && article.publication === publication && article.publishedAt.startsWith(year + '-')).map(article => article.slug).sort(),
+        articles.filter(article => expected.includes(article.slug) && matchesEdition(article,publication,year)).map(article => article.slug).sort(),
         `Filter mismatch: ${query}, ${publication}, ${year}`);
     }
   }

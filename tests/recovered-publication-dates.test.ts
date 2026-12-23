@@ -1,7 +1,8 @@
 import {getRepublications} from '../lib/publication-history';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {articles, catalogSourceRecords} from '../lib/articles';
+// These assertions cover the manuscript before presentation trimming.
+import {editorialRecords as articles, catalogSourceRecords} from '../lib/articles';
 import {applyRecoveredPublicationDate} from '../lib/recovered-publication-dates';
 import {exactPublicationDate} from '../lib/publication-dates';
 import {applyVerifiedArchivedSource} from '../lib/verified-archived-sources';

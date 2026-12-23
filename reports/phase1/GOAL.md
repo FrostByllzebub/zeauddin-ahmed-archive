@@ -1,0 +1,2 @@
+# Archive Experience & Editorial Excellence — Phase 1
+Owner: archive maintainer. Baseline 506 works, 16 curated subject entries, 17 numbered titles. Scope: recovered column intake and preservation, presentation audit, taxonomy, edition-aware discovery, series, reading tools, homepage and biography, tests and staged promotion. Broader provenance review remains postponed. Preserve all unavailable attachment flags.

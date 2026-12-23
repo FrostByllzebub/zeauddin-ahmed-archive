@@ -11,6 +11,10 @@ export const articleImages: Record<string, { width: number; height: number }> = 
     "width": 1200,
     "height": 675
   },
+  "/articles/2022-01-04-bijoyer-50-bochor.webp": {
+    "width": 1200,
+    "height": 800
+  },
   "/articles/2023-09-23-karensir-udbhob-ebong-note-mudrone-bangladesh.webp": {
     "width": 800,
     "height": 450

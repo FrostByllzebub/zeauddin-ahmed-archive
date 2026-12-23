@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "catalogArticles": 506,
+  "catalogArticles": 507,
   "articlesWithoutOriginalUrl": 277,
-  "knownPrimarySourceUrls": 229,
-  "checkedSourceUrls": 229,
-  "inventoriedPrimarySourceUrls": 229,
+  "knownPrimarySourceUrls": 230,
+  "checkedSourceUrls": 230,
+  "inventoriedPrimarySourceUrls": 230,
   "summary": {
-    "captured": 195,
+    "captured": 196,
     "article_not_visible": 34,
     "blocked": 0,
     "pending_capture": 0,
@@ -10919,6 +10919,44 @@
           "path": "preservation/originals/2026-12-10-moodys-er-ray-bank-khat-very-weak-plus-chikitsa-kothay/provenance-20261210.json",
           "bytes": 1998,
           "sha256": "7e15ee73eb2d453648c8c67a1cb95299c63dd9ddf7bc2325e3134f3f7bfe22d4"
+        }
+      ]
+    },
+    {
+      "slug": "2022-01-04-bijoyer-50-bochor",
+      "url": "https://www.sangbadsarabela.com/special/article/1293/বিজয়ের-৫০-বছর",
+      "resolvedUrl": "https://www.sangbadsarabela.com/special/article/1293/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A7%AB%E0%A7%A6-%E0%A6%AC%E0%A6%9B%E0%A6%B0",
+      "status": "captured",
+      "checkedAt": "2026-12-23T13:40:20.528Z",
+      "pdf": "preservation/originals/2022-01-04-bijoyer-50-bochor/publisher.pdf",
+      "screenshot": "preservation/originals/2022-01-04-bijoyer-50-bochor/publisher.jpg",
+      "captureType": "Edge print PDF and full-page JPEG from publisher site. No newspaper-issued PDF claimed.",
+      "title": "বিজয়ের ৫০ বছর",
+      "publication": "সংবাদ সারাবেলা",
+      "catalogIdentity": {
+        "title": "বিজয়ের ৫০ বছর",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "publication": "সংবাদ সারাবেলা",
+        "onlineDate": "2022-01-04",
+        "publishedDateLabel": "৪ জানুয়ারি ২০২২",
+        "printedDate": null
+      },
+      "provenance": "preservation/originals/2022-01-04-bijoyer-50-bochor/capture-info.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2022-01-04-bijoyer-50-bochor/publisher.pdf",
+          "sha256": "be4e80f3a2442bbf42f44476888b2590df359a11cc19e008f50a2401ced9082d",
+          "bytes": 175174
+        },
+        {
+          "path": "preservation/originals/2022-01-04-bijoyer-50-bochor/publisher.jpg",
+          "sha256": "1f07bdd117b450326bf366734eca9d83d47b4918a0bf1f6142732293f59109ec",
+          "bytes": 1663159
+        },
+        {
+          "path": "preservation/originals/2022-01-04-bijoyer-50-bochor/capture-info.json",
+          "sha256": "c5cc6ce93d77a6162b3606afc1af1bd073fb5b5dbcb219aafc74c4def61d80f6",
+          "bytes": 600
         }
       ]
     }
