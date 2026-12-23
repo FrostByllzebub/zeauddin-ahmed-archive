@@ -1,0 +1,443 @@
+{
+  "release": {
+    "production": {
+      "projectId": "appgprj_6ab148e0303c8191966aafadb6448463",
+      "version": 330,
+      "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_fc9d792ab674819188c52ab8027e31e6",
+      "sourceCommit": "2b371bd10bd797c4a12090d79ccf9a267a5d1c3f",
+      "environmentRevision": 3,
+      "url": "https://zeauddinahmed.com",
+      "deploymentId": "appgdep_6b2b74cd7d6c819198375b6818d4adc1"
+    },
+    "staging": {
+      "projectId": "appgprj_6b2af3dc902881919d058dbd26f184d4",
+      "version": 8,
+      "versionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_acb6470bfd7881918fd8b4282a067535",
+      "sourceCommit": "05dbe3a0be4e31edd196cf4829c4b06c8ff2f1b5",
+      "environmentRevision": 5,
+      "ownerOnly": true,
+      "deploymentId": "appgdep_6b2b740d0b148191b4a0c6a4793298e2"
+    },
+    "candidate": {
+      "githubCommit": "28fcbe1fab044925d401477add08f1387bee29d1",
+      "fingerprint": "2900cb89394d8b5d591080e5dd649557575723f78c70e486e8315ebe099d9e05",
+      "payloadSHA256": "de69f8135b890912d703701472cfcb1c1da2aff60929150322c5fa47bbe3d51f",
+      "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b"
+    }
+  },
+  "ci": {
+    "commit": "28fcbe1fab044925d401477add08f1387bee29d1",
+    "conclusion": "success",
+    "url": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51272669938"
+  },
+  "rollback": {
+    "rehearsed": true,
+    "dataPreserved": true,
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "fromVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_acb6470bfd7881918fd8b4282a067535",
+    "toVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_40ebdab6cb388191b0319548c0684c6c",
+    "rollbackDeploymentId": "appgdep_6b2b7455db748191812cdccd6eb4adb6",
+    "rollforwardDeploymentId": "appgdep_6b2b7481ee308191b0b1e470e2cfd1c1",
+    "inspections": [
+      {
+        "checkedAt": "2026-12-23T07:11:50.080Z",
+        "environment": "staging",
+        "fingerprint": "2900cb89394d8b5d591080e5dd649557575723f78c70e486e8315ebe099d9e05",
+        "rows": 1,
+        "status": "withdrawn",
+        "objects": [
+          {
+            "bytes": 36,
+            "sha256": "350ad552e3b50080ba5dbc63e7a0486e44d242eb10db4b86ad53d75b4f3432c3"
+          }
+        ],
+        "publicMemories": 0,
+        "syntheticOnly": true
+      },
+      {
+        "checkedAt": "2026-12-23T07:12:50.686Z",
+        "environment": "staging",
+        "fingerprint": "8c195fa3068a1a7d8f1c3e43f48d10c82cf07c3c89027c38a7fb2968100597df",
+        "rows": 1,
+        "status": "withdrawn",
+        "objects": [
+          {
+            "bytes": 36,
+            "sha256": "350ad552e3b50080ba5dbc63e7a0486e44d242eb10db4b86ad53d75b4f3432c3"
+          }
+        ],
+        "publicMemories": 0,
+        "syntheticOnly": true
+      },
+      {
+        "checkedAt": "2026-12-23T07:14:00.282Z",
+        "environment": "staging",
+        "fingerprint": "2900cb89394d8b5d591080e5dd649557575723f78c70e486e8315ebe099d9e05",
+        "rows": 1,
+        "status": "withdrawn",
+        "objects": [
+          {
+            "bytes": 36,
+            "sha256": "350ad552e3b50080ba5dbc63e7a0486e44d242eb10db4b86ad53d75b4f3432c3"
+          }
+        ],
+        "publicMemories": 0,
+        "syntheticOnly": true
+      }
+    ]
+  },
+  "stagingCandidate": {
+    "format": 1,
+    "checkedAt": "2026-12-23T07:11:47.089Z",
+    "origin": "https://zeauddin-archive-staging.tanvir1990.chatgpt.site",
+    "projectId": "appgprj_6b2af3dc902881919d058dbd26f184d4",
+    "fingerprint": "2900cb89394d8b5d591080e5dd649557575723f78c70e486e8315ebe099d9e05",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "checks": [
+      {
+        "name": "release_identity",
+        "passed": true
+      },
+      {
+        "name": "document:/",
+        "passed": true
+      },
+      {
+        "name": "document:/archive",
+        "passed": true
+      },
+      {
+        "name": "document:/memories",
+        "passed": true
+      },
+      {
+        "name": "document:/policies",
+        "passed": true
+      },
+      {
+        "name": "document:/articles/2026-12-13-shotto-bola-kintu-baron",
+        "passed": true
+      },
+      {
+        "name": "robots_disallowed",
+        "passed": true
+      },
+      {
+        "name": "bengali_search",
+        "passed": true
+      },
+      {
+        "name": "bengali_assistant_citations",
+        "passed": true
+      },
+      {
+        "name": "editor_identity_required:/api/memories/admin",
+        "passed": true
+      },
+      {
+        "name": "editor_identity_required:/api/maintenance/backup",
+        "passed": true
+      },
+      {
+        "name": "editor_identity_required:/api/maintenance/automated-backup",
+        "passed": true
+      },
+      {
+        "name": "cross_origin_write_denied",
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "stagingRollforward": {
+    "format": 1,
+    "checkedAt": "2026-12-23T07:13:58.371Z",
+    "origin": "https://zeauddin-archive-staging.tanvir1990.chatgpt.site",
+    "projectId": "appgprj_6b2af3dc902881919d058dbd26f184d4",
+    "fingerprint": "2900cb89394d8b5d591080e5dd649557575723f78c70e486e8315ebe099d9e05",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "checks": [
+      {
+        "name": "release_identity",
+        "passed": true
+      },
+      {
+        "name": "document:/",
+        "passed": true
+      },
+      {
+        "name": "document:/archive",
+        "passed": true
+      },
+      {
+        "name": "document:/memories",
+        "passed": true
+      },
+      {
+        "name": "document:/policies",
+        "passed": true
+      },
+      {
+        "name": "document:/articles/2026-12-13-shotto-bola-kintu-baron",
+        "passed": true
+      },
+      {
+        "name": "robots_disallowed",
+        "passed": true
+      },
+      {
+        "name": "bengali_search",
+        "passed": true
+      },
+      {
+        "name": "bengali_assistant_citations",
+        "passed": true
+      },
+      {
+        "name": "editor_identity_required:/api/memories/admin",
+        "passed": true
+      },
+      {
+        "name": "editor_identity_required:/api/maintenance/backup",
+        "passed": true
+      },
+      {
+        "name": "editor_identity_required:/api/maintenance/automated-backup",
+        "passed": true
+      },
+      {
+        "name": "cross_origin_write_denied",
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "mobile": {
+    "images": [
+      {
+        "loaded": true,
+        "width": 261
+      }
+    ],
+    "scrollWidth": 305,
+    "title": "মুডিসের রায়: ব্যাংক খাত ‘ভেরি উইক প্লাস’, চিকিৎসা কোথায়?",
+    "width": 320
+  },
+  "promotionResult": {
+    "allowed": true,
+    "format": 1,
+    "fingerprint": "2900cb89394d8b5d591080e5dd649557575723f78c70e486e8315ebe099d9e05",
+    "files": 825,
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "payloadSHA256": "de69f8135b890912d703701472cfcb1c1da2aff60929150322c5fa47bbe3d51f",
+    "ciRun": 51272669938,
+    "scope": "Validated exact source/payload, recorded hosted staging and rollback evidence, and live GitHub CI. Publish only this packaged payload through Sites."
+  },
+  "publicBrowserCheck": {
+    "coverLoaded": true,
+    "dateVisible": true,
+    "stagingBanner": false,
+    "title": "মুডিসের রায়: ব্যাংক খাত ‘ভেরি উইক প্লাস’, চিকিৎসা কোথায়?"
+  },
+  "liveAssistant": {
+    "checkedAt": "2026-12-23T07:16:13.853Z",
+    "status": 200,
+    "mode": "ai",
+    "answer": "মুডিসের রায়: ব্যাংক খাত ‘ভেরি উইক প্লাস’, চিকিৎসা কোথায়? (১০ ডিসেম্বর ২০২৬)-এ লেখা আছে: “এই রায় কোনো একটা ব্যাংকের বিরুদ্ধে নয়।” [1]",
+    "sources": [
+      {
+        "id": 1,
+        "slug": "2026-12-10-moodys-er-ray-bank-khat-very-weak-plus-chikitsa-kothay",
+        "title": "মুডিসের রায়: ব্যাংক খাত ‘ভেরি উইক প্লাস’, চিকিৎসা কোথায়?",
+        "publication": "চরচা",
+        "date": "১০ ডিসেম্বর ২০২৬",
+        "excerpt": "এই রায় কোনো একটা ব্যাংকের বিরুদ্ধে নয়।"
+      }
+    ],
+    "searchUrl": "/archive?q=%E0%A6%AE%E0%A7%81%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%B0+%E0%A6%B0%E0%A6%BE%E0%A7%9F",
+    "query": "মুডিসের রায়",
+    "additionalProbe": {
+      "question": "মুডিসের রায়: ব্যাংক খাত ভেরি উইক প্লাস, চিকিৎসা কোথায়—এই লেখার মূল বক্তব্য কী?",
+      "outcome": "Local retrieval returned no sources; initial live citation assertion failed. Existing strict term matching retained; shorter topic query returned the correct cited AI answer. No search behavior changed in this intake."
+    }
+  },
+  "liveSmoke": {
+    "passed": true,
+    "catalogRoutes": 506,
+    "images": 506,
+    "sourceRevision": "28d2d881e8f26382d468fec46416d47261a3f5df9c74f37f3d867619d14b7602",
+    "checks": [
+      "canonical routes and images",
+      "document security headers",
+      "search",
+      "feed",
+      "private endpoint denial"
+    ]
+  },
+  "productionMonitoring": {
+    "url": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51273986860",
+    "run": 51273986860,
+    "conclusion": "success",
+    "report": {
+      "format": 1,
+      "checkedAt": "2026-12-23T07:16:13.748Z",
+      "healthy": true,
+      "checks": [
+        {
+          "id": "tls_certificate",
+          "ok": true,
+          "durationMs": 187
+        },
+        {
+          "id": "home",
+          "ok": true,
+          "durationMs": 987
+        },
+        {
+          "id": "archive",
+          "ok": true,
+          "durationMs": 48
+        },
+        {
+          "id": "memories_page",
+          "ok": true,
+          "durationMs": 48
+        },
+        {
+          "id": "article_and_cover",
+          "ok": true,
+          "durationMs": 152
+        },
+        {
+          "id": "search",
+          "ok": true,
+          "durationMs": 869
+        },
+        {
+          "id": "search_asset",
+          "ok": true,
+          "durationMs": 1925
+        },
+        {
+          "id": "storage_health",
+          "ok": true,
+          "durationMs": 155
+        },
+        {
+          "id": "memory_read",
+          "ok": true,
+          "durationMs": 1313
+        },
+        {
+          "id": "retired_redirect",
+          "ok": true,
+          "durationMs": 39
+        },
+        {
+          "id": "private_access_denied",
+          "ok": true,
+          "durationMs": 87
+        },
+        {
+          "id": "feed",
+          "ok": true,
+          "durationMs": 48
+        },
+        {
+          "id": "backup_metadata_access",
+          "ok": true,
+          "durationMs": 805
+        }
+      ],
+      "failures": []
+    }
+  },
+  "buildPassed": true,
+  "unitTests": 153,
+  "catalogArticles": 506,
+  "catalogDuplicateCandidates": 0,
+  "renderedGateCanonicalRoutes": 511,
+  "preservationAssetsVerified": 676,
+  "runtimeBodyMatchesProofreadManuscript": true,
+  "browser": {
+    "passed": 116,
+    "unexpected": 0,
+    "skipped": 0,
+    "projects": [
+      "chromium-desktop",
+      "chromium-mobile",
+      "firefox-desktop",
+      "webkit-mobile"
+    ]
+  },
+  "lint": {
+    "repository": {
+      "errors": 260,
+      "warnings": 20,
+      "status": "Pre-existing debt in unchanged files; unchanged from baseline."
+    },
+    "changedTypeScript": {
+      "errors": 0,
+      "warnings": 1,
+      "status": "Existing unused corrected2024ReviewedArticles variable only."
+    }
+  },
+  "referenceBackupFiles": [
+    {
+      "filename": "2026-12-10 - Moodys Er Ray Bank Khat Very Weak Plus Chikitsa Kothay - Chaarcha.pdf",
+      "bytes": 1407223,
+      "sha256": "d3400d2cbae87eefd94ce6d828e607e2b44b89cc61d85063bf8dc58b339bce17",
+      "verified": true
+    },
+    {
+      "filename": "2026-12-10 - Moodys Er Ray Bank Khat Very Weak Plus Chikitsa Kothay - Chaarcha - original webpage.png",
+      "bytes": 1124006,
+      "sha256": "625c26d930c07fec3458e6900d0f974afe91dd46f9e219c05ee8f8a320375258",
+      "verified": true
+    },
+    {
+      "filename": "2026-12-10 - Moodys Er Ray Bank Khat Very Weak Plus Chikitsa Kothay - Chaarcha - publisher original.webp",
+      "bytes": 229314,
+      "sha256": "043a3f596e66862a834eefe71da2946df45e17dc4f18d44fcf2a49d12b3029d2",
+      "verified": true
+    }
+  ],
+  "provenanceVerification": "postponed",
+  "status": "completed",
+  "workflowReference": "EDITORIAL_INTAKE_WORKFLOW.md",
+  "completedAt": "2026-12-23T07:16:53.460Z",
+  "newArticleStaging": {
+    "checkedAt": "2026-12-23T07:11:48.791Z",
+    "passed": true,
+    "slug": "2026-12-10-moodys-er-ray-bank-khat-very-weak-plus-chikitsa-kothay",
+    "paragraphs": 7,
+    "bodyMatches": true,
+    "coverStatus": 200,
+    "searchIncludesNewArticle": true,
+    "catalogCount": 506,
+    "firstCatalogEntry": "2026-12-22-taka-ekhon-thake-servere-kintu-serverer-talao-mojbut-noy",
+    "newArticlePosition": 4,
+    "environment": "staging"
+  },
+  "live": {
+    "checkedAt": "2026-12-23T07:15:07.935Z",
+    "passed": true,
+    "url": "https://zeauddinahmed.com/articles/2026-12-10-moodys-er-ray-bank-khat-very-weak-plus-chikitsa-kothay",
+    "status": 200,
+    "bodyMatches": true,
+    "paragraphs": 7,
+    "coverStatus": 200,
+    "searchIncludesNewArticle": true,
+    "catalogCount": 506,
+    "newArticlePosition": 4,
+    "sourceFingerprint": "2900cb89394d8b5d591080e5dd649557575723f78c70e486e8315ebe099d9e05",
+    "catalogRevision": "28d2d881e8f26382d468fec46416d47261a3f5df9c74f37f3d867619d14b7602",
+    "readinessAttempts": 1
+  },
+  "notes": [
+    "Archive preserves seven supplied manuscript paragraphs; publisher edits retained separately.",
+    "PDF is an unchanged full-page visual publisher capture, not a publisher-issued PDF.",
+    "Production and staging share a frozen payload; CI validates matching source identity rather than cross-platform byte reproducibility.",
+    "No production private data changes, dependency upgrades or historical provenance verification."
+  ]
+}

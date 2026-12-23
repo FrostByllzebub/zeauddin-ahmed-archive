@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "candidate": {
+    "githubCommit": "28fcbe1fab044925d401477add08f1387bee29d1",
+    "fingerprint": "2900cb89394d8b5d591080e5dd649557575723f78c70e486e8315ebe099d9e05",
+    "payloadSHA256": "de69f8135b890912d703701472cfcb1c1da2aff60929150322c5fa47bbe3d51f",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b"
+  },
+  "ci": {
+    "commit": "28fcbe1fab044925d401477add08f1387bee29d1",
+    "conclusion": "success",
+    "url": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51272669938"
+  },
+  "production": {
+    "projectId": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "previousVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_d596f0ffb3948191b1c60d346a00bd47",
+    "candidateVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_fc9d792ab674819188c52ab8027e31e6",
+    "sourceCommit": "2b371bd10bd797c4a12090d79ccf9a267a5d1c3f"
+  },
+  "staging": {
+    "projectId": "appgprj_6b2af3dc902881919d058dbd26f184d4",
+    "versionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_acb6470bfd7881918fd8b4282a067535",
+    "ownerOnly": true,
+    "syntheticOnly": true,
+    "fingerprint": "2900cb89394d8b5d591080e5dd649557575723f78c70e486e8315ebe099d9e05",
+    "payloadSHA256": "de69f8135b890912d703701472cfcb1c1da2aff60929150322c5fa47bbe3d51f",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "checksPassed": true,
+    "newArticleVerified": true,
+    "mobileWidth": 320,
+    "mobileScrollWidth": 305
+  },
+  "rollback": {
+    "rehearsed": true,
+    "dataPreserved": true,
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "fromVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_acb6470bfd7881918fd8b4282a067535",
+    "toVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_40ebdab6cb388191b0319548c0684c6c",
+    "rollbackDeploymentId": "appgdep_6b2b7455db748191812cdccd6eb4adb6",
+    "rollforwardDeploymentId": "appgdep_6b2b7481ee308191b0b1e470e2cfd1c1"
+  },
+  "provenanceVerification": "postponed"
+}
