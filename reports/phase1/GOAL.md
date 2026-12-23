@@ -1,2 +1,14 @@
 # Archive Experience & Editorial Excellence — Phase 1
 Owner: archive maintainer. Baseline 506 works, 16 curated subject entries, 17 numbered titles. Scope: recovered column intake and preservation, presentation audit, taxonomy, edition-aware discovery, series, reading tools, homepage and biography, tests and staged promotion. Broader provenance review remains postponed. Preserve all unavailable attachment flags.
+
+## Release verification, 2026-12-23
+
+Completed on production version 337. The code commit is 62742a5120d711d54c624dfe5623316a4459b9a8. The Sites production source is 2badcbef9af9b3a7e457c9bd600a2930463c7ca4. The deployment is appgdep_6b2bd3829b0481919eb6d93883647a54. The candidate identity, prior compatible rollback evidence and CI run are recorded in promotion.json. The same frozen payload was checked on private staging version 15.
+
+- The new 507th work is বিজয়ের ৫০ বছর, সংবাদ সারাবেলা, 4 January 2022 at 03:28 AM. The archive retains 11 paragraphs and 82 logged replacements. All 11 reading paragraphs matched production. The publisher page print and full screenshot are indexed in the GitHub preservation manifest. The private Reference Library additionally retains the original HTML and source image. The newspaper attachment on Facebook remains unavailable.
+- The baseline review covered 506 manuscripts. The presentation layer excludes 869 detached or redundant paragraphs across 167 works. Tests verify all source and reading hashes. The original text is retained. This is presentation cleanup, not permanent erasure of historical contact lines.
+- The catalog includes 12 subjects, 507 classified works and eight series containing 17 installments. Series titles retain original spelling differences. Confirmed edition names and alternate titles are indexed with the primary work. Edition filters match year and newspaper together.
+- The homepage features the latest work with its illustration. The biography links directly to curated reading. Articles show approximate reading time at 175 words per minute, subject navigation, paragraph anchors and series links where applicable.
+- Verification passed for 693 preservation assets, 162 unit tests, types, lint, repository hygiene, production rendering, 70 local Chromium journeys and 140 CI browser journeys across four profiles. Homepage visual checks used 390 and 1160 pixel viewports. Additional checks covered series controls and the 2022 Asian Age search for World of Hackers.
+- Staging passed 13 automated checks plus the recovered column, edition search, series, homepage and author links. Production initially returned a stale search response during rollout. Repeat checks passed for both searches, the matching release identity, all 507 article routes and images, feed, headers, protected endpoints and 13 monitoring checks.
+- The broader provenance audit remains postponed. All three unavailable Facebook attachments remain flagged. No new author portrait was introduced.
