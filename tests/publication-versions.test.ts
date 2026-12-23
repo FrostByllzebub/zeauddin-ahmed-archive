@@ -15,7 +15,7 @@ test('revised English edition is linked without replacing the Bengali work or da
   assert.equal(edition.originalUrl,'https://dailyasianage.com/news/281912/world-of-hackers');
 });
 
-test('author-announced editions disclose their evidence and never create empty publisher links', () => {
+test('author-announced editions retain internal evidence without inventing publisher URLs', () => {
   for(const [slug,publication,date] of [
     ['2023-03-09-imf-er-rin-o-shart','সংবাদ','2023-02-25'],
     ['2023-08-04-chapano-takay-mulyosphiti','সাম্প্রতিক দেশকাল','2023-08-04'],
