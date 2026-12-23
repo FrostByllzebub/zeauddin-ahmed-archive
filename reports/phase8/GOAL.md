@@ -18,3 +18,9 @@ Run scripts/desk-report.mjs with the repository TypeScript loader after a clean 
 The build runs scripts/internal-eight.mjs after the rendered page checks and before wrapping documents. It checks internal document and asset links from prerendered HTML, article sitemap coverage, inbound links and share image paths. It skips APIs and external destinations. Check live APIs with the production monitor.
 
 See docs/BENGALI_STYLE.md and docs/SUCCESSION8.md for the editorial and independent recovery procedures.
+
+## Production v344
+
+Released 5956773 following protected staging rollback from v23 to v22 and restoration of v23. Live fingerprint, 507 routes and images, annual downloads, corrected text, search variants and all 13 monitoring checks passed. CI 51403966177 passed 267 unit and 460 browser tests. Additional mobile accessibility tree, keyboard, reflow, Axe and report export checks passed. No formal accessibility certification or live screen-reader audio test.
+
+The final rendered link audit checked 19,054 local references with no broken paths or orphaned articles. All 507 social image URLs were distinct. Search Console access was unavailable. The retrieval benchmark returned a relevant result in the first three for 960 supported prompts and declined 64 unsupported ones. The independent offline restore verified 1,584 files including 506 Markdown copies and 30 collections. Encrypted recovery 51404007780 succeeded. Ten editorial questions retained unchanged. All three Facebook flags remain open and historical provenance is postponed.
