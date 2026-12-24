@@ -22,7 +22,7 @@ export function publicIndex(){
 export function handleArchiveSearch(request:Request){
  const headers={'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'};
  if(request.method!=='GET')return new Response('Method not allowed',{status:405,headers:{...headers,Allow:'GET'}});
- const url=new URL(request.url),query=url.searchParams.get('q')??'',year=url.searchParams.get('year')??'';
+ const url=new URL(request.url),query=url.searchParams.get('q')??'',year=(url.searchParams.get('year')??'').replace(/[০-৯]/g,c=>String('০১২৩৪৫৬৭৮৯'.indexOf(c)));
  if(!query.trim()||query.length>120||(year&&(!/^\d{4}$/.test(year)||!articles.some(a=>a.publishedAt.startsWith(year+'-')))))return new Response('Invalid search',{status:400,headers});
  const shard=publicIndex();
  const {text,phrases,exclude}=parseLookup(query);

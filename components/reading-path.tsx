@@ -1,12 +1,13 @@
 'use client';
 import {useEffect,useState} from 'react';
+import {locateQuote} from '../lib/paragraph-links';
 import {subjects} from '../lib/topics';
 import {archiveMetadata} from '../lib/archiveMetadata';
 type Entry={quote:string;anchor:string;memo:string};
 const published=archiveMetadata.filter(a=>a.publication!=='অপ্রকাশিত পাণ্ডুলিপি'&&/^\d{4}-\d\d-\d\d$/.test(a.publishedAt));
 export function Notebook({slug,quote,anchor,close,children}:{children:React.ReactNode;slug:string;quote:string;anchor:string;close:()=>void}){
  const key='zea-notes-v1:'+slug;
- const [items,set]=useState<Entry[]>([]),[memo,write]=useState(''),[status,say]=useState('');
+ const [items,set]=useState<Entry[]>([]),[targets,resolve]=useState<(string|null)[]>([]),[memo,write]=useState(''),[status,say]=useState('');
  useEffect(()=>{
   const timer=setTimeout(()=>{try{
    const data=JSON.parse(localStorage.getItem(key)||'[]');
@@ -15,19 +16,22 @@ export function Notebook({slug,quote,anchor,close,children}:{children:React.Reac
  },[key]);
  useEffect(()=>{
   const marked:HTMLElement[]=[];
-  for(const item of items){
-   const p=document.getElementById(item.anchor.slice(1));
-   if(p?.textContent?.includes(item.quote)){p.classList.add('reader-mark');marked.push(p);}
+  const rows=Array.from(document.querySelectorAll<HTMLElement>('.article-body section p[id]'),p=>({id:p.id,text:p.textContent||''}));
+  const links=items.map(item=>locateQuote(rows,item.anchor.slice(1),item.quote));
+  for(const id of links){
+   const p=id&&document.getElementById(id);
+   if(p){p.classList.add('reader-mark');marked.push(p);}
   }
-  return()=>marked.forEach(p=>p.classList.remove('reader-mark'));
+  const timer=setTimeout(()=>resolve(links),0);
+  return()=>{clearTimeout(timer);marked.forEach(p=>p.classList.remove('reader-mark'));}
  },[items]);
  function store(next:Entry[]){
-  try{localStorage.setItem(key,JSON.stringify(next));set(next);say('এই ব্রাউজারে রাখা হয়েছে।');write('');close();}
+  try{localStorage.setItem(key,JSON.stringify(next));resolve([]);set(next);say('এই ব্রাউজারে রাখা হয়েছে।');write('');close();}
   catch{say('সংরক্ষণ করা যায়নি।');}
  }
  return <><details className="local-memos"><summary>আমার নোট ({items.length.toLocaleString('bn')})</summary>
  <p>লেখার অংশ নির্বাচন করে দাগ দিন। নোট শুধু এই ব্রাউজারে থাকে।</p>
- {items.map((n,i)=><div key={i}><a href={n.anchor}>{n.quote}</a><p>{n.memo}</p><button onClick={()=>store(items.filter((_,j)=>j!==i))}>মুছুন</button></div>)}</details>
+ {items.map((n,i)=><div key={i}>{targets[i]?<a href={'#'+targets[i]}>{n.quote}</a>:<span>{n.quote} <small>বর্তমান পাঠে উদ্ধৃতিটির অবস্থান নিশ্চিত করা যায়নি।</small></span>}<p>{n.memo}</p><button onClick={()=>store(items.filter((_,j)=>j!==i))}>মুছুন</button></div>)}</details>
  {quote&&<aside className="quote-dock">{children}<div className="memo-editor"><label>ব্যক্তিগত নোট (ঐচ্ছিক)<input maxLength={800} value={memo} onChange={e=>write(e.target.value)}/></label>
  <button onClick={()=>store([...items,{quote,anchor,memo}])}>দাগ দিয়ে রাখুন</button></div></aside>}
  <span role="status">{status}</span></>;

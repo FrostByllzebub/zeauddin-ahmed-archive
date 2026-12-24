@@ -22,7 +22,7 @@ const cases=[1000,1250].map(count=>{
  const bytes=build.bytes+Buffer.byteLength(JSON.stringify(extra))+extra.length*(48+40+10)*1024;
  return {count,terms:index.size,postings:index.size?Array.from(index.values()).reduce((n,a)=>n+a.length,0):0,estimatedWorkerMiB:+(worker/mb).toFixed(2),estimatedPayloadMiB:+(bytes/mb).toFixed(2),warning:worker>8.55*mb||bytes>198*mb,overBudget:worker>9.5*mb||bytes>220*mb};
 });
-assert(cases.every(c=>c.estimatedWorkerMiB<8.55&&c.estimatedPayloadMiB<175),'Review capacity headroom before release');
+assert(cases.every(c=>c.estimatedWorkerMiB<8.55&&c.estimatedPayloadMiB<160),'Review capacity headroom before release');
 assert(cases.every(c=>!c.overBudget),'Capacity projection exceeded deployment budget');
 const result={build,cases,model:'In-memory search simulations. Forecast assumes 48 KiB per additional image, 40 KiB reserve for routing growth (no standalone RSC copies) and 10 KiB index per work. No synthetic publication.'};
 fs.mkdirSync('output/capacity',{recursive:true});fs.writeFileSync('output/capacity/latest.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result));

@@ -44,9 +44,12 @@ test('monitor retries failures, refuses redirects, uses only read-only allowlist
     if(url.pathname==='/api/memories/admin')return new Response(null,{status:403});
     if(url.pathname==='/publications')return new Response(null,{status:301,headers:{Location:'https://zeauddinahmed.com/archive'}});
     if(url.pathname==='/cover.png')return new Response(null,{headers:{'Content-Type':'image/png'}});
+    if(url.pathname==='/api/series')return Response.json(['2019-09-08-asam-kamrup-kamakhya-1','2019-09-15-asam-kamrup-kamakhya-2'].map(slug=>({slug,paragraphs:['এক']})));
+    if(url.pathname==='/api/release')return Response.json({environment:'production',fingerprint:'a'.repeat(64)});
+    if(url.pathname==='/articles/2019-09-08-asam-kamrup-kamakhya-1')return new Response('<p id="p-1-1">এক</p>');
     if(url.pathname==='/feed.xml')return new Response('<rss>');
     return new Response('<main id="main-content"><meta property="og:image" content="/cover.png">',{headers:{'Content-Type':'text/html','Content-Security-Policy':"default-src 'self'",'Strict-Transport-Security':'max-age=31536000','X-Content-Type-Options':'nosniff'}});
   };
   const report=await monitor({request,certificate:async()=> '2027-06-20T00:00:00Z',now,token:'synthetic-token',delay:async()=>{}});
-  assert.deepEqual(report.failures,['archive']);assert(!report.healthy);assert.equal(report.checks.length,22);assert(!JSON.stringify(report).includes('PRIVATE'));assert(methods.every(m=>m==='GET'||m==='HEAD'));assert.equal(failHome,-1);
+  assert.deepEqual(report.failures,['archive']);assert(!report.healthy);assert.equal(report.checks.length,25);assert(!JSON.stringify(report).includes('PRIVATE'));assert(methods.every(m=>m==='GET'||m==='HEAD'));assert.equal(failHome,-1);
 });

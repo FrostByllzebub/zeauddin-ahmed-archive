@@ -28,6 +28,11 @@ export default function ArticleReadingTools({ title }: ArticleReadingToolsProps)
       const resume=prior?.progress??(initial.last?.slug===slug?initial.last.progress:0);
       requestAnimationFrame(()=>{
         const p=prior?.paragraph?document.getElementById(prior.paragraph):null;
+        if(prior?.paragraph&&(!p||!p.matches('.article-body section p[id]'))){
+          const warning=document.getElementById('reading-position-warning');
+          if(warning){warning.hidden=false;warning.focus();}
+          return;
+        }
         window.scrollTo({top:p?window.scrollY+p.getBoundingClientRect().top+(prior?.offset||0)*p.offsetHeight:body.offsetTop+resume*Math.max(0,body.offsetHeight-window.innerHeight)});
       });
     }
@@ -100,6 +105,7 @@ export default function ArticleReadingTools({ title }: ArticleReadingToolsProps)
       <button type="button" onClick={() => void copyArticle()}>কপি</button>
       <button type="button" onClick={() => void shareArticle()}>শেয়ার</button>
     </div>
+    <p hidden tabIndex={-1} id="reading-position-warning">আগের অনুচ্ছেদটি পাওয়া যায়নি। <a href="#story-start">শুরু থেকে পড়ুন</a></p>
     <p className="sr-only" role="status" aria-live="polite">{message}</p>
     {showTop && <button className="back-to-top" type="button" onClick={() => { document.getElementById('main-content')?.focus({preventScroll:true}); window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth' }); }} aria-label="পাতার ওপরে ফিরে যান">ওপরে ↑</button>}
   </>;

@@ -1,4 +1,5 @@
 // Change delivery copies only. Keep the entire source library and local source maps.
+import legacyCovers from '../lib/legacy-cover-names.json' with {type:'json'};
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
@@ -26,6 +27,21 @@ for(const file of fs.readdirSync('dist/server',{recursive:true})){
  fs.mkdirSync(path.dirname(dest),{recursive:true});
  saved+=fs.statSync(source).size;
  fs.renameSync(source,dest);
+}
+// Keep every original PNG in source and archive the redundant build copy.
+for(const name of legacyCovers){
+ if(!/^[a-z0-9-]+\.png$/.test(name))throw Error('Invalid cover name');
+ const src=path.join('dist/client/articles/generated-covers',name);
+ const dest=src.slice(0,-4)+'.webp';
+ const bytes=fs.readFileSync(src);
+ if(!bytes.equals(fs.readFileSync(path.join('public/articles/generated-covers',name)))||fs.existsSync(dest))throw Error(name);
+ const key=path.join(cache,'legacy-'+createHash('sha256').update(bytes).digest('hex'));
+ if(!fs.existsSync(key))await sharp(bytes).webp({quality:83}).toFile(key+'.tmp.webp').then(()=>fs.renameSync(key+'.tmp.webp',key));
+ const input=await sharp(bytes).metadata(),output=await sharp(key).metadata();
+ if(input.width!==output.width||input.height!==output.height||output.format!=='webp')throw Error(name);
+ fs.copyFileSync(key,dest);
+ saved+=bytes.length-fs.statSync(dest).size;
+ fs.renameSync(src,path.join(stash,name));
 }
 for (const file of fs.readdirSync('dist/client/articles',{recursive:true})){
  if(!/\.(png|webp)$/i.test(file))continue;

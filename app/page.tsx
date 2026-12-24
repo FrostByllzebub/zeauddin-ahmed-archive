@@ -1,3 +1,4 @@
+import {coverDescription} from '../lib/cover-description';
 import editions from '../lib/reading-editions.json' with {type:'json'};
 import {editorialCovers} from '../lib/editorialCovers';
 import {guides} from '../lib/guides';
@@ -37,7 +38,7 @@ export default function Home() {
     </section>
 
     <section className="lead-column" aria-labelledby="latest-title">
-      <figure><NativeImage src={cover?.src||latest.heroImage} alt={cover?.alt||''} {...articleImages[cover?.src||latest.heroImage]} />{cover&&<figcaption>{cover.disclosure}</figcaption>}</figure>
+      <figure><NativeImage src={cover?.src||latest.heroImage} alt={coverDescription(cover?.src||latest.heroImage,cover?.alt,latest.title)} {...articleImages[cover?.src||latest.heroImage]} />{cover&&<figcaption>{cover.disclosure}</figcaption>}</figure>
       <div><p className="home-article-meta"><strong>সর্বশেষ কলাম</strong> · {latest.publication} · {latest.publishedDateLabel}</p>
       <h2 id="latest-title"><Link href={'/articles/'+latest.slug}>{latest.title}</Link></h2>
       <p className="home-article-excerpt">{excerpt(latest)}</p>

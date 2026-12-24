@@ -46,6 +46,19 @@ export async function monitor({request=fetch,certificate=readCertificate,now=Dat
   await check('memory_read',async()=>{const m=await json('/api/memories');if(!Array.isArray(m.memories))throw Error('memories');});
   await check('retired_redirect',async()=>{const r=await get('/publications');if(r.status!==301||r.headers.get('location')!==origin+'/archive')throw Error('redirect');});
   await check('private_access_denied',async()=>{const r=await get('/api/memories/admin');if(![401,403].includes(r.status))throw Error('privacy');});
+  await check('series_order',async()=>{
+    const first='2019-09-08-asam-kamrup-kamakhya-1';
+    const list=await json('/api/series?slug='+first);
+    if(list.length!==2||list[0].slug!==first||list[1].slug!=='2019-09-15-asam-kamrup-kamakhya-2'||list.some(a=>!a.paragraphs?.length))throw Error('series');
+  });
+  await check('permanent_paragraph',async()=>{
+    const page=await get('/articles/2019-09-08-asam-kamrup-kamakhya-1');
+    if(page.status!==200||!(await limitedText(page)).includes('id="p-1-1"'))throw Error('citation');
+  });
+  await check('production_identity',async()=>{
+    const info=await json('/api/release');
+    if(info.environment!=='production'||!/[0-9a-f]{64}/.test(info.fingerprint))throw Error('identity');
+  });
   await check('feed',async()=>{const r=await get('/feed.xml');if(r.status!==200||!(await limitedText(r)).includes('<rss'))throw Error('feed');});
   await check('backup_metadata_access',async()=>{
     const w=await json('/actions/workflows/private-backup.yml',true),r=await json('/actions/workflows/private-backup.yml/runs?per_page=10&branch=main',true);

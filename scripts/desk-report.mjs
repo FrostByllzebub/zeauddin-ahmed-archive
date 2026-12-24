@@ -41,7 +41,12 @@ const gaps=articles.filter(a=>a.publicationStatus!=='unpublished').flatMap(a=>{
  if(!record?.pdf||!record?.screenshot)issues.push('প্রকাশকের সংরক্ষিত কপি দেখুন');
  return issues.length?[{slug:a.slug,issues}]:[];
 });
+const auditPath='reports/phase10/live-progress.json';
+const audit=fs.existsSync(auditPath)?JSON.parse(fs.readFileSync(auditPath,'utf8')):null;
 const report={
+ 'সহায়ক পর্যালোচনা (সংরক্ষিত হিসাব)':audit?audit.reviewed+' / '+audit.target+' · প্রসঙ্গ প্রয়োজন '+audit.summary.needsContext:'—',
+ 'উদ্ধৃতি ও অনুচ্ছেদ':fs.existsSync('reports/phase11/paragraphs.json')?'নিবন্ধিত · প্রকাশের আগে যাচাই আবশ্যক':'—',
+ 'সম্পাদকীয় সিদ্ধান্ত':'উৎস যাচাই স্থগিত · ফেসবুক সংযুক্তি ৩টি অমীমাংসিত',
  'গত সাত দিনে প্রকাশিত':articles.filter(a=>a.publicationStatus!=='unpublished'&&Date.now()-Date.parse(a.publishedAt)>=0&&Date.now()-Date.parse(a.publishedAt)<604800000).length,
  'সম্ভাব্য মিল':pairs.size,
  'প্রকাশনার তথ্য অসম্পূর্ণ':articles.filter(a=>!a.publication||!a.publishedAt||a.publishedDateLabel.includes('অনির্দিষ্ট')).length,

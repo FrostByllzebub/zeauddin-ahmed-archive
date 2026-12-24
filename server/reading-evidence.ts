@@ -1,3 +1,4 @@
+import {paragraphId} from '../lib/paragraph-links';
 import {getArticle,type ArchiveArticle} from '../lib/articles';
 import {subjects} from '../lib/topics';
 import {containsContact,evidenceOptions,type AssistantSource} from '../lib/assistant-policy';
@@ -11,7 +12,7 @@ export function cited(a:ArchiveArticle,excerpt:string,id:number):AssistantSource
  let anchor:string|undefined;
  for(const [i,s] of a.body.entries()){
   const j=s.paragraphs.findIndex(p=>p.replace(/\s/g,'').includes(needle));
-  if(j>=0){anchor='p-'+(i+1)+'-'+(j+1);break;}
+  if(j>=0){anchor=paragraphId(a.slug,i,j);break;}
  }
  return {id,slug:a.slug,title:a.title,publication:a.publication,date:a.publishedDateLabel,excerpt,anchor,follow:subjects[a.slug]?.keywords[0]};
 }

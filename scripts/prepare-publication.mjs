@@ -9,6 +9,7 @@ function run(script, args = []) {
 // Validate source before touching generated output; then verify all derived data.
 run('scripts/validate-website.ts', ['--catalog-only']);
 run('scripts/validate-preservation-index.ts');
+run('scripts/check-paragraphs.mjs');
 // The GitHub repository owns the complete binary preservation library. Sites
 // checkouts validate its lightweight index without duplicating those assets.
 if (process.env.REQUIRE_SOURCE_PRESERVATION === '1' || fs.existsSync('preservation/manifest.json')) {
