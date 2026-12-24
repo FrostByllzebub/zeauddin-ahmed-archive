@@ -15,6 +15,7 @@ const works=archiveMetadata.filter(a=>a.publication!=='অপ্রকাশি�
 type Work=typeof works[number];
 const appearances=works.flatMap(a=>editions(a));
 const years=[...new Set(works.map(a=>a.publishedAt.slice(0,4)))].sort().reverse();
+const monthNames=['জানুয়ারি','ফেব্রুয়ারি','মার্চ','এপ্রিল','মে','জুন','জুলাই','আগস্ট','সেপ্টেম্বর','অক্টোবর','নভেম্বর','ডিসেম্বর'];
 const bn=(n:number)=>n.toLocaleString('bn');
 const cover=(topic:string)=>'/subjects/'+String(topicNames.indexOf(topic)+1).padStart(2,'0')+'.webp';
 function Rows({items}:{items:readonly Work[]}){
@@ -69,7 +70,7 @@ export default function Explore(){
  <section id="timeline"><h2>প্রকাশের সময়রেখা</h2><div className="room-controls">{years.map(y=><button key={y} aria-pressed={y===year} onClick={()=>{select(y);history.replaceState(null,'','/explore?year='+y+'#timeline');}}>{Number(y).toLocaleString('bn',{useGrouping:false})}</button>)}</div>
  <p>{bn(annual.length)}টি লেখা · প্রধান প্রকাশের তারিখ অনুযায়ী</p>
  {Array.from({length:13},(_,m)=>{const items=annual.filter(w=>exactPublicationDate(w)?Number(w.publishedAt.slice(5,7))===m:m===0);
- return items.length?<details key={year+m}><summary>{m?new Date(2000,m-1,1).toLocaleString('bn',{month:'long'}):'তারিখ অনির্দিষ্ট'} · {bn(items.length)}</summary><Rows items={items}/></details>:null;})}</section>
+ return items.length?<details key={year+m}><summary>{m?monthNames[m-1]:'তারিখ অনির্দিষ্ট'} · {bn(items.length)}</summary><Rows items={items}/></details>:null;})}</section>
  <section id="charts"><h2>এক নজরে সংগ্রহ</h2><p>{bn(works.length)}টি প্রকাশিত লেখা · পুনঃপ্রকাশসহ {bn(appearances.length)}টি প্রকাশনা। একটি লেখা একাধিক বিষয়ে থাকতে পারে।</p>
  <div className="room-grid">
  <Chart label="বছর অনুযায়ী প্রকাশ" param="year" values={[...new Set(appearances.map(e=>e.publishedAt.slice(0,4)))].sort().reverse().map(y=>[y,appearances.filter(a=>a.publishedAt.startsWith(y)).length])}/>
