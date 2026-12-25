@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "checkedAt": "2026-12-25T21:37:09.541Z",
+  "origin": "https://zeauddin-archive-staging.tanvir1990.chatgpt.site",
+  "projectId": "appgprj_6b2af3dc902881919d058dbd26f184d4",
+  "fingerprint": "fda5a750c660442cbfca3d8013532f7831ad6fd028b077f77b58208cacb93971",
+  "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+  "checks": [
+    {
+      "name": "release_identity",
+      "passed": true
+    },
+    {
+      "name": "document:/",
+      "passed": true
+    },
+    {
+      "name": "document:/archive",
+      "passed": true
+    },
+    {
+      "name": "document:/memories",
+      "passed": true
+    },
+    {
+      "name": "document:/policies",
+      "passed": true
+    },
+    {
+      "name": "document:/articles/2026-12-13-shotto-bola-kintu-baron",
+      "passed": true
+    },
+    {
+      "name": "robots_disallowed",
+      "passed": true
+    },
+    {
+      "name": "bengali_search",
+      "passed": true
+    },
+    {
+      "name": "bengali_assistant_citations",
+      "passed": true
+    },
+    {
+      "name": "editor_identity_required:/api/memories/admin",
+      "passed": true
+    },
+    {
+      "name": "editor_identity_required:/api/maintenance/backup",
+      "passed": true
+    },
+    {
+      "name": "editor_identity_required:/api/maintenance/automated-backup",
+      "passed": true
+    },
+    {
+      "name": "cross_origin_write_denied",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

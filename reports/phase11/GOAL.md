@@ -8,7 +8,7 @@ Owner — archive maintainer. Starting point 39c17dd, production v346. Keep Phas
 - [x] Review remaining cover descriptions and define illustration guidance. Require individual approval for image replacement.
 - [x] Improve archive search, editorial status, reader controls and privacy checks.
 - [x] Target under 160 MiB at 1,250 articles with existing reserves. Keep downloadable editions intact.
-- [ ] Verify 450 unit, 700 browser, 3,000 retrieval and 25 monitor cases. Rehearse rollback, test recovery and check the public deployment and GitHub.
+- [x] Verify 450 unit, 700 browser, 3,000 retrieval and 25 monitor cases. Rehearse rollback, test recovery and check the public deployment and GitHub.
 
 ## Release evidence · 24 December 2026
 
@@ -20,4 +20,8 @@ Checked eight existing series with 17 parts. Retained differing spellings in pub
 
 [GitHub validation](https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51607932714) passed all 712 browser journeys, lint, dependency checks and the production build. [Encrypted backup and recovery](https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51608890020) passed.
 
-The initial staging candidate passed private checks and the prior release was verified after rollback. The updated staging candidate has identical local staging and production payload hashes. Its private identity check returned HTTP 401. The maintainer must verify this candidate, repeat the hosted rollback and restoration, check promotion evidence, publish and confirm the 25 production checks. Production remains on v346 pending authenticated staging access.
+## Production v347 · 25 December 2026
+
+The earlier staging access failure was resolved with one authorized token rotation. All 13 private checks passed before and after the hosted v29 → v27 → v29 rollback rehearsal. Verified the prior release identity, database schema and protected article during rollback. The existing same-schema storage evidence remains in [promotion.json](promotion.json). No new storage restoration was performed during this rehearsal.
+
+The [validated GitHub revision](https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51847732966) b255355 has the same runtime fingerprint as c65b536. Both hosted archives matched all 905 application files and used separate environment bindings. The production identity matched the approved candidate on zeauddinahmed.com. All 507 articles passed live verification of 4,467 ordered paragraph IDs, including 17 series parts. All 21 old cover URLs redirected permanently to working WebP images. [Production monitoring](https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51851785109) passed 25 checks with zero failures.
