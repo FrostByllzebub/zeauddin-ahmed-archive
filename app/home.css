@@ -1,5 +1,6 @@
 /* Front page only. Keep long-form reading preferences independent. */
 .home-page {
+  overflow-wrap:anywhere;
   --rhythm: clamp(2rem,4vw,3.75rem);
   --wash: color-mix(in srgb, var(--paper) 91%, #387269);
   --inset: clamp(1.1rem,3vw,2.75rem);
@@ -33,7 +34,7 @@
 .home-page .home-article-meta { color:var(--muted); font-size:.9rem; margin:0 0 .6rem; }
 .home-page .home-article-meta>span:first-child { color:var(--accent); }
 .home-page .home-recent,.home-page .home-starting,.home-page .home-topics { border:0; padding:var(--rhythm) 0; }
-.home-page .home-section-header { align-items:center; gap:.5rem 1rem; margin:0 0 1.5rem; }
+.home-page .home-section-header { align-items:center; flex-wrap:wrap; gap:.5rem 1rem; margin:0 0 1.5rem; }
 .home-page .home-section-header .text-link { margin:0; }
 .home-page .home-collection-count { color:inherit; font-size:inherit; }
 .home-page :is(.home-section-header,.home-topics,.home-starting,.home-library)>h2 {
@@ -92,7 +93,7 @@
   .home-page .home-recent-item+.home-recent-item { padding-top:1rem; border-top:1px solid var(--line); }
   .home-page .home-starting .home-recent-grid { gap:1rem; }
   .home-page .home-starting article { column-gap:.85rem; }
-  .home-page .topic-links { grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 1.15rem; }
+  .home-page .topic-links { grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr)); gap:0 1.15rem; }
   .home-page .topic-links a { font-size:1rem; }
   .home-page .reader-shelf { gap:0 1rem; }
   .home-page .writer-note { gap:.8rem; }
@@ -101,6 +102,7 @@
   .home-page .home-hero h1 { font-size:clamp(1.65rem,7.6vw,2rem); }
   .home-page .home-article-meta { font-size:.84rem; }
   .home-page .lead-column strong { margin-inline-end:.4rem; padding-inline-end:.4rem; }
+  .home-page .home-starting article { grid-template-columns: min(32%, 5rem) minmax(0,1fr); }
   .home-page .issue-card { grid-template-columns:1fr; }
   .home-page .issue-card img { max-height:9rem; }
 }
