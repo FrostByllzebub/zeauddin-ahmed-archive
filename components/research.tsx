@@ -2,6 +2,7 @@
 import {useEffect,useState} from 'react';
 import {archiveMetadata} from '../lib/archiveMetadata';
 import {exactPublicationDate} from '../lib/publication-dates';
+import {shelf} from '../lib/shelf';
 import {subjects} from '../lib/topics';
 import {guides} from '../lib/guides';
 
@@ -34,7 +35,14 @@ export function Research({slug,citation}:{slug:string;citation:string}){
     worker.addEventListener('statechange',check);check();
    });
    localStorage.setItem('zea-copy:'+slug,JSON.stringify({title:work!.title,citation,body}));
-   set('অফলাইন পাঠাগারে রাখা হয়েছে।');
+   try{
+    const src=document.querySelector<HTMLImageElement>('.article-hero img')?.getAttribute('src')||'';
+    if(!/^\/articles\/[a-zA-Z0-9_/-]+\.(webp|png|jpg|jpeg)$/.test(src))throw Error();
+    const image=await fetch(src,{credentials:'omit',redirect:'error'});
+    if(!image.ok||!image.headers.get('content-type')?.startsWith('image/'))throw Error();
+    await (await caches.open('zea-art-1')).put('/offline/art/'+slug,image);
+    set('অফলাইন পাঠাগারে রাখা হয়েছে।');
+   }catch{set('অফলাইন পাঠাগারে রাখা হয়েছে। প্রচ্ছদ রাখা যায়নি।');}
   }catch{set('রাখা যায়নি। সংযোগ ও ব্রাউজারের সংরক্ষণ সুবিধা দেখুন।');}
  }
  function listen(){
@@ -61,11 +69,15 @@ export function Picks({saved,favorites}:{saved:string[];favorites:string[]}){
   return()=>{clearTimeout(t);window.removeEventListener('hashchange',sync);};
  },[]);
  const list=published.filter(a=>shared.includes(a.slug));
- const picks=published.filter(a=>!saved.includes(a.slug)&&subjects[a.slug]?.topics.some(t=>favorites.includes(t))).slice(0,5);
+ const [recent,historyOf]=useState<string[]>([]);
+ useEffect(()=>{const timer=setTimeout(()=>historyOf(shelf().history.slice(0,12).map(h=>h.slug)),0);return()=>clearTimeout(timer);},[saved]);
+ const interests=recent.flatMap(s=>subjects[s]?.topics||[]);
+ const reason=(slug:string)=>subjects[slug]?.topics.find(t=>favorites.includes(t))||subjects[slug]?.topics.find(t=>interests.filter(i=>i===t).length>=2);
+ const picks=published.filter(a=>!saved.includes(a.slug)&&!recent.includes(a.slug)&&reason(a.slug)).sort((a,b)=>Number(favorites.includes(reason(b.slug)!))-Number(favorites.includes(reason(a.slug)!))).slice(0,5);
  return <div className="research"><a href="/offline/read">অফলাইন পাঠাগার ↗</a>
  {!!list.length&&<><h2>শেয়ার করা পাঠতালিকা</h2>{list.map(a=><p key={a.slug}><a href={'/articles/'+a.slug}>{a.title}</a></p>)}</>}
  {!!saved.length&&<details><summary>পাঠতালিকা শেয়ার করুন</summary><p>সংরক্ষিত প্রথম দশটি লেখার ঠিকানা শেয়ার হবে।</p>
  <button onClick={()=>set(location.origin+'/library#read='+saved.filter(s=>published.some(a=>a.slug===s)).slice(0,10).join(','))}>লিংক তৈরি করুন</button>
  {link&&<input aria-label="পাঠতালিকার লিংক" readOnly value={link} onFocus={e=>e.target.select()}/>}</details>}
- {!!picks.length&&<details><summary>পছন্দের বিষয়ে আরও পড়ুন</summary>{picks.map(a=><p key={a.slug}><a href={'/articles/'+a.slug}>{a.title}</a></p>)}</details>}</div>;
+ {!!picks.length&&<details><summary>পছন্দের বিষয়ে আরও পড়ুন</summary>{picks.map(a=><p key={a.slug}><small>{favorites.includes(reason(a.slug)!)?"প্রিয় বিষয়":"সম্প্রতি পড়েছেন"} · {reason(a.slug)}</small><br/><a href={'/articles/'+a.slug}>{a.title}</a></p>)}</details>}</div>;
 }

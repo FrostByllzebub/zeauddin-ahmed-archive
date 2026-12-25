@@ -1,4 +1,5 @@
 'use client';
+import {Portable} from './portable';
 import {Picks} from './research';
 import {useEffect,useState} from 'react';
 import {archiveMetadata} from '../lib/archiveMetadata';
@@ -21,6 +22,7 @@ export default function Library(){
  const groups=[...new Set(saved.map(s=>data.folders[s]).filter(Boolean))];
  return <><Picks saved={saved} favorites={data.favorites}/>
  <p>পাঠের ইতিহাস ও পছন্দ এই ব্রাউজারেই থাকে। অন্য যন্ত্রে নিতে সংরক্ষিত লেখার তালিকা ডাউনলোড করুন।</p>
+ <Portable/>
  <section><h2>সংরক্ষিত লেখা · {saved.length.toLocaleString('bn')}</h2>
  <details><summary>তালিকা আমদানি ও রপ্তানি</summary><div className="room-controls"><button onClick={download}>তালিকা ডাউনলোড</button>
  <label>তালিকা যোগ করুন <input type="file" accept=".json" onChange={async e=>{
@@ -49,8 +51,8 @@ export default function Library(){
  }}/></label></details>
  {!data.history.length?<p>এখনও কোনো পাঠের ইতিহাস নেই।</p>:<button onClick={()=>{if(confirm('পাঠের সমস্ত ইতিহাস মুছবেন?'))commit({...data,history:[]});}}>ইতিহাস মুছুন</button>}
  {[false,true].map(done=><div key={String(done)}><h3>{done?'পড়া শেষ করেছেন':'যেখানে থেমেছিলেন'}</h3>
- {data.history.filter(h=>(h.progress>=.98)===done&&titles.has(h.slug)).map(h=><div className="shelf-row" key={h.slug}>
+ {data.history.filter(h=>(h.progress>=.98)===done&&titles.has(h.slug)).map((h,i,all)=><div key={h.slug}>{(!i||h.readAt!==all[i-1].readAt)&&<h4>{h.readAt?new Date(h.readAt).toLocaleDateString("bn",{dateStyle:"long",timeZone:"UTC"}):"আগের পাঠ · তারিখ নেই"}</h4>}<div className="shelf-row" key={h.slug}>
  <a href={'/articles/'+h.slug+(done?'':'#continue-reading')}>{titles.get(h.slug)}</a><span>{Math.round(h.progress*100).toLocaleString('bn')}%</span>
- <button onClick={()=>commit({...data,history:data.history.filter(x=>x.slug!==h.slug)})}>ইতিহাস থেকে সরান</button></div>)}</div>)}</section>
+ <button onClick={()=>commit({...data,history:data.history.filter(x=>x.slug!==h.slug)})}>ইতিহাস থেকে সরান</button></div></div>)}</div>)}</section>
  </>;
 }

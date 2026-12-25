@@ -1,6 +1,7 @@
 'use client';
 import {useEffect,useState} from 'react';
 import {locateQuote} from '../lib/paragraph-links';
+import {shelf} from '../lib/shelf';
 import {subjects} from '../lib/topics';
 import {archiveMetadata} from '../lib/archiveMetadata';
 type Entry={quote:string;anchor:string;memo:string};
@@ -37,6 +38,8 @@ export function Notebook({slug,quote,anchor,close,children}:{children:React.Reac
  <span role="status">{status}</span></>;
 }
 export function ReadingPath({slug,entities}:{slug:string;entities:string[]}){
+ const [seen,visited]=useState<string[]>([]);
+ useEffect(()=>{const t=setTimeout(()=>visited(shelf().history.map(h=>h.slug)),0);return()=>clearTimeout(t);},[slug]);
  const tags=subjects[slug]?.keywords||[];
  const [filter,choose]=useState(''),[other,compare]=useState('');
  const [copy,display]=useState<string[][]>([]);
@@ -55,10 +58,20 @@ export function ReadingPath({slug,entities}:{slug:string;entities:string[]}){
  const related=published.filter(a=>a.slug!==slug&&tags.some(t=>subjects[a.slug]?.keywords.includes(t))).reverse();
  if(!published.some(a=>a.slug===slug)||!related.length)return null;
  const rows=filter?related.filter(a=>subjects[a.slug].keywords.includes(filter)):related;
- return <details className="reading-path"><summary>প্রসঙ্গের ধারাবাহিকতা</summary>
+ const rank=(s:string)=>tags.filter(t=>subjects[s].keywords.includes(t)).length;
+ const sorted=[...related].sort((a,b)=>Number(seen.includes(a.slug))-Number(seen.includes(b.slug))||rank(b.slug)-rank(a.slug));
+ const current=published.find(a=>a.slug===slug)!;
+ const then=sorted.find(a=>a.publishedAt.slice(0,4)!==current.publishedAt.slice(0,4));
+ const same=sorted.find(a=>a!==then);
+ const missed=sorted.find(a=>a!==same&&a!==then&&!seen.includes(a.slug));
+ const path=(label:string,a:typeof then)=>a&&<p><strong>{label}</strong><br/><a href={'/articles/'+a.slug}>{a.title}</a><br/><small>{a.publishedDateLabel} · মিল রয়েছে {tags.filter(t=>subjects[a.slug].keywords.includes(t)).slice(0,3).join(' ও ')} প্রসঙ্গে</small></p>;
+ return <><details className="paths-twelve"><summary>এই প্রসঙ্গে আরও পড়ুন</summary>
+ {path('একই বিষয়ে আরও লেখা',same)}{path('তখন ও এখন',then)}{path('হয়তো পড়েননি',missed)}
+ <p>সময়ের সঙ্গে লেখকের ভাবনা অনুসরণ করতে নিচে প্রসঙ্গ বেছে তারিখের ক্রমে পড়ুন।</p></details>
+ <details className="reading-path"><summary>প্রসঙ্গের ধারাবাহিকতা</summary>
  {!!entities.length&&<p>লেখায় উল্লিখিত ব্যক্তি ও প্রতিষ্ঠান · {entities.map(name=><a key={name} href={'/archive?q='+encodeURIComponent(name)}>{name} ↗ </a>)}</p>}
  <label>একই প্রসঙ্গ বেছে নিন <select value={filter} onChange={e=>{choose(e.target.value);compare('');display([]);}}><option value="">সব প্রসঙ্গ</option>
  {tags.filter(t=>related.some(a=>subjects[a.slug].keywords.includes(t))).map(t=><option key={t}>{t}</option>)}</select></label>
  <ol>{rows.map(a=><li key={a.slug}><small>{a.publishedDateLabel}</small> <a href={'/articles/'+a.slug}>{a.title}</a> <button aria-pressed={other===a.slug} onClick={()=>{display([]);compare(other===a.slug?'':a.slug);}}>{other===a.slug?'বন্ধ করুন':'পাশাপাশি পড়ুন'}</button></li>)}</ol>
- {other&&<div className="parallel-text" aria-live="polite">{!copy.length?'খোলা হচ্ছে…':copy.length===1?'লেখা খোলা যায়নি।':copy.map((body,i)=><section key={i} tabIndex={0}><h3>{archiveMetadata.find(a=>a.slug===(i?other:slug))?.title}</h3>{body.map((text,j)=><p key={j}>{text}</p>)}</section>)}</div>}</details>;
+ {other&&<div className="parallel-text" aria-live="polite">{!copy.length?'খোলা হচ্ছে…':copy.length===1?'লেখা খোলা যায়নি।':copy.map((body,i)=><section key={i} tabIndex={0}><h3>{archiveMetadata.find(a=>a.slug===(i?other:slug))?.title}</h3>{body.map((text,j)=><p key={j}>{text}</p>)}</section>)}</div>}</details></>;
 }

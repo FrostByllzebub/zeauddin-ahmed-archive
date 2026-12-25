@@ -1,4 +1,5 @@
 'use client';
+import {ReviewTwelve} from './review-twelve';
 import {Studio,Report} from './studio';
 import {Board,Compare} from './editorial-board';
 import {History} from './editorial-history';
@@ -23,7 +24,7 @@ export default function Desk(){
  <h2>সম্পাদনা ও পাঠের প্রতিবেদন</h2>
  <p>{archiveMetadata.length.toLocaleString('bn')}টি লেখা · {topicNames.length.toLocaleString('bn')}টি বিষয় · <a href="/explore#charts">সংগ্রহের পরিসংখ্যান</a></p>
  <nav className="ten-desk" aria-label="সম্পাদনার বিভাগ">{[['health','আজকের অবস্থা'],['compose','নতুন লেখা'],['board','সম্পাদনা ও প্রকাশনা'],['recovery','সংরক্ষণ ও পুনরুদ্ধার'],['art-register','প্রচ্ছদ'],['moderation','স্মৃতির খাতা'],['requests','সংশোধনের অনুরোধ'],['trends','পরিসংখ্যান']].map(([id,t])=><a key={id} href={'#'+id} onClick={()=>{const el=document.getElementById(id);if(el instanceof HTMLDetailsElement)el.open=true;}}>{t}</a>)}</nav>
- <div id="health"><Health counts={counts}/></div><div id="board"><Board/><History/></div>
+ <div id="health"><Health counts={counts}/></div><div id="board"><ReviewTwelve/><Board/><History/></div>
  <details id="art-register"><summary>প্রচ্ছদ পর্যালোচনা</summary><p>শিরোনাম বেছে নিয়ে মূল লেখায় প্রচ্ছদ ও বিকল্প পাঠ মিলিয়ে দেখুন।</p><CoverReview/></details>
  <details id="trends"><summary>পাঠের প্রবণতা · গত ২৮ দিন</summary><p>প্রতি দলে অন্তত ১০টি ঘটনা হলে দেখা যায়। একই ব্যক্তির একাধিক পাঠ থাকতে পারে।</p>
  <Report counts={counts}/>{!counts.length&&<p>পর্যাপ্ত তথ্য এখনও নেই।</p>}

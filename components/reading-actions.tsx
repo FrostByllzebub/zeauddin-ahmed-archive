@@ -48,7 +48,7 @@ export default function ReadingActions({title,citation,slug}:{title:string;citat
   catch{note('সব পর্ব খোলা যায়নি। আবার চেষ্টা করুন।');}finally{pending(false);}
  }
  return <div className="reading-actions">
- <div className="room-controls"><button disabled={!ready} aria-pressed={focus} onClick={()=>setFocus(!focus)}>{focus?'স্বাভাবিক পাঠ':'নিরিবিলি পাঠ'}</button>
+ <div className="room-controls"><button className="focus-switch" disabled={!ready} aria-pressed={focus} onClick={()=>setFocus(!focus)}>{focus?'স্বাভাবিক পাঠ':'নিরিবিলি পাঠ'}</button>
  <a href="/library">আমার পাঠাগার</a>
  {series.some(g=>g.includes(slug))&&<button disabled={!ready||busy} aria-expanded={!!parts.length} onClick={together}>{parts.length?'এক পর্বে ফিরুন':'সব পর্ব একসঙ্গে পড়ুন'}</button>}
  <InText/><Research slug={slug} citation={citation}/><details><summary>উদ্ধৃতি ও শেয়ার</summary>

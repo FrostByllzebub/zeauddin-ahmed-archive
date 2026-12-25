@@ -1,10 +1,10 @@
-# Reading and editorial guide · v3
+# Reading and editorial guide · v4
 
-Archive maintainer · 2026-12-23
+Archive maintainer · 2026-12-25
 
 The homepage links to /library and /explore. Use /explore?collection=liberation for a shareable list. Collection membership and order live in lib/collections.json. Confirm that each new selection is a published canonical work. The timeline groups by primary year. Undated days remain in the unspecified group. Calendar comparisons use Dhaka time, exact dates and past years only. Counts for newspapers and years include additional publications. Reading time remains approximate.
 
-Bookmarks, history, folders and favorite topics use browser storage. Exported JSON includes bookmarks and their folder names only. A browser reset can erase unexported data. Imports merge known slugs and enforce the existing 100-bookmark limit. Reading position uses the current paragraph plus proportional offset, with a page fraction fallback. For quotation cards select text within one paragraph. Combined series are read-only copies in part order.
+Bookmarks, history, folders and favorite topics use browser storage. The original bookmark export includes bookmarks and folder names only. The full backup is separate. A browser reset can erase unexported data. Imports merge known slugs and enforce the existing 100-bookmark limit. Reading position uses the current paragraph plus proportional offset, with a page fraction fallback. For quotation cards select text within one paragraph. Combined series are read-only copies in part order.
 
 The assistant can select exact passages from a public work or compare literally matching passages from distinct years. These actions use local retrieval on the server without paid inference. The assistant does not infer changes in opinion. General questions retain the existing inference quotas and fallback. A source without a reliable paragraph match still links to the article.
 
@@ -18,7 +18,7 @@ Open /explore#guides for twelve topics and eight series. Keys in lib/guide.json 
 
 Search supports a curated vocabulary of Roman spellings and equivalents, limited single-edit suggestions, double-quoted phrases, minus terms and inclusive edition dates. Exactness is after normalization. Exact phrase and exclusion searches require the server. Historical assistant results quote dated passages, with no inferred opinions. Run npm run evaluate:search for the 64-case regression set, plus the Phase 3 tests for mixed-script retrieval.
 
-Article research controls export RIS or BibTeX. Speech uses an installed local Bengali voice. The installable offline reader at /offline/read uses its own service worker scope and caches its five static assets. Selected text copies use device storage and must be refreshed manually by saving again. Delete copies in the offline reader. Browser storage clearing can remove them. Shared library fragments contain up to ten published bookmark slugs. The reader can inspect the link before sharing.
+Article research controls export RIS or BibTeX. Speech uses an installed local Bengali voice. The installable offline reader at /offline/read uses its own service worker scope and caches six static assets including Noto Serif Bengali (SIL OFL in public/offline/OFL.txt). Only explicitly saved illustrations use the separate zea-art-1 cache. Refresh copies using the offline shelf update button while connected. Delete copies in the offline reader. Browser storage clearing can remove them. Shared library fragments contain up to ten published bookmark slugs. The reader can inspect the link before sharing.
 
 Thirty symbolic illustrations in public/articles/illustrations use the Phase 2 palette. lib/pilot.json maps each image and alt text. Keep the original newspaper files in the preservation library. Never label generated art as publisher photography.
 
@@ -46,3 +46,11 @@ For an independent public reading export run `node --import ./scripts/register-t
 The archive accepts Bengali date ranges and publication requests through Enter or the suggested action. Multiple selections are alternatives within a category and intersections across categories. Saved searches, paragraph notes and favorites are local. Clear them before sharing a device. The assistant expands published passages and reports missing answers only in aggregate categories. Its ranking evaluation tests retrieval and abstention, not generated prose.
 
 Publication charts use exact primary dates on entries explicitly marked verified in the existing quality ledger. Counts of topics, literal mentions and words cover published text and exclude the unpublished record. Mention counts describe columns mentioning a term, not total occurrences. See FAMILY_HANDBOOK.md for continuity.
+
+## Phase 12 · Transfer and review
+
+Use the full backup on /library to move the reader settings, bookmark folders, saved searches, history, favorites, selected text copies and paragraph notes. Save a backup before replacing another library. Close other tabs first. Restore replaces local reader data after confirmation. It does not merge. The optional passphrase requires 12 characters. Without it the JSON is readable. The site cannot recover lost passphrases. Keep files private. Covers can be fetched again from /offline/read. Browser and installed app storage may differ. Install through the browser menu or iOS Share → Add to Home Screen. Available storage is an origin estimate, not a localStorage guarantee.
+
+The notebook searches saved text locally. Newly recorded history uses Dhaka days. Earlier entries have no invented date. Reading suggestions use recent topics on this device and direct keyword overlap. Chronological links do not assert changes of opinion. Use Escape or the normal reading control to exit quiet mode.
+
+Editors open the review section of the authenticated desk and load reports/phase10/context.json. Decisions stay on that browser separately from reader data. Export the decision journal after each session. Reopen the exported journal to continue or reverse decisions. Preserve its immutable record by running `node --import ./scripts/register-typescript.mjs scripts/archive-decisions.mjs FILE` and reviewing and committing the resulting content-addressed file under reports/phase12/decisions. Check current text against the recorded context before applying any approved wording. Rebuild the affected annual and thematic PDF and EPUB files and verify paragraph links. Decisions never publish directly.
