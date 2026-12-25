@@ -27,6 +27,9 @@ for(let i=0;i<Math.min(budget,queue.length);i++){
  fs.writeFileSync(file,JSON.stringify({...row,reply},null,2));
  console.log(queue[i].id,reply.mode,reply.reason||'');
  if(reply.mode==='ai'&&reply.answer?.trim()&&reply.sources?.length){seen.add(digest(reply.answer));count=seen.size;}
- if(['limit','provider','not_connected'].includes(reply.reason))break;
+ // Public responses deliberately share one unavailable label for provider and service errors.
+ const safeFallback=reply.mode==='search'&&['no_match','insufficient_evidence'].includes(reply.reason);
+ const complete=reply.mode==='ai'&&!reply.reason&&reply.answer?.trim()&&reply.sources?.length;
+ if(!complete&&!safeFallback){console.log('Stop',reply.reason||'unexpected_response');break;}
 }
 console.log('Live answers collected, including initial four',count);

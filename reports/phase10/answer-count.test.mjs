@@ -55,3 +55,28 @@ test('Rotate positive prompts, retaining targets and excluding attempted questio
  assert.equal(new Set(next.slice(0,5).map(q=>category(q.question))).size,5);
  assert.equal(sampleFile.test('baseline.json'),false);
 });
+
+test('Sampler stops immediately on unavailable, quota and unknown errors without making live requests',async()=>{
+ const {spawnSync}=await import('node:child_process');
+ const sampler=new URL('./sample-live.mjs',import.meta.url).href;
+ const script=`
+  import fs from 'node:fs';
+  import assert from 'node:assert/strict';
+  const load=fs.readFileSync;
+  fs.readFileSync=(file,...args)=>String(file).endsWith('/live-progress.json')?'{"reports":[]}':load(file,...args);
+  fs.existsSync=()=>false;
+  fs.mkdirSync=()=>{};
+  fs.writeFileSync=()=>{};
+  let calls=0;
+  globalThis.fetch=async()=>{
+   calls++;
+   return {ok:true,json:async()=>({mode:'search',reason:calls===1?'insufficient_evidence':process.argv[1]})};
+  };
+  await import('${sampler}');
+  assert.equal(calls,2);
+ `;
+ for(const reason of ['unavailable','limit','provider','not_connected','context_limit','unknown']){
+  const result=spawnSync(process.execPath,['--input-type=module','-e',script,reason],{encoding:'utf8'});
+  assert.equal(result.status,0,result.stderr);
+ }
+});
