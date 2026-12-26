@@ -45,8 +45,31 @@ test('offline search only shows matching saved copies',async({page})=>{
  await field.fill('আলো');await page.locator('#books summary').click();await page.locator('#books button').click();await expect(page.locator('#books details')).toHaveCount(0);
 });
 for(const a of archiveMetadata.slice(0,4))test('related paths '+a.slug,async({page})=>{
- await page.goto('/articles/'+a.slug);const d=page.locator('.paths-twelve');await d.locator('summary').click();
+ await page.goto('/articles/'+a.slug);const d=page.locator('.related-reading');
+ await expect(d).toHaveCount(1);
+ await expect(d.locator('h2')).toHaveText('এই প্রসঙ্গে আরও পড়ুন');
+ await expect(d.locator('li')).toHaveCount(3);
+ await d.locator('header button').click();
+ await expect(d.locator('li button').first()).toBeVisible();
  const links=await d.locator('a').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')));
  expect(links.length).toBeGreaterThan(0);expect(new Set(links).size).toBe(links.length);expect(links).not.toContain('/articles/'+a.slug);
  await noOverflow(page);
+});
+
+test('one related list supports filtering, expansion and collapse',async({page})=>{
+ await page.goto('/articles/2026-12-10-moodys-er-ray-bank-khat-very-weak-plus-chikitsa-kothay');
+ const d=page.locator('.related-reading'),toggle=d.locator('header button');
+ await expect(d.locator('li')).toHaveCount(3);
+ await toggle.click();
+ await expect(d.locator('li')).toHaveCount(6);
+ await d.locator('#related-list > button').click();
+ await expect.poll(()=>d.locator('li').count()).toBeGreaterThan(6);
+ const links=await d.locator('li a').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')));
+ expect(new Set(links).size).toBe(links.length);
+ await d.locator('select').selectOption({index:1});
+ await expect(d.locator('li').first()).toBeVisible();
+ await noOverflow(page);
+ await toggle.click();
+ await expect(d.locator('li')).toHaveCount(3);
+ await expect(d.locator('select')).toHaveCount(0);
 });

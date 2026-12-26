@@ -23,3 +23,22 @@ body:has(.jump15) .article-body p[id]{scroll-margin-top:26vh}
 @media screen and (max-width:600px){
  .matches15{padding-inline-end:3.2rem}
 }
+
+@media screen {
+ .article-page .related-reading.reading-path{margin:2rem 0;padding:var(--pad14);background:var(--surface);border:1px solid var(--line);border-radius:var(--panel-radius)}
+ .related-reading header,.related-reading .reading-filters,.related-reading li{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1rem}
+ .article-page .related-reading header h2{margin:0}
+ .related-reading header{padding-bottom:1rem}
+ .related-reading .reading-filters{padding:1rem 0;border-top:1px solid var(--line)}
+ .related-reading .reading-filters label{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;max-width:100%}
+ .related-reading .reading-filters select{max-width:100%;min-height:44px}
+ .related-reading .reading-filters div,.related-reading .parallel-text{flex-basis:100%;min-width:0}
+ .related-reading.reading-path ul{margin:0;padding:0;list-style:none}
+ .related-reading.reading-path li{padding:.9rem 0;line-height:1.5;border:0;border-top:1px solid var(--line)}
+ .related-reading li>div:first-child{flex:1 1 20rem;min-width:0}
+ .related-reading.reading-path li a{font:500 clamp(1.15rem,2vw,1.36rem)/1.55 var(--serif);padding:.25rem 0;text-decoration:none}
+ .related-reading.reading-path li a:hover{text-decoration:underline}
+ .related-reading.reading-path .kin{display:block;font:400 1rem/1.55 var(--sans);color:var(--muted)}
+ .related-reading.reading-path button{background:var(--paper);border:1px solid var(--line);border-radius:var(--control-radius);color:var(--editorial-mark);font:500 1rem/1.5 var(--sans);min-height:44px;padding:.5rem .85rem}
+ .related-reading.reading-path button:is(:hover,[aria-expanded=true]){background:var(--tint);border-color:currentColor}
+}

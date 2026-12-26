@@ -103,3 +103,7 @@ The release build writes advisory JSON under output/editorial. Review intake15.j
 The আরও menu uses a single grid column on both navigation bars. Each link occupies a full row with a trailing chevron. Keep the separate assistant action and verify the row geometry in day and night mode with e2e/navigation.spec.ts.
 
 The লেখকের বাছাই section keeps the #editors-picks bookmark. The sixth homepage slot is selected independently of the archive and subject guides.
+
+### Related reading · release 358
+
+Each article has a single এই প্রসঙ্গে আরও পড়ুন section. It opens with three recommendations. Expanding replaces those rows with a chronological list of keyword matches and related recommendations, grouped by article slug. Use the topic selector to narrow the list and the inline comparison to read two texts together. Show six more at a time. Collapsing restores the initial three and clears the comparison and filters.

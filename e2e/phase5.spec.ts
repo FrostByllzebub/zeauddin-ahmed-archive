@@ -24,7 +24,7 @@ test('reading room links to all eight books',async({page})=>{
 
 test('compare articles with a shared subject',async({page})=>{
  await page.goto('/articles/2022-01-04-bijoyer-50-bochor');
- await page.locator('.reading-path summary').click();
+ await page.locator('.reading-path header button').click();
  await page.locator('.reading-path li button').first().click();
  await expect(page.locator('.parallel-text section')).toHaveCount(2);
  await noOverflow(page);
