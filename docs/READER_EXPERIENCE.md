@@ -73,7 +73,7 @@ The build also produces output/desk/covers.json. Review original files outside 3
 
 ## Shared navigation and section layout · archive maintainer
 
-Use the home section links to jump to the latest column, recent articles, library, subjects or editorial picks. The desktop আরও menu includes books, bibliography, statistics and policies. On small screens use the five destinations along the bottom. আরও also contains the collection, author and memory links there. Escape closes the panel and returns focus to its trigger. Clicking outside or moving focus away dismisses it. The book shortcut opens /explore#books.
+Use the home section links to jump to the latest column, recent articles, library, subjects or the author’s picks. The desktop আরও menu includes books, bibliography, statistics and policies. On small screens use the five destinations along the bottom. আরও also contains the collection, author and memory links there. Escape closes the panel and returns focus to its trigger. Clicking outside or moving focus away dismisses it. The book shortcut opens /explore#books.
 
 Maintain both menus in components/site-menu.tsx. Shared rules in app/navigation.css are scoped to screen layouts. Check narrow screens, enlarged text, keyboard use, night and quiet modes, and print when changing navigation. The independent offline reader uses public/offline/reader.css and cache v5.
 
@@ -101,3 +101,5 @@ The library groups reading history and saved works using the existing 98% comple
 The release build writes advisory JSON under output/editorial. Review intake15.json for contact details, bylines, date/edition fields, paragraph identifiers, part labels, punctuation and overlapping articles. Overlap compares exact six-word sequences with at least 20 in common covering 55% of the smaller work. Check cover-review.json for small and non-3:2 source images. Both reports stay out of deployment and Git. These heuristics can flag intentional writing and legacy artwork. The editor decides whether to change anything. Existing permanent-link checks and rendered edition checks remain in force.
 
 The আরও menu uses a single grid column on both navigation bars. Each link occupies a full row with a trailing chevron. Keep the separate assistant action and verify the row geometry in day and night mode with e2e/navigation.spec.ts.
+
+The লেখকের বাছাই section keeps the #editors-picks bookmark. The sixth homepage slot is selected independently of the archive and subject guides.

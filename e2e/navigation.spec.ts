@@ -3,6 +3,13 @@ import {test,expect,noOverflow,article} from './fixtures';
 test('section links and additional destinations remain reachable',async({page})=>{
  await page.goto('/');
  await expect(page.locator('.quick-nav')).toBeAttached();
+ await expect(page.locator('.home-index a[href="#editors-picks"]')).toHaveText('লেখকের বাছাই');
+ await expect(page.locator('#starting-title')).toHaveText('লেখকের বাছাই');
+ const picks=page.locator('#editors-picks article');
+ await expect(picks).toHaveCount(6);
+ const link=picks.last().locator('h3 a');
+ await expect(link).toHaveText('অকুতোভয় কূটনীতিক মহিউদ্দিন আহমেদ');
+ await expect(link).toHaveAttribute('href','/articles/2024-06-20-okutobhoy-kutnaitik-mahiuddin-ahmad');
  const menu=page.locator('.site-menu:visible').first();
  const toggle=menu.locator('summary');
  await toggle.click();
