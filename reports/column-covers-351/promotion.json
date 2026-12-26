@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "candidate": {
+    "githubCommit": "c09ca5882b75f79080eeccccd7e0b346d71d8f8b",
+    "fingerprint": "9f8022dd6fc58ae43408a4a09270c4b1479de95252d0e0cf578564c314f3dec1",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "payloadSHA256": "dbe7eea61fdfd2123cf4620548c5482edb84288e0e8d1949709499657220bc70"
+  },
+  "ci": {
+    "commit": "c09ca5882b75f79080eeccccd7e0b346d71d8f8b",
+    "url": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51931112197",
+    "conclusion": "success"
+  },
+  "production": {
+    "projectId": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "previousVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_51be064d515c81919cd79d4e73b1e6e1",
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_f8d596231bd081918b1eeb864b32bada",
+    "deploymentId": "appgdep_6b2f92a9ae448191acde52c0ae78d472",
+    "url": "https://zeauddinahmed.com/",
+    "monitor": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51932841437",
+    "checksPassed": 25
+  },
+  "staging": {
+    "projectId": "appgprj_6b2af3dc902881919d058dbd26f184d4",
+    "versionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_85e7f8510538819194b90d864ef73439",
+    "ownerOnly": true,
+    "syntheticOnly": true,
+    "fingerprint": "9f8022dd6fc58ae43408a4a09270c4b1479de95252d0e0cf578564c314f3dec1",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "payloadSHA256": "dbe7eea61fdfd2123cf4620548c5482edb84288e0e8d1949709499657220bc70",
+    "checksPassed": true,
+    "deploymentId": "appgdep_6b2f90073cb08191966fd0c3a2c77428"
+  },
+  "rollback": {
+    "rehearsed": true,
+    "dataPreserved": true,
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "fromVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_58934c4a92748191b12a2fd066a67a58",
+    "toVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_1f3d95df84008191abf156e95fcd855e",
+    "rollbackDeploymentId": "appgdep_6b2bc79b71bc81918da14d94fd2ffc3f",
+    "rollforwardDeploymentId": "appgdep_6b2bc7c2b2b08191b6ba230f9388efb1",
+    "verificationScope": "Verified hosted baseline/candidate fingerprints and unchanged complete retained synthetic D1 submission row including its object reference. No fresh R2 byte recovery check.",
+    "evidenceSource": "Same-schema storage evidence from reports/earliest-publication-2026-12-23/promotion.json. See hostedRehearsal for column covers release."
+  },
+  "provenanceVerification": "postponed",
+  "hostedRehearsal": {
+    "fromVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_85e7f8510538819194b90d864ef73439",
+    "toVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_eda7e79ee1908191ad9aaec803601744",
+    "rollbackDeploymentId": "appgdep_6b2f8ff1fef48191a89b78957291285b",
+    "restoreDeploymentId": "appgdep_6b2f90073cb08191966fd0c3a2c77428",
+    "scope": "Verified candidate, rolled back to prior release and checked identity, schema and protected article. Restored candidate and repeated all 13 checks. Prior storage evidence retained separately."
+  },
+  "coverChecks": {
+    "articles": 507,
+    "portableCopies": 506,
+    "liveSamples": [
+      "/",
+      "/articles/2017-01-01-proshno-kora-mohapap",
+      "/articles/2022-01-04-bijoyer-50-bochor",
+      "/articles/2026-12-13-shotto-bola-kintu-baron"
+    ],
+    "widths": [
+      320,
+      390,
+      768,
+      1280
+    ],
+    "ratio": "3:2",
+    "fit": "contain",
+    "caption": false
+  }
+}
