@@ -1,5 +1,12 @@
 export const archiveMetadata = [
   {
+    "slug": "2026-12-27-bina-tendare-kenakatar-mullo-ke-debe",
+    "title": "বিনা টেন্ডারে কেনাকাটার মূল্য কে দেবে?",
+    "publication": "সংবাদ",
+    "publishedAt": "2026-12-27",
+    "publishedDateLabel": "২৭ ডিসেম্বর ২০২৬"
+  },
+  {
     "slug": "2026-12-22-taka-ekhon-thake-servere-kintu-serverer-talao-mojbut-noy",
     "title": "টাকা এখন থাকে সার্ভারে, কিন্তু সার্ভারের তালাও মজবুত নয়",
     "publication": "চরচা",

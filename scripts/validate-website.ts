@@ -13,7 +13,13 @@ import { publicationArtifacts } from './publication-artifacts';
 import { editorialCovers } from '../lib/editorialCovers';
 import { imageDimensions } from './image-dimensions';
 
+// Catalog dates are Bangladesh publication days. Compare them in the same zone.
+export function publicationDay(now = new Date()) {
+  return new Intl.DateTimeFormat('sv-SE',{ timeZone:'Asia/Dhaka', year:'numeric', month:'2-digit', day:'2-digit' }).format(now);
+}
+
 export function validateCatalog() {
+  const today = publicationDay();
   const slugs = new Set<string>();
   const identities = new Set<string>();
   const sourceUrls = new Set<string>();
@@ -47,7 +53,7 @@ export function validateCatalog() {
     assert(/^\d{4}-\d{2}-\d{2}$/.test(article.publishedAt)
       && !Number.isNaN(Date.parse(article.publishedAt))
       && new Date(article.publishedAt).toISOString().slice(0, 10) === article.publishedAt, `Invalid date: ${article.slug}`);
-    assert(article.publishedAt <= new Date().toISOString().slice(0, 10), `Future date requires editorial review: ${article.slug}`);
+    assert(article.publishedAt <= today, `Future date requires editorial review: ${article.slug}`);
     assert(article.heroImage.startsWith('/articles/'), `Image must be a local article asset: ${article.slug}`);
     const image = path.resolve(publicRoot, '.' + article.heroImage);
     assert(image.startsWith(publicRoot + path.sep) && fs.existsSync(image) && fs.statSync(image).size > 0, `Missing/empty image: ${article.slug}: ${article.heroImage}`);

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
-  "catalogArticles": 507,
+  "catalogArticles": 508,
   "articlesWithoutOriginalUrl": 277,
-  "knownPrimarySourceUrls": 230,
-  "checkedSourceUrls": 230,
-  "inventoriedPrimarySourceUrls": 230,
+  "knownPrimarySourceUrls": 231,
+  "checkedSourceUrls": 231,
+  "inventoriedPrimarySourceUrls": 231,
   "summary": {
-    "captured": 196,
+    "captured": 197,
     "article_not_visible": 34,
     "blocked": 0,
     "pending_capture": 0,
     "additionalPublicationsCaptured": 3
   },
-  "reconciledAt": "2026-12-23",
+  "reconciledAt": "2026-12-27",
   "captureDescription": "Source-faithful screenshots and visual PDFs of publisher pages. Article-region capture excludes unrelated infinite feeds where necessary. Not publisher-issued PDFs. Original URLs are retained even when unavailable.",
   "scope": "Canonical primary source outcomes plus separately retained verified additional publications. Pending capture is not captured or unavailable. catalogIdentity records current article metadata; historical capture fields and unchanged assets remain preserved.",
   "previousManifest": {
@@ -21,6 +21,50 @@
     "sourceGitCommit": "40dcccbc85d2b813523814d8c02a5fbaa6b12bdf"
   },
   "records": [
+    {
+      "slug": "2026-12-27-bina-tendare-kenakatar-mullo-ke-debe",
+      "url": "https://sangbad.net/news/26722/",
+      "resolvedUrl": "https://sangbad.net/news/26722/",
+      "status": "captured",
+      "checkedAt": "2026-12-26T23:38:15.591Z",
+      "retriedAt": null,
+      "pdf": "preservation/originals/2026-12-27-bina-tendare-kenakatar-mullo-ke-debe/source-20261227.pdf",
+      "screenshot": "preservation/originals/2026-12-27-bina-tendare-kenakatar-mullo-ke-debe/source-20261227.png",
+      "captureType": "Browser print of the original Sangbad article, not a publisher-issued PDF.",
+      "title": "বিনা টেন্ডারে কেনাকাটার মূল্য কে দেবে?",
+      "publication": "সংবাদ",
+      "catalogIdentity": {
+        "title": "বিনা টেন্ডারে কেনাকাটার মূল্য কে দেবে?",
+        "author": "জিয়াউদ্দীন আহমেদ",
+        "publication": "সংবাদ",
+        "onlineDate": "2026-12-27",
+        "publishedDateLabel": "২৭ ডিসেম্বর ২০২৬",
+        "printedDate": null
+      },
+      "provenance": "preservation/originals/2026-12-27-bina-tendare-kenakatar-mullo-ke-debe/provenance-20261227.json",
+      "assets": [
+        {
+          "path": "preservation/originals/2026-12-27-bina-tendare-kenakatar-mullo-ke-debe/provenance-20261227.json",
+          "bytes": 2114,
+          "sha256": "ed4ace616577d5b57828d6ef83285d6fcd8807a8c9a7ae04e0d6e51980c62eba"
+        },
+        {
+          "path": "preservation/originals/2026-12-27-bina-tendare-kenakatar-mullo-ke-debe/publisher-original.jpg",
+          "bytes": 57022,
+          "sha256": "83a8d3b2bad12768c1745c51864542ede64783c3803bff8f948079347c30e2e2"
+        },
+        {
+          "path": "preservation/originals/2026-12-27-bina-tendare-kenakatar-mullo-ke-debe/source-20261227.pdf",
+          "bytes": 918300,
+          "sha256": "8de2bc20c9b069cf07015796a14c63a318ca80d06f97ca48212ef34bf2c424f8"
+        },
+        {
+          "path": "preservation/originals/2026-12-27-bina-tendare-kenakatar-mullo-ke-debe/source-20261227.png",
+          "bytes": 1313016,
+          "sha256": "9b9f39775765691ec0b94c4644df52b379cc839fdba179af5c7f58d7107a554f"
+        }
+      ]
+    },
     {
       "slug": "2024-08-17-ontorborti-shorkarer-ontohin-kaj",
       "url": "https://sangbad.net.bd/opinion/post-editorial/2024/123919/",

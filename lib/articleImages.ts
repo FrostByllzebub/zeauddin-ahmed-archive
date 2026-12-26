@@ -263,6 +263,10 @@ export const articleImages: Record<string, { width: number; height: number }> = 
     "width": 1600,
     "height": 900
   },
+  "/articles/2026-12-27-bina-tendare-kenakatar-mullo-ke-debe.webp": {
+    "width": 1020,
+    "height": 680
+  },
   "/articles/archive-editorial-default.svg": {
     "width": 1600,
     "height": 900

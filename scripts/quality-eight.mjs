@@ -21,7 +21,7 @@ const ledger=articles.map(row=>{const a=copyTen(row,true);
  assert.equal(related.length,3);
  return {slug:a.slug,paragraphs:ps.length,hash:digest([a.title,a.body]),changes:(decisions[a.slug]||[]).filter(e=>e.reason.startsWith('Phase 8')),review:pending[a.slug]?.length||0,warnings};
 });
-assert.equal(ledger.length,507);
+assert.equal(ledger.length,508);
 const report={scope:'Current reading copies. Automated text screening plus contextual review of flagged passages. No historical provenance decisions.',ledger};
 if(process.argv.includes('--write'))fs.writeFileSync('reports/phase8/ledger.json',JSON.stringify(report,null,2)+'\n');
 console.log(ledger.filter(a=>a.warnings.length).map(a=>[a.slug,a.warnings]).slice(0,10),ledger.length,ledger.filter(a=>a.warnings.length).length);

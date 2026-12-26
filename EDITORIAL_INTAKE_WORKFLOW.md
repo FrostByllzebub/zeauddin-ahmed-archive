@@ -4,6 +4,8 @@ This is the repeatable weekly workflow for adding Zeauddin Ahmed archive records
 
 ## Mandatory publication gate
 
+Archive maintainers · 2026-12-27. Check future dates against the Asia/Dhaka calendar day, including publications between local midnight and 06:00 when UTC still shows the previous date. Preserve capture timestamps as instants. Never infer a separate print date from a social announcement alone.
+
 Owner: archive maintainer. Added: 2026-10-12.
 
 After approving catalog changes, run `npm run prepare:publication`, review all generated diffs, and run the applicable build. Sites uses `npm run build`; GitHub Pages uses `npm run build:pages`. Both commands run rejection tests and validate the titles, canonical URLs and image dimensions of every rendered canonical page before deployment.
