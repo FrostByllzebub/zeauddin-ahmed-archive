@@ -25,3 +25,7 @@ Privacy review by archive maintainers — no new event types, cookies, identifie
 5. Delegate future changes to a named maintainer through repository and hosting permissions. Hand off the domain, incident notifications, backup location and recovery access privately. Preserve editorial decisions and seek author approval for meaning changes.
 
 Offline restoration verified 507 catalog rows and 2,918 files. Manifest SHA-256 61713d39a9002ce960cf19035dd46d9bcead32465a80926a2ccb94ac2c5734a6. Tar SHA-256 71b210468ad62554ad0f332315627d7e9fd71d16fc17f4bd4242e590df7de801.
+
+## Completed on 2026-12-26 UTC - production version 363
+
+Source 6e078d9 passed GitHub validation with 1,082 browser checks passed and two skipped. Private staging passed 13 checks before and after rollback to version 47 and restoration of the candidate. Production matched the tested build. All 25 production monitor checks passed. Live browser checks covered the biography, topic filters, export controls, article breadcrumbs, desktop and mobile layout and related article labels in both themes. See [release evidence](../reports/phase19/promotion.json). Provenance remains postponed and the three unavailable attachments remain flagged.
