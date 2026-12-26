@@ -6,7 +6,7 @@ test('reader preferences and bookmarks persist across reloads and archive filter
  await page.getByRole('button',{name:'সংরক্ষণ করুন',exact:true}).click();await expect(page.getByRole('button',{name:'সংরক্ষিত',exact:true})).toHaveAttribute('aria-pressed','true');
  await page.reload();await expect(page.locator('html')).toHaveAttribute('data-reader-theme','night');await expect.poll(()=>page.locator('html').evaluate(el=>el.style.getPropertyValue('--reader-size'))).toBe('22px');
  await page.goto('/archive?saved=1');await expect(page.locator('.archive-article-link')).toHaveCount(1);await expect(page.locator('.archive-article-link')).toHaveAttribute('href',article);
- await page.locator('.archive-article-link').click();await page.getByRole('button',{name:'সংরক্ষিত',exact:true}).click();await page.goto('/archive?saved=1');await expect(page.getByRole('status')).toContainText('০ লেখা');
+ await page.locator('.archive-article-link').click();await page.getByRole('button',{name:'সংরক্ষিত',exact:true}).click();await page.goto('/archive?saved=1');await expect(page.getByRole('status')).toHaveText('০টি লেখা পাওয়া গেছে');
 });
 test('skip link, reading progress, continue reading and back-to-top support keyboard use',async({page,browserName})=>{
  await page.goto(article);await expect(page.locator('.article-body')).toBeVisible();await expect(page.getByText('পড়ার ধরন',{exact:true})).toBeVisible();
