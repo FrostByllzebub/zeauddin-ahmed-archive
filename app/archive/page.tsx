@@ -248,8 +248,9 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
        <button type="button" className="archive-reset" onClick={resetFilters}>সব ফিল্টার মুছুন</button></div>}
       {view.failed&&<p>ছবি খোলা যায়নি। লেখার তালিকা থেকে পড়ুন।</p>}</div>{natural&&<button onClick={applyRequest}>প্রশ্ন অনুযায়ী খুঁজুন · {natural.q} {natural.paper} {natural.from} {natural.to}</button>}
       {lookup&&lookup!==query.trim()&&<p role="status">ফলাফল দেখানো হচ্ছে · {lookup}</p>}
-      <Suggestions q={query} empty={!filteredArticles.length&&!loadingSearch} choose={v=>{setIndexError(false);setQuery(v);searchInputRef.current?.focus();}}/>
+      {!query.trim()&&<Suggestions q={query} empty={!filteredArticles.length&&!loadingSearch} choose={v=>{setIndexError(false);setQuery(v);searchInputRef.current?.focus();}}/>}
       {query.trim()&&<aside className="hints-eight" aria-label="অনুসন্ধানের সহায়তা">
+      <Suggestions q={query} empty={!filteredArticles.length&&!loadingSearch} choose={v=>{setIndexError(false);setQuery(v);searchInputRef.current?.focus();}}/>
 
       <details><summary>ফলাফল কীভাবে সাজানো হয়?</summary><p>শিরোনাম, বিষয় ও লেখার ভেতরে শব্দের মিল অনুযায়ী ফল সাজানো হয়। হুবহু বাক্যাংশ খুঁজতে উদ্ধৃতি চিহ্ন ব্যবহার করুন।</p></details></aside>}
       {topic && <p className="topic-description">{topic} · এই বিষয়ের সব লেখা</p>}
