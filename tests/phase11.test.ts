@@ -72,7 +72,7 @@ for(const name of images)test('legacy cover retained '+name,()=>{
 test('unknown cover names do not redirect',()=>assert.equal(retiredSiteRedirect(new Request('https://example.org/articles/generated-covers/other.png')),undefined));
 test('title-only cover descriptions replaced',()=>{
  const alts=JSON.parse(fs.readFileSync('lib/cover-descriptions.json','utf8'));
- assert.equal(Object.keys(alts).length,132);
+ assert.equal(Object.keys(alts).length,133);
  for(const src of Object.keys(alts))assert.match(coverDescription(src,undefined,'fallback'),/[অ-হ]/);
 });
 for(const [q,expected] of [['দূর্নীতি','দুর্নীতি'],['ব্যাঙ্কের সংকট','ব্যাংকের সংকট'],['মুল্যস্ফীতি','মূল্যস্ফীতি']])test('archive spelling '+q,()=>assert.equal(parseLookup(q).text,expected));
