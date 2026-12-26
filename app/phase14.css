@@ -1,0 +1,94 @@
+/* Shared visual rules. Reader-selected type and spacing stay on the article body. */
+@media screen {
+ :root {
+  --paper:#f6f2eb;--surface:#fffdf9;--ink:#202327;--muted:#60666d;
+  --accent:#a9432d;--editorial-mark:#963e2c;--teal:#204b46;
+  --panel-radius:12px;--control-radius:8px;--pad14:clamp(12px,2vw,24px);
+  --title14:clamp(2rem,4vw,3rem);--section14:clamp(1.45rem,2.6vw,1.75rem);
+ }
+ html[data-reader-theme=sepia]{--paper:#efe4cc;--surface:#fff5dd;--ink:#35291e;--muted:#64543e;--accent:#90381f;--editorial-mark:#90381f;--teal:#224941}
+ html[data-reader-theme=night]{--teal:#a2d9ce;--editorial-mark:#ffb29b}
+ .site-shell .article-page .page-heading h1,
+ .site-shell :is(.page-heading,.policy-heading,.memories-hero,.reading-room,.stats-view,.memory-admin-page,.archive-heading) h1,
+ .site-shell .statistics-title,.site-shell.home-page .home-hero h1 {font-size:var(--title14);line-height:1.4}
+ .site-shell :is(.home-section-header,.home-topics,.home-starting,.home-library,.reading-room>section,.book-pages>section,.memory-collection,.memory-form-panel,.policy-section,.author-years,.related-reading,.stats-view,.memory-admin-page,.desk)>h2 {font-size:var(--section14)}
+ .site-shell #archive-results h2,.site-shell #archive-results h2 a {font-size:clamp(1.25rem,2vw,1.5rem)}
+ .site-shell :is(button,summary,.text-link,.button-accent),.assistant-launcher {transition:background-color .15s,border-color .15s,color .15s,box-shadow .15s}
+ .site-shell :is(button,select,summary){cursor:pointer}
+ .site-shell button:disabled{cursor:default}
+ .site-shell summary:focus-visible,.site-shell button:focus-visible{outline-offset:2px}
+ .site-shell .article-page .reading-actions {margin:16px 0;padding:8px;border:1px solid var(--line);border-radius:var(--panel-radius);background:var(--surface)}
+ .toolbar14 {display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+ .toolbar14>* {min-width:0;max-width:100%}
+ .toolbar14>.article-tools,.toolbar14>details {margin:0;padding:0;flex:1 1 auto;border:0;max-width:100%;width:auto}
+ .toolbar14>.article-tools button,.site-shell .toolbar14>details>summary {
+  display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;
+  text-align:center;line-height:1.4;font:500 1rem/1.4 var(--sans);width:100%;margin:0;
+  color:var(--ink);padding:8px;border:1px solid transparent;border-radius:var(--control-radius);list-style:none;background:transparent
+ }
+ .site-shell .toolbar14>details>summary::-webkit-details-marker{display:none}
+ .site-shell .toolbar14>details>summary::after{content:'';width:7px;height:7px;flex:none;border:solid var(--editorial-mark);border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+ .site-shell .toolbar14>details[open]>summary::after{transform:translateY(2px) rotate(225deg)}
+ .site-shell .toolbar14>.article-tools button,.site-shell .toolbar14>details>summary:hover,.site-shell .toolbar14>details[open]>summary{background:var(--tint);color:var(--editorial-mark)}
+ html[data-reader-theme=night] .site-shell .toolbar14 :is(.article-tools button,details[open]>summary,summary:hover){color:var(--ink);background:#41302d}
+ .toolbar14>details[open] {flex:1 0 100%;padding:8px;order:2;border-top:1px solid var(--line)}
+ .toolbar14>details[open]>div,.toolbar14 .reader-preferences>div{padding:12px 0 4px;line-height:1.7;border:none;max-width:100%;min-width:0}
+ .toolbar14 .room-controls>details {flex:1 0 100%;min-width:0}
+ .toolbar14 .room-controls>p{flex-basis:100%}
+ .toolbar14 label,.toolbar14 .simple-ten {max-width:100%;flex-wrap:wrap}
+ .toolbar14>span:empty,.toolbar14 .notice14:empty{display:none}
+ .toolbar14 .notice14:not(:empty),.toolbar14>span:not(:empty){order:3;flex-basis:100%;color:var(--teal);padding:8px 12px}
+ .site-shell .article-page .reading-context{margin:16px 0;color:var(--muted);font-size:1rem}
+ .site-shell .article-page .article-hero{margin-block:16px 32px}
+ .site-shell .end14,.site-shell .article-neighbors {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin:24px 0;padding:16px var(--pad14);background:var(--surface);border:1px solid var(--line);border-radius:var(--panel-radius)}
+ .end14 a{display:flex;align-items:center;min-height:44px;color:var(--editorial-mark);text-decoration:underline;text-underline-offset:.28em}
+ .site-shell .article-neighbors>div{flex:1 1 16rem;min-width:0}
+ .quiet .toolbar14,.quiet .end14{display:none}
+ .quiet .article-page .reading-actions{border:0;background:none;padding:0}
+ .exit14{position:fixed;right:12px;top:12px;z-index:90;border-radius:8px}
+ .quote-dock{max-height:65dvh;overflow:auto;overscroll-behavior:contain}
+ .site-shell .search-panel {padding:var(--pad14)}
+ .site-shell .search-panel .archive-toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:0;margin:0;border:0}
+ .site-shell .search-panel .archive-search-field{flex:2 1 18rem;min-width:0}
+ .archive-choices,.filter-fields,.active14{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}
+ .archive-choices{flex:1 1 17rem}
+ .archive-choices label,.filter-fields label{flex:1 1 8rem;min-width:0}
+ .site-shell .archive-choices select,.filter-fields select{width:100%;min-width:0;max-width:100%;padding:8px;background:var(--paper);color:var(--ink);font:inherit;border:1px solid var(--control-border,var(--muted))}
+ .archive-choices button,.active14 button,.hide14 {min-height:44px;border:1px solid var(--line);border-radius:8px;padding:6px 12px;max-width:100%;overflow-wrap:anywhere;background:var(--surface);color:var(--ink)}
+ .filters14>summary{display:flex;align-items:center;gap:8px;width:fit-content;min-height:44px;font-weight:600;color:var(--editorial-mark);margin-top:8px}
+ .filters14>summary::before{content:"";width:18px;height:15px;background:linear-gradient(currentColor,currentColor) top/100% 2px,linear-gradient(currentColor,currentColor) center/65% 2px,linear-gradient(currentColor,currentColor) bottom/30% 2px;background-repeat:no-repeat}
+ .filters14>summary::-webkit-details-marker{display:none}
+ .active14{padding-top:8px;border-top:1px solid var(--line)}
+ .active14 button,.archive-choices button[aria-pressed=true]{background:var(--tint);color:var(--editorial-mark)}
+ .active14 .archive-reset{background:transparent;text-decoration:underline;text-underline-offset:.2em;border-color:transparent}
+ .site-shell #archive-results .content-card{display:flow-root}
+ .thumb14{float:left;width:clamp(84px,15vw,144px);aspect-ratio:3/2;height:auto;object-fit:contain;background:var(--surface);border-radius:8px;margin:0 16px 8px 0}
+ .site-shell #archive-results .article-meta strong{color:var(--teal);font-size:.95rem}
+ .home-page .home-recent-item .home-article-excerpt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;line-height:1.7}
+ .home-page .home-recent-item:focus-within .home-article-excerpt{display:block}
+ .home-page .home-recent-grid{align-items:stretch}
+ .home-page .home-library {background:color-mix(in srgb,var(--surface) 94%,var(--teal));padding:var(--pad14)}
+ .home-page .home-starting img{aspect-ratio:3/2;border-radius:8px;object-fit:contain}
+ .home-page .home-starting article{padding:8px}
+ .home-page .home-topics{padding-block:var(--section-space)}
+ .site-shell .site-menu .open-helper14,.quick-nav .open-helper14{width:100%;min-height:46px;text-align:start;padding:8px 14px;color:var(--editorial-mark);background:var(--tint);border-radius:8px;cursor:pointer}
+ .assistant-launcher[hidden]{display:none!important}
+ .assistant-launcher.compact14:not(:focus-visible,:hover){width:48px;min-height:48px;padding:0;justify-content:center}
+ .assistant-launcher.compact14:not(:focus-visible,:hover) span{position:absolute;clip-path:inset(50%);white-space:nowrap}
+ .assistant-dialog .hide14{margin-bottom:10px;font-size:1rem;cursor:pointer}
+ body:has(.quote-dock,.site-menu[open]) .assistant-launcher{visibility:hidden}
+}
+@media screen and (max-width:760px){
+ .toolbar14{gap:4px}
+ .site-shell .toolbar14>details>summary,.site-shell .toolbar14>.article-tools button{padding:6px;font-size:1rem}
+ .archive-choices{width:100%}
+ .site-shell .search-panel .archive-toolbar .archive-search-field{flex-basis:100%}
+ .thumb14{margin-right:10px}
+ .site-shell .article-neighbors>div{text-align:start}
+ body:has(.quick-nav) .quote-dock{bottom:calc(66px + env(safe-area-inset-bottom))}
+}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto!important}
+ .site-shell *, .assistant-launcher{animation:none!important;transition:none!important}
+}
+@media print{.toolbar14,.end14,.exit14{display:none!important}}

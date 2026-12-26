@@ -21,7 +21,7 @@ test('compact reading controls expand without cutting off content',async({page})
  await page.setViewportSize({width:320,height:800});
  await page.goto(article);
  await expect(page.locator('.focus-switch')).toBeEnabled();
- const control=page.locator('.reading-actions>.room-controls>details').first();
+ const control=page.locator('.toolbar14>details').first();
  await control.locator(':scope > summary').click();
  await expect(control).toHaveAttribute('open','');
  await noOverflow(page);

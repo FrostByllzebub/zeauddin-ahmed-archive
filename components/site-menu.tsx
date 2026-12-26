@@ -1,13 +1,21 @@
+'use client';
+import {usePathname} from 'next/navigation';
 import Link from './safe-link';
 
 const reading=[['/explore','সংকলন'],['/explore#books','বই'],['/bibliography','লেখার তালিকা'],['/statistics','পরিসংখ্যান']];
 const about=[['/memories','স্মৃতির খাতা'],['/about','লেখক পরিচিতি'],['/policies','নীতি ও যোগাযোগ']];
 
 export function SiteMenu({mobile=false}:{mobile?:boolean}){
+ const path=usePathname();
  const links=mobile?[...reading,...about]:[...reading.slice(1),...about.slice(2)];
  return <details className="site-menu">
   <summary>{mobile?<NavIcon index={4}/>:null}আরও{!mobile&&<span aria-hidden="true">⌄</span>}</summary>
-  <div>{links.map(([url,title])=><Link key={url} href={url}>{title}</Link>)}</div>
+  <div>{links.map(([url,title])=><Link key={url} href={url}>{title}</Link>)}
+   {!path?.startsWith('/admin')&&<button type="button" className="open-helper14" onClick={e=>{
+    const parent=e.currentTarget.closest('details');if(parent)parent.open=false;
+    window.dispatchEvent(new Event('zea-open-helper'));
+   }}>লেখা সহায়ক খুলুন</button>}
+  </div>
  </details>;
 }
 

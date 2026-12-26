@@ -23,7 +23,7 @@ export default function Library(){
  return <><nav className="section-links" aria-label="পাঠাগারের বিভাগ"><a href="#bookmarks">সংরক্ষিত লেখা</a><a href="#recent">পড়ার ইতিহাস</a><a href="#favorites">প্রিয় বিষয়</a><a href="#personal">নোট ও ব্যাকআপ</a></nav>
  <Picks saved={saved} favorites={data.favorites}/>
  <section id="bookmarks"><h2>সংরক্ষিত লেখা · {saved.length.toLocaleString('bn')}</h2>
- <details><summary>তালিকা আমদানি ও রপ্তানি</summary><div className="room-controls"><button onClick={download}>তালিকা ডাউনলোড</button>
+ <details><summary>তালিকা নিন বা ফিরিয়ে আনুন</summary><div className="room-controls"><button onClick={download}>তালিকা ডাউনলোড</button>
  <label>তালিকা যোগ করুন <input type="file" accept=".json" onChange={async e=>{
  const file=e.target.files?.[0];e.target.value='';if(!file)return;
  try{if(file.size>64000)throw Error();const v=importBookmarks(await file.text(),new Set(titles.keys()),saved);

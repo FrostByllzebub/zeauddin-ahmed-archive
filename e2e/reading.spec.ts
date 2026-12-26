@@ -1,6 +1,6 @@
 import {test,expect,article,noOverflow} from './fixtures';
 test('reader preferences and bookmarks persist across reloads and archive filtering',async({page})=>{
- await page.goto(article);await page.getByText('পড়ার সেটিংস',{exact:true}).click();
+ await page.goto(article);await page.getByText('পড়ার ধরন',{exact:true}).click();
  await page.getByLabel('অক্ষরের আকার').selectOption('22');await page.getByRole('button',{name:'রাতের রং'}).click();
  await expect(page.locator('html')).toHaveAttribute('data-reader-theme','night');
  await page.getByRole('button',{name:'সংরক্ষণ করুন',exact:true}).click();await expect(page.getByRole('button',{name:'সংরক্ষিত',exact:true})).toHaveAttribute('aria-pressed','true');
@@ -9,7 +9,7 @@ test('reader preferences and bookmarks persist across reloads and archive filter
  await page.locator('.archive-article-link').click();await page.getByRole('button',{name:'সংরক্ষিত',exact:true}).click();await page.goto('/archive?saved=1');await expect(page.getByRole('status')).toContainText('০ লেখা');
 });
 test('skip link, reading progress, continue reading and back-to-top support keyboard use',async({page,browserName})=>{
- await page.goto(article);await expect(page.locator('.article-body')).toBeVisible();await expect(page.getByText('পড়ার সেটিংস',{exact:true})).toBeVisible();
+ await page.goto(article);await expect(page.locator('.article-body')).toBeVisible();await expect(page.getByText('পড়ার ধরন',{exact:true})).toBeVisible();
  const skip=page.getByRole('link',{name:'মূল লেখায় যান'});expect(await skip.evaluate(el=>(el as HTMLAnchorElement).tabIndex)).toBe(0);
  await page.bringToFront();
  // WebKit key traversal varies with host accessibility preferences; our Windows

@@ -55,7 +55,7 @@ export function Research({slug,citation}:{slug:string;citation:string}){
   const next=()=>{if(!chunks.length){speak(false);return;}const u=new SpeechSynthesisUtterance(chunks.shift());u.lang=voice.lang;u.voice=voice;u.rate=speed;u.onend=next;u.onerror=()=>speak(false);synth.speak(u);};
   next();
  }
- return <details id="listen-ten" className="research"><summary>শুনুন, অফলাইনে রাখুন ও তথ্যসূত্র নিন</summary><div className="room-controls">
+ return <details id="listen-ten" className="research"><summary>পড়ার অন্যান্য সুবিধা</summary><div className="room-controls">
  <label>পাঠের গতি <select disabled={speaking} value={speed} onChange={e=>rate(Number(e.target.value))}>{[0.75,1,1.25,1.5].map(n=><option key={n} value={n}>{n.toLocaleString('bn')}×</option>)}</select></label>
  {speaking&&<button onClick={()=>{if(paused)window.speechSynthesis.resume();else window.speechSynthesis.pause();pause(!paused);}}>{paused?'আবার শুনুন':'বিরতি'}</button>}<button onClick={listen}>{speaking?'থামুন':'শুনুন'}</button><button onClick={offline}>অফলাইনে রাখুন</button><a href={"/explore?compare="+slug+"#compare"}>অন্য লেখার সঙ্গে তুলনা</a><a href="/offline/read">অফলাইন পাঠাগার</a>
  <button onClick={()=>download(false)}>BibTeX</button><button onClick={()=>download(true)}>RIS</button></div><p role="status">{message}</p>

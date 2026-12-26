@@ -21,25 +21,25 @@ test('printed bio, published bibliography and quotes',async({page})=>{
 });
 test('filter multiple publications and reset',async({page})=>{
  await page.goto('/archive');await expect(page.locator('#archive-search')).toBeEnabled();
- await page.locator('.research-search summary').click();
+ await page.locator('.filters14 > summary').click();await page.locator('.research-search summary').click();
  const checks=page.locator('.research-search fieldset').first().locator('input');
  await checks.nth(0).check();await checks.nth(1).check();
  await expect.poll(()=>new URL(page.url()).searchParams.getAll('paper').length).toBe(2);
- await page.getByText('সব মুছুন',{exact:true}).click();
+ await page.getByText('সব ফিল্টার মুছুন',{exact:true}).click();
  await expect(checks.first()).not.toBeChecked();
 });
 test('multiple topic search persists in URL',async({page})=>{
  await page.goto('/archive');await expect(page.locator('#archive-search')).toBeEnabled();
- await page.locator('.research-search summary').click();
+ await page.locator('.filters14 > summary').click();await page.locator('.research-search summary').click();
  const checks=page.locator('.research-search fieldset').last().locator('input');
  await checks.nth(0).check();await checks.nth(1).check();
  await expect.poll(()=>new URL(page.url()).searchParams.getAll('subject').length).toBe(2);
- await page.reload();await page.locator('.research-search summary').click();await expect(checks.nth(1)).toBeChecked();await noOverflow(page);
+ await page.reload();await expect(page.locator('#archive-search')).toBeEnabled();await page.locator('.filters14 > summary').click();await page.locator('.research-search summary').click();await expect(checks.nth(1)).toBeChecked();await noOverflow(page);
 });
 test('save and remove a search locally',async({page})=>{
  await page.goto('/archive?q=bank');await expect(page.locator('#archive-search')).toBeEnabled();
- await page.locator('.research-search summary').click();await page.getByText('এই খোঁজ রাখুন',{exact:true}).click();
- await page.reload();await page.locator('.research-search summary').click();
+ await page.locator('.filters14 > summary').click();await page.locator('.research-search summary').click();await page.getByText('এই খোঁজ রাখুন',{exact:true}).click();
+ await page.reload();await expect(page.locator('#archive-search')).toBeEnabled();await page.locator('.filters14 > summary').click();await page.locator('.research-search summary').click();
  await expect(page.locator('.research-search a')).toHaveCount(1);await page.locator('.research-search p button').click();
  await expect(page.locator('.research-search a')).toHaveCount(0);
 });
@@ -50,8 +50,8 @@ test('natural date request',async({page})=>{
  await expect(page.locator('input[type=date]').last()).toHaveValue('2024-12-31');
 });
 test('in-article search marks relevant paragraphs',async({page})=>{
- await page.goto(article);await expect(page.getByText('নিরিবিলি পাঠ',{exact:true})).toBeEnabled();
- await page.locator('.within summary').click();
+ await page.goto(article);await expect(page.getByText('শুধু লেখা পড়ুন',{exact:true})).toBeEnabled();
+ await page.locator('.more14 > summary').click();await page.locator('.within summary').click();
  const sample=(await page.locator('.article-body p[id]').first().innerText()).split(' ').slice(0,3).join(' ');
  await page.locator('.within input').fill(sample);await expect(page.locator('.within-match').first()).toBeVisible();
  await page.locator('.within input').fill('');await expect(page.locator('.within-match')).toHaveCount(0);

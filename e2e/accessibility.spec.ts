@@ -7,7 +7,7 @@ for(const route of ['/','/archive','/explore','/library','/guide/economics','/bi
  const results=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();expect(results.violations).toEqual([]);
 });
 test('night reader controls retain accessible contrast and labels',async({page})=>{
- await page.goto(article);await page.getByText('পড়ার সেটিংস',{exact:true}).click();await page.getByRole('button',{name:'রাতের রং'}).click();
+ await page.goto(article);await page.getByText('পড়ার ধরন',{exact:true}).click();await page.getByRole('button',{name:'রাতের রং'}).click();
  await expect(page.locator('html')).toHaveAttribute('data-reader-theme','night');
  const ink='rgb(244, 238, 227)';
  await expect.poll(()=>page.locator('body').evaluate(el=>getComputedStyle(el).color)).toBe(ink);

@@ -5,7 +5,7 @@ for(const width of [320,390,768,1024])for(const route of ['/library',article,'/o
   await page.setViewportSize({width,height:800});await page.goto(route);
   await expect(page.locator('h1').first()).toBeVisible();
   if(route==='/library')await page.locator('.portable summary').first().click();
-  if(route===article)await expect(page.locator('.focus-switch')).toBeVisible();
+  if(route===article){await page.locator('.reader-preferences > summary').click();await expect(page.locator('.focus-switch')).toBeVisible();}
   if(route==='/offline/read')await expect(page.locator('#refresh')).toBeVisible();
   await page.addStyleTag({content:'html{font-size:200% !important}'});await noOverflow(page);
  });
@@ -24,7 +24,7 @@ test('more closes from keyboard',async({page})=>{
  await more.press('Escape');await expect(more).toBeFocused();await noOverflow(page);
 });
 test('quiet reading reverses',async({page})=>{
- await page.goto(article);const toggle=page.locator('.focus-switch');await toggle.click();
+ await page.goto(article);const toggle=page.locator('.focus-switch');await page.locator('.reader-preferences > summary').click();await toggle.click();
  await expect(page.locator('.site-header')).toBeHidden();await expect(page.locator('.article-body')).toBeVisible();
  await page.keyboard.press('Escape');await expect(page.locator('.site-header')).toBeVisible();
 });

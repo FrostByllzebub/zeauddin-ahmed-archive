@@ -3,6 +3,8 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { articles } from '../lib/articles';
+import {editorialCovers} from '../lib/editorialCovers';
+import legacy from '../lib/legacy-cover-names.json' with {type:'json'};
 import aliases from '../lib/legacyImageRedirects.json' with { type: 'json' };
 
 // Retain original media in source; deploy the WebP already used by the catalog.
@@ -54,5 +56,11 @@ export function prepareDeploymentAssets(root = process.cwd(), redirects: Record<
 }
 
 if (process.argv[1]?.replaceAll('\\', '/').endsWith('/prepare-deployment-assets.ts')) {
+  const art=Object.fromEntries(articles.map(a=>{
+    const src=editorialCovers[a.slug]?.src||a.heroImage;
+    const deployed=legacy.includes(path.basename(src))&&src.includes('/generated-covers/')?src.replace(/\.png$/,'.webp'):src;
+    return [a.slug,deployed];
+  }));
+  fs.writeFileSync('dist/client/archive-art.json',JSON.stringify(art));
   console.log('Deployment media:', JSON.stringify(prepareDeploymentAssets()));
 }

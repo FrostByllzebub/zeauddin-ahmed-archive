@@ -10,7 +10,7 @@ export function SearchTools({papers,topics,picked,tags,update,tag,active}:{paper
  function options(title:string,values:readonly string[],selected:string[],apply:(s:string[])=>void){
  return <fieldset><legend>{title}</legend>{values.map(v=><label key={v}><input type="checkbox" checked={selected.includes(v)} onChange={e=>apply(e.target.checked?[...selected,v]:selected.filter(x=>x!==v))}/>{v}</label>)}</fieldset>;
  }
- return <details className="research-search"><summary>আরও বাছাই ও সংরক্ষিত খোঁজ ({saved.length.toLocaleString('bn')})</summary>
+ return <details className="research-search"><summary>বিস্তারিত অনুসন্ধান ও সংরক্ষিত খোঁজ ({saved.length.toLocaleString('bn')})</summary>
  <p>একাধিক পত্রিকা বাছলে যেকোনো একটির লেখা দেখতে পাবেন। বিষয়ও বাছলে শুধু সেই বিষয়গুলোর লেখা দেখাবে।</p>
  <div className="ed-diff">{options('পত্রিকা',papers,picked,update)}{options('বিষয়সমূহ',topics,tags,tag)}</div>
  <button disabled={!active||saved.length>=20} onClick={()=>persist([...new Set([location.pathname+location.search,...saved])])}>এই খোঁজ রাখুন</button>

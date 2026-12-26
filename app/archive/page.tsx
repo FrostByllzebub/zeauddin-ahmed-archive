@@ -1,5 +1,6 @@
 "use client";
-
+import {useArchiveView} from '../../components/archive-view';
+import NativeImage from '../../components/native-image';
 import SeriesResults from '../../components/series-results';
 import {engage,popularTerms} from '../../lib/engage';
 import { useHydrated } from "../../hooks/use-hydrated";
@@ -130,7 +131,7 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
 
   const publications = [...new Set(publicationOptions.map((article) => article.publication).filter(Boolean))].sort((a, b) => a.localeCompare(b, "bn-BD"));
   const years = [...new Set(publicationOptions.map((article) => article.publishedAt.slice(0, 4)).filter(Boolean))].sort().reverse();
-  const filteredArticles = useMemo(() => {
+  const matched = useMemo(() => {
     const queryActive = Boolean(query.trim());
     if (queryActive && !resultsReady) return [];
     return filterSearchRecords(queryActive ? searchRecords : archiveMetadata.map((article) => ({ ...article, excerpt: "" })),
@@ -152,7 +153,8 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
           : scoreArchiveRecord(b.record, query) - scoreArchiveRecord(a.record, query) || a.index - b.index
         : a.index - b.index);
   }, [activeFilter, resultsReady, query, searchRecords, savedOnly, savedSlugs, topic,from,to,picked,tags]);
-
+  const view=useArchiveView(urlReady,!query.trim()||resultsReady,matched.length,visibleCount,setVisibleCount);
+  const filteredArticles=useMemo(()=>view.order==='match'?matched:[...matched].sort((a,b)=>(view.order==='old'?1:-1)*a.article.publishedAt.localeCompare(b.article.publishedAt)),[matched,view.order]);
   useEffect(()=>{
     if(!query.trim()||!resultsReady||indexError||filteredArticles.length)return;
     const timer=setTimeout(()=>engage('empty'),1800);return()=>clearTimeout(timer);
@@ -163,7 +165,7 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
     const timer=setTimeout(()=>engage(filteredArticles.length?'search':'zero',String(popularTerms.indexOf(key))),1800);
     return()=>clearTimeout(timer);
   },[query,resultsReady,indexError,filteredArticles.length]);
-  const filterKey = JSON.stringify([query, activeFilter, topic, savedOnly,from,to,picked,tags]);
+  const filterKey = JSON.stringify([view.order,query, activeFilter, topic, savedOnly,from,to,picked,tags]);
   const [previousFilter, setPreviousFilter] = useState(filterKey);
   if (previousFilter !== filterKey) {
     setPreviousFilter(filterKey);
@@ -192,6 +194,7 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
   };
 
   const resetFilters = () => {
+    view.sort('match');
     if (searchInputRef.current) searchInputRef.current.value = "";
     setIndexError(false);
     setQuery("");
@@ -214,26 +217,44 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
           <input ref={searchInputRef} id="archive-search" disabled={!urlReady} type="search" inputMode="search" aria-label="শিরোনাম বা বিষয় দিয়ে খুঁজুন" placeholder="শিরোনাম বা বিষয় দিয়ে খুঁজুন…" value={query} onChange={(event) => { setIndexError(false); setQuery(event.target.value); }} onKeyDown={(event) => { if(event.key==="Enter"&&natural&&!event.nativeEvent.isComposing){event.preventDefault();applyRequest();} if (event.key === "Escape" && query) { event.preventDefault(); clearQuery(); } }} />
           {query && <button type="button" className="archive-search-clear" aria-label="খোঁজার শব্দ মুছুন" onClick={clearQuery}><span aria-hidden="true">×</span></button>}
         </div>
+        <div className="archive-choices">
+        <label><span className="sr-only">সাজান</span><select value={view.order} onChange={e=>view.sort(e.target.value as typeof view.order)}><option value="match">{query.trim()?'সেরা মিল':'প্রকাশের ক্রম'}</option><option value="new">নতুন থেকে পুরোনো</option><option value="old">পুরোনো থেকে নতুন</option></select></label>
+        <button type="button" aria-pressed={view.illustrated} onClick={view.toggle}>ছবিসহ তালিকা</button></div>
+        </div>
+        <details className="filters14"><summary>ফিল্টার</summary><div className="filter-fields">
         <label className="filter-control"><span className="sr-only">প্রকাশনা</span><select disabled={!urlReady} aria-label="প্রকাশনা" value={activeFilter.publication} onChange={(event) => {pick([]);setActiveFilter((current) => ({ ...current, publication: event.target.value }));}}><option value={allPublicationsLabel}>{allPublicationsLabel}</option>{publications.map((publication) => <option key={publication} value={publication}>{publication}</option>)}</select></label>
         <label className="filter-control"><span className="sr-only">বছর</span><select disabled={!urlReady} aria-label="বছর" value={activeFilter.year} onChange={(event) => setActiveFilter((current) => ({ ...current, year: event.target.value }))}><option value={allYearsLabel}>{allYearsLabel}</option>{years.map((year) => <option key={year} value={year}>{displayYear(year)}</option>)}</select></label>
         <label className="filter-control"><span className="sr-only">বিষয়</span><select aria-label="বিষয়" disabled={!urlReady} value={topic} onChange={e=>{tag([]);setTopic(e.target.value);}}><option value="">সব বিষয়</option>{topicNames.map(t=><option key={t} value={t}>{t}</option>)}</select></label>
-        {hasFilters && <button type="button" className="archive-reset" onClick={resetFilters}>সব মুছুন</button>}
+
       </div>
       <div className="search-options"><details className="research" open={!!from||!!to||undefined}><summary>তারিখ ও খোঁজার কৌশল</summary><a href="/explore?compare=#compare">একাধিক বছর ও সংকলনে খুঁজুন</a>
       <div className="room-controls"><label>শুরু <input type="date" value={from} onChange={e=>setFrom(e.target.value)}/></label><label>শেষ <input type="date" value={to} onChange={e=>setTo(e.target.value)}/></label></div>
       {from&&to&&from>to&&<p role="alert">শেষের তারিখটি শুরুর আগে।</p>}
       <p>পাশাপাশি দুটি শব্দ খুঁজতে উদ্ধৃতি চিহ্ন দিন, যেমন “বাংলাদেশ ব্যাংক”। ঋণ শব্দটি বাদ দিতে লিখুন ব্যাংক -ঋণ। ইংরেজি হরফেও লিখতে পারেন, যেমন khelapi rin।</p></details>
       {ready&&<SearchTools papers={publications} topics={topicNames} active={hasFilters} picked={picked} tags={tags} update={v=>{pick(v);setActiveFilter(a=>({...a,publication:allPublicationsLabel}));}} tag={v=>{tag(v);setTopic('');}}/>}
-      </div></div>{natural&&<button onClick={applyRequest}>প্রশ্ন অনুযায়ী খুঁজুন · {natural.q} {natural.paper} {natural.from} {natural.to}</button>}
+      </div>
+      <label className="saved-filter"><input type="checkbox" checked={savedOnly} onChange={e=>setSavedOnly(e.target.checked)} /> শুধু সংরক্ষিত লেখা</label></details>
+      {hasFilters&&<div className="active14">
+       {query.trim()&&<button onClick={clearQuery}>{query} ×</button>}
+       {topic&&<button onClick={()=>setTopic('')}>{topic} ×</button>}
+       {activeFilter.publication!==allPublicationsLabel&&<button onClick={()=>setActiveFilter({...activeFilter,publication:allPublicationsLabel})}>{activeFilter.publication} ×</button>}
+       {activeFilter.year!==allYearsLabel&&<button onClick={()=>setActiveFilter({...activeFilter,year:allYearsLabel})}>{activeFilter.year} ×</button>}
+       {from&&<button onClick={()=>setFrom('')}>শুরু {from} ×</button>}
+       {to&&<button onClick={()=>setTo('')}>শেষ {to} ×</button>}
+       {picked.map(t=><button key={t} onClick={()=>pick(picked.filter(p=>p!==t))}>{t} ×</button>)}
+       {tags.map(t=><button key={t} onClick={()=>tag(tags.filter(p=>p!==t))}>{t} ×</button>)}
+       {savedOnly&&<button onClick={()=>setSavedOnly(false)}>সংরক্ষিত ×</button>}
+       <button type="button" className="archive-reset" onClick={resetFilters}>সব ফিল্টার মুছুন</button></div>}
+      {view.failed&&<p>ছবি খোলা যায়নি। লেখার তালিকা থেকে পড়ুন।</p>}</div>{natural&&<button onClick={applyRequest}>প্রশ্ন অনুযায়ী খুঁজুন · {natural.q} {natural.paper} {natural.from} {natural.to}</button>}
       {lookup&&lookup!==query.trim()&&<p role="status">ফলাফল দেখানো হচ্ছে · {lookup}</p>}
       {query.trim()&&<aside className="hints-eight" aria-label="অনুসন্ধানের সহায়তা">
       {hints(query).length>0&&<div>আরও খুঁজুন {hints(query).map(v=><button type="button" key={v} onClick={()=>{setIndexError(false);setQuery(v);searchInputRef.current?.focus();}}>{v}</button>)}</div>}
       <details><summary>ফলাফল কীভাবে সাজানো হয়?</summary><p>শিরোনাম, বিষয় ও লেখার ভেতরে শব্দের মিল অনুযায়ী ফল সাজানো হয়। হুবহু বাক্যাংশ খুঁজতে উদ্ধৃতি চিহ্ন ব্যবহার করুন।</p></details></aside>}
       {topic && <p className="topic-description">{topic} · এই বিষয়ের সব লেখা</p>}
-      <label className="saved-filter"><input type="checkbox" checked={savedOnly} onChange={e=>setSavedOnly(e.target.checked)} /> শুধু সংরক্ষিত লেখা</label>
+
       <div className="sr-only" role="status" aria-live="polite">{loadingSearch ? "লেখাগুলো খোঁজা হচ্ছে" : resultLabel}</div>
       {!loadingSearch&&!indexError&&queryActive&&<SeriesResults slugs={filteredArticles.map(a=>a.article.slug)} query={query}/>}
-      {indexError ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">!</div><div><p className="eyebrow">সাময়িক সমস্যা</p><h2>এখন খোঁজা যাচ্ছে না</h2><p>পাতাটি আবার খুলে চেষ্টা করুন।</p></div></div> : filteredArticles.length === 0 ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">০</div><div><p className="eyebrow">{loadingSearch ? "খোঁজা হচ্ছে" : "ফলাফল নেই"}</p><h2>{loadingSearch ? "লেখাগুলোতে শব্দটি খোঁজা হচ্ছে" : "এই খোঁজের সঙ্গে কোনো লেখা মেলেনি"}</h2><p>{loadingSearch ? "এক মুহূর্ত অপেক্ষা করুন।" : "ফিল্টার সরিয়ে দেখুন বা ব্যাংক, নির্বাচন, মুক্তিযুদ্ধ লিখে খুঁজুন।"}</p></div></div> : <div className="archive-results" id="archive-results" aria-busy={loadingSearch}>{filteredArticles.slice(0,visibleCount).map(({ article, record }) => <article className="content-card" key={article.slug}><h2><Link className="archive-article-link" href={`/articles/${article.slug}`}>{queryActive ? highlight(record.title, lookup) : article.title}</Link></h2>{queryActive && (excerpts[article.slug] || record.excerpt) && <p className="search-excerpt">{highlight(excerpts[article.slug] || record.excerpt, lookup)}</p>}<div className="article-meta">{article.publication} · <time dateTime={exactPublicationDate(article)}>{article.publishedDateLabel}</time>{editions(article).slice(1).map(e=><span key={e.publication+e.publishedAt}> · {e.publication} ({e.publishedDateLabel})</span>)}</div></article>)}</div>}
+      {indexError ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">!</div><div><p className="eyebrow">সাময়িক সমস্যা</p><h2>এখন খোঁজা যাচ্ছে না</h2><p>পাতাটি আবার খুলে চেষ্টা করুন।</p></div></div> : filteredArticles.length === 0 ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">০</div><div><p className="eyebrow">{loadingSearch ? "খোঁজা হচ্ছে" : "ফলাফল নেই"}</p><h2>{loadingSearch ? "লেখাগুলোতে শব্দটি খোঁজা হচ্ছে" : "এই খোঁজের সঙ্গে কোনো লেখা মেলেনি"}</h2><p>{loadingSearch ? "এক মুহূর্ত অপেক্ষা করুন।" : "ফিল্টার সরিয়ে দেখুন বা ব্যাংক, নির্বাচন, মুক্তিযুদ্ধ লিখে খুঁজুন।"}</p></div></div> : <div className="archive-results" id="archive-results" aria-busy={loadingSearch}>{filteredArticles.slice(0,visibleCount).map(({ article, record }) => <article className="content-card" key={article.slug}>{view.illustrated&&view.covers[article.slug]&&<NativeImage className="thumb14" loading="lazy" width={144} height={96} src={view.covers[article.slug]} alt=""/>}<h2><Link className="archive-article-link" onClick={e=>view.remember(e.currentTarget.pathname)} href={`/articles/${article.slug}`}>{queryActive ? highlight(record.title, lookup) : article.title}</Link></h2>{queryActive && (excerpts[article.slug] || record.excerpt) && <p className="search-excerpt">{highlight(excerpts[article.slug] || record.excerpt, lookup)}</p>}<div className="article-meta">{view.seen.has(article.slug)&&<strong>পড়া হয়েছে · </strong>}{article.publication} · <time dateTime={exactPublicationDate(article)}>{article.publishedDateLabel}</time>{editions(article).slice(1).map(e=><span key={e.publication+e.publishedAt}> · {e.publication} ({e.publishedDateLabel})</span>)}</div></article>)}</div>}
       {filteredArticles.length>visibleCount && <button className="archive-reset" type="button" aria-controls="archive-results" disabled={!urlReady} onClick={()=>{nextResultFocus.current=visibleCount;setVisibleCount(n=>n+16);}}>{queryActive?"আরও ফলাফল দেখুন":"আরও লেখা দেখুন"}</button>}
       <details className="archive-date-note"><summary>প্রকাশের তারিখ সম্পর্কে</summary><PublicationDateNotice /></details>
     </section>

@@ -5,25 +5,25 @@ test('collections, statistics and personal library work at reading widths',async
  await page.locator('.reading-list a').first().click();
  await page.getByRole('button',{name:'সংরক্ষণ করুন',exact:true}).click();
  await expect(page.getByRole('button',{name:'সংরক্ষিত',exact:true})).toHaveAttribute('aria-pressed','true');
- await page.getByRole('link',{name:'আমার পাঠাগার'}).click();
+ await page.locator('.more14 > summary').click();await page.getByRole('link',{name:'আমার পাঠাগার'}).click();
  await expect(page.locator('.shelf-row')).toHaveCount(1);await noOverflow(page);
  await page.getByPlaceholder('সংগ্রহের নাম').fill('পছন্দ');await page.getByPlaceholder('সংগ্রহের নাম').blur();
  await page.reload();await expect(page.getByPlaceholder('সংগ্রহের নাম')).toHaveValue('পছন্দ');
 });
 test('combined reading and paragraph evidence',async({page})=>{
  await page.goto('/articles/2019-09-08-asam-kamrup-kamakhya-1');
- await page.getByText('সব পর্ব একসঙ্গে পড়ুন').click();await expect(page.locator('.combined section')).toHaveCount(2);
+ await page.locator('.more14 > summary').click();await page.getByText('সব পর্ব একসঙ্গে পড়ুন').click();await expect(page.locator('.combined section')).toHaveCount(2);
  await page.getByText('এক পর্বে ফিরুন').click();await expect(page.locator('.article-body')).toBeVisible();
  await page.locator('.assistant-launcher').click();await page.getByText('এই লেখার মূল বক্তব্য',{exact:true}).click();
  await expect(page.locator('.assistant-sources a[href*="#p-"]').first()).toBeVisible();
 });
 test('reading settings, selection tools and print-friendly quiet mode',async({page})=>{
  await page.goto('/articles/2022-01-04-bijoyer-50-bochor');
- await page.getByText('পড়ার সেটিংস',{exact:true}).click();
+ await page.getByText('পড়ার ধরন',{exact:true}).click();
  await page.getByRole('button',{name:'সেপিয়া'}).click();
  await expect(page.locator('html')).toHaveAttribute('data-reader-theme','sepia');
  await page.getByLabel('লাইনের ফাঁক').selectOption('2.1');
- await page.getByRole('button',{name:'নিরিবিলি পাঠ'}).click();
+ await page.getByRole('button',{name:'শুধু লেখা পড়ুন'}).click();
  await expect(page.locator('.article-hero')).toBeHidden();
  await page.getByRole('button',{name:'স্বাভাবিক পাঠ'}).click();
  await page.locator('.article-body p[id]').first().evaluate(p=>{

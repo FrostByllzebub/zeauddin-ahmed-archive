@@ -30,7 +30,7 @@ export function Notebook({slug,quote,anchor,close,children}:{children:React.Reac
   try{localStorage.setItem(key,JSON.stringify(next));resolve([]);set(next);say('এই ব্রাউজারে রাখা হয়েছে।');write('');close();}
   catch{say('সংরক্ষণ করা যায়নি।');}
  }
- return <><details className="local-memos"><summary>আমার নোট ({items.length.toLocaleString('bn')})</summary>
+ return <><details name="tools14" className="local-memos"><summary>আমার নোট ({items.length.toLocaleString('bn')})</summary>
  <p>লেখার অংশ নির্বাচন করে দাগ দিন। নোট শুধু এই ব্রাউজারে থাকে।</p>
  {items.map((n,i)=><div key={i}>{targets[i]?<a href={'#'+targets[i]}>{n.quote}</a>:<span>{n.quote} <small>বর্তমান পাঠে উদ্ধৃতিটির অবস্থান নিশ্চিত করা যায়নি।</small></span>}<p>{n.memo}</p><button onClick={()=>store(items.filter((_,j)=>j!==i))}>মুছুন</button></div>)}</details>
  {quote&&<aside className="quote-dock">{children}<div className="memo-editor"><label>ব্যক্তিগত নোট (ঐচ্ছিক)<input maxLength={800} value={memo} onChange={e=>write(e.target.value)}/></label>
@@ -68,7 +68,7 @@ export function ReadingPath({slug,entities}:{slug:string;entities:string[]}){
  return <><details className="paths-twelve"><summary>এই প্রসঙ্গে আরও পড়ুন</summary>
  {path('একই বিষয়ে আরও লেখা',same)}{path('তখন ও এখন',then)}{path('হয়তো পড়েননি',missed)}
  <p>সময়ের সঙ্গে লেখকের ভাবনা অনুসরণ করতে নিচে প্রসঙ্গ বেছে তারিখের ক্রমে পড়ুন।</p></details>
- <details className="reading-path"><summary>প্রসঙ্গের ধারাবাহিকতা</summary>
+ <details className="reading-path"><summary>একই বিষয়ে আরও লেখা</summary>
  {!!entities.length&&<p>লেখায় উল্লিখিত ব্যক্তি ও প্রতিষ্ঠান · {entities.map(name=><a key={name} href={'/archive?q='+encodeURIComponent(name)}>{name} ↗ </a>)}</p>}
  <label>একই প্রসঙ্গ বেছে নিন <select value={filter} onChange={e=>{choose(e.target.value);compare('');display([]);}}><option value="">সব প্রসঙ্গ</option>
  {tags.filter(t=>related.some(a=>subjects[a.slug].keywords.includes(t))).map(t=><option key={t}>{t}</option>)}</select></label>

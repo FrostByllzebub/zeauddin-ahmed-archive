@@ -1,4 +1,6 @@
 'use client';
+import {Easy} from './easy-ten';
+import ArticleReadingTools from './article-reading-tools';
 import {InText} from './reading-research';
 import {Notebook} from './reading-path';
 import {Research} from './research';
@@ -70,22 +72,25 @@ export default function ReadingActions({title,citation,slug}:{title:string;citat
   catch{note('সব পর্ব খোলা যায়নি। আবার চেষ্টা করুন।');}finally{pending(false);}
  }
  return <div className="reading-actions">
- <div className="room-controls"><button className="focus-switch" disabled={!ready} aria-pressed={focus} onClick={()=>setFocus(!focus)}>{focus?'স্বাভাবিক পাঠ':'নিরিবিলি পাঠ'}</button>
- <a href="/library">আমার পাঠাগার</a>
- {series.some(g=>g.includes(slug))&&<button disabled={!ready||busy} aria-expanded={!!parts.length} onClick={together}>{parts.length?'এক পর্বে ফিরুন':'সব পর্ব একসঙ্গে পড়ুন'}</button>}
- <InText/><Research slug={slug} citation={citation}/><details><summary>উদ্ধৃতি ও শেয়ার</summary>
+ <div className="toolbar14" onKeyDown={e=>{if(e.key==="Escape"){const d=e.currentTarget.querySelector<HTMLDetailsElement>(":scope > details[open]");if(d){d.open=false;d.querySelector("summary")?.focus();}}}} role="group" aria-label="লেখা পড়ার সুবিধা">
+ <ArticleReadingTools title={title} modes={<><Easy/><button type="button" className="focus-switch" disabled={!ready} aria-pressed={focus} onClick={()=>setFocus(!focus)}>শুধু লেখা পড়ুন</button></>}
+ sharing={<><button onClick={()=>copy(url)}>লিংক কপি করুন</button>
  <p>{citation}</p><div className="room-controls"><button onClick={()=>copy(citation+' '+url)}>তথ্যসূত্র কপি</button>
  <a href={'https://wa.me/?text='+encodeURIComponent(title+' '+url)} target="_blank" rel="noopener noreferrer">WhatsApp</a>
  <a href={'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url)} target="_blank" rel="noopener noreferrer">Facebook</a></div>
  <p>একটি অনুচ্ছেদ থেকে কিছু কথা বেছে নিন। তখন উদ্ধৃতি কপি, নোট লেখা ও কার্ড তৈরির সুযোগ পাবেন।</p>
- </details></div>
+</>}
+ more={<><a href="/library">আমার পাঠাগার</a>
+  {series.some(g=>g.includes(slug))&&<button disabled={!ready||busy} aria-expanded={!!parts.length} onClick={together}>{parts.length?'এক পর্বে ফিরুন':'সব পর্ব একসঙ্গে পড়ুন'}</button>}
+ <InText/><Research slug={slug} citation={citation}/></>}/>
  <Notebook key={slug} slug={slug} quote={quote} anchor={anchor} close={()=>setQuote('')}><div className="room-controls">
  <button onClick={()=>copy('“'+quote+'” — '+citation+' '+url+anchor)}>উদ্ধৃতি কপি</button>
  <button onClick={()=>copy(url+anchor+':~:text='+encodeURIComponent(quote).replaceAll('-','%2D'))}>উদ্ধৃতির লিংক</button>
  <button onClick={()=>copy(url+anchor)}>অনুচ্ছেদের লিংক</button>
  <label><input type="checkbox" checked={qr} onChange={e=>include(e.target.checked)}/> কার্ডে কিউআর কোড দিন</label>
  <button onClick={()=>void card()}>কার্ড ডাউনলোড</button><button onClick={()=>void card(true)}>কার্ড শেয়ার করুন</button><button onClick={()=>setQuote('')}>বন্ধ</button>
- </div></Notebook>
+ </div></Notebook></div>
+ {focus&&<button className="exit14" onClick={()=>setFocus(false)}>স্বাভাবিক পাঠ</button>}
  <div aria-live="polite">{msg}</div>
  {parts.length>0&&<div className="combined">{parts.map(part=><section key={part.slug}><h2><a href={'/articles/'+part.slug}>{part.title}</a></h2>{part.paragraphs.map((p,i)=><p key={i}>{p}</p>)}</section>)}</div>}
  </div>;

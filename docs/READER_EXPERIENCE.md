@@ -76,3 +76,12 @@ The build also produces output/desk/covers.json. Review original files outside 3
 Use the home section links to jump to the latest column, recent articles, library, subjects or editorial picks. The desktop আরও menu includes books, bibliography, statistics and policies. On small screens use the five destinations along the bottom. আরও also contains the collection, author and memory links there. Escape closes the panel and returns focus to its trigger. Clicking outside or moving focus away dismisses it. The book shortcut opens /explore#books.
 
 Maintain both menus in components/site-menu.tsx. Shared rules in app/navigation.css are scoped to screen layouts. Check narrow screens, enlarged text, keyboard use, night and quiet modes, and print when changing navigation. The independent offline reader uses public/offline/reader.css and cache v5.
+
+## Phase 14 · Reading and archive controls
+
+The archive maintainer owns the shared screen rules in app/phase14.css. Use the title, section, surface, text and accent variables in all three themes. Respect reader type settings, reduced motion and print styles.
+
+- Keep save, reading settings, sharing, more actions and notes together. Use পড়ার ধরন for type, spacing, easy reading and quiet mode. আরও includes listening, in-article search, series, copying, printing and library tools. Escape closes open controls. The article ending provides shortcuts back to results and to sharing.
+- Archive filters can be removed individually. The illustrated list is optional. Its local preference persists across visits. Only fetch archive-art.json for that view. Test cover decoding after packaging. The return link uses a matching archive URL, result count, order and article in session storage for up to an hour. Clearing storage resets this convenience.
+- The assistant can be hidden for the session and reopened from আরও. Check that navigation and quote controls remain usable.
+- Run e2e/phase14.spec.ts alongside the existing reader, accessibility, navigation and search journeys. Check small widths at 200% text, plus day, night and sepia settings.

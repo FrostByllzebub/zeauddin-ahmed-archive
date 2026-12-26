@@ -53,16 +53,35 @@ export default function ArchiveAssistant(){
    else if(last?.follow&&/^(এ বিষয়ে|এই বিষয়ে|আরও|আরো|অন্য বছর|আগের বছর)/.test(question.trim()))void ask(last.follow+' নিয়ে সাল অনুযায়ী লেখাগুলো দেখান');
    else void ask(question);
   }
+  const [muted,mute]=useState(false);
+  useEffect(()=>{
+   function restore(){try{mute(sessionStorage.getItem('zea-hide-helper')==='1');}catch{}}
+   function reopen(){try{sessionStorage.removeItem('zea-hide-helper');}catch{}mute(false);setOpen(true);}
+   const timer=setTimeout(restore,0);
+   let last=window.scrollY;
+   function scroll(){
+    if(Math.abs(window.scrollY-last)<15&&window.scrollY>40)return;
+    launcher.current?.classList.toggle('compact14',window.scrollY>100&&window.scrollY>last);
+    last=window.scrollY;
+   }
+   window.addEventListener('scroll',scroll,{passive:true});window.addEventListener('zea-open-helper',reopen);
+   return()=>{clearTimeout(timer);window.removeEventListener('scroll',scroll);window.removeEventListener('zea-open-helper',reopen);};
+  },[]);
   if(hidden)return null;
   const topic=path?.startsWith('/articles/')?subjects[path.split('/')[2]]?.keywords[0]:null;
   return <>
-    <button ref={launcher} type="button" className="assistant-launcher" disabled={!ready} aria-busy={!ready} aria-haspopup="dialog" aria-expanded={open} aria-controls={open?'archive-assistant':undefined} onClick={()=>setOpen(true)}>
+    <button ref={launcher} type="button" className="assistant-launcher" hidden={muted} disabled={!ready} aria-busy={!ready} aria-haspopup="dialog" aria-expanded={open} aria-controls={open?'archive-assistant':undefined} onClick={()=>setOpen(true)}>
       <svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="M20 11a8 8 0 0 1-8 8H5l-3 3V11a9 9 0 0 1 18 0Z"/><path d="M7 9h8M7 13h5"/></svg><span>লেখা সহায়ক</span>
     </button>
     {open&&<dialog ref={dialog} id="archive-assistant" className="assistant-dialog" aria-labelledby="assistant-title" aria-describedby="assistant-description" onCancel={e=>{e.preventDefault();setOpen(false);}}>
       <div className="assistant-panel">
         <header className="assistant-header"><div><h2 id="assistant-title">লেখা সহায়ক</h2><p>প্রশ্ন থেকে প্রকাশিত লেখায়</p></div><button type="button" className="assistant-close" aria-label="সহায়ক বন্ধ করুন" onClick={()=>setOpen(false)}>×</button></header>
         <div ref={conversation} className="assistant-conversation" tabIndex={0} aria-label="কথোপকথন">
+          <button type="button" className="hide14" onClick={()=>{
+           try{sessionStorage.setItem('zea-hide-helper','1');}catch{}
+           mute(true);setOpen(false);
+           requestAnimationFrame(()=>Array.from(document.querySelectorAll<HTMLElement>('.site-menu summary')).find(s=>s.offsetWidth)?.focus({preventScroll:true}));
+          }}>এই ট্যাবে লুকান · ‘আরও’ থেকে খুলুন</button>
           <p id="assistant-description" className="assistant-intro">আমি প্রকাশিত লেখা খুঁজতে সাহায্য করি। AI মূল লেখা থেকে প্রাসঙ্গিক উদ্ধৃতি বেছে দেয়—লিংক থেকে পুরো প্রসঙ্গ মিলিয়ে নিন। এটি লেখকের হয়ে কথা বলে না।</p>
           {!turns.length&&<div className="assistant-welcome"><h3>কোন বিষয়ে পড়তে চান?</h3><p>বিষয়টি লিখুন, অথবা একটি প্রশ্ন বেছে নিন।{topic&&' এই কলাম নিয়ে জানতে “এই লেখায়” দিয়ে শুরু করুন।'}</p><div className="assistant-suggestions">{path?.startsWith('/articles/')&&<button type="button" disabled={busy} onClick={()=>void ask('এই লেখার মূল বক্তব্য',path.split('/')[2])}>এই লেখার মূল বক্তব্য</button>}
           <button type="button" disabled={busy} onClick={()=>void ask('২০১৯ থেকে ২০২৬ মূল্যস্ফীতি তুলনা করুন')}>বিভিন্ন বছরে মূল্যস্ফীতি</button>{topic&&<button disabled={busy} onClick={()=>void ask(topic+' নিয়ে সাল অনুযায়ী লেখাগুলো দেখান')}>{topic} নিয়ে বিভিন্ন বছরের লেখা</button>}<ReadingList/>{assistantSuggestions.map(q=><button type="button" key={q} disabled={busy} onClick={()=>void ask(q)}>{q}</button>)}</div></div>}

@@ -16,14 +16,14 @@ for(const item of archiveMetadata.filter((_,i)=>i%31===0))test('easy reading '+i
  await page.goto('/articles/'+item.slug);
  const button=page.locator('.simple-ten button').first();
  await expect(button).toBeEnabled();
- await button.click();
+ await page.locator('.reader-preferences > summary').click();await button.click();
  await expect(button).toHaveAttribute('aria-pressed','true');
  await expect(page.locator('.article-hero')).toBeHidden();
  await noOverflow(page);
  await page.reload();
  await expect(button).toHaveAttribute('aria-pressed','true');
- await page.locator('.simple-ten').getByText('পাঠ শুনুন',{exact:true}).click();
+ await page.locator('.reader-preferences > summary').click();await page.locator('.simple-ten').getByText('পাঠ শুনুন',{exact:true}).click();
  await expect(page.locator('#listen-ten')).toHaveAttribute('open','');
- await button.click();
+ await page.locator('.reader-preferences > summary').click();await button.click();
  await expect(button).toHaveAttribute('aria-pressed','false');
 });

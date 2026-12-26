@@ -2,7 +2,7 @@
 import {engage} from '../lib/engage';
 import {useEffect,useState} from 'react';
 import {readReaderState,writeReaderState,type ReaderState} from '../lib/reader-state';
-export default function ReaderPreferences({controls=true}:{controls?:boolean}){
+export default function ReaderPreferences({controls=true,children}:{controls?:boolean;children?:React.ReactNode}){
  const [gap,spacing]=useState('1'),[auto,resume]=useState(false);
  function option(key:string,value:string){
   if(key==='gap'){spacing(value);document.documentElement.style.setProperty('--seven-gap',value+'em');}
@@ -27,7 +27,7 @@ export default function ReaderPreferences({controls=true}:{controls?:boolean}){
  },[controls]);
  if(!controls||!state)return null;
  const change=(patch:Partial<ReaderState>)=>writeReaderState({...readReaderState(),...patch});
- return <details className="reader-preferences"><summary>পড়ার সেটিংস</summary><div>
+ return <details name="tools14" className="reader-preferences"><summary>পড়ার ধরন</summary><div>{children}
  <label>অক্ষরের আকার <select value={state.size} onChange={e=>change({size:Number(e.target.value) as ReaderState['size']})}><option value="18">ছোট</option><option value="20">মাঝারি</option><option value="22">বড়</option></select></label>
  <label>লাইনের ফাঁক <select value={state.spacing||1.85} onChange={e=>change({spacing:Number(e.target.value)})}><option value="1.6">কম</option><option value="1.85">স্বাভাবিক</option><option value="2.1">বেশি</option></select></label>
  <label>লেখার প্রস্থ <select value={state.width||760} onChange={e=>change({width:Number(e.target.value)})}><option value="540">সরু</option><option value="650">মাঝারি</option><option value="760">প্রশস্ত</option></select></label>

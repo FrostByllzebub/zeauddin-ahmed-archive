@@ -6,15 +6,15 @@ test('archive pagination transfers focus to the next article',async({page})=>{
 });
 test('Bengali search, publication/year/topic filters and shared URLs persist',async({page})=>{
  await page.goto('/archive');await expect(page.getByRole('searchbox')).toBeEnabled();
- await page.getByRole('combobox',{name:'বছর',exact:true}).selectOption('2024');await page.getByRole('searchbox').fill('বাংলাদেশ ব্যাংক');
+ await page.locator('.filters14 > summary').click();await page.getByRole('combobox',{name:'বছর',exact:true}).selectOption('2024');await page.getByRole('searchbox').fill('বাংলাদেশ ব্যাংক');
  await expect(page.getByRole('status')).toContainText('১৫ লেখা');await expect(page.locator('.archive-article-link')).toHaveCount(15);
  await page.getByRole('combobox',{name:'প্রকাশনা',exact:true}).selectOption({label:'সংবাদ'});
  await expect(page).toHaveURL(/publication=/);await page.reload();
- await expect(page.getByRole('searchbox')).toHaveValue('বাংলাদেশ ব্যাংক');await expect(page.getByRole('combobox',{name:'বছর',exact:true})).toHaveValue('2024');
+ await expect(page.getByRole('searchbox')).toHaveValue('বাংলাদেশ ব্যাংক');await page.locator('.filters14 > summary').click();await expect(page.getByRole('combobox',{name:'বছর',exact:true})).toHaveValue('2024');
  await expect(page.getByRole('combobox',{name:'প্রকাশনা',exact:true})).toHaveValue('সংবাদ');
  await page.getByRole('combobox',{name:'বিষয়',exact:true}).selectOption({label:'অর্থনীতি'});await expect(page).toHaveURL(/topic=/);await page.reload();
- await expect(page.getByRole('combobox',{name:'বিষয়',exact:true})).toHaveValue('অর্থনীতি');
- await page.getByRole('button',{name:'সব মুছুন',exact:true}).click();await expect(page).toHaveURL(/\/archive$/);await expect(page.locator('.archive-article-link')).toHaveCount(16);
+ await page.locator('.filters14 > summary').click();await expect(page.getByRole('combobox',{name:'বিষয়',exact:true})).toHaveValue('অর্থনীতি');
+ await page.getByRole('button',{name:'সব ফিল্টার মুছুন',exact:true}).click();await expect(page).toHaveURL(/\/archive$/);await expect(page.locator('.archive-article-link')).toHaveCount(16);
 });
 test('documented Bengali spelling variants return equivalent results',async({page})=>{
  const firstSearch=page.waitForResponse(r=>new URL(r.url()).pathname==='/api/archive-search'&&new URL(r.url()).searchParams.get('q')==='টাঁকশাল');
@@ -28,7 +28,7 @@ test('documented Bengali spelling variants return equivalent results',async({pag
 });
 test('empty results remain accessible and can be cleared',async({page})=>{
  await page.goto('/archive?q=zzzxxyynotfound');await expect(page.getByRole('status')).toContainText('০ লেখা');
- await expect(page.locator('.archive-article-link')).toHaveCount(0);await expect(page.getByRole('button',{name:'সব মুছুন',exact:true})).toBeVisible();
+ await expect(page.locator('.archive-article-link')).toHaveCount(0);await expect(page.getByRole('button',{name:'সব ফিল্টার মুছুন',exact:true})).toBeVisible();
  await page.getByRole('button',{name:'খোঁজার শব্দ মুছুন'}).click();await expect(page.getByRole('searchbox')).toBeFocused();await expect(page.locator('.archive-article-link')).toHaveCount(16);
 });
 test('search falls back to versioned shards when search API fails',async({page})=>{

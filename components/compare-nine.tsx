@@ -68,7 +68,7 @@ export default function CompareNine(){
  function filters(label:string,values:string[],checked:string[],apply:(x:string[])=>void){
   return <fieldset><legend>{label}</legend>{values.map(v=><label key={v}><input type="checkbox" checked={checked.includes(v)} onChange={()=>{mark([]);apply(checked.includes(v)?checked.filter(x=>x!==v):[...checked,v]);}}/>{v}</label>)}</fieldset>;
  }
- return <details className="nine" id="compare" open={open} onToggle={e=>expand(e.currentTarget.open)}><summary>চিন্তার বিবর্তন · পাশাপাশি পড়ুন</summary>
+ return <details className="nine" id="compare" open={open} onToggle={e=>expand(e.currentTarget.open)}><summary>লেখা তুলনা করুন</summary>
  <p>একটি বিষয়, ব্যক্তি, প্রতিষ্ঠান বা স্থানের নাম লিখুন। নির্দিষ্ট তারিখের প্রকাশিত লেখাগুলো থেকে সর্বোচ্চ তিনটি বেছে নিন।</p>
  <form onSubmit={e=>{e.preventDefault();void run(term);}} className="line-nine">
  <input required maxLength={95} aria-label="তুলনার বিষয়" placeholder="যেমন ব্যাংক, inflation বা nirbachon" value={term} onChange={e=>type(e.target.value)}/>

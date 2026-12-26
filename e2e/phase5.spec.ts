@@ -1,7 +1,7 @@
 import {test,expect,noOverflow} from './fixtures';
 test('retain and remove a local paragraph note',async({page})=>{
  await page.goto('/articles/2022-01-04-bijoyer-50-bochor');
- await expect(page.getByText('নিরিবিলি পাঠ',{exact:true})).toBeEnabled();
+ await expect(page.getByText('শুধু লেখা পড়ুন',{exact:true})).toBeEnabled();
  const p=page.locator('.article-body p[id]').first();
  await p.evaluate(el=>{
   const r=document.createRange();r.selectNodeContents(el);

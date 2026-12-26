@@ -1,5 +1,4 @@
 import {coverDescription} from '../../../lib/cover-description';
-import {Easy} from '../../../components/easy-ten';
 import {paragraphId,retiredIds} from '../../../lib/paragraph-links';
 import SeriesProgress from '../../../components/series-progress';
 import ReadingActions from '../../../components/reading-actions';
@@ -14,7 +13,6 @@ import Link from "../../../components/safe-link";
 import { notFound } from "next/navigation";
 import { articles, getArticle } from "../../../lib/articles";
 import { legacyArticleSlugs } from "../../../lib/articleRedirects";
-import ArticleReadingTools from "../../../components/article-reading-tools";
 import { editorialCovers } from "../../../lib/editorialCovers";
 import { articleImages } from "../../../lib/articleImages";
 import { articleSourceLink } from "../../../lib/verified-archived-sources";
@@ -59,9 +57,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     {legacyArticleSlugs[slug] && <meta httpEquiv="refresh" content={`0;url=/articles/${article.slug}`} />}
     <header className="site-header"><SiteBrand /></header><main id="main-content" tabIndex={-1}>
     <article className="article-page page-wrap">
-      <nav className="article-breadcrumb" aria-label="লেখার অবস্থান"><Link href="/archive">← আর্কাইভে ফিরুন</Link><span aria-hidden="true">/</span><span aria-current="page">{article.title}</span></nav>
+      <nav className="article-breadcrumb" aria-label="লেখার অবস্থান"><Link data-return="" href="/archive">← আর্কাইভে ফিরুন</Link><span aria-hidden="true">/</span><span aria-current="page">{article.title}</span></nav>
       <div className="page-heading"><p className="eyebrow">{article.publication} · {article.publishedDateLabel}</p><h1>{article.title}</h1></div>
-      <div className="reader-bar"><Easy/><ArticleReadingTools title={article.title} /></div>
       <ReadingActions slug={article.slug} title={article.title} citation={article.author+'। “'+article.title+'”। '+article.publication+', '+article.publishedDateLabel+'। জিয়ার দৃষ্টিতে।'} />
       <div className="reading-context">
         <span>প্রায় {Math.ceil(article.body.flatMap(s=>s.paragraphs).join(' ').trim().split(/\s+/).length/175).toLocaleString('bn-BD')} মিনিটের পাঠ</span>
@@ -77,6 +74,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         {sections.map((section, index) => <section key={index}>{section.heading && <h2 id={section.headingId}>{section.heading}</h2>}{section.paragraphs.map((paragraph,position) => <p key={position} id={paragraphId(article.slug,index,position)}>{paragraph}</p>)}</section>)}
         <SeriesStep slug={article.slug}/>
       </div><aside className="admin-card" aria-label="লেখাটির পরিচিতি"><p className="eyebrow">লেখাটির পরিচিতি</p><dl><div><dt>প্রকাশনা</dt><dd>{article.publication}</dd></div><div><dt>লেখক</dt><dd>{article.author}</dd></div><div><dt>{article.publicationStatus === "unpublished" ? "পাণ্ডুলিপি প্রাপ্তির তারিখ" : "প্রকাশের তারিখ"}</dt><dd><time dateTime={article.publicationStatus === "unpublished" ? article.publishedAt : exactPublicationDate(article)}>{article.publishedDateLabel}</time></dd></div>{!article.hideOriginalSource && (sourceUrl || article.sourceEditions?.length) && <div><dt>মূল উৎস</dt><dd>{article.sourceEditions?.length ? <div className="source-editions">{article.sourceEditions.map(edition => <a key={edition.url} href={edition.url} lang={edition.language} target="_blank" rel="noreferrer noopener" aria-label={`${edition.language === "bn" ? "বাংলা সংস্করণ" : "English edition"}: ${edition.title}`}>{edition.language === "bn" ? "বাংলা সংস্করণ" : "English edition"}</a>)}</div> : sourceUrl && <a href={sourceUrl} target="_blank" rel="noreferrer noopener" aria-label={`${sourceLink?.label ?? "মূল পাতা"} খুলুন: ${article.title}`}>{sourceLink?.label} <span aria-hidden="true">↗</span></a>}</dd></div>}</dl></aside></div>
+      <nav className="end14" aria-label="লেখার শেষে"><a href="#share14">লেখাটি শেয়ার করুন ↑</a><Link href="/archive" data-return="">আর্কাইভে ফিরুন →</Link></nav>
       <ReadingPath entities={['বাংলাদেশ ব্যাংক','বিশ্বব্যাংক','আইএমএফ','জাতিসংঘ','সুপ্রিম কোর্ট','ঢাকা বিশ্ববিদ্যালয়','নির্বাচন কমিশন','শেখ মুজিবুর রহমান','শেখ হাসিনা','খালেদা জিয়া','রবীন্দ্রনাথ ঠাকুর','কাজী নজরুল ইসলাম','মুহাম্মদ ইউনূস','ডোনাল্ড ট্রাম্প'].filter(name=>article.body.some(s=>s.paragraphs.some(p=>p.normalize().includes(name.normalize()))))} key={article.slug} slug={article.slug}/>
       {relatedArticles(article.slug).length > 0 && <section className="related-reading" aria-labelledby="related-title"><h2 id="related-title">একই প্রসঙ্গে আরও লেখা</h2><ul>{relatedArticles(article.slug).map(a=><li key={a.slug}><Link href={`/articles/${a.slug}`}>{a.title}</Link><small className="kin">{a.publishedDateLabel} · {sharedTerms(article.slug,a.slug).join(" · ")||subjects[a.slug].topics[0]}</small></li>)}</ul></section>}
       <nav className="article-neighbors" aria-label="লেখা পরিবর্তন"><div>{olderArticle && <><span className="eyebrow">আগের লেখা</span><Link href={`/articles/${olderArticle.slug}`}>← {olderArticle.title}</Link></>}</div><div>{newerArticle && <><span className="eyebrow">পরের লেখা</span><Link href={`/articles/${newerArticle.slug}`}>{newerArticle.title} →</Link></>}</div></nav>

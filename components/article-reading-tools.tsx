@@ -5,13 +5,21 @@ import {useHydrated} from '../hooks/use-hydrated';
 import { useSavedArticle } from "../hooks/use-saved-article";
 import {remember,shelf} from '../lib/shelf';
 import {engage} from '../lib/engage';
+import {archiveReturn} from './archive-view';
 import ReaderPreferences from "./reader-preferences";
 import { useEffect, useState } from "react";
 
-type ArticleReadingToolsProps = { title: string };
+type ArticleReadingToolsProps = { title: string; modes:React.ReactNode; sharing:React.ReactNode; more:React.ReactNode };
 
-export default function ArticleReadingTools({ title }: ArticleReadingToolsProps) {
+export default function ArticleReadingTools({ title,modes,sharing,more }: ArticleReadingToolsProps) {
   const ready=useHydrated();
+  useEffect(()=>{
+   archiveReturn();
+   const share=document.querySelector<HTMLAnchorElement>('.end14 a[href="#share14"]');
+   function reveal(){const d=document.querySelector<HTMLDetailsElement>('#share14');if(d){d.open=true;d.querySelector('summary')?.focus();}}
+   share?.addEventListener('click',reveal);
+   return()=>share?.removeEventListener('click',reveal);
+  },[]);
   const saved = useSavedArticle();
   const [progress, setProgress] = useState(0);
   const [showTop, setShowTop] = useState(false);
@@ -98,15 +106,20 @@ export default function ArticleReadingTools({ title }: ArticleReadingToolsProps)
 
   return <>
     <div className="reading-progress" aria-hidden="true"><span style={{ width: `${progress}%` }} /></div>
-    <ReaderPreferences />
-    <div className="article-tools" aria-label="লেখা ব্যবহারের সরঞ্জাম">
+
+    <div className="article-tools">
       <button type="button" disabled={!ready} aria-pressed={saved} onClick={() => { const state=readReaderState();const slug=window.location.pathname.split("/").pop()!; const next=!state.saved.includes(slug); if (next && state.saved.length>=100) { announce("সর্বোচ্চ ১০০টি লেখা সংরক্ষণ করা যায়");return; } if(writeReaderState({...state,saved:next?[slug,...state.saved]:state.saved.filter(s=>s!==slug)})) { if(next)engage('save',slug);announce(next?"লেখাটি সংরক্ষিত হয়েছে":"সংরক্ষণ সরানো হয়েছে"); } else announce("এই ব্রাউজারে সংরক্ষণ করা যাচ্ছে না"); }}>{saved?"সংরক্ষিত":"সংরক্ষণ করুন"}</button>
-      <button type="button" onClick={() => window.print()}>প্রিন্ট</button>
-      <button type="button" onClick={() => void copyArticle()}>কপি</button>
-      <button type="button" onClick={() => void shareArticle()}>শেয়ার</button>
     </div>
+    <ReaderPreferences>{modes}</ReaderPreferences>
+    <details id="share14" name="tools14"><summary>শেয়ার</summary><div className="room-controls">
+      <button type="button" onClick={()=>void shareArticle()}>শেয়ার করুন</button>
+      {sharing}</div></details>
+    <details className="more14" name="tools14"><summary>আরও</summary><div className="room-controls">
+      <button type="button" onClick={() => window.print()}>প্রিন্ট করুন</button>
+      <button type="button" onClick={() => void copyArticle()}>লেখা কপি করুন</button>
+      {more}</div></details>
     <p hidden tabIndex={-1} id="reading-position-warning">আগের অনুচ্ছেদটি পাওয়া যায়নি। <a href="#story-start">শুরু থেকে পড়ুন</a></p>
-    <p className="sr-only" role="status" aria-live="polite">{message}</p>
+    <p className="notice14" role="status" aria-live="polite">{message}</p>
     {showTop && <button className="back-to-top" type="button" onClick={() => { document.getElementById('main-content')?.focus({preventScroll:true}); window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth' }); }} aria-label="পাতার ওপরে ফিরে যান">ওপরে ↑</button>}
   </>;
 }
