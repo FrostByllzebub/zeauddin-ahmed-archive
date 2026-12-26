@@ -6,19 +6,7 @@ import { MemoryManagement } from "../../components/memory-management";
 export default function MemoriesPage() {
   return (
     <div className="site-shell memories-page">
-      <header className="site-header">
-        <SiteBrand />
-        <nav aria-label="প্রধান নেভিগেশন">
-          <Link href="/archive">আর্কাইভ</Link>
-          <Link href="/memories" aria-current="page">
-            স্মৃতির খাতা
-          </Link>
-          <Link href="/about">পরিচিতি</Link>
-        </nav>
-        <Link className="header-action" href="/">
-          হোম ↗
-        </Link>
-      </header><main id="main-content" tabIndex={-1}>
+      <header className="site-header"><SiteBrand /></header><main id="main-content" tabIndex={-1}>
       <section className="memories-hero" aria-labelledby="memories-title">
         <div>
           <h1 id="memories-title">
@@ -27,8 +15,8 @@ export default function MemoriesPage() {
           <p className="memories-description">
             কিছু মানুষকে চেনা যায় অন্যের স্মৃতিতে। জিয়াউদ্দীন আহমেদের সঙ্গে
             পরিচয়, একসঙ্গে কাজ করার অভিজ্ঞতা কিংবা মনে থেকে যাওয়া কোনো
-            মুহূর্ত—আপনার গল্পে সমৃদ্ধ হোক এই স্মৃতির খাতা। একটি ছোট ঘটনা বা
-            একটি আলাপও মানুষটিকে চেনার আরেকটি জানালা।
+            মুহূর্ত—আপনার গল্পে সমৃদ্ধ হোক এই স্মৃতির খাতা। ছোট কোনো ঘটনা বা
+            আলাপের কথাও লিখতে পারেন।
           </p>
           <div className="memory-button-row">
             <a className="button button-accent" href="#write-memory">

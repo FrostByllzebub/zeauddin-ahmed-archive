@@ -1,3 +1,16 @@
 body{font:1.2rem/1.85 system-ui;background:#f6f1e8;color:#202126;margin:3rem auto;max-width:38em;padding:0 1.2rem;overflow-wrap:anywhere}a,summary{color:#8c3525}details{border-top:1px solid #b7ab99;padding:1rem 0}summary,button{cursor:pointer;font:inherit;min-height:44px}
 
 @font-face{font-family:Reader;src:url(/offline/bengali.woff2) format("woff2");font-display:swap}body{font-family:Reader,system-ui}img,input{max-width:100%}input,button{font:inherit}button{padding:.4em .75em;margin:.6em 0}img{display:block;height:auto}
+
+:root{--paper:#f5f0e8;--ink:#17191d;--line:#cec5b7;--surface:#fffdf9;--accent:#983e2a}
+:root[data-reader-theme=night]{--paper:#171b20;--ink:#f4eee3;--line:#59626d;--surface:#222830;--accent:#ee9b7f;color-scheme:dark}
+:root[data-reader-theme=sepia]{--paper:#f1e2c2;--ink:#36261d;--line:#c6ab86;--surface:#faf0d9;--accent:#963e29}
+body{background:var(--paper);color:var(--ink);margin-block:1rem 4rem}
+a,summary{color:var(--accent)}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+button,input{color:inherit;background:var(--surface);border:1px solid currentColor;font-size:1rem;padding:.65rem 1rem;border-radius:4px}
+input{display:block;width:100%;box-sizing:border-box;margin-block:1rem}
+details{border-color:var(--line)}
+section{padding:1rem;background:var(--surface);margin-top:2rem}
+h1,h2{line-height:1.4}h2{margin:0;font-size:1.4rem}
+#storage{font-size:1rem}

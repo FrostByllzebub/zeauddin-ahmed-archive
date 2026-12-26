@@ -6,12 +6,7 @@ import { EditorialRequestQueue } from "../../components/editorial-request-queue"
 export default function AdminPage() {
   return (
     <main className="site-shell">
-      <header className="site-header">
-        <SiteBrand />
-        <a className="header-action" href="/memories">
-          স্মৃতির খাতা ↗
-        </a>
-      </header><span id="main-content" tabIndex={-1} />
+      <header className="site-header"><SiteBrand /></header><span id="main-content" tabIndex={-1} />
       <section className="memory-admin-page">
         <p className="eyebrow">সম্পাদকীয় কর্মক্ষেত্র</p>
         <h1>স্মৃতির পর্যালোচনা</h1>

@@ -16,7 +16,7 @@ export default async function Book({params}:Props){
  if(!b)notFound();
  const works=b.slugs.map(getArticle);
  if(works.some(a=>!a||a.rightsStatus!=='full_text_permitted'||a.publicationStatus==='unpublished'))notFound();
- return <div className="site-shell"><header className="site-header"><SiteBrand/><nav><a href="/archive">আর্কাইভ</a><a href="/explore">সংকলন</a><a href="/library">পাঠাগার</a></nav></header>
+ return <div className="site-shell"><header className="site-header"><SiteBrand /></header>
  <main id="main-content" tabIndex={-1} className="reading-room guide book">
  <div className="guide-lead"><div><small>জিয়াউদ্দীন আহমেদ · নির্বাচিত কলাম</small><h1>{b.title}</h1><p>{b.intro}</p>
  <nav className="room-controls"><a href="#toc">সূচিপত্র</a>{['PDF','EPUB'].map(f=><a key={f} download href={'/editions/'+id+'.'+f.toLowerCase()}>{f} ডাউনলোড ↓</a>)}</nav></div>

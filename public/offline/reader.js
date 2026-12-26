@@ -1,4 +1,24 @@
 if('serviceWorker' in navigator)navigator.serviceWorker.register('/offline/sw.js').catch(()=>{});
+const themeButton=document.querySelector('.day-switch');
+function applyTheme(theme){
+ const night=theme==='night';
+ document.documentElement.dataset.readerTheme=night?'night':theme==='sepia'?'sepia':'paper';
+ themeButton.textContent=night?'☀ দিন':'☾ রাত';
+ themeButton.setAttribute('aria-label',night?'দিনের মোড চালু করুন':'রাতের মোড চালু করুন');
+}
+function themeSync(){
+ try{applyTheme(JSON.parse(localStorage.getItem('zea-reader-v1')||'{}').theme);}catch{applyTheme('paper');}
+}
+themeSync();
+window.addEventListener('storage',themeSync);
+themeButton.onclick=()=>{
+ const theme=document.documentElement.dataset.readerTheme==='night'?'paper':'night';
+ applyTheme(theme);
+ try{
+  const state=JSON.parse(localStorage.getItem('zea-reader-v1')||'{}');
+  localStorage.setItem('zea-reader-v1',JSON.stringify({saved:[],size:20,...state,theme}));
+ }catch{themeButton.title='শুধু এই পাতায় রং বদলেছে';}
+};
 const root=document.getElementById('books');
 const add=(parent,tag,text)=>{const element=document.createElement(tag);element.textContent=text;parent.append(element);return element;};
 function render(){
@@ -29,7 +49,7 @@ const keys=()=>Object.keys(localStorage).filter(k=>/^zea-copy:[a-z0-9-]+$/.test(
 async function usage(message=''){
  const mb=n=>(n/1048576).toLocaleString('bn',{maximumFractionDigits:2})+' মেগাবাইট';
  let text=message+' · '+keys().length.toLocaleString('bn')+'টি কপি · পাঠের আকার '+mb(new Blob(keys().map(k=>localStorage.getItem(k))).size);
- try{const {quota,usage}=await navigator.storage.estimate();if(quota)text+=' · আনুমানিক খালি জায়গা '+mb(quota-usage);}catch{}
+ try{const {quota,usage}=await navigator.storage.estimate();if(quota)text+=' · ব্রাউজারে আনুমানিক খালি জায়গা '+mb(quota-usage);}catch{}
  meter.textContent=text;
 }
 usage('এই যন্ত্রে');

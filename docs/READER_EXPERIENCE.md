@@ -1,6 +1,8 @@
-# Reading and editorial guide · v4
+# Reading and editorial guide · v5
 
-Archive maintainer · 2026-12-25
+Archive maintainer · 2026-12-26
+
+The header shows the mode you can switch to. Choose রাত for night or দিন for day. Article reading settings also offer sepia. Pages and the offline shelf share the existing browser preference. Storage restrictions can limit a change to the current page. The mobile navigation bar includes search and additional destinations under আরও.
 
 The homepage links to /library and /explore. Use /explore?collection=liberation for a shareable list. Collection membership and order live in lib/collections.json. Confirm that each new selection is a published canonical work. The timeline groups by primary year. Undated days remain in the unspecified group. Calendar comparisons use Dhaka time, exact dates and past years only. Counts for newspapers and years include additional publications. Reading time remains approximate.
 

@@ -36,6 +36,7 @@ for (const { route, title } of routes) {
   assert(html.indexOf('<header class="site-header"')<html.indexOf(mainTags[0][0]),`Header must precede main: ${route}`);
   assert(html.indexOf('</main>')<html.indexOf('<footer class="site-footer"'),`Footer must follow main: ${route}`);
   assert(!/href=["'](?:https:\/\/zeauddinahmed\.com)?\/publications(?:["'?#/])/.test(html), `Retired publications link returned: ${route}`);
+  assert(html.includes('class="day-switch"'), 'Missing day/night control: '+route);
   if (route === '/archive' || route === '/policies') {
     assert(html.includes(publicationDateNotice), `Publication date notice missing: ${route}`);
   }
@@ -54,7 +55,7 @@ for (const { route, title } of routes) {
   if (route === '/policies') {
     for (const id of ['about-archive','sources-dates','editing-corrections','copyright','memory-privacy','archive-assistant-privacy','requests']) assert(html.includes(`id="${id}"`), `Missing policy section: ${id}`);
     assert(!html.includes('মতামত নীতি'), 'Unavailable public-comment policy returned');
-    assert(html.includes('2026-12-23') && html.includes('request-form'), 'Policy date and private request route required');
+    assert(html.includes('2026-12-26') && html.includes('request-form'), 'Policy date and private request route required');
   }
   if (route === '/archive') {
     assert(html.includes('<h1><em>প্রকাশিত লেখার আর্কাইভ</em></h1>'), 'Archive heading must be one italic phrase');

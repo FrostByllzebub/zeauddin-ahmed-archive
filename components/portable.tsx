@@ -37,7 +37,7 @@ export function Portable(){
   location.reload();
  }
  return <div className="portable">
- <details><summary>পুরো পাঠাগারের ব্যাকআপ ও পুনরুদ্ধার</summary>
+ <details><summary>পুরো পাঠাগারের ব্যাকআপ নিন বা ফিরিয়ে আনুন</summary>
  <p>সংরক্ষিত লেখা, সংগ্রহ, ইতিহাস, নোট, পছন্দ, সংরক্ষিত অনুসন্ধান ও অফলাইন পাঠ এক ফাইলে নিন। অন্য যন্ত্রে এই পাতায় ফাইলটি খুলুন। প্রচ্ছদ আবার ডাউনলোড করতে হবে।</p>
  <label>পাসফ্রেজ (ঐচ্ছিক) <input autoComplete="new-password" type="password" value={phrase} onChange={e=>set(e.target.value)}/></label>
  <p>ফাঁকা রাখলে ফাইলটি যে কেউ পড়তে পারবেন। সুরক্ষার জন্য অন্তত ১২টি অক্ষর দিন। হারানো পাসফ্রেজ ফেরানো যাবে না।</p>

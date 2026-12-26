@@ -11,7 +11,6 @@ import SiteBrand from "../components/site-brand";
 import Link from "../components/safe-link";
 import { articles } from "../lib/articles";
 
-const nav = [["আর্কাইভ", "/archive"], ["স্মৃতির খাতা", "/memories"], ["পরিচিতি", "/about"]];
 
 function excerpt(article: (typeof articles)[number]) {
   const words = (article.body.find(section => section.paragraphs.length)?.paragraphs[0] ?? "").trim().split(/\s+/);
@@ -22,10 +21,7 @@ export default function Home() {
   const [latest,...recentArticles] = articles.filter(a=>a.publicationStatus!=='unpublished').sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.title.localeCompare(b.title, "bn")).slice(0, 4);
   const cover=editorialCovers[latest.slug];
   return <div className="site-shell home-page">
-    <header className="site-header">
-      <SiteBrand />
-      <nav aria-label="প্রধান নেভিগেশন">{nav.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}</nav>
-    </header><main id="main-content" tabIndex={-1}>
+    <header className="site-header"><SiteBrand /></header><main id="main-content" tabIndex={-1}>
     <section className="home-hero" aria-labelledby="home-title">
       <h1 id="home-title">জিয়াউদ্দীন আহমেদের<span>কলাম ও প্রবন্ধ</span></h1>
       <div className="home-discovery">

@@ -7,7 +7,7 @@ import Link from "../../components/safe-link";
 
 export default function AboutPage() {
   return <div className="site-shell">
-    <header className="site-header"><SiteBrand /><nav aria-label="প্রধান নেভিগেশন"><Link href="/archive">আর্কাইভ</Link><Link href="/memories">স্মৃতির খাতা</Link><Link href="/about">পরিচিতি</Link></nav><Link className="header-action" href="/archive">আর্কাইভ <span aria-hidden="true">↗</span></Link></header>
+    <header className="site-header"><SiteBrand /></header>
     <main id="main-content" tabIndex={-1}><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({'@context':'https://schema.org','@type':'ProfilePage',mainEntity:{'@type':'Person','@id':'https://zeauddinahmed.com/about#author',name:'জিয়াউদ্দীন আহমেদ',alternateName:'Zeauddin Ahmed',url:'https://zeauddinahmed.com/about'}})}}/><section className="page-wrap"><div className="content-columns">
       <article className="content-card" aria-labelledby="author-name"><p className="eyebrow">লেখক পরিচিতি</p><h1 id="author-name" className="page-heading">জিয়াউদ্দীন আহমেদ</h1>
         <p>জিয়াউদ্দীন আহমেদ একজন কলামলেখক ও বাংলাদেশ ব্যাংকের সাবেক নির্বাহী পরিচালক। তিনি সিকিউরিটি প্রিন্টিং করপোরেশন (বাংলাদেশ) লিমিটেডের ব্যবস্থাপনা পরিচালক হিসেবেও দায়িত্ব পালন করেছেন। ঢাকা বিশ্ববিদ্যালয়ে বাংলা ভাষা ও সাহিত্য নিয়ে পড়াশোনা করেছেন। ব্যাংকিং পেশার দীর্ঘ অভিজ্ঞতা তাঁর অর্থনীতি ও আর্থিক খাতবিষয়ক লেখার একটি গুরুত্বপূর্ণ ভিত্তি।</p>
@@ -15,7 +15,7 @@ export default function AboutPage() {
         <p>সংবাদ, সাম্প্রতিক দেশকাল, বাংলাদেশ প্রতিদিন, দৈনিক বাংলা, প্রথম আলো, Views Bangladesh, সংবাদ সারাবেলা ও চরচাসহ বিভিন্ন প্রকাশনায় তাঁর লেখা প্রকাশিত হয়েছে।</p>
       </article>
       <aside className="admin-card" aria-labelledby="author-reading"><a className="text-link" href="/bibliography">প্রকাশিত লেখার তালিকা →</a><h2 id="author-reading">লেখায় সমাজ, সময় ও মানুষ</h2><ul className="author-picks">{startingSlugs.slice(0,3).map(slug=><li key={slug}><Link href={'/articles/'+slug}>{getArticle(slug)?.title}</Link></li>)}</ul><Link className="button button-accent" href="/archive">লেখার আর্কাইভ</Link><p><Link href="/memories">তাঁকে নিয়ে পাঠকের স্মৃতি</Link></p></aside>
-    </div></section><section className="author-years" aria-labelledby="years-title"><h2 id="years-title">লেখায় লেখায় সময়রেখা</h2><p>বছরগুলো নির্বাচিত কলাম প্রকাশের সময় নির্দেশ করে।</p>
+    </div></section><section className="author-years" aria-labelledby="years-title"><h2 id="years-title">বছর ধরে নির্বাচিত লেখা</h2><p>প্রকাশের বছর অনুযায়ী সাজানো কয়েকটি লেখা পড়ুন।</p>
  <ol>{history.timeline.map(t=><li key={t.slug}><strong>{t.label}</strong><div><p>{t.text}</p><Link className="text-link" href={'/articles/'+t.slug}>{getArticle(t.slug)?.title} ↗</Link></div></li>)}</ol></section><section className="author-years"><h2>লেখকের কথায়</h2>{quotes.map(q=><blockquote key={q.slug}><p>“{q.quote}”</p><Link className="text-link" href={'/articles/'+q.slug}>{q.title} ↗</Link></blockquote>)}<nav className="room-controls"><a download href="/biography.pdf">লেখক পরিচিতি (PDF)</a><Link href="/bibliography">লেখার তালিকা</Link><a download href="/bibliography.csv">গ্রন্থপঞ্জি (CSV)</a></nav></section></main>
     <footer className="site-footer"><span>জিয়ার দৃষ্টিতে</span><span><Link href="/policies">নীতি ও যোগাযোগ</Link></span></footer>
   </div>;

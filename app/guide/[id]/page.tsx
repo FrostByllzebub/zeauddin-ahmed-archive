@@ -15,7 +15,7 @@ export default async function Guide({params}:Props){
  const {id}=await params,g=guides.find(x=>x.id===id);if(!g)notFound();
  const rows=guideRows(g),links=collections.filter(c=>c.topic===g.key||c.slugs.some(s=>g.picks.includes(s)));
  const item=(a:typeof archiveMetadata[number])=><li key={a.slug}><a href={'/articles/'+a.slug}>{a.title}</a> <small>{a.publishedDateLabel}</small></li>;
- return <div className="site-shell"><header className="site-header"><SiteBrand/><nav><a href="/archive">আর্কাইভ</a><a href="/explore">সংকলন</a><a href="/library">পাঠাগার</a></nav></header>
+ return <div className="site-shell"><header className="site-header"><SiteBrand /></header>
  <main id="main-content" tabIndex={-1} className="reading-room guide">
  <script type="application/ld+json" dangerouslySetInnerHTML={{__html:structuredDataJson({'@context':'https://schema.org','@type':'CollectionPage',name:g.title,url:siteOrigin+g.path,inLanguage:'bn',mainEntity:{'@type':'ItemList',itemListElement:rows.map((a,i)=>({'@type':'ListItem',position:i+1,url:siteOrigin+'/articles/'+a.slug,name:a.title}))}})}}/>
  <div className="guide-lead"><div><small>{g.parts?'ধারাবাহিক':'বিষয়'} · <span lang="en">{g.en}</span></small><h1>{g.title}</h1><p>{g.intro}</p></div>
