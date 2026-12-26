@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "candidate": {
+    "githubCommit": "a65ed3fb79e701d126288e38f6d8851e0992a053",
+    "fingerprint": "79993b359863b2aef03f0b27f99becf80bd86deb24ce6eb89ad5afe0bd9b0c0c",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "payloadSHA256": "f3db3f33bdea9cc32125a24bc627380a21ca8f59ef3e8cd6717b048149864cc0"
+  },
+  "ci": {
+    "commit": "a65ed3fb79e701d126288e38f6d8851e0992a053",
+    "url": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51972848366",
+    "conclusion": "success"
+  },
+  "production": {
+    "projectId": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "previousVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_b41670cf53e88191babd0b9da15717a2",
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_5684ebb189a48191b5ee17d569bc81e4",
+    "deploymentId": "appgdep_6b2febaa90dc8191a2e30a10ea2f87f2",
+    "url": "https://zeauddinahmed.com/",
+    "monitor": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/51975676751",
+    "checksPassed": 25
+  },
+  "staging": {
+    "projectId": "appgprj_6b2af3dc902881919d058dbd26f184d4",
+    "versionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_4c3cdee10b708191972390241097e713",
+    "ownerOnly": true,
+    "syntheticOnly": true,
+    "fingerprint": "79993b359863b2aef03f0b27f99becf80bd86deb24ce6eb89ad5afe0bd9b0c0c",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "payloadSHA256": "f3db3f33bdea9cc32125a24bc627380a21ca8f59ef3e8cd6717b048149864cc0",
+    "checksPassed": true,
+    "deploymentId": "appgdep_6b2fe6e147a88191a134861c2b0c8cc8"
+  },
+  "rollback": {
+    "rehearsed": true,
+    "dataPreserved": true,
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "fromVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_58934c4a92748191b12a2fd066a67a58",
+    "toVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_1f3d95df84008191abf156e95fcd855e",
+    "rollbackDeploymentId": "appgdep_6b2bc79b71bc81918da14d94fd2ffc3f",
+    "rollforwardDeploymentId": "appgdep_6b2bc7c2b2b08191b6ba230f9388efb1",
+    "verificationScope": "Verified hosted baseline/candidate fingerprints and unchanged complete retained synthetic D1 submission row including its object reference. No fresh R2 byte recovery check.",
+    "evidenceSource": "Same-schema storage evidence from reports/earliest-publication-2026-12-23/promotion.json. See hostedRehearsal for related reading release 358."
+  },
+  "provenanceVerification": "postponed",
+  "hostedRehearsal": {
+    "fromVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_4c3cdee10b708191972390241097e713",
+    "toVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_7c4a7ac20bac81918e72e6a0db85ba7e",
+    "rollbackDeploymentId": "appgdep_6b2fe6cc9594819186bf85b8034ce070",
+    "restoreDeploymentId": "appgdep_6b2fe6e147a88191a134861c2b0c8cc8",
+    "scope": "Verified candidate, rolled back to prior release and checked identity, schema and protected article. Restored candidate and repeated all 13 checks. Prior storage evidence retained separately."
+  }
+}
