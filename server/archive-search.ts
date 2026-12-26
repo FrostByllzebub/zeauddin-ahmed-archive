@@ -34,8 +34,8 @@ export function handleArchiveSearch(request:Request){
   const a=articles[i],all=' '+normalizeSearchText([a.title,a.author,a.publication,editionText(a.slug),...a.body.flatMap(b=>b.paragraphs)].join(' '))+' ';
   return phrases.every(p=>all.includes(' '+p+' '))&&!exclude.some(p=>all.includes(' '+p+' '));
  }).filter(i=>!year||shard.records[i].publishedAt.startsWith(year+'-'))
-  .map(index=>({record:shard.records[index],index}))
-  .sort((a,b)=>scoreArchiveRecord(b.record,correction||text)-scoreArchiveRecord(a.record,correction||text)||a.index-b.index)
-  .map(r=>r.record.slug);
+  .map(index=>({index,score:scoreArchiveRecord(shard.records[index],correction||text)}))
+  .sort((a,b)=>b.score-a.score||a.index-b.index)
+  .map(r=>shard.records[r.index].slug);
  return new Response(JSON.stringify({format:1,slugs,total:slugs.length,...(correction?{correction}:{})}),{headers});
 }

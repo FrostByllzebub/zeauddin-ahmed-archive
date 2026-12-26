@@ -24,7 +24,7 @@ export function Returning(){
    const {history,favorites}=shelf(),seen=new Set(history.map(x=>x.slug));
    const bookmarks=readReaderState().saved;
    save(bookmarks.map(s=>all.find(a=>a.slug===s)).filter(a=>!!a).slice(0,3));
-   fav(all.filter(a=>!seen.has(a.slug)&&favorites.some(t=>matches(a,t))).slice(0,3));
+   fav(all.filter(a=>!seen.has(a.slug)&&!bookmarks.includes(a.slug)&&favorites.some(t=>matches(a,t))).slice(0,3));
    try{
     const previous=localStorage.getItem(key);
     const added=additions(all,previous).filter(a=>!seen.has(a.slug));

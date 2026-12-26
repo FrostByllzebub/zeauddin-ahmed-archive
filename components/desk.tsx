@@ -6,7 +6,7 @@ import {Studio,Report} from './studio';
 import {Board,Compare} from './editorial-board';
 import {History} from './editorial-history';
 import {propose} from '../lib/editorial-suggestions';
-import {totals} from '../lib/reader-insights';
+import {totals,priorities} from '../lib/reader-insights';
 import {IntakePanel,type Packet} from './intake-panel';
 import {confirmedVersions,type EditionInput} from '../lib/editorial-review';
 import {useEffect,useState} from 'react';
@@ -46,7 +46,7 @@ function Health({counts}:{counts:Count[]}){
    const rows=(await response.json() as {engagement:Count[]}).engagement;
    if(!Array.isArray(rows))throw Error();
    const now=new Date(),month=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth()-1,1)).toISOString().slice(0,7);
-   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({month,generated:now.toISOString(),currentSnapshot:report,previousMonthUTC:rows,last28Days:counts,pending,gaps},null,2)],{type:'application/json'}));a.download='archive-health-'+month+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);message('প্রতিবেদন তৈরি হয়েছে।');
+   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({month,generated:now.toISOString(),currentSnapshot:report,previousMonthUTC:rows,priorities:priorities(rows),last28Days:counts,pending,gaps},null,2)],{type:'application/json'}));a.download='archive-health-'+month+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);message('প্রতিবেদন তৈরি হয়েছে।');
   }catch{message('প্রতিবেদন তৈরি করা যায়নি।');}
  }
  const [gaps,list]=useState<{slug:string;issues:string[]}[]>([]);

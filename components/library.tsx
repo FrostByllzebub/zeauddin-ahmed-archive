@@ -1,4 +1,6 @@
 'use client';
+import {normalizeSearchText} from '../lib/search-normalization';
+import {expandWords} from '../lib/banglish';
 import {useSection16} from '../hooks/use-section16';
 import {Dashboard} from './dashboard15';
 import {Portable} from './portable';
@@ -27,27 +29,37 @@ export default function Library(){
  const positions=new Map(unfinished.map(h=>[h.slug,h.paragraph]));
  const later=saved.filter(s=>!data.history.some(h=>h.slug===s&&h.progress>=.98));
  const view=['recent','later','finished','bookmarks'].includes(hash)?hash:later.length?'later':unfinished.length?'recent':data.history.length?'finished':'bookmarks';
+ const [localFilter,setFilter]=useState({view:'',text:''});
+ const text=localFilter.view===view?localFilter.text:'';
+ const needle=normalizeSearchText(expandWords(text));
+ const match=(slug:string)=>!needle||normalizeSearchText(titles.get(slug)||'').includes(needle);
  const list=view==='later'?later:saved;
  const activeGroup=groups.includes(group)&&list.some(s=>data.folders[s]===group)?group:'';
+ const historyView=view==='recent'||view==='finished';
+ const visibleHistory=data.history.filter(h=>(h.progress>=.98)===(view==='finished')&&titles.has(h.slug)&&match(h.slug));
+ const visibleSaved=list.filter(s=>match(s)&&(!activeGroup||data.folders[s]===activeGroup));
  return <>
  <Dashboard view={view} saved={saved} data={data}/>
  <Picks saved={saved} favorites={data.favorites}/>
  <p role="status">{message}</p>
+ {(text||(historyView?data.history.length:list.length)>1)&&<div className="reader-filter"><label>তালিকায় খুঁজুন <input type="search" maxLength={120} value={text} onChange={e=>setFilter({view,text:e.target.value})}/></label>
+ {text&&<span role="status">{(historyView?visibleHistory:visibleSaved).length.toLocaleString('bn')}টি লেখা</span>}</div>}
  <section hidden={(!saved.length&&!data.history.length&&hash!=='bookmarks'&&hash!=='later')||(view!=='bookmarks'&&view!=='later')} id="bookmarks"><h2 id="later">{view==='later'?'পরে পড়ব':'সংরক্ষিত লেখা'}</h2>
  {groups.length>0&&list.length>0&&<label>সংগ্রহ <select value={activeGroup} onChange={e=>filter(e.target.value)}><option value="">সব সংগ্রহ</option>{groups.filter(g=>list.some(s=>data.folders[s]===g)).map(g=><option key={g}>{g}</option>)}</select></label>}
  {!list.length&&<p>এই তালিকায় এখনও কোনো লেখা নেই।</p>}
- {list.filter(s=>!activeGroup||data.folders[s]===activeGroup).map(s=><div className="shelf-row" key={s}><a href={'/articles/'+s+(view==='later'&&positions.get(s)?'#'+positions.get(s):'')}>{titles.get(s)}</a>
+ {visibleSaved.map(s=><div className="shelf-row" key={s}><a href={'/articles/'+s+(view==='later'&&positions.get(s)?'#'+positions.get(s):'')}>{titles.get(s)}</a>
  <input key={data.folders[s]||''} aria-label={'সংগ্রহের নাম · '+titles.get(s)} placeholder="সংগ্রহের নাম" maxLength={40} defaultValue={data.folders[s]||''} onBlur={e=>commit({...data,folders:{...data.folders,[s]:e.target.value.trim()}})}/>
+ {saved[0]!==s&&<button onClick={()=>commit(data,[s,...saved.filter(x=>x!==s)])}>সবার আগে রাখুন</button>}
  <button onClick={()=>commit(data,saved.filter(x=>x!==s))}>সরান</button></div>)}</section>
  <section hidden={view!=='recent'&&view!=='finished'} id="recent"><h2 id="finished">{view==='finished'?'পড়া শেষ':'পড়া চালিয়ে যান'}</h2>
  {(view==='finished'?!data.history.some(h=>h.progress>=.98):!unfinished.length)?<p>এই তালিকায় এখনও কোনো লেখা নেই।</p>:<button onClick={()=>{if(confirm('পাঠের সমস্ত ইতিহাস মুছবেন?'))commit({...data,history:[]});}}>পুরো ইতিহাস মুছুন</button>}
  <div>
- {data.history.filter(h=>(h.progress>=.98)===(view==='finished')&&titles.has(h.slug)).map((h,i,all)=><div key={h.slug}>{(!i||h.readAt!==all[i-1].readAt)&&<h3>{h.readAt?new Date(h.readAt).toLocaleDateString("bn",{dateStyle:"long",timeZone:"UTC"}):"আগের পাঠ · তারিখ নেই"}</h3>}<div className="shelf-row" key={h.slug}>
+ {visibleHistory.map((h,i,all)=><div key={h.slug}>{(!i||h.readAt!==all[i-1].readAt)&&<h3>{h.readAt?new Date(h.readAt).toLocaleDateString("bn",{dateStyle:"long",timeZone:"UTC"}):"আগের পাঠ · তারিখ নেই"}</h3>}<div className="shelf-row" key={h.slug}>
  <a href={'/articles/'+h.slug+(view==='finished'?'':h.paragraph?'#'+h.paragraph:'#continue-reading')}>{titles.get(h.slug)}</a><span>{Math.round(h.progress*100).toLocaleString('bn')}%</span>
  <button onClick={()=>commit({...data,history:data.history.filter(x=>x.slug!==h.slug)})}>ইতিহাস থেকে সরান</button></div></div>)}</div></section>
  <details id="favorites" className="fold16" open={hash==='favorites'}><summary>আমার পছন্দ · প্রিয় বিষয়</summary><div className="room-controls">{topicNames.map(t=>{
  const active=data.favorites.includes(t);return <button key={t} aria-pressed={active} onClick={()=>commit({...data,favorites:active?data.favorites.filter(v=>v!==t):[...data.favorites,t]})}>{t}</button>;
- })}</div>{data.favorites.map(t=><p key={t}><a href={'/archive?topic='+encodeURIComponent(t)}>{t} নিয়ে পড়ুন →</a></p>)}</details>
+ })}</div>{data.favorites.length>0&&<button onClick={()=>commit({...data,favorites:[]})}>বিষয়ের পছন্দ মুছুন</button>}{data.favorites.map(t=><p key={t}><a href={'/archive?topic='+encodeURIComponent(t)}>{t} নিয়ে পড়ুন →</a></p>)}</details>
  <section id="personal"><h2>নোট ও ব্যাকআপ</h2><p>আপনার পছন্দ, নোট ও পড়ার ইতিহাস এই ব্রাউজারেই থাকে। অন্য যন্ত্রে নিতে পুরো পাঠাগারের ব্যাকআপ নিন।</p><Portable/>
  <details><summary>সংরক্ষিত লেখার তালিকা নিন বা যোগ করুন</summary><div className="room-controls"><button onClick={download}>তালিকা ডাউনলোড</button>
  <label>তালিকা যোগ করুন <input type="file" accept=".json" onChange={async e=>{

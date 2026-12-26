@@ -1,0 +1,18 @@
+.site-shell :is(.strip15,.reader-filter,.shelf-row,.room-controls) {
+  gap:.6rem; flex-wrap:wrap; align-items:center;
+}
+.site-shell :is(.strip15,.reader-filter,.shelf-row,.room-controls) :is(button,input:not([type=checkbox],[type=radio]),select) {
+  min-height:44px; max-width:100%; border-radius:.5rem; font:inherit;
+}
+.site-shell :is(.strip15,.shelf-row) :is(span,button,a) {
+  min-width:0; overflow-wrap:anywhere; white-space:normal; line-height:1.55;
+}
+.site-shell .strip15 span {flex-basis:100%; display:block}
+.site-shell .strip15 span button {text-align:start}
+.reader-filter {display:flex; margin-block:1rem; background:var(--tint18); padding:.85rem; border-radius:var(--radius18)}
+.reader-filter input {color:var(--ink);background:var(--paper);border:1px solid currentColor;padding:.4rem .65rem}
+.site-shell :is(.reader-filter,.strip15,.shelf-row,.room-controls) :focus-visible {outline:2px solid currentColor; outline-offset:3px}
+@media(max-width:42rem){
+ .site-shell .shelf-row {display:flex}
+ .site-shell .shelf-row>a,.reader-filter label,.reader-filter input {width:100%}
+}

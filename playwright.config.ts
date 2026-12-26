@@ -1,7 +1,7 @@
 import {defineConfig,devices} from '@playwright/test';
 // Fixed loopback origin: test submissions must never target a live website.
 export default defineConfig({
- testDir:'./e2e',testMatch:'**/*.spec.ts',fullyParallel:false,workers:1,
+ testDir:'./e2e',testMatch:'**/*.spec.ts',fullyParallel:false,workers:process.env.CI?2:1,
  forbidOnly:!!process.env.CI,retries:0,timeout:45000,globalTimeout:18*60*1000,
  expect:{timeout:10000},outputDir:'output/playwright/results',
  reporter:[['list'],['html',{outputFolder:'output/playwright/report',open:'never'}],['json',{outputFile:'output/playwright/results.json'}]],

@@ -1,3 +1,4 @@
+import {expandWords} from './banglish';
 import {lookupAlias} from './lookup-eight';
 import {normalizeSearchText} from './search-normalization';
 const terms:Record<string,string>={
@@ -15,7 +16,7 @@ export function translate(q:string){
  const alias=lookupAlias(q);if(alias)return alias;
  let text=' '+q.toLowerCase().replace(/\s+/g,' ')+' ';
  for(const key of sorted)text=text.replaceAll(' '+key+' ',' '+terms[key]+' ');
- return text.trim();
+ return expandWords(text.trim());
 }
 const archiveWords=new Map([['দূর্নীতি','দুর্নীতি'],['ব্যাঙ্কের','ব্যাংকের'],['মুল্যস্ফীতি','মূল্যস্ফীতি']].map(([a,b])=>[a.normalize(),b]));
 export function parseLookup(query:string){

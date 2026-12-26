@@ -58,7 +58,9 @@ export default function ArchiveAssistant(){
    if(previous?.reason==='glossary'&&/^(এ বিষয়ে|এ নিয়ে|এই বিষয়ে)/.test(question.trim())){void ask(previous.answer.split(' — ')[0]+' '+question);return;}
    if(current&&/^(অনুচ্ছেদ |এই লেখাটি|এই বিষয়ে লেখক আগে|এই বিষয়ে লেখকের প্রথম|এই লেখার|এই কলামের|এই নিবন্ধ|এখানে |এই প্রবন্ধ)/.test(question.trim())){void ask(question,current);return;}
    if(path?.startsWith('/articles/')&&/^(এই লেখায়|এই লেখাতে|এই কলামে)/.test(question.trim())){void ask(question,path.split('/')[2]);return;}
-   if(last?.follow&&/^(compare (those|them)|over time|আগে কী বলেছিলেন|তখন কী বলেছিলেন|সময়ের সঙ্গে তুলনা)/i.test(question.trim()))void ask(last.follow+' নিয়ে সাল অনুযায়ী লেখাগুলো দেখান');
+   const dated=question.trim().match(/^([১২12][০-৯0-9]{3}) (?:সালে|সালের লেখা|সালে কী লিখেছেন)[?।]?$/);
+   if(last?.follow&&dated)void ask(last.follow+' '+dated[1]+' সালের লেখা খুঁজুন');
+   else if(last?.follow&&/^(compare (those|them)|over time|আগে কী বলেছিলেন|তখন কী বলেছিলেন|সময়ের সঙ্গে তুলনা)/i.test(question.trim()))void ask(last.follow+' নিয়ে সাল অনুযায়ী লেখাগুলো দেখান');
    else if(last&&/^(এই লেখা|এটি|এই কলাম|এটা|ওই লেখা)/.test(question.trim()))void ask(question,last.slug);
    else if(last?.follow&&/^(এ বিষয়ে|এই বিষয়ে|এ নিয়ে).*(আর|অন্য)/.test(question.trim()))void ask(last.follow+' নিয়ে কোন পাঁচটি লেখা পড়ব?');
    else if(last?.follow&&/^(এ বিষয়ে|এই বিষয়ে|আরও|আরো|অন্য বছর|আগের বছর)/.test(question.trim()))void ask(last.follow+' নিয়ে সাল অনুযায়ী লেখাগুলো দেখান');
