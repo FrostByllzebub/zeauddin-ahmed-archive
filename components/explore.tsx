@@ -1,4 +1,5 @@
 'use client';
+import {useHydrated} from '../hooks/use-hydrated';
 import {bookSize} from '../lib/phase-ten';
 import sizes from '../lib/book-bytes.json' with {type:'json'};
 import library from '../lib/reading-editions.json' with {type:'json'};
@@ -28,6 +29,7 @@ function Chart({label,values,param}:{label:string;values:[string,number][];param
 export default function Explore(){
  const [topic,pick]=useState('');
  const [today,setToday]=useState(''),[year,select]=useState<string>(years[0]),[id,choose]=useState('');
+ const ready=useHydrated();
  const [theme,setTheme]=useState(''),[paper,setPaper]=useState('');
  useEffect(()=>{
  const sync=()=>{const p=new URLSearchParams(location.search);pick(p.get('topic')||'');choose(p.get('collection')||'');if(years.includes(p.get('year')||''))select(p.get('year')!);};
@@ -78,8 +80,8 @@ export default function Explore(){
  {pair.length>1&&<><h3>তখন ও এখন · {topicNames[(Number(today.slice(-2))||0)%topicNames.length]}</h3><Rows items={[pair[pair.length-1],pair[0]]}/></>}</section>
  <section id="timeline"><h2>প্রকাশের সময়রেখা</h2>
  <div className="room-controls filters13">
- <label>লেখার বিষয় <select value={theme} onChange={e=>setTheme(e.target.value)}><option value="">সব বিষয়</option>{topicNames.map(t=><option key={t}>{t}</option>)}</select></label>
- <label>পত্রিকার নাম <select value={paper} onChange={e=>setPaper(e.target.value)}><option value="">সব পত্রিকা</option>{Array.from(new Set(works.map(a=>a.publication))).map(p=><option key={p}>{p}</option>)}</select></label>
+ <label>লেখার বিষয় <select disabled={!ready} value={theme} onChange={e=>setTheme(e.target.value)}><option value="">সব বিষয়</option>{topicNames.map(t=><option key={t}>{t}</option>)}</select></label>
+ <label>পত্রিকার নাম <select disabled={!ready} value={paper} onChange={e=>setPaper(e.target.value)}><option value="">সব পত্রিকা</option>{Array.from(new Set(works.map(a=>a.publication))).map(p=><option key={p}>{p}</option>)}</select></label>
  <button onClick={()=>{setPaper('');setTheme('');}}>সব দেখুন</button></div>
  {theme&&first&&last&&first.publishedAt.slice(0,4)!==last.publishedAt.slice(0,4)&&<a className="text-link" href={'/explore?compare='+first.slug+'&compare='+last.slug+'#compare'}>{theme} নিয়ে প্রথম ও সর্বশেষ তারিখযুক্ত লেখা পাশাপাশি পড়ুন →</a>}
  <div className="years13" aria-label="বছর অনুযায়ী লেখার সংখ্যা">{years.map((y,i)=>{const n=counts[i];return <span key={y} title={y+' · '+bn(n)}><i style={{height:Math.max(1,n*55/peak)+'px'}}/>{Number(y).toLocaleString('bn',{useGrouping:false})}<br/>{bn(n)}</span>;})}</div>

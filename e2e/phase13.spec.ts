@@ -19,11 +19,12 @@ test('topic timeline links to dated comparisons',async({page})=>{
  await section.locator('select').first().selectOption('অর্থনীতি');
  const link=section.locator('a[href*="compare="]').first();
  await expect(link).toBeVisible();await noOverflow(page);
- await link.click();await expect(page.locator('#compare summary')).toBeVisible();
+ await link.click();await expect(page.locator('#compare[open] > summary')).toBeVisible();
 });
 for(const path of ['/','/explore',article])test('day and night layout '+path,async({page})=>{
  await page.setViewportSize({width:320,height:820});await page.goto(path);
  await page.waitForFunction(()=>document.querySelector('.day-switch')&&document.fonts.status==='loaded');
+  await expect(page.locator('.day-switch')).toBeVisible();
  if(path==='/')await page.locator('.return13 summary').last().click();
  for(const mode of ['paper','night']){
   if(mode==='night'){await page.locator('.day-switch').click();await expect(page.locator('html')).toHaveAttribute('data-reader-theme','night');}

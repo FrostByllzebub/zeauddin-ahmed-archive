@@ -65,7 +65,7 @@ export function Returning(){
  <div className="room-controls"><label>সময় <select value={period} onChange={e=>change(topic,Number(e.target.value))}><option value="7">গত ৭ দিন</option><option value="30">গত ৩০ দিন</option></select></label>
  <label>পছন্দের বিষয় <select value={topic} onChange={e=>change(e.target.value,period)}><option value="">সব বিষয়</option>{topicNames.map(t=><option key={t}>{t}</option>)}</select></label></div>
  {rows.length?links(rows):<p>এই সময়ে নতুন লেখা নেই।</p>}
- <p>আপনার পছন্দের বিষয়ে নতুন লেখা থাকলে প্রথম পাতায় ফিরলে বিজ্ঞপ্তি পাবেন। এই পছন্দ ও আগের লেখার তালিকা এই ব্রাউজারেই থাকে। সাইট বন্ধ থাকলে বিজ্ঞপ্তি যাবে না।</p>
+ <p>প্রথম পাতায় ফিরলে আপনার পছন্দের বিষয়ের নতুন লেখা সম্পর্কে বিজ্ঞপ্তি পাবেন। এই পছন্দ ও আগের লেখার তালিকা এই ব্রাউজারেই থাকে। সাইট বন্ধ থাকলে বিজ্ঞপ্তি যাবে না।</p>
  <div className="room-controls"><button aria-pressed={on} onClick={toggle}>{on?'বিজ্ঞপ্তি বন্ধ করুন':'বিজ্ঞপ্তি চালু করুন'}</button>
  <button onClick={()=>navigator.clipboard?.writeText(location.origin+'/feed.xml').then(()=>say('RSS লিংক কপি হয়েছে।'),()=>say('RSS ফিড লিংকটি কপি করুন।'))}>RSS লিংক কপি করুন</button></div>
  <p>সব নতুন লেখা পেতে RSS পাঠকে এই লিংক যোগ করুন। বন্ধ করতে সেখান থেকে ফিডটি সরিয়ে দিন।</p><p aria-live="polite">{message}</p>
