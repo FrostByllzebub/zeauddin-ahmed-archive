@@ -1,4 +1,5 @@
 'use client';
+import {useHydrated} from '../hooks/use-hydrated';
 import {useState} from 'react';
 import {normalizeSearchText} from '../lib/search-normalization';
 import {translate} from '../lib/discovery';
@@ -22,6 +23,7 @@ function Passage({slug}:{slug:string}){
  }}>{busy?'খোঁজা হচ্ছে…':error?'আবার চেষ্টা করুন':'লেখার অংশ দেখুন'}</button>;
 }
 export function Timeline({hideYears,hideTerms}:{hideYears:boolean;hideTerms:boolean}){
+ const ready=useHydrated();
  const [topic,pick]=useState('অর্থনীতি'),[pair,select]=useState<string[]>([]);
  const [filter,change]=useState('');
  const term=normalizeSearchText(translate(filter));
@@ -30,13 +32,13 @@ export function Timeline({hideYears,hideTerms}:{hideYears:boolean;hideTerms:bool
  const years=[...new Set(rows.map(a=>a.publishedAt.slice(0,4)))];
  return <>
  <section className="panel15" hidden={hideYears} id="perspectives"><h2>সময় ও ভাবনা</h2>
- <label>বিষয় বাছুন <select value={topic} onChange={e=>{pick(e.target.value);select([]);change('');}}>{topicNames.map(t=><option key={t}>{t}</option>)}</select></label>
- <div className="timeline17"><label>শিরোনাম বা প্রসঙ্গ <input type="search" placeholder="যেমন ব্যাংক" value={filter} onChange={e=>{change(e.target.value);select([]);}}/></label>
+ <label>বিষয় বাছুন <select disabled={!ready} value={topic} onChange={e=>{pick(e.target.value);select([]);change('');}}>{topicNames.map(t=><option key={t}>{t}</option>)}</select></label>
+ <div className="timeline17"><label>শিরোনাম বা প্রসঙ্গ <input disabled={!ready} type="search" placeholder="যেমন ব্যাংক" value={filter} onChange={e=>{change(e.target.value);select([]);}}/></label>
  {filter&&<button type="button" onClick={()=>{change('');select([]);}}>খোঁজ মুছুন</button>}
  <span role="status">{rows.length.toLocaleString('bn')}টি লেখা</span></div>
  {years.length>1&&<div className="ends17">
  {[rows[0],rows[rows.length-1]].map((a,i)=><div key={a.slug}><small>{i?'সর্বশেষ':'সবচেয়ে পুরোনো'} · {a.publishedDateLabel}</small><a href={'/articles/'+a.slug}>{a.title}</a></div>)}
- <button type="button" onClick={()=>select([rows[0].slug,rows[rows.length-1].slug])}>প্রথম ও শেষ লেখা বাছুন</button></div>}
+ <button type="button" disabled={!ready} onClick={()=>select([rows[0].slug,rows[rows.length-1].slug])}>প্রথম ও শেষ লেখা বাছুন</button></div>}
  <p>বছর খুলে দুটি লেখা বেছে নিন। এখানে শুধু নির্দিষ্ট তারিখের লেখা আছে।</p>
  <div className="strip15">{pair.length===2?<a href={'/explore?'+new URLSearchParams([...pair.map(s=>['compare',s]),['focus',term||topic]])+'#compare'}>পাশাপাশি পড়ুন →</a>:<span aria-live="polite">{pair.length.toLocaleString('bn')} / ২</span>}{!!pair.length&&<button onClick={()=>select([])}>নির্বাচন মুছুন</button>}</div>
  {years.map(y=>{const items=rows.filter(a=>a.publishedAt.startsWith(y));return <details key={topic+y}><summary>{Number(y).toLocaleString('bn',{useGrouping:false})} · {items.length.toLocaleString('bn')}টি লেখা</summary>
