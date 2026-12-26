@@ -16,7 +16,8 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "../../components/safe-link";
 import { archiveMetadata } from "../../lib/archiveMetadata";
 import { searchTokens } from "../../lib/search-normalization";
-import {hints} from '../../lib/lookup-eight';
+import {Suggestions,keepSearch} from '../../components/find15';
+import type {Evidence} from '../../lib/passage15';
 import {parseLookup} from '../../lib/discovery';
 import { fetchArchiveJson,scoreArchiveRecord, matchingRecordIndexes, filterSearchRecords, loadSearchShard, readArchiveQuery, archiveUrl } from "../../lib/archive-search";
 import type { SearchRecord } from "../../lib/archive-search";
@@ -58,7 +59,7 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
   const initialTopic = initialParams.get("topic") ?? "";
   const [visibleCount,setVisibleCount] = useState(16);
   const nextResultFocus = useRef<number | null>(null);
-  const [excerpts,setExcerpts] = useState<Record<string,string>>({});
+  const [excerpts,setExcerpts] = useState<Record<string,Evidence>>({});
   const [topic,setTopic] = useState(topicNames.includes(initialTopic as typeof topicNames[number]) ? initialTopic : "");
   const [savedOnly,setSavedOnly] = useState(initialParams.get("saved") === "1");
   const [savedSlugs,setSavedSlugs] = useState<string[]>(() => ready ? readReaderState().saved : []);
@@ -183,7 +184,7 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
     let cancelled=false;const controller=new AbortController();
     const slugs=excerptSlugs.split(",");
     const batches=Array.from({length:Math.ceil(slugs.length/16)},(_,i)=>slugs.slice(i*16,(i+1)*16));
-    void Promise.all(batches.map(async batch=>{const params=new URLSearchParams({q:lookup.trim().slice(0,120),slugs:batch.join(",")});const response=await fetch("/api/search-excerpts?"+params,{signal:controller.signal});if(!response.ok)throw Error("Excerpt unavailable");return response.json() as Promise<Record<string,string>>;})).then(results=>{if(!cancelled)setExcerpts(Object.assign({},...results));}).catch(()=>{});
+    void Promise.all(batches.map(async batch=>{const params=new URLSearchParams({detail:"1",q:lookup.trim().slice(0,120),slugs:batch.join(",")});const response=await fetch("/api/search-excerpts?"+params,{signal:controller.signal});if(!response.ok)throw Error("Excerpt unavailable");return response.json() as Promise<Record<string,Evidence>>;})).then(results=>{if(!cancelled)setExcerpts(Object.assign({},...results));}).catch(()=>{});
     return ()=>{cancelled=true;controller.abort();};
   },[excerptSlugs,query,lookup]);
 
@@ -247,14 +248,15 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
        <button type="button" className="archive-reset" onClick={resetFilters}>সব ফিল্টার মুছুন</button></div>}
       {view.failed&&<p>ছবি খোলা যায়নি। লেখার তালিকা থেকে পড়ুন।</p>}</div>{natural&&<button onClick={applyRequest}>প্রশ্ন অনুযায়ী খুঁজুন · {natural.q} {natural.paper} {natural.from} {natural.to}</button>}
       {lookup&&lookup!==query.trim()&&<p role="status">ফলাফল দেখানো হচ্ছে · {lookup}</p>}
+      <Suggestions q={query} empty={!filteredArticles.length&&!loadingSearch} choose={v=>{setIndexError(false);setQuery(v);searchInputRef.current?.focus();}}/>
       {query.trim()&&<aside className="hints-eight" aria-label="অনুসন্ধানের সহায়তা">
-      {hints(query).length>0&&<div>আরও খুঁজুন {hints(query).map(v=><button type="button" key={v} onClick={()=>{setIndexError(false);setQuery(v);searchInputRef.current?.focus();}}>{v}</button>)}</div>}
+
       <details><summary>ফলাফল কীভাবে সাজানো হয়?</summary><p>শিরোনাম, বিষয় ও লেখার ভেতরে শব্দের মিল অনুযায়ী ফল সাজানো হয়। হুবহু বাক্যাংশ খুঁজতে উদ্ধৃতি চিহ্ন ব্যবহার করুন।</p></details></aside>}
       {topic && <p className="topic-description">{topic} · এই বিষয়ের সব লেখা</p>}
 
       <div className="sr-only" role="status" aria-live="polite">{loadingSearch ? "লেখাগুলো খোঁজা হচ্ছে" : resultLabel}</div>
       {!loadingSearch&&!indexError&&queryActive&&<SeriesResults slugs={filteredArticles.map(a=>a.article.slug)} query={query}/>}
-      {indexError ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">!</div><div><p className="eyebrow">সাময়িক সমস্যা</p><h2>এখন খোঁজা যাচ্ছে না</h2><p>পাতাটি আবার খুলে চেষ্টা করুন।</p></div></div> : filteredArticles.length === 0 ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">০</div><div><p className="eyebrow">{loadingSearch ? "খোঁজা হচ্ছে" : "ফলাফল নেই"}</p><h2>{loadingSearch ? "লেখাগুলোতে শব্দটি খোঁজা হচ্ছে" : "এই খোঁজের সঙ্গে কোনো লেখা মেলেনি"}</h2><p>{loadingSearch ? "এক মুহূর্ত অপেক্ষা করুন।" : "ফিল্টার সরিয়ে দেখুন বা ব্যাংক, নির্বাচন, মুক্তিযুদ্ধ লিখে খুঁজুন।"}</p></div></div> : <div className="archive-results" id="archive-results" aria-busy={loadingSearch}>{filteredArticles.slice(0,visibleCount).map(({ article, record }) => <article className="content-card" key={article.slug}>{view.illustrated&&view.covers[article.slug]&&<NativeImage className="thumb14" loading="lazy" width={144} height={96} src={view.covers[article.slug]} alt=""/>}<h2><Link className="archive-article-link" onClick={e=>view.remember(e.currentTarget.pathname)} href={`/articles/${article.slug}`}>{queryActive ? highlight(record.title, lookup) : article.title}</Link></h2>{queryActive && (excerpts[article.slug] || record.excerpt) && <p className="search-excerpt">{highlight(excerpts[article.slug] || record.excerpt, lookup)}</p>}<div className="article-meta">{view.seen.has(article.slug)&&<strong>পড়া হয়েছে · </strong>}{article.publication} · <time dateTime={exactPublicationDate(article)}>{article.publishedDateLabel}</time>{editions(article).slice(1).map(e=><span key={e.publication+e.publishedAt}> · {e.publication} ({e.publishedDateLabel})</span>)}</div></article>)}</div>}
+      {indexError ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">!</div><div><p className="eyebrow">সাময়িক সমস্যা</p><h2>এখন খোঁজা যাচ্ছে না</h2><p>পাতাটি আবার খুলে চেষ্টা করুন।</p></div></div> : filteredArticles.length === 0 ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">০</div><div><p className="eyebrow">{loadingSearch ? "খোঁজা হচ্ছে" : "ফলাফল নেই"}</p><h2>{loadingSearch ? "লেখাগুলোতে শব্দটি খোঁজা হচ্ছে" : "এই খোঁজের সঙ্গে কোনো লেখা মেলেনি"}</h2><p>{loadingSearch ? "এক মুহূর্ত অপেক্ষা করুন।" : "ফিল্টার সরিয়ে দেখুন বা ব্যাংক, নির্বাচন, মুক্তিযুদ্ধ লিখে খুঁজুন।"}</p></div></div> : <div className="archive-results" id="archive-results" aria-busy={loadingSearch}>{filteredArticles.slice(0,visibleCount).map(({ article, record }) => <article className="content-card" key={article.slug}>{view.illustrated&&view.covers[article.slug]&&<NativeImage className="thumb14" loading="lazy" width={144} height={96} src={view.covers[article.slug]} alt=""/>}<h2><Link className="archive-article-link" onClick={e=>{keepSearch(query);view.remember(e.currentTarget.pathname);}} href={`/articles/${article.slug}`}>{queryActive ? highlight(record.title, lookup) : article.title}</Link></h2>{queryActive && (excerpts[article.slug]?.excerpt || record.excerpt) && <p className="search-excerpt">{highlight(excerpts[article.slug]?.excerpt || record.excerpt, lookup)}</p>}{queryActive&&excerpts[article.slug]&&<div className="matches15">{excerpts[article.slug].title&&<span>শিরোনামে মিল</span>}{excerpts[article.slug].ids.length>0&&<a href={'/articles/'+article.slug+'#'+excerpts[article.slug].ids[0]} onClick={e=>{view.remember(e.currentTarget.pathname);keepSearch(query,excerpts[article.slug].ids);}}>মিল পাওয়া অনুচ্ছেদ পড়ুন ({excerpts[article.slug].ids.length.toLocaleString('bn')}) →</a>}</div>}<div className="article-meta">{view.seen.has(article.slug)&&<strong>পড়া হয়েছে · </strong>}{article.publication} · <time dateTime={exactPublicationDate(article)}>{article.publishedDateLabel}</time>{editions(article).slice(1).map(e=><span key={e.publication+e.publishedAt}> · {e.publication} ({e.publishedDateLabel})</span>)}</div></article>)}</div>}
       {filteredArticles.length>visibleCount && <button className="archive-reset" type="button" aria-controls="archive-results" disabled={!urlReady} onClick={()=>{nextResultFocus.current=visibleCount;setVisibleCount(n=>n+16);}}>{queryActive?"আরও ফলাফল দেখুন":"আরও লেখা দেখুন"}</button>}
       <details className="archive-date-note"><summary>প্রকাশের তারিখ সম্পর্কে</summary><PublicationDateNotice /></details>
     </section>

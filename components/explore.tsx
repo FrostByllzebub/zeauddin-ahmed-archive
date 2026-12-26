@@ -1,4 +1,5 @@
 'use client';
+import {Timeline} from './timeline15';
 import {useHydrated} from '../hooks/use-hydrated';
 import {bookSize} from '../lib/phase-ten';
 import sizes from '../lib/book-bytes.json' with {type:'json'};
@@ -63,7 +64,7 @@ export default function Explore(){
  const byTopic=topicNames.map(t=>works.filter(w=>topicSlugs(t).includes(w.slug)));
  const pair=byTopic[(Number(today.slice(-2))||0)%topicNames.length].filter(w=>exactPublicationDate(w));
  return <>
- <nav className="section-links" aria-label="সংকলনের বিভাগ"><a href="#topics">বিষয়</a><a href="#books">বই</a><a href="#collections">সংকলন</a><a href="#guides">বিষয় ও ধারাবাহিক</a><a href="#past">ফিরে দেখা</a><a href="#timeline">বছর ধরে পড়ুন</a><a href="#charts">পরিসংখ্যান</a><a href="/bibliography">লেখার তালিকা</a><a href={"/statistics"}>বিস্তারিত পরিসংখ্যান ↗</a></nav>
+ <nav className="section-links" aria-label="সংকলনের বিভাগ"><a href="#topics">বিষয়</a><a href="#perspectives">সময় ও ভাবনা</a><a href="#terms">পরিভাষা</a><a href="#books">বই</a><a href="#collections">সংকলন</a><a href="#guides">বিষয় ও ধারাবাহিক</a><a href="#past">ফিরে দেখা</a><a href="#timeline">বছর ধরে পড়ুন</a><a href="#charts">পরিসংখ্যান</a><a href="/bibliography">লেখার তালিকা</a><a href={"/statistics"}>বিস্তারিত পরিসংখ্যান ↗</a></nav>
  <section className="topic-seven" id="topics"><h2>বিষয় বেছে নিন</h2><div>{topicNames.map(t=><a key={t} href={'/explore?topic='+encodeURIComponent(t)}>{t}</a>)}</div>
  <button type="button" disabled={!today} onClick={()=>{const link=document.createElement('a');link.href='/articles/'+works[Math.floor(Math.random()*works.length)].slug;link.click();}}>যেকোনো একটি লেখা পড়ুন</button></section>
  <section id="books" className="book-list"><h2>বাছাই করা কলামের বই</h2><p>অনলাইনে পড়ুন অথবা পিডিএফ ও ইপাব সংস্করণ নামিয়ে রাখুন।</p><ol>{library.books.map(b=><li key={b.id}><a className="cover-ten" href={'/books/'+b.id}><NativeImage src={b.cover} width={612} height={408} loading="lazy" alt=""/><strong>{b.title}</strong></a>
@@ -73,7 +74,7 @@ export default function Explore(){
  <div className="room-grid">{collections.map((c,i)=><a className="room-card" key={c.id} href={'/explore?collection='+c.id}>
  <NativeImage src={i===1?'/articles/2025-06-14-obosheshe-note-bazaare-esheche.webp':cover(c.topic)} width={612} height={408} loading="lazy" alt=""/>
  <small>{bn(c.slugs.length)}টি লেখা</small><strong>{c.title} ↗</strong></a>)}</div></section>
- <section id="guides"><h2>বিষয় ও ধারাবাহিক</h2>{[false,true].map(parts=><nav className="room-controls" aria-label={parts?"ধারাবাহিক":"বিষয়"} key={String(parts)}>{guides.filter(g=>!!g.parts===parts).map(g=><a key={g.id} href={g.path}>{g.title}</a>)}</nav>)}</section><section id="past"><h2>ফিরে দেখা</h2>
+ <Timeline/><section id="guides"><h2>বিষয় ও ধারাবাহিক</h2>{[false,true].map(parts=><nav className="room-controls" aria-label={parts?"ধারাবাহিক":"বিষয়"} key={String(parts)}>{guides.filter(g=>!!g.parts===parts).map(g=><a key={g.id} href={g.path}>{g.title}</a>)}</nav>)}</section><section id="past"><h2>ফিরে দেখা</h2>
  {exact.length>0&&<><h3>আজকের দিনে</h3><Rows items={exact}/></>}
  {five.length>0&&<><h3>পাঁচ বছর আগে এই মাসে</h3><Rows items={five.slice(0,3)}/></>}
  {!!month.length&&<><h3>এই মাসে অতীতে</h3><Rows items={month.filter(a=>!five.includes(a)).slice(0,4)}/></>}

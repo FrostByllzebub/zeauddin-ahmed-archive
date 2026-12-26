@@ -3,6 +3,8 @@ import {useEffect,useRef,useState,type FormEvent} from 'react';
 import {Evidence,ReadingList} from './reading-research';
 import {engage} from '../lib/engage';
 import {usePathname} from 'next/navigation';
+import {definitions} from '../lib/terms15';
+import {normalizeSearchText} from '../lib/search-normalization';
 import {subjects} from '../lib/topics';
 import {assistantSuggestions,containsContact,isAssistantReply,type AssistantReply} from '../lib/assistant-policy';
 
@@ -31,6 +33,11 @@ export default function ArchiveAssistant(){
     if(busy)return;const text=value.trim();setError('');
     if(text.length<2||text.length>240){setError('২ থেকে ২৪০ অক্ষরের মধ্যে প্রশ্ন লিখুন।');input.current?.focus();return;}
     if(containsContact(text)){setError('ইমেইল, ফোন নম্বর বা ব্যক্তিগত তথ্য দেবেন না।');input.current?.focus();return;}
+    const term=definitions.find(([word])=>normalizeSearchText(text).startsWith(normalizeSearchText(word)));
+    if(term&&/কাকে বলে|কী বোঝায়|মানে কী|অর্থ কী|ব্যাখ্যা করুন|বলতে কী|^.{2,30} কী[?।]?$/.test(text)&&!/লেখক|লিখেছেন|বলেছেন|তুলনা|এই লেখা/.test(text)){
+      const reply:AssistantReply={mode:'search',answer:term[0]+' — '+term[1],reason:'glossary',sources:[],searchUrl:'/archive?q='+encodeURIComponent(term[0])};
+      setTurns(old=>[...old.slice(-5),{question:text,reply}]);setQuestion('');return;
+    }
     const controller=new AbortController();pending.current=controller;setBusy(true);
     const timer=setTimeout(()=>controller.abort(),25000);
     try{
@@ -45,7 +52,11 @@ export default function ArchiveAssistant(){
   }
   function submit(e:FormEvent){
    e.preventDefault();
-   const last=turns.at(-1)?.reply.sources[0];
+   const previous=turns.at(-1)?.reply;
+   const last=previous?.sources[0];
+   const current=path?.startsWith('/articles/')?path.split('/')[2]:undefined;
+   if(previous?.reason==='glossary'&&/^(এ বিষয়ে|এ নিয়ে|এই বিষয়ে)/.test(question.trim())){void ask(previous.answer.split(' — ')[0]+' '+question);return;}
+   if(current&&/^(এই লেখার|এই কলামের|এই নিবন্ধ|এখানে |এই প্রবন্ধ)/.test(question.trim())){void ask(question,current);return;}
    if(path?.startsWith('/articles/')&&/^(এই লেখায়|এই লেখাতে|এই কলামে)/.test(question.trim())){void ask(question,path.split('/')[2]);return;}
    if(last?.follow&&/^(compare (those|them)|over time|আগে কী বলেছিলেন|তখন কী বলেছিলেন|সময়ের সঙ্গে তুলনা)/i.test(question.trim()))void ask(last.follow+' নিয়ে সাল অনুযায়ী লেখাগুলো দেখান');
    else if(last&&/^(এই লেখা|এটি|এই কলাম|এটা|ওই লেখা)/.test(question.trim()))void ask(question,last.slug);
@@ -83,11 +94,11 @@ export default function ArchiveAssistant(){
            requestAnimationFrame(()=>Array.from(document.querySelectorAll<HTMLElement>('.site-menu summary')).find(s=>s.offsetWidth)?.focus({preventScroll:true}));
           }}>এই ট্যাবে লুকান · ‘আরও’ থেকে খুলুন</button>
           <p id="assistant-description" className="assistant-intro">আমি প্রকাশিত লেখা খুঁজতে সাহায্য করি। AI মূল লেখা থেকে প্রাসঙ্গিক উদ্ধৃতি বেছে দেয়—লিংক থেকে পুরো প্রসঙ্গ মিলিয়ে নিন। এটি লেখকের হয়ে কথা বলে না।</p>
-          {!turns.length&&<div className="assistant-welcome"><h3>কোন বিষয়ে পড়তে চান?</h3><p>বিষয়টি লিখুন, অথবা একটি প্রশ্ন বেছে নিন।{topic&&' এই কলাম নিয়ে জানতে “এই লেখায়” দিয়ে শুরু করুন।'}</p><div className="assistant-suggestions">{path?.startsWith('/articles/')&&<button type="button" disabled={busy} onClick={()=>void ask('এই লেখার মূল বক্তব্য',path.split('/')[2])}>এই লেখার মূল বক্তব্য</button>}
+          {!turns.length&&<div className="assistant-welcome"><a href="/explore#terms">শব্দের অর্থ দেখুন</a><h3>কোন বিষয়ে পড়তে চান?</h3><p>বিষয়টি লিখুন, অথবা একটি প্রশ্ন বেছে নিন।{topic&&' এই কলাম নিয়ে জানতে “এই লেখায়” দিয়ে শুরু করুন।'}</p><div className="assistant-suggestions">{path?.startsWith('/articles/')&&<button type="button" disabled={busy} onClick={()=>void ask('এই লেখার মূল বক্তব্য',path.split('/')[2])}>এই লেখার মূল বক্তব্য</button>}
           <button type="button" disabled={busy} onClick={()=>void ask('২০১৯ থেকে ২০২৬ মূল্যস্ফীতি তুলনা করুন')}>বিভিন্ন বছরে মূল্যস্ফীতি</button>{topic&&<button disabled={busy} onClick={()=>void ask(topic+' নিয়ে সাল অনুযায়ী লেখাগুলো দেখান')}>{topic} নিয়ে বিভিন্ন বছরের লেখা</button>}<ReadingList/>{assistantSuggestions.map(q=><button type="button" key={q} disabled={busy} onClick={()=>void ask(q)}>{q}</button>)}</div></div>}
           {turns.map((turn,index)=><section ref={index===turns.length-1?result:undefined} className="assistant-turn" key={index} aria-label={`প্রশ্ন ${index+1}`}>
             <p className="assistant-question">{turn.question}</p>
-            <div className="assistant-answer"><p className="assistant-mode">{turn.reply.mode==='ai'?'AI নির্বাচিত উদ্ধৃতি':'আর্কাইভ অনুসন্ধান'}</p><p>{turn.reply.answer}</p>{!!turn.reply.sources.length&&<><small>উদ্ধৃতিগুলো লেখকের নিজস্ব বক্তব্য। ঘটনার বিবরণ জানতে মূল লেখা পড়ুন।</small><CopyAnswer reply={turn.reply}/>{turn.reply.sources.length>1&&<a href={"/explore?"+new URLSearchParams([...turn.reply.sources.slice(0,3).map(s=>["compare",s.slug]),["focus",turn.reply.sources[0].follow||""]])+"#compare"}>সূত্রগুলো পাশাপাশি পড়ুন</a>}</>}
+            <div className="assistant-answer"><p className="assistant-mode">{turn.reply.reason==='glossary'?'আর্কাইভের টীকা':turn.reply.mode==='ai'?'AI নির্বাচিত উদ্ধৃতি':'আর্কাইভ অনুসন্ধান'}</p><p>{turn.reply.answer}</p>{turn.reply.reason==='glossary'&&<a href="/explore#terms">বিষয় ও পরিভাষা →</a>}{!!turn.reply.sources.length&&<><small>উদ্ধৃতিগুলো লেখকের নিজস্ব বক্তব্য। ঘটনার বিবরণ জানতে মূল লেখা পড়ুন।</small><CopyAnswer reply={turn.reply}/>{turn.reply.sources.length>1&&<a href={"/explore?"+new URLSearchParams([...turn.reply.sources.slice(0,3).map(s=>["compare",s.slug]),["focus",turn.reply.sources[0].follow||""]])+"#compare"}>সূত্রগুলো পাশাপাশি পড়ুন</a>}</>}
               {!!turn.reply.sources.length&&<ol className="assistant-sources" aria-label="উত্তরের সূত্র">{turn.reply.sources.map(s=><li key={s.id}>
                 <a href={'/articles/'+s.slug}><span>[{s.id}]</span> {s.title}</a><small>{s.publication} · {s.date}</small><p>“{s.excerpt}”</p>{s.anchor&&<Evidence slug={s.slug} anchor={s.anchor}/>}{s.anchor&&<a href={'/articles/'+s.slug+'#'+s.anchor}>মূল অনুচ্ছেদ →</a>}
               </li>)}</ol>}

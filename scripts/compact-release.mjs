@@ -64,3 +64,19 @@ for (const file of fs.readdirSync('dist/client/articles',{recursive:true})){
  }
 }
 console.log('Deployment bytes saved:',saved);
+
+// Preserve the source artwork. Reject missing or unreadable covers, and
+// report atypical aspect ratios and low resolutions for visual review.
+const mapping='dist/client/archive-art.json';
+if(fs.existsSync(mapping)){
+ const covers=JSON.parse(fs.readFileSync(mapping,'utf8'));
+ const review=[];
+ for(const [slug,url] of Object.entries(covers)){
+  const {width,height}=await sharp('dist/client'+url).metadata();
+  if(!width||!height)throw Error('Invalid cover: '+slug);
+  if(width<600||height<360||Math.abs(width/height-1.5)>.02)review.push({slug,width,height});
+ }
+ fs.mkdirSync('output/editorial',{recursive:true});
+ fs.writeFileSync('output/editorial/cover-review.json',JSON.stringify(review,null,2));
+ console.log('Cover mappings checked:',Object.keys(covers).length,'manual crop review:',review.length);
+}

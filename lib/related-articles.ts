@@ -3,6 +3,8 @@ import { searchTokens } from './search-normalization';
 import { startingSlugs,subjects } from './topics';
 const stop=new Set(searchTokens('বাংলাদেশ মানুষ তাদের তিনি তিনি তার তারা এবং কিন্তু অথবা থেকে জন্য সঙ্গে একটি অনেক কোনো যেমন তেমন হচ্ছে হয়েছে ছিলেন আমাদের আমার আপনার আমরা তাহলে কারণ যখন তখন এখন এমন যারা শুধু পর্যন্ত নিয়ে করতে করেন করা করে নয় আছে হবে'));
 let vectors:Map<string,Map<string,number>>|undefined;
+const pools=new Map<string,typeof articles>();
+export function relatedPool(slug:string){const defaults=relatedArticles(slug);return pools.get(slug)??defaults;}
 const cache=new Map<string,typeof articles>();
 function articleVectors(){
  if(vectors)return vectors;
@@ -17,11 +19,14 @@ export function relatedArticles(slug:string) {
  const current=articles.find(a=>a.slug===slug);if(!current)return [];
  const all=articleVectors(),vector=all.get(slug)!;const topic=subjects[slug]?.topics[0];
  const ranked=articles.filter(a=>a.slug!==slug && a.publicationStatus!=='unpublished').map(article=>({article,score:(topic && subjects[article.slug]?.topics.includes(topic) ? 0.18 : 0)+[...vector].reduce((sum,[term,weight])=>sum+weight*(all.get(article.slug)!.get(term)||0),0)})).filter(a=>a.score>0).sort((a,b)=>b.score-a.score || b.article.publishedAt.localeCompare(a.article.publishedAt)).map(a=>a.article);
+ const earlier=ranked.filter(a=>a.publishedAt<current.publishedAt).slice(0,4);
+ const later=ranked.filter(a=>a.publishedAt>current.publishedAt).slice(0,4);
+ const shortlist=[...new Set([...ranked.slice(0,5),...earlier,...later])];
  const cross=ranked.find(a=>a.publishedAt.slice(0,4)!==current.publishedAt.slice(0,4)&&sharedTerms(slug,a.slug).length);
  if(cross&&!ranked.slice(0,3).includes(cross)) ranked.splice(2,0,cross);
  ranked.splice(3);
  for(const candidate of startingSlugs){if(ranked.length===3)break;const article=articles.find(a=>a.slug===candidate);if(article && candidate!==slug && !ranked.includes(article))ranked.push(article);}
- cache.set(slug,ranked);return ranked;
+ pools.set(slug,[...new Set([...shortlist,...ranked])]);cache.set(slug,ranked);return ranked;
 }
 
 export function sharedTerms(from:string,to:string){

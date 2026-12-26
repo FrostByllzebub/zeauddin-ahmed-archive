@@ -52,7 +52,7 @@ export function Portable(){
  <button onClick={()=>replace({})}>সমস্ত ব্যক্তিগত পাঠতথ্য মুছুন</button>
  </details>
  <p role="status">{message}</p>
- <details><summary>নোট ও উদ্ধৃতি · {bn(rows.length)}</summary>
+ <details id="notes15"><summary>নোট ও উদ্ধৃতি · {bn(rows.length)}</summary>
  <label>নোটে খুঁজুন <input type="search" value={query} onChange={e=>search(e.target.value)}/></label>
  {!rows.length&&<p>লেখা পড়ার সময় কোনো অংশ নির্বাচন করে নোট রাখুন।</p>}
  {rows.filter(m=>[m.quote,m.memo,titles.get(m.slug)].join(' ').normalize().includes(query.trim().normalize())).map(m=><article key={m.slug+m.index}>

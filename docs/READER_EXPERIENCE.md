@@ -85,3 +85,17 @@ The archive maintainer owns the shared screen rules in app/phase14.css. Use the 
 - Archive filters can be removed individually. The illustrated list is optional. Its local preference persists across visits. Only fetch archive-art.json for that view. Test cover decoding after packaging. The return link uses a matching archive URL, result count, order and article in session storage for up to an hour. Clearing storage resets this convenience.
 - The assistant can be hidden for the session and reopened from আরও. Check that navigation and quote controls remain usable.
 - Run e2e/phase14.spec.ts alongside the existing reader, accessibility, navigation and search journeys. Check small widths at 200% text, plus day, night and sepia settings.
+
+## Phase 15 · Discovery and personal reading
+
+Owner — archive maintainer. The archive offers suggestions without modifying the query. Spelling alternatives are suggestions only. Matching passage links use the existing paragraph map. The reader can move between best-matching paragraphs or close the controls. In-text search remains available under আরও. The last five searches opened in the tab are kept in session storage and can be cleared from the empty search screen. They stay outside the portable library.
+
+Related links use the existing subject and weighted text index, including shared names. The reader's device favors unread choices within the shortlist. Earlier and later labels require known dates. No recommendation implies a change in the author's position.
+
+In /explore#perspectives choose a subject, expand years, and select two works for comparison. Excerpts load on request. /explore#terms lists subjects and the six owner-approved notes from lib/terms15.ts. Review new explanations with the owner before adding them. The assistant handles vocabulary questions locally and labels them as archive notes. Author quotations and year comparisons still use the existing evidence rules and limits.
+
+The library groups reading history and saved works using the existing 98% completion threshold. A saved, unfinished article is in the queue. The note and quote shortcut opens the existing searchable collection. Backups, offline controls and private storage remain unchanged. Quote cards use 1200 px width and a choice of 900, 1200 or 1500 px height. QR codes refer to public paragraphs.
+
+### Editorial checks
+
+The release build writes advisory JSON under output/editorial. Review intake15.json for contact details, bylines, date/edition fields, paragraph identifiers, part labels, punctuation and overlapping articles. Overlap compares exact six-word sequences with at least 20 in common covering 55% of the smaller work. Check cover-review.json for small and non-3:2 source images. Both reports stay out of deployment and Git. These heuristics can flag intentional writing and legacy artwork. The editor decides whether to change anything. Existing permanent-link checks and rendered edition checks remain in force.

@@ -1,3 +1,4 @@
+import {intakeFlags} from './intake15';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -56,6 +57,10 @@ export function prepareDeploymentAssets(root = process.cwd(), redirects: Record<
 }
 
 if (process.argv[1]?.replaceAll('\\', '/').endsWith('/prepare-deployment-assets.ts')) {
+  const issues=intakeFlags(articles);
+  fs.mkdirSync('output/editorial',{recursive:true});
+  fs.writeFileSync('output/editorial/intake15.json',JSON.stringify({total:articles.length,issues},null,2));
+  console.log('Advisory editorial flags:',issues.length);
   const art=Object.fromEntries(articles.map(a=>{
     const src=editorialCovers[a.slug]?.src||a.heroImage;
     const deployed=legacy.includes(path.basename(src))&&src.includes('/generated-covers/')?src.replace(/\.png$/,'.webp'):src;

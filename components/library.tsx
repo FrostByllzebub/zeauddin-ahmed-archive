@@ -1,4 +1,5 @@
 'use client';
+import {Dashboard} from './dashboard15';
 import {Portable} from './portable';
 import {Picks} from './research';
 import {useEffect,useState} from 'react';
@@ -21,6 +22,7 @@ export default function Library(){
  }
  const groups=[...new Set(saved.map(s=>data.folders[s]).filter(Boolean))];
  return <><nav className="section-links" aria-label="পাঠাগারের বিভাগ"><a href="#bookmarks">সংরক্ষিত লেখা</a><a href="#recent">পড়ার ইতিহাস</a><a href="#favorites">প্রিয় বিষয়</a><a href="#personal">নোট ও ব্যাকআপ</a></nav>
+ <Dashboard saved={saved} data={data}/>
  <Picks saved={saved} favorites={data.favorites}/>
  <section id="bookmarks"><h2>সংরক্ষিত লেখা · {saved.length.toLocaleString('bn')}</h2>
  <details><summary>তালিকা নিন বা ফিরিয়ে আনুন</summary><div className="room-controls"><button onClick={download}>তালিকা ডাউনলোড</button>

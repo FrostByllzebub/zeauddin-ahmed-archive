@@ -83,6 +83,7 @@ for (const { route, title } of routes) {
     assert.equal(sectionTags.length,1,`One publisher section tag required in head: ${route}`);
     assert.deepEqual(meta('article:section'),[article.section],`Wrong publisher section: ${route}`);
     for(const key of ['description','og:description','twitter:description'])assert.deepEqual(meta(key),[description],`Wrong substantive description (${key}): ${route}`);
+    assert.deepEqual(meta('twitter:card'),['summary_large_image'],'Wrong preview layout: '+route);
     assert.deepEqual(meta('og:image'),[siteOrigin+socialImage(image)],`Wrong social image: ${route}`);
     const schemas=[...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
     assert.equal(schemas.find(s=>s['@type']==='Article')?.articleSection,article.section,`Structured publisher section missing: ${route}`);

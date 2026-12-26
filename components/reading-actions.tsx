@@ -30,11 +30,12 @@ export default function ReadingActions({title,citation,slug}:{title:string;citat
  const esc=(e:KeyboardEvent)=>{if(e.key==='Escape')setFocus(false);};
  window.addEventListener('keydown',esc);return()=>{document.documentElement.classList.remove('quiet');window.removeEventListener('keydown',esc);};},[focus]);
  async function copy(text:string){try{await navigator.clipboard.writeText(text);note('কপি হয়েছে।');}catch{note('কপি করা যায়নি।');}}
+ const [height,resize]=useState(900);
  const [qr,include]=useState(false);
  async function card(share=false){
   await document.fonts.ready;
-  const canvas=document.createElement('canvas');canvas.width=1200;canvas.height=900;const ctx=canvas.getContext('2d');if(!ctx)return;
-  ctx.fillStyle='#f6efe4';ctx.fillRect(0,0,1200,900);ctx.fillStyle='#993e30';ctx.fillRect(80,90,90,8);
+  const canvas=document.createElement('canvas');canvas.width=1200;canvas.height=height;const ctx=canvas.getContext('2d');if(!ctx)return;
+  ctx.fillStyle='#f6efe4';ctx.fillRect(0,0,1200,height);ctx.translate(0,(height-900)/2);ctx.fillStyle='#993e30';ctx.fillRect(80,90,90,8);
   ctx.font='bold 38px serif';ctx.fillText('জিয়ার দৃষ্টিতে',80,170);
   ctx.fillStyle='#1a2028';ctx.font='46px serif';let line='';const lines:string[]=[];
   for(const w of ('“'+quote+'”').split(/\s+/)){
@@ -87,6 +88,7 @@ export default function ReadingActions({title,citation,slug}:{title:string;citat
  <button onClick={()=>copy('“'+quote+'” — '+citation+' '+url+anchor)}>উদ্ধৃতি কপি</button>
  <button onClick={()=>copy(url+anchor+':~:text='+encodeURIComponent(quote).replaceAll('-','%2D'))}>উদ্ধৃতির লিংক</button>
  <button onClick={()=>copy(url+anchor)}>অনুচ্ছেদের লিংক</button>
+ <label>কার্ডের আকার <select value={height} onChange={e=>resize(Number(e.target.value))}><option value="900">আড়াআড়ি</option><option value="1200">বর্গাকার</option><option value="1500">লম্বা</option></select></label>
  <label><input type="checkbox" checked={qr} onChange={e=>include(e.target.checked)}/> কার্ডে কিউআর কোড দিন</label>
  <button onClick={()=>void card()}>কার্ড ডাউনলোড</button><button onClick={()=>void card(true)}>কার্ড শেয়ার করুন</button><button onClick={()=>setQuote('')}>বন্ধ</button>
  </div></Notebook></div>
