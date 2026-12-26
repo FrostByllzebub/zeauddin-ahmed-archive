@@ -1,3 +1,4 @@
+import {PageSchema} from '../../components/schema19';
 import {SectionLinks} from '../../components/sections16';
 import SiteBrand from "../../components/site-brand";
 import PublicationDateNotice from "../../components/publication-date-notice";
@@ -15,7 +16,7 @@ const sections = [
 export default function PoliciesPage() {
   return (
     <div className="site-shell policies-page">
-      <header className="site-header"><SiteBrand /></header><main id="main-content" tabIndex={-1}>
+      <header className="site-header"><SiteBrand /></header><main id="main-content" tabIndex={-1}><PageSchema route="/policies"/>
       <div className="policy-document">
         <header className="policy-heading">
           <h1>সম্পাদনা ও গোপনীয়তার নীতি</h1>

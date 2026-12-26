@@ -1,3 +1,4 @@
+import {subjects} from './topics';
 import type { ArchiveArticle } from './articles';
 import {exactPublicationDate} from './publication-dates';
 
@@ -10,10 +11,12 @@ export function isRepresentativeArticleImage(image:string){
 export function articleStructuredData(article:ArchiveArticle,heroImage:string){
  const origin='https://zeauddinahmed.com';
  const date=exactPublicationDate(article);
- return {'@context':'https://schema.org','@type':'Article',headline:article.title,wordCount:article.body.flatMap(b=>b.paragraphs).join(' ').trim().split(/\s+/u).length,url:origin+'/articles/'+article.slug,'@id':origin+'/articles/'+article.slug+'#article',articleSection:article.section,description:articleDescription(article),
+ const info=subjects[article.slug];
+ return {'@context':'https://schema.org','@type':'Article',headline:article.title,wordCount:article.body.flatMap(b=>b.paragraphs).join(' ').trim().split(/\s+/u).length,url:origin+'/articles/'+article.slug,'@id':origin+'/articles/'+article.slug+'#article',articleSection:article.section,
+  ...(info?{keywords:info.keywords,about:info.topics.map(name=>({'@type':'Thing',name}))}:{}),description:articleDescription(article),
   ...(isRepresentativeArticleImage(heroImage)?{image:origin+heroImage}:{}),...(date?{datePublished:date}:{}),inLanguage:'bn-BD',
   author:{'@type':'Person',name:article.author,alternateName:'Zeauddin Ahmed','@id':origin+'/about#author',url:origin+'/about'},publisher:{'@type':'Organization',name:'জিয়ার দৃষ্টিতে',url:origin},
-  isPartOf:{'@type':'WebSite',name:'জিয়ার দৃষ্টিতে',url:origin},mainEntityOfPage:origin+'/articles/'+article.slug};
+  isPartOf:{'@type':'WebSite','@id':origin+'/#website',name:'জিয়ার দৃষ্টিতে',url:origin},mainEntityOfPage:origin+'/articles/'+article.slug};
 }
 
 export function socialImage(image: string) {

@@ -15,6 +15,7 @@ export function isAssistantReply(value:unknown):value is AssistantReply{
 export function containsContact(value:string){return /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i.test(value)||/[+০-৯\d][০-৯\d\s()-]{7,}[০-৯\d]/.test(value.replace(/(?:[১২][০-৯]{3}|[12]\d{3})\s*[-–]\s*(?:[১২][০-৯]{3}|[12]\d{3})/g,''));}
 export function evidenceOptions(source:Pick<AssistantSource,'excerpt'>){return passageSentences(source.excerpt).filter(text=>!containsContact(text)
   && !/(?:এই|সেই|ওই) (?:মুক্তিযোদ্ধা|ব্যক্তি|নারী|পুরুষ|লেখক|নেতা)(?:[টিরকে]+)?(?:\s|[।,]|$)/u.test(text)
+  && !/^(?:এ কারণে|সেই কারণে|তাই বলে|এতে করে|এমনটা|এ কথার|ওই ঘটনার|এঁরা|তাঁরাও)\s/u.test(text)
   && !/^(?:উল্লিখিত|উপরোক্ত|পূর্বোক্ত|এই দুটি|সেই দুটি|এ দুটির)/.test(text)
   && !/\?$|(?:কী|কেন|কেমন|কিভাবে|কীভাবে).*[!?]$/.test(text));}
 export function validatedAnswer(value:unknown,sources:AssistantSource[],question=''):string|null{

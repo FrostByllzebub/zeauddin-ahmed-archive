@@ -52,9 +52,18 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const sourceLink = articleSourceLink(article);
   const sourceUrl = sourceLink?.url;
   const structuredData = articleStructuredData(article, heroImage);
+  const trail={'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
+    {name:'প্রথম পাতা',item:'https://zeauddinahmed.com/'},{name:'আর্কাইভ',item:'https://zeauddinahmed.com/archive'},
+    {name:article.title,item:structuredData.url}
+  ].map((row,i)=>({'@type':'ListItem',position:i+1,...row}))};
+  const alt=coverDescription(heroImage,cover?.alt,article.title);
 
   return <div className="site-shell">
     {/* React hoists this into head; the framework metadata serializer omits Open Graph section. */}
+    <script type="application/ld+json" dangerouslySetInnerHTML={{__html:structuredDataJson(trail)}} />
+    <meta name="twitter:image:alt" content={alt}/>
+    <meta property="og:locale" content="bn_BD"/>
+    <meta property="og:site_name" content="জিয়ার দৃষ্টিতে"/>
     <meta property="article:section" content={article.section} />
     {legacyArticleSlugs[slug] && <meta httpEquiv="refresh" content={`0;url=/articles/${article.slug}`} />}
     <header className="site-header"><SiteBrand /></header><main id="main-content" tabIndex={-1}>

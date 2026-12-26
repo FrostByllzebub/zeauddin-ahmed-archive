@@ -9,6 +9,7 @@ import library from '../lib/reading-editions.json' with {type:'json'};
 import {guides} from '../lib/guides';
 import {useEffect,useState} from 'react';
 import {archiveMetadata} from '../lib/archiveMetadata';
+import {themes,nearby,matchesTheme} from '../lib/themes19';
 import {topicNames,topicSlugs} from '../lib/topics';
 import collections from '../lib/collections.json' with {type:'json'};
 import {editions} from '../lib/editions';
@@ -45,20 +46,30 @@ export default function Explore(){
    document.getElementById(fragment)?.scrollIntoView({block:'start',behavior:'instant'});
   }
  },[fragment]);
+ const [filter19,setFilter19]=useState('');
  const [topic,pick]=useState('');
  const [today,setToday]=useState(''),[year,select]=useState<string>(years[0]),[id,choose]=useState('');
  const ready=useHydrated();
  const [theme,setTheme]=useState(''),[paper,setPaper]=useState('');
  useEffect(()=>{
- const sync=()=>{const p=new URLSearchParams(location.search);pick(p.get('topic')||'');choose(p.get('collection')||'');if(years.includes(p.get('year')||''))select(p.get('year')!);};
+ const sync=()=>{const p=new URLSearchParams(location.search);setFilter19('');pick(p.get('topic')||'');choose(p.get('collection')||'');if(years.includes(p.get('year')||''))select(p.get('year')!);};
  sync();window.addEventListener('popstate',sync);
  const clock=setTimeout(()=>setToday(new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Dhaka'}).format(new Date())),0);
  return()=>{clearTimeout(clock);window.removeEventListener('popstate',sync);};
  },[]);
  if(topicNames.includes(topic)){
-  const items=works.filter(w=>topicSlugs(topic).includes(w.slug)).sort((a,b)=>a.publishedAt.localeCompare(b.publishedAt));
+  const all=works.filter(w=>topicSlugs(topic).includes(w.slug)).sort((a,b)=>a.publishedAt.localeCompare(b.publishedAt));
+  const [intro,...terms]=themes[topic];
+  const counts=terms.map(term=>({term,count:all.filter(w=>matchesTheme(w.slug,w.title,term)).length})).filter(r=>r.count);
+  const items=filter19?all.filter(w=>matchesTheme(w.slug,w.title,filter19)):all;
+  const links=nearby(topic);
   return <section className="topic-seven"><a href="/explore">সব বিষয়</a><h2>{topic}</h2>
-  <a href={'/archive?topic='+encodeURIComponent(topic)}>এই বিষয়ে খুঁজুন · {bn(items.length)}টি লেখা</a>
+  <aside className="theme19"><p>{intro}</p>
+   {!!counts.length&&<nav aria-label="প্রসঙ্গ বাছুন">{['',...counts.map(r=>r.term)].map(t=><button type="button" key={t} aria-pressed={filter19===t} onClick={()=>setFilter19(t)}>{t||'সব প্রসঙ্গ'}</button>)}</nav>}
+   <p role="status">{filter19||topic} · {bn(items.length)}টি লেখা</p>
+   {!!links.length&&<nav aria-label="কাছাকাছি বিষয়">সম্পর্কিত বিষয় {links.map(r=><a key={r.name} href={'/explore?topic='+encodeURIComponent(r.name)}>{r.name}</a>)}</nav>}
+  </aside>
+  <a href={'/archive?topic='+encodeURIComponent(topic)}>এই বিষয়ে খুঁজুন · {bn(all.length)}টি লেখা</a>
   {years.slice().reverse().map(y=>{const list=items.filter(w=>w.publishedAt.startsWith(y));return list.length?<details key={y}><summary>{Number(y).toLocaleString('bn',{useGrouping:false})} · {bn(list.length)}টি লেখা</summary><Rows items={list}/></details>:null;})}
   </section>;
  }

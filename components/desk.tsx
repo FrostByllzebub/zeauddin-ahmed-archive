@@ -1,4 +1,5 @@
 'use client';
+import {Trends} from './trends19';
 import {QualityQueue,type Quality17} from './quality17';
 import {ReviewTwelve} from './review-twelve';
 import {Studio,Report} from './studio';
@@ -29,7 +30,7 @@ export default function Desk(){
  <div id="health">{report&&<QualityQueue report={report}/>}<Health counts={counts}/></div><div id="board"><ReviewTwelve/><Board/><History/></div>
  <details id="art-register"><summary>প্রচ্ছদ পর্যালোচনা</summary><p>শিরোনাম বেছে নিয়ে মূল লেখায় প্রচ্ছদ ও বিকল্প পাঠ মিলিয়ে দেখুন।</p><CoverReview/></details>
  <details id="trends"><summary>পাঠের প্রবণতা · গত ২৮ দিন</summary><p>প্রতি দলে অন্তত ১০টি ঘটনা হলে দেখা যায়। একই ব্যক্তির একাধিক পাঠ থাকতে পারে।</p>
- <Report counts={counts}/>{!counts.length&&<p>পর্যাপ্ত তথ্য এখনও নেই।</p>}
+ <Trends counts={counts}/><Report counts={counts}/>{!counts.length&&<p>পর্যাপ্ত তথ্য এখনও নেই।</p>}
  {Object.entries(popular).map(([t,n])=><p key={t}>{t} · {n.toLocaleString('bn')}</p>)}
  <ol>{totals(counts).sort((a,b)=>(b.metrics.open||0)-(a.metrics.open||0)).slice(0,15).map(({slug,metrics})=><li key={slug}><a href={'/articles/'+slug}>{archiveMetadata.find(a=>a.slug===slug)?.title}</a> · {Object.entries(metrics).map(([k,n])=>labels[k]+' '+n.toLocaleString('bn')).join(' · ')}</li>)}</ol>
  <ol>{counts.map(c=><li key={[c.page,c.device,c.metric].join(':')}>{archiveMetadata.find(a=>a.slug===c.page.slice(5))?.title} · {labels[c.metric]||c.metric} · {c.device} · {c.count.toLocaleString('bn')}</li>)}</ol></details>

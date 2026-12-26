@@ -1,3 +1,4 @@
+import {PageSchema} from '../../components/schema19';
 import SiteBrand from "../../components/site-brand";
 import Link from "../../components/safe-link";
 import { MemorySubmissionForm } from "../../components/memory-submission-form";
@@ -6,7 +7,7 @@ import { MemoryManagement } from "../../components/memory-management";
 export default function MemoriesPage() {
   return (
     <div className="site-shell memories-page">
-      <header className="site-header"><SiteBrand /></header><main id="main-content" tabIndex={-1}>
+      <header className="site-header"><SiteBrand /></header><main id="main-content" tabIndex={-1}><PageSchema route="/memories"/>
       <section className="memories-hero" aria-labelledby="memories-title">
         <div>
           <h1 id="memories-title">

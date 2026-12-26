@@ -23,7 +23,7 @@ const sources=[
  ['BDPratidin','https://www.bd-pratidin.com/editorial',/^\/editorial\/\d{4}/]
 ];
 const known=new Set(articles.flatMap(a=>editions(a).map(e=>key(e.originalUrl))).filter(Boolean));
-const corpus=articles.map(a=>({slug:a.slug,title:a.title,body:a.body.flatMap(s=>s.paragraphs).join(' ')}));
+const corpus=articles.map(a=>({slug:a.slug,title:a.title,alternates:[...editions(a).slice(1).map(e=>e.title),...(a.sourceEditions||[]).map(e=>e.title)],body:a.body.flatMap(s=>s.paragraphs).join(' ')}));
 const seen=new Set(),queue=[],health=[];
 const compareDate=s=>s.normalize('NFC').replace(/[০-৯]+/g,n=>String(Number(n.replace(/[০-৯]/g,d=>'০১২৩৪৫৬৭৮৯'.indexOf(d))))).replace(/[\s,]+/g,'');
 const id=u=>createHash('sha256').update(key(u)).digest('hex').slice(0,24);
@@ -165,7 +165,7 @@ const pending=fs.readdirSync(folder).filter(name=>/^[a-f0-9]{24}$/.test(name)&&f
 const checkedAt=new Date().toISOString();
 fs.writeFileSync(path.join(folder,'queue.json'),JSON.stringify({checkedAt,queue,health,pending,details:pending.map(code=>{
  const {source,title,kind,capture,matches}=JSON.parse(fs.readFileSync(path.join(folder,code,'candidate.json')));
- return {code,source,title,kind,capture,matches:matches?.map(m=>m.slug)};
+ return {code,source,title,kind,capture,matches:matches?.map(m=>m.slug),evidence:matches?.map(({slug,reasons,score})=>({slug,reasons,score}))};
  })},null,2));
 console.log(JSON.stringify({checkedAt,health,candidates:queue.length}));
 if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,['## Public column watch','Review required: '+queue.length,...health.map(h=>'- '+h.source+' — '+h.status+' · checked '+h.checked+' · new '+h.added),'Partial or unavailable sources require manual review. No public posting.'].join('\n')+'\n');

@@ -1,3 +1,4 @@
+import {PageSchema} from '../../../components/schema19';
 import {Chapters} from '../../../components/sections16';
 import {notFound} from 'next/navigation';
 import {getArticle} from '../../../lib/articles';
@@ -18,7 +19,7 @@ export default async function Book({params}:Props){
  const works=b.slugs.map(getArticle);
  if(works.some(a=>!a||a.rightsStatus!=='full_text_permitted'||a.publicationStatus==='unpublished'))notFound();
  return <div className="site-shell"><header className="site-header"><SiteBrand /></header>
- <main id="main-content" tabIndex={-1} className="reading-room guide book">
+ <main id="main-content" tabIndex={-1} className="reading-room guide book"><PageSchema route={'/books/'+id}/>
  <div className="guide-lead"><div><small>জিয়াউদ্দীন আহমেদ · নির্বাচিত কলাম</small><h1>{b.title}</h1><p>{b.intro}</p>
  <nav className="room-controls"><a href="#toc">সূচিপত্র</a>{['PDF','EPUB'].map(f=><a key={f} download href={'/editions/'+id+'.'+f.toLowerCase()}>{f} ডাউনলোড ↓</a>)}</nav></div>
  <figure><NativeImage src={b.cover} width={612} height={408} alt=""/><figcaption className="art-credit">আর্কাইভের জন্য এআই দিয়ে তৈরি প্রতীকী প্রচ্ছদ</figcaption></figure></div>

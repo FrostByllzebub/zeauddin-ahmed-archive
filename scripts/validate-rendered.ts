@@ -15,6 +15,7 @@ assert(directory && fs.existsSync(directory), 'A real built HTML directory is re
 const decode = (s: string) => s.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&#x27;', "'").replaceAll('&lt;', '<').replaceAll('&gt;', '>');
 const routes = [...sitePages.map(page => ({ route: page.path, title: page.title })),
   ...articles.map(article => ({ route: `/articles/${article.slug}`, title: `${article.title} | জিয়ার দৃষ্টিতে` }))];
+const seenDescriptions=new Set<string>(),seenTitles=new Set<string>();
 const destinations=new Set<string>(routes.map(r=>r.route));
 destinations.add('/admin');
 for (const { route, title } of routes) {
@@ -47,6 +48,18 @@ for (const { route, title } of routes) {
   assert.equal(decode(html.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? ''), title, `Wrong title: ${route}`);
   const ogUrl = html.match(/<meta\b[^>]*property="og:url"[^>]*>/)?.[0].match(/content="([^"]+)"/)?.[1];
   assert.equal(ogUrl?.replace(/\/$/, ''), (siteOrigin + route).replace(/\/$/, ''), `Wrong share URL: ${route}`);
+  const json=[...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
+  const expected=route.startsWith('/articles/')?'Article':route==='/'?'WebSite':route==='/about'?'ProfilePage':route.startsWith('/guide/')||route.startsWith('/books/')||['/archive','/bibliography','/explore'].includes(route)?'CollectionPage':'WebPage';
+  const identity=json.find(row=>row['@type']===expected);
+  assert(identity?.['@context']==='https://schema.org'&&identity.url===siteOrigin+route,'Missing or invalid structured identity '+route);
+  if(expected==='Article'){
+   const trail=json.find(row=>row['@type']==='BreadcrumbList')?.itemListElement;
+   assert.deepEqual(trail?.map((t:{position:number;item:string})=>[t.position,t.item]),[[1,siteOrigin+'/'],[2,siteOrigin+'/archive'],[3,identity.url]],'Breadcrumb drift '+route);
+   assert(identity.author['@id']===siteOrigin+'/about#author'&&identity.keywords.length&&identity.about.length,'Missing author or themes '+route);
+   assert(!seenDescriptions.has(identity.description)&&!seenTitles.has(title),'Duplicate article preview '+route);
+   seenDescriptions.add(identity.description);seenTitles.add(title);
+   assert(!/<meta[^>]+name="robots"[^>]+content="[^"]*noindex/i.test(html),'Unexpected noindex '+route);
+  }
   for (const image of html.matchAll(/<img\b[^>]*src="([^"]+)"[^>]*>/g)) {
     if (image[1].startsWith('/')) {
       assert(fs.existsSync(path.join(directory, decode(image[1]).split('?')[0])), `Missing rendered image asset: ${route}: ${image[1]}`);
@@ -81,6 +94,7 @@ for (const { route, title } of routes) {
     const head=html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/)?.[1]??'';
     const sectionTags=[...head.matchAll(/<meta\b[^>]*>/g)].filter(m=>m[0].includes('property="article:section"'));
     assert.equal(sectionTags.length,1,`One publisher section tag required in head: ${route}`);
+    assert(meta('twitter:image:alt').some(v=>v.trim())&&meta('og:locale').includes('bn_BD'),'Missing accessible preview '+route);
     assert.deepEqual(meta('article:section'),[article.section],`Wrong publisher section: ${route}`);
     for(const key of ['description','og:description','twitter:description'])assert.deepEqual(meta(key),[description],`Wrong substantive description (${key}): ${route}`);
     assert.deepEqual(meta('twitter:card'),['summary_large_image'],'Wrong preview layout: '+route);

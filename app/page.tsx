@@ -1,3 +1,4 @@
+import {PageSchema} from '../components/schema19';
 import {coverDescription} from '../lib/cover-description';
 import editions from '../lib/reading-editions.json' with {type:'json'};
 import {editorialCovers} from '../lib/editorialCovers';
@@ -24,7 +25,7 @@ export default function Home() {
   const [latest,...recentArticles] = articles.filter(a=>a.publicationStatus!=='unpublished').sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.title.localeCompare(b.title, "bn")).slice(0, 4);
   const cover=editorialCovers[latest.slug];
   return <div className="site-shell home-page">
-    <header className="site-header"><SiteBrand /></header><main id="main-content" tabIndex={-1}>
+    <header className="site-header"><SiteBrand /></header><main id="main-content" tabIndex={-1}><PageSchema route="/"/>
     <section className="home-hero" aria-labelledby="home-title">
       <h1 id="home-title">জিয়াউদ্দীন আহমেদের<span>কলাম ও প্রবন্ধ</span></h1>
       <div className="home-discovery">

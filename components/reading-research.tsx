@@ -41,6 +41,7 @@ export function InText(){
  <ol>{matches.map(m=><li key={m.id}><a onClick={()=>select(matches.indexOf(m))} href={'#'+m.id}>{m.text.slice(0,80)}…</a></li>)}</ol></details>{matches.length>0&&<PassageBar index={index} count={matches.length} go={go} close={()=>update('')}/>}</>;
 }
 export function Evidence({slug,anchor}:{slug:string;anchor:string}){
+ const [context,show]=useState<string[]>([]);
  const [text,set]=useState('');
  return <details onToggle={async e=>{
   if(!e.currentTarget.open||text||!/^p-\d+-\d+$/.test(anchor)||!archiveMetadata.some(a=>a.slug===slug))return;
@@ -49,9 +50,15 @@ export function Evidence({slug,anchor}:{slug:string;anchor:string}){
    if(!r.ok)throw Error();
    const p=new DOMParser().parseFromString(await r.text(),'text/html').getElementById(anchor);
    if(!p?.matches('.article-body p'))throw Error();
+   const paragraphs=Array.from(p.ownerDocument.querySelectorAll('.article-body p[id]'));
+   const index=paragraphs.indexOf(p);
+   if(index>=0)show([paragraphs[index-1]?.textContent||'',paragraphs[index+1]?.textContent||'']);
    set(p.textContent||'');
   }catch{set('অনুচ্ছেদটি মূল লেখায় পড়ুন।');}
- }}><summary>প্রসঙ্গসহ পড়ুন</summary><p>{text||'খোলা হচ্ছে…'}</p></details>;
+ }}><summary>প্রসঙ্গসহ পড়ুন</summary>
+ {context[0]&&<details><summary>আগের অনুচ্ছেদ</summary><p>{context[0]}</p></details>}
+ <p>{text||'খোলা হচ্ছে…'}</p>
+ {context[1]&&<details><summary>পরের অনুচ্ছেদ</summary><p>{context[1]}</p></details>}</details>;
 }
 export function ReadingList(){
  const [items,set]=useState<typeof archiveMetadata[number][]>([]);

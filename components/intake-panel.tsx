@@ -2,7 +2,8 @@
 import {useState} from 'react';
 import {confirmedVersions,proofHints,type EditionInput} from '../lib/editorial-review';
 import {archiveMetadata} from '../lib/archiveMetadata';
-export type Packet={files:{name:string;sha256:string}[];notes:string[];matches:{slug:string;score:number}[];author:string;publishedAt:string;resolvedUrl:string};
+const reasons:Record<string,string>={'exact-title':'একই শিরোনাম','edition-title':'অন্য সংস্করণের শিরোনাম','similar-title':'কাছাকাছি শিরোনাম','shared-text':'অনেকটা একই লেখা','partial-text':'কিছু অংশে মিল'};
+export type Packet={files:{name:string;sha256:string}[];notes:string[];matches:{slug:string;score:number;reasons?:string[]}[];author:string;publishedAt:string;resolvedUrl:string};
 export function IntakePanel({load,packet,rows,update,body}:{load:(p:Packet,fields:Record<string,string>)=>void;packet?:Packet;rows:EditionInput[];update:(items:EditionInput[])=>void;body:string}){
  const [error,set]=useState('');
  async function open(file:File){
@@ -23,7 +24,7 @@ export function IntakePanel({load,packet,rows,update,body}:{load:(p:Packet,field
  function replace(i:number,value:Partial<EditionInput>){update(rows.map((row,j)=>j===i?{...row,...value}:row));}
  return <><label>ব্যক্তিগত পর্যালোচনা ফাইল<input type="file" accept=".json" onChange={e=>{const f=e.target.files?.[0];if(f)void open(f);e.target.value='';}}/></label>
  <p role="status">{error}</p>{packet&&<><p>{packet.author} · {packet.publishedAt} · {packet.files.length}টি ফাইল</p>
- {packet.notes.some(n=>n.startsWith("HOLD")||n.startsWith("Insufficient"))&&<p role="alert">প্রকাশ স্থগিত রাখুন। মূল পাতা, পিডিএফ ও ছবি আবার পরীক্ষা করুন।</p>}{packet.notes.map((n,i)=><p key={i}>{n}</p>)}{packet.matches.map(m=><p key={m.slug}>পাঠের মিল · <a href={'/articles/'+m.slug}>{archiveMetadata.find(a=>a.slug===m.slug)?.title}</a> ({Math.round(m.score*100)}%)</p>)}</>}
+ {packet.notes.some(n=>n.startsWith("HOLD")||n.startsWith("Insufficient"))&&<p role="alert">প্রকাশ স্থগিত রাখুন। মূল পাতা, পিডিএফ ও ছবি আবার পরীক্ষা করুন।</p>}{packet.notes.map((n,i)=><p key={i}>{n}</p>)}{packet.matches.map(m=><p key={m.slug}>পাঠের মিল · <a href={'/articles/'+m.slug}>{archiveMetadata.find(a=>a.slug===m.slug)?.title}</a> ({Math.round(m.score*100)}%) {Array.isArray(m.reasons)&&m.reasons.filter(r=>typeof r==="string"&&Object.hasOwn(reasons,r)).map(r=>reasons[r]).join(" · ")}</p>)}</>}
  <details><summary>বানান ও বাক্য পরীক্ষা · {hints.length}</summary>{hints.map(h=><p key={h.paragraph+h.why}>অনুচ্ছেদ {h.paragraph} · {h.why}</p>)}</details>
  <details><summary>একাধিক প্রকাশনা</summary><p>মূলটিসহ প্রতিটি সংস্করণ যোগ করুন। প্রথম নিশ্চিত তারিখটি প্রাধান্য পাবে।</p>
  {rows.map((r,i)=><fieldset key={i}><legend>সংস্করণ {i+1}</legend>

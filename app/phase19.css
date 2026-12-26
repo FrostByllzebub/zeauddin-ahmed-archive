@@ -1,0 +1,17 @@
+.bio19 p[lang=en]{font:1.05rem/1.7 system-ui,sans-serif;max-width:62ch}
+.site-shell .theme19{display:block;margin:1.25rem 0;padding:1rem;border-inline-start:3px solid var(--ink);background:var(--tint18);border-radius:.25rem}
+.theme19 p{max-width:58ch;line-height:1.75}
+.site-shell .theme19 nav{display:flex;flex-wrap:wrap;gap:.5rem;margin-block:.75rem}
+.site-shell .theme19 :is(button,a),.export19 summary{font:inherit;color:var(--ink);cursor:pointer;min-height:44px;padding:.55rem .8rem}
+.site-shell .theme19 button{background:var(--paper);border:1px solid var(--line);border-radius:.5rem}
+.site-shell .theme19 button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.site-shell .theme19 a{text-decoration:underline;text-underline-offset:.2em}
+.export19{margin-block:1rem;border-block:1px solid var(--line);padding-block:.5rem}
+.export19 li{overflow-wrap:anywhere;line-height:1.7;margin-block:.6rem}
+@media print{
+ body:has(.export19[open]) .nine details.export19[open]{display:block!important}
+ body:has(.export19[open]) .export19 ol{display:block;max-height:none;overflow:visible}
+ body:has(.export19[open]) :is(.site-header,.site-footer,.quick-nav,.assistant-launcher,.export19 .room-controls,.export19 summary){display:none!important}
+ body:has(.export19[open]) main :not(:has(.export19)):not(.export19,.export19 *){display:none!important}
+ body:has(.export19[open]) .export19 li{break-inside:avoid}
+}
