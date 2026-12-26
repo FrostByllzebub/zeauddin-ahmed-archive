@@ -11,11 +11,16 @@ test('illustrated results, order and return to a later record',async({page})=>{
  const href=await row.getAttribute('href');
  await row.click();
  await expect(page.locator('.reader-preferences')).toBeAttached();
+ await page.route('http://127.0.0.1:4173/archive-art.json',async route=>{
+  await new Promise(resolve=>setTimeout(resolve,450));
+  await route.fallback();
+ });
  await page.locator('.end14 a[data-return]').click();
  await expect(page.getByRole('combobox',{name:'সাজান',exact:true})).toHaveValue('old');
  await expect(row).toHaveAttribute('href',href!);
  await expect(row).toBeInViewport();
  await expect(page.locator('.thumb14')).toHaveCount(32);
+ await expect(row).toBeInViewport();
  await noOverflow(page);
 });
 

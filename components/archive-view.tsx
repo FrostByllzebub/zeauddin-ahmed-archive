@@ -34,7 +34,25 @@ export function useArchiveView(ready:boolean,loaded:boolean,rows:number,count:nu
     sessionStorage.removeItem(position);
     requestAnimationFrame(()=>{
      const target=Array.from(document.querySelectorAll<HTMLAnchorElement>('.archive-article-link')).find(a=>a.pathname===state.article);
-     target?.focus({preventScroll:true});target?.scrollIntoView({block:'center'});
+     if(!target)return;
+     target.focus({preventScroll:true});
+     // Late covers, fonts and snippets can change the height of preceding rows.
+     // Keep the return point visible until the reader takes over.
+     const events=['wheel','touchstart','pointerdown','keydown'];
+     const reveal=()=>{
+      if(!target.isConnected){stop();return;}
+      const box=target.getBoundingClientRect();
+      if(box.top<80||box.bottom>innerHeight-90)target.scrollIntoView({block:'center',behavior:'instant'});
+     };
+     const observer=new ResizeObserver(reveal);
+     const deadline=setTimeout(stop,5000);
+     function stop(){
+      clearTimeout(deadline);observer.disconnect();
+      for(const event of events)window.removeEventListener(event,stop,true);
+     }
+     for(const event of events)window.addEventListener(event,stop,{passive:true,capture:true});
+     observer.observe(document.querySelector('#archive-results')||document.body);
+     target.scrollIntoView({block:'center',behavior:'instant'});
     });
    }catch{restored.current=true;}
   },0);
