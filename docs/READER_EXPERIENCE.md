@@ -70,3 +70,9 @@ In Explore choose a subject or publication above the year chart. Compare the ear
 After a build, run node --import ./scripts/register-typescript.mjs scripts/desk-report.mjs and load output/desk/report.json in the authorized dashboard. Import the discovery queue separately. The stage filters count imported records only. Check suspected matches before approval and export the decision journal. No decision publishes automatically.
 
 The build also produces output/desk/covers.json. Review original files outside 3:2, below 600 by 400, over 300 KiB, duplicate bytes or low edge detail. These are hints. Never replace an original on a heuristic alone. Missing artwork blocks the build. Existing delivery compression and caption-free frames remain in use.
+
+## Shared navigation and section layout · archive maintainer
+
+Use the home section links to jump to the latest column, recent articles, library, subjects or editorial picks. The desktop আরও menu includes books, bibliography, statistics and policies. On small screens use the five destinations along the bottom. আরও also contains the collection, author and memory links there. Escape closes the panel and returns focus to its trigger. Clicking outside or moving focus away dismisses it. The book shortcut opens /explore#books.
+
+Maintain both menus in components/site-menu.tsx. Shared rules in app/navigation.css are scoped to screen layouts. Check narrow screens, enlarged text, keyboard use, night and quiet modes, and print when changing navigation. The independent offline reader uses public/offline/reader.css and cache v5.

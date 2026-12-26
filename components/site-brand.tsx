@@ -1,3 +1,4 @@
+import {SiteMenu} from "./site-menu";
 import DaySwitch from "./day-switch";
 import NativeImage from "./native-image";
 import Link from "./safe-link";
@@ -14,6 +15,7 @@ export default function SiteBrand() {
     <Link href="/library">পাঠাগার</Link>
     <Link href="/memories">স্মৃতির খাতা</Link>
     <Link href="/about">পরিচিতি</Link>
+    <SiteMenu/>
   </nav>
   <DaySwitch /></>;
 }

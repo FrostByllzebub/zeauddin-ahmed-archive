@@ -14,3 +14,5 @@ details{border-color:var(--line)}
 section{padding:1rem;background:var(--surface);margin-top:2rem}
 h1,h2{line-height:1.4}h2{margin:0;font-size:1.4rem}
 #storage{font-size:1rem}
+
+@media screen{header{padding-block:1rem}section{border:1px solid var(--line);border-radius:10px}h2{border-inline-start:4px solid currentColor;padding-inline-start:.65em}summary{padding-block:.8rem;cursor:pointer}button{min-height:44px;border-radius:7px}}

@@ -21,6 +21,7 @@ import "./home.css";
 import "./phase12.css";
 import "./sections.css";
 import "./phase13.css";
+import "./navigation.css";
 import {ReaderNav} from "../components/reader-nav";
 export const metadata: Metadata = {
   manifest:"/reader.webmanifest", metadataBase: new URL("https://zeauddinahmed.com"), title: "জিয়ার দৃষ্টিতে — সমাজ, সময় ও মানুষের কথা", description: "জিয়াউদ্দীন আহমেদের প্রকাশিত বাংলা কলাম ও প্রবন্ধের যাচাইকৃত ডিজিটাল আর্কাইভ।", alternates: { canonical: "/", types: { "application/rss+xml": "/feed.xml" } }, openGraph: { type: "website", siteName: "জিয়ার দৃষ্টিতে", locale: "bn_BD", title: "জিয়ার দৃষ্টিতে — সমাজ, সময় ও মানুষের কথা", description: "জিয়াউদ্দীন আহমেদের প্রকাশিত বাংলা কলাম ও প্রবন্ধের যাচাইকৃত ডিজিটাল আর্কাইভ।", url: "/" }, twitter: { card: "summary", title: "জিয়ার দৃষ্টিতে — সমাজ, সময় ও মানুষের কথা", description: "জিয়াউদ্দীন আহমেদের প্রকাশিত বাংলা কলাম ও প্রবন্ধের যাচাইকৃত ডিজিটাল আর্কাইভ।" }, icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" } };
