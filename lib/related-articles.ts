@@ -1,3 +1,4 @@
+import exclusions from './exclusions18.json' with {type:'json'};
 import series from './series.json' with {type:'json'};
 import stats from './reading-stats.json' with {type:'json'};
 import {exactPublicationDate} from './publication-dates';
@@ -29,9 +30,9 @@ const cache=new Map<string,typeof articles>();
 function articleVectors(){
  if(vectors)return vectors;
  const frequencies=new Map<string,Map<string,number>>(),documents=new Map<string,number>();
- for(const article of articles){const counts=new Map<string,number>();for(const term of searchTokens(article.body.flatMap(s=>s.paragraphs).join(' '))){if(term.length<4 || stop.has(term) || /[0-9০-৯]/.test(term))continue;counts.set(term,(counts.get(term)||0)+1);}frequencies.set(article.slug,counts);for(const term of counts.keys())documents.set(term,(documents.get(term)||0)+1);}
+ for(const article of articles){const counts=new Map<string,number>();for(const term of searchTokens(article.body.flatMap(s=>s.paragraphs).join(' '))){if(term.length<4 || stop.has(term) || /[0-9০-৯]/.test(term))continue;const root=key(term);counts.set(root,(counts.get(root)||0)+1);}frequencies.set(article.slug,counts);for(const term of counts.keys())documents.set(term,(documents.get(term)||0)+1);}
  vectors=new Map();
- for(const article of articles){const counts=frequencies.get(article.slug)!;const titleTerms=new Set(searchTokens(article.title));const scores=[...counts].filter(([term])=>(documents.get(term)||0)<articles.length*.45).map(([term,count])=>[term,(1+Math.log(count))*Math.log(1+articles.length/(documents.get(term)||1))*(titleTerms.has(term)?3:1)] as const).sort((a,b)=>b[1]-a[1]).slice(0,30);const norm=Math.sqrt(scores.reduce((sum,[,weight])=>sum+weight*weight,0))||1;vectors.set(article.slug,new Map(scores.map(([term,weight])=>[term,weight/norm])));}
+ for(const article of articles){const counts=frequencies.get(article.slug)!;const titleTerms=new Set(searchTokens(article.title));const scores=[...counts].filter(([term])=>(documents.get(term)||0)<articles.length*.45).map(([term,count])=>[term,(1+Math.log(count))*Math.log(1+articles.length/(documents.get(term)||1))*(titleTerms.has(term)?3:1)] as const).sort((a,b)=>b[1]-a[1]).slice(0,50);const norm=Math.sqrt(scores.reduce((sum,[,weight])=>sum+weight*weight,0))||1;vectors.set(article.slug,new Map(scores.map(([term,weight])=>[term,weight/norm])));}
  return vectors;
 }
 export function relatedArticles(slug:string) {
@@ -39,28 +40,36 @@ export function relatedArticles(slug:string) {
  const current=articles.find(a=>a.slug===slug);if(!current)return [];
  const all=articleVectors(),vector=all.get(slug)!;const topic=subjects[slug]?.topics[0];
  const main=features.get(slug)!;
- const ranked=articles.filter(a=>a.slug!==slug&&a.publicationStatus!=='unpublished').map(article=>{
+ const excluded=new Set(exclusions.filter(([from])=>from===slug).map(([,to])=>to));
+ const ranked=articles.filter(a=>!excluded.has(a.slug)&&a.slug!==slug&&a.publicationStatus!=='unpublished').map(article=>{
   const f=features.get(article.slug)!;
   let score=topic&&subjects[article.slug]?.topics.includes(topic) ? .09:0;
   const other=all.get(article.slug)!;
-  for(const [term,weight] of vector)score+=weight*(other.get(term)||0);
+  let overlap=0;
+  for(const [term,weight] of vector)overlap+=weight*(other.get(term)||0);
+  score+=overlap;
   for(const t of main.title)score+=f.title.has(t)?Math.max(.16,.56/Math.sqrt(1+(titleFrequency.get(t)||0)/10)):f.keywords.has(t) ? .12:0;
   for(const t of main.keywords)score+=f.keywords.has(t) ? .13:0;
   if(main.series&&main.series===f.series)score+=2;
   if(main.entities.some(m=>f.entities.includes(m)))score+=.07;
-  return {article,score};
+  // Prefer actual textual or keyword support over date, broad topic and name alone.
+  const supported=overlap>0||subjects[slug]?.keywords.some(k=>subjects[article.slug]?.keywords.includes(k));
+  if(!supported&&!(main.series&&main.series===f.series))score*=.16;
+  return {article,score,supported};
  }).filter(a=>a.score>0).sort((a,b)=>b.score-a.score||b.article.publishedAt.localeCompare(a.article.publishedAt));
  // Resolve close matches across dates and publishers without promoting weak matches.
+ const supported=ranked.filter(r=>r.supported||r.score>=2);
+ const candidates=supported.length>=5?supported:ranked;
  const order:typeof articles=[];
  const years=new Set<string>(),papers=new Set<string>();
- while(ranked.length&&order.length<12){
+ while(candidates.length&&order.length<12){
   let best=0,high=-1;
-  for(let i=0;i<Math.min(20,ranked.length);i++){
-   const {article:a,score}=ranked[i];
+  for(let i=0;i<Math.min(20,candidates.length);i++){
+   const {article:a,score}=candidates[i];
    const adjusted=score*(1+(years.has(a.publishedAt.slice(0,4))?0:.09)+(papers.has(a.publication)?0:.06));
    if(adjusted>high){best=i;high=adjusted;}
   }
-  const a=ranked.splice(best,1)[0].article;
+  const a=candidates.splice(best,1)[0].article;
   order.push(a);years.add(a.publishedAt.slice(0,4));papers.add(a.publication);
  }
  for(const candidate of startingSlugs){if(order.length>=3)break;const a=articles.find(a=>a.slug===candidate);if(a&&candidate!==slug&&!order.includes(a)&&a.publicationStatus!=='unpublished')order.push(a);}

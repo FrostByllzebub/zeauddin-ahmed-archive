@@ -1,4 +1,6 @@
 import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+import reviewed from './covers18.json' with {type:'json'};
 import sharp from 'sharp';
 import {articles} from '../lib/articles.ts';
 import {editorialCovers} from '../lib/editorialCovers.ts';
@@ -28,7 +30,9 @@ for(const a of articles){
  const size=art||articleImages[src];
  if(!images.has(src))images.set(src,await sharp('public'+src).metadata().catch(()=>null));
  const image=images.get(src);
- if(!image||!size||image.width!==size.width||image.height!==size.height||Math.abs(image.width/image.height-1.5)>.05)check(slug,'image');
+ const approval=reviewed[slug];
+ const framed=approval?.src===src&&image&&approval.sha256===createHash('sha256').update(fs.readFileSync('public'+src)).digest('hex');
+ if(!image||!size||image.width!==size.width||image.height!==size.height||(!framed&&Math.abs(image.width/image.height-1.5)>.05))check(slug,'image');
  if(!a.publication.trim()||!a.publishedDateLabel.trim()||a.publication!==a.publication.trim()||/^\d{4}-\d\d-\d\d$/.test(a.publishedAt)&&new Date(a.publishedAt+'T00:00:00Z').toJSON()?.slice(0,10)!==a.publishedAt)check(slug,'metadata');
  const links=relatedArticles(slug);
  if(links.length!==3||new Set(links.map(l=>l.slug)).size!==3||links.some(l=>!slugs.has(l.slug)||l.slug===slug))check(slug,'links');

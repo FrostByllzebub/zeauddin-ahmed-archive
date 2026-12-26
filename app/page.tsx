@@ -37,7 +37,7 @@ export default function Home() {
     </section>
 
     <nav className="home-index" aria-label="প্রথম পাতার বিভাগ">
-      <a href="#latest">সর্বশেষ কলাম</a><a href="#editors-picks">লেখকের বাছাই</a><a href="#home-topics">বিষয়</a><a href="#home-library">পাঠাগার</a><a href="#rediscover16">ফিরে দেখা</a>
+      <a href="#latest">সর্বশেষ কলাম</a><a href="#recent-posts">সাম্প্রতিক কলাম</a><a href="#editors-picks">লেখকের বাছাই</a><a href="#home-topics">বিষয়</a><a href="#home-library">পাঠাগার</a><a href="#rediscover16">ফিরে দেখা</a>
     </nav>
     <section id="latest" className="lead-column" aria-labelledby="latest-title">
       <figure><NativeImage src={cover?.src||latest.heroImage} alt={coverDescription(cover?.src||latest.heroImage,cover?.alt,latest.title)} {...articleImages[cover?.src||latest.heroImage]} /></figure>

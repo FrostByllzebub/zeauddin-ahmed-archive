@@ -15,4 +15,4 @@ for(const group of groups)for(const slug of group){
  else console.log(current.title,'=>',picks.map(a=>a.title).join(' | '));
 }
 console.log({hits,count,percent:100*hits/count});
-if(count<100||hits/count<.95)throw Error('Recommendation benchmark below threshold');
+if(count<100||hits/count<.98)throw Error('Recommendation benchmark below threshold');

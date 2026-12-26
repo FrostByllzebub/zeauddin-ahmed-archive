@@ -15,7 +15,7 @@ import {normalizeSearchText} from '../lib/search-normalization';
 import {editions} from '../lib/editions';
 type Count={page:string;metric:string;device:string;count:number};
 const labels:Record<string,string>={bookDownload:'বই ডাউনলোডের অনুরোধ',compareRead:'তুলনা থেকে পাঠ',open:'খুলেছেন',finish:'শেষ পর্যন্ত',save:'সংরক্ষণ',empty:'ফলাফল নেই',useful:'সহায়ক',miss:'সহায়ক নয়',noanswer:'সূত্র মেলেনি',noComparison:'তুলনার সূত্র মেলেনি',noPassage:'লেখায় উত্তর মেলেনি'};
-const steps=['মূল কপি সংরক্ষণ','প্রকাশ ও অধিকার যাচাই','পিডিএফ ও স্ক্রিনশট','বানান ও যতিচিহ্ন','প্রচ্ছদ পর্যালোচনা','সম্পাদকের অনুমোদন','স্টেজিং পরীক্ষা','প্রকাশ','ব্যাকআপ ও যাচাই'];
+const steps=['একই লেখা আগে এসেছে কি না','মূল কপি সংরক্ষণ','প্রকাশ ও অধিকার যাচাই','পিডিএফ ও স্ক্রিনশট','বানান ও যতিচিহ্ন','প্রচ্ছদ পর্যালোচনা','বিষয়, পর্ব ও সম্পর্কিত লেখা','খোঁজ, শিরোনাম ও সহজপাঠ্যতা','সম্পাদকের অনুমোদন','স্টেজিং পরীক্ষা','প্রকাশ','ব্যাকআপ ও যাচাই'];
 export default function Desk(){
  const [counts,set]=useState<Count[]>();
  const [report,setReport]=useState<Quality17>();
@@ -74,8 +74,8 @@ function Health({counts}:{counts:Count[]}){
 function Intake(){
  const [packet,put]=useState<Packet>(),[rows,update]=useState<EditionInput[]>([]);
  const [fields,change]=useState<Record<string,string>>({}),[checks,mark]=useState<string[]>([]),[decisions,vote]=useState<Record<number,boolean>>({});
- const field=(name:string,label:string,type='text')=><label key={name}>{label}<input type={type} value={fields[name]||''} onChange={e=>change({...fields,[name]:e.target.value})}/></label>;
- const text=(name:string,label:string)=><label>{label}<textarea rows={6} value={fields[name]||''} onChange={e=>{change({...fields,[name]:e.target.value});vote({});}}/></label>;
+ const field=(name:string,label:string,type='text')=><label key={name}>{label}<input type={type} value={fields[name]||''} onChange={e=>{change({...fields,[name]:e.target.value});mark([]);}}/></label>;
+ const text=(name:string,label:string)=><label>{label}<textarea rows={6} value={fields[name]||''} onChange={e=>{change({...fields,[name]:e.target.value});mark([]);vote({});}}/></label>;
  const parts=(t='')=>t.trim()?t.trim().split(/\n\s*\n/):[];
  const original=parts(fields.original),draft=parts(fields.revised||fields.original);
  const matches=archiveMetadata.filter(a=>editions(a).some(e=>fields.title&&normalizeSearchText(e.title)===normalizeSearchText(fields.title))||a.slug===fields.workId);
@@ -90,15 +90,23 @@ function Intake(){
  }
  return <><p>খসড়া শুধু খোলা পাতায় থাকে। বন্ধ করার আগে ফাইল রাখুন। প্রকাশের জন্য আলাদা অনুমোদন ও পরীক্ষা প্রয়োজন।</p>
  <Studio fields={fields} restore={f=>{change(f);vote({});mark([]);update([]);put(undefined);}}/>
- <IntakePanel packet={packet} body={fields.revised||fields.original||''} rows={rows} update={update} load={(p,f)=>{put(p);change(f);vote({});mark([]);update([]);}}/>
+ <IntakePanel packet={packet} body={fields.revised||fields.original||''} rows={rows} update={value=>{mark([]);update(value);}} load={(p,f)=>{put(p);change(f);vote({});mark([]);update([]);}}/>
  <button type="button" disabled={!fields.original} onClick={()=>{change({...fields,revised:propose(fields.revised||fields.original)});vote({});mark([]);}}>খসড়ায় বানান ও যতিচিহ্নের প্রস্তাব দেখুন</button>
  <label>সংশোধনের কারণ বা সম্পাদকের মন্তব্য<input value={fields.reason||''} onChange={e=>change({...fields,reason:e.target.value})}/></label><p>সিদ্ধান্তের অপেক্ষায় · {draft.filter((p,i)=>original[i]!==p&&!(i in decisions)).length}</p>
  <div className="room-grid">{field('title','শিরোনাম')}{field('workId','স্লাগ')}{field('publication','পত্রিকা')}{field('publishedAt','প্রকাশ','date')}{field('publishedDateLabel','বাংলায় তারিখ')}{field('originalUrl','মূল লিংক','url')}{field('sourceTextPath','মূল কপির অবস্থান')}{field('heroImage','প্রচ্ছদের ফাইল')}{field('heroCaption','চিত্রের বর্ণনা')}{field('imageCredit','চিত্রের কৃতিত্ব')}{field('evidenceNotes','প্রমাণ ও ব্যাকআপের বিবরণ')}<label>প্রধান বিষয়<select onChange={e=>change({...fields,topic:e.target.value})}><option value="">বেছে নিন</option>{topicNames.map(t=><option key={t}>{t}</option>)}</select></label></div>
  {matches.map(a=><p key={a.slug}>সম্ভাব্য পুনঃপ্রকাশ · <a href={'/articles/'+a.slug} target="_blank" rel="noreferrer">{a.title}</a></p>)}
  <div className="room-grid">{text('original','মূল লেখা · অনুচ্ছেদের মাঝে ফাঁকা লাইন')}{text('revised','সংশোধিত পাঠ')}</div>
- {original.length!==draft.length?<p>দুই পাঠে অনুচ্ছেদের সংখ্যা মিলিয়ে নিন।</p>:draft.map((p,i)=>original[i]!==p&&<fieldset key={i}><legend>অনুচ্ছেদ {i+1}</legend><Compare before={original[i]} after={p}/>{[true,false].map(yes=><button key={String(yes)} aria-pressed={decisions[i]===yes} onClick={()=>vote({...decisions,[i]:yes})}>{yes?'সংশোধন গ্রহণ':'মূল পাঠ রাখুন'}</button>)}</fieldset>)}
+ {original.length!==draft.length?<p>দুই পাঠে অনুচ্ছেদের সংখ্যা মিলিয়ে নিন।</p>:draft.map((p,i)=>original[i]!==p&&<fieldset key={i}><legend>অনুচ্ছেদ {i+1}</legend><Compare before={original[i]} after={p}/>{[true,false].map(yes=><button key={String(yes)} aria-pressed={decisions[i]===yes} onClick={()=>{mark([]);vote({...decisions,[i]:yes});}}>{yes?'সংশোধন গ্রহণ':'মূল পাঠ রাখুন'}</button>)}</fieldset>)}
  <details><summary>পাঠের পূর্বরূপ</summary><h3>{fields.title}</h3><p>{fields.publication} · {fields.publishedDateLabel}</p>{review.map((p,i)=><p key={i}>{p}</p>)}</details>
+ <div className="intake18">
+ <p role="status">{fields.title||'নতুন লেখা'} · {checks.length.toLocaleString('bn')} / {steps.length.toLocaleString('bn')}টি ধাপ সম্পন্ন</p>
+ <progress aria-label="সম্পাদনার অগ্রগতি" max={steps.length} value={checks.length}/>
+ <p>পরের কাজ · {steps.find(s=>!checks.includes(s))||'তালিকা সম্পন্ন। প্রকাশের সিদ্ধান্ত সম্পাদকের।'}</p>
+ <p>আগের লেখার সঙ্গে সম্ভাব্য মিল · {new Set([...matches.map(a=>a.slug),...(packet?.matches||[]).map(a=>a.slug)]).size.toLocaleString('bn')}</p>
+ {packet&&<p>ফাইলে পাওয়া গেছে · {['pdf','jpg','jpeg','png','webp','html'].filter(ext=>packet.files.some(f=>f.name.toLowerCase().endsWith('.'+ext)&&/^[a-f0-9]{64}$/i.test(f.sha256))).join(', ')||'সংরক্ষিত কপি পরীক্ষা করুন'}</p>}
+ <p>তথ্য বদলালে আবার ধাপগুলো দেখুন। তালিকাটি খসড়ার সঙ্গে ডাউনলোড করা যায়।</p>
  {steps.map(step=><label key={step}><input type="checkbox" checked={checks.includes(step)} onChange={e=>mark(e.target.checked?[...checks,step]:checks.filter(c=>c!==step))}/>{step}</label>)}
+ </div>
  <button disabled={!ready} onClick={download}>পর্যালোচনার ফাইল রাখুন</button></>;
 }
 

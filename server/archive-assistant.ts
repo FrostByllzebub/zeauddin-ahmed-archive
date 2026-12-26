@@ -17,7 +17,7 @@ import {allowed,response,type MemoryEnv} from './memories';
 export type AssistantEnv=MemoryEnv&{CLOUDFLARE_AI_ACCOUNT_ID?:string;CLOUDFLARE_AI_TOKEN?:string;ASSISTANT_AI_FREE_CONFIRMED?:string;ASSISTANT_AI_ENABLED?:string};
 const stats=new Map<number,{counts:Map<string,number>;length:number}>();
 function intent(q:string){
- if(/প্রথম কবে|সবচেয়ে পুরোনো|প্রথম কোন/.test(q))return 'first';
+ if(/প্রথম লেখাটি|প্রথম কলাম|প্রথম কবে|সবচেয়ে পুরোনো|প্রথম কোন/.test(q))return 'first';
  if(/কোন.*পড়ব|সুপারিশ|পাঠতালিকা/.test(q))return 'reading';
  if(/মূল বক্তব্য|সারাংশ/.test(q))return 'theme';
  return '';
@@ -31,7 +31,7 @@ export function retrieveSources(question:string):{query:string;sources:Assistant
   }
   const range=comparison(question);
   const mode=intent(question);
-  const cleaned=mode?question.replace(/প্রথম কবে|সবচেয়ে পুরোনো|প্রথম কোন|সুপারিশ|পাঠতালিকা|কোন পাঁচটি লেখা পড়ব|কোন লেখা পড়ব|বুঝতে|লেখকের|লেখক|মূল বক্তব্য|সারাংশ|পড়ব|পাঁচটি/g,' '):question;
+  const cleaned=mode?question.replace(/প্রথম লেখাটি|প্রথম কলাম|কোনটি|প্রথম কবে|সবচেয়ে পুরোনো|প্রথম কোন|সুপারিশ|পাঠতালিকা|কোন পাঁচটি লেখা পড়ব|কোন লেখা পড়ব|বুঝতে|লেখকের|লেখক|মূল বক্তব্য|সারাংশ|পড়ব|পাঁচটি/g,' '):question;
   const {terms,year,query,unsupported}=assistantQuery(range?.subject??cleaned);
   if(unsupported||!terms.length)return {query,sources:[]};
   const shard=publicIndex();

@@ -11,6 +11,7 @@ import series from '../lib/series.json' with {type:'json'};
 type Part={slug:string;title:string;paragraphs:string[]};
 export default function ReadingActions({title,citation,slug}:{title:string;citation:string;slug:string}){
  const ready=useHydrated();
+ const [hideImage,toggleImage]=useState(false);
  const [focus,setFocus]=useState(false),[quote,setQuote]=useState(''),[anchor,setAnchor]=useState(''),[msg,note]=useState('');
  const [parts,show]=useState<Part[]>([]),[busy,pending]=useState(false);
  const url='https://zeauddinahmed.com/articles/'+slug;
@@ -81,7 +82,7 @@ export default function ReadingActions({title,citation,slug}:{title:string;citat
  <a href={'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url)} target="_blank" rel="noopener noreferrer">Facebook</a></div>
  <p>একটি অনুচ্ছেদ থেকে কিছু কথা বেছে নিন। তখন উদ্ধৃতি কপি, নোট লেখা ও কার্ড তৈরির সুযোগ পাবেন।</p>
 </>}
- more={<><a href="/library">আমার পাঠাগার</a>
+ more={<><button className="toggle18" type="button" aria-pressed={hideImage} onClick={()=>toggleImage(!hideImage)}>{hideImage?"প্রচ্ছদ দেখান":"প্রচ্ছদ লুকান"}</button><a href="/library">আমার পাঠাগার</a>
   {series.some(g=>g.includes(slug))&&<button disabled={!ready||busy} aria-expanded={!!parts.length} onClick={together}>{parts.length?'এক পর্বে ফিরুন':'সব পর্ব একসঙ্গে পড়ুন'}</button>}
  <InText/><Research slug={slug} citation={citation}/></>}/>
  <Notebook key={slug} slug={slug} quote={quote} anchor={anchor} close={()=>setQuote('')}><div className="room-controls">
