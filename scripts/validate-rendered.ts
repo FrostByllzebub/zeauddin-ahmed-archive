@@ -58,7 +58,7 @@ for (const { route, title } of routes) {
     assert(html.includes('2026-12-26') && html.includes('request-form'), 'Policy date and private request route required');
   }
   if (route === '/archive') {
-    assert(html.includes('<h1><em>প্রকাশিত লেখার আর্কাইভ</em></h1>'), 'Archive heading must be one italic phrase');
+    assert(html.includes('<h1><em>লেখার আর্কাইভ</em></h1>'), 'Archive heading must be one italic phrase');
     assert(!html.includes('archive-status-strip'), 'Repetitive archive status strip returned');
     assert(html.indexOf('archive-date-note') > html.indexOf('archive-results'), 'Date guidance must follow the archive results');
   }

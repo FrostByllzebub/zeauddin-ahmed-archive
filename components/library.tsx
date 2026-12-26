@@ -1,4 +1,5 @@
 'use client';
+import {useSection16} from '../hooks/use-section16';
 import {Dashboard} from './dashboard15';
 import {Portable} from './portable';
 import {Picks} from './research';
@@ -21,24 +22,41 @@ export default function Library(){
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({saved,folders})],{type:'application/json'}));a.download='zea-bookmarks.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
  }
  const groups=[...new Set(saved.map(s=>data.folders[s]).filter(Boolean))];
- return <><nav className="section-links" aria-label="পাঠাগারের বিভাগ"><a href="#bookmarks">সংরক্ষিত লেখা</a><a href="#recent">পড়ার ইতিহাস</a><a href="#favorites">প্রিয় বিষয়</a><a href="#personal">নোট ও ব্যাকআপ</a></nav>
- <Dashboard saved={saved} data={data}/>
+ const hash=useSection16();
+ const unfinished=data.history.filter(h=>h.progress<.98);
+ const positions=new Map(unfinished.map(h=>[h.slug,h.paragraph]));
+ const later=saved.filter(s=>!data.history.some(h=>h.slug===s&&h.progress>=.98));
+ const view=['recent','later','finished','bookmarks'].includes(hash)?hash:later.length?'later':unfinished.length?'recent':data.history.length?'finished':'bookmarks';
+ const list=view==='later'?later:saved;
+ const activeGroup=groups.includes(group)&&list.some(s=>data.folders[s]===group)?group:'';
+ return <>
+ <Dashboard view={view} saved={saved} data={data}/>
  <Picks saved={saved} favorites={data.favorites}/>
- <section id="bookmarks"><h2>সংরক্ষিত লেখা · {saved.length.toLocaleString('bn')}</h2>
- <details><summary>তালিকা নিন বা ফিরিয়ে আনুন</summary><div className="room-controls"><button onClick={download}>তালিকা ডাউনলোড</button>
+ <p role="status">{message}</p>
+ <section hidden={(!saved.length&&!data.history.length&&hash!=='bookmarks'&&hash!=='later')||(view!=='bookmarks'&&view!=='later')} id="bookmarks"><h2 id="later">{view==='later'?'পরে পড়ব':'সংরক্ষিত লেখা'}</h2>
+ {groups.length>0&&list.length>0&&<label>সংগ্রহ <select value={activeGroup} onChange={e=>filter(e.target.value)}><option value="">সব সংগ্রহ</option>{groups.filter(g=>list.some(s=>data.folders[s]===g)).map(g=><option key={g}>{g}</option>)}</select></label>}
+ {!list.length&&<p>এই তালিকায় এখনও কোনো লেখা নেই।</p>}
+ {list.filter(s=>!activeGroup||data.folders[s]===activeGroup).map(s=><div className="shelf-row" key={s}><a href={'/articles/'+s+(view==='later'&&positions.get(s)?'#'+positions.get(s):'')}>{titles.get(s)}</a>
+ <input key={data.folders[s]||''} aria-label={'সংগ্রহের নাম · '+titles.get(s)} placeholder="সংগ্রহের নাম" maxLength={40} defaultValue={data.folders[s]||''} onBlur={e=>commit({...data,folders:{...data.folders,[s]:e.target.value.trim()}})}/>
+ <button onClick={()=>commit(data,saved.filter(x=>x!==s))}>সরান</button></div>)}</section>
+ <section hidden={view!=='recent'&&view!=='finished'} id="recent"><h2 id="finished">{view==='finished'?'পড়া শেষ':'পড়া চালিয়ে যান'}</h2>
+ {(view==='finished'?!data.history.some(h=>h.progress>=.98):!unfinished.length)?<p>এই তালিকায় এখনও কোনো লেখা নেই।</p>:<button onClick={()=>{if(confirm('পাঠের সমস্ত ইতিহাস মুছবেন?'))commit({...data,history:[]});}}>পুরো ইতিহাস মুছুন</button>}
+ <div>
+ {data.history.filter(h=>(h.progress>=.98)===(view==='finished')&&titles.has(h.slug)).map((h,i,all)=><div key={h.slug}>{(!i||h.readAt!==all[i-1].readAt)&&<h3>{h.readAt?new Date(h.readAt).toLocaleDateString("bn",{dateStyle:"long",timeZone:"UTC"}):"আগের পাঠ · তারিখ নেই"}</h3>}<div className="shelf-row" key={h.slug}>
+ <a href={'/articles/'+h.slug+(view==='finished'?'':h.paragraph?'#'+h.paragraph:'#continue-reading')}>{titles.get(h.slug)}</a><span>{Math.round(h.progress*100).toLocaleString('bn')}%</span>
+ <button onClick={()=>commit({...data,history:data.history.filter(x=>x.slug!==h.slug)})}>ইতিহাস থেকে সরান</button></div></div>)}</div></section>
+ <details id="favorites" className="fold16" open={hash==='favorites'}><summary>আমার পছন্দ · প্রিয় বিষয়</summary><div className="room-controls">{topicNames.map(t=>{
+ const active=data.favorites.includes(t);return <button key={t} aria-pressed={active} onClick={()=>commit({...data,favorites:active?data.favorites.filter(v=>v!==t):[...data.favorites,t]})}>{t}</button>;
+ })}</div>{data.favorites.map(t=><p key={t}><a href={'/archive?topic='+encodeURIComponent(t)}>{t} নিয়ে পড়ুন →</a></p>)}</details>
+ <section id="personal"><h2>নোট ও ব্যাকআপ</h2><p>আপনার পছন্দ, নোট ও পড়ার ইতিহাস এই ব্রাউজারেই থাকে। অন্য যন্ত্রে নিতে পুরো পাঠাগারের ব্যাকআপ নিন।</p><Portable/>
+ <details><summary>সংরক্ষিত লেখার তালিকা নিন বা যোগ করুন</summary><div className="room-controls"><button onClick={download}>তালিকা ডাউনলোড</button>
  <label>তালিকা যোগ করুন <input type="file" accept=".json" onChange={async e=>{
  const file=e.target.files?.[0];e.target.value='';if(!file)return;
  try{if(file.size>64000)throw Error();const v=importBookmarks(await file.text(),new Set(titles.keys()),saved);
  commit({...data,folders:{...v.folders,...data.folders}},v.saved);}
  catch{note('সঠিক তালিকা দিন। সর্বোচ্চ ১০০টি লেখা রাখা যায়।');}
- }}/></label></div></details><p role="status">{message}</p>
- {groups.length>0&&<label>সংগ্রহ <select value={groups.includes(group)?group:''} onChange={e=>filter(e.target.value)}><option value="">সব সংগ্রহ</option>{groups.map(g=><option key={g}>{g}</option>)}</select></label>}
- {!saved.length&&<a href="/archive">আর্কাইভ থেকে লেখা বেছে নিয়ে ‘সংরক্ষণ করুন’ চাপুন →</a>}
- {saved.filter(s=>!groups.includes(group)||data.folders[s]===group).map(s=><div className="shelf-row" key={s}><a href={'/articles/'+s}>{titles.get(s)}</a>
- <input aria-label={'সংগ্রহের নাম · '+titles.get(s)} placeholder="সংগ্রহের নাম" maxLength={40} defaultValue={data.folders[s]||''} onBlur={e=>commit({...data,folders:{...data.folders,[s]:e.target.value.trim()}})}/>
- <button onClick={()=>commit(data,saved.filter(x=>x!==s))}>সরান</button></div>)}</section>
- <section id="recent"><h2>সম্প্রতি পড়েছেন</h2>
- <details className="nine"><summary>পাঠের ইতিহাস অন্য যন্ত্রে নিন</summary><p>ফাইলে লেখার পরিচয় ও পাঠের অবস্থান থাকে। এটি ব্যক্তিগত রাখুন। আমদানি করলে বর্তমান ইতিহাস বদলে যাবে।</p>
+ }}/></label></div></details>
+ <details className="nine"><summary>পড়ার ইতিহাস নিন বা ফিরিয়ে আনুন</summary><p>ফাইলে লেখার পরিচয় ও পাঠের অবস্থান থাকে। এটি ব্যক্তিগত রাখুন। আমদানি করলে বর্তমান ইতিহাস বদলে যাবে।</p>
  <button disabled={!data.history.length} onClick={()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,history:data.history})],{type:'application/json'}));a.download='reading-history.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}}>ইতিহাস ডাউনলোড</button>
  <label>ইতিহাস আমদানি <input type="file" accept=".json" onChange={async e=>{
  const f=e.target.files?.[0];e.target.value='';if(!f)return;
@@ -46,15 +64,6 @@ export default function Library(){
  if(v.version!==1||!h.length||h.length!==v.history.length||h.some(x=>!titles.has(x.slug))||new Set(h.map(x=>x.slug)).size!==h.length)throw Error();
  if(confirm('বর্তমান ইতিহাস বদলাবেন?'))commit({...shelf(),history:h},readReaderState().saved);
  }catch{note('ইতিহাসের ফাইলটি সঠিক নয়।');}
- }}/></label></details>
- {!data.history.length?<p>এখনও কোনো পাঠের ইতিহাস নেই।</p>:<button onClick={()=>{if(confirm('পাঠের সমস্ত ইতিহাস মুছবেন?'))commit({...data,history:[]});}}>ইতিহাস মুছুন</button>}
- {!!data.history.length&&[false,true].filter(done=>data.history.some(h=>(h.progress>=.98)===done)).map(done=><div key={String(done)}><h3>{done?'পড়া শেষ করেছেন':'যেখানে থেমেছিলেন'}</h3>
- {data.history.filter(h=>(h.progress>=.98)===done&&titles.has(h.slug)).map((h,i,all)=><div key={h.slug}>{(!i||h.readAt!==all[i-1].readAt)&&<h4>{h.readAt?new Date(h.readAt).toLocaleDateString("bn",{dateStyle:"long",timeZone:"UTC"}):"আগের পাঠ · তারিখ নেই"}</h4>}<div className="shelf-row" key={h.slug}>
- <a href={'/articles/'+h.slug+(done?'':'#continue-reading')}>{titles.get(h.slug)}</a><span>{Math.round(h.progress*100).toLocaleString('bn')}%</span>
- <button onClick={()=>commit({...data,history:data.history.filter(x=>x.slug!==h.slug)})}>ইতিহাস থেকে সরান</button></div></div>)}</div>)}</section>
- <section id="favorites"><h2>প্রিয় বিষয়</h2><div className="room-controls">{topicNames.map(t=>{
- const active=data.favorites.includes(t);return <button key={t} aria-pressed={active} onClick={()=>commit({...data,favorites:active?data.favorites.filter(v=>v!==t):[...data.favorites,t]})}>{t}</button>;
- })}</div>{data.favorites.map(t=><p key={t}><a href={'/archive?topic='+encodeURIComponent(t)}>{t} নিয়ে পড়ুন →</a></p>)}</section>
- <section id="personal"><h2>নোট ও ব্যাকআপ</h2><p>আপনার পছন্দ, নোট ও পড়ার ইতিহাস এই ব্রাউজারেই থাকে। অন্য যন্ত্রে নিতে পুরো পাঠাগারের ব্যাকআপ নিন।</p><Portable/></section>
+ }}/></label></details></section>
  </>;
 }

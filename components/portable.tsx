@@ -1,4 +1,5 @@
 'use client';
+import {useSection16} from '../hooks/use-section16';
 import {useState,useEffect} from 'react';
 import {snapshot,validate,pack,unpack,notesPrefix,replaceLibrary,type Snapshot,type Memo} from '../lib/portable';
 import {archiveMetadata} from '../lib/archiveMetadata';
@@ -14,6 +15,7 @@ function notes(data:Snapshot){
 }
 const bn=(n:number)=>n.toLocaleString('bn');
 export function Portable(){
+ const notesOpen=useSection16()==='notes15';
  const [phrase,set]=useState(''),[pending,preview]=useState<Snapshot>(),[message,say]=useState(''),[query,search]=useState(''),[rows,show]=useState<ReturnType<typeof notes>>([]);
  useEffect(()=>{
   function sync(){try{show(notes(validate(snapshot(localStorage),known)));}catch{say('স্থানীয় তথ্য পড়া যায়নি।');}}
@@ -52,7 +54,7 @@ export function Portable(){
  <button onClick={()=>replace({})}>সমস্ত ব্যক্তিগত পাঠতথ্য মুছুন</button>
  </details>
  <p role="status">{message}</p>
- <details id="notes15"><summary>নোট ও উদ্ধৃতি · {bn(rows.length)}</summary>
+ <details id="notes15" open={notesOpen}><summary>নোট ও উদ্ধৃতি · {bn(rows.length)}</summary>
  <label>নোটে খুঁজুন <input type="search" value={query} onChange={e=>search(e.target.value)}/></label>
  {!rows.length&&<p>লেখা পড়ার সময় কোনো অংশ নির্বাচন করে নোট রাখুন।</p>}
  {rows.filter(m=>[m.quote,m.memo,titles.get(m.slug)].join(' ').normalize().includes(query.trim().normalize())).map(m=><article key={m.slug+m.index}>

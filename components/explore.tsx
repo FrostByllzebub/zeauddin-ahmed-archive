@@ -1,4 +1,6 @@
 'use client';
+import CompareNine from './compare-nine';
+import {useSection16} from '../hooks/use-section16';
 import {Timeline} from './timeline15';
 import {useHydrated} from '../hooks/use-hydrated';
 import {bookSize} from '../lib/phase-ten';
@@ -28,6 +30,21 @@ function Chart({label,values,param}:{label:string;values:[string,number][];param
  return <div><h3>{label}</h3>{values.map(([name,count])=><a className="chart-row" key={name} href={'/archive?'+new URLSearchParams({[param]:name})}><span>{param==='year'?Number(name).toLocaleString('bn',{useGrouping:false}):name}</span><span>{bn(count)}</span><i style={{width:count/peak*100+'%'}}/></a>)}</div>;
 }
 export default function Explore(){
+ const fragment=useSection16();
+ const views=[
+  {label:'বিষয়ভিত্তিক',ids:['topics','collections']},
+  {label:'সময়ভিত্তিক',ids:['perspectives','past','timeline']},
+  {label:'বই ও ধারাবাহিক',ids:['books','guides']},
+  {label:'গবেষণা',ids:['compare','terms','charts']}
+ ];
+ const active=Math.max(0,views.findIndex(v=>v.ids.includes(fragment)));
+ const hide=(index:number)=>!!fragment&&active!==index;
+ useEffect(()=>{
+  // Restore nested fragment links after inactive panels have left the layout.
+  if(['collections','past','timeline','guides','terms','charts'].includes(fragment)){
+   document.getElementById(fragment)?.scrollIntoView({block:'start',behavior:'instant'});
+  }
+ },[fragment]);
  const [topic,pick]=useState('');
  const [today,setToday]=useState(''),[year,select]=useState<string>(years[0]),[id,choose]=useState('');
  const ready=useHydrated();
@@ -64,22 +81,23 @@ export default function Explore(){
  const byTopic=topicNames.map(t=>works.filter(w=>topicSlugs(t).includes(w.slug)));
  const pair=byTopic[(Number(today.slice(-2))||0)%topicNames.length].filter(w=>exactPublicationDate(w));
  return <>
- <nav className="section-links" aria-label="সংকলনের বিভাগ"><a href="#topics">বিষয়</a><a href="#perspectives">সময় ও ভাবনা</a><a href="#terms">পরিভাষা</a><a href="#books">বই</a><a href="#collections">সংকলন</a><a href="#guides">বিষয় ও ধারাবাহিক</a><a href="#past">ফিরে দেখা</a><a href="#timeline">বছর ধরে পড়ুন</a><a href="#charts">পরিসংখ্যান</a><a href="/bibliography">লেখার তালিকা</a><a href={"/statistics"}>বিস্তারিত পরিসংখ্যান ↗</a></nav>
- <section className="topic-seven" id="topics"><h2>বিষয় বেছে নিন</h2><div>{topicNames.map(t=><a key={t} href={'/explore?topic='+encodeURIComponent(t)}>{t}</a>)}</div>
+ <nav className="switch16" aria-label="সংকলনের বিভাগ">{views.map(({label,ids},i)=><a key={label} href={'#'+ids[0]} aria-current={i===active?'location':undefined}>{label}</a>)}</nav>
+ <div hidden={hide(3)}><CompareNine/><div className="tools16"><a href="/bibliography">লেখার তালিকা ↗</a><a href="/statistics">বিস্তারিত পরিসংখ্যান ↗</a></div></div>
+ <section className="topic-seven" hidden={hide(0)} id="topics"><h2>বিষয় বেছে নিন</h2><div>{topicNames.map(t=><a key={t} href={'/explore?topic='+encodeURIComponent(t)}>{t}</a>)}</div>
  <button type="button" disabled={!today} onClick={()=>{const link=document.createElement('a');link.href='/articles/'+works[Math.floor(Math.random()*works.length)].slug;link.click();}}>যেকোনো একটি লেখা পড়ুন</button></section>
- <section id="books" className="book-list"><h2>বাছাই করা কলামের বই</h2><p>অনলাইনে পড়ুন অথবা পিডিএফ ও ইপাব সংস্করণ নামিয়ে রাখুন।</p><ol>{library.books.map(b=><li key={b.id}><a className="cover-ten" href={'/books/'+b.id}><NativeImage src={b.cover} width={612} height={408} loading="lazy" alt=""/><strong>{b.title}</strong></a>
+ <section hidden={hide(2)} id="books" className="book-list"><h2>বাছাই করা কলামের বই</h2><p>অনলাইনে পড়ুন অথবা পিডিএফ ও ইপাব সংস্করণ নামিয়ে রাখুন।</p><ol>{library.books.map(b=><li key={b.id}><a className="cover-ten" href={'/books/'+b.id}><NativeImage src={b.cover} width={612} height={408} loading="lazy" alt=""/><strong>{b.title}</strong></a>
  <small>{b.slugs.length.toLocaleString('bn')}টি লেখা</small>
  <div className="downloads-ten">{['pdf','epub'].map((format,i)=><a key={format} download href={'/editions/'+b.id+'.'+format} aria-label={format.toUpperCase()+' · '+bookSize((sizes as Record<string,number[]>)[b.id][i])+' · '+b.title}>{format.toUpperCase()} · {bookSize((sizes as Record<string,number[]>)[b.id][i])}</a>)}</div></li>)}</ol></section>
- <section id="collections"><h2>বিষয়ভিত্তিক সংকলন</h2>
+ <section hidden={hide(0)} id="collections"><h2>বিষয়ভিত্তিক সংকলন</h2>
  <div className="room-grid">{collections.map((c,i)=><a className="room-card" key={c.id} href={'/explore?collection='+c.id}>
  <NativeImage src={i===1?'/articles/2025-06-14-obosheshe-note-bazaare-esheche.webp':cover(c.topic)} width={612} height={408} loading="lazy" alt=""/>
  <small>{bn(c.slugs.length)}টি লেখা</small><strong>{c.title} ↗</strong></a>)}</div></section>
- <Timeline/><section id="guides"><h2>বিষয় ও ধারাবাহিক</h2>{[false,true].map(parts=><nav className="room-controls" aria-label={parts?"ধারাবাহিক":"বিষয়"} key={String(parts)}>{guides.filter(g=>!!g.parts===parts).map(g=><a key={g.id} href={g.path}>{g.title}</a>)}</nav>)}</section><section id="past"><h2>ফিরে দেখা</h2>
+ <Timeline hideYears={hide(1)} hideTerms={hide(3)}/><section hidden={hide(2)} id="guides"><h2>পাঠনির্দেশিকা ও ধারাবাহিক</h2>{[false,true].map(parts=><nav className="room-controls" aria-label={parts?"ধারাবাহিক":"বিষয়"} key={String(parts)}>{guides.filter(g=>!!g.parts===parts).map(g=><a key={g.id} href={g.path}>{g.title}</a>)}</nav>)}</section><section hidden={hide(1)} id="past"><h2>ফিরে দেখা</h2>
  {exact.length>0&&<><h3>আজকের দিনে</h3><Rows items={exact}/></>}
  {five.length>0&&<><h3>পাঁচ বছর আগে এই মাসে</h3><Rows items={five.slice(0,3)}/></>}
  {!!month.length&&<><h3>এই মাসে অতীতে</h3><Rows items={month.filter(a=>!five.includes(a)).slice(0,4)}/></>}
  {pair.length>1&&<><h3>তখন ও এখন · {topicNames[(Number(today.slice(-2))||0)%topicNames.length]}</h3><Rows items={[pair[pair.length-1],pair[0]]}/></>}</section>
- <section id="timeline"><h2>প্রকাশের সময়রেখা</h2>
+ <section hidden={hide(1)} id="timeline"><h2>প্রকাশের সময়রেখা</h2>
  <div className="room-controls filters13">
  <label>লেখার বিষয় <select disabled={!ready} value={theme} onChange={e=>setTheme(e.target.value)}><option value="">সব বিষয়</option>{topicNames.map(t=><option key={t}>{t}</option>)}</select></label>
  <label>পত্রিকার নাম <select disabled={!ready} value={paper} onChange={e=>setPaper(e.target.value)}><option value="">সব পত্রিকা</option>{Array.from(new Set(works.map(a=>a.publication))).map(p=><option key={p}>{p}</option>)}</select></label>
@@ -92,7 +110,7 @@ export default function Explore(){
  <p>{bn(annual.length)}টি লেখা · প্রধান প্রকাশের তারিখ অনুযায়ী</p>
  {Array.from({length:13},(_,m)=>{const items=annual.filter(w=>exactPublicationDate(w)?Number(w.publishedAt.slice(5,7))===m:m===0);
  return items.length?<details key={year+m}><summary>{m?monthNames[m-1]:'তারিখ অনির্দিষ্ট'} · {bn(items.length)}</summary><Rows items={items}/></details>:null;})}</section>
- <section id="charts"><h2>এক নজরে সংগ্রহ</h2><p>{bn(works.length)}টি প্রকাশিত লেখা · পুনঃপ্রকাশসহ {bn(appearances.length)}টি প্রকাশনা। একটি লেখা একাধিক বিষয়ে থাকতে পারে।</p>
+ <section hidden={hide(3)} id="charts"><h2>এক নজরে সংগ্রহ</h2><p>{bn(works.length)}টি প্রকাশিত লেখা · পুনঃপ্রকাশসহ {bn(appearances.length)}টি প্রকাশনা। একটি লেখা একাধিক বিষয়ে থাকতে পারে।</p>
  <div className="room-grid">
  <Chart label="বছর অনুযায়ী প্রকাশ" param="year" values={[...new Set(appearances.map(e=>e.publishedAt.slice(0,4)))].sort().reverse().map(y=>[y,appearances.filter(a=>a.publishedAt.startsWith(y)).length])}/>
  <Chart label="পত্রিকা অনুযায়ী প্রকাশ" param="publication" values={[...new Set(appearances.map(e=>e.publication))].map(p=>[p,appearances.filter(e=>e.publication===p).length])}/>

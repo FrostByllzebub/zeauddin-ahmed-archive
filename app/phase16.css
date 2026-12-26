@@ -1,0 +1,50 @@
+/* Common section navigation, lists and secondary controls */
+.site-shell :is(.reading-room,.selection16) [hidden]{display:none!important}
+.site-shell .switch16{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.38rem;padding:.4rem;background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:1.15rem 0 1.5rem}
+.site-shell .switch16 :is(a,button){display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:.55rem .3rem;border:0;border-radius:9px;color:var(--ink);background:none;font:inherit;font-weight:600;line-height:1.55;text-decoration:none;cursor:pointer;overflow-wrap:anywhere}
+.site-shell .switch16 :is(a,button):hover{background:var(--paper);text-decoration:underline;text-underline-offset:.28em}
+.site-shell .switch16 :is([aria-current],[aria-pressed=true]){background:var(--ink);color:var(--paper)}
+.site-shell .stats-view .switch16{grid-template-columns:repeat(3,minmax(0,1fr))}
+.site-shell .tools16{display:flex;gap:.4rem 1.4rem;flex-wrap:wrap;align-items:center}
+.site-shell .tools16 a,.site-shell .next16{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:underline;text-underline-offset:.28em;cursor:pointer}
+.site-shell .next16{border:1px solid var(--line);padding:.7rem 1rem;background:var(--surface);border-radius:.55rem}
+.site-shell .fold16{margin:0;border:0;border-bottom:1px solid var(--line);padding:.35rem 0}
+.site-shell .fold16[open]{padding-bottom:1.5rem}
+.site-shell .fold16>summary{font-family:var(--serif);font-weight:600;font-size:clamp(1.12rem,2vw,1.4rem);line-height:1.55;color:var(--ink);padding:.9rem .1rem;cursor:pointer}
+.site-shell .fold16>summary::marker{color:var(--accent)}
+.site-shell .fold16>summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.site-shell .policy-section.fold16 h2{font-size:1.16rem;margin:1.2rem 0 .5rem}
+.site-shell .dashboard16{margin:0;padding:0;border:0;background:none}
+.dashboard16 p,.result16{color:var(--ink);line-height:1.7}
+.site-shell .result16{position:static;margin:1rem 0 .7rem;font-weight:600}
+.site-shell .home-reflections{display:block}
+.home-page #rediscover16{width:100%;border-top:1px solid var(--line);padding-block:var(--section-space)}
+.home-page #rediscover16 h2{font:600 clamp(1.55rem,3vw,2.1rem)/1.4 var(--serif)}
+.selection16{border-inline-start:3px solid var(--accent);padding:.5rem 1.2rem;font:500 1.3rem/1.65 var(--serif)}
+.selection16 .quote-eight,.selection16 .today-list{margin:0;border:0;padding:0}
+.selection16 .today-list small,.selection16 small{display:block;font:1rem/1.6 var(--sans);color:var(--ink)}
+.selection16 a:hover{text-decoration:underline}
+.site-shell .end14{border:0;border-block:1px solid var(--line);background:none;border-radius:0;padding:.6rem 0;gap:1rem;flex-wrap:wrap}
+.site-shell .chapter16{border-block:1px solid var(--line);padding:.8rem 0;justify-content:space-between}
+.site-shell .chapter16 a{min-height:44px;display:inline-flex;align-items:center}
+.site-shell .guide16 a{scroll-margin-block:6rem}
+@media(max-width:760px){
+ .site-shell .switch16,.site-shell .stats-view .switch16{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .site-shell .switch16 :is(a,button){font-size:1rem}
+ .site-shell .shelf-row{flex-wrap:wrap}
+ .site-shell .shelf-row input{max-width:100%;min-width:0}
+ .selection16{padding:.3rem .8rem}
+}
+@media print{
+ .site-shell .reading-room [hidden],.site-shell .guide16 li[hidden]{display:block!important}
+ .site-shell .fold16::details-content{content-visibility:visible}
+ .switch16,.next16{display:none!important}
+}
+
+.site-shell #topics.topic-seven{border-bottom:0;padding-bottom:0}
+.site-shell .chapter-mode16{margin:1.5rem 0}
+.site-shell .chapter-body16>section{border-top:1px solid var(--line);padding-top:1.5rem;margin-top:1.5rem}
+.site-shell .chapter-body16>section:focus{outline:none}
+.site-shell .chapter-body16>section:focus-visible h2{text-decoration:underline;text-underline-offset:.2em}
+.site-shell .chapter-mode16 button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.site-shell .chapter-mode16 button:focus-visible,.site-shell .switch16 :focus-visible{outline:3px solid var(--ink);outline-offset:2px}

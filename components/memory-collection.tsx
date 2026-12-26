@@ -48,9 +48,6 @@ export function MemoryCollection() {
         <div>
           <h2 id="shared-title">ভাগ করে নেওয়া স্মৃতি</h2>
         </div>
-        <a className="text-link" href="#write-memory">
-          আপনিও লিখুন ↗
-        </a>
       </div>
       {state === "loading" ? (
         <p role="status" className="memory-empty">
@@ -64,17 +61,7 @@ export function MemoryCollection() {
           </button>
         </div>
       ) : !items.length ? (
-        <div className="memory-empty">
-          <span className="memory-empty-rule" aria-hidden="true" />
-          <h3>এই খাতায় আপনার গল্পের অপেক্ষা</h3>
-          <p>
-            পর্যালোচনা ও অনুমতি সম্পন্ন হলে স্মৃতিগুলো এখানে প্রকাশিত হবে।
-            পরিচয়ের একটি মুহূর্ত দিয়েই শুরু করতে পারেন।
-          </p>
-          <a className="text-link" href="#write-memory">
-            প্রথম স্মৃতিটি লিখুন →
-          </a>
-        </div>
+        <p className="memory-empty">অনুমোদিত স্মৃতিগুলো এখানে প্রকাশিত হবে।</p>
       ) : (
         <>
           <div className="memory-card-grid">

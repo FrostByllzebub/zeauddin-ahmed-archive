@@ -19,18 +19,18 @@ function Passage({slug}:{slug:string}){
   }catch{say(true);}finally{wait(false);}
  }}>{busy?'খোঁজা হচ্ছে…':error?'আবার চেষ্টা করুন':'লেখার অংশ দেখুন'}</button>;
 }
-export function Timeline(){
+export function Timeline({hideYears,hideTerms}:{hideYears:boolean;hideTerms:boolean}){
  const [topic,pick]=useState('অর্থনীতি'),[pair,select]=useState<string[]>([]);
  const members=new Set(topicSlugs(topic));
  const rows=archiveMetadata.filter(a=>members.has(a.slug)&&exactPublicationDate(a)).sort((a,b)=>a.publishedAt.localeCompare(b.publishedAt));
  const years=[...new Set(rows.map(a=>a.publishedAt.slice(0,4)))];
  return <>
- <section className="panel15" id="perspectives"><h2>সময় ও ভাবনা</h2>
+ <section className="panel15" hidden={hideYears} id="perspectives"><h2>সময় ও ভাবনা</h2>
  <label>বিষয় বাছুন <select value={topic} onChange={e=>{pick(e.target.value);select([]);}}>{topicNames.map(t=><option key={t}>{t}</option>)}</select></label>
  <p>বছর খুলে দুটি লেখা বেছে নিন। এখানে শুধু নির্দিষ্ট তারিখের লেখা আছে।</p>
  <div className="strip15">{pair.length===2?<a href={'/explore?'+new URLSearchParams([...pair.map(s=>['compare',s]),['focus',topic]])+'#compare'}>পাশাপাশি পড়ুন →</a>:<span aria-live="polite">{pair.length.toLocaleString('bn')} / ২</span>}{!!pair.length&&<button onClick={()=>select([])}>নির্বাচন মুছুন</button>}</div>
  {years.map(y=>{const items=rows.filter(a=>a.publishedAt.startsWith(y));return <details key={topic+y}><summary>{Number(y).toLocaleString('bn',{useGrouping:false})} · {items.length.toLocaleString('bn')}টি লেখা</summary>
  {items.map(a=><div className="strip15" key={a.slug}><input type="checkbox" aria-label={'তুলনা করুন '+a.title} checked={pair.includes(a.slug)} disabled={pair.length===2&&!pair.includes(a.slug)} onChange={e=>select(e.target.checked?[...pair,a.slug]:pair.filter(s=>s!==a.slug))}/><a href={'/articles/'+a.slug}>{a.title}</a><small>{a.publishedDateLabel}</small><Passage slug={a.slug}/></div>)}</details>;})}</section>
- <section className="panel15" id="terms"><h2>বিষয় ও পরিভাষা</h2><p>ব্যাখ্যাগুলো আর্কাইভের নিজস্ব টীকা।</p>
+ <section className="panel15" hidden={hideTerms} id="terms"><h2>বিষয় ও পরিভাষা</h2><p>ব্যাখ্যাগুলো আর্কাইভের নিজস্ব টীকা।</p>
  {terms.map(([name,meaning,related])=><details key={name}><summary>{name}</summary>{meaning&&<p>{meaning}</p>}<div className="strip15"><a href={'/archive?'+(meaning?'q=':'topic=')+encodeURIComponent(name)}>এই বিষয়ে লেখা পড়ুন →</a>{related&&<a href={'/archive?q='+encodeURIComponent(related)}>সম্পর্কিত বিষয় · {related}</a>}</div></details>)}</section></>;
 }

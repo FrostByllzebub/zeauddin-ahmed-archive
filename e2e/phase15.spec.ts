@@ -27,6 +27,7 @@ test('timeline, definitions and paired comparison',async({page})=>{
  }
  await years.first().locator('button').first().click();
  await expect(years.first().locator('blockquote a').first()).toHaveAttribute('href',/#p-/);
+ await page.locator('.switch16 a[href="#compare"]').click();
  await page.locator('#terms summary').filter({hasText:'মূল্যস্ফীতি'}).click();
  await expect(page.locator('#terms')).toContainText('সাধারণ মূল্যস্তর');
  await noOverflow(page);

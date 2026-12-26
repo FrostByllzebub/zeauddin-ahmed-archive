@@ -205,13 +205,15 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
   };
   const applyRequest=()=>{if(!natural)return;resetFilters();setQuery(natural.q);setFrom(natural.from);setTo(natural.to);setActiveFilter({publication:natural.paper||allPublicationsLabel,year:allYearsLabel});};
   const loadingSearch = Boolean(query.trim()) && !resultsReady && !indexError;
-  const resultLabel = loadingSearch ? "লেখাগুলো খোঁজা হচ্ছে" : hasFilters ? `এই খোঁজে ${filteredArticles.length.toLocaleString("bn-BD")} লেখা` : `সূচি · ${archiveMetadata.length.toLocaleString("bn-BD")} লেখা`;
+  const publishedCount=archiveMetadata.filter(a=>a.publication!=='অপ্রকাশিত পাণ্ডুলিপি').length;
+  const resultLabel=loadingSearch?'লেখাগুলো খোঁজা হচ্ছে':hasFilters?filteredArticles.length.toLocaleString('bn')+'টি লেখা পাওয়া গেছে':
+    archiveMetadata.length.toLocaleString('bn')+'টি লেখা · '+publishedCount.toLocaleString('bn')+'টি প্রকাশিত'+(publishedCount<archiveMetadata.length?' · '+(archiveMetadata.length-publishedCount).toLocaleString('bn')+'টি অপ্রকাশিত পাণ্ডুলিপি':'');
   const queryActive = Boolean(query.trim());
 
   return <div className="site-shell">
     <header className="site-header"><SiteBrand /></header><main id="main-content" tabIndex={-1}>
     <section className="page-wrap">
-      <div className="page-heading archive-heading"><p className="eyebrow">{resultLabel}</p><h1><em>প্রকাশিত লেখার আর্কাইভ</em></h1></div>
+      <div className="page-heading archive-heading"><h1><em>লেখার আর্কাইভ</em></h1></div>
       <div className="search-panel"><div className="archive-toolbar" data-ready={urlReady} role="search" aria-label="আর্কাইভ অনুসন্ধান">
         <label className="sr-only" htmlFor="archive-search">বাংলায় খুঁজুন</label>
         <div className="archive-search-field">
@@ -255,7 +257,7 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
       <details><summary>ফলাফল কীভাবে সাজানো হয়?</summary><p>শিরোনাম, বিষয় ও লেখার ভেতরে শব্দের মিল অনুযায়ী ফল সাজানো হয়। হুবহু বাক্যাংশ খুঁজতে উদ্ধৃতি চিহ্ন ব্যবহার করুন।</p></details></aside>}
       {topic && <p className="topic-description">{topic} · এই বিষয়ের সব লেখা</p>}
 
-      <div className="sr-only" role="status" aria-live="polite">{loadingSearch ? "লেখাগুলো খোঁজা হচ্ছে" : resultLabel}</div>
+      <p className="result16" role="status" aria-live="polite">{resultLabel}</p>
       {!loadingSearch&&!indexError&&queryActive&&<SeriesResults slugs={filteredArticles.map(a=>a.article.slug)} query={query}/>}
       {indexError ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">!</div><div><p className="eyebrow">সাময়িক সমস্যা</p><h2>এখন খোঁজা যাচ্ছে না</h2><p>পাতাটি আবার খুলে চেষ্টা করুন।</p></div></div> : filteredArticles.length === 0 ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">০</div><div><p className="eyebrow">{loadingSearch ? "খোঁজা হচ্ছে" : "ফলাফল নেই"}</p><h2>{loadingSearch ? "লেখাগুলোতে শব্দটি খোঁজা হচ্ছে" : "এই খোঁজের সঙ্গে কোনো লেখা মেলেনি"}</h2><p>{loadingSearch ? "এক মুহূর্ত অপেক্ষা করুন।" : "ফিল্টার সরিয়ে দেখুন বা ব্যাংক, নির্বাচন, মুক্তিযুদ্ধ লিখে খুঁজুন।"}</p></div></div> : <div className="archive-results" id="archive-results" aria-busy={loadingSearch}>{filteredArticles.slice(0,visibleCount).map(({ article, record }) => <article className="content-card" key={article.slug}>{view.illustrated&&view.covers[article.slug]&&<NativeImage className="thumb14" loading="lazy" width={144} height={96} src={view.covers[article.slug]} alt=""/>}<h2><Link className="archive-article-link" onClick={e=>{keepSearch(query);view.remember(e.currentTarget.pathname);}} href={`/articles/${article.slug}`}>{queryActive ? highlight(record.title, lookup) : article.title}</Link></h2>{queryActive && (excerpts[article.slug]?.excerpt || record.excerpt) && <p className="search-excerpt">{highlight(excerpts[article.slug]?.excerpt || record.excerpt, lookup)}</p>}{queryActive&&excerpts[article.slug]&&<div className="matches15">{excerpts[article.slug].title&&<span>শিরোনামে মিল</span>}{excerpts[article.slug].ids.length>0&&<a href={'/articles/'+article.slug+'#'+excerpts[article.slug].ids[0]} onClick={e=>{view.remember(e.currentTarget.pathname);keepSearch(query,excerpts[article.slug].ids);}}>মিল পাওয়া অনুচ্ছেদ পড়ুন ({excerpts[article.slug].ids.length.toLocaleString('bn')}) →</a>}</div>}<div className="article-meta">{view.seen.has(article.slug)&&<strong>পড়া হয়েছে · </strong>}{article.publication} · <time dateTime={exactPublicationDate(article)}>{article.publishedDateLabel}</time>{editions(article).slice(1).map(e=><span key={e.publication+e.publishedAt}> · {e.publication} ({e.publishedDateLabel})</span>)}</div></article>)}</div>}
       {filteredArticles.length>visibleCount && <button className="archive-reset" type="button" aria-controls="archive-results" disabled={!urlReady} onClick={()=>{nextResultFocus.current=visibleCount;setVisibleCount(n=>n+16);}}>{queryActive?"আরও ফলাফল দেখুন":"আরও লেখা দেখুন"}</button>}

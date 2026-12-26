@@ -23,8 +23,8 @@ export default function Statistics(){
  const max=Math.max(1,...rows.map(([,a])=>a.length));
  const results=groups.get(group)||[];
  return <section className="stats-view">
- <p>মোট প্রকাশিত লেখা {bn(all.length)}টি। বছর ও পত্রিকার হিসাবে {bn(verified.length)}টি লেখার প্রথম প্রকাশের তথ্য যাচাই করে নেওয়া হয়েছে।</p>
- <nav className="room-controls">{names.map((name,i)=><button disabled={!ready} key={name} aria-pressed={mode===i} onClick={()=>{show(i);select('');choose('');}}>{name}</button>)}</nav>
+ <p>মোট প্রকাশিত লেখা {bn(all.length)}টি। {mode<3||year?'এখানে প্রথম প্রকাশের তথ্য যাচাই করা '+bn(verified.length)+'টি লেখা থেকে হিসাব দেখানো হচ্ছে।':'এখানে সব প্রকাশিত লেখা থেকে হিসাব দেখানো হচ্ছে।'}</p>
+ <nav aria-label="পরিসংখ্যানের ধরন" className="room-controls switch16">{names.map((name,i)=><button disabled={!ready} key={name} aria-pressed={mode===i} onClick={()=>{show(i);select('');choose('');}}>{name}</button>)}</nav>
  {mode>0&&<label>বছর অনুযায়ী দেখুন <select disabled={!ready} value={year} onChange={e=>{choose(e.target.value);select('');}}><option value="">সব বছর</option>{[...new Set(verified.map(a=>a.publishedAt.slice(0,4)))].sort().map(y=><option value={y} key={y}>{Number(y).toLocaleString('bn',{useGrouping:false})}</option>)}</select></label>}
  <p>{mode===4?'নির্বাচিত দেশ ও প্রতিষ্ঠানের নাম কয়টি লেখায় পাওয়া যায়। ':mode===3?'একটি লেখা একাধিক বিষয়ে থাকতে পারে। ':''}তালিকার যেকোনো সারিতে চাপলে সেই লেখাগুলো দেখতে পাবেন।</p>
  <div className="stat-grid"><div>{rows.map(([key,list])=><button disabled={!ready} key={key} aria-pressed={group===key} onClick={()=>select(key)}><span>{key}</span><meter aria-hidden="true" min="0" max={max} value={list.length}/><b>{bn(list.length)}</b></button>)}</div>

@@ -1,9 +1,11 @@
 'use client';
+import Daily from './daily16';
 import quotes from '../lib/legacy-quotes.json' with {type:'json'};
 import {guides} from '../lib/guides';
 import {useEffect,useState} from 'react';
 import {exactPublicationDate} from '../lib/publication-dates';
 export default function Rediscover(){
+ const [view,select]=useState(0);
  const [week,chooseWeek]=useState<number|null>(null);
  const [pick,set]=useState<{title:string;slug:string;label:string;day:boolean}>();
  useEffect(()=>{
@@ -23,8 +25,14 @@ export default function Rediscover(){
  },[]);
  if(week===null)return null;
  const quote=quotes[week%quotes.length];
- return <><section className="rediscover"><div><a className="text-link" href="/explore#past">ফিরে দেখা →</a>
- {pick&&<p>{pick.day?'আজকের দিনে':'এই মাসে অতীতে'} · {pick.label}</p>}</div>
- {pick&&<h2><a href={'/articles/'+pick.slug}>{pick.title}</a></h2>}
- <div><a className="text-link" href={guides[week].path}>সপ্তাহের নির্বাচন · {guides[week].title} →</a><p><a href="/explore#timeline">সময়রেখা দেখুন →</a></p></div></section><figure className="quote-eight"><figcaption>লেখকের ভাবনা</figcaption><blockquote>“{quote.quote}”</blockquote><a href={'/articles/'+quote.slug}>{quote.title}</a></figure></>;
+ return <section id="rediscover16"><h2>ফিরে দেখা</h2>
+ <div className="switch16" role="group" aria-label="ফিরে দেখা">{['আজকের বাছাই','সপ্তাহের নির্বাচন','এই মাসে অতীতে','লেখকের ভাবনা'].map((label,i)=>
+ <button type="button" key={label} aria-pressed={view===i} onClick={()=>select(i)}>{label}</button>)}</div>
+ <div className="selection16">
+ <div hidden={view!==0}><Daily/></div>
+ <div hidden={view!==1}><a href={guides[week].path}>{guides[week].title} →</a></div>
+ <div hidden={view!==2}>{pick?<><small>{pick.day?'আজকের দিনে':'এই মাসে অতীতে'} · {pick.label}</small><p><a href={'/articles/'+pick.slug}>{pick.title}</a></p></>:<p>এই মাসে আগের কোনো লেখা পাওয়া যায়নি।</p>}</div>
+ <figure hidden={view!==3} className="quote-eight"><blockquote>“{quote.quote}”</blockquote><a href={'/articles/'+quote.slug}>{quote.title}</a></figure>
+ </div>
+ <div className="tools16"><a href="/explore#past">আরও পুরোনো লেখা →</a><a href="/explore#timeline">প্রকাশের সময়রেখা →</a></div></section>;
 }

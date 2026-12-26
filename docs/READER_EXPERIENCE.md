@@ -109,3 +109,7 @@ The লেখকের বাছাই section keeps the #editors-picks bookmark
 Each article has a single এই প্রসঙ্গে আরও পড়ুন section. It opens with three recommendations. Expanding replaces those rows with a chronological list of keyword matches and related recommendations, grouped by article slug. Use the topic selector to narrow the list and the inline comparison to read two texts together. Show six more at a time. Collapsing restores the initial three and clears the comparison and filters.
 
 In release 359 both lists show the primary publication and Bengali date under each title. Shared terms still drive matching and topic filters. Completed articles retain their reading status.
+
+### Phase 16 · release 360
+
+See [Phase 16](PHASE16.md) for the feature checklist. Collections and library navigation follow URL fragments. Topic guides remember the number of visible entries within the browser tab. Book readers can switch between individual chapters and continuous reading. An explicit chapter link takes precedence over a remembered chapter. Saved articles, history, backups and notes use the existing storage formats. No provenance review or attachment reclassification is included.

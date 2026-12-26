@@ -13,6 +13,7 @@ for(const [raw,target] of cases)test('choose related search '+raw,async({page})=
 });
 test('selected excerpt links back to the original',async({page})=>{
  await page.goto('/');
+ await page.locator('#rediscover16 button').last().click();
  const quote=page.locator('.quote-eight');
  const text=await quote.locator('blockquote').innerText();
  await quote.locator('a').click();await expect(page.locator('.article-body')).toContainText(text.slice(1,-1));
