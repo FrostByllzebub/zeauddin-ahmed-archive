@@ -1,3 +1,4 @@
+import quality from './quality17.json' with {type:'json'};
 import {engagementRow} from '../lib/engage';
 import {getArticle} from '../lib/articles';
 import { allowed,isEditor,rate,response,type MemoryEnv } from './memories';
@@ -11,7 +12,7 @@ export async function handleVitals(request:Request,env:MemoryEnv) {
   const start=month?Date.UTC(now.getUTCFullYear(),now.getUTCMonth()-1,1):Date.now()-27*86400000;
   const end=month?Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),1):Date.now()+86400000;
   const engagement=await env.DB.prepare("SELECT page,device,metric,SUM(count) AS count FROM performance_counts WHERE page LIKE 'read/%' AND day>=? AND day<? GROUP BY page,device,metric HAVING SUM(count)>=10 ORDER BY count DESC").bind(new Date(start).toISOString().slice(0,10),new Date(end).toISOString().slice(0,10)).all();
-  return response(request,{engagement:engagement.results,periodDays:28,minimumSamples:20,method:'histogram upper bound at the 75th percentile',reports:[...groups].map(([group,values])=>({group,...percentile75(values,metricSteps[values[0].metric])}))});
+  return response(request,{quality:month?undefined:quality,engagement:engagement.results,periodDays:28,minimumSamples:20,method:'histogram upper bound at the 75th percentile',reports:[...groups].map(([group,values])=>({group,...percentile75(values,metricSteps[values[0].metric])}))});
  }
  if(request.method!=='POST')return response(request,{error:'Method not allowed'},405);
  if(!allowed(request) || !env.MEMORY_PRIVACY_KEY)return response(request,{error:'Forbidden'},403);

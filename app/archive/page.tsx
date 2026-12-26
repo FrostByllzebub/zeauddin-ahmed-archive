@@ -217,7 +217,7 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
       <div className="search-panel"><div className="archive-toolbar" data-ready={urlReady} role="search" aria-label="আর্কাইভ অনুসন্ধান">
         <label className="sr-only" htmlFor="archive-search">বাংলায় খুঁজুন</label>
         <div className="archive-search-field">
-          <input ref={searchInputRef} id="archive-search" disabled={!urlReady} type="search" inputMode="search" aria-label="শিরোনাম বা বিষয় দিয়ে খুঁজুন" placeholder="শিরোনাম বা বিষয় দিয়ে খুঁজুন…" value={query} onChange={(event) => { setIndexError(false); setQuery(event.target.value); }} onKeyDown={(event) => { if(event.key==="Enter"&&natural&&!event.nativeEvent.isComposing){event.preventDefault();applyRequest();} if (event.key === "Escape" && query) { event.preventDefault(); clearQuery(); } }} />
+          <input ref={searchInputRef} id="archive-search" disabled={!urlReady} type="search" inputMode="search" aria-label="শিরোনাম বা বিষয় দিয়ে খুঁজুন" placeholder="শিরোনাম বা বিষয় দিয়ে খুঁজুন…" value={query} onChange={(event) => { setIndexError(false); setQuery(event.target.value); }} onKeyDown={(event) => { if(event.key==="Enter"&&!event.nativeEvent.isComposing&&query.trim())keepSearch(query); if(event.key==="Enter"&&natural&&!event.nativeEvent.isComposing){event.preventDefault();applyRequest();} if (event.key === "Escape" && query) { event.preventDefault(); clearQuery(); } }} />
           {query && <button type="button" className="archive-search-clear" aria-label="খোঁজার শব্দ মুছুন" onClick={clearQuery}><span aria-hidden="true">×</span></button>}
         </div>
         <div className="archive-choices">

@@ -1,6 +1,12 @@
 import {lookupAlias} from './lookup-eight';
 import {normalizeSearchText} from './search-normalization';
 const terms:Record<string,string>={
+ 'bangladesh bank er reserve':'বাংলাদেশ ব্যাংক রিজার্ভ','bangladesh banker reserve':'বাংলাদেশ ব্যাংক রিজার্ভ','bangladesh bank reserve':'বাংলাদেশ ব্যাংক রিজার্ভ',
+ 'foreign exchange reserves':'বৈদেশিক মুদ্রার রিজার্ভ','forex reserves':'রিজার্ভ','reserve':'রিজার্ভ','reserves':'রিজার্ভ','রিজার্ব':'রিজার্ভ',
+ 'central bank':'কেন্দ্রীয় ব্যাংক','loan default':'খেলাপি ঋণ','defaulted loans':'খেলাপি ঋণ','khelapi rine':'খেলাপি ঋণ','ব্যংক':'ব্যাংক',
+ 'muhammad yunus':'মুহাম্মদ ইউনূস','mohammad yunus':'মুহাম্মদ ইউনূস','ড. ইউনুস':'ইউনূস','শেখ হাসীনা':'শেখ হাসিনা',
+ 'sheikh hasina':'শেখ হাসিনা','donald trump':'ডোনাল্ড ট্রাম্প','election commission':'নির্বাচন কমিশন','world bank':'বিশ্বব্যাংক',
+ 'মুক্তিযূদ্ধ':'মুক্তিযুদ্ধ','banglades bank':'বাংলাদেশ ব্যাংক','bangladesh bank er':'বাংলাদেশ ব্যাংক',
  'mudrasphiti':'মূল্যস্ফীতি','banking sector':'ব্যাংকিং খাত','muktijoddha':'মুক্তিযোদ্ধা','shongbad':'সংবাদ','rin khelapi':'ঋণ খেলাপি','নিরবাচন':'নির্বাচন','বাংলাদশ':'বাংলাদেশ',
  'khelapi rin':'খেলাপি ঋণ','khelapi reen':'খেলাপি ঋণ','bad loans':'খেলাপি ঋণ','খেলাপী ঋণ':'খেলাপি ঋণ','মূল্যস্ফিতি':'মূল্যস্ফীতি','মুদ্রাস্ফীতি':'মূল্যস্ফীতি',
  'bangladesh bank':'বাংলাদেশ ব্যাংক','bangladesh':'বাংলাদেশ','ব্যাঙ্ক':'ব্যাংক','banking':'ব্যাংকিং','bank':'ব্যাংক','taka':'টাকা','nirbachon':'নির্বাচন','election':'নির্বাচন','inflation':'মূল্যস্ফীতি','mullosfiti':'মূল্যস্ফীতি','muktijuddho':'মুক্তিযুদ্ধ','muktijuddo':'মুক্তিযুদ্ধ','mujib':'মুজিব','hasina':'হাসিনা','rohingya':'রোহিঙ্গা','india':'ভারত','palestine':'ফিলিস্তিন','গাজা উপত্যকা':'গাজা উপত্যকা','gaza':'গাজা','pakistan':'পাকিস্তান','china':'চীন','america':'আমেরিকা','imf':'আইএমএফ','united nations':'জাতিসংঘ','dollar':'ডলার','budget':'বাজেট','corruption':'দুর্নীতি','durniti':'দুর্নীতি','rajniti':'রাজনীতি','orthoniti':'অর্থনীতি','dhaka':'ঢাকা','sangbad':'সংবাদ','deshkal':'দেশকাল','বাংগলাদেশ':'বাংলাদেশ'};

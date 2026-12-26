@@ -32,27 +32,40 @@ export default function ArticleReadingTools({ title,modes,sharing,more }: Articl
     const prior=shelf().history.find(x=>x.slug===slug);
     let auto=false;
     try{auto=!location.hash&&localStorage.getItem('zea-auto')==='on'&&!!prior&&prior.progress>.04&&prior.progress<.96;}catch{}
+    let cancelled=false,interacted=false;
+    const interrupt=()=>{interacted=true;};
+    const events=['wheel','touchstart','pointerdown','keydown'];
+    for(const name of events)window.addEventListener(name,interrupt,{passive:true,once:true});
     if((auto||window.location.hash==='#continue-reading') && body){
       const resume=prior?.progress??(initial.last?.slug===slug?initial.last.progress:0);
-      requestAnimationFrame(()=>{
+      void document.fonts.ready.then(()=>requestAnimationFrame(()=>{
+        if(cancelled||interacted)return;
         const p=prior?.paragraph?document.getElementById(prior.paragraph):null;
         if(prior?.paragraph&&(!p||!p.matches('.article-body section p[id]'))){
           const warning=document.getElementById('reading-position-warning');
           if(warning){warning.hidden=false;warning.focus();}
           return;
         }
-        window.scrollTo({top:p?window.scrollY+p.getBoundingClientRect().top+(prior?.offset||0)*p.offsetHeight:body.offsetTop+resume*Math.max(0,body.offsetHeight-window.innerHeight)});
-      });
+        window.scrollTo({top:p?window.scrollY+p.getBoundingClientRect().top+(prior?.offset||0)*p.offsetHeight:window.scrollY+body.getBoundingClientRect().top+resume*Math.max(0,body.offsetHeight-window.innerHeight)});
+      }));
     }
+    const toolbar=document.querySelector<HTMLElement>('.toolbar14');
+    const minimize=()=>{
+      if(!toolbar||toolbar.matches(':focus-within')||toolbar.getBoundingClientRect().bottom>=0)return;
+      toolbar.querySelectorAll<HTMLDetailsElement>(':scope > details[open]').forEach(panel=>{panel.open=false;});
+    };
     let completed=false;
     engage('open',slug);
     let previous=0;
     const update = (flush=false) => {
-      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-      setProgress(scrollable > 0 ? Math.round(Math.min(100, Math.max(0, (window.scrollY / scrollable) * 100))) : 100);
+      const rect=body?.getBoundingClientRect();
+      if(!rect||!body||!rect.height)return;
+      const fraction=rect.bottom<=window.innerHeight?1:Math.max(0,Math.min(1,-rect.top/Math.max(1,rect.height-window.innerHeight)));
+      setProgress(Math.round(fraction*100));
       setShowTop(window.scrollY > 520);
-      if (body && body.offsetHeight>0 && window.scrollY >= body.offsetTop && (flush||Date.now()-previous > 600||body.getBoundingClientRect().bottom<=window.innerHeight&&!completed)) {
-        previous=Date.now(); const fraction=Math.max(0,Math.min(1,(window.scrollY-body.offsetTop)/Math.max(1,body.offsetHeight-window.innerHeight)));
+      if(rect.top<0)minimize();
+      if ((rect.top<=0||fraction===1) && (flush||Date.now()-previous > 600||body.getBoundingClientRect().bottom<=window.innerHeight&&!completed)) {
+        previous=Date.now();
         const p=Array.from(body.querySelectorAll('p[id]')).find(x=>x.getBoundingClientRect().bottom>0);
         remember({slug,progress:fraction,paragraph:p?.id,offset:p?Math.max(0,-p.getBoundingClientRect().top/Math.max(1,p.getBoundingClientRect().height)):0});
         writeReaderState({...readReaderState(),last:{slug,title,progress:fraction}});
@@ -67,6 +80,8 @@ export default function ArticleReadingTools({ title,modes,sharing,more }: Articl
     window.addEventListener("scroll", schedule, { passive: true });
     window.addEventListener("resize", schedule);
     return () => {
+      cancelled=true;
+      for(const name of events)window.removeEventListener(name,interrupt);
       window.removeEventListener("scroll", schedule);
       window.removeEventListener("resize", schedule);
       window.removeEventListener('pagehide',flush);

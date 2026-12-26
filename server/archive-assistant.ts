@@ -1,3 +1,4 @@
+import {readingGuide} from './guide17';
 import {exactPublicationDate} from '../lib/publication-dates';
 import {translate} from '../lib/discovery';
 import {cited,scopedEvidence,comparison,selectYears} from './reading-evidence';
@@ -82,6 +83,8 @@ export async function handleArchiveAssistant(request:Request,env:AssistantEnv,up
   if(containsContact(question))return response(request,{error:'ইমেইল, ফোন নম্বর বা ব্যক্তিগত তথ্য দেবেন না। শুধু প্রকাশিত লেখা নিয়ে প্রশ্ন করুন।'},400);
   const range=comparison(question);
   const parsed=assistantQuery(question),year=range?undefined:parsed.year;
+  const guide=scope&&!parsed.unsupported?readingGuide(scope,question):undefined;
+  if(guide)return response(request,guide);
   const {query,sources}=scope?{query:'',sources:parsed.unsupported?[]:scopedEvidence(scope,question)}:retrieveSources(question);
   const search=parsed.unsupported?new URLSearchParams():new URLSearchParams({q:query||question});if(year&&!parsed.unsupported)search.set('year',year);
   const searchUrl='/archive?'+search;

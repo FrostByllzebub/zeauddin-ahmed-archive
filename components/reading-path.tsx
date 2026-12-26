@@ -1,4 +1,5 @@
 'use client';
+import {useHydrated} from '../hooks/use-hydrated';
 import {useEffect,useState} from 'react';
 import {locateQuote} from '../lib/paragraph-links';
 import {readingPicks,type Choice} from './related15';
@@ -39,6 +40,7 @@ export function Notebook({slug,quote,anchor,close,children}:{children:React.Reac
  <span role="status">{status}</span></>;
 }
 export function ReadingPath({slug,entities,choices}:{slug:string;entities:string[];choices:Choice[]}){
+ const ready=useHydrated();
  const [seen,visited]=useState<string[]>([]);
  useEffect(()=>{const t=setTimeout(()=>visited(shelf().history.filter(h=>h.progress>=.98).map(h=>h.slug)),0);return()=>clearTimeout(t);},[slug]);
  const tags=subjects[slug]?.keywords||[];
@@ -59,7 +61,7 @@ export function ReadingPath({slug,entities,choices}:{slug:string;entities:string
  },[other]);
  const picks=readingPicks(choices,seen);
  const bySlug=new Set(choices.map(a=>a.slug));
- const related=published.filter(a=>a.slug!==slug&&(bySlug.has(a.slug)||tags.some(t=>subjects[a.slug]?.keywords.includes(t))))
+ const related=!expanded&&picks.length?[]:published.filter(a=>a.slug!==slug&&(bySlug.has(a.slug)||tags.some(t=>subjects[a.slug]?.keywords.includes(t))))
   .sort((a,b)=>a.publishedAt.localeCompare(b.publishedAt));
  if(!picks.length&&!related.length)return null;
  const options=tags.filter(t=>related.some(a=>subjects[a.slug]?.keywords.includes(t)));
@@ -68,7 +70,7 @@ export function ReadingPath({slug,entities,choices}:{slug:string;entities:string
  function reset(value=''){choose(value);show(6);compare('');display([]);}
  return <section className="related-reading reading-path" aria-labelledby="related-title">
   <header><h2 id="related-title">এই প্রসঙ্গে আরও পড়ুন</h2>
-   <button type="button" aria-expanded={expanded} aria-controls="related-list" onClick={()=>{reset();expand(!expanded);}}>
+   <button type="button" aria-expanded={expanded} disabled={!ready} aria-controls="related-list" onClick={()=>{reset();expand(!expanded);}}>
     {expanded?'সংক্ষিপ্ত তালিকা ↑':'সব লেখা ও তুলনা ↓'}
    </button>
   </header>

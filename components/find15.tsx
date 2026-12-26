@@ -4,6 +4,7 @@ import {archiveMetadata} from '../lib/archiveMetadata';
 import {topicNames} from '../lib/topics';
 import {normalizeSearchText as norm} from '../lib/search-normalization';
 import {nearWord} from '../lib/passage15';
+import {translate} from '../lib/discovery';
 import {hints} from '../lib/lookup-eight';
 const words=[...new Set([...topicNames,'বাংলাদেশ ব্যাংক','বিশ্বব্যাংক','জাতিসংঘ','আন্তর্জাতিক মুদ্রা তহবিল','শেখ হাসিনা','মুহাম্মদ ইউনূস','ডোনাল্ড ট্রাম্প',...archiveMetadata.flatMap(a=>a.title.split(/\s+/).map(w=>w.replace(/[^\u0980-\u09ff]/g,'')).filter(w=>w.length>=4))])].map(w=>[w,norm(w)]);
 const key='zea-recent-searches';
@@ -20,6 +21,7 @@ export function Suggestions({q,choose,empty}:{q:string;choose:(s:string)=>void;e
  const n=norm(q);
  if(!q.trim())return past.length?<details className="strip15"><summary>এই ট্যাবে আগের খোঁজ</summary>{past.map(t=><button key={t} onClick={()=>choose(t)}>{t}</button>)}<button onClick={()=>{set([]);try{sessionStorage.removeItem(key);}catch{}}}>ইতিহাস মুছুন</button></details>:null;
  if(n.length<2||/["“”]|(^|\s)-/.test(q))return null;
- const options=[...new Set([...hints(q),...words.filter(([,w])=>w!==n&&w.startsWith(n)).slice(0,3).map(([w])=>w),...words.filter(([,w])=>nearWord(n,w)).map(([w])=>w),...(empty?['ব্যাংক','নির্বাচন','মুক্তিযুদ্ধ']:[])])].slice(0,5);
- return options.length?<div className="strip15">আরও খুঁজুন {options.map(t=><button type="button" key={t} onClick={()=>choose(t)}>{t}</button>)}</div>:null;
+ const equivalent=translate(q);
+ const options=[...new Set([...(norm(equivalent)!==n?[equivalent]:[]),...hints(q),...words.filter(([,w])=>w!==n&&w.startsWith(n)).slice(0,3).map(([w])=>w),...words.filter(([,w])=>nearWord(n,w)).map(([w])=>w),...(empty?['ব্যাংক','নির্বাচন','মুক্তিযুদ্ধ']:[])])].slice(0,5);
+ return options.length?<div className="strip15">{empty?'অন্যভাবে খুঁজুন':'আরও খুঁজুন'} {options.map(t=><button type="button" key={t} onClick={()=>choose(t)}>{t}</button>)}</div>:null;
 }

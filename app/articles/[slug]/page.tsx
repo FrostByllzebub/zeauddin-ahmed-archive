@@ -7,8 +7,8 @@ import {subjects} from '../../../lib/topics';
 import NativeImage from "../../../components/native-image";
 import {ReadingPath} from '../../../components/reading-path';
 
-import {exactPublicationDate as fullDate15} from '../../../lib/publication-dates';
-import { relatedPool, sharedTerms } from "../../../lib/related-articles";
+
+import { relatedChoices } from "../../../lib/related-articles";
 import SiteBrand from "../../../components/site-brand";
 import type { Metadata } from "next";
 import Link from "../../../components/safe-link";
@@ -78,12 +78,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       </div><aside className="admin-card" aria-label="লেখাটির পরিচিতি"><p className="eyebrow">লেখাটির পরিচিতি</p><dl><div><dt>প্রকাশনা</dt><dd>{article.publication}</dd></div><div><dt>লেখক</dt><dd>{article.author}</dd></div><div><dt>{article.publicationStatus === "unpublished" ? "পাণ্ডুলিপি প্রাপ্তির তারিখ" : "প্রকাশের তারিখ"}</dt><dd><time dateTime={article.publicationStatus === "unpublished" ? article.publishedAt : exactPublicationDate(article)}>{article.publishedDateLabel}</time></dd></div>{!article.hideOriginalSource && (sourceUrl || article.sourceEditions?.length) && <div><dt>মূল উৎস</dt><dd>{article.sourceEditions?.length ? <div className="source-editions">{article.sourceEditions.map(edition => <a key={edition.url} href={edition.url} lang={edition.language} target="_blank" rel="noreferrer noopener" aria-label={`${edition.language === "bn" ? "বাংলা সংস্করণ" : "English edition"}: ${edition.title}`}>{edition.language === "bn" ? "বাংলা সংস্করণ" : "English edition"}</a>)}</div> : sourceUrl && <a href={sourceUrl} target="_blank" rel="noreferrer noopener" aria-label={`${sourceLink?.label ?? "মূল পাতা"} খুলুন: ${article.title}`}>{sourceLink?.label} <span aria-hidden="true">↗</span></a>}</dd></div>}</dl></aside></div>
       <nav className="end14" aria-label="লেখার শেষে"><a href="#share14">লেখাটি শেয়ার করুন ↑</a><Link href="/archive" data-return="">আর্কাইভে ফিরুন →</Link></nav>
       <ReadingPath entities={['বাংলাদেশ ব্যাংক','বিশ্বব্যাংক','আইএমএফ','জাতিসংঘ','সুপ্রিম কোর্ট','ঢাকা বিশ্ববিদ্যালয়','নির্বাচন কমিশন','শেখ মুজিবুর রহমান','শেখ হাসিনা','খালেদা জিয়া','রবীন্দ্রনাথ ঠাকুর','কাজী নজরুল ইসলাম','মুহাম্মদ ইউনূস','ডোনাল্ড ট্রাম্প'].filter(name=>article.body.some(s=>s.paragraphs.some(p=>p.normalize().includes(name.normalize()))))} key={article.slug} slug={article.slug}
-        choices={relatedPool(article.slug).map(a=>{
-        const terms=sharedTerms(article.slug,a.slug);
-        const same=subjects[a.slug].topics.some(t=>subjects[article.slug].topics.includes(t));
-        const from=fullDate15(article),to=fullDate15(a);
-        return {slug:a.slug,title:a.title,publication:a.publication,publishedDateLabel:a.publishedDateLabel,direction:!terms.length&&!same?2:from&&to?Math.sign(to.localeCompare(from)):0};
-      })}/>
+        choices={relatedChoices(article)}/>
       <nav className="article-neighbors" aria-label="লেখা পরিবর্তন"><div>{olderArticle && <><span className="eyebrow">আগের লেখা</span><Link href={`/articles/${olderArticle.slug}`}>← {olderArticle.title}</Link></>}</div><div>{newerArticle && <><span className="eyebrow">পরের লেখা</span><Link href={`/articles/${newerArticle.slug}`}>{newerArticle.title} →</Link></>}</div></nav>
     </article>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: structuredDataJson(structuredData) }} />

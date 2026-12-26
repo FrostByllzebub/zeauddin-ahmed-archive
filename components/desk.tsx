@@ -1,4 +1,5 @@
 'use client';
+import {QualityQueue,type Quality17} from './quality17';
 import {ReviewTwelve} from './review-twelve';
 import {Studio,Report} from './studio';
 import {Board,Compare} from './editorial-board';
@@ -17,14 +18,15 @@ const labels:Record<string,string>={bookDownload:'বই ডাউনলোড�
 const steps=['মূল কপি সংরক্ষণ','প্রকাশ ও অধিকার যাচাই','পিডিএফ ও স্ক্রিনশট','বানান ও যতিচিহ্ন','প্রচ্ছদ পর্যালোচনা','সম্পাদকের অনুমোদন','স্টেজিং পরীক্ষা','প্রকাশ','ব্যাকআপ ও যাচাই'];
 export default function Desk(){
  const [counts,set]=useState<Count[]>();
- useEffect(()=>{const c=new AbortController();fetch('/api/maintenance/vitals',{cache:'no-store',signal:c.signal}).then(async r=>{if(r.ok){const v=await r.json() as {engagement:Count[]};if(Array.isArray(v.engagement))set(v.engagement);}}).catch(()=>{});return()=>c.abort();},[]);
+ const [report,setReport]=useState<Quality17>();
+ useEffect(()=>{const c=new AbortController();fetch('/api/maintenance/vitals',{cache:'no-store',signal:c.signal}).then(async r=>{if(r.ok){const v=await r.json() as {engagement:Count[];quality?:Quality17};if(v.quality)setReport(v.quality);if(Array.isArray(v.engagement))set(v.engagement);}}).catch(()=>{});return()=>c.abort();},[]);
  if(!counts)return null;
  const popular=counts.filter(c=>c.metric==='open').reduce<Record<string,number>>((acc,c)=>{const t=subjects[c.page.slice(5)]?.topics[0];if(t)acc[t]=(acc[t]||0)+c.count;return acc;},{});
  return <section className="desk">
  <h2>সম্পাদনা ও পাঠের প্রতিবেদন</h2>
  <p>{archiveMetadata.length.toLocaleString('bn')}টি লেখা · {topicNames.length.toLocaleString('bn')}টি বিষয় · <a href="/explore#charts">সংগ্রহের পরিসংখ্যান</a></p>
  <nav className="ten-desk" aria-label="সম্পাদনার বিভাগ">{[['tasks13','কাজের তালিকা'],['health','আজকের অবস্থা'],['compose','নতুন লেখা'],['board','সম্পাদনা ও প্রকাশনা'],['recovery','সংরক্ষণ ও পুনরুদ্ধার'],['art-register','প্রচ্ছদ'],['moderation','স্মৃতির খাতা'],['requests','সংশোধনের অনুরোধ'],['trends','পরিসংখ্যান']].map(([id,t])=><a key={id} href={'#'+id} onClick={()=>{const el=document.getElementById(id);if(el instanceof HTMLDetailsElement)el.open=true;}}>{t}</a>)}</nav>
- <div id="health"><Health counts={counts}/></div><div id="board"><ReviewTwelve/><Board/><History/></div>
+ <div id="health">{report&&<QualityQueue report={report}/>}<Health counts={counts}/></div><div id="board"><ReviewTwelve/><Board/><History/></div>
  <details id="art-register"><summary>প্রচ্ছদ পর্যালোচনা</summary><p>শিরোনাম বেছে নিয়ে মূল লেখায় প্রচ্ছদ ও বিকল্প পাঠ মিলিয়ে দেখুন।</p><CoverReview/></details>
  <details id="trends"><summary>পাঠের প্রবণতা · গত ২৮ দিন</summary><p>প্রতি দলে অন্তত ১০টি ঘটনা হলে দেখা যায়। একই ব্যক্তির একাধিক পাঠ থাকতে পারে।</p>
  <Report counts={counts}/>{!counts.length&&<p>পর্যাপ্ত তথ্য এখনও নেই।</p>}

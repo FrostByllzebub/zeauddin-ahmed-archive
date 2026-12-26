@@ -1,5 +1,7 @@
 'use client';
 import {useState} from 'react';
+import {normalizeSearchText} from '../lib/search-normalization';
+import {translate} from '../lib/discovery';
 import {definitions} from '../lib/terms15';
 import {archiveMetadata} from '../lib/archiveMetadata';
 import {topicNames,topicSlugs,subjects} from '../lib/topics';
@@ -21,14 +23,22 @@ function Passage({slug}:{slug:string}){
 }
 export function Timeline({hideYears,hideTerms}:{hideYears:boolean;hideTerms:boolean}){
  const [topic,pick]=useState('অর্থনীতি'),[pair,select]=useState<string[]>([]);
+ const [filter,change]=useState('');
+ const term=normalizeSearchText(translate(filter));
  const members=new Set(topicSlugs(topic));
- const rows=archiveMetadata.filter(a=>members.has(a.slug)&&exactPublicationDate(a)).sort((a,b)=>a.publishedAt.localeCompare(b.publishedAt));
+ const rows=archiveMetadata.filter(a=>members.has(a.slug)&&exactPublicationDate(a)&&(!term||normalizeSearchText([a.title,...subjects[a.slug].keywords].join(' ')).includes(term))).sort((a,b)=>a.publishedAt.localeCompare(b.publishedAt));
  const years=[...new Set(rows.map(a=>a.publishedAt.slice(0,4)))];
  return <>
  <section className="panel15" hidden={hideYears} id="perspectives"><h2>সময় ও ভাবনা</h2>
- <label>বিষয় বাছুন <select value={topic} onChange={e=>{pick(e.target.value);select([]);}}>{topicNames.map(t=><option key={t}>{t}</option>)}</select></label>
+ <label>বিষয় বাছুন <select value={topic} onChange={e=>{pick(e.target.value);select([]);change('');}}>{topicNames.map(t=><option key={t}>{t}</option>)}</select></label>
+ <div className="timeline17"><label>শিরোনাম বা প্রসঙ্গ <input type="search" placeholder="যেমন ব্যাংক" value={filter} onChange={e=>{change(e.target.value);select([]);}}/></label>
+ {filter&&<button type="button" onClick={()=>{change('');select([]);}}>খোঁজ মুছুন</button>}
+ <span role="status">{rows.length.toLocaleString('bn')}টি লেখা</span></div>
+ {years.length>1&&<div className="ends17">
+ {[rows[0],rows[rows.length-1]].map((a,i)=><div key={a.slug}><small>{i?'সর্বশেষ':'সবচেয়ে পুরোনো'} · {a.publishedDateLabel}</small><a href={'/articles/'+a.slug}>{a.title}</a></div>)}
+ <button type="button" onClick={()=>select([rows[0].slug,rows[rows.length-1].slug])}>প্রথম ও শেষ লেখা বাছুন</button></div>}
  <p>বছর খুলে দুটি লেখা বেছে নিন। এখানে শুধু নির্দিষ্ট তারিখের লেখা আছে।</p>
- <div className="strip15">{pair.length===2?<a href={'/explore?'+new URLSearchParams([...pair.map(s=>['compare',s]),['focus',topic]])+'#compare'}>পাশাপাশি পড়ুন →</a>:<span aria-live="polite">{pair.length.toLocaleString('bn')} / ২</span>}{!!pair.length&&<button onClick={()=>select([])}>নির্বাচন মুছুন</button>}</div>
+ <div className="strip15">{pair.length===2?<a href={'/explore?'+new URLSearchParams([...pair.map(s=>['compare',s]),['focus',term||topic]])+'#compare'}>পাশাপাশি পড়ুন →</a>:<span aria-live="polite">{pair.length.toLocaleString('bn')} / ২</span>}{!!pair.length&&<button onClick={()=>select([])}>নির্বাচন মুছুন</button>}</div>
  {years.map(y=>{const items=rows.filter(a=>a.publishedAt.startsWith(y));return <details key={topic+y}><summary>{Number(y).toLocaleString('bn',{useGrouping:false})} · {items.length.toLocaleString('bn')}টি লেখা</summary>
  {items.map(a=><div className="strip15" key={a.slug}><input type="checkbox" aria-label={'তুলনা করুন '+a.title} checked={pair.includes(a.slug)} disabled={pair.length===2&&!pair.includes(a.slug)} onChange={e=>select(e.target.checked?[...pair,a.slug]:pair.filter(s=>s!==a.slug))}/><a href={'/articles/'+a.slug}>{a.title}</a><small>{a.publishedDateLabel}</small><Passage slug={a.slug}/></div>)}</details>;})}</section>
  <section className="panel15" hidden={hideTerms} id="terms"><h2>বিষয় ও পরিভাষা</h2><p>ব্যাখ্যাগুলো আর্কাইভের নিজস্ব টীকা।</p>
