@@ -99,3 +99,5 @@ The library groups reading history and saved works using the existing 98% comple
 ### Editorial checks
 
 The release build writes advisory JSON under output/editorial. Review intake15.json for contact details, bylines, date/edition fields, paragraph identifiers, part labels, punctuation and overlapping articles. Overlap compares exact six-word sequences with at least 20 in common covering 55% of the smaller work. Check cover-review.json for small and non-3:2 source images. Both reports stay out of deployment and Git. These heuristics can flag intentional writing and legacy artwork. The editor decides whether to change anything. Existing permanent-link checks and rendered edition checks remain in force.
+
+The আরও menu uses a single grid column on both navigation bars. Each link occupies a full row with a trailing chevron. Keep the separate assistant action and verify the row geometry in day and night mode with e2e/navigation.spec.ts.

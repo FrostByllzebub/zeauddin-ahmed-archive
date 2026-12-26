@@ -26,3 +26,28 @@ test('compact reading controls expand without cutting off content',async({page})
  await expect(control).toHaveAttribute('open','');
  await noOverflow(page);
 });
+
+for(const width of [1280,390])for(const theme of ['paper','night']){
+ test('More menu uses full-width rows '+width+' '+theme,async({page})=>{
+  await page.setViewportSize({width,height:800});
+  await page.addInitScript(t=>localStorage.setItem('zea-reader-v1',JSON.stringify({theme:t,size:20,saved:[]})),theme);
+  await page.goto('/');
+  await expect(page.locator('html')).toHaveAttribute('data-reader-theme',theme);
+  const menu=page.locator(width===390?'.quick-nav .site-menu':'.site-header .site-menu');
+  await menu.locator('summary').click();
+  await expect(menu.locator('a[href="/explore#books"]')).toBeVisible();
+  await expect(menu.locator('a[href="/bibliography"]')).toBeVisible();
+  const rows=await menu.locator('div > :is(a,button)').evaluateAll(items=>items.map(item=>{
+   const {x,y,width,height}=item.getBoundingClientRect();
+   return {x,y,width,height};
+  }));
+  expect(rows).toHaveLength(width===390?8:5);
+  for(const [i,row] of rows.entries()){
+   expect(row.height).toBeGreaterThanOrEqual(44);
+   expect(row.x).toBeCloseTo(rows[0].x,0);
+   expect(row.width).toBeCloseTo(rows[0].width,0);
+   if(i)expect(row.y).toBeGreaterThanOrEqual(rows[i-1].y+rows[i-1].height-.5);
+  }
+  await noOverflow(page);
+ });
+}

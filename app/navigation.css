@@ -27,17 +27,19 @@
  .site-menu summary span{font:1.2em/1 var(--sans);transform:translateY(-.14em)}
  .site-menu[open] summary span{transform:rotate(180deg)}
  .site-shell .site-header .site-menu>div,.quick-nav .site-menu>div {
+  display:grid;grid-template-columns:minmax(0,1fr);grid-auto-flow:row;
   position:absolute;z-index:35;right:0;width:min(17rem,88vw);padding:.45rem;
   text-align:start;box-shadow:0 12px 36px #14101324;background:var(--surface);
   border:1px solid var(--line);border-radius:var(--panel-radius);overflow:auto;max-height:65dvh
  }
  .site-header .site-menu>div{top:calc(100% + .4rem)}
- .site-menu>div a,.quick-nav .site-menu>div a {
+ .site-shell .site-header .site-menu>div>a,.quick-nav .site-menu>div>a {
+  width:100%;box-sizing:border-box;min-width:0;gap:.75rem;overflow-wrap:anywhere;text-align:start;
   display:flex;align-items:center;justify-content:space-between;padding:.55rem .85rem;
   font-size:1.04rem;line-height:1.5;min-height:46px;border-radius:var(--control-radius)
  }
  .site-menu>div a+a{border-block-start:1px solid var(--line)}
- .site-menu>div a::after{content:'';width:.44rem;height:.44rem;transform:rotate(45deg);border:solid var(--editorial-mark);border-width:1.5px 1.5px 0 0}
+ .site-menu>div a::after{flex:none;content:'';width:.44rem;height:.44rem;transform:rotate(45deg);border:solid var(--editorial-mark);border-width:1.5px 1.5px 0 0}
  .site-shell .site-footer{border-top:1px solid var(--rule);gap:.6rem 1.3rem;flex-wrap:wrap;line-height:1.7}
  .site-shell .site-footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:.28em}
  .site-shell :is(.page-heading,.policy-heading,.memories-hero,.reading-room,.stats-view,.memory-admin-page) h1 {
