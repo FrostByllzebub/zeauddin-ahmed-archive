@@ -14,3 +14,7 @@ The three inaccessible Facebook attachments remain flagged. No manuscript correc
 4. Search. Exercise Bengali and Roman spellings, suggestions, recent searches and passage links. Filter the topic timeline and compare the earliest and latest dated matches, or choose a pair manually.
 5. Evidence. tests/phase17.test.ts exercises 150 article prompts including honest no-match answers, exact quotations and valid and invalid model selections. This is deterministic coverage with no live provider usage. Simple reading uses approved definitions and short excerpts. Prior writing requires an earlier dated match. No inferred change of opinion is attributed to the author.
 6. Release. Check lint, build, capacity, desktop and mobile journeys, staging checks and rollback before promotion. Record successful promotion evidence under reports/phase17. Keep all older review and attachment holds in place.
+
+## Completed · production version 361
+
+GitHub validated e411534 with 479 unit passes and 954 browser passes (2 skipped). Both staging passes succeeded around a verified rollback. All 25 production monitor checks passed. The live timeline and related reading checks passed. The first live navigation sweep timed out on the policies page. The full repeat succeeded at 390 and 1366 pixels. See [release record](../reports/phase17/promotion.json).
