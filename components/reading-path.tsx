@@ -58,14 +58,13 @@ export function ReadingPath({slug,entities,choices}:{slug:string;entities:string
   return()=>c.abort();
  },[other]);
  const picks=readingPicks(choices,seen);
- const bySlug=new Map(choices.map(a=>[a.slug,a]));
+ const bySlug=new Set(choices.map(a=>a.slug));
  const related=published.filter(a=>a.slug!==slug&&(bySlug.has(a.slug)||tags.some(t=>subjects[a.slug]?.keywords.includes(t))))
   .sort((a,b)=>a.publishedAt.localeCompare(b.publishedAt));
  if(!picks.length&&!related.length)return null;
  const options=tags.filter(t=>related.some(a=>subjects[a.slug]?.keywords.includes(t)));
  const filtered=filter?related.filter(a=>subjects[a.slug].keywords.includes(filter)):related;
- const rows=expanded?filtered.slice(0,limit).map(a=>({slug:a.slug,title:a.title,label:a.publishedDateLabel,
-  reason:tags.find(t=>subjects[a.slug].keywords.includes(t))||bySlug.get(a.slug)?.reason})):picks;
+ const rows=expanded?filtered.slice(0,limit):picks;
  function reset(value=''){choose(value);show(6);compare('');display([]);}
  return <section className="related-reading reading-path" aria-labelledby="related-title">
   <header><h2 id="related-title">এই প্রসঙ্গে আরও পড়ুন</h2>
@@ -82,7 +81,7 @@ export function ReadingPath({slug,entities,choices}:{slug:string;entities:string
    </div>}
    <ul>{rows.map(a=><li key={a.slug}>
     <div><a href={'/articles/'+a.slug}>{a.title}</a>
-     <small className="kin">{a.label}{a.reason&&' · '+a.reason}{seen.includes(a.slug)&&' · পড়া হয়েছে'}</small>
+     <small className="kin">{a.publication} · {a.publishedDateLabel}{seen.includes(a.slug)&&' · পড়া হয়েছে'}</small>
     </div>
     {expanded&&<button type="button" aria-expanded={other===a.slug} onClick={()=>{display([]);compare(other===a.slug?'':a.slug);}}>{other===a.slug?'তুলনা বন্ধ করুন':'পাশাপাশি পড়ুন'}</button>}
     {other===a.slug&&<div className="parallel-text" aria-live="polite">{!copy.length?'খোলা হচ্ছে…':copy.length===1?'লেখা খোলা যায়নি।':copy.map((body,i)=><section key={i} tabIndex={0}><h3>{archiveMetadata.find(a=>a.slug===(i?other:slug))?.title}</h3>{body.map((text,j)=><p key={j}>{text}</p>)}</section>)}</div>}

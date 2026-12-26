@@ -49,8 +49,21 @@ for(const a of archiveMetadata.slice(0,4))test('related paths '+a.slug,async({pa
  await expect(d).toHaveCount(1);
  await expect(d.locator('h2')).toHaveText('এই প্রসঙ্গে আরও পড়ুন');
  await expect(d.locator('li')).toHaveCount(3);
+ const checkLabels=async()=>{
+  const rows=await d.locator('li').evaluateAll(items=>items.map(li=>({
+   href:li.querySelector('a')?.getAttribute('href'),label:li.querySelector('.kin')?.textContent
+  })));
+  expect(rows.length).toBeGreaterThan(0);
+  for(const row of rows){
+   const entry=archiveMetadata.find(item=>'/articles/'+item.slug===row.href);
+   expect(entry).toBeDefined();
+   expect(row.label).toBe(entry!.publication+' · '+entry!.publishedDateLabel);
+  }
+ };
+ await checkLabels();
  await d.locator('header button').click();
  await expect(d.locator('li button').first()).toBeVisible();
+ await checkLabels();
  const links=await d.locator('a').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')));
  expect(links.length).toBeGreaterThan(0);expect(new Set(links).size).toBe(links.length);expect(links).not.toContain('/articles/'+a.slug);
  await noOverflow(page);

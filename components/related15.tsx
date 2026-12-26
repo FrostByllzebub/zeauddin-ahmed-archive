@@ -1,4 +1,4 @@
-export type Choice={slug:string;title:string;label:string;reason:string;direction:number};
+export type Choice={slug:string;title:string;publication:string;publishedDateLabel:string;direction:number};
 
 // Reserve earlier and later perspectives if possible. Remove each pick
 // from the pool before filling gaps, so a work can appear only once.

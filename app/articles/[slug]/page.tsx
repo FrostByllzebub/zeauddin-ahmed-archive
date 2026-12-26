@@ -82,7 +82,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         const terms=sharedTerms(article.slug,a.slug);
         const same=subjects[a.slug].topics.some(t=>subjects[article.slug].topics.includes(t));
         const from=fullDate15(article),to=fullDate15(a);
-        return {slug:a.slug,title:a.title,label:a.publishedDateLabel,reason:terms.join(' · ')||subjects[a.slug].topics[0],direction:!terms.length&&!same?2:from&&to?Math.sign(to.localeCompare(from)):0};
+        return {slug:a.slug,title:a.title,publication:a.publication,publishedDateLabel:a.publishedDateLabel,direction:!terms.length&&!same?2:from&&to?Math.sign(to.localeCompare(from)):0};
       })}/>
       <nav className="article-neighbors" aria-label="লেখা পরিবর্তন"><div>{olderArticle && <><span className="eyebrow">আগের লেখা</span><Link href={`/articles/${olderArticle.slug}`}>← {olderArticle.title}</Link></>}</div><div>{newerArticle && <><span className="eyebrow">পরের লেখা</span><Link href={`/articles/${newerArticle.slug}`}>{newerArticle.title} →</Link></>}</div></nav>
     </article>
