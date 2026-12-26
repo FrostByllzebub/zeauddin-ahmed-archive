@@ -12,7 +12,7 @@ test('Bengali search, publication/year/topic filters and shared URLs persist',as
  await expect(page).toHaveURL(/publication=/);await page.reload();
  await expect(page.getByRole('searchbox')).toHaveValue('বাংলাদেশ ব্যাংক');await page.locator('.filters14 > summary').click();await expect(page.getByRole('combobox',{name:'বছর',exact:true})).toHaveValue('2024');
  await expect(page.getByRole('combobox',{name:'প্রকাশনা',exact:true})).toHaveValue('সংবাদ');
- await page.getByRole('combobox',{name:'বিষয়',exact:true}).selectOption({label:'অর্থনীতি'});await expect(page).toHaveURL(/topic=/);await page.reload();
+ await page.getByRole('combobox',{name:'বিষয়',exact:true}).selectOption({label:'অর্থনীতি'});await expect(page).toHaveURL(/topic=/);await page.reload();await expect(page.getByRole('searchbox')).toBeEnabled();
  await page.locator('.filters14 > summary').click();await expect(page.getByRole('combobox',{name:'বিষয়',exact:true})).toHaveValue('অর্থনীতি');
  await page.getByRole('button',{name:'সব ফিল্টার মুছুন',exact:true}).click();await expect(page).toHaveURL(/\/archive$/);await expect(page.locator('.archive-article-link')).toHaveCount(16);
 });

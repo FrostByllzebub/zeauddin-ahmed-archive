@@ -51,7 +51,7 @@ test('natural date request',async({page})=>{
 });
 test('in-article search marks relevant paragraphs',async({page})=>{
  await page.goto(article);await expect(page.getByText('শুধু লেখা পড়ুন',{exact:true})).toBeEnabled();
- await page.locator('.more14 > summary').click();await page.locator('.within summary').click();
+ await expect(page.locator('.reader-preferences')).toBeAttached();await page.locator('.more14 > summary').click();await page.locator('.within summary').click();
  const sample=(await page.locator('.article-body p[id]').first().innerText()).split(' ').slice(0,3).join(' ');
  await page.locator('.within input').fill(sample);await expect(page.locator('.within-match').first()).toBeVisible();
  await page.locator('.within input').fill('');await expect(page.locator('.within-match')).toHaveCount(0);

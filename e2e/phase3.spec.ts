@@ -12,7 +12,7 @@ test('guides and transliterated search',async({page})=>{
 test('research export and offline reading',async({page,context,browserName})=>{
  await page.goto(article);
  await expect(page.locator('.reading-actions button').first()).toBeEnabled();
- await page.locator('.more14 > summary').click();await page.getByText('পড়ার অন্যান্য সুবিধা',{exact:true}).click();
+ await expect(page.locator('.reader-preferences')).toBeAttached();await page.locator('.more14 > summary').click();await page.getByText('পড়ার অন্যান্য সুবিধা',{exact:true}).click();
  for(const name of ['BibTeX','RIS']){
   const file=page.waitForEvent('download');await page.getByRole('button',{name,exact:true}).click();
   expect((await file).suggestedFilename()).toContain(article.slice(10));
