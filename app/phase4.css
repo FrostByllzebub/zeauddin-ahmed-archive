@@ -1,7 +1,7 @@
 .home-page .home-hero{padding-block:clamp(24px,4vw,48px);gap:clamp(24px,4vw,68px)}
 .home-page .home-hero h1{font-size:clamp(34px,4.35vw,60px)}
 .home-page .lead-column{padding-block:clamp(24px,4vw,48px);grid-template-columns:1.14fr 1fr;border-bottom:1px solid var(--line)}
-.lead-column figure{margin:0}.lead-column figcaption,.issue-card small{color:var(--muted);font-size:.94rem;line-height:1.6}
+.lead-column figure{margin:0}.issue-card small{color:var(--muted);font-size:.94rem;line-height:1.6}
 .lead-column strong,.author-years strong{color:var(--accent)}
 .lead-column .home-article-meta{margin-bottom:1rem}
 .home-page .lead-column img,.home-starting img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;height:auto}

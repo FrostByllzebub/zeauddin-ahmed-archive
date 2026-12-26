@@ -19,7 +19,7 @@ function put(file,body){
  files[file]=digest(fs.readFileSync(p));
 }
 const esc=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-const page=(title,body)=>'<!doctype html><html lang="bn"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+'</title><style>body{background:#faf5ec;color:#24201c;max-width:38em;margin:auto;padding:1em;font:21px/1.8 serif}a{color:#982e26}img{max-width:100%}</style><main><h1>'+esc(title)+'</h1>'+body+'</main></html>';
+const page=(title,body)=>'<!doctype html><html lang="bn"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+'</title><style>body{background:#faf5ec;color:#24201c;max-width:38em;margin:auto;padding:1em;font:21px/1.8 serif}a{color:#982e26}figure{margin:1em 0}img{display:block;width:100%;aspect-ratio:3/2;object-fit:contain}</style><main><h1>'+esc(title)+'</h1>'+body+'</main></html>';
 const works=articles.filter(a=>a.publicationStatus!=='unpublished'&&a.rightsStatus==='full_text_permitted');
 const catalog=works.map(a=>{
  assert(/^[a-z0-9-]+$/.test(a.slug));
@@ -29,7 +29,7 @@ const catalog=works.map(a=>{
  const versions=editions(a).map(e=>[e.publication,e.publishedDateLabel].join(' · ')).join(' / ');
  const content=a.body.map(s=>(s.heading?'<h2>'+esc(s.heading)+'</h2>':'')+s.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')).join('');
  put('markdown/'+a.slug+'.md',['# '+a.title,a.author,versions,...a.body.flatMap(s=>[...(s.heading?['## '+s.heading]:[]),...s.paragraphs]),'https://zeauddinahmed.com/articles/'+a.slug].join('\n\n')+'\n');
- put(a.slug+'.html',page(a.title,'<a href="index.html">সূচি</a><p>'+esc(a.author)+' · '+esc(versions)+'</p><figure><img alt="'+esc(editorialCovers[a.slug]?.alt||a.title)+'" src="'+esc(cover.slice(1))+'"><figcaption>'+esc(editorialCovers[a.slug]?.disclosure||a.heroCaption||'')+'</figcaption></figure>'+content));
+ put(a.slug+'.html',page(a.title,'<a href="index.html">সূচি</a><p>'+esc(a.author)+' · '+esc(versions)+'</p><figure><img alt="'+esc(editorialCovers[a.slug]?.alt||a.title)+'" src="'+esc(cover.slice(1))+'"></figure>'+content));
  return {slug:a.slug,title:a.title,author:a.author,versions,body:a.body};
 });
 const books=JSON.parse(fs.readFileSync('lib/reading-editions.json')).books;

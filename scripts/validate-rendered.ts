@@ -104,6 +104,7 @@ for (const { route, title } of routes) {
       assert(!html.includes('"datePublished"')&&!html.includes('article:published_time'), `Unknown publication day falsely advertised: ${route}`);
     }
     const hero = html.match(/<figure class="article-hero">([\s\S]*?)<\/figure>/)?.[1] ?? '';
+    assert(!hero.includes('<figcaption'), `Unexpected column cover caption: ${route}`);
     assert(/\bwidth="\d+"/.test(hero) && /\bheight="\d+"/.test(hero), `Hero dimensions missing: ${route}`);
   }
 }

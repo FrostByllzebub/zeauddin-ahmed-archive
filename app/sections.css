@@ -60,7 +60,7 @@ html[data-reader-theme=night] { --paper:#171b20; --surface:#222830; --ink:#f4eee
 .article-page .reading-actions details[open]>summary {color:var(--accent)}
 .article-page .reading-context {margin:1.35rem 0}
 .site-shell .article-page .article-hero {margin-top:1.25rem}
-.site-shell .article-page .article-hero img {max-height:clamp(16rem,38vw,32rem);object-fit:contain}
+.site-shell .article-page .article-hero img {height:auto;aspect-ratio:3/2;max-width:clamp(24rem,57vw,48rem);max-height:none;margin-inline:auto;object-fit:contain}
 .article-page .admin-card {align-self:start}
 .site-shell .policy-contents {background:var(--surface)}
 .site-shell .policy-section {padding-block:var(--section-space)}

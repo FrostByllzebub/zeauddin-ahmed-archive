@@ -34,7 +34,7 @@ export default function Home() {
     </section>
 
     <section className="lead-column" aria-labelledby="latest-title">
-      <figure><NativeImage src={cover?.src||latest.heroImage} alt={coverDescription(cover?.src||latest.heroImage,cover?.alt,latest.title)} {...articleImages[cover?.src||latest.heroImage]} />{cover&&<figcaption>{cover.disclosure}</figcaption>}</figure>
+      <figure><NativeImage src={cover?.src||latest.heroImage} alt={coverDescription(cover?.src||latest.heroImage,cover?.alt,latest.title)} {...articleImages[cover?.src||latest.heroImage]} /></figure>
       <div><p className="home-article-meta"><strong>সর্বশেষ কলাম</strong> {latest.publication} · <time dateTime={latest.publishedAt}>{latest.publishedDateLabel}</time></p>
       <h2 id="latest-title"><Link href={'/articles/'+latest.slug}>{latest.title}</Link></h2>
       <p className="home-article-excerpt">{excerpt(latest)}</p>
