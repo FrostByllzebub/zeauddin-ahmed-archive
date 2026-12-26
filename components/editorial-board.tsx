@@ -35,8 +35,9 @@ export function Board(){
  function save(){
   const a=document.createElement('a');a.download='editorial-board.json';a.href=URL.createObjectURL(new Blob([JSON.stringify({format:'board-1',details:rows,history},null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
  }
- return <><details><summary>সম্পাদনার তালিকা</summary><p>আগের editorial-board.json খুলে নতুন queue.json যোগ করুন। অবস্থা পরিবর্তনে লেখা প্রকাশ হয় না। বন্ধ করার আগে ফাইল রাখুন।</p>
+ return <><details id="tasks13"><summary>সম্পাদনার তালিকা</summary><p>আগের editorial-board.json খুলে নতুন queue.json যোগ করুন। অবস্থা পরিবর্তনে লেখা প্রকাশ হয় না। বন্ধ করার আগে ফাইল রাখুন।</p>
  <input type="file" accept=".json" aria-label="সম্পাদনার তালিকা খুলুন" onChange={e=>{const f=e.target.files?.[0];if(f)void load(f);e.target.value='';}}/>
+ {rows.length>0&&<div className="queue13">{['নতুন লেখা','সিদ্ধান্তের অপেক্ষায়','প্রকাশের জন্য প্রস্তুত','প্রকাশিত','সংরক্ষিত'].map((s,i)=><button key={s} aria-pressed={filter===String(i)} onClick={()=>choose(String(i))}>{s} · {rows.filter(r=>number(r.code)===i).length.toLocaleString('bn')}</button>)}<p>সম্ভাব্য মিল · {rows.filter(r=>r.matches.length>0).length.toLocaleString('bn')}টি। প্রকাশের আগে মূল লেখা মিলিয়ে দেখুন।</p></div>}
  <label>অবস্থা<select value={filter} onChange={e=>choose(e.target.value)}><option value="">সব</option>{stages.map((s,i)=><option value={i} key={s}>{s} ({rows.filter(r=>number(r.code)===i).length})</option>)}</select></label>
  {rows.filter(r=>!filter||number(r.code)===Number(filter)).map(r=><fieldset key={r.code}><legend>{r.title||r.code}</legend><p>{r.source} · {r.capture} · {stages[number(r.code)]}</p>
  {r.matches.map(slug=>archiveMetadata.find(a=>a.slug===slug)).map(a=>a&&<a key={a.slug} href={'/articles/'+a.slug} target="_blank" rel="noopener">সম্ভাব্য মিল · {a.title} ↗</a>)}

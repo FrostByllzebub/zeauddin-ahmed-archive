@@ -23,7 +23,7 @@ export default function Desk(){
  return <section className="desk">
  <h2>সম্পাদনা ও পাঠের প্রতিবেদন</h2>
  <p>{archiveMetadata.length.toLocaleString('bn')}টি লেখা · {topicNames.length.toLocaleString('bn')}টি বিষয় · <a href="/explore#charts">সংগ্রহের পরিসংখ্যান</a></p>
- <nav className="ten-desk" aria-label="সম্পাদনার বিভাগ">{[['health','আজকের অবস্থা'],['compose','নতুন লেখা'],['board','সম্পাদনা ও প্রকাশনা'],['recovery','সংরক্ষণ ও পুনরুদ্ধার'],['art-register','প্রচ্ছদ'],['moderation','স্মৃতির খাতা'],['requests','সংশোধনের অনুরোধ'],['trends','পরিসংখ্যান']].map(([id,t])=><a key={id} href={'#'+id} onClick={()=>{const el=document.getElementById(id);if(el instanceof HTMLDetailsElement)el.open=true;}}>{t}</a>)}</nav>
+ <nav className="ten-desk" aria-label="সম্পাদনার বিভাগ">{[['tasks13','কাজের তালিকা'],['health','আজকের অবস্থা'],['compose','নতুন লেখা'],['board','সম্পাদনা ও প্রকাশনা'],['recovery','সংরক্ষণ ও পুনরুদ্ধার'],['art-register','প্রচ্ছদ'],['moderation','স্মৃতির খাতা'],['requests','সংশোধনের অনুরোধ'],['trends','পরিসংখ্যান']].map(([id,t])=><a key={id} href={'#'+id} onClick={()=>{const el=document.getElementById(id);if(el instanceof HTMLDetailsElement)el.open=true;}}>{t}</a>)}</nav>
  <div id="health"><Health counts={counts}/></div><div id="board"><ReviewTwelve/><Board/><History/></div>
  <details id="art-register"><summary>প্রচ্ছদ পর্যালোচনা</summary><p>শিরোনাম বেছে নিয়ে মূল লেখায় প্রচ্ছদ ও বিকল্প পাঠ মিলিয়ে দেখুন।</p><CoverReview/></details>
  <details id="trends"><summary>পাঠের প্রবণতা · গত ২৮ দিন</summary><p>প্রতি দলে অন্তত ১০টি ঘটনা হলে দেখা যায়। একই ব্যক্তির একাধিক পাঠ থাকতে পারে।</p>
@@ -63,6 +63,7 @@ function Health({counts}:{counts:Count[]}){
  }
  return <details><summary>আর্কাইভের স্বাস্থ্য</summary><p>সর্বশেষ স্থানীয় report.json খুলুন। ড্যাশ মানে তথ্য পাওয়া যায়নি।</p>
  <input type="file" aria-label="স্বাস্থ্য প্রতিবেদন" accept=".json" onChange={e=>{const f=e.target.files?.[0];if(f)void read(f);}}/>
+ {Object.keys(report).length>0&&!report['ত্রুটি']&&<p>সিদ্ধান্ত বাকি · {pending.length.toLocaleString('bn')}টি। সংরক্ষণে ঘাটতি · {gaps.length.toLocaleString('bn')}টি।</p>}
  <button disabled={!Object.keys(report).length||!!report['ত্রুটি']} onClick={monthly}>একত্রে মাসিক প্রতিবেদন নামান</button><span role="status">{note}</span>
  {!!pending.length&&<details><summary>ভাষা পর্যালোচনা · {pending.length.toLocaleString('bn')}</summary><ol>{pending.map((p,i)=><li key={i}><a href={'/articles/'+p.slug}>{archiveMetadata.find(a=>a.slug===p.slug)?.title}</a> · অনুচ্ছেদ {p.paragraph.toLocaleString('bn')} · {p.issue}</li>)}</ol></details>}
  {!!gaps.length&&<details><summary>যেসব লেখায় কাজ বাকি</summary><ul className="ed-calendar">{gaps.map(g=><li key={g.slug}><a href={'/articles/'+g.slug}>{archiveMetadata.find(a=>a.slug===g.slug)?.title}</a> · {g.issues.join(' · ')}</li>)}</ul></details>}

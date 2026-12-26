@@ -28,6 +28,7 @@ function Chart({label,values,param}:{label:string;values:[string,number][];param
 export default function Explore(){
  const [topic,pick]=useState('');
  const [today,setToday]=useState(''),[year,select]=useState<string>(years[0]),[id,choose]=useState('');
+ const [theme,setTheme]=useState(''),[paper,setPaper]=useState('');
  useEffect(()=>{
  const sync=()=>{const p=new URLSearchParams(location.search);pick(p.get('topic')||'');choose(p.get('collection')||'');if(years.includes(p.get('year')||''))select(p.get('year')!);};
  sync();window.addEventListener('popstate',sync);
@@ -49,7 +50,14 @@ export default function Explore(){
  const exact=past.filter(a=>a.publishedAt.slice(5)===today.slice(5));
  const month=past.filter(a=>a.publishedAt.slice(5,7)===today.slice(5,7)&&!exact.includes(a));
  const five=month.filter(a=>Number(a.publishedAt.slice(0,4))===Number(today.slice(0,4))-5);
- const annual=works.filter(a=>a.publishedAt.startsWith(year+'-'));
+
+ const related=works.filter(a=>(!paper||a.publication===paper)&&(!theme||topicSlugs(theme).includes(a.slug)));
+ const counts=years.map(y=>related.filter(a=>a.publishedAt.startsWith(y+'-')).length);
+ const peak=Math.max(1,...counts);
+ const annual=related.filter(a=>a.publishedAt.startsWith(year+'-'));
+ const dated=related.filter(a=>exactPublicationDate(a)).sort((a,b)=>a.publishedAt.localeCompare(b.publishedAt));
+ const first=dated[0],last=dated.at(-1);
+ const highlights=library.timeline.filter(t=>annual.some(a=>a.slug===t.slug));
  const byTopic=topicNames.map(t=>works.filter(w=>topicSlugs(t).includes(w.slug)));
  const pair=byTopic[(Number(today.slice(-2))||0)%topicNames.length].filter(w=>exactPublicationDate(w));
  return <>
@@ -68,7 +76,16 @@ export default function Explore(){
  {five.length>0&&<><h3>পাঁচ বছর আগে এই মাসে</h3><Rows items={five.slice(0,3)}/></>}
  {!!month.length&&<><h3>এই মাসে অতীতে</h3><Rows items={month.filter(a=>!five.includes(a)).slice(0,4)}/></>}
  {pair.length>1&&<><h3>তখন ও এখন · {topicNames[(Number(today.slice(-2))||0)%topicNames.length]}</h3><Rows items={[pair[pair.length-1],pair[0]]}/></>}</section>
- <section id="timeline"><h2>প্রকাশের সময়রেখা</h2><div className="room-controls">{years.map(y=><button key={y} aria-pressed={y===year} onClick={()=>{select(y);history.replaceState(null,'','/explore?year='+y+'#timeline');}}>{Number(y).toLocaleString('bn',{useGrouping:false})}</button>)}</div>
+ <section id="timeline"><h2>প্রকাশের সময়রেখা</h2>
+ <div className="room-controls filters13">
+ <label>লেখার বিষয় <select value={theme} onChange={e=>setTheme(e.target.value)}><option value="">সব বিষয়</option>{topicNames.map(t=><option key={t}>{t}</option>)}</select></label>
+ <label>পত্রিকার নাম <select value={paper} onChange={e=>setPaper(e.target.value)}><option value="">সব পত্রিকা</option>{Array.from(new Set(works.map(a=>a.publication))).map(p=><option key={p}>{p}</option>)}</select></label>
+ <button onClick={()=>{setPaper('');setTheme('');}}>সব দেখুন</button></div>
+ {theme&&first&&last&&first.publishedAt.slice(0,4)!==last.publishedAt.slice(0,4)&&<a className="text-link" href={'/explore?compare='+first.slug+'&compare='+last.slug+'#compare'}>{theme} নিয়ে প্রথম ও সর্বশেষ তারিখযুক্ত লেখা পাশাপাশি পড়ুন →</a>}
+ <div className="years13" aria-label="বছর অনুযায়ী লেখার সংখ্যা">{years.map((y,i)=>{const n=counts[i];return <span key={y} title={y+' · '+bn(n)}><i style={{height:Math.max(1,n*55/peak)+'px'}}/>{Number(y).toLocaleString('bn',{useGrouping:false})}<br/>{bn(n)}</span>;})}</div>
+ <div className="room-controls">{years.map(y=><button key={y} aria-pressed={y===year} onClick={()=>{select(y);history.replaceState(null,'','/explore?year='+y+'#timeline');}}>{Number(y).toLocaleString('bn',{useGrouping:false})}</button>)}</div>
+ {highlights.map(t=><p className="moment13" key={t.slug}><a href={'/articles/'+t.slug}>{t.label}</a> · {t.text}</p>)}
+ {!annual.length&&<p>এই বছরে মিল নেই। অন্য বছর বেছে নিন।</p>}
  <p>{bn(annual.length)}টি লেখা · প্রধান প্রকাশের তারিখ অনুযায়ী</p>
  {Array.from({length:13},(_,m)=>{const items=annual.filter(w=>exactPublicationDate(w)?Number(w.publishedAt.slice(5,7))===m:m===0);
  return items.length?<details key={year+m}><summary>{m?monthNames[m-1]:'তারিখ অনির্দিষ্ট'} · {bn(items.length)}</summary><Rows items={items}/></details>:null;})}</section>

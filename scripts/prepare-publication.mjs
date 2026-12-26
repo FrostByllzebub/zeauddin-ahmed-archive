@@ -15,6 +15,7 @@ run('scripts/check-paragraphs.mjs');
 if (process.env.REQUIRE_SOURCE_PRESERVATION === '1' || fs.existsSync('preservation/manifest.json')) {
   run('scripts/validate-source-preservation.mjs');
 }
+run('scripts/covers13.mjs');
 run('scripts/generate-publication.ts');
 run('scripts/public-bibliography.mjs');
 run('scripts/validate-website.ts');

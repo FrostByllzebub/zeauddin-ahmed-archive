@@ -58,3 +58,15 @@ The notebook searches saved text locally. Newly recorded history uses Dhaka days
 Editors open the review section of the authenticated desk and load reports/phase10/context.json. Decisions stay on that browser separately from reader data. Export the decision journal after each session. Reopen the exported journal to continue or reverse decisions. Preserve its immutable record by running `node --import ./scripts/register-typescript.mjs scripts/archive-decisions.mjs FILE` and reviewing and committing the resulting content-addressed file under reports/phase12/decisions. Check current text against the recorded context before applying any approved wording. Rebuild the affected annual and thematic PDF and EPUB files and verify paragraph links. Decisions never publish directly.
 
 Column covers use a caption-free 3:2 frame on the homepage, article and portable copy. Keep descriptions and illustration provenance in the catalog. Book and memory captions are separate.
+
+## Phase 13 · Returning readers and editorial review
+
+Archive maintainer · baseline 351
+
+On the homepage, open নতুন লেখার খবর নিন to filter the last 7 or 30 Dhaka calendar days by subject. The undated material stays out of these lists. Use the RSS link for all subjects in an independent feed reader. A device alert requires consent and runs on the next homepage visit, with no external mailing service or background push. Turn it off in the same panel. Snapshot IDs, the subject, interval and opt-in are browser-local zea-return-13 and zea-alert-13 settings outside library backups. Clearing site data resets them. A renamed slug may count as an addition.
+
+In Explore choose a subject or publication above the year chart. Compare the earliest and latest exact dates for the selected subject across years. The chart counts primary records. To share a card select text in one article paragraph and optionally check the QR box. Codes point to public paragraph links. Notes stay private.
+
+After a build, run node --import ./scripts/register-typescript.mjs scripts/desk-report.mjs and load output/desk/report.json in the authorized dashboard. Import the discovery queue separately. The stage filters count imported records only. Check suspected matches before approval and export the decision journal. No decision publishes automatically.
+
+The build also produces output/desk/covers.json. Review original files outside 3:2, below 600 by 400, over 300 KiB, duplicate bytes or low edge detail. These are hints. Never replace an original on a heuristic alone. Missing artwork blocks the build. Existing delivery compression and caption-free frames remain in use.

@@ -1,0 +1,13 @@
+.return13 {overflow-wrap:anywhere;margin:0 0 1.4rem}
+.return13 details {padding:.85rem 0;border-top:1px solid var(--line)}
+.return13 summary,.moment13 a {color:var(--accent);cursor:pointer;font-weight:600}
+.return13 ul {padding-inline-start:1.3em;line-height:1.85}
+.return13 li a {text-decoration:underline;text-underline-offset:.22em}
+.return13 p {max-width:64ch;line-height:1.7;margin:.75rem 0}
+.pair13,.queue13 {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem;margin:1rem 0}
+.queue13 button,.filters13 select,.return13 select {padding:.45rem .7rem;background:var(--surface);color:var(--ink);border:1px solid var(--line);max-width:100%;min-height:44px}
+.queue13 button[aria-pressed=true] {border:2px solid var(--accent)}
+.filters13 label,.return13 label {max-width:100%;min-width:0}
+.years13 {display:grid;align-items:end;grid-template-columns:repeat(auto-fit,minmax(3.6rem,1fr));gap:.5rem;text-align:center;margin:1rem 0;font-variant-numeric:tabular-nums}
+.years13 i {display:block;background:var(--accent);width:55%;margin:0 auto .4rem}
+.moment13 {border-inline-start:3px solid var(--accent);padding:.75rem 1rem;background:var(--surface);line-height:1.75}

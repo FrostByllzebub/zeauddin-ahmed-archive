@@ -34,8 +34,10 @@ const sitemap=fs.readFileSync('public/sitemap.xml','utf8');
 const queue=fs.existsSync('../discovery-private/queue.json')?read('../discovery-private/queue.json'):null;
 const projections=fs.existsSync('output/capacity/latest.json')?read('output/capacity/latest.json').cases:[];
 const media=read('lib/reading-stats.json');
+run('scripts/covers13.mjs');
+const covers=read('output/desk/covers.json');
 const gaps=articles.filter(a=>a.publicationStatus!=='unpublished').flatMap(a=>{
- const issues=[],record=index.records.find(r=>r.slug===a.slug);
+ const issues=[...(covers.issues.find(row=>row.slug===a.slug)?.issues||[])],record=index.records.find(r=>r.slug===a.slug);
  if(media.find(r=>r.slug===a.slug)?.cover==='default')issues.push('প্রতীকী প্রচ্ছদ বাকি');
  if(!a.publication||!a.publishedAt||a.publishedDateLabel.includes('অনির্দিষ্ট'))issues.push('প্রকাশনার তথ্য');
  if(!record?.pdf||!record?.screenshot)issues.push('প্রকাশকের সংরক্ষিত কপি দেখুন');
@@ -44,6 +46,7 @@ const gaps=articles.filter(a=>a.publicationStatus!=='unpublished').flatMap(a=>{
 const auditPath='reports/phase10/live-progress.json';
 const audit=fs.existsSync(auditPath)?JSON.parse(fs.readFileSync(auditPath,'utf8')):null;
 const report={
+ 'প্রচ্ছদ পরীক্ষা / আলাদা ছবি / দেখে নিন':covers.count+' / '+covers.distinct+' / '+covers.issues.length,
  'সহায়ক পর্যালোচনা (সংরক্ষিত হিসাব)':audit?audit.reviewed+' / '+audit.target+' · প্রসঙ্গ প্রয়োজন '+audit.summary.needsContext:'—',
  'উদ্ধৃতি ও অনুচ্ছেদ':fs.existsSync('reports/phase11/paragraphs.json')?'নিবন্ধিত · প্রকাশের আগে যাচাই আবশ্যক':'—',
  'সম্পাদকীয় সিদ্ধান্ত':'উৎস যাচাই স্থগিত · ফেসবুক সংযুক্তি ৩টি অমীমাংসিত',

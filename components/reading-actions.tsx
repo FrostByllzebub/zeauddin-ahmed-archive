@@ -28,7 +28,8 @@ export default function ReadingActions({title,citation,slug}:{title:string;citat
  const esc=(e:KeyboardEvent)=>{if(e.key==='Escape')setFocus(false);};
  window.addEventListener('keydown',esc);return()=>{document.documentElement.classList.remove('quiet');window.removeEventListener('keydown',esc);};},[focus]);
  async function copy(text:string){try{await navigator.clipboard.writeText(text);note('কপি হয়েছে।');}catch{note('কপি করা যায়নি।');}}
- async function card(){
+ const [qr,include]=useState(false);
+ async function card(share=false){
   await document.fonts.ready;
   const canvas=document.createElement('canvas');canvas.width=1200;canvas.height=900;const ctx=canvas.getContext('2d');if(!ctx)return;
   ctx.fillStyle='#f6efe4';ctx.fillRect(0,0,1200,900);ctx.fillStyle='#993e30';ctx.fillRect(80,90,90,8);
@@ -39,7 +40,28 @@ export default function ReadingActions({title,citation,slug}:{title:string;citat
    line+=(line?' ':'')+w;
   }
   lines.push(line);if(lines.length>7){note('কার্ডের জন্য আরও ছোট অংশ বেছে নিন।');return;}
-  lines.forEach((l,i)=>ctx.fillText(l,80,275+i*65,1030));ctx.font='32px serif';ctx.fillText('জিয়াউদ্দীন আহমেদ · '+title,80,790,1020);ctx.fillText('zeauddinahmed.com',80,844);
+  lines.forEach((l,i)=>ctx.fillText(l,80,275+i*65,1030));ctx.font='32px serif';ctx.fillText('জিয়াউদ্দীন আহমেদ · '+title,80,752,qr?830:1030);
+  ctx.font='28px serif';ctx.fillText(citation.split('”। ').at(-1)?.replace('। জিয়ার দৃষ্টিতে।','')||citation,80,800,820);
+  ctx.fillStyle='#993e30';ctx.fillText('zeauddinahmed.com',80,850);
+  if(qr){
+   try{
+    const {default:make}=await import('qrcode-generator');
+    const code=make(0,'M');code.addData(url+anchor);code.make();
+    const n=code.getModuleCount(),size=Math.floor(200/(n+8));
+    ctx.fillStyle='white';ctx.fillRect(940,692,200,200);ctx.fillStyle='black';
+    const inset=Math.floor((200-n*size)/2);
+    for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(code.isDark(y,x))ctx.fillRect(940+inset+x*size,692+inset+y*size,size,size);
+   }catch{note('কিউআর কোড তৈরি হয়নি। কোড ছাড়া চেষ্টা করুন।');return;}
+  }
+  if(share){
+   const blob=await new Promise<Blob|null>(resolve=>canvas.toBlob(resolve));
+   if(blob&&navigator.share){
+    const files=[new File([blob],slug+'.png',{type:'image/png'})];
+    try{if(navigator.canShare?.({files})){await navigator.share({files,title,text:url+anchor});return;}}
+    catch(e){if(e instanceof Error&&e.name==='AbortError')return;}
+   }
+   note('সরাসরি পাঠানো যায়নি। কার্ডটি নামিয়ে শেয়ার করুন।');
+  }
   const a=document.createElement('a');a.href=canvas.toDataURL('image/png');a.download=slug+'.png';a.click();
  }
  async function together(){
@@ -55,13 +77,14 @@ export default function ReadingActions({title,citation,slug}:{title:string;citat
  <p>{citation}</p><div className="room-controls"><button onClick={()=>copy(citation+' '+url)}>তথ্যসূত্র কপি</button>
  <a href={'https://wa.me/?text='+encodeURIComponent(title+' '+url)} target="_blank" rel="noopener noreferrer">WhatsApp</a>
  <a href={'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url)} target="_blank" rel="noopener noreferrer">Facebook</a></div>
- <p>একটি অনুচ্ছেদের অংশ নির্বাচন করে এখানে ফিরুন।</p>
+ <p>একটি অনুচ্ছেদ থেকে কিছু কথা বেছে নিন। তখন উদ্ধৃতি কপি, নোট লেখা ও কার্ড তৈরির সুযোগ পাবেন।</p>
  </details></div>
  <Notebook key={slug} slug={slug} quote={quote} anchor={anchor} close={()=>setQuote('')}><div className="room-controls">
  <button onClick={()=>copy('“'+quote+'” — '+citation+' '+url+anchor)}>উদ্ধৃতি কপি</button>
  <button onClick={()=>copy(url+anchor+':~:text='+encodeURIComponent(quote).replaceAll('-','%2D'))}>উদ্ধৃতির লিংক</button>
  <button onClick={()=>copy(url+anchor)}>অনুচ্ছেদের লিংক</button>
- <button onClick={card}>কার্ড ডাউনলোড</button><button onClick={()=>setQuote('')}>বন্ধ</button>
+ <label><input type="checkbox" checked={qr} onChange={e=>include(e.target.checked)}/> কার্ডে কিউআর কোড দিন</label>
+ <button onClick={()=>void card()}>কার্ড ডাউনলোড</button><button onClick={()=>void card(true)}>কার্ড শেয়ার করুন</button><button onClick={()=>setQuote('')}>বন্ধ</button>
  </div></Notebook>
  <div aria-live="polite">{msg}</div>
  {parts.length>0&&<div className="combined">{parts.map(part=><section key={part.slug}><h2><a href={'/articles/'+part.slug}>{part.title}</a></h2>{part.paragraphs.map((p,i)=><p key={i}>{p}</p>)}</section>)}</div>}
