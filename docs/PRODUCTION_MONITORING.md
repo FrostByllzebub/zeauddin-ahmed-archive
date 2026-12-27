@@ -14,6 +14,18 @@ The same job checks the enabled backup workflow, latest completed main-branch ca
 
 Run manually with `node scripts/monitor-production.mjs`. The fixed target is `https://zeauddinahmed.com`; it cannot be changed using SITE_URL. Optional GH_TOKEN is sent only to the fixed GitHub repository API, never the website. Reports at ignored `output/monitoring/report.json` contain only fixed check IDs, booleans, timestamps and timings. Seven-day GitHub artifacts preserve those sanitized reports. HTTP bodies, private records and tokens are not retained. A failed check exits nonzero; do not mark failed backup recovery green to quiet monitoring.
 
+## Independent Cloudflare scheduler
+
+The separate `zea-archive-fallback` Worker has no public HTTP handler, routes or storage. It runs at :12, :27, :42 and :57 UTC each hour (96 invocations/day). It checks the public archive health endpoint and repeats a failed probe once. It uses only the fixed GitHub workflow on main. A successful watchdog gets 75 minutes before a new dispatch. A failed watchdog or two failed site probes reduce that interval to 60 minutes. The latter requests an independent monitor check through the existing workflow. Pending runs, a changed run or a disabled workflow block dispatch. GitHub still enforces backup age and cooldowns. No restore, deployment or email is performed by this Worker.
+
+The scheduler can compensate for missed GitHub cron events. It cannot run GitHub jobs during an Actions outage. If the API, token or Worker fails, review the scheduled events and GitHub Actions history. The original schedules and owner incident review are independent. This Worker does not write to the archive or receive backup credentials.
+
+Maintainer procedure from the repository root with Wrangler 4 on the Free plan:
+
+1. Run `node --test ops/archive-fallback/worker.test.mjs` and `wrangler deploy --dry-run -c ops/archive-fallback/wrangler.toml`. Check that the fixed repository, branch and workflow ID are current.
+2. Deploy with `wrangler deploy -c ops/archive-fallback/wrangler.toml`. On first setup or before token expiry use `wrangler secret put GH_DISPATCH_TOKEN -c ops/archive-fallback/wrangler.toml` interactively. Use a fine-grained GitHub token limited to this repository with Actions read/write and default metadata access. This permission can control other workflows in the repository. Never use a general CLI token, put credentials in source or print the secret. Revoke the old token after verifying rotation.
+3. Use `wrangler tail zea-archive-fallback` to confirm a scheduled invocation and inspect the corresponding GitHub watchdog history if dispatched. No email is expected for routine retries. To suspend the fallback remove its Cron Trigger in Cloudflare and revoke its dedicated credential. Leave the GitHub schedules enabled.
+
 ## Worker failures and email delivery
 
 The Worker emits `production_failure` for responses >=500 and caught handler exceptions. Fields are a fixed route category, numeric status and allowlisted method. Memory POST failures have the separate `memory_submission` category. Request URLs, queries, IDs, bodies, emails, IPs, authorization headers, exception messages and stack traces are excluded. Validation/rate-limit rejections are not reported as server failures. An exception receives a generic no-store 503 response. Provider invocation logs are provider-owned and outside this custom-log guarantee.
