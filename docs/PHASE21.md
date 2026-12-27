@@ -19,3 +19,5 @@ Live 390 px mobile and 1,366 px desktop checks covered all public page families,
 ## Homepage follow-up
 
 Keep one author introduction in the opening section. Place the year-by-year author selections alongside the two archive history links under ফিরে দেখা. The four discovery controls share one results area with visible publication details on daily recommendations. Separate it from the personal library panel at every viewport. The homepage browser test exercises all four controls and checks the gap before the library.
+
+[Release 366](../reports/home366/promotion.json) passed 501 local checks, 63 targeted mobile tests and 1,110 GitHub browser tests with two skipped. Private staging passed 13 checks before and after rollback to version 51. Production passed 25 monitor checks. All four choices retained 32 px of vertical separation at 390 px width and about 55 px at 1,366 px width.
