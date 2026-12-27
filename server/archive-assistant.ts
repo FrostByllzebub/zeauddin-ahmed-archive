@@ -126,6 +126,12 @@ export async function handleArchiveAssistant(request:Request,env:AssistantEnv,up
   try{
     const payload=inferencePayload(question,sources),body=JSON.stringify(payload);
     if(new TextEncoder().encode(body).length>limits.inputBytes)return fallback('context_limit');
+    // Every passage in a pair must also pass individually. If none can be
+    // quoted, keep the search links without reserving a model request.
+    const canQuote=sources.some(source=>evidenceOptions(source).some((_,i)=>
+      validatedAnswer({selections:[{source:source.id,passage:i+1}]},sources,question)!==null
+    ));
+    if(!canQuote)return fallback('insufficient_evidence');
     const day=Math.floor(now/86400000);
     await env.DB.prepare("DELETE FROM memory_rate_limits WHERE expires_at < ? AND key LIKE 'assistant:%'").bind(Math.floor(now/1000)).run();
     // Denied clients cannot drain slots reserved for actual provider dispatch.
