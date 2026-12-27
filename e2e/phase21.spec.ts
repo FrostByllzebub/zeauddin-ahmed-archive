@@ -65,7 +65,7 @@ test('guide collections and topic search have separate space',async({page})=>{
  await expect(header.getByRole('searchbox')).toBeVisible();
  await expect(header.locator('input[name=topic]')).toHaveValue('সমাজ');
  await page.evaluate(()=>document.fonts.ready);
- const bottom=await links.evaluate(el=>el.getBoundingClientRect().bottom);
- expect(await header.evaluate(el=>el.getBoundingClientRect().top)).toBeGreaterThanOrEqual(bottom+24);
+ const gap=await header.evaluate(el=>el.getBoundingClientRect().top-document.querySelector('.guide-collections')!.getBoundingClientRect().bottom);
+ expect(gap).toBeGreaterThanOrEqual(24);
  await noOverflow(page);
 });

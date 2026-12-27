@@ -12,7 +12,10 @@ test('search evidence opens a real paragraph and returns to the query',async({pa
  await page.locator('.jump15 button').last().click();
  await page.locator('.end14 a[data-return]').click();
  await expect(page.locator('#archive-search')).toHaveValue('ব্যাংক');
+ // Allow the returning result to regain focus before a mobile tap scrolls to the search box.
+ await expect(page.locator('.archive-article-link:focus')).toHaveAttribute('href',href!.split('#')[0]);
  await page.locator('.archive-search-clear').click();
+ await expect(page.locator('#archive-search')).toHaveValue('');
  await page.locator('.strip15 summary').first().click();
  await page.getByText('ইতিহাস মুছুন',{exact:true}).click();
  await expect(page.getByText('এই ট্যাবে আগের খোঁজ')).toHaveCount(0);
