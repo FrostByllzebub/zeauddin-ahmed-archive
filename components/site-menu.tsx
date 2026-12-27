@@ -1,8 +1,9 @@
 'use client';
+import {Fragment} from 'react';
 import {usePathname} from 'next/navigation';
 import Link from './safe-link';
 
-const reading=[['/archive','আর্কাইভ'],['/explore#books','বই'],['/bibliography','লেখার তালিকা'],['/statistics','পরিসংখ্যান'],['/explore#terms','শব্দকোষ'],['/explore#compare','লেখা তুলনা']];
+const reading=[['/archive','আর্কাইভ'],['/explore#books','বই'],['/explore#guides','ধারাবাহিক লেখা'],['/bibliography','লেখার তালিকা'],['/statistics','পরিসংখ্যান'],['/explore#terms','শব্দকোষ'],['/explore#compare','লেখা তুলনা']];
 const about=[['/memories','স্মৃতির খাতা'],['/about','লেখক পরিচিতি'],['/policies','নীতি ও যোগাযোগ']];
 
 export function SiteMenu({mobile=false}:{mobile?:boolean}){
@@ -10,7 +11,10 @@ export function SiteMenu({mobile=false}:{mobile?:boolean}){
  const links=mobile?[...reading,...about]:[...reading.slice(1),...about.slice(2)];
  return <details className="site-menu">
   <summary>{mobile?<NavIcon index={4}/>:null}আরও{!mobile&&<span aria-hidden="true">⌄</span>}</summary>
-  <div>{links.map(([url,title])=><Link key={url} href={url} className={url==='/bibliography'||url==='/policies'?'group21':undefined}>{title}</Link>)}
+  <div>{links.map(([url,title],i)=>{
+   const group=i===0?'পড়ুন':url==='/bibliography'?'গবেষণা':url===(mobile?'/memories':'/policies')?'অন্যান্য':'';
+   return <Fragment key={url}>{group&&<strong className="menu-heading22">{group}</strong>}<Link href={url}>{title}</Link></Fragment>;
+  })}
    {!path?.startsWith('/admin')&&<button type="button" className="open-helper14" onClick={e=>{
     const parent=e.currentTarget.closest('details');if(parent)parent.open=false;
     window.dispatchEvent(new Event('zea-open-helper'));

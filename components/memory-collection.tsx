@@ -61,7 +61,7 @@ export function MemoryCollection() {
           </button>
         </div>
       ) : !items.length ? (
-        <p className="memory-empty">অনুমোদিত স্মৃতিগুলো এখানে প্রকাশিত হবে।</p>
+        <p className="memory-empty none22">অনুমোদিত স্মৃতিগুলো এখানে প্রকাশিত হবে।</p>
       ) : (
         <>
           <div className="memory-card-grid">

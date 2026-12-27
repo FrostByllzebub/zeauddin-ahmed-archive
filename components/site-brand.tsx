@@ -14,7 +14,7 @@ export default function SiteBrand() {
     <Link href="/explore">সংকলন</Link>
     <Link href="/library">পাঠাগার</Link>
     <Link href="/memories">স্মৃতির খাতা</Link>
-    <Link href="/about">পরিচিতি</Link>
+    <Link href="/about">লেখক পরিচিতি</Link>
     <SiteMenu/>
   </nav>
   <DaySwitch /></>;

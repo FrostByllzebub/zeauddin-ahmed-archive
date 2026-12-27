@@ -35,7 +35,7 @@ export default function Library(){
  const unfinished=data.history.filter(h=>h.progress<.98);
  const positions=new Map(unfinished.map(h=>[h.slug,h.paragraph]));
  const later=saved.filter(s=>!data.history.some(h=>h.slug===s&&h.progress>=.98));
- const view=['recent','later','finished','bookmarks'].includes(hash)?hash:later.length?'later':unfinished.length?'recent':data.history.length?'finished':'bookmarks';
+ const view=['recent','later','finished','bookmarks'].includes(hash)?hash:unfinished.length?'recent':later.length?'later':data.history.length?'finished':'bookmarks';
  const [localFilter,setFilter]=useState({view:'',text:''});
  const text=localFilter.view===view?localFilter.text:'';
  const needle=normalizeSearchText(expandWords(text));
@@ -71,7 +71,7 @@ export default function Library(){
  const active=data.favorites.includes(t);return <button key={t} aria-pressed={active} onClick={()=>commit({...data,favorites:active?data.favorites.filter(v=>v!==t):[...data.favorites,t]})}>{t}</button>;
  })}</div>{data.favorites.length>0&&<button onClick={()=>commit({...data,favorites:[]})}>বিষয়ের পছন্দ মুছুন</button>}{data.favorites.map(t=><p key={t}><a href={'/archive?topic='+encodeURIComponent(t)}>{t} নিয়ে পড়ুন →</a></p>)}</details>
  </div>
- <section id="personal" hidden={!!hash&&!settings&&!notes}><h2>{notes?'আমার নোট':'ব্যাকআপ ও পুনরুদ্ধার'}</h2><p>আপনার পছন্দ, নোট ও পড়ার ইতিহাস এই ব্রাউজারেই থাকে। অন্য যন্ত্রে নিতে পুরো পাঠাগারের ব্যাকআপ নিন।</p><Portable/>
+ <section id="personal" hidden={!!hash&&!settings&&!notes}><h2>{notes?'আমার নোট':'তথ্য সংরক্ষণ ও ফিরিয়ে আনা'}</h2><p>আপনার পছন্দ, নোট ও পড়ার ইতিহাস এই ব্রাউজারেই থাকে। অন্য যন্ত্রে নিতে পুরো পাঠাগারের ব্যাকআপ নিন।</p><Portable/>
  <div hidden={notes}>
  <details><summary>সংরক্ষিত লেখা আমদানি ও রপ্তানি</summary><div className="room-controls"><button onClick={download}>তালিকা ডাউনলোড</button>
  <label>তালিকা যোগ করুন <input type="file" accept=".json" onChange={async e=>{

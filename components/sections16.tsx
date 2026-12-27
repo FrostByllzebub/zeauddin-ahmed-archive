@@ -18,6 +18,7 @@ export function SectionLinks(){
 
 export function ReadingList({children,count}:{children:ReactNode;count:number}){
  const [limit,set]=useState(count);
+ const [oldest,sort]=useState(false);
  const root=useRef<HTMLOListElement>(null);
  useEffect(()=>{
   const key='list16:'+location.pathname;
@@ -34,7 +35,14 @@ export function ReadingList({children,count}:{children:ReactNode;count:number}){
   set(next);
   requestAnimationFrame(()=>root.current?.children[limit]?.querySelector('a')?.focus());
  }
- return <><ol ref={root} className="guide16">{Children.toArray(children).slice(0,limit)}</ol>
+ const items=Children.toArray(children);
+ return <>
+ <label className="order22">সাজান
+  <select value={oldest?'old':'new'} onChange={e=>sort(e.target.value==='old')}>
+   <option value="new">নতুন থেকে পুরোনো</option><option value="old">পুরোনো থেকে নতুন</option>
+  </select>
+ </label>
+ <ol ref={root} className="guide16">{(oldest?items.reverse():items).slice(0,limit)}</ol>
  {limit<count&&<button className="next16" onClick={more}>আরও দেখুন · বাকি {(count-limit).toLocaleString('bn')}</button>}</>;
 }
 
@@ -46,6 +54,10 @@ export function Chapters({children}:{children:ReactNode}){
   const toc=document.getElementById('toc');
   if(!(toc instanceof HTMLDetailsElement))return;
   const show=()=>{toc.open=true;};
+  toc.querySelectorAll('a').forEach(link=>{
+   if(link.hash==='#'+(/^c[0-9]+$/.test(fragment)?fragment:'c0'))link.setAttribute('aria-current','location');
+   else link.removeAttribute('aria-current');
+  });
   const links=document.querySelectorAll('a[href="#toc"]');
   links.forEach(link=>link.addEventListener('click',show));
   if(fragment==='toc')show();

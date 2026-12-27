@@ -19,9 +19,9 @@ export default async function Book({params}:Props){
  const works=b.slugs.map(getArticle);
  if(works.some(a=>!a||a.rightsStatus!=='full_text_permitted'||a.publicationStatus==='unpublished'))notFound();
  return <div className="site-shell"><header className="site-header"><SiteBrand /></header>
- <main id="main-content" tabIndex={-1} className="reading-room guide book"><PageSchema route={'/books/'+id}/>
+ <main id="main-content" tabIndex={-1} className="reading-room guide book"><nav className="crumb22" aria-label="অবস্থান"><a href="/explore">সংকলন</a> / <a href="/explore#books">সব বই</a></nav><PageSchema route={'/books/'+id}/>
  <div className="guide-lead"><div><small>জিয়াউদ্দীন আহমেদ · নির্বাচিত কলাম</small><h1>{b.title}</h1><p>{b.intro}</p>
- <nav className="room-controls" aria-label="বইয়ের সরঞ্জাম"><a href="#toc">সূচিপত্র</a><details className="formats21"><summary>বই ডাউনলোড</summary><div>{['PDF','EPUB'].map(f=><a key={f} download href={'/editions/'+id+'.'+f.toLowerCase()}>{f}</a>)}</div></details></nav></div>
+ <nav className="room-controls" aria-label="বইয়ের সরঞ্জাম"><a href="#c0">পড়া শুরু করুন</a><a href="#toc">সূচিপত্র</a><details className="formats21"><summary>বই ডাউনলোড</summary><div>{['PDF','EPUB'].map(f=><a key={f} download href={'/editions/'+id+'.'+f.toLowerCase()}>{f}</a>)}</div></details></nav></div>
  <figure><NativeImage src={b.cover} width={612} height={408} alt=""/><figcaption className="art-credit">আর্কাইভের জন্য এআই দিয়ে তৈরি প্রতীকী প্রচ্ছদ</figcaption></figure></div>
  <div className="book-pages"><details className="toc21" id="toc"><summary>সূচিপত্র · {works.length.toLocaleString("bn")}টি অধ্যায়</summary><ol>{works.map((a,i)=><li key={a!.slug}><a href={'#c'+i}>{a!.title}</a></li>)}</ol></details>
  <Chapters>{works.map((a,i)=><section tabIndex={-1} id={'c'+i} key={a!.slug}><h2>{a!.title}</h2><small>{editions(a!).map(e=>e.publication+' · '+e.publishedDateLabel).join(' / ')}</small>

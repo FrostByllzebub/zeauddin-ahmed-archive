@@ -306,7 +306,7 @@ export function MemorySubmissionForm() {
           <p className="memory-required-note">
             * চিহ্নিত ঘরগুলো পূরণ করুন। নাম, ইমেইল ও ফোন ব্যক্তিগত থাকবে।
           </p>
-          <div className="memory-fields-two">
+          <h3 className="step22">১. আপনার পরিচয়</h3><div className="memory-fields-two">
             {field("name", "আপনার নাম", {
               required: true,
               max: 160,
@@ -348,7 +348,7 @@ export function MemorySubmissionForm() {
               help: "দেশের কোডসহ, যেমন +৮৮০…",
             })}
           </div>
-          {field("title", "স্মৃতির শিরোনাম (ঐচ্ছিক)", {
+          <h3 className="step22">২. আপনার স্মৃতি</h3>{field("title", "স্মৃতির শিরোনাম (ঐচ্ছিক)", {
             max: 160,
             help: "একটি ছোট শিরোনাম দিতে পারেন।",
           })}
@@ -381,7 +381,7 @@ export function MemorySubmissionForm() {
               {errors.story}
             </span>
           </label>
-          <fieldset className="memory-attribution">
+          <h3 className="step22">৩. প্রকাশের অনুমতি</h3><fieldset className="memory-attribution">
             <legend>আপনার পরিচয় কীভাবে প্রকাশিত হবে?</legend>
             <label>
               <input

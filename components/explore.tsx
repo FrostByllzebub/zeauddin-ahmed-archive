@@ -34,8 +34,8 @@ const names:Record<string,string>={topics:'সব বিষয়',collections:'ব
 export default function Explore(){
  const fragment=useSection16();
  const views=[
-  {label:'বিষয়ভিত্তিক',ids:['topics','collections']},
-  {label:'সময়ভিত্তিক',ids:['perspectives','past','timeline']},
+  {label:'বিষয় অনুযায়ী',ids:['topics','collections']},
+  {label:'সময় অনুযায়ী',ids:['perspectives','past','timeline']},
   {label:'বই ও ধারাবাহিক',ids:['books','guides']},
   {label:'গবেষণা',ids:['compare','terms','charts']}
  ];
@@ -97,7 +97,7 @@ export default function Explore(){
  <nav id="collection-views" className="switch16" aria-label="সংকলনের বিভাগ">{views.map(({label,ids},i)=><a key={label} href={'#'+ids[0]} aria-current={i===active?'location':undefined}>{label}</a>)}</nav>
  <nav id="collection-tools" className="sub21" aria-label="এই বিভাগের তালিকা">{views[active].ids.map(id=><a key={id} href={'#'+id} aria-current={selectedId===id?'location':undefined}>{names[id]}</a>)}</nav>
  <div hidden={hide('compare')}><CompareNine/></div><div hidden={!!fragment&&active!==3}><div className="tools16"><a href="/bibliography">লেখার তালিকা ↗</a><a href="/statistics">বিস্তারিত পরিসংখ্যান ↗</a></div></div>
- <section className="topic-seven" hidden={hide('topics')} id="topics"><h2>বিষয় বেছে নিন</h2><div>{topicNames.map(t=><a key={t} href={'/explore?topic='+encodeURIComponent(t)}>{t}</a>)}</div>
+ <section className="topic-seven" hidden={hide('topics')} id="topics"><h2>কোন বিষয়ে পড়তে চান?</h2><div>{topicNames.map(t=><a key={t} href={'/explore?topic='+encodeURIComponent(t)}>{t}</a>)}</div>
  <button type="button" disabled={!today} onClick={()=>{const link=document.createElement('a');link.href='/articles/'+works[Math.floor(Math.random()*works.length)].slug;link.click();}}>যেকোনো একটি লেখা পড়ুন</button></section>
  <section hidden={hide('books')} id="books" className="book-list"><h2>বাছাই করা কলামের বই</h2><p>অনলাইনে পড়ুন অথবা পিডিএফ ও ইপাব সংস্করণ নামিয়ে রাখুন।</p><ol>{library.books.map(b=><li key={b.id}><a className="cover-ten" href={'/books/'+b.id}><NativeImage src={b.cover} width={612} height={408} loading="lazy" alt=""/><strong>{b.title}</strong></a>
  <small>{b.slugs.length.toLocaleString('bn')}টি লেখা</small>
@@ -106,7 +106,7 @@ export default function Explore(){
  <div className="room-grid">{collections.map((c,i)=><a className="room-card" key={c.id} href={'/explore?collection='+c.id}>
  <NativeImage src={i===1?'/articles/2025-06-14-obosheshe-note-bazaare-esheche.webp':cover(c.topic)} width={612} height={408} loading="lazy" alt=""/>
  <small>{bn(c.slugs.length)}টি লেখা</small><strong>{c.title} ↗</strong></a>)}</div></section>
- <Timeline hideYears={hide('perspectives')} hideTerms={hide('terms')}/><section hidden={hide('guides')} id="guides"><h2>পাঠনির্দেশিকা ও ধারাবাহিক</h2>{[false,true].map(parts=><nav className="room-controls" aria-label={parts?"ধারাবাহিক":"বিষয়"} key={String(parts)}>{guides.filter(g=>!!g.parts===parts).map(g=><a key={g.id} href={g.path}>{g.title}</a>)}</nav>)}</section><section hidden={hide('past')} id="past"><h2>ফিরে দেখা</h2>
+ <Timeline hideYears={hide('perspectives')} hideTerms={hide('terms')}/><section hidden={hide('guides')} id="guides"><h2>পাঠনির্দেশিকা ও ধারাবাহিক</h2>{[false,true].map(parts=><nav className="room-controls" aria-label={parts?"ধারাবাহিক":"বিষয়"} key={String(parts)}><strong className="guide-kind22">{parts?"ধারাবাহিক লেখা":"বিষয়ভিত্তিক পাঠনির্দেশিকা"}</strong>{guides.filter(g=>!!g.parts===parts).map(g=><a key={g.id} href={g.path}>{g.title}</a>)}</nav>)}</section><section hidden={hide('past')} id="past"><h2>ফিরে দেখা</h2>
  {exact.length>0&&<><h3>আজকের দিনে</h3><Rows items={exact}/></>}
  {five.length>0&&<><h3>পাঁচ বছর আগে এই মাসে</h3><Rows items={five.slice(0,3)}/></>}
  {!!month.length&&<><h3>এই মাসে অতীতে</h3><Rows items={month.filter(a=>!five.includes(a)).slice(0,4)}/></>}

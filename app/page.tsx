@@ -6,6 +6,7 @@ import {guides} from '../lib/guides';
 import { topicNames, startingSlugs } from "../lib/topics";
 import NativeImage from '../components/native-image';
 import {articleImages} from '../lib/articleImages';
+import {HomeDiscovery} from '../components/home-discovery';
 import Rediscover from '../components/rediscover';
 import ReaderShelf from "../components/reader-shelf";
 import SiteBrand from "../components/site-brand";
@@ -48,7 +49,7 @@ export default function Home() {
       <Link className="text-link" href={'/articles/'+latest.slug}>সম্পূর্ণ লেখা পড়ুন →</Link></div>
     </section>
     <section id="recent-posts" className="home-recent" aria-labelledby="home-recent-title">
-      <header className="home-section-header"><h2 id="home-recent-title">সাম্প্রতিক কলাম</h2><Link className="text-link" href="/archive">সব লেখা দেখুন <span className="home-collection-count">({articles.length.toLocaleString("bn-BD")})</span> <span aria-hidden="true">↗</span></Link></header>
+      <header className="home-section-header"><h2 id="home-recent-title">সাম্প্রতিক কলাম</h2><Link className="text-link" href="/archive">আর্কাইভের সব লেখা দেখুন <span className="home-collection-count">({articles.length.toLocaleString("bn-BD")})</span> <span aria-hidden="true">↗</span></Link></header>
       <div className="home-recent-grid">{recentArticles.map(article => <article className="home-recent-item" key={article.slug}>
         <p className="home-article-meta"><span>{article.publication}</span><span aria-hidden="true"> · </span><time dateTime={article.publishedAt}>{article.publishedDateLabel}</time></p>
         <h3><Link href={`/articles/${article.slug}`}>{article.title}<span className="home-article-arrow" aria-hidden="true">↗</span></Link></h3>
@@ -56,10 +57,12 @@ export default function Home() {
       </article>)}</div>
     </section>
     <section id="editors-picks" className="home-starting" aria-labelledby="starting-title"><h2 id="starting-title">লেখকের বাছাই</h2><div className="home-recent-grid">{authorPicks.map(slug=>articles.find(a=>a.slug===slug)).filter(a=>a!==undefined).map(a=><article className="home-recent-item" key={a.slug}><NativeImage src={a.slug===featuredMemoir ? (editorialCovers[a.slug]?.src ?? a.heroImage) : '/subjects/'+String(guides.find(g=>g.topic&&g.picks.includes(a.slug))?.art||authorPicks.indexOf(a.slug)+1).padStart(2,'0')+'.webp'} width={612} height={408} loading="lazy" alt=""/><h3><Link href={`/articles/${a.slug}`}>{a.title}</Link></h3><p className="home-article-meta">{a.publication} · {a.publishedDateLabel}</p></article>)}</div></section>
-    <section id="home-topics" className="home-topics" aria-label="বিষয় ধরে নির্বাচিত লেখা"><h2>বিষয় ধরে পড়ুন</h2><div className="topic-links">{topicNames.map(topic=><Link key={topic} href={guides.find(g=>g.topic===topic)!.path}>{topic}</Link>)}</div></section>
-    <div className="home-reflections"><Rediscover /></div>
+    <HomeDiscovery topics={<section id="home-topics" className="home-topics" aria-label="বিষয় ধরে নির্বাচিত লেখা"><h2>বিষয় ধরে পড়ুন</h2><div className="topic-links">{topicNames.map(topic=><Link key={topic} href={guides.find(g=>g.topic===topic)!.path}>{topic}</Link>)}</div></section>}
+      books={<nav className="room-controls" aria-label="বই ও ধারাবাহিক"><a href="/explore#books">সব বই পড়ুন বা ডাউনলোড করুন</a><a href="/explore#guides">ধারাবাহিক লেখা</a><a href="/bibliography">বার্ষিক সংকলন</a></nav>}>
+     <div className="home-reflections"><Rediscover /></div>
+    </HomeDiscovery>
     <section id="home-library" className="home-library" aria-labelledby="library-title">
-      <h2 id="library-title">আপনার পাঠাগার</h2>
+      <h2 id="library-title">আমার পাঠাগার</h2>
       <ReaderShelf />
       <details className="editions-eight"><summary>বই পড়ুন বা ডাউনলোড করুন</summary><section className="issues"><header className="home-section-header"><h2>পাঠসংকলন</h2><Link className="text-link" href="/explore">সব সংকলন ↗</Link></header><div className="issue-grid">{editions.books.map(b=><Link className="issue-card" href={'/books/'+b.id} key={b.id}><NativeImage src={b.cover} width={612} height={408} loading="lazy" alt=""/><div><small>সাতটি কলাম · পিডিএফ ও ইপাব</small><h3>{b.title} ↗</h3></div></Link>)}</div></section>
     </details>

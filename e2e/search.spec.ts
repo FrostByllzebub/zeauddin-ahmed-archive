@@ -27,7 +27,7 @@ test('documented Bengali spelling variants return equivalent results',async({pag
  await expect.poll(()=>page.locator('.archive-article-link').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')))).toEqual(links);
 });
 test('empty results remain accessible and can be cleared',async({page})=>{
- await page.goto('/archive?q=zzzxxyynotfound');await expect(page.getByRole('status')).toHaveText('০টি লেখা পাওয়া গেছে');
+ await page.goto('/archive?q=zzzxxyynotfound');await expect(page.getByRole('status')).toHaveText('এই খোঁজের সঙ্গে কোনো লেখা মেলেনি');
  await expect(page.locator('.archive-article-link')).toHaveCount(0);await expect(page.getByRole('button',{name:'সব ফিল্টার মুছুন',exact:true})).toBeVisible();
  await page.getByRole('button',{name:'খোঁজার শব্দ মুছুন'}).click();await expect(page.getByRole('searchbox')).toBeFocused();await expect(page.locator('.archive-article-link')).toHaveCount(16);
 });
@@ -59,7 +59,7 @@ test('changing filters resets pagination and hides results from the previous req
  await page.getByRole('searchbox').fill('অস্তিত্বহীনশব্দপরীক্ষা');
  await expect(page.getByRole('status')).toContainText('খোঁজা হচ্ছে');
  await expect(page.locator('.archive-article-link')).toHaveCount(0);
- release();await expect(page.getByRole('status')).toHaveText('০টি লেখা পাওয়া গেছে');
+ release();await expect(page.getByRole('status')).toHaveText('এই খোঁজের সঙ্গে কোনো লেখা মেলেনি');
  await page.getByRole('button',{name:'খোঁজার শব্দ মুছুন'}).click();
  await expect(page.locator('.archive-article-link')).toHaveCount(16);
 });

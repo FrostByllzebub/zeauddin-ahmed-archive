@@ -19,7 +19,7 @@ export default function PoliciesPage() {
       <header className="site-header"><SiteBrand /></header><main id="main-content" tabIndex={-1}><PageSchema route="/policies"/>
       <div className="policy-document">
         <header className="policy-heading">
-          <h1>সম্পাদনা ও গোপনীয়তার নীতি</h1>
+          <h1>সম্পাদনা ও গোপনীয়তার নীতি</h1><a className="text-link contact22" href="#request-form">সম্পাদকের সঙ্গে যোগাযোগ করুন</a>
           <p>
             লেখার উৎস, সম্পাদনার রীতি, পুনঃপ্রকাশ এবং আপনার জমা দেওয়া তথ্য
             কীভাবে সংরক্ষিত ও ব্যবহৃত হয়—এই পাতায় তার বিবরণ পাবেন।

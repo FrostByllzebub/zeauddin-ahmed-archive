@@ -14,9 +14,10 @@ export default function AdminPage() {
           অপেক্ষমাণ → পর্যালোচিত → প্রকাশিত। প্রতিটি সিদ্ধান্ত ব্যক্তিগত ইতিহাসে
           সংরক্ষিত থাকবে।
         </p>
-        <div id="recovery"><PrivateBackupTools /></div>
-        <Desk/><div id="moderation"><AdminModerationDashboard /></div>
+        <nav className="room-controls" aria-label="সম্পাদকীয় বিভাগ"><a href="#desk22">লেখা</a><a href="#moderation">স্মৃতি</a><a href="#requests">অনুরোধ</a><a href="#recovery">ব্যাকআপ ও পুনরুদ্ধার</a></nav>
+        <div id="desk22"><Desk/></div><div id="moderation"><AdminModerationDashboard /></div>
         <div id="requests"><EditorialRequestQueue /></div>
+        <div id="recovery"><PrivateBackupTools /></div>
         <p><a href="/api/maintenance/vitals">গত ২৮ দিনের পাঠগত গতি ও স্থিতিশীলতার প্রতিবেদন</a></p>
       </section>
       <footer className="site-footer">
