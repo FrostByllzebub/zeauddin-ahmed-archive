@@ -56,3 +56,16 @@ test('homepage separates discovery from personal tools and keeps one introductio
   await noOverflow(page);
  }
 });
+
+test('guide collections and topic search have separate space',async({page})=>{
+ await page.goto('/guide/society');
+ const links=page.locator('.guide-collections');
+ await expect(links.locator('a').first()).toBeVisible();
+ const header=page.locator('.guide-list-header');
+ await expect(header.getByRole('searchbox')).toBeVisible();
+ await expect(header.locator('input[name=topic]')).toHaveValue('সমাজ');
+ await page.evaluate(()=>document.fonts.ready);
+ const bottom=await links.evaluate(el=>el.getBoundingClientRect().bottom);
+ expect(await header.evaluate(el=>el.getBoundingClientRect().top)).toBeGreaterThanOrEqual(bottom+24);
+ await noOverflow(page);
+});

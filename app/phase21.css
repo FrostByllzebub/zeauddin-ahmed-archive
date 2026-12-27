@@ -108,3 +108,64 @@
   .home-page .revisit-options button {font-size:1rem}
   .home-page #rediscover16 .tools16 {gap:0 1rem}
 }
+
+/* Guide recommendations and topic search serve separate reading tasks. */
+.site-shell .guide .guide-picks {
+  list-style:none;
+  padding:0;
+  margin:1rem 0 0;
+}
+.guide .guide-picks li:last-child {border-bottom:0}
+.site-shell .guide .guide-collections {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:.5rem 2rem;
+  margin:1.5rem 0 0;
+  padding:.9rem clamp(1rem,2.5vw,1.6rem);
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:.65rem;
+}
+.guide-collections strong {font:600 1.1rem/1.6 var(--serif)}
+.guide-collections>div {display:flex;flex-wrap:wrap;gap:.25rem 1.6rem}
+.site-shell .guide-collections a {
+  display:inline-flex;
+  align-items:center;
+  gap:.4rem;
+  min-height:44px;
+  color:var(--editorial-mark);
+  font:500 1.05rem/1.55 var(--sans);
+}
+.site-shell .guide-list-header {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  align-items:center;
+  gap:1rem;
+  margin:clamp(2rem,4vw,3rem) 0 .5rem;
+  padding-bottom:1.1rem;
+  border-bottom:1px solid var(--line);
+}
+.site-shell .guide-list-header h2 {margin:0;line-height:1.5}
+.guide-list-header form {display:flex;gap:.6rem;width:min(100%,26rem);margin:0}
+.guide-list-header :is(input[type=search],button) {
+  border:1px solid var(--line);
+  border-radius:.45rem;
+  min-height:46px;
+  font:500 1rem/1.5 var(--sans);
+  padding:.55rem .9rem;
+}
+.guide-list-header input[type=search] {flex:1;min-width:0;background:var(--surface);color:var(--ink)}
+.guide-list-header input::placeholder {color:var(--muted);opacity:1}
+.guide-list-header button {cursor:pointer;background:var(--ink);color:var(--paper);padding-inline:1.35rem}
+.guide-list-header button:hover,.guide-collections a:hover {text-decoration:underline;text-underline-offset:.25em}
+.site-shell :is(.guide-list-header,.guide-collections) :focus-visible {outline:3px solid var(--editorial-mark);outline-offset:3px}
+.site-shell .guide-list-header+.guide16 {margin-top:0}
+@media(max-width:760px){
+  .site-shell .guide-list-header {align-items:stretch;flex-direction:column}
+  .guide-list-header form {width:100%}
+  .site-shell .guide .guide-collections {align-items:flex-start;flex-direction:column;gap:.2rem}
+  .guide-collections>div {gap:0 1rem}
+}
+@media print {.guide-list-header form{display:none}}

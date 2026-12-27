@@ -21,9 +21,22 @@ export default async function Guide({params}:Props){
  <script type="application/ld+json" dangerouslySetInnerHTML={{__html:structuredDataJson({'@context':'https://schema.org','@type':'CollectionPage',name:g.title,url:siteOrigin+g.path,inLanguage:'bn',mainEntity:{'@type':'ItemList',itemListElement:rows.map((a,i)=>({'@type':'ListItem',position:i+1,url:siteOrigin+'/articles/'+a.slug,name:a.title}))}})}}/>
  <div className="guide-lead"><div><small>{g.parts?'ধারাবাহিক':'বিষয়'} <span className="sr-only" lang="en">{g.en}</span></small><h1>{g.title}</h1><p>{g.intro}</p></div>
  {g.art>0&&<NativeImage src={'/subjects/'+String(g.art).padStart(2,'0')+'.webp'} width={612} height={408} alt=""/>}</div>
- {!g.parts&&<><h2>এখান থেকে শুরু করুন</h2><ul>{g.picks.map(s=>item(archiveMetadata.find(a=>a.slug===s)!))}</ul>
- <form action="/archive" className="room-controls"><input type="hidden" name="topic" value={g.key}/><input name="q" aria-label="এই বিষয়ে খুঁজুন" placeholder="এই বিষয়ে খুঁজুন"/><button>খুঁজুন</button></form></>}
- {!!links.length&&<nav className="room-controls">{links.slice(0,3).map(c=><a key={c.id} href={'/explore?collection='+c.id}>{c.title}</a>)}</nav>}
- <h2>{g.parts?'পর্ব অনুসারে':'প্রকাশের ক্রমে'} · {rows.length.toLocaleString('bn')}</h2>{g.parts?<ol>{rows.map(item)}</ol>:<ReadingList count={rows.length}>{rows.map(item)}</ReadingList>}</main>
+ {!g.parts&&<>
+  <h2>এখান থেকে শুরু করুন</h2>
+  <ul className="guide-picks">{g.picks.map(s=>item(archiveMetadata.find(a=>a.slug===s)!))}</ul>
+ </>}
+ {!!links.length&&<nav className="guide-collections" aria-label="সম্পর্কিত সংকলন">
+  <strong>সম্পর্কিত সংকলন</strong>
+  <div>{links.slice(0,3).map(c=><a key={c.id} href={'/explore?collection='+c.id}>{c.title} <span aria-hidden="true">→</span></a>)}</div>
+ </nav>}
+ <div className="guide-list-header">
+  <h2>{g.parts?'পর্ব অনুসারে':'প্রকাশের ক্রমে'} · {rows.length.toLocaleString('bn')}</h2>
+  {!g.parts&&<form action="/archive" role="search" aria-label="এই বিষয়ে খুঁজুন">
+   <input type="hidden" name="topic" value={g.key}/>
+   <input type="search" name="q" aria-label="এই বিষয়ে খুঁজুন" placeholder="এই বিষয়ে খুঁজুন"/>
+   <button type="submit">খুঁজুন</button>
+  </form>}
+ </div>
+ {g.parts?<ol>{rows.map(item)}</ol>:<ReadingList count={rows.length}>{rows.map(item)}</ReadingList>}</main>
  <footer className="site-footer"><a href="/explore#guides">সব বিষয় ও ধারাবাহিক</a><a href="/policies">নীতি ও যোগাযোগ</a></footer></div>;
 }
