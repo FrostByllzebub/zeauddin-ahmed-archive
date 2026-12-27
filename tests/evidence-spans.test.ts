@@ -1,3 +1,4 @@
+import {evidenceOptions} from '../lib/assistant-policy';
 import {paragraphId} from '../lib/paragraph-links';
 import {articles} from '../lib/articles';
 import test from 'node:test';
@@ -39,4 +40,20 @@ test('every public full-text column offers verbatim evidence with paragraph link
    assert.ok(a.body.some((section,i)=>section.paragraphs.some((p,j)=>paragraphId(a.slug,i,j)===s.anchor&&p.includes(s.excerpt))),a.slug);
   }
  }
+});
+
+test('reject standalone unnamed references and incomplete comparisons',()=>{
+ for(const excerpt of ['তিনি পাথর উত্তোলনের প্রশ্নে সিলেটে সর্বদলীয় ঐক্য দেখেছেন।','এছাড়া তাঁরা পদক্ষেপের প্রশংসা করেছেন।','জাতীয় রাজনীতিতে তাদের অবস্থানও একই।']){
+  assert.deepEqual(evidenceOptions({excerpt}),[]);
+ }
+ assert.ok(retrieveSources('2024 সালের অগ্নিকন্যা সম্পর্কে কী লিখেছেন?').sources.some(s=>s.title==='বিদায় অগ্নিকন্যা'));
+});
+
+test('quoted column lookup requires the phrase and respects the year',()=>{
+ for(const query of ['কোন কলাম আছে? “বাংলাদেশে বিদেশি”','কোন কলাম আছে? "বাংলাদেশে বিদেশি"']){
+  const hits=retrieveSources(query).sources;
+  assert.ok(hits.some(s=>s.slug==='2022-08-04-bangladeshe-bideshi-biniyog'));
+  assert.ok(hits.every(s=>s.title.includes('বাংলাদেশে বিদেশি')||articles.find(a=>a.slug===s.slug)?.body.some(b=>b.paragraphs.some(p=>p.includes('বাংলাদেশে বিদেশি')))));
+ }
+ assert.ok(retrieveSources('২০২১ সালের কোন কলাম আছে? “বিদেশি চ্যানেল”').sources.some(s=>s.slug.startsWith('2021-')));
 });
