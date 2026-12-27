@@ -19,3 +19,10 @@ Owner — archive maintainer. Baseline — production 367, staging 53, GitHub ad
 ## Release checks
 
 Use the archive release contract. Require matching source and payload, browser checks with isolated data, exact-commit CI and the private staging rollback rehearsal before publication. Record final deployment and production monitoring evidence here.
+
+## Release 370 · 27 December 2026
+
+- [x] [Exact code validation](https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/52122695977) passed for b177d540247399174da7b92186b490073b32cf70. All 501 unit tests passed. Browser results were 1,134 passed, two skipped, zero failures. The final local four-project regression run passed 96 checks. Local workerd logged telemetry export errors during testing.
+- [x] Render gates covered 545 canonical routes, 508 works and 18,611 links without missing destinations or orphaned pages. Article content and the three unavailable Facebook flags are unchanged.
+- [x] [Private stage](../reports/phase22/staging-checks.json) passed 13 checks on version 56. The rehearsal restored the previous production-equivalent version 53, verified its identity, schema and protected article, then restored 56 and repeated all 13 checks. Storage continuity uses prior same-schema evidence. No fresh object recovery was performed.
+- [x] [Promotion](../reports/phase22/promotion.json) passed the release contract. Production identity matched. [Monitoring](https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/52125160169) passed 25 checks. The live homepage, series index, library, Banglish and saved searches and society guide passed day desktop and night mobile checks.
