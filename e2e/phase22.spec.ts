@@ -11,6 +11,14 @@ test('discovery switches without duplicating the author or losing deep links',as
  await noOverflow(page);
 });
 
+test('search highlights stay readable in night mode',async({page})=>{
+ await page.addInitScript(()=>localStorage.setItem('zea-reader-v1',JSON.stringify({theme:'night',size:20,saved:[]})));
+ await page.goto('/archive?q=bank');
+ const mark=page.locator('.archive-results mark').first();
+ await expect(mark).toBeVisible();
+ await expect(mark).toHaveCSS('color','rgb(61, 33, 26)');
+});
+
 test('guide order reverses and keeps newspaper information',async({page})=>{
  await page.goto('/guide/society');
  const first=page.locator('.guide16 a').first();

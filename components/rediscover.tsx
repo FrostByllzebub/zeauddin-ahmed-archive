@@ -25,7 +25,7 @@ export default function Rediscover(){
  },[]);
  if(week===null)return null;
  const quote=quotes[week%quotes.length];
- return <section id="rediscover16" aria-labelledby="revisit-title"><header className="home-section-header"><h2 id="revisit-title">ফিরে দেখা</h2></header>
+ return <section id="rediscover16" aria-labelledby="revisit-title"><h2 className="sr-only" id="revisit-title">ফিরে দেখা</h2>
  <div className="revisit-options" role="group" aria-label="ফিরে দেখা">{['আজকের বাছাই','সপ্তাহের নির্বাচন','এই মাসে অতীতে','লেখকের ভাবনা'].map((label,i)=>
  <button type="button" key={label} aria-controls="revisit-results" aria-pressed={view===i} onClick={()=>select(i)}>{label}</button>)}</div>
  <div id="revisit-results" className="selection16" aria-live="polite">

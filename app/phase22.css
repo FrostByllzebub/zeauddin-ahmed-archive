@@ -42,6 +42,16 @@
 .site-shell .order22 {margin-block:.75rem;flex-wrap:wrap}
 .home-page .discover22 .switch16 {margin:0;grid-template-columns:repeat(3,minmax(0,1fr));border:0;border-bottom:1px solid var(--line);border-radius:.75rem .75rem 0 0}
 .home-page .discover22 .switch16 a {text-decoration:none}
+.site-shell .archive-results :is(.search-excerpt,.archive-article-link) mark {
+  background:#f6d7c9;color:#3d211a;border-radius:.15em
+}
+.site-shell .hints-eight a {max-width:100%;overflow-wrap:anywhere}
+.site-shell :is(.sub21,.room-controls,.topic-seven,.guide16,.archive-results) :is(a,button,input,select) {scroll-margin-block:6rem 9rem}
+@media (max-width:600px) {
+ .home-page .discover22 .switch16 {grid-template-columns:1fr .8fr 1.5fr}
+ .home-page .discover22 .switch16 a {font-size:.98rem}
+ .site-shell .dashboard16 .switch16 {grid-template-columns:1.2fr 1fr}
+}
 .home-page .discover22 :is(#home-topics,#rediscover16,#home-books) {scroll-margin-top:7rem}
 .home-page #home-books {padding:var(--pad22)}
 .home-page #home-books a {line-height:1.65}
