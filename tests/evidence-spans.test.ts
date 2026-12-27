@@ -1,4 +1,4 @@
-import {evidenceOptions} from '../lib/assistant-policy';
+import {evidenceOptions,validatedAnswer,linkedExplanation} from '../lib/assistant-policy';
 import {paragraphId} from '../lib/paragraph-links';
 import {articles} from '../lib/articles';
 import test from 'node:test';
@@ -56,4 +56,27 @@ test('quoted column lookup requires the phrase and respects the year',()=>{
   assert.ok(hits.every(s=>s.title.includes('বাংলাদেশে বিদেশি')||articles.find(a=>a.slug===s.slug)?.body.some(b=>b.paragraphs.some(p=>p.includes('বাংলাদেশে বিদেশি')))));
  }
  assert.ok(retrieveSources('২০২১ সালের কোন কলাম আছে? “বিদেশি চ্যানেল”').sources.some(s=>s.slug.startsWith('2021-')));
+});
+
+test('explanatory requests prefer a definition or a complete linked explanation',()=>{
+ for(const [question,expected,anchor] of [
+  ['স্নাইপার সম্পর্কে বলুন','এমন একটি','p-1-1'],
+  ['ডারউইনের তত্ত্ব সম্পর্কে বলুন','প্রাকৃতিক নির্বাচন','p-1-2']
+ ]){
+  const {sources}=retrieveSources(question);
+  const source=sources[0];
+  assert.equal(source.anchor,anchor);
+  assert.deepEqual(evidenceOptions(source),[source.excerpt]);
+  const answer=validatedAnswer({selections:[{source:1,passage:1}]},sources,question);
+  assert.ok(answer?.includes(expected));
+  assert.ok(articles.find(a=>a.slug===source.slug)?.body[0].paragraphs[Number(anchor.split('-')[2])-1].includes(source.excerpt));
+ }
+});
+
+test('keep unrelated sentences separate and reject contact information in linked passages',()=>{
+ const text='লেখক নতুন একটি নীতি প্রস্তাব করেন। এই নীতিকে সঞ্চয়নীতি বলা হয়। তার নীতি অনুযায়ী সবাই সঞ্চয় করেন।';
+ assert.ok(linkedExplanation(text));
+ assert.equal(linkedExplanation(text.replace('তার নীতি','তার মত')),false);
+ assert.equal(linkedExplanation(text.replace('বলা হয়।','বলা হয়?')),false);
+ assert.deepEqual(evidenceOptions({excerpt:text.replace('সবাই','reader@example.org ঠিকানায় সবাই')}),[]);
 });

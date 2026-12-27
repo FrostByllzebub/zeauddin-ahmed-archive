@@ -8,10 +8,10 @@ export {reserve} from './abuse-policy';
 import {articles} from '../lib/articles';
 import {normalizeSearchText,searchTokens} from '../lib/search-normalization';
 import {matchingRecordIndexes,scoreArchiveRecord} from '../lib/archive-search';
-import {relevantPassage} from '../lib/search-excerpt';
+import {passageSentences,relevantPassage} from '../lib/search-excerpt';
 import {assistantQuery} from '../lib/assistant-query';
 import {termCounts} from '../lib/search-signals';
-import {assistantLimits as limits,assistantModel,containsContact,validatedAnswer,evidenceOptions,type AssistantReply,type AssistantSource} from '../lib/assistant-policy';
+import {assistantLimits as limits,assistantModel,linkedExplanation,containsContact,validatedAnswer,evidenceOptions,type AssistantReply,type AssistantSource} from '../lib/assistant-policy';
 import {publicIndex} from './archive-search';
 import {allowed,response,type MemoryEnv} from './memories';
 
@@ -21,6 +21,20 @@ function intent(q:string){
  if(/প্রথম লেখাটি|প্রথম কলাম|প্রথম কবে|সবচেয়ে পুরোনো|প্রথম কোন/.test(q))return 'first';
  if(/কোন.*পড়ব|সুপারিশ|পাঠতালিকা/.test(q))return 'reading';
  if(/মূল বক্তব্য|সারাংশ/.test(q))return 'theme';
+ return '';
+}
+function explanation(paragraphs:string[],query:string){
+ for(const paragraph of paragraphs){
+  const sentences=passageSentences(paragraph);
+  for(const [i,line] of sentences.entries()){
+   const normalized=normalizeSearchText(line);
+   if(!normalized.includes(query))continue;
+   const block=sentences.slice(i,i+3).join(' ');
+   const excerpt=normalized.startsWith(query+' এমন একটি ')||normalized.startsWith(query+' বলতে বোঝ')?line
+     :linkedExplanation(block)&&paragraph.includes(block)?block:'';
+   if(excerpt&&evidenceOptions({excerpt}).length)return excerpt;
+  }
+ }
  return '';
 }
 export function retrieveSources(question:string):{query:string;sources:AssistantSource[]}{
@@ -52,7 +66,9 @@ export function retrieveSources(question:string):{query:string;sources:Assistant
     // A repeated, distinctive term may be confined to one part of a longer column.
     const concentrated=terms.length===1&&terms[0].length>=4&&total>=6&&signals.some(w=>w.startsWith(query))&&a.body.some(s=>s.paragraphs.some(p=>searchTokens(p).filter(w=>w.startsWith(query)).length>=2));
     const strong=concentrated||!!range||crisis||mode==='first'||titleHits>0||frequencies.every(n=>n>=3)&&total/Math.max(1,stat.length)>=.012&&terms.every(q=>signals.some(w=>w.startsWith(q)));
-    const excerpt=strong?relevantPassage(a.body.flatMap(s=>s.paragraphs).flatMap(evidenceSpans),focus,text=>(!crisis||subjectTerms.every(t=>normalizeSearchText(a.title).includes(t))&&/সংকট|সঙ্কট/.test(a.title)||subjectTerms.every(t=>normalizeSearchText(text).includes(t))&&/সংকট|সঙ্কট/.test(text))&&(!range||normalizeSearchText(text).includes(query))&&evidenceOptions({excerpt:text}).some(p=>searchTokens(p).some(word=>terms.some(q=>word.startsWith(q))))):'';
+    const spans=strong?a.body.flatMap(s=>s.paragraphs).flatMap(evidenceSpans):[];
+    const definition=strong&&!range&&!crisis&&/সম্পর্কে বলুন|বলতে কী বোঝ/.test(question)?explanation(spans,query):'';
+    const excerpt=strong?definition||relevantPassage(spans,focus,text=>(!crisis||subjectTerms.every(t=>normalizeSearchText(a.title).includes(t))&&/সংকট|সঙ্কট/.test(a.title)||subjectTerms.every(t=>normalizeSearchText(text).includes(t))&&/সংকট|সঙ্কট/.test(text))&&(!range||normalizeSearchText(text).includes(query))&&evidenceOptions({excerpt:text}).some(p=>searchTokens(p).some(word=>terms.some(q=>word.startsWith(q))))):'';
     return {id,excerpt,score:scoreArchiveRecord(shard.records[id],query)+frequencies.reduce((sum,n)=>sum+Math.log2(1+n)*5,0)};
   }).filter(s=>s.excerpt&&!containsContact(s.excerpt)&&evidenceOptions(s).length>0).sort((a,b)=>b.score-a.score||a.id-b.id);
   if(!range&&!ranked.length&&/লেখা দিন|কোন কলাম|খুঁজুন/.test(question)){
