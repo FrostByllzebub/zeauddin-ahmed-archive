@@ -32,3 +32,15 @@
  .site-shell .reading-room .room-grid{gap:1rem}
  .site-shell .home-index{row-gap:.45rem}
 }
+
+#collection-views{scroll-margin-top:1rem}
+.site-shell .site-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.75rem 1.5rem}
+.site-shell .reading-room .book-list .downloads-ten{margin-block:.35rem 0;gap:.4rem}
+.site-shell .reading-room .book-list .downloads-ten a{min-height:44px;flex:1 1 auto;justify-content:center}
+@media(max-width:640px){
+ .site-shell .reading-room .book-list>ol{gap:.9rem}
+ .site-shell .reading-room .book-list .cover-ten{grid-template-columns:30% minmax(0,1fr);gap:.7rem;align-items:center;padding:1rem .9rem .5rem;font-size:1.1rem}
+ .site-shell .reading-room .book-list .cover-ten strong{padding:0;margin:0}
+ .site-shell .reading-room .book-list .cover-ten img{border-radius:.3rem;border:0}
+ .site-shell .reading-room .book-list .downloads-ten a{padding:.25rem;font-size:.95rem}
+}

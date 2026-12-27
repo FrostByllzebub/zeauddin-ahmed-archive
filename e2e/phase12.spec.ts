@@ -36,7 +36,10 @@ test('notebook search and removal',async({page})=>{
  await d.locator('input').fill('নিজের');await d.locator('button').click();await expect(d.locator('article')).toHaveCount(0);
 });
 test('invalid restore is refused',async({page})=>{
- await page.goto('/library#personal');await page.locator('.portable summary').first().click();
+ await page.goto('/library#personal');
+ await expect(page.locator('.dashboard16 a[href="#personal"]')).toHaveAttribute('aria-current','location');
+ await page.locator('.portable summary').first().click();
+ await expect(page.locator('.portable input[type=file]')).toBeEnabled();
  await page.locator('.portable input[type=file]').setInputFiles({name:'bad.json',mimeType:'application/json',buffer:Buffer.from('{}')});
  await expect(page.locator('.portable [role=status]')).toContainText('বদলায়নি');
 });

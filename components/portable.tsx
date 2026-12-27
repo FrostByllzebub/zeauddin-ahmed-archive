@@ -45,7 +45,7 @@ export function Portable(){
  <label>পাসফ্রেজ (ঐচ্ছিক) <input autoComplete="new-password" type="password" value={phrase} onChange={e=>set(e.target.value)}/></label>
  <p>ফাঁকা রাখলে ফাইলটি যে কেউ পড়তে পারবেন। সুরক্ষার জন্য অন্তত ১২টি অক্ষর দিন। হারানো পাসফ্রেজ ফেরানো যাবে না।</p>
  <button onClick={download}>সম্পূর্ণ ব্যাকআপ নিন</button>
- <label>ব্যাকআপ খুলুন <input type="file" accept=".json" onChange={async e=>{
+ <label>ব্যাকআপ খুলুন <input type="file" disabled={!section} accept=".json" onChange={async e=>{
   const f=e.target.files?.[0];e.target.value='';preview(undefined);say('');if(!f)return;
   try{if(f.size>32000000)throw Error();preview(await unpack(await f.text(),phrase,known));set('');}
   catch{say('ফাইলটি খোলা যায়নি। সঠিক ফাইল ও পাসফ্রেজ দিয়েছেন কি না দেখুন। কোনো তথ্য বদলায়নি।');}

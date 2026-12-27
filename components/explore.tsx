@@ -30,6 +30,7 @@ function Chart({label,values,param}:{label:string;values:[string,number][];param
  const peak=Math.max(...values.map(x=>x[1]));
  return <div><h3>{label}</h3>{values.map(([name,count])=><a className="chart-row" key={name} href={'/archive?'+new URLSearchParams({[param]:name})}><span>{param==='year'?Number(name).toLocaleString('bn',{useGrouping:false}):name}</span><span>{bn(count)}</span><i style={{width:count/peak*100+'%'}}/></a>)}</div>;
 }
+const names:Record<string,string>={topics:'সব বিষয়',collections:'বাছাই করা সংকলন',perspectives:'সময় ও ভাবনা',past:'ফিরে দেখা',timeline:'প্রকাশের ইতিহাস',books:'বই',guides:'পাঠনির্দেশিকা ও ধারাবাহিক',compare:'লেখা তুলনা',terms:'শব্দকোষ',charts:'পরিসংখ্যান'};
 export default function Explore(){
  const fragment=useSection16();
  const views=[
@@ -38,14 +39,13 @@ export default function Explore(){
   {label:'বই ও ধারাবাহিক',ids:['books','guides']},
   {label:'গবেষণা',ids:['compare','terms','charts']}
  ];
- const names:Record<string,string>={topics:'সব বিষয়',collections:'বাছাই করা সংকলন',perspectives:'সময় ও ভাবনা',past:'ফিরে দেখা',timeline:'প্রকাশের ইতিহাস',books:'বই',guides:'পাঠনির্দেশিকা ও ধারাবাহিক',compare:'লেখা তুলনা',terms:'শব্দকোষ',charts:'পরিসংখ্যান'};
  const active=Math.max(0,views.findIndex(v=>v.ids.includes(fragment)));
  const selectedId=views[active].ids.includes(fragment)?fragment:views[active].ids[0];
  const hide=(id:string)=>!!fragment&&selectedId!==id;
  useEffect(()=>{
   // Restore nested fragment links after inactive panels have left the layout.
-  if(fragment in names && location.hash){
-   document.getElementById('collection-tools')?.scrollIntoView({block:'start',behavior:'instant'});
+  if(Object.hasOwn(names,fragment) && location.hash){
+   document.getElementById('collection-views')?.scrollIntoView({block:'start',behavior:'instant'});
   }
  },[fragment]);
  const [filter19,setFilter19]=useState('');
@@ -94,7 +94,7 @@ export default function Explore(){
  const byTopic=topicNames.map(t=>works.filter(w=>topicSlugs(t).includes(w.slug)));
  const pair=byTopic[(Number(today.slice(-2))||0)%topicNames.length].filter(w=>exactPublicationDate(w));
  return <>
- <nav className="switch16" aria-label="সংকলনের বিভাগ">{views.map(({label,ids},i)=><a key={label} href={'#'+ids[0]} aria-current={i===active?'location':undefined}>{label}</a>)}</nav>
+ <nav id="collection-views" className="switch16" aria-label="সংকলনের বিভাগ">{views.map(({label,ids},i)=><a key={label} href={'#'+ids[0]} aria-current={i===active?'location':undefined}>{label}</a>)}</nav>
  <nav id="collection-tools" className="sub21" aria-label="এই বিভাগের তালিকা">{views[active].ids.map(id=><a key={id} href={'#'+id} aria-current={selectedId===id?'location':undefined}>{names[id]}</a>)}</nav>
  <div hidden={hide('compare')}><CompareNine/></div><div hidden={!!fragment&&active!==3}><div className="tools16"><a href="/bibliography">লেখার তালিকা ↗</a><a href="/statistics">বিস্তারিত পরিসংখ্যান ↗</a></div></div>
  <section className="topic-seven" hidden={hide('topics')} id="topics"><h2>বিষয় বেছে নিন</h2><div>{topicNames.map(t=><a key={t} href={'/explore?topic='+encodeURIComponent(t)}>{t}</a>)}</div>
