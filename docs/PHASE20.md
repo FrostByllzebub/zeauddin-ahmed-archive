@@ -25,3 +25,9 @@ The private dashboard and previous UTC month's download rank follow-up work by r
 Rank each candidate once and keep the previous tie breaker. CI runs two browser workers against isolated loopback fixtures, retaining all test projects and assertions. Local runs default to one. Preserve numbered paths relied on by existing workflows. Prefer descriptive filenames for new modules. No dependency upgrades or schema migration.
 
 The Phase 19 archive digest was rechecked and a new extraction verified all 2,918 files and 507 records with manifest SHA-256 61713d39a9002ce960cf19035dd46d9bcead32465a80926a2ccb94ac2c5734a6. Follow the [private recovery instructions](PHASE19.md) and keep restricted materials out of deployment and Git. This exercise covers the catalog and preservation files. Reader submissions use the separate private backup workflow.
+
+## Production release 364
+
+Candidate b74e8d7 includes the 27 December 2026 Sangbad column and 508 catalog records. Local tests passed 501 checks. GitHub CI passed 1,090 browser checks with two skipped. Private staging passed 13 checks twice, with rollback to version 48 and restoration between runs. Production matched the candidate and passed all 25 monitor checks. See [release evidence](../reports/phase20/promotion.json).
+
+The exact title returned the new column alone. ব্যাংক and bank each returned 164 results with the same first match. Live checks covered the canonical link, sitemap, related reading, mobile and desktop layouts and both themes. The presentation audit flagged the opening section label প্রথম পর্ব in the 16 February 2025 voting rights article. Archive editors retain the original label pending review. Provenance verification remains postponed and all three unavailable Facebook attachments remain flagged.
