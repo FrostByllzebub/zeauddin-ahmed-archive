@@ -14,6 +14,8 @@ Sources are built server-side from public catalog titles, dates, publications, s
 
 ## Free-tier guardrails
 
+Before reserving inference quota, the server checks whether any excerpt passes the same quotation validator used for model output. If none qualifies, it returns the matching article links with `insufficient_evidence`. Request admission limits still apply. This does not change the independent benchmark’s attempt limits.
+
 - Fixed model: `@cf/google/gemma-4-26b-a4b-it`; no automatic model/provider upgrades, paid gateways, subscriptions or retry chain. Cloudflare's current model page and pricing were checked; older Qwen3 models have been retired.
 - Maximum 50 globally reserved AI attempts per UTC day, atomically enforced in D1 before any provider dispatch. An attempt is not refunded after failure, timeout, or subsequent visitor-limit rejection. This conservative rule bounds both billing exposure and the number of visitor-counter rows.
 - Maximum five successful quota reservations per network per UTC hour and 20 per UTC day. Shared networks/proxies may share limits. Network identifiers use a keyed, daily salted digest; raw addresses and questions are never stored. This limits cost rather than guaranteeing fairness against distributed attackers.

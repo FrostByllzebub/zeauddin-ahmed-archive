@@ -24,6 +24,13 @@ test('scope and missing evidence use ingress admission but never reserve AI quot
  const sql=new DatabaseSync(':memory:');sql.exec('CREATE TABLE memory_rate_limits(key TEXT PRIMARY KEY,count INTEGER,expires_at INTEGER)');t.after(()=>sql.close());
  const env={MEMORY_PRIVACY_KEY:'synthetic',CLOUDFLARE_AI_ACCOUNT_ID:'a'.repeat(32),CLOUDFLARE_AI_TOKEN:'synthetic',ASSISTANT_AI_ENABLED:'1',ASSISTANT_AI_FREE_CONFIRMED:'1',DB:{prepare(query:string){return {bind(...values:SQLInputValue[]){assert(!values.some(v=>typeof v==='string'&&v.startsWith('assistant:')),'Unsupported requests must not reserve inference quota');return {async first(){return sql.prepare(query).get(...values)||null;},async run(){return sql.prepare(query).run(...values);}};}};}}} as unknown as AssistantEnv;
  for(const c of fixture.cases.filter((c:{kind?: string; archiveQuery?: string})=>c.kind==='unsupported')){const request=new Request('https://zeauddinahmed.com/api/archive-assistant',{method:'POST',headers:{Origin:'https://zeauddinahmed.com','Content-Type':'application/json'},body:JSON.stringify({question:c.question})});const reply=await (await handleArchiveAssistant(request,env,async()=>{assert.fail('No inference');})).json() as {mode?: string; reason?: string; slugs: string[]};assert.equal(reply.mode,'search');assert.equal(reply.reason,'no_match');}
+ const question='“বার্ধক্যের নতুন বাস্তবতা” লেখাটি খুঁজুন';
+ const request=new Request('https://zeauddinahmed.com/api/archive-assistant',{method:'POST',headers:{Origin:'https://zeauddinahmed.com','Content-Type':'application/json'},body:JSON.stringify({question})});
+ const result=await (await handleArchiveAssistant(request,env,async()=>assert.fail('No eligible quote'))).json() as {mode:string;reason:string;sources:AssistantSource[]};
+ assert.equal(result.mode,'search');
+ assert.equal(result.reason,'insufficient_evidence');
+ assert.deepEqual(result.sources,retrieveSources(question).sources);
+ assert.ok(result.sources.some(s=>s.title==='বার্ধক্যের নতুন বাস্তবতা'&&s.anchor));
 });
 test('sentence selection favors local topic coverage and preserves complete negation and numbers',()=>{
  const text='ব্যাংকের খেলাপি ঋণ কমেনি। ব্যাংকের নজরদারি বাড়াতে হবে।';
