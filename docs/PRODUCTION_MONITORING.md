@@ -1,6 +1,6 @@
 # Production monitoring and incident response
 
-Owner: website maintainer. Reviewed: 22 December 2026. Provenance verification remains postponed.
+Owner: website maintainer. Reviewed: 27 December 2026. Provenance verification remains postponed.
 
 ## Checks and timing
 
@@ -18,9 +18,15 @@ Run manually with `node scripts/monitor-production.mjs`. The fixed target is `ht
 
 The Worker emits `production_failure` for responses >=500 and caught handler exceptions. Fields are a fixed route category, numeric status and allowlisted method. Memory POST failures have the separate `memory_submission` category. Request URLs, queries, IDs, bodies, emails, IPs, authorization headers, exception messages and stack traces are excluded. Validation/rate-limit rejections are not reported as server failures. An exception receives a generic no-store 503 response. Provider invocation logs are provider-owned and outside this custom-log guarantee.
 
-The existing linked cloud backup monitor is expanded to hourly incident review; its private task configuration owns the owner's chosen email address. No recipient or mail credential is committed to this public repository. It reads current workflow metadata and sanitized monitor job output, checks recent Worker error events, detects an overdue/disabled monitor itself, and sends incident/recovery email using the owner's connected Gmail. It does not download/decrypt private archives or forward raw logs.
+The existing linked cloud backup monitor is expanded to hourly incident review; its private task configuration owns the owner's chosen email address. No recipient or mail credential is committed to this public repository. It reads current workflow metadata and sanitized monitor job output, checks recent Worker error events, detects an overdue/disabled monitor itself, and sends actionable incident email using the owner's connected Gmail. It does not download/decrypt private archives or forward raw logs.
 
-Alert policy: send on a new failure set, send one recovery when all incidents clear, and remind at most once per 24 hours for an unchanged failure set. Search only this monitor's sent-mail prefix to determine prior delivered state; unknown history is not evidence of recovery. Email includes check/category names, observation time and run/runbook links only. A cloud run cannot roll back, publish, repair data, rotate secrets or resume provenance. If any source/connector is inaccessible, report monitoring unavailable instead of silently declaring health.
+Email once per confirmed incident needing owner intervention. Examples include corroborated outages, security or data loss, imminent certificate expiry, persistent backup failures or loss of monitoring coverage. Keep isolated delays, unclassified errors, reminders and recovery messages quiet. The separate cloud task owns escalation and deduplication.
+
+## Cloud retries
+
+The archive retry watchdog runs at minute 34 UTC every hour on a standard public GitHub runner. Its job token has Actions write permission. It checks two fixed workflows on main without a checkout, persistent credentials or artifact downloads. A failed, timed-out or cancelled run or missing encrypted backup artifact becomes eligible after 15 minutes. Otherwise a website check is due after one hour and a backup after 30 hours. Automatic requests are limited to one per hour and one per day respectively, counting recent manual dispatches. Pending and disabled workflows are skipped. A fresh backup tests recovery in isolation and leaves older snapshots intact.
+
+Use Run workflow on main for a policy check. The optional test_monitor input requests a healthy website probe outside the cooldown and never forces a backup. Verify the resulting run separately. Disable the watchdog to pause retries without changing the original schedules. GitHub delays or outages can affect all three schedules. Independent incident review remains enabled.
 
 Check both GitHub workflow state and cloud task enabled state. GitHub failures can trigger the owner's separate GitHub notifications, but those preferences are not the email delivery mechanism configured here. Cloud scheduling and connector availability are also best effort; an enabled task and an initial delivery test do not certify future execution or inbox placement. No monitoring service can report its own complete outage through a failed delivery channel. Retain provider-account notifications and review the task history periodically.
 

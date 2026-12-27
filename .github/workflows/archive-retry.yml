@@ -1,0 +1,93 @@
+name: Archive retry watchdog
+on:
+  schedule:
+    - cron: '34 * * * *'
+  workflow_dispatch:
+    inputs:
+      test_monitor:
+        description: Request a fresh read-only website check even if healthy
+        type: boolean
+        default: false
+
+permissions:
+  actions: write
+concurrency:
+  group: archive-retry-watchdog
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.repository == 'FrostByllzebub/zeauddin-ahmed-archive' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Check schedules and request bounded retries
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TEST_MONITOR: ${{ inputs.test_monitor }}
+        shell: python
+        run: |
+          import json, os, subprocess, time
+          from datetime import datetime
+
+          repo = 'FrostByllzebub/zeauddin-ahmed-archive'
+
+          def api(path, *args):
+              data = subprocess.check_output(['gh', 'api', 'repos/' + repo + '/actions/' + path, *args], timeout=25)
+              return json.loads(data) if data else None
+
+          def age(timestamp):
+              return (time.time() - datetime.fromisoformat(timestamp.replace('Z', '+00:00')).timestamp()) / 60
+
+          def check(name, wid, late, cooldown):
+              route = f'workflows/{wid}'
+              flow = api(route)
+              path = '.github/workflows/' + name
+              if flow['path'] != path or flow['id'] != wid:
+                  raise ValueError('Unexpected workflow')
+              if flow['state'] != 'active':
+                  return 'disabled, skipped'
+
+              def latest():
+                  runs = api(route + '/runs?branch=main&per_page=30')['workflow_runs']
+                  if not runs or any(r['head_branch'] != 'main' or r['workflow_id'] != wid or r['path'] != path for r in runs):
+                      raise ValueError('Unexpected run history')
+                  return runs[0] if all(r['status'] == 'completed' for r in runs) else None
+
+              last = latest()
+              if not last:
+                  return 'already pending'
+              elapsed = age(last['updated_at'])
+              failed = last['conclusion'] in ('failure', 'timed_out', 'cancelled')
+              if not failed and last['conclusion'] != 'success':
+                  return 'unexpected conclusion, skipped'
+              backup = name == 'private-backup.yml'
+              missing = False
+              if backup and not failed:
+                  expected = f"private-backup-{last['id']}-{last['run_attempt']}"
+                  artifacts = api(f"runs/{last['id']}/artifacts")['artifacts']
+                  missing = not any(a['name'] == expected and not a['expired'] and a['size_in_bytes'] > 0 for a in artifacts)
+              test = not backup and not failed and os.getenv('TEST_MONITOR') == 'true'
+              if not test and elapsed < (15 if failed or missing else late):
+                  return 'no retry due'
+              # Count manual checks too. No external state or long-lived token.
+              previous = api(route + '/runs?branch=main&event=workflow_dispatch&per_page=1')['workflow_runs']
+              if not test and previous and age(previous[0]['created_at']) < cooldown:
+                  return 'cooldown'
+              current = latest()
+              if not current or any(current[k] != last[k] for k in ('id', 'run_attempt', 'updated_at', 'conclusion')):
+                  return 'run changed, skipped'
+              if api(route)['state'] != 'active':
+                  return 'disabled, skipped'
+              api(route + '/dispatches', '-f', 'ref=main')
+              return 'requested fresh check'
+
+          errors = []
+          for target in [('private-backup.yml', 461542160, 1800, 1440), ('production-monitor.yml', 461615242, 60, 60)]:
+              try:
+                  print(target[0], check(*target))
+              except Exception as exc:
+                  print(target[0], type(exc).__name__)
+                  errors.append(target[0])
+          if errors:
+              raise SystemExit('Could not verify or request: ' + ', '.join(errors))
