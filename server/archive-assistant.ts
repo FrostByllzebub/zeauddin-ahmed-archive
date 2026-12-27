@@ -1,3 +1,4 @@
+import {evidenceSpans} from './evidence-spans';
 import {readingGuide} from './guide17';
 import {exactPublicationDate} from '../lib/publication-dates';
 import {translate} from '../lib/discovery';
@@ -47,7 +48,7 @@ export function retrieveSources(question:string):{query:string;sources:Assistant
     // A repeated, distinctive term may be confined to one part of a longer column.
     const concentrated=terms.length===1&&terms[0].length>=4&&total>=6&&signals.some(w=>w.startsWith(query))&&a.body.some(s=>s.paragraphs.some(p=>searchTokens(p).filter(w=>w.startsWith(query)).length>=2));
     const strong=concentrated||!!range||crisis||mode==='first'||titleHits>0||frequencies.every(n=>n>=3)&&total/Math.max(1,stat.length)>=.012&&terms.every(q=>signals.some(w=>w.startsWith(q)));
-    const excerpt=strong?relevantPassage(a.body.flatMap(s=>s.paragraphs),focus,text=>(!crisis||subjectTerms.every(t=>normalizeSearchText(a.title).includes(t))&&/সংকট|সঙ্কট/.test(a.title)||subjectTerms.every(t=>normalizeSearchText(text).includes(t))&&/সংকট|সঙ্কট/.test(text))&&(!range||normalizeSearchText(text).includes(query))&&evidenceOptions({excerpt:text}).some(p=>searchTokens(p).some(word=>terms.some(q=>word.startsWith(q))))):'';
+    const excerpt=strong?relevantPassage(a.body.flatMap(s=>s.paragraphs).flatMap(evidenceSpans),focus,text=>(!crisis||subjectTerms.every(t=>normalizeSearchText(a.title).includes(t))&&/সংকট|সঙ্কট/.test(a.title)||subjectTerms.every(t=>normalizeSearchText(text).includes(t))&&/সংকট|সঙ্কট/.test(text))&&(!range||normalizeSearchText(text).includes(query))&&evidenceOptions({excerpt:text}).some(p=>searchTokens(p).some(word=>terms.some(q=>word.startsWith(q))))):'';
     return {id,excerpt,score:scoreArchiveRecord(shard.records[id],query)+frequencies.reduce((sum,n)=>sum+Math.log2(1+n)*5,0)};
   }).filter(s=>s.excerpt&&!containsContact(s.excerpt)&&evidenceOptions(s).length>0).sort((a,b)=>b.score-a.score||a.id-b.id);
   if(!range&&!ranked.length&&/লেখা দিন|কোন কলাম|খুঁজুন/.test(question)){

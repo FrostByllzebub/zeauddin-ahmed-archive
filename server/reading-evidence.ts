@@ -1,3 +1,4 @@
+import {evidenceSpans} from './evidence-spans';
 import {paragraphId} from '../lib/paragraph-links';
 import {getArticle,type ArchiveArticle} from '../lib/articles';
 import {subjects} from '../lib/topics';
@@ -26,7 +27,7 @@ export function scopedEvidence(slug:string,question=''){
   if(request.terms.length){
    const results:string[]=[];
    for(const paragraph of paragraphs){
-    const excerpt=relevantPassage([paragraph],request.query,s=>!containsContact(s)&&request.terms.every(t=>normalizeSearchText(s).includes(t))&&evidenceOptions({excerpt:s}).length>0);
+    const excerpt=relevantPassage(evidenceSpans(paragraph),request.query,s=>!containsContact(s)&&request.terms.every(t=>normalizeSearchText(s).includes(t))&&evidenceOptions({excerpt:s}).length>0);
     if(excerpt&&!results.includes(excerpt))results.push(excerpt);
     if(results.length===3)break;
    }
@@ -34,7 +35,8 @@ export function scopedEvidence(slug:string,question=''){
   }
  }
  const focus=subjects[slug]?.keywords.join(' ')||a.title;
- const selected=[paragraphs.slice(0,1),paragraphs.slice(1,-1),paragraphs.slice(-1)].map(group=>{
+ const selected=[paragraphs.slice(0,1),paragraphs.slice(1,-1),paragraphs.slice(-1)].map(original=>{
+  const group=original.flatMap(evidenceSpans);
   const usable=(s:string)=>!containsContact(s)&&evidenceOptions({excerpt:s}).length>0;
   return relevantPassage(group,focus,usable)||group.flatMap(p=>evidenceOptions({excerpt:p})).find(usable);
  });
