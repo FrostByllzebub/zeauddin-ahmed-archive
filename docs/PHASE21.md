@@ -25,3 +25,5 @@ Keep one author introduction in the opening section. Place the year-by-year auth
 ## Guide follow-up
 
 Keep related collections in a labelled panel below the initial reading picks. Place topic search alongside the publication order heading, stacking it on narrow screens. Series keep their part order and omit topic search.
+
+[Release 367](../reports/guide367/promotion.json) passed 501 local tests, 25 targeted browser checks and 1,114 GitHub browser tests with two skipped. Staging 53 passed 13 checks before and after rollback to 52. Production passed all 25 health checks. Live সমাজ searches retained both the query and topic in day and night modes. The gap below related collections measured 32 px on mobile and 48 px on desktop.
