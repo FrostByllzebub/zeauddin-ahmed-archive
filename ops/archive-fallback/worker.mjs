@@ -61,8 +61,10 @@ export async function check(token, request = fetch, now = Date.now()) {
   return "watchdog requested";
 }
 
-export default {
+const worker = {
   async scheduled(_event, env) {
     console.log(await check(env.GH_DISPATCH_TOKEN));
   },
 };
+
+export default worker;
