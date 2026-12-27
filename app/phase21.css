@@ -44,3 +44,67 @@
  .site-shell .reading-room .book-list .cover-ten img{border-radius:.3rem;border:0}
  .site-shell .reading-room .book-list .downloads-ten a{padding:.25rem;font-size:.95rem}
 }
+
+/* Keep archive discovery on the page and personal tools in their own panel. */
+.site-shell.home-page .home-reflections {
+  margin-block:clamp(2rem,4vw,3.5rem);
+  border:0;
+  border-radius:0;
+  background:none;
+  box-shadow:none;
+  overflow:visible;
+  padding:0;
+}
+.home-page #rediscover16 {padding:clamp(1.5rem,3vw,2.5rem) 0 0}
+.home-page #rediscover16 .home-section-header {margin:0 0 1rem;padding:0;border:0}
+.home-page #rediscover16 h2 {font:500 clamp(1.5rem,2.25vw,2rem)/1.4 var(--serif)}
+.home-page .revisit-options {
+  display:flex;
+  gap:clamp(1rem,3vw,2.5rem);
+  border-bottom:1px solid var(--line);
+}
+.home-page .revisit-options button {
+  background:transparent;
+  border:0;
+  border-radius:0;
+  border-bottom:3px solid transparent;
+  color:var(--ink);
+  min-height:48px;
+  padding:.5rem .15rem;
+  font:500 1.05rem/1.6 var(--sans);
+  cursor:pointer;
+}
+.home-page .revisit-options button[aria-pressed=true] {
+  color:var(--editorial-mark);
+  border-color:currentColor;
+  font-weight:700;
+}
+.home-page .revisit-options button:hover {text-decoration:underline;text-underline-offset:.25em}
+.home-page #rediscover16 :focus-visible {outline:3px solid var(--ink);outline-offset:2px}
+.home-page #revisit-results {margin:0;padding:1.5rem 0;border:0}
+.home-page #revisit-results .today-list {gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr))}
+.home-page #revisit-results .today-list a {
+  display:flex;flex-direction:column;gap:.35rem;
+  padding:0 1.5rem;text-decoration:none;
+}
+.home-page #revisit-results .today-list a:first-child {padding-inline-start:0}
+.home-page #revisit-results .today-list a+a {border-inline-start:1px solid var(--line)}
+.home-page #revisit-results .today-list small {font:400 1rem/1.6 var(--sans);color:var(--muted)}
+.home-page #revisit-results .today-list small:first-child {color:var(--editorial-mark);font-weight:600}
+.home-page #revisit-results .today-list span {font:500 clamp(1.25rem,2vw,1.55rem)/1.5 var(--serif);color:var(--ink)}
+.home-page #revisit-results .today-list a:hover span {text-decoration:underline;text-underline-offset:.2em}
+.home-page #rediscover16 .tools16 {border-top:1px solid var(--line);padding-top:.4rem;gap:.1rem 1.65rem}
+.home-page #home-library {margin:0 0 clamp(2rem,4vw,3.5rem);padding:clamp(1rem,2.6vw,2rem)}
+.home-page #home-library .reader-shelf {gap:.6rem;padding:1.15rem 0}
+.home-page #home-library .reader-shelf a {min-height:44px;display:inline-flex;align-items:center;padding:.5rem .8rem;max-width:100%;line-height:1.55}
+.home-page #home-library details.editions-eight {margin:0}
+@media(max-width:900px){
+  .home-page #revisit-results .today-list {grid-template-columns:1fr;gap:1rem}
+  .home-page #revisit-results .today-list a {padding:0}
+  .home-page #revisit-results .today-list a+a {padding-block-start:1rem;border-inline-start:0;border-block-start:1px solid var(--line)}
+}
+@media(max-width:640px){
+  .home-page .revisit-options {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.2rem .7rem}
+  .home-page .revisit-options button {font-size:1rem}
+  .home-page #rediscover16 .tools16 {gap:0 1rem}
+}

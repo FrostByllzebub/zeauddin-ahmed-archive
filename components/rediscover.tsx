@@ -25,14 +25,14 @@ export default function Rediscover(){
  },[]);
  if(week===null)return null;
  const quote=quotes[week%quotes.length];
- return <section id="rediscover16"><h2>ফিরে দেখা</h2>
- <div className="switch16" role="group" aria-label="ফিরে দেখা">{['আজকের বাছাই','সপ্তাহের নির্বাচন','এই মাসে অতীতে','লেখকের ভাবনা'].map((label,i)=>
- <button type="button" key={label} aria-pressed={view===i} onClick={()=>select(i)}>{label}</button>)}</div>
- <div className="selection16">
+ return <section id="rediscover16" aria-labelledby="revisit-title"><header className="home-section-header"><h2 id="revisit-title">ফিরে দেখা</h2></header>
+ <div className="revisit-options" role="group" aria-label="ফিরে দেখা">{['আজকের বাছাই','সপ্তাহের নির্বাচন','এই মাসে অতীতে','লেখকের ভাবনা'].map((label,i)=>
+ <button type="button" key={label} aria-controls="revisit-results" aria-pressed={view===i} onClick={()=>select(i)}>{label}</button>)}</div>
+ <div id="revisit-results" className="selection16" aria-live="polite">
  <div hidden={view!==0}><Daily/></div>
  <div hidden={view!==1}><a href={guides[week].path}>{guides[week].title} →</a></div>
  <div hidden={view!==2}>{pick?<><small>{pick.day?'আজকের দিনে':'এই মাসে অতীতে'} · {pick.label}</small><p><a href={'/articles/'+pick.slug}>{pick.title}</a></p></>:<p>এই মাসে আগের কোনো লেখা পাওয়া যায়নি।</p>}</div>
  <figure hidden={view!==3} className="quote-eight"><blockquote>“{quote.quote}”</blockquote><a href={'/articles/'+quote.slug}>{quote.title}</a></figure>
  </div>
- <div className="tools16"><a href="/explore#past">আরও পুরোনো লেখা →</a><a href="/explore#timeline">প্রকাশের সময়রেখা →</a></div></section>;
+ <nav className="tools16" aria-label="আরও পুরোনো লেখা"><a href="/explore#past">আরও পুরোনো লেখা →</a><a href="/explore#timeline">প্রকাশের সময়রেখা →</a><a href="/about#years-title">বছরভিত্তিক নির্বাচিত লেখা →</a></nav></section>;
 }

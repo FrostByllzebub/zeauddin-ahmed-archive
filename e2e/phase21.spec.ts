@@ -39,3 +39,20 @@ test('book and bibliography download formats remain discoverable',async({page})=
  await expect(page.locator('.formats21 a[download]')).toHaveCount(3);
  await noOverflow(page);
 });
+
+test('homepage separates discovery from personal tools and keeps one introduction',async({page})=>{
+ await page.goto('/');
+ const section=page.locator('#rediscover16');
+ await expect(page.locator('main a[href="/about"]')).toHaveCount(1);
+ await expect(page.locator('.writer-note')).toHaveCount(0);
+ await expect(section.locator('a[href="/about#years-title"]')).toBeVisible();
+ await expect(section.locator('.today-list a').first()).toBeVisible();
+ for(const choice of await section.locator('button').all()){
+  await choice.click();
+  await expect(choice).toHaveAttribute('aria-pressed','true');
+  await expect(section.locator('#revisit-results > :visible')).toHaveCount(1);
+  const bottom=await section.evaluate(el=>el.getBoundingClientRect().bottom);
+  expect(await page.locator('#home-library').evaluate(el=>el.getBoundingClientRect().top)).toBeGreaterThanOrEqual(bottom+24);
+  await noOverflow(page);
+ }
+});

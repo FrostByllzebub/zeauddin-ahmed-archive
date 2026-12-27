@@ -65,7 +65,6 @@ export default function Home() {
     </details>
     </section>
 
-    <aside className="writer-note"><h2>লেখক পরিচিতি</h2><p>ব্যাংকিং ও নোট মুদ্রণের কর্মজীবন থেকে সমাজ, সংস্কৃতি ও রাষ্ট্রের নানা প্রশ্ন। নির্বাচিত লেখায় ফিরে দেখুন জিয়াউদ্দীন আহমেদের এক দশক।</p><Link href="/about#years-title" className="text-link">বছরভিত্তিক নির্বাচিত লেখা →</Link></aside>
     </main><footer className="site-footer"><a href="/bibliography">গ্রন্থপঞ্জি ও বার্ষিক সংকলন</a><span>© ২০২৬ · <Link href="/policies">নীতি ও যোগাযোগ</Link></span></footer>
   </div>;
 }

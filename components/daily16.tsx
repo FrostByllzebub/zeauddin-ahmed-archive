@@ -4,7 +4,7 @@ import {shelf} from '../lib/shelf';
 import {archiveMetadata} from '../lib/archiveMetadata';
 import {subjects} from '../lib/topics';
 export default function Daily(){
-  const [picks,setPicks]=useState<{title:string;slug:string;label:string}[]>([]);
+  const [picks,setPicks]=useState<{title:string;slug:string;publication:string;publishedDateLabel:string;label:string}[]>([]);
   useEffect(()=>{
     const update=()=>{
      const {history,favorites}=shelf(),seen=new Set(history.map(p=>p.slug));
@@ -16,10 +16,10 @@ export default function Daily(){
      const pool=works.filter(a=>a.slug!==personal?.slug&&a.slug!==daily.slug&&a.publishedAt.slice(0,4)<works[0].publishedAt.slice(0,4)&&subjects[a.slug]?.keywords.some(t=>current.includes(t)));
      const selected=[{...daily,label:'আজকের নির্বাচিত লেখা'}];
      if(personal)selected.push({...personal,label:'আপনার পছন্দের বিষয়'});
-     if(pool.length)selected.push({...pool[day%pool.length],label:'সর্বশেষ কলামের প্রসঙ্গে পুরোনো লেখা'});
+     if(pool.length)selected.push({...pool[day%pool.length],label:'একই প্রসঙ্গে আগের লেখা'});
      setPicks(selected);
     };
     const timer=setTimeout(update,0);window.addEventListener('storage',update);return()=>{clearTimeout(timer);window.removeEventListener('storage',update);};
   },[]);
- return <div className="today-list">{picks.map(p=><a key={p.slug} href={'/articles/'+p.slug}><small>{p.label}</small>{p.title}</a>)}</div>;
+ return <div className="today-list">{picks.map(p=><a key={p.slug} href={'/articles/'+p.slug}><small>{p.label}</small><span>{p.title}</span><small>{p.publication} · {p.publishedDateLabel}</small></a>)}</div>;
  }

@@ -15,3 +15,7 @@ Acceptance requires repository checks, build, browser journeys, private staging,
 Candidate 4be932c passed 501 local tests, 62 targeted browser tests and [GitHub validation](https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/52034562749) with 1,106 passed and two skipped. All 545 canonical routes passed with no broken links. Staging version 51 passed 13 checks, rolled back to 49 and passed all 13 again after restoration. The production build matched the verified release. [Release evidence](../reports/phase21/promotion.json) includes 25 successful monitor checks.
 
 Live 390 px mobile and 1,366 px desktop checks covered all public page families, including guide, book and article examples. Mobile collection landing height decreased from 4,437 to 1,187 px, empty library from 1,493 to 816 px, book listings from 5,490 to 2,897 px. Measurements describe these test states only.
+
+## Homepage follow-up
+
+Keep one author introduction in the opening section. Place the year-by-year author selections alongside the two archive history links under ফিরে দেখা. The four discovery controls share one results area with visible publication details on daily recommendations. Separate it from the personal library panel at every viewport. The homepage browser test exercises all four controls and checks the gap before the library.
