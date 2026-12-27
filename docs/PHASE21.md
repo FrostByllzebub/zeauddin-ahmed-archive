@@ -4,3 +4,14 @@ Archive maintainers own the goal. Baseline 9f07060, production 364.
 Consolidate collections and the library first, then navigation, home, reading controls, books, research and support pages. Preserve fragment links, keyboard access, both themes, downloads, saved state and reading history. Do not change manuscripts or storage formats. Keep provenance verification postponed, all three unavailable Facebook attachments flagged and the gallery hidden.
 
 Acceptance requires repository checks, build, browser journeys, private staging, rollback and restoration, production monitoring and GitHub delivery.
+
+## Release 365 · Completed
+
+- Collections now have a focused subsection for each destination. The library groups reading, notes, offline copies and settings. Existing hashes and individual transfer formats remain supported.
+- Mobile search opens the archive search field. The bottom bar also opens collections directly. More keeps full archive access, comparison, glossary and support links.
+- Home groups alerts and RSS. The article toolbar groups copying and printing, keeping the shared end-of-article controls. Books have chapter progress, collapsible contents and a format menu. The bibliography groups its exports.
+- The author page groups downloads. Memory contributors have a direct link to existing submissions. Statistics, policy labels, offline navigation and archive filters share the readability improvements.
+
+Candidate 4be932c passed 501 local tests, 62 targeted browser tests and [GitHub validation](https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/52034562749) with 1,106 passed and two skipped. All 545 canonical routes passed with no broken links. Staging version 51 passed 13 checks, rolled back to 49 and passed all 13 again after restoration. The production build matched the verified release. [Release evidence](../reports/phase21/promotion.json) includes 25 successful monitor checks.
+
+Live 390 px mobile and 1,366 px desktop checks covered all public page families, including guide, book and article examples. Mobile collection landing height decreased from 4,437 to 1,187 px, empty library from 1,493 to 816 px, book listings from 5,490 to 2,897 px. Measurements describe these test states only.
