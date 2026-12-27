@@ -1,3 +1,4 @@
+import {evidenceSpans} from './evidence-spans';
 import {readingGuide} from './guide17';
 import {exactPublicationDate} from '../lib/publication-dates';
 import {translate} from '../lib/discovery';
@@ -7,10 +8,10 @@ export {reserve} from './abuse-policy';
 import {articles} from '../lib/articles';
 import {normalizeSearchText,searchTokens} from '../lib/search-normalization';
 import {matchingRecordIndexes,scoreArchiveRecord} from '../lib/archive-search';
-import {relevantPassage} from '../lib/search-excerpt';
+import {passageSentences,relevantPassage} from '../lib/search-excerpt';
 import {assistantQuery} from '../lib/assistant-query';
 import {termCounts} from '../lib/search-signals';
-import {assistantLimits as limits,assistantModel,containsContact,validatedAnswer,evidenceOptions,type AssistantReply,type AssistantSource} from '../lib/assistant-policy';
+import {assistantLimits as limits,assistantModel,linkedExplanation,containsContact,validatedAnswer,evidenceOptions,type AssistantReply,type AssistantSource} from '../lib/assistant-policy';
 import {publicIndex} from './archive-search';
 import {allowed,response,type MemoryEnv} from './memories';
 
@@ -20,6 +21,20 @@ function intent(q:string){
  if(/প্রথম লেখাটি|প্রথম কলাম|প্রথম কবে|সবচেয়ে পুরোনো|প্রথম কোন/.test(q))return 'first';
  if(/কোন.*পড়ব|সুপারিশ|পাঠতালিকা/.test(q))return 'reading';
  if(/মূল বক্তব্য|সারাংশ/.test(q))return 'theme';
+ return '';
+}
+function explanation(paragraphs:string[],query:string){
+ for(const paragraph of paragraphs){
+  const sentences=passageSentences(paragraph);
+  for(const [i,line] of sentences.entries()){
+   const normalized=normalizeSearchText(line);
+   if(!normalized.includes(query))continue;
+   const block=sentences.slice(i,i+3).join(' ');
+   const excerpt=normalized.startsWith(query+' এমন একটি ')||normalized.startsWith(query+' বলতে বোঝ')?line
+     :linkedExplanation(block)&&paragraph.includes(block)?block:'';
+   if(excerpt&&evidenceOptions({excerpt}).length)return excerpt;
+  }
+ }
  return '';
 }
 export function retrieveSources(question:string):{query:string;sources:AssistantSource[]}{
@@ -39,7 +54,11 @@ export function retrieveSources(question:string):{query:string;sources:Assistant
   const crisis=terms.includes('সঙ্কট')&&terms.length>1;
   const subjectTerms=terms.filter(t=>t!=='সঙ্কট');
   const focus=crisis?subjectTerms.join(' '):query;
-  const ranked=matchingRecordIndexes(shard,focus).filter(id=>(!endpoints||[range.start,range.end].includes(Number(articles[id].publishedAt.slice(0,4))))&&(!year||articles[id].publishedAt.startsWith(year+'-'))&&articles[id].rightsStatus==='full_text_permitted'&&articles[id].publicationStatus!=='unpublished').map(id=>{
+  // A quoted column lookup must match the phrase in a title or a single paragraph.
+  const phrase=normalizeSearchText(question.match(/কোন কলাম আছে\s*\??\s*[“"]([^”"]+)[”"]\s*[?।]?$/u)?.[1]??'');
+  const matchesPhrase=(id:number)=>!phrase||normalizeSearchText(articles[id].title).includes(phrase)
+    ||articles[id].body.some(section=>section.paragraphs.some(p=>normalizeSearchText(p).includes(phrase)));
+  const ranked=matchingRecordIndexes(shard,focus).filter(id=>(!endpoints||[range.start,range.end].includes(Number(articles[id].publishedAt.slice(0,4))))&&(!year||articles[id].publishedAt.startsWith(year+'-'))&&articles[id].rightsStatus==='full_text_permitted'&&articles[id].publicationStatus!=='unpublished'&&matchesPhrase(id)).map(id=>{
     const a=articles[id];let stat=stats.get(id);if(!stat){const counts=termCounts(a.body.flatMap(s=>s.paragraphs).join(' '));stat={counts,length:[...counts.values()].reduce((s,n)=>s+n,0)};if(stats.size>=32)stats.delete(stats.keys().next().value!);stats.set(id,stat);}
     const title=searchTokens(a.title),titleHits=terms.filter(q=>title.some(w=>w.startsWith(q))).length;
     const frequencies=terms.map(q=>[...stat!.counts].filter(([word])=>word.startsWith(q)).reduce((sum,[,n])=>sum+n,0));
@@ -47,11 +66,13 @@ export function retrieveSources(question:string):{query:string;sources:Assistant
     // A repeated, distinctive term may be confined to one part of a longer column.
     const concentrated=terms.length===1&&terms[0].length>=4&&total>=6&&signals.some(w=>w.startsWith(query))&&a.body.some(s=>s.paragraphs.some(p=>searchTokens(p).filter(w=>w.startsWith(query)).length>=2));
     const strong=concentrated||!!range||crisis||mode==='first'||titleHits>0||frequencies.every(n=>n>=3)&&total/Math.max(1,stat.length)>=.012&&terms.every(q=>signals.some(w=>w.startsWith(q)));
-    const excerpt=strong?relevantPassage(a.body.flatMap(s=>s.paragraphs),focus,text=>(!crisis||subjectTerms.every(t=>normalizeSearchText(a.title).includes(t))&&/সংকট|সঙ্কট/.test(a.title)||subjectTerms.every(t=>normalizeSearchText(text).includes(t))&&/সংকট|সঙ্কট/.test(text))&&(!range||normalizeSearchText(text).includes(query))&&evidenceOptions({excerpt:text}).some(p=>searchTokens(p).some(word=>terms.some(q=>word.startsWith(q))))):'';
+    const spans=strong?a.body.flatMap(s=>s.paragraphs).flatMap(evidenceSpans):[];
+    const definition=strong&&!range&&!crisis&&/সম্পর্কে বলুন|বলতে কী বোঝ/.test(question)?explanation(spans,query):'';
+    const excerpt=strong?definition||relevantPassage(spans,focus,text=>(!crisis||subjectTerms.every(t=>normalizeSearchText(a.title).includes(t))&&/সংকট|সঙ্কট/.test(a.title)||subjectTerms.every(t=>normalizeSearchText(text).includes(t))&&/সংকট|সঙ্কট/.test(text))&&(!range||normalizeSearchText(text).includes(query))&&evidenceOptions({excerpt:text}).some(p=>searchTokens(p).some(word=>terms.some(q=>word.startsWith(q))))):'';
     return {id,excerpt,score:scoreArchiveRecord(shard.records[id],query)+frequencies.reduce((sum,n)=>sum+Math.log2(1+n)*5,0)};
   }).filter(s=>s.excerpt&&!containsContact(s.excerpt)&&evidenceOptions(s).length>0).sort((a,b)=>b.score-a.score||a.id-b.id);
   if(!range&&!ranked.length&&/লেখা দিন|কোন কলাম|খুঁজুন/.test(question)){
-    const hit=articles.find(a=>a.publicationStatus!=='unpublished'&&a.rightsStatus==='full_text_permitted'&&(!year||a.publishedAt.startsWith(year+'-'))&&normalizeSearchText(a.title).includes(query));
+    const hit=articles.find(a=>a.publicationStatus!=='unpublished'&&a.rightsStatus==='full_text_permitted'&&(!year||a.publishedAt.startsWith(year+'-'))&&normalizeSearchText(a.title).includes(query)&&(!phrase||normalizeSearchText(a.title).includes(phrase)));
     if(hit)return {query,sources:scopedEvidence(hit.slug).slice(0,1)};
   }
   const chosen=range?selectYears(ranked,articles,range):mode==='first'?ranked.filter(r=>exactPublicationDate(articles[r.id])).sort((a,b)=>articles[a.id].publishedAt.localeCompare(articles[b.id].publishedAt)).slice(0,1):ranked.slice(0,mode==='reading'?5:3);
