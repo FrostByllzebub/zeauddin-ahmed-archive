@@ -80,3 +80,15 @@ test('Sampler stops immediately on unavailable, quota and unknown errors without
   assert.equal(result.status,0,result.stderr);
  }
 });
+
+test('Accept an original line break inside a quotation without relaxing exact support',()=>{
+ const excerpt='সরকার পরিবর্তনে \nজনগণের মধ্যে আশা ছিল।';
+ const actual={...source,excerpt};
+ const records=new Map([['test',{...catalog.get('test'),body:[{paragraphs:[excerpt]}]}]]);
+ const quote=line.replace('একটি কথা।',excerpt);
+ const supported=answer=>checkAnswer({answer,sources:[actual]},records).support;
+ assert.equal(supported(quote),true);
+ for(const changed of [quote.replace('\n',''),quote.replace('\n','\n\n'),quote.replace('আশা','ভরসা'),quote.replace('[1]','[2]'),quote.replace('মে','জুন'),quote+'\nঅন্য কথা।']){
+  assert.equal(supported(changed),false);
+ }
+});

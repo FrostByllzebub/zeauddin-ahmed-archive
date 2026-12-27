@@ -3,7 +3,7 @@ export function checkAnswer({answer,sources},catalog){
  const lines=answer.split('\n\n');
  const ids=new Set(sources.map(s=>s.id));
  const citations=lines.map(line=>{
-  const match=/^(.+?)-এ লেখা আছে: “(.+)” \[(\d+)\]$/u.exec(line);
+  const match=/^(.+?)-এ লেখা আছে: “([\s\S]+)” \[(\d+)\]$/u.exec(line);
   if(!match)return null;
   const id=Number(match[3]),source=sources.find(s=>s.id===id);
   if(!source||line!==`${source.title} (${source.date})-এ লেখা আছে: “${match[2]}” [${id}]`)return null;
