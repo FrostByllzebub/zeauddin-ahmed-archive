@@ -25,6 +25,8 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - name: Test archive fallback authentication and retry rules
+        run: node --test ops/archive-fallback/worker.test.mjs
       - run: npm ci
       - name: Check repository hygiene and locked dependency advisories
         run: npm run check:repository && npm run audit:dependencies
