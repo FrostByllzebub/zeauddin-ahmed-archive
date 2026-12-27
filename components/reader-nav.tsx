@@ -35,8 +35,8 @@ export function ReaderNav(){
  },[path]);
  if(!path||path.startsWith('/admin'))return null;
  return <nav aria-label="দ্রুত নেভিগেশন" className="quick-nav">
- {[['/','প্রথম পাতা'],['/archive#archive-search','খুঁজুন'],['/archive','আর্কাইভ'],['/library','পাঠাগার']].map(([url,label],index)=>
- <a key={url} href={url} aria-current={url===path?'page':undefined}><NavIcon index={index}/>{label}</a>)}
+ {[['/','প্রথম পাতা'],['/archive#archive-search','খুঁজুন'],['/explore','সংকলন'],['/library','পাঠাগার']].map(([url,label],index)=>
+ <a key={url} href={url} aria-current={(url===path||index===1&&path==='/archive')?'page':undefined}><NavIcon index={index}/>{label}</a>)}
  <SiteMenu mobile/>
  </nav>;
 }

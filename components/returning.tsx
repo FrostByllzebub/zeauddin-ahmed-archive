@@ -61,7 +61,7 @@ export function Returning(){
  {(saved.length>0||favorites.length>0)&&<details><summary>আপনার জন্য বাছাই করা</summary><div className="pair13">
  {favorites.length>0&&<div><h3>পছন্দের বিষয়ে এখনও পড়েননি</h3>{links(favorites)}</div>}
  {saved.length>0&&<div><h3>পরে পড়ার জন্য রেখেছেন</h3>{links(saved)}<a href="/library">পাঠাগারে যান →</a></div>}</div></details>}
- <details onToggle={e=>{if(e.currentTarget.open)clock(Date.now());}}><summary>নতুন লেখার খবর নিন</summary>
+ <details onToggle={e=>{if(e.currentTarget.open)clock(Date.now());}}><summary>নতুন লেখার খবর নিন</summary><a href="/feed.xml">নতুন লেখা অনুসরণ করুন (RSS)</a>
  <div className="room-controls"><label>সময় <select value={period} onChange={e=>change(topic,Number(e.target.value))}><option value="7">গত ৭ দিন</option><option value="30">গত ৩০ দিন</option></select></label>
  <label>পছন্দের বিষয় <select value={topic} onChange={e=>change(e.target.value,period)}><option value="">সব বিষয়</option>{topicNames.map(t=><option key={t}>{t}</option>)}</select></label></div>
  {rows.length?links(rows):<p>এই সময়ে নতুন লেখা নেই।</p>}

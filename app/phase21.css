@@ -1,0 +1,34 @@
+/* Section navigation and shared, native disclosure controls */
+.site-shell .sub21,.actions21,.formats21>div{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.site-shell .sub21{padding:.6rem 0;border-bottom:1px solid var(--line);margin-bottom:1.25rem;scroll-margin-top:6rem}
+.site-shell .sub21 a,.formats21 summary,.toc21 summary,.formats21 a{display:flex;align-items:center;min-height:44px;padding:.4rem .55rem;font-size:1rem;line-height:1.55;color:var(--ink);cursor:pointer}
+.site-shell .sub21 a{text-decoration:none;border-bottom:3px solid transparent}
+.site-shell .sub21 a:is(:hover,[aria-current]){border-color:currentColor;font-weight:700}
+.site-shell :is(.formats21,.toc21){min-width:0;max-width:100%;background:var(--surface);border:1px solid var(--line);border-radius:.55rem;padding:.25rem .5rem}
+.site-shell :is(.formats21,.toc21)>summary{justify-content:space-between;gap:1rem;font-weight:600}
+.site-shell :is(.formats21,.toc21)>summary:after{content:'+';font:1.3rem system-ui}
+.site-shell :is(.formats21,.toc21)[open]>summary:after{content:'−'}
+.site-shell .formats21>div,.site-shell .toc21[open]>summary,.actions21{border-block-start:1px solid var(--line)}
+.site-shell .toc21[open]>summary,.actions21{border-block-start:0;border-bottom:1px solid var(--line);padding-bottom:.65rem}
+.site-shell .toc21 ol{padding-inline-start:1.7rem}
+.site-shell .toc21 li>a{display:block;padding:.6rem .2rem}
+.site-shell :is(.sub21,.formats21,.toc21,.actions21) :focus-visible{outline:3px solid currentColor;outline-offset:2px}
+.site-shell .dashboard16,.site-shell .toc21{scroll-margin-top:6rem}
+.site-shell .hint21,.site-shell .chapter-mode16 span{font-size:1rem;line-height:1.65}
+.site-shell .site-menu>div{max-height:calc(100dvh - 9rem);overflow-y:auto;overscroll-behavior:contain}
+.site-shell .site-menu a.group21{border-top:1px solid var(--line)}
+.site-shell .home-library :is(details.editions-eight,details:not(details details)){border-radius:0;border-width:1px 0 0;padding-inline:0}
+.site-shell .archive-toolbar{row-gap:.75rem;align-items:center}
+.site-shell .archive-choices{align-items:center;flex-wrap:wrap;gap:.5rem}
+.site-shell .archive-toolbar :is(summary,select,button:not(.archive-search-clear)){min-height:44px}
+.site-shell .memory-button-row{flex-wrap:wrap}
+.site-shell #author-files,.site-shell .memory-button-row{gap:1rem}
+.site-shell #personal>details,.site-shell #personal>div>details,.site-shell #personal .portable>details{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:.8rem 0}
+@media(max-width:640px){
+ .site-shell .sub21{gap:.25rem .55rem}
+ .site-shell .sub21 a{padding-inline:.2rem}
+ .site-shell .dashboard16 .sub21{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .site-shell .dashboard16 .sub21 a{justify-content:center;text-align:center}
+ .site-shell .reading-room .room-grid{gap:1rem}
+ .site-shell .home-index{row-gap:.45rem}
+}

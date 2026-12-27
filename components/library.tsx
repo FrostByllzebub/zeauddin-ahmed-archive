@@ -25,6 +25,13 @@ export default function Library(){
  }
  const groups=[...new Set(saved.map(s=>data.folders[s]).filter(Boolean))];
  const hash=useSection16();
+ const settings=hash==='personal'||hash==='favorites';
+ const notes=hash==='notes15';
+ useEffect(()=>{
+  if(location.hash&&['personal','favorites','notes15','recent','finished','later','bookmarks','reading'].includes(hash)){
+   document.querySelector('.dashboard16')?.scrollIntoView({block:'start'});
+  }
+ },[hash]);
  const unfinished=data.history.filter(h=>h.progress<.98);
  const positions=new Map(unfinished.map(h=>[h.slug,h.paragraph]));
  const later=saved.filter(s=>!data.history.some(h=>h.slug===s&&h.progress>=.98));
@@ -39,7 +46,8 @@ export default function Library(){
  const visibleHistory=data.history.filter(h=>(h.progress>=.98)===(view==='finished')&&titles.has(h.slug)&&match(h.slug));
  const visibleSaved=list.filter(s=>match(s)&&(!activeGroup||data.folders[s]===activeGroup));
  return <>
- <Dashboard view={view} saved={saved} data={data}/>
+ <Dashboard view={view} saved={saved} data={data} hash={hash}/>
+ <div hidden={settings||notes}>
  <Picks saved={saved} favorites={data.favorites}/>
  <p role="status">{message}</p>
  {(text||(historyView?data.history.length:list.length)>1)&&<div className="reader-filter"><label>তালিকায় খুঁজুন <input type="search" maxLength={120} value={text} onChange={e=>setFilter({view,text:e.target.value})}/></label>
@@ -57,18 +65,22 @@ export default function Library(){
  {visibleHistory.map((h,i,all)=><div key={h.slug}>{(!i||h.readAt!==all[i-1].readAt)&&<h3>{h.readAt?new Date(h.readAt).toLocaleDateString("bn",{dateStyle:"long",timeZone:"UTC"}):"আগের পাঠ · তারিখ নেই"}</h3>}<div className="shelf-row" key={h.slug}>
  <a href={'/articles/'+h.slug+(view==='finished'?'':h.paragraph?'#'+h.paragraph:'#continue-reading')}>{titles.get(h.slug)}</a><span>{Math.round(h.progress*100).toLocaleString('bn')}%</span>
  <button onClick={()=>commit({...data,history:data.history.filter(x=>x.slug!==h.slug)})}>ইতিহাস থেকে সরান</button></div></div>)}</div></section>
+ </div>
+ <div hidden={!!hash&&!settings}>
  <details id="favorites" className="fold16" open={hash==='favorites'}><summary>আমার পছন্দ · প্রিয় বিষয়</summary><div className="room-controls">{topicNames.map(t=>{
  const active=data.favorites.includes(t);return <button key={t} aria-pressed={active} onClick={()=>commit({...data,favorites:active?data.favorites.filter(v=>v!==t):[...data.favorites,t]})}>{t}</button>;
  })}</div>{data.favorites.length>0&&<button onClick={()=>commit({...data,favorites:[]})}>বিষয়ের পছন্দ মুছুন</button>}{data.favorites.map(t=><p key={t}><a href={'/archive?topic='+encodeURIComponent(t)}>{t} নিয়ে পড়ুন →</a></p>)}</details>
- <section id="personal"><h2>নোট ও ব্যাকআপ</h2><p>আপনার পছন্দ, নোট ও পড়ার ইতিহাস এই ব্রাউজারেই থাকে। অন্য যন্ত্রে নিতে পুরো পাঠাগারের ব্যাকআপ নিন।</p><Portable/>
- <details><summary>সংরক্ষিত লেখার তালিকা নিন বা যোগ করুন</summary><div className="room-controls"><button onClick={download}>তালিকা ডাউনলোড</button>
+ </div>
+ <section id="personal" hidden={!!hash&&!settings&&!notes}><h2>{notes?'আমার নোট':'ব্যাকআপ ও পুনরুদ্ধার'}</h2><p>আপনার পছন্দ, নোট ও পড়ার ইতিহাস এই ব্রাউজারেই থাকে। অন্য যন্ত্রে নিতে পুরো পাঠাগারের ব্যাকআপ নিন।</p><Portable/>
+ <div hidden={notes}>
+ <details><summary>সংরক্ষিত লেখা আমদানি ও রপ্তানি</summary><div className="room-controls"><button onClick={download}>তালিকা ডাউনলোড</button>
  <label>তালিকা যোগ করুন <input type="file" accept=".json" onChange={async e=>{
  const file=e.target.files?.[0];e.target.value='';if(!file)return;
  try{if(file.size>64000)throw Error();const v=importBookmarks(await file.text(),new Set(titles.keys()),saved);
  commit({...data,folders:{...v.folders,...data.folders}},v.saved);}
  catch{note('সঠিক তালিকা দিন। সর্বোচ্চ ১০০টি লেখা রাখা যায়।');}
  }}/></label></div></details>
- <details className="nine"><summary>পড়ার ইতিহাস নিন বা ফিরিয়ে আনুন</summary><p>ফাইলে লেখার পরিচয় ও পাঠের অবস্থান থাকে। এটি ব্যক্তিগত রাখুন। আমদানি করলে বর্তমান ইতিহাস বদলে যাবে।</p>
+ <details className="nine"><summary>পড়ার ইতিহাস আমদানি ও রপ্তানি</summary><p>ফাইলে লেখার পরিচয় ও পাঠের অবস্থান থাকে। এটি ব্যক্তিগত রাখুন। আমদানি করলে বর্তমান ইতিহাস বদলে যাবে।</p>
  <button disabled={!data.history.length} onClick={()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,history:data.history})],{type:'application/json'}));a.download='reading-history.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}}>ইতিহাস ডাউনলোড</button>
  <label>ইতিহাস আমদানি <input type="file" accept=".json" onChange={async e=>{
  const f=e.target.files?.[0];e.target.value='';if(!f)return;
@@ -76,6 +88,6 @@ export default function Library(){
  if(v.version!==1||!h.length||h.length!==v.history.length||h.some(x=>!titles.has(x.slug))||new Set(h.map(x=>x.slug)).size!==h.length)throw Error();
  if(confirm('বর্তমান ইতিহাস বদলাবেন?'))commit({...shelf(),history:h},readReaderState().saved);
  }catch{note('ইতিহাসের ফাইলটি সঠিক নয়।');}
- }}/></label></details></section>
+ }}/></label></details></div></section>
  </>;
 }

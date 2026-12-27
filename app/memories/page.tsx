@@ -24,7 +24,8 @@ export default function MemoriesPage() {
               আপনার স্মৃতি লিখুন →
             </a>
             <a className="text-link" href="#shared-memories">
-              স্মৃতিগুলো পড়ুন ↓
+              স্মৃতিগুলো পড়ুন ↓</a>
+            <a className="text-link" href="#manage-memory">আগের জমা দেখুন
             </a>
           </div>
         </div>

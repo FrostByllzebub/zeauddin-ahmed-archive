@@ -4,15 +4,16 @@ for(const width of [320,390,768,1024])for(const route of ['/library',article,'/o
  test('reader layout '+width+route,async({page})=>{
   await page.setViewportSize({width,height:800});await page.goto(route);
   await expect(page.locator('h1').first()).toBeVisible();
-  if(route==='/library')await page.locator('.portable summary').first().click();
+  if(route==='/library'){await page.locator('a[href="#personal"]').click();await page.locator('.portable summary').first().click();}
   if(route===article){await page.locator('.reader-preferences > summary').click();await expect(page.locator('.focus-switch')).toBeVisible();}
   if(route==='/offline/read')await expect(page.locator('#refresh')).toBeVisible();
   await page.addStyleTag({content:'html{font-size:200% !important}'});await noOverflow(page);
  });
 }
-for(const target of ['/','/archive','/library','/archive#archive-search']){
+for(const target of ['/','/explore','/archive','/library','/archive#archive-search']){
  test('mobile destination '+target,async({page})=>{
   await page.setViewportSize({width:390,height:800});await page.goto('/about');
+  if(target==='/archive')await page.locator('.quick-nav summary').click();
   await page.locator('.quick-nav a[href="'+target+'"]').click();
   await expect(page).toHaveURL(new URL(target,'http://127.0.0.1:4173').href);
  });
@@ -30,12 +31,12 @@ test('quiet reading reverses',async({page})=>{
 });
 test('notebook search and removal',async({page})=>{
  await page.addInitScript(s=>localStorage.setItem('zea-notes-v1:'+s,JSON.stringify([{quote:'স্মৃতি',memo:'নিজের কথা',anchor:'#p-1-1'}])),article.slice(10));
- await page.goto('/library');const d=page.locator('.portable details').last();await d.locator('summary').click();
+ await page.goto('/library');await page.locator('a[href="#notes15"]').click();const d=page.locator('#notes15');
  await expect(d.locator('article')).toHaveCount(1);await d.locator('input').fill('absent');await expect(d.locator('article')).toHaveCount(0);
  await d.locator('input').fill('নিজের');await d.locator('button').click();await expect(d.locator('article')).toHaveCount(0);
 });
 test('invalid restore is refused',async({page})=>{
- await page.goto('/library');await page.locator('.portable summary').first().click();
+ await page.goto('/library#personal');await page.locator('.portable summary').first().click();
  await page.locator('.portable input[type=file]').setInputFiles({name:'bad.json',mimeType:'application/json',buffer:Buffer.from('{}')});
  await expect(page.locator('.portable [role=status]')).toContainText('বদলায়নি');
 });

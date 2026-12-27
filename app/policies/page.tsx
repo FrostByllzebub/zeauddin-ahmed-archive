@@ -28,7 +28,7 @@ export default function PoliciesPage() {
             সর্বশেষ হালনাগাদ: <time dateTime="2026-12-26">২৬ ডিসেম্বর ২০২৬</time>
           </p>
         </header>
-        <SectionLinks/><details className="fold16"><summary>সূচিপত্র</summary><nav className="policy-contents" aria-label="এই পাতায়">
+        <SectionLinks/><details className="fold16"><summary>বিষয় বেছে নিন</summary><nav className="policy-contents" aria-label="এই পাতায়">
 
           <ol>
             {sections.map(([id, label]) => (
@@ -55,7 +55,7 @@ export default function PoliciesPage() {
             <Link href="/memories">স্মৃতির খাতা</Link>।
           </p>
         </details>
-        <details className="policy-section fold16" id="archive-assistant-privacy"><summary>লেখা সহায়ক ও AI</summary>
+        <details className="policy-section fold16" id="archive-assistant-privacy"><summary>লেখা সহায়ক কীভাবে কাজ করে</summary>
           <p>লেখা সহায়ক প্রকাশিত কলাম খুঁজে পেতে সাহায্য করে। AI সংযোগ সক্রিয় থাকলে আপনার প্রশ্ন ও সর্বোচ্চ তিনটি প্রকাশিত লেখার নির্বাচিত অংশ Cloudflare Workers AI-তে পাঠানো হয়। ব্যক্তিগত স্মৃতি, ছবি, যোগাযোগের তথ্য বা ব্যাকআপে এর প্রবেশাধিকার নেই। প্রশ্নে ব্যক্তিগত বা গোপন তথ্য দেবেন না।</p>
           <p>এআই প্রশ্নের সঙ্গে মেলে এমন অংশ বেছে নেয়। সহায়ক মূল লেখা থেকে সেই অংশ, শিরোনাম ও তারিখ দেখায়। নিজের ভাষায় নতুন বক্তব্য যোগ করে না। উদ্ধৃতি নির্বাচন ভুল হতে পারে এবং এটি তথ্য যাচাইয়ের বিকল্প নয়। সূত্রের লিংক থেকে সম্পূর্ণ লেখা, তারিখ ও প্রসঙ্গ মিলিয়ে নিন। ঐতিহাসিক বা রাজনৈতিক বক্তব্য সংশ্লিষ্ট সময়ে প্রকাশিত লেখকের মতামত হিসেবেই পড়তে হবে।</p>
           <p>সাইট প্রশ্ন ও আলাপের ইতিহাস সংরক্ষণ করে না; পাতাটি নতুন করে খুললে আলাপ মুছে যায়। অপব্যবহার ও খরচ নিয়ন্ত্রণে প্রতিদিন পরিবর্তিত ছদ্মনামযুক্ত নেটওয়ার্ক গণনা এবং সামগ্রিক ব্যবহারের গণনা স্বল্প সময় রাখা হয়। কাঁচা IP ঠিকানা বা প্রশ্ন এই গণনায় থাকে না। Cloudflare-এর নিজস্ব প্রক্রিয়াকরণে তাদের প্রযোজ্য নীতি কার্যকর।</p>

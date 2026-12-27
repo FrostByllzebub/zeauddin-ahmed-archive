@@ -48,7 +48,7 @@ for(const width of [1280,390])for(const theme of ['paper','night']){
    const {x,y,width,height}=item.getBoundingClientRect();
    return {x,y,width,height};
   }));
-  expect(rows).toHaveLength(width===390?8:5);
+  expect(rows).toHaveLength(width===390?10:7);
   for(const [i,row] of rows.entries()){
    expect(row.height).toBeGreaterThanOrEqual(44);
    expect(row.x).toBeCloseTo(rows[0].x,0);

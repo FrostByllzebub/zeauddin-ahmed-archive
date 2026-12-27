@@ -1,12 +1,12 @@
 import {test,expect,noOverflow} from './fixtures';
 test('collections, statistics and personal library work at reading widths',async({page})=>{
  await page.goto('/explore');await expect(page.locator('.room-card')).toHaveCount(10);await noOverflow(page);
- await page.locator('.room-card').first().click();await expect(page.locator('.collection-intro')).toBeVisible();
+ await page.locator('.sub21 a[href="#collections"]').click();await page.locator('.room-card').first().click();await expect(page.locator('.collection-intro')).toBeVisible();
  await page.locator('.reading-list a').first().click();
  await page.getByRole('button',{name:'সংরক্ষণ করুন',exact:true}).click();
  await expect(page.getByRole('button',{name:'সংরক্ষিত',exact:true})).toHaveAttribute('aria-pressed','true');
  await expect(page.locator('.reader-preferences')).toBeAttached();await page.locator('.more14 > summary').click();await page.getByRole('link',{name:'আমার পাঠাগার'}).click();
- await page.locator('.switch16 a[href="#bookmarks"]').click();
+ await page.locator('.sub21 a[href="#bookmarks"]').click();
  await expect(page.locator('#bookmarks .shelf-row')).toHaveCount(1);await noOverflow(page);
  await page.getByPlaceholder('সংগ্রহের নাম').fill('পছন্দ');await page.getByPlaceholder('সংগ্রহের নাম').blur();
  await page.reload();await expect(page.getByPlaceholder('সংগ্রহের নাম')).toHaveValue('পছন্দ');

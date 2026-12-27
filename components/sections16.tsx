@@ -42,6 +42,15 @@ export function Chapters({children}:{children:ReactNode}){
  const fragment=useSection16();
  const [continuous,change]=useState(false);
  const chapters=Children.toArray(children);
+ useEffect(()=>{
+  const toc=document.getElementById('toc');
+  if(!(toc instanceof HTMLDetailsElement))return;
+  const show=()=>{toc.open=true;};
+  const links=document.querySelectorAll('a[href="#toc"]');
+  links.forEach(link=>link.addEventListener('click',show));
+  if(fragment==='toc')show();
+  return()=>links.forEach(link=>link.removeEventListener('click',show));
+ },[fragment]);
  const index=/^c[0-9]+$/.test(fragment)?Number(fragment.slice(1)):-1;
  const valid=index>=0&&index<chapters.length;
  useEffect(()=>{
@@ -62,6 +71,7 @@ export function Chapters({children}:{children:ReactNode}){
  },[fragment]);
  return <>
  <div className="tools16 chapter-mode16">
+ {!continuous&&<span>অধ্যায় {((valid?index:0)+1).toLocaleString("bn")} / {chapters.length.toLocaleString("bn")}</span>}
  <button className="next16" type="button" aria-pressed={continuous} onClick={()=>change(!continuous)}>
  {continuous?'একটি করে অধ্যায় পড়ুন':'পুরো বই একসঙ্গে পড়ুন'}</button>
  {!valid&&last>0&&last<chapters.length&&<a href={'#c'+last}>শেষবার পড়া অধ্যায় · {(last+1).toLocaleString('bn')} →</a>}

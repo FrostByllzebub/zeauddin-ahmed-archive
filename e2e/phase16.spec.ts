@@ -4,7 +4,10 @@ test('collection views and previous links',async({page})=>{
  await expect(page.locator('#books')).toBeVisible();
  await expect(page.locator('#topics')).toBeHidden();
  await page.locator('.switch16 a[href="#perspectives"]').click();
+ await expect(page.locator('#perspectives')).toBeVisible();
+ await page.locator('.sub21 a[href="#timeline"]').click();
  await expect(page.locator('#timeline')).toBeVisible();
+ await page.goBack();await expect(page.locator('#perspectives')).toBeVisible();
  await expect(page.locator('#books')).toBeHidden();
  await page.goBack();
  await expect(page.locator('#books')).toBeVisible();
@@ -15,10 +18,11 @@ test('collection views and previous links',async({page})=>{
 test('library and first visit',async({page})=>{
  await page.goto('/library');
  await expect(page.locator('.dashboard16 a[href="/archive"]')).toBeVisible();
- await page.locator('.switch16 a[href="#finished"]').click();
+ await page.locator('.sub21 a[href="#finished"]').click();
  await expect(page.locator('#recent')).toBeVisible();
  await expect(page.locator('#bookmarks')).toBeHidden();
- await page.locator('a[href="#favorites"]').click();
+ await page.locator('a[href="#personal"]').click();
+ await page.locator('#favorites summary').click();
  await expect(page.locator('#favorites button').first()).toBeVisible();
  await noOverflow(page);
 });

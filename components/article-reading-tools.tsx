@@ -130,8 +130,8 @@ export default function ArticleReadingTools({ title,modes,sharing,more }: Articl
       <button type="button" onClick={()=>void shareArticle()}>শেয়ার করুন</button>
       {sharing}</div></details>
     <details className="more14" name="tools14"><summary>আরও</summary><div className="room-controls">
-      <button type="button" onClick={() => window.print()}>প্রিন্ট করুন</button>
-      <button type="button" onClick={() => void copyArticle()}>লেখা কপি করুন</button>
+      <div className="actions21"><button type="button" onClick={() => window.print()}>প্রিন্ট করুন</button>
+      <button type="button" onClick={() => void copyArticle()}>লেখা কপি করুন</button></div>
       {more}</div></details>
     <p hidden tabIndex={-1} id="reading-position-warning">আগের অনুচ্ছেদটি পাওয়া যায়নি। <a href="#story-start">শুরু থেকে পড়ুন</a></p>
     <p className="notice14" role="status" aria-live="polite">{message}</p>

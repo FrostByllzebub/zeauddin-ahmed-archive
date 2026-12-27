@@ -15,7 +15,8 @@ function notes(data:Snapshot){
 }
 const bn=(n:number)=>n.toLocaleString('bn');
 export function Portable(){
- const notesOpen=useSection16()==='notes15';
+ const section=useSection16();
+ const notesOpen=section==='notes15';
  const [phrase,set]=useState(''),[pending,preview]=useState<Snapshot>(),[message,say]=useState(''),[query,search]=useState(''),[rows,show]=useState<ReturnType<typeof notes>>([]);
  useEffect(()=>{
   function sync(){try{show(notes(validate(snapshot(localStorage),known)));}catch{say('স্থানীয় তথ্য পড়া যায়নি।');}}
@@ -39,7 +40,7 @@ export function Portable(){
   location.reload();
  }
  return <div className="portable">
- <details><summary>পুরো পাঠাগারের ব্যাকআপ নিন বা ফিরিয়ে আনুন</summary>
+ <details hidden={notesOpen}><summary>পুরো পাঠাগারের ব্যাকআপ নিন বা ফিরিয়ে আনুন</summary>
  <p>আপনার রাখা লেখা, ফোল্ডার, পড়ার ইতিহাস, নোট, পছন্দ, আগের খোঁজ ও অফলাইনের লেখা এক ফাইলে রাখুন। অন্য ফোন বা কম্পিউটারে এই পাতায় ফাইলটি খুলুন। প্রচ্ছদ আবার নামিয়ে নিন।</p>
  <label>পাসফ্রেজ (ঐচ্ছিক) <input autoComplete="new-password" type="password" value={phrase} onChange={e=>set(e.target.value)}/></label>
  <p>ফাঁকা রাখলে ফাইলটি যে কেউ পড়তে পারবেন। সুরক্ষার জন্য অন্তত ১২টি অক্ষর দিন। হারানো পাসফ্রেজ ফেরানো যাবে না।</p>
@@ -54,7 +55,7 @@ export function Portable(){
  <button onClick={()=>replace({})}>সমস্ত ব্যক্তিগত পাঠতথ্য মুছুন</button>
  </details>
  <p role="status">{message}</p>
- <details id="notes15" open={notesOpen}><summary>নোট ও উদ্ধৃতি · {bn(rows.length)}</summary>
+ <details hidden={!!section&&!notesOpen} id="notes15" open={notesOpen}><summary>নোট ও উদ্ধৃতি · {bn(rows.length)}</summary>
  <label>নোটে খুঁজুন <input type="search" value={query} onChange={e=>search(e.target.value)}/></label>
  {!rows.length&&<p>লেখা পড়ার সময় কোনো অংশ নির্বাচন করে নোট রাখুন।</p>}
  {rows.filter(m=>[m.quote,m.memo,titles.get(m.slug)].join(' ').normalize().includes(query.trim().normalize())).map(m=><article key={m.slug+m.index}>

@@ -74,7 +74,7 @@ export function Picks({saved,favorites}:{saved:string[];favorites:string[]}){
  const interests=recent.flatMap(s=>subjects[s]?.topics||[]);
  const reason=(slug:string)=>subjects[slug]?.topics.find(t=>favorites.includes(t))||subjects[slug]?.topics.find(t=>interests.filter(i=>i===t).length>=2);
  const picks=published.filter(a=>!saved.includes(a.slug)&&!recent.includes(a.slug)&&reason(a.slug)).sort((a,b)=>Number(favorites.includes(reason(b.slug)!))-Number(favorites.includes(reason(a.slug)!))).slice(0,5);
- return <div className="research"><a href="/offline/read">অফলাইন পাঠাগার ↗</a>
+ return <div className="research">
  {!!list.length&&<><h2>শেয়ার করা পাঠতালিকা</h2>{list.map(a=><p key={a.slug}><a href={'/articles/'+a.slug}>{a.title}</a></p>)}</>}
  {!!saved.length&&<details><summary>পাঠতালিকা শেয়ার করুন</summary><p>সংরক্ষিত প্রথম দশটি লেখার ঠিকানা শেয়ার হবে।</p>
  <button onClick={()=>set(location.origin+'/library#read='+saved.filter(s=>published.some(a=>a.slug===s)).slice(0,10).join(','))}>লিংক তৈরি করুন</button>
