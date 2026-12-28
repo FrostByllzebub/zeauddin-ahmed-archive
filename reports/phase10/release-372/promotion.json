@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "candidate": {
+    "fingerprint": "cac0e88c90d8adb97d6eb644185c404e4247d0fcaaffb48bd9e89b0dd636a7a1",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "payloadSHA256": "ff520a33287cfc1264a0d58e23895bb66a2a89c5a570e5fdc3dd6746fe362d82",
+    "githubCommit": "8c574e70c429f7040e16349cd419713dddec10bc"
+  },
+  "production": {
+    "projectId": "appgprj_6ab148e0303c8191966aafadb6448463",
+    "previousVersionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_28b71d57dfc481918a2a90c6a0a58cb9",
+    "versionId": "appgprj_6ab148e0303c8191966aafadb6448463~appgver_4c5581b889a48191864523d256f17dda",
+    "version": 372,
+    "source": "ae7eafd8fb38cf1a8c66f6cd448011c148639bfd",
+    "deploymentId": "appgdep_6b31aa8b1604819189f37524a45356b2",
+    "url": "https://zeauddinahmed.com/",
+    "monitor": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/52193798169",
+    "checksPassed": 25
+  },
+  "staging": {
+    "projectId": "appgprj_6b2af3dc902881919d058dbd26f184d4",
+    "versionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_e1ba5a6399088191baaa71eb7a99f313",
+    "source": "1ff7a707604d04daf5490927db1736fda9eba4d7",
+    "ownerOnly": true,
+    "syntheticOnly": true,
+    "checksPassed": true,
+    "fingerprint": "cac0e88c90d8adb97d6eb644185c404e4247d0fcaaffb48bd9e89b0dd636a7a1",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b",
+    "payloadSHA256": "ff520a33287cfc1264a0d58e23895bb66a2a89c5a570e5fdc3dd6746fe362d82"
+  },
+  "rollback": {
+    "rehearsed": true,
+    "dataPreserved": true,
+    "fromVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_e1ba5a6399088191baaa71eb7a99f313",
+    "toVersionId": "appgprj_6b2af3dc902881919d058dbd26f184d4~appgver_4174afb00e8881919e3173999ae0ca4d",
+    "initialDeploymentId": "appgdep_6b31a3881b548191b635a4ac73789b41",
+    "rollbackDeploymentId": "appgdep_6b31a3a8947881918dd2c6ee9749a669",
+    "rollforwardDeploymentId": "appgdep_6b31a3c78db48191bce944e3d67b10ed",
+    "verificationScope": "All 13 protected staging checks passed on candidate, baseline and restored candidate. Complete synthetic withdrawn submission and photo reference unchanged across all four observations. R2 bytes were not independently restored in this rehearsal.",
+    "schema": "bc8cc0ba72e50a439f782f4032193ba1f0f73cdbeeb768d7b3724d6f9694bf0b"
+  },
+  "provenanceVerification": "postponed",
+  "ci": {
+    "commit": "8c574e70c429f7040e16349cd419713dddec10bc",
+    "url": "https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/52191390507",
+    "conclusion": "success",
+    "attempt": 1
+  }
+}
