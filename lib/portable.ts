@@ -25,6 +25,7 @@ export function validate(data:Snapshot,known:Set<string>){
    ensure(d.theme===r.theme&&d.size===r.size&&d.width===r.width&&d.spacing===r.spacing);
   }else if(k===shelfKey){
    const s=parseShelf(raw);
+   if(d.starred!==undefined)ensure(Array.isArray(d.starred)&&s.starred?.length===d.starred.length&&s.starred!.every(v=>known.has(v)));
    ensure(s.history.length===d.history.length&&s.history.every(v=>known.has(v.slug))&&s.favorites.length===d.favorites.length);
    ensure(Object.keys(s.folders).length===Object.keys(d.folders).length&&Object.keys(s.folders).every(v=>known.has(v)));
   }else if(k===searches){

@@ -15,8 +15,12 @@ export default function Library(){
  const [data,set]=useState<Shelf>({history:[],favorites:[],folders:{}});
  const [saved,setSaved]=useState<string[]>([]),[message,note]=useState(''),[group,filter]=useState('');
  useEffect(()=>{const sync=()=>{const s=shelf(),r=readReaderState();if(!s.history.length&&r.last)s.history=[r.last];set(s);setSaved(r.saved);};sync();window.addEventListener('storage',sync);return()=>window.removeEventListener('storage',sync);},[]);
- function commit(next:Shelf,marks=saved){
-  if(!storeShelf(next)||!writeReaderState({...readReaderState(),saved:marks,last:next.history[0]?{...next.history[0],title:titles.get(next.history[0].slug)||''}:undefined})){note('এই ব্রাউজারে সংরক্ষণ করা যাচ্ছে না।');return;}
+ const [undo,remember]=useState<{data:Shelf;saved:string[];after:string}>();
+ function commit(next:Shelf,marks=saved,reversible=false){
+  const previous=shelf();
+  if(!storeShelf(next)){note('তথ্য রাখা যায়নি। ব্রাউজারে জায়গা আছে কি না দেখুন।');return;}
+  if(!writeReaderState({...readReaderState(),saved:marks,last:next.history[0]?{...next.history[0],title:titles.get(next.history[0].slug)||''}:undefined})){storeShelf(previous);note('এই ব্রাউজারে সংরক্ষণ করা যাচ্ছে না।');return;}
+  remember(reversible?{data,saved,after:JSON.stringify([shelf(),readReaderState()])}:undefined);
   set(next);setSaved(marks);note('পরিবর্তন সংরক্ষিত হয়েছে।');
  }
  function download(){
@@ -28,43 +32,53 @@ export default function Library(){
  const settings=hash==='personal'||hash==='favorites';
  const notes=hash==='notes15';
  useEffect(()=>{
-  if(location.hash&&['personal','favorites','notes15','recent','finished','later','bookmarks','reading'].includes(hash)){
+  if(location.hash&&['personal','favorites','notes15','recent','finished','later','bookmarks','starred','reading'].includes(hash)){
    document.querySelector('.dashboard16')?.scrollIntoView({block:'start'});
   }
  },[hash]);
  const unfinished=data.history.filter(h=>h.progress<.98);
  const positions=new Map(unfinished.map(h=>[h.slug,h.paragraph]));
  const later=saved.filter(s=>!data.history.some(h=>h.slug===s&&h.progress>=.98));
- const view=['recent','later','finished','bookmarks'].includes(hash)?hash:unfinished.length?'recent':later.length?'later':data.history.length?'finished':'bookmarks';
+ const view=['recent','later','finished','bookmarks','starred'].includes(hash)?hash:unfinished.length?'recent':later.length?'later':data.history.length?'finished':'bookmarks';
  const [localFilter,setFilter]=useState({view:'',text:''});
  const text=localFilter.view===view?localFilter.text:'';
  const needle=normalizeSearchText(expandWords(text));
  const match=(slug:string)=>!needle||normalizeSearchText(titles.get(slug)||'').includes(needle);
- const list=view==='later'?later:saved;
- const activeGroup=groups.includes(group)&&list.some(s=>data.folders[s]===group)?group:'';
+ const stars=data.starred||[];
+ function star(s:string){
+  const active=stars.includes(s);
+  return <button className="star23" aria-label={'পছন্দের লেখা · '+titles.get(s)} aria-pressed={active} onClick={()=>commit({...data,starred:active?stars.filter(v=>v!==s):[s,...stars]},saved,active)}>{active?'★ পছন্দের তালিকায়':'☆ পছন্দে রাখুন'}</button>;
+ }
+ const list=view==='starred'?stars:view==='later'?later:saved;
+ const activeGroup=view!=='starred'&&groups.includes(group)&&list.some(s=>data.folders[s]===group)?group:'';
  const historyView=view==='recent'||view==='finished';
  const visibleHistory=data.history.filter(h=>(h.progress>=.98)===(view==='finished')&&titles.has(h.slug)&&match(h.slug));
  const visibleSaved=list.filter(s=>match(s)&&(!activeGroup||data.folders[s]===activeGroup));
  return <>
  <Dashboard view={view} saved={saved} data={data} hash={hash}/>
+ <div className="feedback23" role="status">{message} {undo&&<button onClick={()=>{
+ if(undo.after!==JSON.stringify([shelf(),readReaderState()])){remember(undefined);note('তথ্য বদলেছে। পাতাটি আবার খুলুন।');return;}
+ commit(undo.data,undo.saved);
+ }}>ফিরিয়ে আনুন</button>}</div>
  <div hidden={settings||notes}>
  <Picks saved={saved} favorites={data.favorites}/>
- <p role="status">{message}</p>
  {(text||(historyView?data.history.length:list.length)>1)&&<div className="reader-filter"><label>তালিকায় খুঁজুন <input type="search" maxLength={120} value={text} onChange={e=>setFilter({view,text:e.target.value})}/></label>
  {text&&<span role="status">{(historyView?visibleHistory:visibleSaved).length.toLocaleString('bn')}টি লেখা</span>}</div>}
- <section hidden={(!saved.length&&!data.history.length&&hash!=='bookmarks'&&hash!=='later')||(view!=='bookmarks'&&view!=='later')} id="bookmarks"><h2 id="later">{view==='later'?'পরে পড়ব':'সংরক্ষিত লেখা'}</h2>
- {groups.length>0&&list.length>0&&<label>সংগ্রহ <select value={activeGroup} onChange={e=>filter(e.target.value)}><option value="">সব সংগ্রহ</option>{groups.filter(g=>list.some(s=>data.folders[s]===g)).map(g=><option key={g}>{g}</option>)}</select></label>}
+ {text&&!(historyView?visibleHistory:visibleSaved).length&&<button onClick={()=>{filter('');setFilter({view,text:''});}}>সব দেখুন</button>}
+ <section hidden={historyView||(!saved.length&&!data.history.length&&!['bookmarks','later','starred'].includes(hash))} id="bookmarks"><h2 id="later">{view==='starred'?'পছন্দের লেখা':view==='later'?'পরে পড়ব':'সংরক্ষিত লেখা'}</h2>
+ {view!=='starred'&&groups.length>0&&list.length>0&&<label>সংগ্রহ <select value={activeGroup} onChange={e=>filter(e.target.value)}><option value="">সব সংগ্রহ</option>{groups.filter(g=>list.some(s=>data.folders[s]===g)).map(g=><option key={g}>{g}</option>)}</select></label>}
  {!list.length&&<p>এই তালিকায় এখনও কোনো লেখা নেই।</p>}
  {visibleSaved.map(s=><div className="shelf-row" key={s}><a href={'/articles/'+s+(view==='later'&&positions.get(s)?'#'+positions.get(s):'')}>{titles.get(s)}</a>
+ {star(s)}{view!=='starred'&&<>
  <input key={data.folders[s]||''} aria-label={'সংগ্রহের নাম · '+titles.get(s)} placeholder="সংগ্রহের নাম" maxLength={40} defaultValue={data.folders[s]||''} onBlur={e=>commit({...data,folders:{...data.folders,[s]:e.target.value.trim()}})}/>
  {saved[0]!==s&&<button onClick={()=>commit(data,[s,...saved.filter(x=>x!==s)])}>সবার আগে রাখুন</button>}
- <button onClick={()=>commit(data,saved.filter(x=>x!==s))}>সরান</button></div>)}</section>
+ <button onClick={()=>commit(data,saved.filter(x=>x!==s),true)}>সরান</button></>}</div>)}</section>
  <section hidden={view!=='recent'&&view!=='finished'} id="recent"><h2 id="finished">{view==='finished'?'পড়া শেষ':'পড়া চালিয়ে যান'}</h2>
- {(view==='finished'?!data.history.some(h=>h.progress>=.98):!unfinished.length)?<p>এই তালিকায় এখনও কোনো লেখা নেই।</p>:<button onClick={()=>{if(confirm('পাঠের সমস্ত ইতিহাস মুছবেন?'))commit({...data,history:[]});}}>পুরো ইতিহাস মুছুন</button>}
+ {(view==='finished'?!data.history.some(h=>h.progress>=.98):!unfinished.length)?<p>এই তালিকায় এখনও কোনো লেখা নেই।</p>:<button onClick={()=>{if(confirm('পাঠের সমস্ত ইতিহাস মুছবেন?'))commit({...data,history:[]},saved,true);}}>পুরো ইতিহাস মুছুন</button>}
  <div>
  {visibleHistory.map((h,i,all)=><div key={h.slug}>{(!i||h.readAt!==all[i-1].readAt)&&<h3>{h.readAt?new Date(h.readAt).toLocaleDateString("bn",{dateStyle:"long",timeZone:"UTC"}):"আগের পাঠ · তারিখ নেই"}</h3>}<div className="shelf-row" key={h.slug}>
  <a href={'/articles/'+h.slug+(view==='finished'?'':h.paragraph?'#'+h.paragraph:'#continue-reading')}>{titles.get(h.slug)}</a><span>{Math.round(h.progress*100).toLocaleString('bn')}%</span>
- <button onClick={()=>commit({...data,history:data.history.filter(x=>x.slug!==h.slug)})}>ইতিহাস থেকে সরান</button></div></div>)}</div></section>
+ {star(h.slug)}<button onClick={()=>commit({...data,history:data.history.filter(x=>x.slug!==h.slug)},saved,true)}>ইতিহাস থেকে সরান</button></div></div>)}</div></section>
  </div>
  <div hidden={!!hash&&!settings}>
  <details id="favorites" className="fold16" open={hash==='favorites'}><summary>আমার পছন্দ · প্রিয় বিষয়</summary><div className="room-controls">{topicNames.map(t=>{

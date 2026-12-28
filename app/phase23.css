@@ -1,0 +1,64 @@
+/* Reader controls and Bengali text use the active paper, sepia or night palette. */
+.site-shell {
+ --tap23: max(44px,2.75rem);
+ --space23: clamp(.75rem,2vw,1.25rem);
+ --soft23: color-mix(in srgb,var(--ink) 5%,var(--surface));
+ --text23: color-mix(in srgb,var(--ink) 84%,var(--surface));
+}
+.site-shell :is(h1,h2,h3,h4,blockquote,.archive-article-link,.shelf-row a) {
+ overflow-wrap:anywhere; text-wrap:pretty; letter-spacing:normal;
+}
+.site-shell :is(h1,h2,h3,h4) {line-height:1.45;text-wrap:balance}
+.site-shell :is(.article-meta,.reading-room small,.guide16 small,.archive-results time,.result16,.matches15) {
+ font-size:max(.95rem,14px); line-height:1.65;color:var(--text23)
+}
+.site-shell :is(.search-excerpt,.reading-room p,.seven blockquote,.bio19 p) {line-height:1.85;overflow-wrap:anywhere}
+.site-shell :is(.index18,.dashboard16,.portable,.seven,.shelf-row,.reader-filter,.empty-panel,.archive-choices,.matches15,.feedback23,.archive-toolbar) :is(button,summary,input:not([type=checkbox],[type=radio]),select),
+.site-shell :is(.index18,.matches15,.dashboard16) a {
+ min-height:var(--tap23);max-width:100%;font-size:1rem;line-height:1.55;white-space:normal;overflow-wrap:anywhere
+}
+.site-shell :is(.index18,.matches15) a{display:inline-flex;align-items:center}
+.site-shell :is(#years-title,#author-reading,#archive-results,.dashboard16,.archive-article-link) {scroll-margin-block:6rem}
+.site-shell :is(.reading-room,.seven) :is(button,input,select),.site-shell .empty-panel button {
+ border:1px solid color-mix(in srgb,var(--ink) 45%,var(--surface));border-radius:.5rem;
+ background:var(--surface);color:var(--ink);padding:.5rem .8rem;min-width:0;max-width:100%
+}
+.site-shell .reading-room button[aria-pressed=true],.site-shell .reading-room .sub21 a[aria-current] {
+ background:var(--ink);color:var(--paper);border-color:var(--ink)
+}
+.site-shell .reading-room .shelf-row {
+ display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;padding:var(--space23) 0;
+ border-block-end:1px solid var(--line)
+}
+.site-shell .shelf-row>a {flex:1 1 18rem;min-width:0;font-size:1.18rem;line-height:1.6}
+.site-shell .feedback23:not(:empty) {padding:var(--space23);margin-block:1rem;background:var(--soft23);border-inline-start:3px solid var(--accent)}
+.site-shell .feedback23 button{margin:.25rem}
+.site-shell .reading-room :is(h2,h3){margin:1.5rem 0 .6rem}
+.site-shell .reading-room .portable details,.site-shell .seven{padding:var(--space23);border-radius:.7rem;border:1px solid var(--line);margin-block:1rem}
+.site-shell .seven input{display:block;width:min(100%,32rem);margin:.5rem 0}
+.site-shell .matches15{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.site-shell .matches15>span{background:var(--soft23);border-radius:.4rem;padding:.2rem .55rem}
+.site-shell .archive-results .content-card{padding-block:var(--space23)}
+.site-shell :is(.portable,.reading-room,.archive-toolbar,.seven) input{scroll-margin-block:6rem}
+@media(max-width:48rem){
+ .site-shell .shelf-row>a{flex-basis:100%}
+ .site-shell .shelf-row input{width:100%}
+ .site-shell .reading-room .sub21 a:last-child:nth-child(odd){grid-column:1/-1}
+ .site-shell :is(.reader-filter,.portable,.seven) label{display:block;min-width:0;overflow-wrap:anywhere}
+ .site-shell .empty-panel{flex-wrap:wrap}
+ .site-shell .archive-results h2{font-size:clamp(1.25rem,5vw,1.55rem)}
+}
+@media(max-height:480px) and (orientation:landscape){
+ .site-shell .site-menu>div{max-height:65dvh;overflow-y:auto;overscroll-behavior:contain}
+}
+@media (prefers-reduced-motion: reduce){html:focus-within,html{scroll-behavior:auto}}
+
+@media screen and (max-width: 48rem) {
+ /* Keep the field in view when the soft keyboard occupies the lower screen. */
+ body:has(main :is(input[type=search],input[type=text],input[type=email],textarea):focus) .quick-nav {visibility:hidden}
+ body:has(main :is(input[type=search],input[type=text],input[type=email],textarea):focus) :is(.assistant-launcher,.back-to-top){visibility:hidden}
+ .site-shell :is(.archive-search-field,.reader-filter,.portable,.seven) input {font-size:max(16px,1rem)}
+}
+@media (min-width:48rem) {
+ .site-shell .reading-room .shelf-row>a{min-width:min(16rem,100%)}
+}

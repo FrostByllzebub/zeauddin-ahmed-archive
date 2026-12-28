@@ -33,7 +33,11 @@ test('notebook search and removal',async({page})=>{
  await page.addInitScript(s=>localStorage.setItem('zea-notes-v1:'+s,JSON.stringify([{quote:'স্মৃতি',memo:'নিজের কথা',anchor:'#p-1-1'}])),article.slice(10));
  await page.goto('/library');await page.locator('a[href="#notes15"]').click();const d=page.locator('#notes15');
  await expect(d.locator('article')).toHaveCount(1);await d.locator('input').fill('absent');await expect(d.locator('article')).toHaveCount(0);
- await d.locator('input').fill('নিজের');await d.locator('button').click();await expect(d.locator('article')).toHaveCount(0);
+ await d.locator('input').fill('নিজের');
+ page.once('dialog',dialog=>dialog.dismiss());
+ await d.locator('button').click();await expect(d.locator('article')).toHaveCount(1);
+ page.once('dialog',dialog=>dialog.accept());
+ await d.locator('button').click();await expect(d.locator('article')).toHaveCount(0);
 });
 test('invalid restore is refused',async({page})=>{
  await page.goto('/library#personal');

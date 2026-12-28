@@ -1,7 +1,12 @@
 import { normalizeSearchText as norm } from './search-normalization';
 
 // Explicit phonetic families avoid changing arbitrary proper names or quoted text.
-const families=`ব্যাংক|bank|byank|baenk
+const families=`ব্যাংক|bank|byank|baenk|byangk|ব্যাঙ্ক
+রেমিট্যান্স|remittance|remitance|remitans|রেমিটেন্স
+শুল্ক|shulko|shulk|sulko|tariff
+দরপত্র|dorpotro|dorpottro|tender
+মূল্যস্ফীতি|inflation|mullyosfiti|mullo sfity
+খেলাপি ঋণ|khelapi loan|khelapi rrin|খেলাপী ঋণ
 বাংলাদেশ ব্যাংক|bangladesh bank|banglades bank|bangladesh byank
 খেলাপি ঋণ|khelapi rin|khelapi riin|khelapi reen
 মূল্যস্ফীতি|mullosfiti|mullo sphiti|mulyosfiti
