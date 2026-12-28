@@ -55,7 +55,7 @@
 
 @media screen and (max-width: 48rem) {
  /* Keep the field in view when the soft keyboard occupies the lower screen. */
- body:has(main :is(input[type=search],input[type=text],input[type=email],textarea):focus) .quick-nav {position:static}
+ body:has(main :is(input[type=search],input[type=text],input[type=email],textarea):focus) .quick-nav {visibility:hidden}
  body:has(main :is(input[type=search],input[type=text],input[type=email],textarea):focus) :is(.assistant-launcher,.back-to-top){visibility:hidden}
  .site-shell :is(.archive-search-field,.reader-filter,.portable,.seven) input {font-size:max(16px,1rem)}
 }
