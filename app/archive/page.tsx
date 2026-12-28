@@ -15,7 +15,7 @@ import { exactPublicationDate } from "../../lib/publication-dates";
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "../../components/safe-link";
 import { archiveMetadata } from "../../lib/archiveMetadata";
-import { searchTokens } from "../../lib/search-normalization";
+import { normalizeSearchText, searchTokens } from "../../lib/search-normalization";
 import {Suggestions,keepSearch} from '../../components/find15';
 import type {Evidence} from '../../lib/passage15';
 import {parseLookup} from '../../lib/discovery';
@@ -34,11 +34,13 @@ function displayYear(year: string) {
 }
 
 function highlight(text: string, query: string) {
-  const tokens = searchTokens(query);
+  const tokens = [...new Set(searchTokens(query))].sort((a,b)=>b.length-a.length);
+  // Match both Bengali and Latin digits while keeping the displayed text intact.
   if (!tokens.length) return text;
   const escaped = tokens.map((token) => token.replace(/[.*+?^${}()|[\\]\\]/g, "\\$&")).join("|");
-  const pattern = new RegExp(`(${escaped})`, "giu");
-  return text.split(pattern).map((part, index) => index % 2 === 1 ? <mark key={`${part}-${index}`}>{part}</mark> : part);
+  const digits=escaped.replace(/[0-9]/g,n=>'['+n+'০১২৩৪৫৬৭৮৯'[Number(n)]+']');
+  const pattern = new RegExp('('+digits.normalize('NFC')+')', 'giu');
+  return text.normalize('NFC').split(pattern).map((part, index) => index % 2 === 1 ? <mark key={`${part}-${index}`}>{part}</mark> : part);
 }
 
 export default function ArchivePage() {
@@ -135,6 +137,7 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
   const years = [...new Set(publicationOptions.map((article) => article.publishedAt.slice(0, 4)).filter(Boolean))].sort().reverse();
   const matched = useMemo(() => {
     const queryActive = Boolean(query.trim());
+
     if (queryActive && !resultsReady) return [];
     return filterSearchRecords(queryActive ? searchRecords : archiveMetadata.map((article) => ({ ...article, excerpt: "" })),
       activeFilter.publication === allPublicationsLabel ? "" : activeFilter.publication,
@@ -179,13 +182,17 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
     document.querySelectorAll<HTMLElement>('.archive-article-link')[nextResultFocus.current]?.focus();
     nextResultFocus.current=null;
   },[visibleCount]);
+  const excerptCache=useRef({key:'',rows:new Map<string,Evidence>()});
   const excerptSlugs=query.trim()?filteredArticles.slice(0,visibleCount).map(a=>a.article.slug).join(","):"";
   useEffect(()=>{
     if(!excerptSlugs || !query.trim())return;
     let cancelled=false;const controller=new AbortController();
-    const slugs=excerptSlugs.split(",");
+    const key=lookup.trim().slice(0,120);
+    if(excerptCache.current.key!==key)excerptCache.current={key,rows:new Map()};
+    const cache=excerptCache.current.rows;
+    const slugs=excerptSlugs.split(",").filter(slug=>!cache.has(slug));
     const batches=Array.from({length:Math.ceil(slugs.length/16)},(_,i)=>slugs.slice(i*16,(i+1)*16));
-    void Promise.all(batches.map(async batch=>{const params=new URLSearchParams({detail:"1",q:lookup.trim().slice(0,120),slugs:batch.join(",")});const response=await fetch("/api/search-excerpts?"+params,{signal:controller.signal});if(!response.ok)throw Error("Excerpt unavailable");return response.json() as Promise<Record<string,Evidence>>;})).then(results=>{if(!cancelled)setExcerpts(Object.assign({},...results));}).catch(()=>{});
+    void Promise.allSettled(batches.map(async batch=>{const params=new URLSearchParams({detail:"1",q:lookup.trim().slice(0,120),slugs:batch.join(",")});const response=await fetch("/api/search-excerpts?"+params,{signal:controller.signal});if(!response.ok)throw Error("Excerpt unavailable");return response.json() as Promise<Record<string,Evidence>>;})).then(results=>{if(cancelled)return;for(const result of results)if(result.status==="fulfilled")for(const [slug,row] of Object.entries(result.value))cache.set(slug,row);setExcerpts(Object.fromEntries(cache));}).catch(()=>{});
     return ()=>{cancelled=true;controller.abort();};
   },[excerptSlugs,query,lookup]);
 
@@ -211,6 +218,7 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
     archiveMetadata.length.toLocaleString('bn')+'টি লেখা · '+publishedCount.toLocaleString('bn')+'টি প্রকাশিত'+(publishedCount<archiveMetadata.length?' · '+(archiveMetadata.length-publishedCount).toLocaleString('bn')+'টি অপ্রকাশিত পাণ্ডুলিপি':'');
   const queryActive = Boolean(query.trim());
 
+  const exactTerm=normalizeSearchText(lookup);
   return <div className="site-shell">
     <header className="site-header"><SiteBrand /></header><main id="main-content" tabIndex={-1}>
     <section className="page-wrap">
@@ -218,7 +226,7 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
       <div className="search-panel"><div className="archive-toolbar" data-ready={urlReady} role="search" aria-label="আর্কাইভ অনুসন্ধান">
         <label className="sr-only" htmlFor="archive-search">বাংলায় খুঁজুন</label>
         <div className="archive-search-field">
-          <input ref={searchInputRef} id="archive-search" disabled={!urlReady} type="search" inputMode="search" aria-label="শিরোনাম বা বিষয় দিয়ে খুঁজুন" placeholder="বাংলা বা Banglish লিখুন…" value={query} onChange={(event) => { setIndexError(false); setQuery(event.target.value); }} onKeyDown={(event) => { if(event.key==="Enter"&&!event.nativeEvent.isComposing&&query.trim())keepSearch(query); if(event.key==="Enter"&&natural&&!event.nativeEvent.isComposing){event.preventDefault();applyRequest();} if (event.key === "Escape" && query) { event.preventDefault(); clearQuery(); } }} />
+          <input ref={searchInputRef} id="archive-search" disabled={!urlReady} type="search" inputMode="search" enterKeyHint="search" aria-label="শিরোনাম বা বিষয় দিয়ে খুঁজুন" placeholder="বাংলা বা Banglish লিখুন…" value={query} onChange={(event) => { setIndexError(false); setQuery(event.target.value); }} onKeyDown={(event) => { if(event.key==="Enter"&&!event.nativeEvent.isComposing&&query.trim())keepSearch(query); if(event.key==="Enter"&&natural&&!event.nativeEvent.isComposing){event.preventDefault();applyRequest();} if (event.key === "Escape" && query) { event.preventDefault(); clearQuery(); } }} />
           {query && <button type="button" className="archive-search-clear" aria-label="খোঁজার শব্দ মুছুন" onClick={clearQuery}><span aria-hidden="true">×</span></button>}
         </div>
         <div className="archive-choices">
@@ -260,7 +268,7 @@ function ArchiveContent({ ready, search }: { ready: boolean; search: string }) {
 
       <p className="result16" role="status" aria-live="polite">{indexError?"":loadingSearch||filteredArticles.length?resultLabel:emptyShelf?"কোনো লেখা সংরক্ষণ করা হয়নি।":"এই খোঁজের সঙ্গে কোনো লেখা মেলেনি"}</p>
       {!loadingSearch&&!indexError&&queryActive&&<SeriesResults slugs={filteredArticles.map(a=>a.article.slug)} query={query}/>}
-      {indexError ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">!</div><div><p className="eyebrow">সাময়িক সমস্যা</p><h2>এখন খোঁজা যাচ্ছে না</h2><p>পাতাটি আবার খুলে চেষ্টা করুন।</p></div></div> : filteredArticles.length === 0 ? (!loadingSearch && <div className="empty-panel"><p>{emptyShelf?"পছন্দের লেখায় ‘সংরক্ষণ করুন’ চাপলে এখানে দেখতে পাবেন।":"বানান বদলে দেখুন অথবা সব ফিল্টার মুছে আবার খুঁজুন।"}</p></div>) : <div className="archive-results" id="archive-results" aria-busy={loadingSearch}>{filteredArticles.slice(0,visibleCount).map(({ article, record }) => <article className="content-card" key={article.slug}>{view.illustrated&&view.covers[article.slug]&&<NativeImage className="thumb14" loading="lazy" width={144} height={96} src={view.covers[article.slug]} alt=""/>}<h2><Link className="archive-article-link" onClick={e=>{keepSearch(query);view.remember(e.currentTarget.pathname);}} href={`/articles/${article.slug}`}>{queryActive ? highlight(record.title, lookup) : article.title}</Link></h2>{queryActive && (excerpts[article.slug]?.excerpt || record.excerpt) && <p className="search-excerpt">{highlight(excerpts[article.slug]?.excerpt || record.excerpt, lookup)}</p>}{queryActive&&excerpts[article.slug]&&<div className="matches15">{excerpts[article.slug].title&&<span>শিরোনামে মিল</span>}{excerpts[article.slug].ids.length>0&&<a href={'/articles/'+article.slug+'#'+excerpts[article.slug].ids[0]} onClick={e=>{view.remember(e.currentTarget.pathname);keepSearch(query,excerpts[article.slug].ids);}}>মিল পাওয়া অনুচ্ছেদ পড়ুন ({excerpts[article.slug].ids.length.toLocaleString('bn')}) →</a>}</div>}<div className="article-meta">{view.seen.has(article.slug)&&<strong>পড়া হয়েছে · </strong>}{article.publication} · <time dateTime={exactPublicationDate(article)}>{article.publishedDateLabel}</time>{editions(article).slice(1).map(e=><span key={e.publication+e.publishedAt}> · {e.publication} ({e.publishedDateLabel})</span>)}</div></article>)}</div>}
+      {indexError ? <div className="empty-panel"><div className="empty-stamp" aria-hidden="true">!</div><div><p className="eyebrow">সাময়িক সমস্যা</p><h2>এখন খোঁজা যাচ্ছে না</h2><p>ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।</p><button onClick={()=>setIndexError(false)}>আবার চেষ্টা করুন</button></div></div> : filteredArticles.length === 0 ? (!loadingSearch && <div className="empty-panel"><p>{emptyShelf?"পছন্দের লেখায় ‘সংরক্ষণ করুন’ চাপলে এখানে দেখতে পাবেন।":"বানান বদলে দেখুন অথবা সব ফিল্টার মুছে আবার খুঁজুন।"}</p><button onClick={()=>{resetFilters();searchInputRef.current?.focus();}}>নতুন করে খুঁজুন</button></div>) : <div className="archive-results" id="archive-results" aria-busy={loadingSearch}>{filteredArticles.slice(0,visibleCount).map(({ article, record }) => <article className="content-card" key={article.slug}>{view.illustrated&&view.covers[article.slug]&&<NativeImage className="thumb14" loading="lazy" width={144} height={96} src={view.covers[article.slug]} alt=""/>}<h2><Link className="archive-article-link" onClick={e=>{keepSearch(query);view.remember(e.currentTarget.pathname);}} href={`/articles/${article.slug}`}>{queryActive ? highlight(record.title, lookup) : article.title}</Link></h2>{queryActive && (excerpts[article.slug]?.excerpt || record.excerpt) && <p className="search-excerpt">{highlight(excerpts[article.slug]?.excerpt || record.excerpt, lookup)}</p>}{queryActive&&excerpts[article.slug]&&<div className="matches15">{excerpts[article.slug].title&&<span>{exactTerm&&(' '+normalizeSearchText(article.title)+' ').includes(' '+exactTerm+' ')?"শিরোনামে পুরো শব্দের মিল":"শিরোনামে মিল"}</span>}{excerpts[article.slug].ids.length>0&&<a href={'/articles/'+article.slug+'#'+excerpts[article.slug].ids[0]} onClick={e=>{view.remember(e.currentTarget.pathname);keepSearch(query,excerpts[article.slug].ids);}}>মিল পাওয়া অনুচ্ছেদ পড়ুন ({excerpts[article.slug].ids.length.toLocaleString('bn')}) →</a>}</div>}<div className="article-meta">{view.seen.has(article.slug)&&<strong>পড়া হয়েছে · </strong>}{article.publication} · <time dateTime={exactPublicationDate(article)}>{article.publishedDateLabel}</time>{editions(article).slice(1).map(e=><span key={e.publication+e.publishedAt}> · {e.publication} ({e.publishedDateLabel})</span>)}</div></article>)}</div>}
       {filteredArticles.length>visibleCount && <button className="archive-reset" type="button" aria-controls="archive-results" disabled={!urlReady} onClick={()=>{nextResultFocus.current=visibleCount;setVisibleCount(n=>n+16);}}>{queryActive?"আরও ফলাফল দেখুন":"আরও লেখা দেখুন"}</button>}
       <details className="archive-date-note"><summary>প্রকাশের তারিখ সম্পর্কে</summary><PublicationDateNotice /></details>
     </section>

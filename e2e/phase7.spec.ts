@@ -20,8 +20,9 @@ for(const [year,count] of Object.entries(annual))test('annual edition '+year,asy
 });
 test('quotes filter and clear',async({page})=>{
  await page.goto('/bibliography');
- await page.locator('.seven summary').click();
  const q=page.locator('.seven input');
+ await expect(q).toBeEnabled();
+ await page.locator('.seven summary').click();
  await q.fill('টাকা');await expect(page.locator('.seven blockquote').first()).toContainText('টাকা');
  await q.fill('zzzz999');await expect(page.locator('.seven blockquote')).toHaveCount(0);
  await q.clear();await expect(page.locator('.seven blockquote')).toHaveCount(4);

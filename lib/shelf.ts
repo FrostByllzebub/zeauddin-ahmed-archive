@@ -1,6 +1,6 @@
 import {parseReaderState} from './reader-state';
 export type Position={slug:string;progress:number;readAt?:string;paragraph?:string;offset?:number};
-export type Shelf={history:Position[];folders:Record<string,string>;favorites:string[]};
+export type Shelf={starred?:string[];history:Position[];folders:Record<string,string>;favorites:string[]};
 const key='zea-shelf-v2';
 export function parseShelf(value:string|null):Shelf{
  const empty={history:[],folders:{},favorites:[]};
@@ -10,7 +10,7 @@ export function parseShelf(value:string|null):Shelf{
  const history:Position[]=Array.isArray(s.history)?s.history.filter((x:Position)=>valid(x?.slug)&&Number.isFinite(x.progress)&&x.progress>=0&&x.progress<=1).slice(0,1250).map((x:Position)=>({slug:x.slug,...(typeof x.readAt==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(x.readAt)?{readAt:x.readAt}:{}),progress:x.progress,paragraph:/^p-\d+-\d+$/.test(x.paragraph||'')?x.paragraph:undefined,offset:Number.isFinite(x.offset)?Math.max(0,Math.min(1,x.offset!)):0})):[];
  const folders=Object.fromEntries(Object.entries(s.folders||{}).filter(([k,v])=>valid(k)&&typeof v==='string'&&v.length<=40).slice(0,100));
  const favorites=Array.isArray(s.favorites)?s.favorites.filter((v:unknown)=>typeof v==='string'&&v.length<60).slice(0,12):[];
- return {history,folders:folders as Record<string,string>,favorites};
+ return { ...(Array.isArray(s.starred)?{starred:[...new Set<string>(s.starred.filter(valid))].slice(0,1250)}:{}),history,folders:folders as Record<string,string>,favorites};
  }catch{return empty;}
 }
 export function shelf(){try{return parseShelf(localStorage.getItem(key));}catch{return parseShelf(null);}}
