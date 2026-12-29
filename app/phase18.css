@@ -32,7 +32,8 @@
  width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;object-position:center;background:var(--tint18);border-radius:var(--radius18)
 }
 .article-page:has(.toggle18[aria-pressed=true]) .article-hero{display:none}
-.site-shell .article-body section p[id]{margin-block:0 1.15em}
+.site-shell .article-body section p[id]{margin-block:0 var(--seven-gap,1em)}
+@media print{.site-shell .article-body section p[id]{margin-block-end:1.15em}}
 .site-shell .article-page .related-reading li{padding-block:.9rem}
 .site-shell .article-page .related-reading li .kin{display:block;margin-block-start:.32rem;line-height:1.55}
 .intake18 li{padding-block:.5rem;border-bottom:1px solid var(--line)}

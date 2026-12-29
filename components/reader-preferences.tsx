@@ -17,7 +17,8 @@ export default function ReaderPreferences({controls=true,children}:{controls?:bo
    root.style.setProperty('--reading-width',String(s.width||760)+'px');
   try{
    const value=localStorage.getItem('zea-gap');
-   if(value&&['0.65','1','1.6'].includes(value)){spacing(value);document.documentElement.style.setProperty('--seven-gap',value+'em');}
+   const gapValue=value&&['0.65','1','1.6'].includes(value)?value:'1';
+   spacing(gapValue);root.style.setProperty('--seven-gap',gapValue+'em');
    resume(localStorage.getItem('zea-auto')==='on');
   }catch{} };
   const count=(e:MouseEvent)=>{if(!controls&&e.isTrusted&&e.target instanceof Element&&e.target.closest('a[download][href^="/editions/"]'))engage('bookDownload');};
