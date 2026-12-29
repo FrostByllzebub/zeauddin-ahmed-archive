@@ -35,3 +35,11 @@ The follow-up also rejects standalone unnamed openings and incomplete comparison
 For explanatory questions, prefer direct definitions and keep a named subject, its label and the dependent explanation together when the three sentences are contiguous and pass the quotation limits. This changed two excerpts across the same 715 positive fixtures, preserving relevant matches in all 715. Five of the 17 previously flagged answers remained reproducible in offline replay. No new model responses were counted.
 
 Run `node --import ./scripts/register-typescript.mjs reports/phase10/check-selections.mjs` from the repository root to check all allowed single and paired selections across positive fixtures. This offline check verifies citation support and exact paragraph targets. It does not evaluate meaning or count toward the live sample. The release 371 audit found 4,989 supported combinations and 28 questions without an eligible selection, where search remains available. Preserve embedded newlines in quotations when comparing them with the original paragraph.
+
+## Reader and editorial regression checks
+
+The archive maintainer checks the computed size, line height and paragraph gap in
+both reading modes, including after reload. Easy reading uses larger type at each
+size. The print layout keeps its own spacing. In the authenticated editorial desk,
+the publication calendar shortcut opens the calendar and exposes its year filter.
+Run the Phase 10 browser tests against the isolated fixture with synthetic reports.

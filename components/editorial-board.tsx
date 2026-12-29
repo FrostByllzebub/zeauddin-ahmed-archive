@@ -46,7 +46,7 @@ export function Board(){
  <label>পরবর্তী ধাপ<select name="stage" key={number(r.code)}>{stages.map((s,i)=>i<=number(r.code)+1&&i!==number(r.code)&&<option value={i} key={s}>{s}</option>)}</select></label>
  <label>সিদ্ধান্তের কারণ ও প্রমাণ<input required name="reason"/></label><button>সিদ্ধান্ত যোগ করুন</button></form></fieldset>)}
  <button disabled={!rows.length} onClick={save}>তালিকা সংরক্ষণ</button><p role="status">{msg}</p></details>
- <details><summary>প্রকাশের ক্যালেন্ডার</summary><label>প্রকাশের বছর<select onChange={e=>y(e.target.value)}><option value="">সব</option>{[...new Set(calendar.map(a=>a.date.slice(0,4)))].map(v=><option key={v}>{v}</option>)}</select></label>
+ <details id="publication-calendar"><summary>প্রকাশের ক্যালেন্ডার</summary><label>প্রকাশের বছর<select onChange={e=>y(e.target.value)}><option value="">সব</option>{[...new Set(calendar.map(a=>a.date.slice(0,4)))].map(v=><option key={v}>{v}</option>)}</select></label>
  <label>প্রকাশনা বাছুন<select onChange={e=>p(e.target.value)}><option value="">সব</option>{[...new Set(calendar.map(a=>a.paper))].map(v=><option key={v}>{v}</option>)}</select></label>
  <ol className="ed-calendar">{calendar.filter(a=>a.date.startsWith(year)&&(!paper||a.paper===paper)).map((a,i)=><li key={i}>{a.date} · {a.paper} · <a href={'/articles/'+a.slug}>{a.title}</a></li>)}</ol></details></>;
 }
