@@ -28,7 +28,7 @@ export default function ReaderPreferences({controls=true,children}:{controls?:bo
  },[controls]);
  if(!controls)return null;
  // Reserve the toolbar slot while local preferences load so adjacent targets stay put.
- if(!state)return <details name="tools14" aria-busy="true"><summary>পড়ার ধরন</summary></details>;
+ if(!state)return <details name="tools14" aria-busy="true" inert><summary>পড়ার ধরন</summary></details>;
  const change=(patch:Partial<ReaderState>)=>writeReaderState({...readReaderState(),...patch});
  return <details name="tools14" className="reader-preferences"><summary>পড়ার ধরন</summary><div>{children}
  <label>অক্ষরের আকার <select value={state.size} onChange={e=>change({size:Number(e.target.value) as ReaderState['size']})}><option value="18">ছোট</option><option value="20">মাঝারি</option><option value="22">বড়</option></select></label>

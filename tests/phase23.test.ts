@@ -16,8 +16,9 @@ let total=0;
 const groups=Array.from({length:42},()=>[] as {slug:string;phrase:string;year:string;negative:boolean}[]);
 for(const [i,{slug,body,year}] of items.entries()){
  const words=body.trim().split(' ');
- for(let k=0;k<6;k++){
-  const start=Math.floor((words.length-6)*k/5);
+ for(let k=0;k<8;k++){
+  // Retain the original six samples and add two positions between them.
+  const start=Math.floor((words.length-6)*(k<6 ? k/5 : k===6 ? .1 : .9));
   const phrase=words.slice(start,start+6).join(' ');
   if(!phrase||phrase.length>118||seen.has(phrase))continue;
   seen.add(phrase);
@@ -45,8 +46,8 @@ for(const [i,group] of groups.entries()){
   }
  });
 }
-test('retrieval coverage includes 3000 distinct passages and wrong-year controls',()=>{
- assert(seen.size>=3000&&total>=seen.size+500);
+test('retrieval coverage includes 4000 distinct passages and wrong-year controls',()=>{
+ assert(seen.size>=4000&&total>=seen.size+500);
 });
 const sample={folders:{},favorites:['সমাজ'],history:[]};
 test('older reader backups preserve subject preferences without stars',()=>{

@@ -1,0 +1,23 @@
+.portable .import24 {
+  margin-block: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  padding: clamp(.75rem, 2vw, 1.25rem);
+  background: var(--paper);
+}
+.portable .import24 h3 {font-size: 1.18rem; margin: 0 0 .55rem}
+.portable .import24 label {margin-block: .8rem; font-weight: 600}
+.portable .import24 select {
+  display: block;
+  width: 100%;
+  max-width: 30rem;
+  margin-top: .4rem;
+  color: var(--ink);
+  border: 1px solid var(--muted);
+  background: var(--surface);
+  padding: .45rem;
+  font: inherit;
+  font-weight: 400;
+}
+.portable .import24 button:first-of-type {border: 2px solid var(--accent); font-weight: 700}
+.portable .export24 {margin-block: 0 .75rem}

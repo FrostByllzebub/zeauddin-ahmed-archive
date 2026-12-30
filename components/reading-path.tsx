@@ -7,15 +7,23 @@ import {shelf} from '../lib/shelf';
 import {subjects} from '../lib/topics';
 import {archiveMetadata} from '../lib/archiveMetadata';
 type Entry={quote:string;anchor:string;memo:string};
+function readNotes(key:string):Entry[]{
+ const data=JSON.parse(localStorage.getItem(key)??'[]');
+ if(!Array.isArray(data)||data.some(x=>typeof x?.quote!=='string'||typeof x.memo!=='string'||!/^#[a-z0-9-]+$/i.test(x.anchor)))throw new Error('Invalid notebook');
+ return data;
+}
 const published=archiveMetadata.filter(a=>a.publication!=='অপ্রকাশিত পাণ্ডুলিপি'&&/^\d{4}-\d\d-\d\d$/.test(a.publishedAt));
 export function Notebook({slug,quote,anchor,close,children}:{children:React.ReactNode;slug:string;quote:string;anchor:string;close:()=>void}){
  const key='zea-notes-v1:'+slug;
  const [items,set]=useState<Entry[]>([]),[targets,resolve]=useState<(string|null)[]>([]),[memo,write]=useState(''),[status,say]=useState('');
  useEffect(()=>{
-  const timer=setTimeout(()=>{try{
-   const data=JSON.parse(localStorage.getItem(key)||'[]');
-   if(Array.isArray(data))set(data.filter(x=>typeof x?.quote==='string'&&typeof x.memo==='string'&&/^#[a-z0-9-]+$/i.test(x.anchor)));
-  }catch{say('স্থানীয় নোট পাওয়া যায়নি।');}},0);return()=>clearTimeout(timer);
+  function refresh(event?:StorageEvent){
+   if(event?.key&&event.key!==key)return;
+   try{set(readNotes(key));}catch{say('স্থানীয় নোট পাওয়া যায়নি।');}
+  }
+  const timer=setTimeout(refresh,0);
+  window.addEventListener('storage',refresh);
+  return()=>{clearTimeout(timer);window.removeEventListener('storage',refresh);};
  },[key]);
  useEffect(()=>{
   const marked:HTMLElement[]=[];
@@ -29,7 +37,13 @@ export function Notebook({slug,quote,anchor,close,children}:{children:React.Reac
   return()=>{clearTimeout(timer);marked.forEach(p=>p.classList.remove('reader-mark'));}
  },[items]);
  function store(next:Entry[]){
-  try{localStorage.setItem(key,JSON.stringify(next));resolve([]);set(next);say('এই ব্রাউজারে রাখা হয়েছে।');write('');close();}
+  try{
+   const current=readNotes(key);
+   if(JSON.stringify(current)!==JSON.stringify(items)){
+    set(current);say('নোটের তালিকা বদলেছে। দেখে আবার চেষ্টা করুন।');return;
+   }
+   localStorage.setItem(key,JSON.stringify(next));resolve([]);set(next);say('এই ব্রাউজারে রাখা হয়েছে।');write('');close();
+  }
   catch{say('সংরক্ষণ করা যায়নি।');}
  }
  return <><details name="tools14" className="local-memos"><summary>আমার নোট ({items.length.toLocaleString('bn')})</summary>

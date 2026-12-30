@@ -1,5 +1,5 @@
 import {parseReaderState} from './reader-state';
-export type Position={slug:string;progress:number;readAt?:string;paragraph?:string;offset?:number};
+export type Position={slug:string;progress:number;readAt?:string;paragraph?:string;offset?:number;character?:number};
 export type Shelf={starred?:string[];history:Position[];folders:Record<string,string>;favorites:string[]};
 const key='zea-shelf-v2';
 export function parseShelf(value:string|null):Shelf{
@@ -7,7 +7,7 @@ export function parseShelf(value:string|null):Shelf{
  try{
  const s=JSON.parse(value||'{}');
  const valid=(x:unknown):x is string=>typeof x==='string'&&/^[a-z0-9-]{1,180}$/.test(x);
- const history:Position[]=Array.isArray(s.history)?s.history.filter((x:Position)=>valid(x?.slug)&&Number.isFinite(x.progress)&&x.progress>=0&&x.progress<=1).slice(0,1250).map((x:Position)=>({slug:x.slug,...(typeof x.readAt==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(x.readAt)?{readAt:x.readAt}:{}),progress:x.progress,paragraph:/^p-\d+-\d+$/.test(x.paragraph||'')?x.paragraph:undefined,offset:Number.isFinite(x.offset)?Math.max(0,Math.min(1,x.offset!)):0})):[];
+ const history:Position[]=Array.isArray(s.history)?s.history.filter((x:Position)=>valid(x?.slug)&&Number.isFinite(x.progress)&&x.progress>=0&&x.progress<=1).slice(0,1250).map((x:Position)=>({slug:x.slug,...(typeof x.readAt==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(x.readAt)?{readAt:x.readAt}:{}),progress:x.progress,...(Number.isSafeInteger(x.character)&&x.character!>=0?{character:x.character}:{}),paragraph:/^p-\d+-\d+$/.test(x.paragraph||'')?x.paragraph:undefined,offset:Number.isFinite(x.offset)?Math.max(0,Math.min(1,x.offset!)):0})):[];
  const folders=Object.fromEntries(Object.entries(s.folders||{}).filter(([k,v])=>valid(k)&&typeof v==='string'&&v.length<=40).slice(0,100));
  const favorites=Array.isArray(s.favorites)?s.favorites.filter((v:unknown)=>typeof v==='string'&&v.length<60).slice(0,12):[];
  return { ...(Array.isArray(s.starred)?{starred:[...new Set<string>(s.starred.filter(valid))].slice(0,1250)}:{}),history,folders:folders as Record<string,string>,favorites};

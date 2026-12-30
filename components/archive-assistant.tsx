@@ -6,14 +6,32 @@ import {usePathname} from 'next/navigation';
 import {definitions} from '../lib/terms15';
 import {normalizeSearchText} from '../lib/search-normalization';
 import {subjects} from '../lib/topics';
-import {assistantSuggestions,containsContact,isAssistantReply,type AssistantReply} from '../lib/assistant-policy';
+import {assistantSuggestions,containsContact,isAssistantReply,type AssistantReply,type AssistantSource} from '../lib/assistant-policy';
 
 import {useHydrated} from "../hooks/use-hydrated";
+
+function sourceExcerpt(reply:AssistantReply,s:AssistantSource){
+ if(s.quoteMode==='link')return '';
+ if(reply.mode==='ai'&&reply.answer.includes('“'+s.excerpt+'” ['+s.id+']'))return '';
+ return '“'+s.excerpt+'”';
+}
+
+function SourceCard({reply,source:s}:{reply:AssistantReply;source:AssistantSource}){
+ const url='/articles/'+s.slug;
+ const excerpt=sourceExcerpt(reply,s);
+ return <li>
+  <a href={url}><span>[{s.id}]</span> {s.title}</a>
+  <small>{s.publication} · {s.date}</small>
+  {s.quoteMode==='link'&&<small>এই অংশটি বুঝতে পুরো অনুচ্ছেদ পড়ুন।</small>}
+  {excerpt&&(reply.mode==='ai'?<details><summary>নির্বাচিত অংশ দেখুন</summary><p>{excerpt}</p></details>:<p>{excerpt}</p>)}
+  {s.anchor&&<><Evidence slug={s.slug} anchor={s.anchor}/><a href={url+'#'+s.anchor}>মূল অনুচ্ছেদ →</a></>}
+ </li>;
+}
 
 function CopyAnswer({reply}:{reply:AssistantReply}){
  const [message,set]=useState('');
  return <><button type="button" onClick={async()=>{
-  const refs=reply.sources.map(s=>'['+s.id+'] '+s.title+' · '+s.publication+' · '+s.date+'\n“'+s.excerpt+'”\nhttps://zeauddinahmed.com/articles/'+s.slug+(s.anchor?'#'+s.anchor:''));
+  const refs=reply.sources.map(s=>['['+s.id+'] '+s.title+' · '+s.publication+' · '+s.date,sourceExcerpt(reply,s),'https://zeauddinahmed.com/articles/'+s.slug+(s.anchor?'#'+s.anchor:'')].filter(Boolean).join('\n'));
   try{await navigator.clipboard.writeText([reply.answer,...refs].join('\n\n'));set('কপি হয়েছে।');}catch{set('কপি করা যায়নি। লেখাটি নির্বাচন করে কপি করুন।');}
  }}>সূত্রসহ কপি করুন</button><span role="status">{message}</span></>;
 }
@@ -102,9 +120,7 @@ export default function ArchiveAssistant(){
           {turns.map((turn,index)=><section ref={index===turns.length-1?result:undefined} className="assistant-turn" key={index} aria-label={`প্রশ্ন ${index+1}`}>
             <p className="assistant-question">{turn.question}</p>
             <div className="assistant-answer"><p className="assistant-mode">{turn.reply.reason==='glossary'?'আর্কাইভের টীকা':turn.reply.mode==='ai'?'AI নির্বাচিত উদ্ধৃতি':'আর্কাইভ অনুসন্ধান'}</p><p>{turn.reply.answer}</p>{turn.reply.reason==='glossary'&&<a href="/explore#terms">বিষয় ও পরিভাষা →</a>}{!!turn.reply.sources.length&&<><small>উদ্ধৃতি সরাসরি কলাম থেকে নেওয়া। লেখকের মতামত, অন্যের বক্তব্য ও ঘটনার বিবরণ আলাদা করে বুঝতে পুরো অনুচ্ছেদ পড়ুন।</small><CopyAnswer reply={turn.reply}/>{new Set(turn.reply.sources.map(s=>s.slug)).size>1&&<a href={"/explore?"+new URLSearchParams([...[...new Set(turn.reply.sources.map(s=>s.slug))].slice(0,3).map(slug=>["compare",slug]),["focus",turn.reply.sources[0].follow||""]])+"#compare"}>সূত্রগুলো পাশাপাশি পড়ুন</a>}</>}
-              {!!turn.reply.sources.length&&<ol className="assistant-sources" aria-label="উত্তরের সূত্র">{turn.reply.sources.map(s=><li key={s.id}>
-                <a href={'/articles/'+s.slug}><span>[{s.id}]</span> {s.title}</a><small>{s.publication} · {s.date}</small><p>“{s.excerpt}”</p>{s.anchor&&<Evidence slug={s.slug} anchor={s.anchor}/>}{s.anchor&&<a href={'/articles/'+s.slug+'#'+s.anchor}>মূল অনুচ্ছেদ →</a>}
-              </li>)}</ol>}
+              {!!turn.reply.sources.length&&<ol className="assistant-sources" aria-label="উত্তরের সূত্র">{turn.reply.sources.map(s=><SourceCard key={s.id} reply={turn.reply} source={s}/>)}</ol>}
               <div className="assistant-suggestions">
               {turn.reply.sources[0]&&<button disabled={busy} onClick={()=>void ask('এই লেখার মূল বক্তব্য',turn.reply.sources[0].slug)}>প্রথম লেখার মূল বক্তব্য</button>}
               {turn.reply.sources[0]?.follow&&<button disabled={busy} onClick={()=>void ask(turn.reply.sources[0].follow+' বিভিন্ন সময়ে তুলনা করুন')}>সময়ের সঙ্গে তুলনা</button>}

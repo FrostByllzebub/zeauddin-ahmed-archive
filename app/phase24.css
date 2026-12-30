@@ -1,0 +1,65 @@
+/* Search marks must leave the line length and the underlying article unchanged. */
+@media screen {
+  .site-shell .article-body p[id].within-match,
+  .site-shell .article-body section p[id]:target {
+    padding-inline-start:0;
+    border-inline-start:0;
+    box-shadow:none;
+  }
+  /* An unsupported pseudo-element invalidates an entire selector list. */
+  .article-body p::highlight(found24) {background-color:#ffe5a1;color:#31210c}
+  .article-body p::highlight(current24) {background-color:#8c301d;color:white;text-decoration:underline}
+  .article-body mark.found24,
+  .site-shell .within mark {
+    background-color:#ffe5a1;
+    color:#31210c;
+  }
+  .article-body mark.current24 {
+    background-color:#8c301d;
+    color:white;
+    text-decoration:underline;
+  }
+  .article-body p::target-text {background-color:#ffdf89;color:#251904}
+  .site-shell .article-body p[id]:target:not(.within-match) {
+    animation:passage-focus 5s ease-out both;
+  }
+  @keyframes passage-focus {
+    0%,50% {background-color:color-mix(in srgb,var(--accent) 18%,transparent)}
+    100% {background-color:transparent}
+  }
+  .site-shell .within input {width:100%;min-height:44px;border-radius:var(--control-radius);font-size:1rem}
+  .site-shell .within ol {list-style-type:bengali;padding-inline-start:1.9em;margin:.6em 0;overscroll-behavior:contain}
+  .site-shell .within li+li {border-top:1px solid var(--line)}
+  .site-shell .within li a {display:block;text-decoration:none;line-height:1.65;padding:.65rem .4rem}
+  .site-shell .within li a[aria-current]{background:var(--paper);box-shadow:inset 3px 0 var(--accent)}
+  .site-shell .within li a:is(:hover,:focus-visible){text-decoration:underline}
+  .jump15.strip15 {padding:.32rem;gap:.35rem;line-height:1.45;max-height:min(40dvh,8rem);font-size:1rem}
+  .jump15.strip15 :is(button,select,a){min-height:44px;padding:.4rem .65rem}
+  .jump15.strip15 select{border-radius:8px;background:var(--surface);border:1px solid var(--muted);color:var(--ink);font:inherit}
+  .jump15.strip15 a{display:inline-flex;align-items:center;color:var(--accent)}
+  .jump15.strip15 button:last-child{min-width:44px;font:1.5rem/1 sans-serif}
+  .jump15.strip15 span[role="status"] {color:var(--ink);min-width:3.1em;text-align:center;font-variant-numeric:tabular-nums}
+  .site-shell .part24 {color:var(--accent);font-weight:600}
+  .site-shell .series-line [aria-current=page]{background:var(--ink);color:var(--surface);border-color:var(--ink);font-weight:600}
+  .site-shell .series-step a {display:inline-flex;align-items:center;min-height:44px;padding:.55rem .75rem;border-radius:var(--control-radius)}
+  .site-shell .article-page :is(.publication22,.source-editions,.article-body blockquote,.article-body aside) {line-height:1.8;overflow-wrap:anywhere}
+  .site-shell .article-page .publication22 summary{display:list-item;min-height:44px;padding:.45rem 0;font-weight:600}
+  .site-shell .article-page .publication22 dd{margin-inline-start:0}
+  .site-shell .article-page .publication22 dl>div+div{border-block-start:1px solid var(--line);padding-block-start:.6rem;margin-block-start:.6rem}
+  /* Allow room for the mobile tab bar and assistant even before they mount. */
+  @media (max-width:56rem){
+    .guide-list-header :is(input[type="search"],button) {
+      scroll-margin-block:4rem calc(8rem + env(safe-area-inset-bottom));
+    }
+  }
+  @media (max-width:34rem){
+    .jump15.strip15{gap:.25rem;font-size:.93rem}
+    .jump15.strip15 :is(button,select,a){padding-inline:.4rem}
+    .jump15.strip15 select{order:4}
+    .jump15.strip15 a{order:5}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .site-shell .article-body p[id]:target:not(.within-match){animation-timing-function:steps(1,end)}
+  }
+}
+@media print{.article-body p.within-match{padding:0;border:0}.article-body mark{background:none;color:inherit}}

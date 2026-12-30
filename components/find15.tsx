@@ -4,6 +4,7 @@ import {archiveMetadata} from '../lib/archiveMetadata';
 import {topicNames} from '../lib/topics';
 import {normalizeSearchText as norm} from '../lib/search-normalization';
 import {nearWord} from '../lib/passage15';
+import {hasQuotedTerms} from '../lib/passage-matches';
 import {translate} from '../lib/discovery';
 import {hints} from '../lib/lookup-eight';
 const people=['শেখ হাসিনা','মুহাম্মদ ইউনূস','ডোনাল্ড ট্রাম্প','বঙ্গবন্ধু','বেগম রোকেয়া','খালেদা জিয়া'];
@@ -11,9 +12,10 @@ const titles=archiveMetadata.filter(a=>a.publication!=='অপ্রকাশি
 const words=[...new Set([...topicNames,'বাংলাদেশ ব্যাংক','বিশ্বব্যাংক','জাতিসংঘ','আন্তর্জাতিক মুদ্রা তহবিল','শেখ হাসিনা','মুহাম্মদ ইউনূস','ডোনাল্ড ট্রাম্প',...archiveMetadata.flatMap(a=>a.title.split(/\s+/).map(w=>w.replace(/[^\u0980-\u09ff]/g,'')).filter(w=>w.length>=4))])].map(w=>[w,norm(w)]);
 const key='zea-recent-searches';
 function recent():string[]{try{const a=JSON.parse(sessionStorage.getItem(key)||'[]');return Array.isArray(a)?a.filter(x=>typeof x==='string'&&x.length<=120).slice(0,5):[];}catch{return [];}}
-export function keepSearch(q:string,ids:string[]=[]){
+export function keepSearch(q:string,jump?:{ids:string[];lookup:string;path:string}){
  try{
-  sessionStorage.setItem('zea-jump',JSON.stringify(ids));
+  if(jump)sessionStorage.setItem('zea-jump',JSON.stringify({...jump,query:q,quoted:hasQuotedTerms(q),at:Date.now()}));
+  else sessionStorage.removeItem('zea-jump');
   if(q.trim()&&q.length<=120)sessionStorage.setItem(key,JSON.stringify([q,...recent().filter(x=>x!==q)].slice(0,5)));
  }catch{}
 }

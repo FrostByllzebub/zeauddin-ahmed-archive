@@ -5,6 +5,7 @@ import {useHydrated} from '../hooks/use-hydrated';
 import { useSavedArticle } from "../hooks/use-saved-article";
 import {remember,shelf} from '../lib/shelf';
 import {engage} from '../lib/engage';
+import {visibleCharacter,followReadingPosition} from './reading-position';
 import {archiveReturn} from './archive-view';
 import ReaderPreferences from "./reader-preferences";
 import { useEffect, useState } from "react";
@@ -32,23 +33,34 @@ export default function ArticleReadingTools({ title,modes,sharing,more }: Articl
     const prior=shelf().history.find(x=>x.slug===slug);
     let auto=false;
     try{auto=!location.hash&&localStorage.getItem('zea-auto')==='on'&&!!prior&&prior.progress>.04&&prior.progress<.96;}catch{}
-    let cancelled=false,interacted=false;
-    const interrupt=()=>{interacted=true;};
-    const events=['wheel','touchstart','pointerdown','keydown'];
-    for(const name of events)window.addEventListener(name,interrupt,{passive:true,once:true});
-    if((auto||window.location.hash==='#continue-reading') && body){
-      const resume=prior?.progress??(initial.last?.slug===slug?initial.last.progress:0);
-      void document.fonts.ready.then(()=>requestAnimationFrame(()=>{
-        if(cancelled||interacted)return;
-        const p=prior?.paragraph?document.getElementById(prior.paragraph):null;
-        if(prior?.paragraph&&(!p||!p.matches('.article-body section p[id]'))){
-          const warning=document.getElementById('reading-position-warning');
-          if(warning){warning.hidden=false;warning.focus();}
-          return;
-        }
-        window.scrollTo({top:p?window.scrollY+p.getBoundingClientRect().top+(prior?.offset||0)*p.offsetHeight:window.scrollY+body.getBoundingClientRect().top+resume*Math.max(0,body.offsetHeight-window.innerHeight)});
-      }));
+    const resume=prior?.progress??(initial.last?.slug===slug?initial.last.progress:0);
+    const restoring=body&&(auto||location.hash==='#continue-reading')
+      ?followReadingPosition(body,prior,resume):null;
+    // A library import or erasure in another tab supersedes this view. Also
+    // compare immediately before flushing, in case 'storage' is still queued.
+    const position=()=>{
+      const entry=shelf().history.find(x=>x.slug===slug);
+      if(entry)return JSON.stringify(entry);
+      const last=readReaderState().last;
+      return last?.slug===slug?String(last.progress):undefined;
+    };
+    let expected=position(),stale=false;
+    const intent=['wheel','touchstart','pointerdown','keydown'];
+    function detach(){for(const name of intent)window.removeEventListener(name,restart,true);}
+    function restart(event:Event){
+      if(!event.isTrusted)return;
+      expected=position();
+      stale=false;
+      detach();
     }
+    function checkPosition(event?:StorageEvent){
+      if(event?.key&&event.key!=='zea-shelf-v2'&&event.key!=='zea-reader-v1')return;
+      if(stale||position()===expected)return;
+      stale=true;
+      restoring?.stop();
+      for(const name of intent)window.addEventListener(name,restart,{capture:true,passive:true});
+    }
+    window.addEventListener('storage',checkPosition);
     const toolbar=document.querySelector<HTMLElement>('.toolbar14');
     const minimize=()=>{
       if(!toolbar||toolbar.matches(':focus-within')||toolbar.getBoundingClientRect().bottom>=0)return;
@@ -64,11 +76,14 @@ export default function ArticleReadingTools({ title,modes,sharing,more }: Articl
       setProgress(Math.round(fraction*100));
       setShowTop(window.scrollY > 520);
       if(rect.top<0)minimize();
-      if ((rect.top<=0||fraction===1) && (flush||Date.now()-previous > 600||body.getBoundingClientRect().bottom<=window.innerHeight&&!completed)) {
+      if (!restoring?.active && (rect.top<=0||fraction===1) && (flush||Date.now()-previous > 600||body.getBoundingClientRect().bottom<=window.innerHeight&&!completed)) {
+        checkPosition();
+        if(stale)return;
         previous=Date.now();
         const p=Array.from(body.querySelectorAll('p[id]')).find(x=>x.getBoundingClientRect().bottom>0);
-        remember({slug,progress:fraction,paragraph:p?.id,offset:p?Math.max(0,-p.getBoundingClientRect().top/Math.max(1,p.getBoundingClientRect().height)):0});
+        remember({slug,progress:fraction,paragraph:p?.id,character:p?visibleCharacter(p):undefined,offset:p?Math.max(0,-p.getBoundingClientRect().top/Math.max(1,p.getBoundingClientRect().height)):0});
         writeReaderState({...readReaderState(),last:{slug,title,progress:fraction}});
+        expected=position();
         if(fraction>=.98&&!completed){completed=true;engage('finish',slug);}
       }
     };
@@ -80,8 +95,9 @@ export default function ArticleReadingTools({ title,modes,sharing,more }: Articl
     window.addEventListener("scroll", schedule, { passive: true });
     window.addEventListener("resize", schedule);
     return () => {
-      cancelled=true;
-      for(const name of events)window.removeEventListener(name,interrupt);
+      restoring?.stop();
+      detach();
+      window.removeEventListener('storage',checkPosition);
       window.removeEventListener("scroll", schedule);
       window.removeEventListener("resize", schedule);
       window.removeEventListener('pagehide',flush);

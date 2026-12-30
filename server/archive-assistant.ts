@@ -1,4 +1,5 @@
 import {evidenceSpans} from './evidence-spans';
+import {articleSpans,contextualPassage} from './evidence-context';
 import {readingGuide} from './guide17';
 import {exactPublicationDate} from '../lib/publication-dates';
 import {translate} from '../lib/discovery';
@@ -76,7 +77,12 @@ export function retrieveSources(question:string):{query:string;sources:Assistant
     if(hit)return {query,sources:scopedEvidence(hit.slug).slice(0,1)};
   }
   const chosen=range?selectYears(ranked,articles,range):mode==='first'?ranked.filter(r=>exactPublicationDate(articles[r.id])).sort((a,b)=>articles[a.id].publishedAt.localeCompare(articles[b.id].publishedAt)).slice(0,1):ranked.slice(0,mode==='reading'?5:3);
-  return {query,sources:chosen.map(({id,excerpt},i)=>cited(articles[id],excerpt,i+1))};
+  return {query,sources:chosen.map(({id,excerpt},i)=>{
+   const a=articles[id];
+   if(range||mode||crisis||phrase)return cited(a,excerpt,i+1);
+   const selection=contextualPassage(articleSpans(a.body),excerpt,query,question);
+   return {...cited(a,selection.excerpt,i+1),quoteMode:selection.quoteMode};
+  })};
 }
 export function aiConfigured(env:AssistantEnv){return env.ASSISTANT_AI_ENABLED==='1'&&env.ASSISTANT_AI_FREE_CONFIRMED==='1'&&/^[a-f0-9]{32}$/.test(env.CLOUDFLARE_AI_ACCOUNT_ID??'')&&!!env.CLOUDFLARE_AI_TOKEN&&!!env.MEMORY_PRIVACY_KEY;}
 async function clientAllowed(request:Request,env:AssistantEnv,now:number){

@@ -12,7 +12,17 @@ import series from '../lib/series.json' with {type:'json'};
 
 const file='server/quality17.json',rows=[],seen=new Map(),pairs=[],images=new Map();
 const slugs=new Set(articles.map(a=>a.slug));
-const check=(slug,kind,other='',paragraph=0)=>rows.push({slug,kind,other,paragraph});
+const records=new Map(articles.map(a=>[a.slug,a]));
+// Keep decisions local to the actual flagged content, independent of release numbers.
+const check=(slug,kind,other='',paragraph=0,evidence)=>{
+ const a=records.get(slug),b=records.get(other);
+ const relevant=evidence??(paragraph?[a.title,a.body.flatMap(s=>s.paragraphs)[paragraph-1]]
+  :kind==='metadata'?[a.publication,a.publishedAt,a.publishedDateLabel]
+  :kind==='series'?[a.title,b?.title,series.find(group=>group.includes(slug))]
+  :[a.title,a.body,b?.title,b?.body]);
+ const revision=createHash('sha256').update(JSON.stringify(relevant)).digest('hex');
+ rows.push({slug,kind,other,paragraph,revision});
+};
 for(const a of articles){
  const {slug}=a;
  const ps=a.body.flatMap(s=>s.paragraphs);
@@ -31,12 +41,15 @@ for(const a of articles){
  if(!images.has(src))images.set(src,await sharp('public'+src).metadata().catch(()=>null));
  const image=images.get(src);
  const approval=reviewed[slug];
- const framed=approval?.src===src&&image&&approval.sha256===createHash('sha256').update(fs.readFileSync('public'+src)).digest('hex');
- if(!image||!size||image.width!==size.width||image.height!==size.height||(!framed&&Math.abs(image.width/image.height-1.5)>.05))check(slug,'image');
+ const dimensionError=!image||!size||image.width!==size.width||image.height!==size.height;
+ if(dimensionError||Math.abs(image.width/image.height-1.5)>.05){
+  const imageHash=image?createHash('sha256').update(fs.readFileSync('public'+src)).digest('hex'):null;
+  if(dimensionError||approval?.src!==src||approval.sha256!==imageHash)check(slug,'image','',0,[src,size,imageHash]);
+ }
  if(!a.publication.trim()||!a.publishedDateLabel.trim()||a.publication!==a.publication.trim()||/^\d{4}-\d\d-\d\d$/.test(a.publishedAt)&&new Date(a.publishedAt+'T00:00:00Z').toJSON()?.slice(0,10)!==a.publishedAt)check(slug,'metadata');
  const links=relatedArticles(slug);
- if(links.length!==3||new Set(links.map(l=>l.slug)).size!==3||links.some(l=>!slugs.has(l.slug)||l.slug===slug))check(slug,'links');
- for(const b of links)if(!sharedTerms(slug,b.slug).length&&!subjects[slug]?.keywords.some(k=>subjects[b.slug]?.keywords.includes(k)))check(slug,'weak',b.slug);
+ if(links.length!==3||new Set(links.map(l=>l.slug)).size!==3||links.some(l=>!slugs.has(l.slug)||l.slug===slug))check(slug,'links','',0,links.map(l=>l.slug));
+ for(const b of links)if(!sharedTerms(slug,b.slug).length&&!subjects[slug]?.keywords.some(k=>subjects[b.slug]?.keywords.includes(k)))check(slug,'weak',b.slug,0,[a.title,a.body,b.title,records.get(b.slug)?.body,subjects[slug],subjects[b.slug]]);
  if(/\([০-৯]{1,2}\)$/.test(a.title)&&!series.some(g=>g.includes(slug)))check(slug,'series');
 }
 for(const group of series)for(const [i,slug] of group.entries()){

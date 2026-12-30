@@ -67,11 +67,14 @@ export function useArchiveView(ready:boolean,loaded:boolean,rows:number,count:nu
  }
  return {order,sort,illustrated,toggle,seen,covers,failed,remember};
 }
-export function archiveReturn(){
+export function archiveDestination():string|undefined{
  try{
   const item=JSON.parse(sessionStorage.getItem(position)||'null');
-  if(item?.article===location.pathname&&Date.now()-item.at<3600000&&/^\/archive(?:\?|$)/.test(item.url)){
-   document.querySelectorAll<HTMLAnchorElement>('a[data-return]').forEach(a=>a.href=item.url);
-  }
- }catch{}
+  if(item?.article===location.pathname&&Date.now()-item.at<3600000&&typeof item.url==='string'&&/^\/archive(?:\?|$)/.test(item.url))return item.url;
+ }catch{/* Storage is optional. */}
+}
+export function archiveReturn(){
+ const url=archiveDestination();
+ if(!url)return;
+ document.querySelectorAll<HTMLAnchorElement>('a[data-return]').forEach(a=>{a.href=url;});
 }

@@ -1,7 +1,10 @@
 import {test,expect,noOverflow} from './fixtures';
 test('collections, statistics and personal library work at reading widths',async({page})=>{
  await page.goto('/explore');await expect(page.locator('.room-card')).toHaveCount(10);await noOverflow(page);
- await page.locator('.sub21 a[href="#collections"]').click();await page.locator('.room-card').first().click();await expect(page.locator('.collection-intro')).toBeVisible();
+ await expect(page.locator('.quick-nav')).toBeAttached();
+ await page.locator('.sub21 a[href="#collections"]').click();
+ await expect(page.locator('.sub21 a[href="#collections"]')).toHaveAttribute('aria-current','location');
+ await page.locator('.room-card').first().click();await expect(page.locator('.collection-intro')).toBeVisible();
  await page.locator('.reading-list a').first().click();
  await page.getByRole('button',{name:'সংরক্ষণ করুন',exact:true}).click();
  await expect(page.getByRole('button',{name:'সংরক্ষিত',exact:true})).toHaveAttribute('aria-pressed','true');

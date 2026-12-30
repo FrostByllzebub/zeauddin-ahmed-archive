@@ -1,6 +1,6 @@
 import {test,expect,article,noOverflow} from './fixtures';
 test('reader preferences and bookmarks persist across reloads and archive filtering',async({page})=>{
- await page.goto(article);await page.getByText('পড়ার ধরন',{exact:true}).click();
+ await page.goto(article);await page.locator('.reader-preferences > summary').click();
  await page.getByLabel('অক্ষরের আকার').selectOption('22');await page.getByRole('button',{name:'রাতের রং'}).click();
  await expect(page.locator('html')).toHaveAttribute('data-reader-theme','night');
  await page.getByRole('button',{name:'সংরক্ষণ করুন',exact:true}).click();await expect(page.getByRole('button',{name:'সংরক্ষিত',exact:true})).toHaveAttribute('aria-pressed','true');
@@ -17,6 +17,9 @@ test('skip link, reading progress, continue reading and back-to-top support keyb
  // focus visibility and Enter activation. Chromium/Firefox cover native Tab.
  if(browserName==='webkit')await skip.focus();else await page.keyboard.press('Tab');
  await expect(skip).toBeFocused();await expect(skip).toBeInViewport();await page.keyboard.press('Enter');await expect(page.locator('#main-content')).toBeFocused();
+ // Let the native skip navigation land before starting a separate reading gesture.
+ await expect(page.locator('.reader-preferences')).toBeAttached();
+ await expect(page.locator('#main-content')).toBeInViewport();
  await page.locator('.article-body p').nth(4).scrollIntoViewIfNeeded();
  await expect.poll(()=>page.evaluate(()=>JSON.parse(localStorage.getItem('zea-reader-v1')||'{}').last?.progress||0)).toBeGreaterThan(.02);
  await expect(page.getByRole('button',{name:'পাতার ওপরে ফিরে যান'})).toBeVisible();await page.getByRole('button',{name:'পাতার ওপরে ফিরে যান'}).click();await expect(page.locator('#main-content')).toBeFocused();

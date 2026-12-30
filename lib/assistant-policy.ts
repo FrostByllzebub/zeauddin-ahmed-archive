@@ -3,7 +3,7 @@ import {assistantQuery} from './assistant-query';
 import {searchTokens} from './search-normalization';
 export const assistantLimits = Object.freeze({question:240,bodyBytes:1536,inputBytes:12000,outputTokens:384,dailyAI:50,hourlyClient:5,dailyClient:20,timeoutMs:20000});
 export const assistantModel='@cf/google/gemma-4-26b-a4b-it';
-export type AssistantSource={anchor?:string;follow?:string;id:number;slug:string;title:string;publication:string;date:string;excerpt:string};
+export type AssistantSource={anchor?:string;follow?:string;id:number;slug:string;title:string;publication:string;date:string;excerpt:string;quoteMode?:'together'|'link'};
 export type AssistantReply={mode:'ai'|'search';answer:string;sources:AssistantSource[];searchUrl:string;reason?:string};
 export const assistantSuggestions=['ব্যাংকিং নিয়ে লেখা খুঁজুন','মূল্যস্ফীতি নিয়ে কী লিখেছেন?','মুক্তিযুদ্ধ নিয়ে লেখা খুঁজুন'];
 export function isAssistantReply(value:unknown):value is AssistantReply{
@@ -20,9 +20,11 @@ export function linkedExplanation(text:string,sentences=passageSentences(text)){
  return !!subject&&sentences[0].includes(subject)
   &&['তার ','তাঁর '].some(prefix=>sentences[2].startsWith(prefix+subject+' অনুয'));
 }
-export function evidenceOptions(source:Pick<AssistantSource,'excerpt'>){
+export function evidenceOptions(source:Pick<AssistantSource,'excerpt'|'quoteMode'>){
+ if(source.quoteMode==='link')return [];
+ if(source.quoteMode==='together'&&(source.excerpt.length>600||source.excerpt.length<15||/[<>]|https?:|www\.|\]\(|\n\n|[?!]/iu.test(source.excerpt)))return [];
  const sentences=passageSentences(source.excerpt);
- return (linkedExplanation(source.excerpt,sentences)?[source.excerpt]:sentences).filter(text=>!containsContact(text)
+ return (source.quoteMode==='together'||linkedExplanation(source.excerpt,sentences)?[source.excerpt]:sentences).filter(text=>!containsContact(text)
   && !/(?:এই|সেই|ওই) (?:মুক্তিযোদ্ধা|ব্যক্তি|নারী|পুরুষ|লেখক|নেতা)(?:[টিরকে]+)?(?:\s|[।,]|$)/u.test(text)
   && !/^(?:এ কারণে|সেই কারণে|তাই বলে|এতে করে|এমনটা|এ কথার|ওই ঘটনার|এঁরা|তাঁরাও)\s/u.test(text)
   && !/^(?:তিনি|তাঁরা|এছাড়া|এছাড়া)\s|অবস্থানও একই/u.test(text)

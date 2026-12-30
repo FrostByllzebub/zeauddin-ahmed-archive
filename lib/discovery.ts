@@ -21,7 +21,7 @@ export function translate(q:string){
 const archiveWords=new Map([['দূর্নীতি','দুর্নীতি'],['ব্যাঙ্কের','ব্যাংকের'],['মুল্যস্ফীতি','মূল্যস্ফীতি']].map(([a,b])=>[a.normalize(),b]));
 export function parseLookup(query:string){
  const exclude:string[]=[],phrases:string[]=[];
- const raw=query.replace(/(^|\s)-(?:"([^"]+)"|([^\s]+))/g,(_,prefix,p,w)=>{exclude.push(normalizeSearchText(p||w));return prefix;})
+ const raw=query.replace(/(^|\s)-(?:["“]([^"”]+)["”]|([^\s]+))/g,(_,prefix,p,w)=>{exclude.push(normalizeSearchText(p||w));return prefix;})
  .replace(/["“]([^"”]+)["”]/g,(_,q)=>{phrases.push(normalizeSearchText(q));return ' '+q+' ';});
  return {text:phrases.length?raw.trim():translate(raw.split(/(\s+)/u).map(w=>archiveWords.get(w.normalize())??w).join('')),exclude:exclude.filter(Boolean),phrases:phrases.filter(Boolean)};
 }

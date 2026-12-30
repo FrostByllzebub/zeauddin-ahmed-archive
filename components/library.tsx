@@ -37,7 +37,7 @@ export default function Library(){
   }
  },[hash]);
  const unfinished=data.history.filter(h=>h.progress<.98);
- const positions=new Map(unfinished.map(h=>[h.slug,h.paragraph]));
+ const positions=new Map(unfinished.map(h=>[h.slug,h.character!=null||h.offset||!h.paragraph?'continue-reading':h.paragraph]));
  const later=saved.filter(s=>!data.history.some(h=>h.slug===s&&h.progress>=.98));
  const view=['recent','later','finished','bookmarks','starred'].includes(hash)?hash:unfinished.length?'recent':later.length?'later':data.history.length?'finished':'bookmarks';
  const [localFilter,setFilter]=useState({view:'',text:''});
@@ -77,7 +77,7 @@ export default function Library(){
  {(view==='finished'?!data.history.some(h=>h.progress>=.98):!unfinished.length)?<p>এই তালিকায় এখনও কোনো লেখা নেই।</p>:<button onClick={()=>{if(confirm('পাঠের সমস্ত ইতিহাস মুছবেন?'))commit({...data,history:[]},saved,true);}}>পুরো ইতিহাস মুছুন</button>}
  <div>
  {visibleHistory.map((h,i,all)=><div key={h.slug}>{(!i||h.readAt!==all[i-1].readAt)&&<h3>{h.readAt?new Date(h.readAt).toLocaleDateString("bn",{dateStyle:"long",timeZone:"UTC"}):"আগের পাঠ · তারিখ নেই"}</h3>}<div className="shelf-row" key={h.slug}>
- <a href={'/articles/'+h.slug+(view==='finished'?'':h.paragraph?'#'+h.paragraph:'#continue-reading')}>{titles.get(h.slug)}</a><span>{Math.round(h.progress*100).toLocaleString('bn')}%</span>
+ <a href={'/articles/'+h.slug+(view==='finished'?'':'#'+positions.get(h.slug))}>{titles.get(h.slug)}</a><span>{Math.round(h.progress*100).toLocaleString('bn')}%</span>
  {star(h.slug)}<button onClick={()=>commit({...data,history:data.history.filter(x=>x.slug!==h.slug)},saved,true)}>ইতিহাস থেকে সরান</button></div></div>)}</div></section>
  </div>
  <div hidden={!!hash&&!settings}>

@@ -1,5 +1,5 @@
 export type Row={slug:string;paragraph:number;context:string;before:string;proposal:string;reason:string;id:string};
-export type Decision={id:string;action:'accept'|'reject'|'custom'|'later'|'undo';after:string;at:string};
+export type Decision={id:string;action:'accept'|'reject'|'custom'|'later'|'undo';after:string;at:string;reason?:string};
 export function reviewPacket(raw:string,known:Set<string>){
  if(raw.length>4000000)throw Error();
  const data=JSON.parse(raw);
@@ -22,6 +22,8 @@ export function reviewPacket(raw:string,known:Set<string>){
   const row=rows.find(r=>r.id===e.id);
   if(!row||!['accept','reject','custom','later','undo'].includes(e.action)||typeof e.after!=='string'||e.after.length>8192||typeof e.at!=='string'||new Date(e.at).toISOString()!==e.at)throw Error();
   if(e.action==='custom'?!e.after.trim():e.after!==(e.action==='accept'?row.proposal:row.before))throw Error();
+  // Earlier exports contain no reason. Preserve the original record when importing them.
+  if(e.reason!==undefined&&(typeof e.reason!=='string'||!e.reason.trim()||e.reason.length>500))throw Error();
   entries.push(e);
  }
  return {rows,entries};

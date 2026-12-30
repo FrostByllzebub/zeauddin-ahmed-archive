@@ -99,7 +99,7 @@ function SeriesNav({slug}:{slug:string}) {
   const parts=series.find(group=>group.includes(slug));
   if(!parts) return null;
   return <nav className="series-line" aria-label="ধারাবাহিক লেখা">
-    <strong>ধারাবাহিক লেখা</strong><SeriesProgress parts={parts} />
+    <strong>ধারাবাহিক লেখা</strong><span className="part24">এখন পড়ছেন {(parts.indexOf(slug)+1).toLocaleString("bn")} / {parts.length.toLocaleString("bn")}</span><SeriesProgress parts={parts} />
     {parts.map((part,i)=><Link key={part} href={'/articles/'+part} aria-current={part===slug?'page':undefined}>
       পর্ব {(i+1).toLocaleString('bn-BD')}
     </Link>)}
