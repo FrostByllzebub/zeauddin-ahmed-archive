@@ -86,3 +86,46 @@ color fix all 108 checks in the final targeted run passed. Using the latest
 result per browser and case gives 1,450 passes and two intentional skips.
 QR downloads are exercised on both Chromium profiles only. A clean full
 GitHub run for the exact commit is still required before release.
+
+## Follow-up checks · 1 January 2027
+
+An older tab now waits for a reading gesture and actual movement before
+writing a new position after a history import or erasure. Merged positions
+use the newest known reading day first. The backup reminder tracks local
+changes, including removal of the last saved item.
+
+The archive uses the same corrected Banglish lookup for results, excerpts
+and paragraph jumps. Quoted searches check overlapping candidate starts.
+The editorial desk checks the selected text and measures the review file in
+UTF-8 bytes so a Bengali correction reason cannot make it too large to reopen.
+Release source checks normalize line endings in the web manifest and the
+two bibliography formats across Windows and Linux.
+
+The build passed 665 unit tests and the search evaluation passed 1,024 cases.
+The offline selection check inspected 715 questions and found no unsupported
+citations among 1,556 single and 3,272 paired choices. For 28 questions
+the assistant had no safe quote and could offer article links instead.
+
+Offline replay of 97 independently reviewed responses retained all 70
+accepted selections and blocked all 27 previously flagged combinations
+from being reused unchanged. This test checks eligibility only. New answers
+still need independent review under the existing Phase 10 schedule.
+
+[GitHub validation on the first candidate](https://github.com/FrostByllzebub/zeauddin-ahmed-archive/actions/runs/53217337821)
+stopped at the dependency advisory check. The website maintainer owns the
+patch review and must obtain a passing run for the release commit before
+promotion. Private staging baseline 62 passed all 13 checks.
+
+## Browser follow-up · 2 January 2027
+
+Two full local runs each passed 1,453 cases with two planned QR skips and
+one mobile WebKit timeout. The first timeout affected the homepage section
+link. The second affected the library settings tab at 320 pixels. The tests
+now wait for the reader controls and fonts, verify the intended fragment or
+active tab and check that the destination is usable. All 84 repeated checks
+of these journeys and narrow-screen search passed across four profiles.
+No retries or longer timeouts were added to the release suite.
+
+Production 374 passed 25 read-only checks. This describes the baseline.
+The dependency gate, full clean GitHub run, staged candidate, rollback
+rehearsal and production promotion remain separate release requirements.

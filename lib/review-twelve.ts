@@ -1,7 +1,9 @@
 export type Row={slug:string;paragraph:number;context:string;before:string;proposal:string;reason:string;id:string};
 export type Decision={id:string;action:'accept'|'reject'|'custom'|'later'|'undo';after:string;at:string;reason?:string};
+export const reviewByteLimit=4_000_000;
 export function reviewPacket(raw:string,known:Set<string>){
- if(raw.length>4000000)throw Error();
+ // Match the UTF-8 bytes of the downloaded file, including Bengali reasons.
+ if(raw.length>reviewByteLimit||new Blob([raw]).size>reviewByteLimit)throw new RangeError('Review file too large');
  const data=JSON.parse(raw);
  const rows:Row[]=[];
  const entries:Decision[]=[];

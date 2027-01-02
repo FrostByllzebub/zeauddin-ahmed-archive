@@ -56,6 +56,25 @@ test('identical reading positions keep the more recent day',()=>{
  const p=mergeLibrary({[shelf]:h('2026-01-01')},{[shelf]:h('2026-02-01')},known);
  assert.deepEqual(p.conflicts,[]);assert.equal(parseShelf(p.after[shelf]).history[0].readAt,'2026-02-01');
 });
+test('newer imported reading comes first and supplies the resume link',()=>{
+ const earlier={slug:'a',progress:.3,readAt:'2026-01-01'},later={slug:'b',progress:.7,readAt:'2026-10-31'};
+ const before={[reader]:state([],{last:{...earlier,title:'আগে'}}),[shelf]:rack({history:[earlier]})};
+ const file={[shelf]:rack({history:[later]})};
+ const p=mergeLibrary(before,file,known,new Set(),new Map([['b','পরে']]));
+ assert.deepEqual(parseShelf(p.after[shelf]).history.map(h=>h.slug),['b','a']);
+ assert.deepEqual(parseReaderState(p.after[reader]).last,{slug:'b',title:'পরে',progress:.7});
+});
+test('same-day positions keep their order and undated history stays undated at the end',()=>{
+ const first={slug:'a',progress:.3,readAt:'2026-10-31'},second={...first,slug:'b'};
+ const legacy={slug:'c',progress:.4};
+ const before={[shelf]:rack({history:[legacy,first]}),[reader]:state([],{last:{...first,title:'প্রথম'}})};
+ const file={[shelf]:rack({history:[second]}),[reader]:state([],{last:{...second,title:'দ্বিতীয়'}})};
+ const p=mergeLibrary(before,file,known);
+ const history=parseShelf(p.after[shelf]).history;
+ assert.deepEqual(history.map(h=>h.slug),['a','b','c']);
+ assert.equal(history[2].readAt,undefined);
+ assert.equal(parseReaderState(p.after[reader]).last?.slug,'a');
+});
 test('offline copies with different contents stay separate until the reader chooses',()=>{
  const offline=(v:string)=>JSON.stringify({title:'নাম',citation:'লেখক',body:[v]});
  const before={[copy]:offline('ক')},file={[copy]:offline('খ')};

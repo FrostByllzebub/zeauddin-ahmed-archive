@@ -37,7 +37,7 @@ function read(data:Snapshot){
  return {reader,shelf};
 }
 
-export function mergeLibrary(before:Snapshot,file:Snapshot,known:Set<string>,useFile:ReadonlySet<string>=new Set()){
+export function mergeLibrary(before:Snapshot,file:Snapshot,known:Set<string>,useFile:ReadonlySet<string>=new Set(),titles?:ReadonlyMap<string,string>){
  validate(before,known);validate(file,known);
  const current=read(before), imported=read(file);
  const conflicts:Conflict[]=[],after={...file,...before};
@@ -83,14 +83,17 @@ export function mergeLibrary(before:Snapshot,file:Snapshot,known:Set<string>,use
    positions.set(slug,h);
   }
  }
- const history=[...positions.values()];
+ // The stored Dhaka dates are ISO days. Stable sorting keeps local order on
+ // ties and groups legacy positions with no date at the end.
+ const history=[...positions.values()].sort((a,b)=>(b.readAt??'').localeCompare(a.readAt??''));
  if(file[shelfKey]||imported.reader.last&&(before[shelfKey]||history.length>1)){
   after[shelfKey]=JSON.stringify({history,folders,favorites,...(starred.length?{starred}:{})});
  }
- if(file[READER_KEY]||before[READER_KEY]&&file[shelfKey]){
+ const latest=history[0];
+ const title=latest&&(titles?.get(latest.slug)??[current.reader.last,imported.reader.last].find(last=>last?.slug===latest.slug)?.title);
+ if(file[READER_KEY]||file[shelfKey]&&(before[READER_KEY]||title!==undefined)){
   const reader={...current.reader,saved};
-  const prior=current.reader.last||imported.reader.last;
-  if(prior)reader.last={...prior,progress:positions.get(prior.slug)!.progress};
+  if(latest&&title!==undefined)reader.last={slug:latest.slug,title,progress:latest.progress};
   after[READER_KEY]=JSON.stringify(reader);
  }
 

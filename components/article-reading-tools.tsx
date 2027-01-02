@@ -45,20 +45,24 @@ export default function ArticleReadingTools({ title,modes,sharing,more }: Articl
       return last?.slug===slug?String(last.progress):undefined;
     };
     let expected=position(),stale=false;
-    const intent=['wheel','touchstart','pointerdown','keydown'];
-    function detach(){for(const name of intent)window.removeEventListener(name,restart,true);}
-    function restart(event:Event){
+    let pendingScroll:number|undefined;
+    const intent=['wheel','touchmove','keydown','pointerdown'];
+    function detach(){for(const name of intent)window.removeEventListener(name,readingIntent,true);}
+    function readingIntent(event:Event){
       if(!event.isTrusted)return;
-      expected=position();
-      stale=false;
-      detach();
+      if(event instanceof KeyboardEvent&&!['ArrowUp','ArrowDown','PageUp','PageDown','Home','End',' '].includes(event.key))return;
+      if(event instanceof PointerEvent&&event.clientX<document.documentElement.clientWidth)return;
+      pendingScroll??=window.scrollY;
     }
     function checkPosition(event?:StorageEvent){
       if(event?.key&&event.key!=='zea-shelf-v2'&&event.key!=='zea-reader-v1')return;
-      if(stale||position()===expected)return;
+      const current=position();
+      if(current===expected)return;
+      expected=current;
+      pendingScroll=undefined;
       stale=true;
       restoring?.stop();
-      for(const name of intent)window.addEventListener(name,restart,{capture:true,passive:true});
+      for(const name of intent)window.addEventListener(name,readingIntent,{capture:true,passive:true});
     }
     window.addEventListener('storage',checkPosition);
     const toolbar=document.querySelector<HTMLElement>('.toolbar14');
@@ -89,16 +93,24 @@ export default function ArticleReadingTools({ title,modes,sharing,more }: Articl
     };
     let frame=0;
     const schedule=()=>{if(!frame)frame=requestAnimationFrame(()=>{frame=0;update();});};
+    const onScroll=()=>{
+      // Navigating away or focusing a link does not resume a superseded view.
+      if(stale&&pendingScroll!==undefined&&pendingScroll!==window.scrollY){
+        checkPosition();
+        if(pendingScroll!==undefined){stale=false;previous=0;detach();}
+      }
+      schedule();
+    };
     const flush=()=>update(true);
     window.addEventListener('pagehide',flush);
     schedule();
-    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", schedule);
     return () => {
       restoring?.stop();
       detach();
       window.removeEventListener('storage',checkPosition);
-      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", schedule);
       window.removeEventListener('pagehide',flush);
       cancelAnimationFrame(frame);

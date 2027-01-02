@@ -1,8 +1,8 @@
-import {useState} from 'react';
+import {useMemo,useState} from 'react';
 import editions from '../lib/reading-editions.json';
 import {archiveMetadata} from '../lib/archiveMetadata';
 import {Compare} from './editorial-board';
-import {reviewPacket,type Decision} from '../lib/review-twelve';
+import {reviewByteLimit,reviewPacket,type Decision} from '../lib/review-twelve';
 const titles=new Map<string,string>(archiveMetadata.map(a=>[a.slug,a.title]));
 const known=new Set(titles.keys());
 const labels={accept:'গ্রহণ',reject:'মূল পাঠ রাখুন',custom:'নিজস্ব সংশোধন',later:'স্থগিত',undo:'আবার খুলুন'};
@@ -10,7 +10,7 @@ const key='zea-editor-decisions-v1';
 export function ReviewTwelve(){
  const [raw,store]=useState(''),[msg,say]=useState(''),[filter,choose]=useState('open');
  const [onDevice,persist]=useState(false),[reasons,explain]=useState<Record<string,string>>({});
- const {rows,entries}=raw?reviewPacket(raw,known):{rows:[],entries:[]};
+ const {rows,entries}=useMemo(()=>raw?reviewPacket(raw,known):{rows:[],entries:[]},[raw]);
  function load(text:string){
   try{
    const data=JSON.parse(text);
@@ -42,7 +42,7 @@ export function ReviewTwelve(){
    reviewPacket(next,known);
    if(onDevice)localStorage.setItem(key,next);
    store(next);explain({...reasons,[entry.id]:''});say('সিদ্ধান্ত নেওয়া হয়েছে। স্থায়ী নথির জন্য ফাইল নামান।');
-  }catch{say('সিদ্ধান্ত রাখা যায়নি।');}
+  }catch(error){say(error instanceof RangeError?'এই সিদ্ধান্ত যোগ করলে ফাইল ৪ মেগাবাইট ছাড়াবে। আগের সিদ্ধান্তগুলো নামিয়ে রাখুন।':'সিদ্ধান্ত রাখা যায়নি।');}
  }
  function save(){
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([raw],{type:'application/json'}));
@@ -51,7 +51,7 @@ export function ReviewTwelve(){
  return <details className="review-twelve"><summary>বানান ও যতিচিহ্নের সিদ্ধান্ত</summary>
  <p>reports/phase10/context.json বা সংরক্ষিত সিদ্ধান্তের ফাইল খুলুন। সিদ্ধান্তে প্রকাশিত লেখা বদলাবে না। পাতা বন্ধ করার আগে ফাইল নামান।</p>
  <label><input type="checkbox" checked={onDevice} onChange={e=>toggle(e.target.checked)}/>এই ব্যক্তিগত যন্ত্রে সিদ্ধান্ত রাখুন</label>
- <input aria-label="পর্যালোচনা ফাইল" type="file" accept=".json" onChange={async e=>{const f=e.target.files?.[0];e.target.value='';if(f&&f.size<=4000000)load(await f.text());else say('সর্বোচ্চ ৪ মেগাবাইট।');}}/>
+ <input aria-label="পর্যালোচনা ফাইল" type="file" accept=".json" onChange={async e=>{const f=e.target.files?.[0];e.target.value='';if(f&&f.size<=reviewByteLimit)load(await f.text());else say('সর্বোচ্চ ৪ মেগাবাইট।');}}/>
  <button onClick={()=>{try{load(localStorage.getItem(key)||'');}catch{say('স্থানীয় কাজ পাওয়া যায়নি।');}}}>স্থানীয় কাজ খুলুন</button>
  <p role="status">{msg}</p>
  {raw&&<><p>মোট {rows.length.toLocaleString('bn')}টি প্রস্তাব। সিদ্ধান্ত সংরক্ষণের পরে ‘সব’ বেছে আগের সিদ্ধান্ত বদলাতে পারবেন।</p><button onClick={save}>সিদ্ধান্ত ও ইতিহাস নামান</button>

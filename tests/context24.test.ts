@@ -5,6 +5,7 @@ import {assistantLimits,evidenceOptions,validatedAnswer} from '../lib/assistant-
 import {inferencePayload,retrieveSources} from '../server/archive-assistant';
 import {contextualPassage,articleSpans} from '../server/evidence-context';
 import {paragraphId} from '../lib/paragraph-links';
+import {relevantPassage} from '../lib/search-excerpt';
 
 function retrieved(question:string, id=1){
  const {sources}=retrieveSources(question);
@@ -63,6 +64,18 @@ test('a claim cannot be quoted separately from a nearby rebuttal',()=>{
  assert.deepEqual(evidenceOptions(contextualPassage([text],first,'জমি','জমি নিয়ে কী লিখেছেন?')),[text]);
 });
 
+test('a closing quotation mark keeps a claim with its correction or removes a denied claim',()=>{
+ for(const [open,close] of [['“','”'],['‘','’'],['"','"']]){
+  const claim='কমিটির দাবি হচ্ছে '+open+'সব জমি বরাদ্দ দেওয়া হয়েছে।'+close;
+  const correction='বাস্তবে দুটি প্লট এখনো বরাদ্দ হয়নি।';
+  const text=claim+'\n'+correction;
+  const excerpt=relevantPassage([text],'জমি');
+  assert.equal(excerpt,claim);
+  assert.deepEqual(evidenceOptions(contextualPassage([text],excerpt,'জমি','জমি নিয়ে কী লিখেছেন?')),[text]);
+  assert.deepEqual(articleSpans([{paragraphs:[claim+' কথাটি আমার নয়, তাঁর। '+correction]}]),[correction]);
+ }
+});
+
 test('context containing contact details is never offered to the model',()=>{
  const first='বাজার কমিটির অভিযোগ ছিল কেউ দায়িত্ব নেননি।';
  const selection=contextualPassage([first+' তবে একজনের ঠিকানা test@example.org পাওয়া গেল।'],first,'বাজার','বাজার নিয়ে লেখা');
@@ -74,6 +87,40 @@ test('a missing antecedent cannot be reconstructed across a paragraph boundary',
  const excerpt='তার এই সাহস তাকে সংগ্রামী খেতাব এনে দেয়।';
  const spans=articleSpans([{paragraphs:['সাংবাদিক শরীফ আহমেদ প্রতিবাদ করেন।',excerpt]}]);
  assert.deepEqual(evidenceOptions(contextualPassage(spans,excerpt,'সংগ্রামী','সংগ্রামী সম্পর্কে বলুন')),[]);
+});
+
+test('a possessive attribution keeps its observer, observation and immediate contrast together',()=>{
+ const event='পাহাড়ে প্রাচীন গাছ কাটা হচ্ছে।';
+ const observer='লেখক আলম সাহেবও তা লক্ষ্য করেছেন।';
+ const quote='তাঁর প্রবন্ধে বন সংরক্ষণের কথা বারবার এসেছে।';
+ const contrast='কিন্তু বন রক্ষার উদ্যোগ তখনও নেওয়া হয়নি।';
+ const excerpt=quote+' '+contrast;
+ const text=event+'\n'+observer+'  '+excerpt;
+ assert.deepEqual(evidenceOptions(contextualPassage([text],excerpt,'বন','বন নিয়ে কী লিখেছেন?')),[text]);
+ assert.deepEqual(evidenceOptions(contextualPassage([observer,excerpt],excerpt,'বন','বন নিয়ে কী লিখেছেন?')),[]);
+});
+
+test('a negative condition referring to an earlier obstacle includes the policy at issue',()=>{
+ const policy='অনুমোদনের প্রধান অন্তরায় হচ্ছে কর্মীদের মজুরি নিয়ে বর্তমান নীতি।';
+ const consequence='কর্তৃপক্ষ জানিয়েছে, এই নীতি থেকে সরে না এলে প্রকল্পে অর্থ বরাদ্দ হবে না।';
+ const text=policy+' '+consequence;
+ for(const excerpt of [text,consequence]){
+  const selection=contextualPassage([text],excerpt,'প্রকল্প','প্রকল্প নিয়ে বলুন');
+  assert.deepEqual(evidenceOptions(selection),[text]);
+ }
+ assert.deepEqual(evidenceOptions(contextualPassage([policy,consequence],consequence,'প্রকল্প','প্রকল্প নিয়ে বলুন')),[]);
+});
+
+test('a broad warning keeps the immediate limitation and its explanation of responsibility',()=>{
+ const warning='বন্যার ব্যাপকতা উপকূলবাসীকে আতঙ্কিত করেছে।';
+ const limitation='তাই উঁচু বাঁধ দিয়েও ক্ষতি ঠেকানো সম্ভব হচ্ছে না।';
+ const explanation='এমন বিপদের কথা জানা আছে বলেই কৃষকদের এককভাবে দোষারোপ করা হয় না।';
+ const contrast='অথচ ক্ষতির জন্য স্থানীয় কৃষকদের দায়ী করা হচ্ছে।';
+ const text=[warning,limitation,explanation,contrast].join(' ');
+ const paragraph=text+' পরের সপ্তাহে বিদ্যালয় খুলবে।';
+ assert.deepEqual(evidenceOptions(contextualPassage([paragraph],warning,'বন্যা','বন্যা নিয়ে লিখেছেন?')),[text]);
+ const unsafe=warning+' '+limitation+' এমন বিপদের কথা জানা আছে বলেই test@example.org ঠিকানায় দোষারোপ করা হয় না।';
+ assert.deepEqual(evidenceOptions(contextualPassage([unsafe],warning,'বন্যা','বন্যা নিয়ে লিখেছেন?')),[]);
 });
 
 test('earlier statements excluded by a denial stay outside new context windows',()=>{
@@ -98,4 +145,33 @@ test('linked evidence does not bypass the length and quotation safeguards',()=>{
  for(const text of ['খুব ছোট।','মূল্যস্ফীতি বাড়বে কি? প্রকৃত চিত্র ভিন্ন।','বাজার '.repeat(102)+'শেষ।','উদ্ধৃতি দেখুন https://example.org।','বাজার কমিটির দাবি।\n\nকিন্তু প্রমাণ নেই।']){
   assert.deepEqual(evidenceOptions({excerpt:text,quoteMode:'together'}),[]);
  }
+});
+
+test('broad event questions retain the dated lead instead of an earlier historical period',()=>{
+ const lead='২০২৪ সালে সাধারণ ভোট গ্রহণ শেষ হয়। দেশে সামরিক অভ্যুত্থানের ফলে সরকার বদল হয়।';
+ const earlier='১৯৬০ থেকে ১৯৭০ পর্যন্ত সামরিক অভ্যুত্থানের ঘটনা দেখা গেছে।';
+ const find=(question:string)=>contextualPassage([lead,earlier],earlier,'সামরিক অভ্যুত্থান',question);
+ assert.deepEqual(evidenceOptions(find('সামরিক অভ্যুত্থান সম্পর্কে বলুন')),[lead]);
+ assert.equal(find('১৯৬০ সালের সামরিক অভ্যুত্থান সম্পর্কে বলুন').excerpt,earlier);
+});
+test('a personal memory of a disaster gives way to the opening account and its date',()=>{
+ const lead='১২ মে ২০২০ ছিল শোকের দিন। সড়ক দুর্ঘটনায় দশজনের মৃত্যু হয়।';
+ const memory='তরুণটির মৃত্যুর আগের সেই ছবি আজও চোখে ভাসে।';
+ assert.deepEqual(evidenceOptions(contextualPassage([lead,memory],memory,'অকাল মৃত্যু','অকাল মৃত্যু সম্পর্কে বলুন')),[lead]);
+});
+test('keep differing attributed demands with the author’s comparison',()=>{
+ const offer='দ্বিতীয় সংগঠন বলেছে, এটি সরালেই সমস্যার সমাধান হবে।';
+ const text='প্রথম সংগঠন বলেছে, সবকিছু বদলাতে হবে। '+offer+' এমন প্রস্তাব তারা আগে দেয়নি।';
+ assert.deepEqual(evidenceOptions(contextualPassage([text],offer,'সমস্যার সমাধান','সমস্যার সমাধান সম্পর্কে বলুন')),[text]);
+});
+
+test('a named subject need not be prefixed with another dangling pronoun',()=>{
+ const text='তার নিজ দলের সদস্যরা রাশেদ আহমেদকে সমর্থন করেন।';
+ assert.deepEqual(contextualPassage(['দায়িত্ব তার হাতে। '+text],text,'রাশেদ আহমেদকে','রাশেদ আহমেদকে নিয়ে লেখা'),{excerpt:text});
+});
+
+test('exact title lookup skips incidental links without a safe quote and retains sequential IDs',()=>{
+ const {sources}=retrieveSources('আমাদের টাঁকশাল');
+ assert.equal(sources[0].slug,'2019-01-01-amader-tankshal');
+ assert.ok(sources.every((s,i)=>s.id===i+1&&evidenceOptions(s).length>0));
 });

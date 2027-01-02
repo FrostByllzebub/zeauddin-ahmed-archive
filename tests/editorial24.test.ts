@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import {correctionReason,issueId,priority,readResolutions,screenManuscript,type QualityIssue} from '../lib/editorial24';
-import {reviewPacket} from '../lib/review-twelve';
+import {correctionReason,issueId,priority,readResolutions,reviewManuscript,screenManuscript,type QualityIssue} from '../lib/editorial24';
+import {reviewByteLimit,reviewPacket} from '../lib/review-twelve';
 
 const issue:QualityIssue={kind:'body',slug:'synthetic',paragraph:2,other:'',revision:'a'.repeat(64)};
 const at='2026-12-30T01:00:00.000Z';
@@ -62,6 +62,16 @@ test('publication links are detected anywhere including bare and formatted domai
 test('legitimate mentions and empty submissions have no automatic flags',()=>{
  for(const body of ['','লেখক বলেন, দিনটি গুরুত্বপূর্ণ।','জিয়াউদ্দীন আহমেদ একটি প্রবন্ধ লিখেছেন।'])assert.deepEqual(screenManuscript(body,''),[]);
 });
+test('keeping the original footer restores the contact warning on the text selected for export',()=>{
+ const original=['মূল পাঠ।','sample@example.com'],draft=['মূল পাঠ।','শেষ।'];
+ const pending=reviewManuscript(original,draft,{},'');
+ assert.equal(pending.ready,false);assert.deepEqual(pending.screening,[]);
+ const kept=reviewManuscript(original,draft,{1:false},'');
+ assert.equal(kept.ready,true);assert.deepEqual(kept.review,original);
+ assert.deepEqual(kept.screening,[{paragraph:2,kind:'contact'}]);
+ const revised=reviewManuscript(original,draft,{1:true},'');
+ assert.equal(revised.ready,true);assert.deepEqual(revised.review,draft);assert.deepEqual(revised.screening,[]);
+});
 test('paragraph reasons override common comments and blanks cannot count as reasons',()=>{
  assert.equal(correctionReason(' বানান ','যতি'),'বানান');
  assert.equal(correctionReason('  ',' যতি '),'যতি');
@@ -74,4 +84,16 @@ test('proposal decisions preserve legacy files and new reasons while rejecting i
  assert.deepEqual(read().entries,[approved]);
  assert.equal(read('বানান').entries[0].reason,'বানান');
  for(const invalid of ['  ','x'.repeat(501),[],54])assert.throws(()=>read(invalid));
+});
+test('a Bengali decision at the file byte limit reopens and the next character is rejected',async()=>{
+ const known=new Set([issue.slug]);
+ const source=[{slug:issue.slug,notes:[{kind:'review',paragraph:2,before:'old',context:'example',proposed:'new'}]}];
+ const packet=(reason:string,padding='')=>JSON.stringify({source,padding,entries:[{id:'synthetic:2:0',action:'accept',after:'new',at,reason}]});
+ const padding=' '.repeat(reviewByteLimit-Buffer.byteLength(packet('ক')));
+ const file=new Blob([packet('ক',padding)]);
+ assert.equal(file.size,reviewByteLimit);
+ assert.equal(reviewPacket(await file.text(),known).entries[0].reason,'ক');
+ const larger=packet('কখ',padding);
+ assert.ok(larger.length<=reviewByteLimit);
+ assert.throws(()=>reviewPacket(larger,known),RangeError);
 });

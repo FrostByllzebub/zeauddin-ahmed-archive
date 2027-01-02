@@ -146,7 +146,12 @@ test('a stale article cannot restore history erased in another tab on pagehide',
  const other=await context.newPage();
  await other.goto('/library');
  await other.evaluate(()=>{localStorage.removeItem('zea-shelf-v2');localStorage.removeItem('zea-reader-v1');});
+ await page.bringToFront();
+ await page.keyboard.press('Escape');
+ await page.mouse.click(15,105);
  await page.evaluate(()=>window.dispatchEvent(new Event('pagehide')));
  expect(await other.evaluate(key=>localStorage.getItem(key),key)).toBeNull();
+ await page.keyboard.press('PageDown');
+ await expect.poll(()=>other.evaluate(key=>localStorage.getItem(key),key)).toContain('amader-tankshal');
  await other.close();
 });

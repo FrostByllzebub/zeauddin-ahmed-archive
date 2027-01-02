@@ -54,18 +54,21 @@ export function passageSpans(text:string,phrase:string,separate=false,whole=fals
   if(!foldedText.includes(phrase)&&!separate)return [];
   const {words,folded}=wordsOf(text);
   const terms=separate&&!folded.includes(phrase)?[...new Set(phrase.split(' '))]:[phrase];
+  // Pad both sides so only whole-word candidates advance the word cursor.
+  // The leading spaces cancel out, keeping offsets relative to folded.
+  const haystack=whole?' '+folded+' ':folded;
   const hits:Span[]=[];
   for(const term of terms){
     if(!term)continue;
+    const needle=whole?' '+term+' ':term;
     let i=0;
-    for(let at=folded.indexOf(term);at>=0;at=folded.indexOf(term,at+term.length)){
+    for(let at=haystack.indexOf(needle);at>=0;at=haystack.indexOf(needle,at+term.length)){
       while(i<words.length&&words[i].to<=at)i++;
       const first=words[i];
       if(!first)break;
       const end=at+term.length;
       while(i+1<words.length&&words[i].to<end)i++;
       const last=words[i];
-      if(whole&&(at!==first.from||end!==last.to))continue;
       const start=first.offset+boundary(first.raw,at-first.from,false);
       const stop=last.offset+boundary(last.raw,end-last.from,true);
       if(stop>start)hits.push({start,end:stop});

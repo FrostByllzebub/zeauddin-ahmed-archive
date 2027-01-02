@@ -82,6 +82,23 @@ test('large combined lists leave data unchanged and explain limits',async({page}
  await expect(merge(page)).toBeDisabled();await expect(page.locator('.import24')).toContainText('সংরক্ষিত খোঁজ ২০টি');
  expect(await get(page,key)).toBe(urls);
 });
+test('same-tab favorites refresh the backup reminder even when deleting the last item',async({page})=>{
+ await open(page,{});
+ const reminder=page.locator('.export24');
+ await expect(reminder).toHaveCount(0);
+ await page.locator('#favorites summary').click();
+ const favorite=page.locator('#favorites .room-controls button').first();
+ await favorite.click();
+ await expect(reminder).toContainText('ব্যাকআপ নিন');
+ const transfer=page.waitForEvent('download');
+ await page.getByRole('button',{name:'সম্পূর্ণ ব্যাকআপ নিন'}).click();
+ await transfer;await expect(reminder).toContainText('সর্বশেষ ব্যাকআপ');
+ await expect(reminder).not.toContainText('নতুন ব্যাকআপ নিন');
+ await favorite.click();
+ await expect(reminder).toContainText('নতুন ব্যাকআপ নিন');
+ await favorite.click();
+ await expect(reminder).not.toContainText('নতুন ব্যাকআপ নিন');
+});
 test('backup reminder tracks intentional local changes and erasure removes its stamp',async({page})=>{
  await open(page,{[reader]:saved(a)});
  const reminder=page.locator('.export24');await expect(reminder).toContainText('ব্যাকআপ নিন');

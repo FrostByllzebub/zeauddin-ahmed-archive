@@ -5,6 +5,7 @@ import {passageEvidence} from '../lib/passage15';
 import {hasQuotedTerms,quotedMatches,findHits,previewMatch,searchPhrase,passageSpans} from '../lib/passage-matches';
 import {normalizeSearchText} from '../lib/search-normalization';
 import {parseShelf} from '../lib/shelf';
+import {handleArchiveSearch} from '../server/archive-search';
 
 for(const [raw,query,label] of [
  ['১৯৭১','1971','digits'],['বাংলাদেশ  ব্যাংক','বাংলাদেশ ব্যাংক','spaces'],
@@ -84,6 +85,29 @@ test('mixed quoted groups keep word boundaries and rank the common paragraph fir
   assert.equal(matches.length,2);
   assert.equal(paragraphs[2].slice(matches[0].start,matches[0].end),'বাংলাদেশ ব্যাংক');
  }
+});
+test('rejecting a partial phrase does not skip a later overlapping whole-word match',()=>{
+ const prefix='অবিকল ',start=prefix.length;
+ for(const phrase of ['কল কল','কল কল কল']){
+  const text=prefix+phrase,query='"'+phrase+'"';
+  assert.deepEqual(quotedMatches(text,query),[{start,end:start+phrase.length}]);
+  const result=passageEvidence('sample','',[{paragraphs:[text]}],query);
+  assert.equal(result.excerpt,text);
+  assert.deepEqual(result.ids,['p-1-1']);
+ }
+});
+test('a corrected Banglish search uses the same Bengali lookup for ranking, excerpts and jumps',async()=>{
+ const search=async(q:string)=>handleArchiveSearch(new Request('https://example.test/api/archive-search?q='+q)).json() as Promise<{correction?:string;slugs:string[]}>;
+ const corrected=await search('bankk');
+ assert.equal(corrected.correction,'ব্যাংক');
+ assert.ok(corrected.slugs.length);
+ assert.deepEqual(corrected.slugs,(await search('bank')).slugs);
+ const text='দেশে নতুন ব্যাংক প্রতিষ্ঠা করা হয়েছে।';
+ const result=passageEvidence('sample','',[{paragraphs:[text]}],corrected.correction);
+ assert.deepEqual(result.ids,['p-1-1']);
+ assert.equal(result.excerpt,text);
+ const hits=findHits([{id:result.ids[0],text}],normalizeSearchText(corrected.correction),true);
+ assert.deepEqual(hits.map(h=>previewMatch(h).match),['ব্যাংক']);
 });
 test('separate paragraphs remain accessible without treating an excluded phrase as a hit',()=>{
  const paragraphs=['বাংলাদেশ ব্যাংক','খেলাপি ঋণ','নগদ টাকা'];

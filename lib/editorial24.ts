@@ -57,6 +57,12 @@ export function screenManuscript(body:string,title:string):ManuscriptFlag[]{
   return Array.from(kinds,kind=>({paragraph:index+1,kind}));
  });
 }
+export function reviewManuscript(original:string[],draft:string[],decisions:Record<number,boolean>,title:string){
+ const review=draft.map((p,i)=>p===original[i]||decisions[i]?p:original[i]);
+ const ready=original.length>0&&draft.length===original.length&&draft.every((p,i)=>p===original[i]||i in decisions);
+ const screening=screenManuscript((ready?review:draft).join('\n\n'),title);
+ return {review,ready,screening};
+}
 export function correctionReason(specific?:string,shared?:string){
  return specific?.trim()||shared?.trim()||'';
 }

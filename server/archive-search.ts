@@ -27,8 +27,10 @@ export function handleArchiveSearch(request:Request){
  const shard=publicIndex();
  const {text,phrases,exclude}=parseLookup(query);
  let ids=matchingRecordIndexes(shard,text);
- const correction=ids.length||phrases.length||exclude.length?undefined:suggest(text);
- if(correction)ids=matchingRecordIndexes(shard,parseLookup(correction).text);
+ const suggestion=ids.length||phrases.length||exclude.length?undefined:suggest(text);
+ // Return the same translated lookup that the index and passage links use.
+ const correction=suggestion&&parseLookup(suggestion).text;
+ if(correction)ids=matchingRecordIndexes(shard,correction);
  const slugs=ids.filter(i=>{
   if(!phrases.length&&!exclude.length)return true;
   const a=articles[i],all=' '+normalizeSearchText([a.title,a.author,a.publication,editionText(a.slug),...a.body.flatMap(b=>b.paragraphs)].join(' '))+' ';

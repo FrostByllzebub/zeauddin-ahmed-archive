@@ -9,7 +9,7 @@ import {propose} from '../lib/editorial-suggestions';
 import {totals,priorities} from '../lib/reader-insights';
 import {IntakePanel,type Packet} from './intake-panel';
 import {confirmedVersions,type EditionInput} from '../lib/editorial-review';
-import {correctionReason,screenManuscript,warnings} from '../lib/editorial24';
+import {correctionReason,reviewManuscript,warnings} from '../lib/editorial24';
 import {useEffect,useState} from 'react';
 import {archiveMetadata} from '../lib/archiveMetadata';
 import {topicNames,subjects} from '../lib/topics';
@@ -83,9 +83,7 @@ function Intake(){
  const parts=(t='')=>t.trim()?t.trim().split(/\n\s*\n/):[];
  const original=parts(fields.original),draft=parts(fields.revised||fields.original);
  const matches=archiveMetadata.filter(a=>editions(a).some(e=>fields.title&&normalizeSearchText(e.title)===normalizeSearchText(fields.title))||a.slug===fields.workId);
- const review=draft.map((p,i)=>p===original[i]||decisions[i]?p:original[i]);
- const ready=original.length&&draft.length===original.length&&draft.every((p,i)=>p===original[i]||i in decisions);
- const flags=screenManuscript(draft.join('\n\n'),fields.title||'');
+ const {review,ready,screening}=reviewManuscript(original,draft,decisions,fields.title||'');
  const reason=(i:number)=>correctionReason(reasons[i],fields.reason);
  const missingReason=draft.findIndex((p,i)=>p!==original[i]&&decisions[i]&&!reason(i));
  function download(){
@@ -94,7 +92,6 @@ function Intake(){
   const primary=versions.primary;
   const changes=original.map((before,i)=>({before,proposed:draft[i],after:review[i],accepted:decisions[i],paragraph:i+1,reason:decisions[i]?reason(i):undefined})).filter((_,i)=>original[i]!==draft[i]);
   const record={...fields,captureReview:packet?.notes.some(n=>n.startsWith('HOLD')||n.startsWith('Insufficient'))?'blocked':'manual',...(primary?{publishedAt:primary.date,publication:primary.publication,originalUrl:primary.url,publishedDateLabel:new Intl.DateTimeFormat('bn-BD',{dateStyle:'long',timeZone:'UTC'}).format(new Date(primary.date))}:{}),versions,packet,changes,reviewedAt:new Date().toISOString(),author:'জিয়াউদ্দীন আহমেদ',sourceType:'newspaper',sourceReference:primary?.url||fields.originalUrl,body:review,verificationStatus:'needs_review',rightsStatus:'hold',checks,decisions,matches:matches.map(a=>a.slug)};
-  const screening=screenManuscript(review.join('\n\n'),fields.title||'');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({...record,screening},null,2)],{type:'application/json'}));a.download='intake-review.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
  }
  return <><p>খসড়া শুধু খোলা পাতায় থাকে। বন্ধ করার আগে ফাইল রাখুন। প্রকাশের জন্য আলাদা অনুমোদন ও পরীক্ষা প্রয়োজন।</p>
@@ -105,8 +102,8 @@ function Intake(){
  <div className="room-grid">{field('title','শিরোনাম')}{field('workId','স্লাগ')}{field('publication','পত্রিকা')}{field('publishedAt','প্রকাশ','date')}{field('publishedDateLabel','বাংলায় তারিখ')}{field('originalUrl','মূল লিংক','url')}{field('sourceTextPath','মূল কপির অবস্থান')}{field('heroImage','প্রচ্ছদের ফাইল')}{field('heroCaption','চিত্রের বর্ণনা')}{field('imageCredit','চিত্রের কৃতিত্ব')}{field('evidenceNotes','প্রমাণ ও ব্যাকআপের বিবরণ')}<label>প্রধান বিষয়<select onChange={e=>change({...fields,topic:e.target.value})}><option value="">বেছে নিন</option>{topicNames.map(t=><option key={t}>{t}</option>)}</select></label></div>
  {matches.map(a=><p key={a.slug}>সম্ভাব্য পুনঃপ্রকাশ · <a href={'/articles/'+a.slug} target="_blank" rel="noreferrer">{a.title}</a></p>)}
  <div className="room-grid">{text('original','মূল লেখা · অনুচ্ছেদের মাঝে ফাঁকা লাইন')}{text('revised','সংশোধিত পাঠ')}</div>
- {!!flags.length&&<details className="screen24" open><summary>খসড়ায় আরও যা পরীক্ষা করবেন · {flags.length.toLocaleString('bn')}</summary>
- <ol>{flags.map(f=><li key={f.paragraph+f.kind}>অনুচ্ছেদ {f.paragraph.toLocaleString('bn')} · {warnings[f.kind]}</li>)}</ol></details>}
+ {!!screening.length&&<details className="screen24" open><summary>{ready?'নির্বাচিত পাঠে':'খসড়ায়'} আরও যা পরীক্ষা করবেন · {screening.length.toLocaleString('bn')}</summary>
+ <ol>{screening.map(f=><li key={f.paragraph+f.kind}>অনুচ্ছেদ {f.paragraph.toLocaleString('bn')} · {warnings[f.kind]}</li>)}</ol></details>}
  {original.length!==draft.length?<p>দুই পাঠে অনুচ্ছেদের সংখ্যা মিলিয়ে নিন।</p>:draft.map((p,i)=>original[i]!==p&&<fieldset key={i}><legend>অনুচ্ছেদ {i+1}</legend><Compare before={original[i]} after={p}/>{[true,false].map(yes=><button key={String(yes)} aria-pressed={decisions[i]===yes} onClick={()=>{mark([]);vote({...decisions,[i]:yes});}}>{yes?'সংশোধন গ্রহণ':'মূল পাঠ রাখুন'}</button>)}
  {decisions[i]&&<label>এই সংশোধনের কারণ<input id={'reason24-'+i} maxLength={500} required={!fields.reason?.trim()} placeholder={fields.reason?.trim()||'কারণ লিখুন'} value={reasons[i]||''} onChange={e=>{mark([]);explain({...reasons,[i]:e.target.value});}}/></label>}
  </fieldset>)}

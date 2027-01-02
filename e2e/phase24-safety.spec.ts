@@ -40,6 +40,8 @@ for(const theme of ['night','paper']){
    Object.defineProperty(Intl,'Segmenter',{value:undefined});
   },theme);
   await page.goto('/articles/2019-01-01-amader-tankshal');
+  await expect(page.locator('.reader-preferences')).toBeAttached();
+  await page.evaluate(()=>document.fonts.ready.then(()=>true));
   await page.locator('.more14 > summary').click();
   await page.locator('.within summary').click();
   const field=page.locator('.within input');

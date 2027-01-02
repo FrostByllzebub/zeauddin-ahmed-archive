@@ -51,7 +51,9 @@ Publication charts use exact primary dates on entries explicitly marked verified
 
 ## Phase 12 · Transfer and review
 
-Use the full backup on /library to move the reader settings, bookmark folders, saved searches, history, favorites, selected text copies and paragraph notes. Save a backup before replacing another library. Close other tabs first. Restore replaces local reader data after confirmation. It does not merge. The optional passphrase requires 12 characters. Without it the JSON is readable. The site cannot recover lost passphrases. Keep files private. Covers can be fetched again from /offline/read. Browser and installed app storage may differ. Install through the browser menu or iOS Share → Add to Home Screen. Available storage is an origin estimate, not a localStorage guarantee.
+Use the full backup on /library to move reader settings, bookmark folders, saved searches, history, favorites, selected text copies and paragraph notes. Save a backup before replacing another library. Close other tabs first. Preview the file and choose either a merge that keeps local reading settings or a full replacement after confirmation. During a merge, choose which conflicting folders, positions and offline copies to keep. Both versions of a changed note survive. The most recent recorded day comes first, with undated entries at the end. Undo is available on this page until the library changes again.
+
+The optional passphrase requires 12 characters. Without it the JSON is readable. The site cannot recover lost passphrases. Keep files private. Covers can be fetched again from /offline/read. Browser and installed app storage may differ. Install through the browser menu or iOS Share → Add to Home Screen. Available storage is an origin estimate, not a localStorage guarantee.
 
 The notebook searches saved text locally. Newly recorded history uses Dhaka days. Earlier entries have no invented date. Reading suggestions use recent topics on this device and direct keyword overlap. Chronological links do not assert changes of opinion. Use Escape or the normal reading control to exit quiet mode.
 

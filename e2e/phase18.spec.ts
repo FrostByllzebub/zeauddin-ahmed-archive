@@ -26,13 +26,15 @@ for(const path of ['/','/archive','/library','/explore','/about','/policies','/m
  });
 }
 test('single section index reaches the intended content',async({page})=>{
- await page.goto('/');
- await expect(page.locator('.home-index a')).toHaveCount(6);
- await page.locator('.home-index a[href="#recent-posts"]').click();
- await expect(page.locator('#recent-posts')).toBeInViewport();
- await page.goto('/about');
- await page.locator('.index18 a[href="#years-title"]').click();
- await expect(page.locator('#years-title')).toBeInViewport();
+ for(const [url,selector,id] of [['/','.home-index','recent-posts'],['/about','.index18','years-title']]){
+  await page.goto(url);
+  await expect(page.locator('.day-switch').first()).toBeEnabled();
+  await page.evaluate(()=>document.fonts.ready.then(()=>true));
+  if(url==='/')await expect(page.locator('.home-index a')).toHaveCount(6);
+  await page.locator(selector+' a[href="#'+id+'"]').click();
+  await expect(page).toHaveURL(new RegExp('#'+id+'$'));
+  await expect(page.locator('#'+id)).toBeInViewport();
+ }
 });
 for(const theme of ['night','paper']){
  test('full illustration and reversible reading choice '+theme,async({page})=>{

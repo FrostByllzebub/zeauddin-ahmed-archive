@@ -25,7 +25,7 @@ function ImportPreview({pending,onApply,onCancel}:{pending:Preview;onApply:(data
  const [useFile,choose]=useState<Set<string>>(new Set());
  const {before,file}=pending;
  const plan=useMemo(()=>{
-  try{return mergeLibrary(before,file,known,useFile);}catch{return null;}
+  try{return mergeLibrary(before,file,known,useFile,titles);}catch{return null;}
  },[before,file,useFile]);
  const canReplace=useMemo(()=>{
   try{validate(before,known);return true;}catch{return false;}
@@ -73,11 +73,11 @@ export function Portable(){
     const saved=JSON.parse(localStorage.getItem(exportKey)||'null');
     const stamp=new Date(saved?.at);
     setDate(Number.isFinite(stamp.getTime())?stamp.toLocaleDateString('bn',{dateStyle:'long'}):'');
-    void libraryDigest(data).then(hash=>{if(check===version)remind(!!hash&&hash!==saved?.digest);}).catch(()=>{if(check===version)remind(false);});
+    void libraryDigest(data).then(hash=>{if(check===version)remind(hash!==(saved?.digest??''));}).catch(()=>{if(check===version)remind(false);});
    }catch{say('স্থানীয় তথ্য পড়া যায়নি।');}
   }
-  const t=setTimeout(sync,0);window.addEventListener('storage',sync);
-  return()=>{version++;clearTimeout(t);window.removeEventListener('storage',sync);};
+  const t=setTimeout(sync,0);window.addEventListener('storage',sync);window.addEventListener('reader-change',sync);
+  return()=>{version++;clearTimeout(t);window.removeEventListener('storage',sync);window.removeEventListener('reader-change',sync);};
  },[section]);
  async function download(){
   wait(true);

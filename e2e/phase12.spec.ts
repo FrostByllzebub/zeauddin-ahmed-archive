@@ -4,7 +4,15 @@ for(const width of [320,390,768,1024])for(const route of ['/library',article,'/o
  test('reader layout '+width+route,async({page})=>{
   await page.setViewportSize({width,height:800});await page.goto(route);
   await expect(page.locator('h1').first()).toBeVisible();
-  if(route==='/library'){await page.locator('a[href="#personal"]').click();await page.locator('.portable summary').first().click();}
+  if(route==='/library'){
+   await expect(page.locator('.day-switch').first()).toBeEnabled();
+   await page.evaluate(()=>document.fonts.ready.then(()=>true));
+   const settings=page.locator('.dashboard16 a[href="#personal"]');
+   await settings.click();
+   await expect(settings).toHaveAttribute('aria-current','location');
+   await page.locator('.portable summary').first().click();
+   await expect(page.locator('.portable input[type=file]')).toBeEnabled();
+  }
   if(route===article){await page.locator('.reader-preferences > summary').click();await expect(page.locator('.focus-switch')).toBeVisible();}
   if(route==='/offline/read')await expect(page.locator('#refresh')).toBeVisible();
   await page.addStyleTag({content:'html{font-size:200% !important}'});await noOverflow(page);
